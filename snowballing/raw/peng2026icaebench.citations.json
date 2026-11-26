@@ -1,0 +1,321 @@
+{
+ "offset": 0,
+ "data": [
+  {
+   "citingPaper": {
+    "paperId": "d7618817b8dad9a9af21c8e0651538a220fc4a8e",
+    "externalIds": {
+     "ArXiv": "2610.16402",
+     "CorpusId": 292895973
+    },
+    "title": "EvoWeb: A Benchmark for Coding Agents on Evolving Web Applications",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.16402, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2510526656",
+      "name": "David Nukrai"
+     },
+     {
+      "authorId": "2175653564",
+      "name": "Bar Alon"
+     },
+     {
+      "authorId": "2347536177",
+      "name": "Nativ Levy"
+     },
+     {
+      "authorId": "2343746740",
+      "name": "I. Atad"
+     },
+     {
+      "authorId": "2353386111",
+      "name": "Ido Cohen"
+     },
+     {
+      "authorId": "2429835708",
+      "name": "Itamar Zimerman"
+     },
+     {
+      "authorId": "2266750992",
+      "name": "Lior Wolf"
+     },
+     {
+      "authorId": "145709717",
+      "name": "E. David"
+     },
+     {
+      "authorId": "2253685469",
+      "name": "Ilan Naiman"
+     }
+    ],
+    "abstract": "Web application development often proceeds through successive requests that extend an existing implementation. Yet web-generation benchmarks primarily evaluate development toward fixed specifications. We introduce EvoWeb, a novel benchmark comprising 320 cumulative requests over 32 web applications, grounded in real-world product features and structured by functional dependency graphs. Agents iteratively modify a persistent codebase, while a multimodal web agent tests each intermediate application in a live browser, assessing newly requested functionality, cross-request integration, and previously requested functionality. To characterize reliability throughout development, we integrate trajectory performance across user-tolerance thresholds rather than impose a fixed stopping criterion. Experiments across open- and closed-source frontier models show that EvoWeb reveals clear performance differences between models, with cross-request integration emerging as a key challenge. Further analysis shows that later requests with deeper or more numerous dependencies are solved less accurately, while runtime errors become more frequent over successive requests. EvoWeb provides a testbed for evaluating and improving coding agents in long-horizon, multi-request development."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "6f0e2bc6d7517dac2f96cceb743efe20e0589046",
+    "externalIds": {
+     "ArXiv": "2609.36730",
+     "CorpusId": 292441922
+    },
+    "title": "Can Agents Design Libraries for Agents?",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.36730, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2500380378",
+      "name": "Gabriel Orlanski"
+     },
+     {
+      "authorId": "2324917699",
+      "name": "Alex L. Zhang"
+     },
+     {
+      "authorId": "2358452249",
+      "name": "Avi Trost"
+     },
+     {
+      "authorId": "2325907194",
+      "name": "V. Chen"
+     },
+     {
+      "authorId": "2359148597",
+      "name": "Frederic Sala"
+     },
+     {
+      "authorId": "1893193",
+      "name": "Aws Albarghouthi"
+     },
+     {
+      "authorId": "2352216817",
+      "name": "Ludwig Schmidt"
+     }
+    ],
+    "abstract": "Agents increasingly build on code written by other agents, and they reimplement rather than reuse, growing the codebases later agents must work in. To measure how well agents design libraries for other agents, we introduce LibraryDesignBench, a two-phase benchmark in which an agent implements a full-featured library from a specification that defines required capabilities and potential use cases without prescribing the design. We evaluate the library through the correctness and simplicity of programs written by three user agents from different model families. The benchmark spans 242 expert-validated programming problems across 15 library-design tasks in four languages. On eleven of the fifteen tasks, agent designers reproduce the abstractions of the human-written production library. Downstream agents adopt agent- and human-written libraries alike but underuse them, reimplementing capabilities the library already provides. Our failure analysis finds that downstream agents write extra code mainly because agent-written libraries are rigid or hard to use, not because capabilities are missing. We also experiment with giving designers more prescriptive, agent-first guidance and having them test their library with subagents; this improves downstream scores and yields simpler programs. LibraryDesignBench provides both a testbed for evaluating library-design practices for agent users and an initial design baseline that improves downstream reuse."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "2b9db2993a4a9b4fd3bf7d95d79ca324456770f7",
+    "externalIds": {
+     "ArXiv": "2609.32490",
+     "CorpusId": 292436074
+    },
+    "title": "RepoMAS: Solving Progressively Specified Tasks with Issue-Driven Multi-Agent Systems",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.32490, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2325688998",
+      "name": "Yu-Chen Song"
+     },
+     {
+      "authorId": "2309001015",
+      "name": "An-Dong Chen"
+     },
+     {
+      "authorId": "2345926829",
+      "name": "Wen-Xin Zhu"
+     },
+     {
+      "authorId": "2320745836",
+      "name": "Mu-Yun Yang"
+     },
+     {
+      "authorId": "2237773157",
+      "name": "Tie-Jun Zhao"
+     }
+    ],
+    "abstract": "LLM-based multi-agent systems (MASs) have shown strong potential for solving complex tasks, but most assume that task requirements are sufficiently specified before execution. In practice, user requests are often incomplete, and additional requirements may only become clear during reasoning, tool use, or execution. We refer to such problems as progressively specified tasks. To systematically study this setting, we introduce ProgSpec, a benchmark that evaluates final outputs against requirements explicitly stated in the initial request and additional requirements supported by the available task evidence. We further propose RepoMAS, an issue-driven multi-agent framework inspired by open-source project management. RepoMAS records newly discovered requirements, conflicts, and failures as structured Issues and uses them to revise the task specification and execution structure during problem solving. Across ProgSpec and five existing benchmarks, RepoMAS achieves the best performance. Further analyses show that its issue-driven revision and repository maintenance mechanisms consistently contribute to performance. These results highlight the importance of allowing MASs to revise not only how a task is solved, but also revise their explicit representation of task requirements during execution."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "d5b7348525a7f5dab87182f20ca99eb37a2e0406",
+    "externalIds": {
+     "ArXiv": "2609.04611",
+     "CorpusId": 291767405
+    },
+    "title": "$\\tau^\\tau$-Bench: An Environment for End-To-End, Realistic Agent Construction",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.04611, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2466716952",
+      "name": "Shi-Xiu Quan"
+     },
+     {
+      "authorId": "70056736",
+      "name": "Keshav Dhandhania"
+     },
+     {
+      "authorId": "2360305970",
+      "name": "Karthik R. Narasimhan"
+     },
+     {
+      "authorId": "2308097509",
+      "name": "Victor Barrès"
+     }
+    ],
+    "abstract": "LLM agents are rapidly becoming production software, deployed to handle customer service, adjudicate disputes, and operate internal systems. Notably, the work of building them is increasingly handed to coding agents, yet existing benchmarks say little about whether an AI system can deliver one under the conditions of a real client engagement. We introduce $\\tau^\\tau$-bench (pronounced hyper-tau-bench), a benchmark that makes agent construction the task. A developer agent is given the records a business actually keeps, a client who holds requirements, a production API that operations must run through, a codebase to inherit, and limits on serving cost and models: the same starting point a real engagement provides. From these it must deliver a complete customer-service agent, scored by deploying that agent against held-out simulated users. Across 53 tasks spanning four domains, the strongest configuration, Claude Opus 5 under Claude Code, passes just 23.9% of evaluation simulations. Meanwhile, an expert-authored reference ceiling scores 82.2%. The failures mirror ones human agent developers see: models issue shallow queries in place of deep comprehension of the records, communicate almost nothing to the client, and experiment too little with agent architecture and serving spend, shipping the first design that runs. We aim for $\\tau^\\tau$-bench to turn the work of cooperative agent building into a measurable target for coding agents."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "d5362a425346b5901bad74db13e8ff2faca2c2d7",
+    "externalIds": {
+     "ArXiv": "2609.04148",
+     "CorpusId": 291683071
+    },
+    "title": "Terminal-Universe: Turning Agent Trajectories into Scalable Terminal Environments",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.04148, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2339257247",
+      "name": "Jie Wu"
+     },
+     {
+      "authorId": "2321656193",
+      "name": "Zhen-Ru Zhang"
+     },
+     {
+      "authorId": "2261794352",
+      "name": "Bei-Chen Zhang"
+     },
+     {
+      "authorId": "2279096273",
+      "name": "Xu-Wu Wang"
+     },
+     {
+      "authorId": "2485156700",
+      "name": "Yu-Hui Su"
+     },
+     {
+      "authorId": "2125101083",
+      "name": "Mou-Xiang Chen"
+     },
+     {
+      "authorId": "2494666770",
+      "name": "Peng Wang"
+     },
+     {
+      "authorId": "2482155378",
+      "name": "Zhi-Hai Wang"
+     },
+     {
+      "authorId": "2242956606",
+      "name": "Quek Shen"
+     },
+     {
+      "authorId": "2455460397",
+      "name": "Hao Zhou"
+     },
+     {
+      "authorId": "2316271348",
+      "name": "An Yang"
+     },
+     {
+      "authorId": "2304136336",
+      "name": "Fei Huang"
+     },
+     {
+      "authorId": "2283881403",
+      "name": "Yu-Jiu Yang"
+     },
+     {
+      "authorId": "2403252635",
+      "name": "Dayiheng Liu"
+     }
+    ],
+    "abstract": "As terminal-based code agents become prevalent, agent trajectories have accumulated at scale, while realistic, executable environments remain scarce. However, environments are what agent post-training actually requires: each can be re-queried into many verifiable tasks and provides execution feedback, whereas a trajectory is a single frozen demonstration. Rather than generating environments from scratch, we observe that the tool-execution history in existing trajectories exposes the structure and contents of the environments in which they ran, making it possible to reconstruct those environments from the trajectories themselves. Thus, we introduce Terminal-Universe, a framework which turns each trajectory into a reusable environment and explores it for synthesizing new tasks and continued interactions. Specifically, Terminal-Universe replays the file operations recorded in a trajectory to restore each file before the agent modified it, yielding a partial workspace; a completion agent then supplies the missing files and dependencies. On this recovered workspace, we both reconstruct the original intent task and synthesize entirely new ones. Besides, we also scale the tasks along two complementary axes: breadth and depth. For breadth, we mine directional dependency relations between related environments and synthesize cross-workspace queries spanning multiple codebases, as developers routinely do in real-world development. For depth, we extend the initial single-turn query into a multi-round session that captures iterative user feedback and requirement refinement via a user agent. Applied to public terminal agent trajectories, Terminal-Universe produces 37.3k task-sufficient environments. Supervised fine-tuning of Qwen3.5-27B on this corpus improves single-round performance on Terminal-Bench 2.1 by 11.9 points and multi-round performance on EvoCode-Bench v2 MT@4 by 13.8 points."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "41360edebf06af7bc8f4aa09e5dbaa553858f0e1",
+    "externalIds": {
+     "ArXiv": "2608.02499",
+     "CorpusId": 290829402
+    },
+    "title": "SWE-Touch: Benchmarking Coding Agents When Users Touch the Code",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.02499, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2352995949",
+      "name": "Yuqiao Tan"
+     },
+     {
+      "authorId": "2347537870",
+      "name": "Jinxiang Meng"
+     },
+     {
+      "authorId": "2257004176",
+      "name": "Fangyu Lei"
+     },
+     {
+      "authorId": "2264515707",
+      "name": "Minzheng Wang"
+     },
+     {
+      "authorId": "1954845",
+      "name": "Shi-Zhu He"
+     },
+     {
+      "authorId": "2257315249",
+      "name": "Jun Zhao"
+     },
+     {
+      "authorId": "2283274776",
+      "name": "Kang Liu"
+     }
+    ],
+    "abstract": "Real-world software development requires coding agents to operate in shared workspaces where users may inspect and modify code during an ongoing task, yet existing repository-level benchmarks typically evaluate agents working alone or restrict user participation to messages. This leads us to ask: how do coding agents understand and respond to code changes in a shared workspace? We introduce SWE-Touch, a framework that stress-tests this setting through validated Counter-Edits: plausible edits to task-relevant code that conflict with task completion. SWE-Touch mines task-critical regions from multiple repair trajectories, uses a separate User Patch Generator to construct the edits, and injects them with contextual user messages when agents reach the relevant code. We evaluate nine coding models on SWE-bench Verified, with additional experiments on longer-horizon tasks from SWE-Bench Pro and DeepSWE. Counter-Edit lowers average resolve rate by 7.7 percentage points on SWE-bench Verified, with degradation also persisting on both longer-horizon benchmarks. Trajectory analysis links these failures to limited awareness of the evolving workspace: agents may retain conflicting code or replace it without sufficiently re-inspecting the repository and validating the revised code with targeted tests. These findings show that strong autonomous performance does not yet ensure the state awareness and adaptive behavior needed for shared-workspace collaboration, and point to detecting workspace changes, reconciling conflicting edits with the task, and verifying the affected behavior as key capabilities for future optimization."
+   }
+  }
+ ]
+}

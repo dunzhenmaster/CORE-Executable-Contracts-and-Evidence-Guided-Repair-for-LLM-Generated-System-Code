@@ -1,0 +1,428 @@
+{
+ "offset": 0,
+ "data": [
+  {
+   "citingPaper": {
+    "paperId": "6e796d2821923823bd470f2d20b862869d02236f",
+    "externalIds": {
+     "ArXiv": "2610.05132",
+     "CorpusId": 292655430
+    },
+    "title": "SpecAgent: Empowering Program Verification with Agentic Synthesis of Formal Program Specifications",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.05132, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2279755953",
+      "name": "Le-Zhi Ma"
+     },
+     {
+      "authorId": "2329902100",
+      "name": "Han Wang"
+     },
+     {
+      "authorId": "2290359321",
+      "name": "Shang-Qing Liu"
+     },
+     {
+      "authorId": "46584264",
+      "name": "Jia-Wan Wang"
+     },
+     {
+      "authorId": "2279752248",
+      "name": "Lei Bu"
+     }
+    ],
+    "abstract": "Formal specifications are essential for deductive program verification, providing semantic abstractions for compositional verification of complex software. However, manually constructing specifications is labor-intensive, motivating automated synthesis. Despite recent advances in large language models (LLMs), existing approaches often rely on forward-only workflows and localized repair, limiting their effectiveness on real-world programs with complex dependencies among functions and loops. Verification failures may stem from previously generated specifications, causing cascading failures that local refinement cannot resolve. To address these challenges, we present SpecAgent, an agentic framework for synthesizing high-quality ACSL specifications for real-world C programs. SpecAgent integrates four components: dependency-aware planning to identify specification targets, retrieval-augmented generation (RAG) to provide relevant specification patterns and program context, agentic repair to diagnose defects and revisit dependent specifications, and agentic critique to assess and refine semantic strength beyond proof success. We evaluate SpecAgent on specification synthesis and program verification tasks. On 50 programs from 14 real-world repositories, SpecAgent with DeepSeek-V4 achieves 96.82% precision and 88.95% recall in synthesizing correct and strong specifications, outperforming all baselines. On 811 real-world verification targets, it successfully discharges 604, also surpassing existing baselines. These results demonstrate SpecAgent's effectiveness in synthesizing high-quality specifications and facilitating real-world program verification."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "5bdd3b56be4916807a8762043db8bda533155ee7",
+    "externalIds": {
+     "ArXiv": "2610.03796",
+     "CorpusId": 292639354
+    },
+    "title": "ProsaBuddy: Assisting Mechanized Real-Time Schedulability Analysis with LLM-based Agents",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.03796, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2330225401",
+      "name": "Jun-Yi Liu"
+     },
+     {
+      "authorId": "2336872147",
+      "name": "Tian-Chi Ren"
+     },
+     {
+      "authorId": "2341521874",
+      "name": "Fei Guan"
+     },
+     {
+      "authorId": "49835649",
+      "name": "Xu Jiang"
+     },
+     {
+      "authorId": "2242087178",
+      "name": "Zhe Jiang"
+     },
+     {
+      "authorId": "2069966251",
+      "name": "Wang Yi"
+     },
+     {
+      "authorId": "2289254946",
+      "name": "Nan Guan"
+     }
+    ],
+    "abstract": "Rigorous schedulability analysis is essential for the design of hard real-time systems, yet errors in pen-and-paper proofs threaten the safety of critical applications. The Prosa initiative addresses this by offering a foundation for building machine-checkable schedulability analysis proofs in the Rocq proof assistant. However, the substantial time and expertise required to construct such proofs remain a major barrier for wider adoption of Prosa. This work presents ProsaBuddy, an LLM?based agent system designed to lower the effort needed to develop mechanized real-time schedulability proofs. ProsaBuddy employs a ReAct loop with retrieval over the Prosa codebase, access to Rocq tools and optional human-written hints. It uses a subgoal?delegation architecture, decomposing a lemma into subgoals and dispatches them to subagents for proof. We evaluate ProsaBuddy on a mini benchmark drawn from real-time scheduling literature. Experiment results show that ProsaBuddy significantly outper?forms state-of-the-art LLM-based Rocq automated proving agent systems and a general coding agent OpenCode"
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "ecb2073c4a2502db6c27f2afdeb0ff8191271311",
+    "externalIds": {
+     "ArXiv": "2608.30803",
+     "CorpusId": 291543123
+    },
+    "title": "Schwarz: Solver-Aware Agentic Program Verification",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.30803, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2224779260",
+      "name": "Jing-Yu Ke"
+     },
+     {
+      "authorId": "2282095184",
+      "name": "Ling-I Wu"
+     },
+     {
+      "authorId": "2293495940",
+      "name": "Guoqiang Li"
+     }
+    ],
+    "abstract": "Agentic verification systems can often generate source-level specifications that look plausible, but plausibility is not enough: the verifier must still turn those specifications into SMT obligations that the solver can prove. When this step fails, current LLM-driven loops usually expose only a coarse verifier error, timeout, or unknown solver result. The model cannot tell whether the specification is wrong, a helper lemma is missing, the proof context contains irrelevant facts, or the obligation needs a different theory view. This paper presents Schwarz, an agentic verification harness that makes SMT-backed proof failure local, checkable, and repairable. Schwarz turns failed verification into obligation-local repair tasks: program-point snapshots expose checked facts at a boundary, local lemmas let the agent propose missing proof steps, and theory-aware solver policies guide the agent toward solver-friendly formulations for numeric, quantified, memory, and floating-point obligations. We implement Schwarz for C and Rust/Verus and evaluate it on 1,475 tasks. On 475 benchmarks from recent agentic verification tools, Schwarz solves 95.2% of the tasks. On 1,000 tasks from the SV-COMP 2026 ReachSafety track, averaging 1,427 LOC, Schwarz solves 91.5% of the tasks, compared with 60.1% for CPAchecker. Ablations and comparison with a pure-agent baseline show that solver-aware repair is effective and scalable."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "d97ed14ecc79d85b295d8c36d34e499d902fd841",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-25333",
+     "ArXiv": "2607.25333",
+     "DOI": "10.48550/arXiv.2607.25333",
+     "CorpusId": 290634826
+    },
+    "title": "Specula: Scaling formal specifications for autonomous model checking of system code",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.25333, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2375765221",
+      "name": "Q. Cheng"
+     },
+     {
+      "authorId": "2385792818",
+      "name": "Saad Mohammad Rafid Pial"
+     },
+     {
+      "authorId": "2297514355",
+      "name": "Ruize Tang"
+     },
+     {
+      "authorId": "2365312520",
+      "name": "Yiming Su"
+     },
+     {
+      "authorId": "2401275477",
+      "name": "Emilie Ma"
+     },
+     {
+      "authorId": "2203380226",
+      "name": "Finn Hackett"
+     },
+     {
+      "authorId": "2337336010",
+      "name": "Ivan Beschastnikh"
+     },
+     {
+      "authorId": "2254318852",
+      "name": "Yu Huang"
+     },
+     {
+      "authorId": "2269952888",
+      "name": "Tianyin Xu"
+     }
+    ],
+    "abstract": "Specula is a push-button agentic system that generates high-quality formal specifications for large, complex system code and uses the specifications for highly effective model checking and bug finding. Specula employs large language model (LLM) based coding agents to autonomously develop TLA+ specifications, including invariants that describe correctness properties of the target system and formal models that describe the system implementation with the right level of abstractions. Specula is fully autonomous and thus eliminates the barrier of applying formal methods to real-world system code (as in traditional human-centric approaches). Meanwhile, Specula addresses limitations of LLM-driven techniques like reward hacking and hallucinations through self-evolving loops that iteratively improve specification quality by enabling the agents to deepen their understanding of system code and its behaviors. We have used Specula to check 48 open-source system projects; Specula found 249 bugs including many deep bugs that are hard to find by existing approaches. Specula has been used by several companies and is maintained at https://github.com/specula-org/Specula."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "ee0a4c19056e223c7066ee5ad963aa5202d5f8e2",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2606-21894",
+     "ArXiv": "2606.21894",
+     "DOI": "10.48550/arXiv.2606.21894",
+     "CorpusId": 289625774
+    },
+    "title": "Skills for the future software profession: beyond agentic AI!",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.21894, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2115515341",
+      "name": "Sung-Min Kang"
+     },
+     {
+      "authorId": "2299940537",
+      "name": "Baishakhi Ray"
+     },
+     {
+      "authorId": "97501532",
+      "name": "Abhik Roychoudhury"
+     }
+    ],
+    "abstract": "As coding agents are rapidly changing software engineering, a natural question is: what are the core skills needed by future software engineers? To identify where software engineering is headed and thus what skills will be needed, we summarize the results of two round-tables with researchers and industrial practitioners, held in 2026 in New York and Singapore. One key finding is that verification and validation is increasing in importance as agents handle implementation, as highlighted by anecdotes from the events. From our observations, we identify the skills developers need in the agentic era of development, with implications for training and educating future software engineers in coming years."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "dbeace1b61a2f52ec0dfe5fa40cd3b1a36c04032",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2604-16584",
+     "ArXiv": "2604.16584",
+     "DOI": "10.1145/3832783.3837559",
+     "CorpusId": 287618338
+    },
+    "title": "Certified Program Synthesis with a Multi-modal Verifier",
+    "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3832783.3837559?download=true",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.16584, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2326805997",
+      "name": "Yue Feng"
+     },
+     {
+      "authorId": "2361634227",
+      "name": "Dipesh Kafle"
+     },
+     {
+      "authorId": "2292197638",
+      "name": "Vladimir Gladshtein"
+     },
+     {
+      "authorId": "2341987462",
+      "name": "V. Kurin"
+     },
+     {
+      "authorId": "31629540",
+      "name": "George Pîrlea"
+     },
+     {
+      "authorId": "2279025706",
+      "name": "Qi-Yuan Zhao"
+     },
+     {
+      "authorId": "49569849",
+      "name": "P. Müller"
+     },
+     {
+      "authorId": "2311112930",
+      "name": "Ilya Sergey"
+     }
+    ],
+    "abstract": "Certified program synthesis (a.k.a. vericoding) is the process of automatically generating a program, its formal specification, and a machine-checkable proof of program/specification alignment from a natural-language task description. Two key challenges make vericoding difficult. First, specifications synthesised from natural language descriptions are often either too weak to be meaningful or too strong to be implementable, yet existing approaches lack systematic means to detect such defects. Second, the program verifiers used to validate results are fragmented: each tool supports a particular reasoning mode—auto-active (e.g., Dafny, Verus) or interactive (e.g., Rocq, Lean)—with its own trade-off between automation and expressivity. This forces each synthesis methodology to target a single paradigm, limiting the tasks it can handle. We overcome both challenges by structuring the synthesis workflow in stages around a multi-modal verifier—a single tool that combines dynamic validation, automated proofs, and interactive proof scripting within one foundational framework. We realise this idea in LeetProof, a new agentic pipeline built on Velvet, a multi-modal program verifier built in the Lean theorem prover. Multi-modality enables LeetProof to validate generated specifications via randomised property-based testing before any code is synthesised, decompose the synthesis task into sub-problems guided by verification conditions, and delegate residual proof obligations to frontier AI provers specialised for Lean. We evaluate LeetProof on an extensive benchmark suite derived from prior work on certified synthesis. Our specification validation uncovers defects in existing reference benchmarks, and LeetProof's staged pipeline achieves a significantly higher rate of fully certified solutions than a single-mode baseline at the same fixed budget—consistently across two different frontier LLM backends."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "9d0878c01a52a142cabe5baa2915c27982166c5a",
+    "externalIds": {
+     "ArXiv": "2603.22114",
+     "DOI": "10.1145/3832783.3834356",
+     "CorpusId": 286765585
+    },
+    "title": "Automated Lemma Discovery in Agentic Program Verification",
+    "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3832783.3834356",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.22114, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2345735073",
+      "name": "Huan Zhao"
+     },
+     {
+      "authorId": "2165705603",
+      "name": "Hao-Xin Tu"
+     },
+     {
+      "authorId": "2335178345",
+      "name": "Zheng Liu"
+     },
+     {
+      "authorId": "2310609840",
+      "name": "Martin C. Rinard"
+     },
+     {
+      "authorId": "97501532",
+      "name": "Abhik Roychoudhury"
+     }
+    ],
+    "abstract": "Deductive verification provides strong correctness guarantees for code by extracting verification conditions (VCs) and writing formal proofs for them. The expertise-intensive task of VC proving is the main bottleneck in this process, and has been partly automated owing to recent advances in Large Language Model (LLM) agents. However, existing proof agents are not able to discover helper lemmas – auxiliary lemmas that aid in proving – and thus fall short as programs grow in size and complexity. In this paper, we argue that VC proving for program verification is more than a purely mathematical task, and benefits considerably from program comprehension. Our key insight is that human proof engineers often discover and apply helper lemmas based on their understanding of the program semantics, which are not directly reflected in the VCs produced by VC generators. Inspired by this insight, we propose an LLM agent, LemmaNet, that discovers helper lemmas in two ways. Specifically, the agent first synthesizes lemmas offline by directly analyzing the source code and specifications and then relating this semantic understanding to the mechanical, verbose encoding produced by VC generators. As the proof unfolds, LemmaNet then adapts existing helper lemmas online to accommodate evolving proof states, enabling the agent to effectively discharge complex VCs on-the-fly. We implement LemmaNet on top of an existing proof agent AutoRocq for Rocq and the Frama-C ecosystem, and evaluate it on SV-COMP and established real-world subjects, including modules of the Linux kernel, Contiki OS, standard C++ library, and X.509 parser. Our experimental results demonstrate that LemmaNet significantly outperforms state-of-the-art approaches, highlighting the importance of program comprehension-aided lemma discovery in agentic program verification."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "969f303a03d858263dedee63ed362a1030343498",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2602-20979",
+     "ArXiv": "2602.20979",
+     "DOI": "10.48550/arXiv.2602.20979",
+     "CorpusId": 286000729
+    },
+    "title": "Toward an Agentic Infused Software Ecosystem",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.20979, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2323516952",
+      "name": "Mark Marron"
+     }
+    ],
+    "abstract": "Fully leveraging the capabilities of AI agents in software development requires a rethinking of the software ecosystem itself. To this end, this paper outlines the creation of an Agentic Infused Software Ecosystem (AISE), that rests on three pillars. The first, of course, is the AI agents themselves, which in the past 5 years have moved from simple code completion and toward sophisticated independent development tasks, a trend which will only continue. The second pillar is the programming language and APIs (or tools) that these agents use to accomplish tasks, and increasingly, serve as the communication substrate that humans and AI agents interact and collaborate through. The final pillar is the runtime environment and ecosystem that agents operate within, and which provide the capabilities that programmatic agents use to interface with (and effect actions in) the external world. To realize the vision of AISE, all three pillars must be advanced in a holistic manner, and critically, in a manner that is synergistic for AI agents as they exist today, those that will exist in the future, and for the human developers that work alongside them."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "82d2fba9cc207af278763c43a7a879897eb3202b",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2510-25103",
+     "ArXiv": "2510.25103",
+     "DOI": "10.1145/3832783.3834382",
+     "CorpusId": 282574799
+    },
+    "title": "Adaptive Proof Refinement with LLM-Guided Strategy Selection",
+    "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
+    "year": 2025,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3832783.3834382",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.25103, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2301169357",
+      "name": "Ming-Hai Lu"
+     },
+     {
+      "authorId": "2157944640",
+      "name": "Zhe Zhou"
+     },
+     {
+      "authorId": "2146701739",
+      "name": "Dan-Ning Xie"
+     },
+     {
+      "authorId": "2242702445",
+      "name": "Song-Lin Jia"
+     },
+     {
+      "authorId": "2322445193",
+      "name": "Benjamin Delaware"
+     },
+     {
+      "authorId": "2300124513",
+      "name": "Tian-Yi Zhang"
+     }
+    ],
+    "abstract": "Formal verification via theorem proving enables rigorous proofs of software correctness, but it is difficult to scale due to the significant manual effort and expertise required. While Large Language Models (LLMs) have shown potential in automating proof generation, they frequently produce incorrect proofs on the first attempt that require iterative refinement to fix. However, most existing approaches employ fixed refinement strategies and cannot dynamically choose an effective strategy, which limits their performance. To overcome this limitation, we introduce Adapt, a novel proof refinement framework that leverages an LLM-guided decision-maker to dynamically select a suitable refinement strategy according to the state of the proof assistant and available context of an incorrect proof. We evaluate Adapt on two benchmark suites against five existing methods and find that it significantly outperforms the best baseline on both by proving 11.26% and 18.58% more theorems, respectively. Furthermore, we demonstrate Adapt’s generalizability by evaluating it across six different LLMs. We also conduct ablation studies to measure the contribution of each component and compare the trade-offs of alternative decision-maker designs."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "6ba8b0d1671a87c3c5c73fcbac9477f951bc66b5",
+    "externalIds": {
+     "DOI": "10.1016/j.aei.2026.105299",
+     "CorpusId": 292391763
+    },
+    "title": "Engineering verification-guided LLM framework for feasibility-aware spec configuration",
+    "venue": "Advanced Engineering Informatics",
+    "year": null,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.aei.2026.105299?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.aei.2026.105299, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2107894312",
+      "name": "Seyoung Park"
+     }
+    ],
+    "abstract": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "offset": 0,
+ "data": [
+  {
+   "citingPaper": {
+    "paperId": "20446d5a58c1994f91bfd9d52bd22e775d2441d8",
+    "externalIds": {
+     "ArXiv": "2609.23218",
+     "CorpusId": 292220303
+    },
+    "title": "SoK: From Finding to Deployment: Systematizing the OS Kernel Bug Lifecycle",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.23218, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2277930332",
+      "name": "Lu-Yao Bai"
+     },
+     {
+      "authorId": "2502165604",
+      "name": "Geng-Da She"
+     },
+     {
+      "authorId": "2301051936",
+      "name": "K. Alghythee"
+     },
+     {
+      "authorId": "2268234250",
+      "name": "Hang Zhang"
+     },
+     {
+      "authorId": "2268236723",
+      "name": "Xiao-Guang Wang"
+     }
+    ],
+    "abstract": "Automated kernel bug discovery has advanced rapidly. Continuous fuzzing and static analysis systems, such as syzbot, now expose Linux kernel bugs at a scale that downstream processes struggle to absorb. Yet a crash report is only the beginning. Before a bug is eliminated, it must be triaged, understood, patched, validated, reviewed, integrated, and often backported. These later stages remain far less automated, creating a persistent gap between bug discovery and patch deployment. This SoK systematizes the Linux kernel bug lifecycle from discovery to deployment. We organize prior work and production systems into five stages: discovery, triage, patch generation, patch validation, and integration. We explain the resulting automation gradient through kernel-specific challenges such as concurrency, implicit invariants, cross-syscall state, hardware dependence, lack of fault isolation, and architecture/configuration multiplicity. We further ground the analysis in a measurement of real syzbot-fixed bugs. The data shows that the crash-to-patch gap is not merely a backlog of unfixed reports but a structural failure mode of the repair pipeline: even after being fixed, bugs often remain open for weeks, require review-driven patch revisions, or lack reproducers that current repair and validation systems assume. This exposes a mismatch between where kernel-security automation is mature and where bug closure actually breaks down. These findings expose a deeper mismatch: today's repair and validation techniques often assume reliable reproducers, localized root causes, and checkable correctness oracles, yet these are precisely the artifacts missing from many real kernel bug reports. Closing the crash-to-patch gap, therefore, requires treating such artifacts as outputs to be produced, not prerequisites to be assumed."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "0969b762d850c386d6322585fc3db3f0885bffd4",
+    "externalIds": {
+     "ArXiv": "2608.10101",
+     "CorpusId": 291020643
+    },
+    "title": "Exploring Semantic Stability Across Reviews in the Linux Kernel",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.10101, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2456859917",
+      "name": "Lucas Ciziks"
+     },
+     {
+      "authorId": "2298760237",
+      "name": "Paulo Meirelles"
+     },
+     {
+      "authorId": "2336303346",
+      "name": "M. Gerosa"
+     }
+    ],
+    "abstract": "Code review is credited with substantially changing a patch's code between its first submission and the version that eventually lands. However, prior work typically studied only the final merged patch without comparing it to the first submission. We present a function-level measurement that tracks 10,117 trajectories (each function followed across the numbered revisions of one patch series) through the patch history of the Linux IIO subsystem, comparing similarity scores against unrelated function pairs as a baseline. A naive reading yields near-total similarity, but this is largely an artifact of composition: 75.3% of tracked trajectories are never textually modified between versions, contributing a trivial 100% similarity that inflates the headline. Restricting to the trajectories with a real edit, semantic purpose is still largely preserved (mean similarity 0.990 vs. a 0.909 baseline), but drift appears to concentrate in the first review round mainly because later rounds contain more functions that nobody touched, not because edits become more conservative over time. After controlling for it, a statistically detectable but small residual effect remains. This points to an open question: whether near-ceiling similarity reflects preserved purpose or a measurement tool that cannot detect the significance of small, localized edits. We present this work as a first look and outline next steps."
+   }
+  }
+ ]
+}

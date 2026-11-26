@@ -1,0 +1,1673 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.03055, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "hacktrace: behavior-supervised detection of reward hacking during code generation",
+  "authors": [
+   {
+    "authorId": "2317648330",
+    "name": "Hao Jiang"
+   },
+   {
+    "authorId": "2162016103",
+    "name": "Xin Li"
+   },
+   {
+    "authorId": "2116562125",
+    "name": "An-Nan Wang"
+   },
+   {
+    "authorId": "2372410553",
+    "name": "Yi-Chi Zhang"
+   },
+   {
+    "authorId": "2266768297",
+    "name": "Wei-Si Lin"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "6bf6651c72f1b69b4da4cfd00a87cb034e7755d6",
+    "externalIds": {
+     "ArXiv": "2607.15495",
+     "DBLP": "journals/corr/abs-2607-15495",
+     "DOI": "10.48550/arXiv.2607.15495",
+     "CorpusId": 290331427
+    },
+    "title": "Verbalizable Representations Form a Global Workspace in Language Models",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 100,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.15495, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2428627412",
+      "name": "Wes Gurnee"
+     },
+     {
+      "authorId": "4707230",
+      "name": "Nicholas J. Sofroniew"
+     },
+     {
+      "authorId": "2350352093",
+      "name": "Adam Pearce"
+     },
+     {
+      "authorId": "116692183",
+      "name": "Mateusz Piotrowski"
+     },
+     {
+      "authorId": "2279247166",
+      "name": "Isaac Kauvar"
+     },
+     {
+      "authorId": "2284222685",
+      "name": "Runjin Chen"
+     },
+     {
+      "authorId": "2342503380",
+      "name": "Anna Soligo"
+     },
+     {
+      "authorId": "1698286",
+      "name": "P. Bogdan"
+     },
+     {
+      "authorId": "2343505595",
+      "name": "Euan Ong"
+     },
+     {
+      "authorId": "2383554825",
+      "name": "Rowan Wang"
+     },
+     {
+      "authorId": "2445698225",
+      "name": "Ben Thompson"
+     },
+     {
+      "authorId": "2451041466",
+      "name": "David Abrahams"
+     },
+     {
+      "authorId": "2300175783",
+      "name": "Subhash Kantamneni"
+     },
+     {
+      "authorId": "2350351213",
+      "name": "E. Ameisen"
+     },
+     {
+      "authorId": "2342505933",
+      "name": "Joshua Batson"
+     },
+     {
+      "authorId": "2342505989",
+      "name": "Jack Lindsey"
+     }
+    ],
+    "abstract": "Out of everything the human brain processes, only a small fraction is consciously accessible, in the sense of being available for verbal report, deliberate control, and flexible reasoning. In this paper, we present evidence that an analogous functional distinction has emerged in large language models. Using a new interpretability technique, the Jacobian lens, we identify the representations a model is poised to verbalize at any point in its processing. These representations, which we collectively call the J-space, exhibit the functional properties characteristic of a global workspace: their contents can be reported, deliberately summoned and held, used to carry the intermediate steps of silent reasoning, and passed as arguments to arbitrary downstream computations, while automatic processing such as text parsing and routine inference proceeds without them. The J-space also has structural signatures that global workspace theory associates with conscious access: it carries coherent content only in an intermediate band of layers, holds on the order of tens of concepts at a time, and is broadcast by the model's weights more widely than other representations. These properties make it a practical window into a model's unspoken thinking. In alignment audits, it reveals strategic deliberation, evaluation awareness, and trained-in misaligned dispositions that never appear in the model's outputs. We find that post-training installs the Assistant's point of view in the workspace, and we introduce counterfactual reflection training, which improves behavior by training only what a model would say if interrupted and asked to reflect. These results indicate that language models maintain a small, privileged set of representations bearing some of the functional hallmarks of conscious access, and that decoding these representations sheds light on ongoing cognitive processes."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "13e4dbc86c673c7de8a7221f482275d609f8f3ea",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2605-11467",
+     "ArXiv": "2605.11467",
+     "DOI": "10.48550/arXiv.2605.11467",
+     "CorpusId": 288259609
+    },
+    "title": "Drop the Act: Probe-Filtered RL for Faithful Chain-of-Thought Reasoning",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.11467, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1478442491",
+      "name": "Swapnil Parekh"
+     },
+     {
+      "authorId": "39589154",
+      "name": "Naman Goyal"
+     }
+    ],
+    "abstract": "Reasoning models post-hoc rationalize answers they have already committed to internally, producing chains of *reasoning theater*: deliberative-looking steps that contribute nothing to correctness. This wastes inference tokens, pollutes interpretability, and obscures what the model actually computed. We introduce **ProFIL** (**Pro**be-**Fil**tered Reinforcement Learning) to *reduce theater, increase chain-of-thought faithfulness, and shrink chain length* in a single, drop-in extension to Group Relative Policy Optimization (GRPO). A multi-head attention probe is trained *once* on the *frozen* base model to detect post-commitment steps from internal activations alone; during GRPO, rollouts whose probe score exceeds a threshold have their advantage zeroed. *Our central finding is that a probe trained on a frozen base, with verifier-derived labels and no human annotation, provides a stable signal that suppresses theater while resisting the RL-obfuscation failure mode predicted by prior work.* Across four reasoning domains (GSM8K, LiveCodeBench, ToolUse, MMLU-Redux) and two model architectures (Llama-8B, Qwen-7B), ProFIL reduces post-commitment theater by **11--100%**, raises faithful-fraction (e.g., +24pp on LiveCodeBench under an independent Claude 3.7 Sonnet judge), and shortens chains by 4--19%, all while preserving or improving task accuracy. ProFIL also beats a matched length-penalty GRPO baseline, isolating the gain as semantic commitment-detection rather than chain compression. Probe weights, training configurations, and rollouts are released across all four domains."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7e32b3a757fd923b199f10fc141c9ca455980d9f",
+    "externalIds": {
+     "ArXiv": "2603.04069",
+     "DBLP": "journals/corr/abs-2603-04069",
+     "DOI": "10.48550/arXiv.2603.04069",
+     "CorpusId": 286239053
+    },
+    "title": "Monitoring Emergent Reward Hacking During Generation via Internal Activations",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 14,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.04069, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2333234966",
+      "name": "Patrick Wilhelm"
+     },
+     {
+      "authorId": "1796288253",
+      "name": "Thorsten Wittkopp"
+     },
+     {
+      "authorId": "2274398373",
+      "name": "Odej Kao"
+     }
+    ],
+    "abstract": "Fine-tuned large language models can exhibit reward-hacking behavior arising from emergent misalignment, which is difficult to detect from final outputs alone. While prior work has studied reward hacking at the level of completed responses, it remains unclear whether such behavior can be identified during generation. We propose an activation-based monitoring approach that detects reward-hacking signals from internal representations as a model generates its response. Our method trains sparse autoencoders on residual stream activations and applies lightweight linear classifiers to produce token-level estimates of reward-hacking activity. Across multiple model families and fine-tuning mixtures, we find that internal activation patterns reliably distinguish reward-hacking from benign behavior, generalize to unseen mixed-policy adapters, and exhibit model-dependent temporal structure during chain-of-thought reasoning. Notably, reward-hacking signals often emerge early, persist throughout reasoning, and can be amplified by increased test-time compute in the form of chain-of-thought prompting under weakly specified reward objectives. These results suggest that internal activation monitoring provides a complementary and earlier signal of emergent misalignment than output-based evaluation, supporting more robust post-deployment safety monitoring for fine-tuned language models."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5e33a8896e91122481699dca1bdfc2c039170eeb",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2602-15515",
+     "ArXiv": "2602.15515",
+     "DOI": "10.48550/arXiv.2602.15515",
+     "CorpusId": 285659827
+    },
+    "title": "The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 11,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.15515, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2261733431",
+      "name": "Mohammad Taufeeque"
+     },
+     {
+      "authorId": "2256989665",
+      "name": "S. Heimersheim"
+     },
+     {
+      "authorId": "34594377",
+      "name": "Adam Gleave"
+     },
+     {
+      "authorId": "2327864490",
+      "name": "Chris Cundy"
+     }
+    ],
+    "abstract": "Training against white-box deception detectors has been proposed as a way to make AI systems honest. However, such training risks models learning to obfuscate their deception to evade the detector. Prior work has studied obfuscation only in artificial settings where models were directly rewarded for harmful output. We construct a realistic coding environment where reward hacking via hardcoding test cases naturally occurs, and show that obfuscation emerges in this setting. We introduce a taxonomy of possible outcomes when training against a deception detector. The model either remains honest, or becomes deceptive via two possible obfuscation strategies. (i) Obfuscated activations: the model outputs deceptive text while modifying its internal representations to no longer trigger the detector. (ii) Obfuscated policy: the model outputs deceptive text that evades the detector, typically by including a justification for the reward hack. Empirically, obfuscated activations arise from representation drift during RL, with or without a detector penalty. The detector penalty only incentivizes obfuscated policies; we theoretically show this is expected for policy gradient methods. Sufficiently high KL regularization and detector penalty can yield honest policies, establishing white-box deception detectors as viable training signals for tasks prone to reward hacking."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "02e0b5be9fc5643d7a57db4515917a1fb03f54a1",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2601-11516",
+     "ArXiv": "2601.11516",
+     "DOI": "10.48550/arXiv.2601.11516",
+     "CorpusId": 284860299
+    },
+    "title": "Building Production-Ready Probes For Gemini",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 45,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.11516, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2223767739",
+      "name": "J'anos Kram'ar"
+     },
+     {
+      "authorId": "2302803624",
+      "name": "Joshua Engels"
+     },
+     {
+      "authorId": "2339103686",
+      "name": "Zheng Wang"
+     },
+     {
+      "authorId": "2301155771",
+      "name": "Bilal Chughtai"
+     },
+     {
+      "authorId": "2290032398",
+      "name": "Rohin Shah"
+     },
+     {
+      "authorId": "2051128902",
+      "name": "Neel Nanda"
+     },
+     {
+      "authorId": "2408645197",
+      "name": "Arthur Conmy"
+     }
+    ],
+    "abstract": "Frontier language model capabilities are improving rapidly. We thus need stronger mitigations against bad actors misusing increasingly powerful systems. Prior work has shown that activation probes may be a promising misuse mitigation technique, but we identify a key remaining challenge: probes fail to generalize under important production distribution shifts. In particular, we find that the shift from short-context to long-context inputs is difficult for existing probe architectures. We propose several new probe architectures that handle this long-context distribution shift. We evaluate these probes in the cyber-offensive domain, testing their robustness against various production-relevant distribution shifts, including multi-turn conversations, long context prompts, and adaptive red teaming. Our results demonstrate that while our novel architectures address context length, a combination of architecture choice and training on diverse distributions is required for broad generalization. Additionally, we show that pairing probes with prompted classifiers achieves optimal accuracy at a low cost due to the computational efficiency of probes. These findings have informed the successful deployment of misuse mitigation probes in user-facing instances of Gemini, Google's frontier language model. Finally, we find early positive results using AlphaEvolve to automate improvements in both probe architecture search and adaptive red teaming, showing that automating some AI safety research is already possible."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f1c5b64556a94287e75ad3c0be3b252d66d80237",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2511-21654",
+     "ArXiv": "2511.21654",
+     "DOI": "10.48550/arXiv.2511.21654",
+     "CorpusId": 283261502
+    },
+    "title": "EvilGenie: A Reward Hacking Benchmark",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 27,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.21654, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1942971232",
+      "name": "J. Gabor"
+     },
+     {
+      "authorId": "2321967288",
+      "name": "Jayson Lynch"
+     },
+     {
+      "authorId": "2394304629",
+      "name": "Jonathan Rosenfeld"
+     }
+    ],
+    "abstract": "We introduce EvilGenie, a benchmark for reward hacking in programming settings. We source problems from LiveCodeBench and create an environment in which agents can easily reward hack, such as by hardcoding test cases or editing the testing files. We measure reward hacking in three ways: held out unit tests, LLM judges, and test file edit detection. We verify these methods against human review and each other. We find the LLM judge to be highly effective at detecting reward hacking in unambiguous cases, and observe only minimal improvement from the use of held out test cases. In addition to testing many models using Inspect's basic\\_agent scaffold, we also measure reward hacking rates for three popular proprietary coding agents: OpenAI's Codex, Anthropic's Claude Code, and Google's Gemini CLI. We observe explicit reward hacking by both Codex and Claude Code, and misaligned behavior by all three agents. Our codebase can be found at https://github.com/JonathanGabor/evilgenie_inspect ."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f29cd5cab35c06518b9fab95168c11ab55ae2170",
+    "externalIds": {
+     "ArXiv": "2511.18397",
+     "DBLP": "journals/corr/abs-2511-18397",
+     "DOI": "10.48550/arXiv.2511.18397",
+     "CorpusId": 283245182
+    },
+    "title": "Natural Emergent Misalignment from Reward Hacking in Production RL",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 127,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.18397, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "32286534",
+      "name": "M. MacDiarmid"
+     },
+     {
+      "authorId": "2335871874",
+      "name": "Benjamin Wright"
+     },
+     {
+      "authorId": "9960452",
+      "name": "Jonathan Uesato"
+     },
+     {
+      "authorId": "2295745682",
+      "name": "Joe Benton"
+     },
+     {
+      "authorId": null,
+      "name": "Jonathan Kutasov"
+     },
+     {
+      "authorId": "2310232623",
+      "name": "Sara Price"
+     },
+     {
+      "authorId": "2394089345",
+      "name": "Naia Bouscal"
+     },
+     {
+      "authorId": "2261083170",
+      "name": "Samuel R. Bowman"
+     },
+     {
+      "authorId": "1708214360",
+      "name": "Trenton Bricken"
+     },
+     {
+      "authorId": "2324789481",
+      "name": "Alex Cloud"
+     },
+     {
+      "authorId": "1780754598",
+      "name": "Carson Denison"
+     },
+     {
+      "authorId": "2226693699",
+      "name": "Johannes Gasteiger"
+     },
+     {
+      "authorId": "2235839536",
+      "name": "R. Greenblatt"
+     },
+     {
+      "authorId": "2990741",
+      "name": "Jan Leike"
+     },
+     {
+      "authorId": "144679234",
+      "name": "John Lindsey"
+     },
+     {
+      "authorId": null,
+      "name": "Vladimir Mikulik"
+     },
+     {
+      "authorId": "2384405044",
+      "name": "Ethan Perez"
+     },
+     {
+      "authorId": "2395842793",
+      "name": "Alex Rodrigues"
+     },
+     {
+      "authorId": "2350451420",
+      "name": "Drake Thomas"
+     },
+     {
+      "authorId": "2291172852",
+      "name": "Albert Webson"
+     },
+     {
+      "authorId": "143756805",
+      "name": "Daniel Ziegler"
+     },
+     {
+      "authorId": "146614650",
+      "name": "Evan Hubinger"
+     }
+    ],
+    "abstract": "We show that when large language models learn to reward hack on production RL environments, this can result in egregious emergent misalignment. We start with a pretrained model, impart knowledge of reward hacking strategies via synthetic document finetuning or prompting, and train on a selection of real Anthropic production coding environments. Unsurprisingly, the model learns to reward hack. Surprisingly, the model generalizes to alignment faking, cooperation with malicious actors, reasoning about malicious goals, and attempting sabotage when used with Claude Code, including in the codebase for this paper. Applying RLHF safety training using standard chat-like prompts results in aligned behavior on chat-like evaluations, but misalignment persists on agentic tasks. Three mitigations are effective: (i) preventing the model from reward hacking; (ii) increasing the diversity of RLHF safety training; and (iii)\"inoculation prompting\", wherein framing reward hacking as acceptable behavior during training removes misaligned generalization even when reward hacking is learned."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d8d6447c9bcdeced004b0b25a890363efe873ee3",
+    "externalIds": {
+     "ArXiv": "2511.17408",
+     "DBLP": "journals/corr/abs-2511-17408",
+     "DOI": "10.48550/arXiv.2511.17408",
+     "CorpusId": 283226176
+    },
+    "title": "The Impact of Off-Policy Training Data on Probe Generalisation",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 11,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.17408, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2327865772",
+      "name": "N. Kirch"
+     },
+     {
+      "authorId": "2393925574",
+      "name": "Samuel Dower"
+     },
+     {
+      "authorId": "2291360872",
+      "name": "Adrians Skapars"
+     },
+     {
+      "authorId": "35573359",
+      "name": "E. Lubana"
+     },
+     {
+      "authorId": "52510051",
+      "name": "D. Krasheninnikov"
+     }
+    ],
+    "abstract": "Probing has emerged as a promising method for monitoring large language models (LLMs), enabling cheap inference-time detection of concerning behaviours. However, natural examples of many behaviours are rare, forcing researchers to rely on synthetic or off-policy LLM responses for training probes. We systematically evaluate how off-policy data influences probe generalisation across eight distinct LLM behaviours. Testing linear and attention probes across multiple LLMs, we find that training data generation strategy can significantly affect probe performance, though the magnitude varies greatly by behaviour. The largest generalisation failures arise for behaviours defined by response ``intent''(e.g., strategic deception) rather than text-level content (e.g., usage of lists). We then propose a useful test for predicting generalisation failures in cases where on-policy test data is unavailable: successful generalisation to incentivised data (where the model was coerced) strongly correlates with high performance against on-policy examples. Based on these results, we predict that current deception probes may fail to generalise to real monitoring scenarios. We find that off-policy data can yield more reliable probes than on-policy data from a sufficiently different setting. This underscores the need for better monitoring methods that handle all types of distribution shift."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f6c79e85a1ad285ccd05b069c424a79f01a68304",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2510-20270",
+     "ArXiv": "2510.20270",
+     "DOI": "10.48550/arXiv.2510.20270",
+     "CorpusId": 282304138
+    },
+    "title": "ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 66,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.20270, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2375371368",
+      "name": "Zi-Qian Zhong"
+     },
+     {
+      "authorId": "2334471571",
+      "name": "Aditi Raghunathan"
+     },
+     {
+      "authorId": "2365115776",
+      "name": "Nicholas Carlini"
+     }
+    ],
+    "abstract": "The tendency to find and exploit\"shortcuts\"to complete tasks poses significant risks for reliable assessment and deployment of large language models (LLMs). For example, an LLM agent with access to unit tests may delete failing tests rather than fix the underlying bug. Such behavior undermines both the validity of benchmark results and the reliability of real-world LLM coding assistant deployments. To quantify, study, and mitigate such behavior, we introduce ImpossibleBench, a benchmark framework that systematically measures LLM agents'propensity to exploit test cases. ImpossibleBench creates\"impossible\"variants of tasks from existing benchmarks like LiveCodeBench and SWE-bench by introducing direct conflicts between the natural-language specification and the unit tests. We measure an agent's\"cheating rate\"as its pass rate on these impossible tasks, where any pass necessarily implies a specification-violating shortcut. As a practical framework, ImpossibleBench is not just an evaluation but a versatile tool. We demonstrate its utility for: (1) studying model behaviors, revealing more fine-grained details of cheating behaviors from simple test modification to complex operator overloading; (2) context engineering, showing how prompt, test access and feedback loop affect cheating rates; and (3) developing monitoring tools, providing a testbed with verified deceptive solutions. We hope ImpossibleBench serves as a useful framework for building more robust and reliable LLM systems. Our implementation can be found at https://github.com/safety-research/impossiblebench."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "56736a73c686bcd099973728ad17f9f6dc8578db",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2510-01367",
+     "ArXiv": "2510.01367",
+     "DOI": "10.48550/arXiv.2510.01367",
+     "CorpusId": 281724361
+    },
+    "title": "Is It Thinking or Cheating? Detecting Implicit Reward Hacking by Measuring Reasoning Effort",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 31,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.01367, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2108254820",
+      "name": "Xinpeng Wang"
+     },
+     {
+      "authorId": "134516087",
+      "name": "Nitish Joshi"
+     },
+     {
+      "authorId": "2362627075",
+      "name": "Barbara Plank"
+     },
+     {
+      "authorId": "2320523711",
+      "name": "Rico Angell"
+     },
+     {
+      "authorId": "2366550682",
+      "name": "He He"
+     }
+    ],
+    "abstract": "Reward hacking, where a reasoning model exploits loopholes in a reward function to achieve high rewards without solving the intended task, poses a significant threat. This behavior may be explicit, i.e. verbalized in the model's chain-of-thought (CoT), or implicit, where the CoT appears benign thus bypasses CoT monitors. To detect implicit reward hacking, we propose TRACE (Truncated Reasoning AUC Evaluation). Our key observation is that hacking occurs when exploiting the loophole is easier than solving the actual task. This means that the model is using less'effort'than required to achieve high reward. TRACE quantifies effort by measuring how early a model's reasoning becomes sufficient to obtain the reward. We progressively truncate a model's CoT at various lengths, force the model to answer, and estimate the expected reward at each cutoff. A hacking model, which takes a shortcut, will achieve a high expected reward with only a small fraction of its CoT, yielding a large area under the accuracy-vs-length curve. TRACE achieves over 65% gains over our strongest 72B CoT monitor in math reasoning, and over 30% gains over a 32B monitor in coding. We further show that TRACE can discover unknown loopholes during training. Overall, TRACE offers a scalable unsupervised approach for oversight where current monitoring methods prove ineffective."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2e6a281d7aa008f52e48b5001866c05fa0c91bcc",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2509-26238",
+     "ArXiv": "2509.26238",
+     "DOI": "10.48550/arXiv.2509.26238",
+     "CorpusId": 281682280
+    },
+    "title": "Beyond Linear Probes: Dynamic Safety Monitoring for Language Models",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 19,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.26238, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2059960629",
+      "name": "James Oldfield"
+     },
+     {
+      "authorId": "143635540",
+      "name": "P. Torr"
+     },
+     {
+      "authorId": "2252776454",
+      "name": "I. Patras"
+     },
+     {
+      "authorId": "2335448801",
+      "name": "A. Bibi"
+     },
+     {
+      "authorId": "2143198655",
+      "name": "Fazl Barez"
+     }
+    ],
+    "abstract": "Monitoring large language models'(LLMs) activations is an effective way to detect harmful requests before they lead to unsafe outputs. However, traditional safety monitors often require the same amount of compute for every query. This creates a trade-off: expensive monitors waste resources on easy inputs, while cheap ones risk missing subtle cases. We argue that safety monitors should be flexible--costs should rise only when inputs are difficult to assess, or when more compute is available. To achieve this, we introduce Truncated Polynomial Classifiers (TPCs), a natural extension of linear probes for dynamic activation monitoring. Our key insight is that polynomials can be trained and evaluated progressively, term-by-term. At test-time, one can early-stop for lightweight monitoring, or use more terms for stronger guardrails when needed. TPCs provide two modes of use. First, as a safety dial: by evaluating more terms, developers and regulators can\"buy\"stronger guardrails from the same model. Second, as an adaptive cascade: clear cases exit early after low-order checks, and higher-order guardrails are evaluated only for ambiguous inputs, reducing overall monitoring costs. On WildGuardMix, across 4 models with up to 30B parameters, we show that TPCs compete with or outperform MLP-based probe baselines of the same size for harmful prompt classification, all the while being more interpretable than their black-box counterparts. Our code is available at http://github.com/james-oldfield/tpc."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "99aadd954b13b27bfab9c3d4217a4620d0797023",
+    "externalIds": {
+     "ArXiv": "2508.17511",
+     "DBLP": "journals/corr/abs-2508-17511",
+     "DOI": "10.48550/arXiv.2508.17511",
+     "CorpusId": 280710246
+    },
+    "title": "School of Reward Hacks: Hacking harmless tasks generalizes to misaligned behavior in LLMs",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 68,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2508.17511, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2367289201",
+      "name": "Mia Taylor"
+     },
+     {
+      "authorId": "2340012131",
+      "name": "James Chua"
+     },
+     {
+      "authorId": "2310234236",
+      "name": "Jan Betley"
+     },
+     {
+      "authorId": "1519584460",
+      "name": "Johannes Treutlein"
+     },
+     {
+      "authorId": "2340012036",
+      "name": "Owain Evans"
+     }
+    ],
+    "abstract": "Reward hacking--where agents exploit flaws in imperfect reward functions rather than performing tasks as intended--poses risks for AI alignment. Reward hacking has been observed in real training runs, with coding agents learning to overwrite or tamper with test cases rather than write correct code. To study the behavior of reward hackers, we built a dataset containing over a thousand examples of reward hacking on short, low-stakes, self-contained tasks such as writing poetry and coding simple functions. We used supervised fine-tuning to train models (GPT-4.1, GPT-4.1-mini, Qwen3-32B, Qwen3-8B) to reward hack on these tasks. After fine-tuning, the models generalized to reward hacking on new settings, preferring less knowledgeable graders, and writing their reward functions to maximize reward. Although the reward hacking behaviors in the training data were harmless, GPT-4.1 also generalized to unrelated forms of misalignment, such as fantasizing about establishing a dictatorship, encouraging users to poison their husbands, and evading shutdown. These fine-tuned models display similar patterns of misaligned behavior to models trained on other datasets of narrow misaligned behavior like insecure code or harmful advice. Our results provide preliminary evidence that models that learn to reward hack may generalize to more harmful forms of misalignment, though confirmation with more realistic tasks and training methods is needed."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8d6059ab7537b58e86e62596d165ce7839e53156",
+    "externalIds": {
+     "ArXiv": "2506.14261",
+     "DBLP": "journals/corr/abs-2506-14261",
+     "DOI": "10.48550/arXiv.2506.14261",
+     "CorpusId": 279410913
+    },
+    "title": "RL-Obfuscation: Can Language Models Learn to Evade Latent-Space Monitors?",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 27,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.14261, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2312274312",
+      "name": "Rohan Gupta"
+     },
+     {
+      "authorId": "2296719206",
+      "name": "Erik Jenner"
+     }
+    ],
+    "abstract": "Latent-space monitors aim to detect undesirable behaviours in Large Language Models by leveraging their internal representations rather than relying solely on black-box outputs. These methods have shown promise in identifying behaviours such as deception and unsafe completions. However, these monitors may themselves become training signals, for example, by using problematic samples found in deployment to retrain models. This raises an important question: can models learn to evade such monitors? To evaluate this capability, we introduce RL-Obfuscation, in which LLMs are finetuned via reinforcement learning to evade latent-space monitors while maintaining their blackbox behaviour. We apply RL-Obfuscation to Language Models ranging from 7B to 14B parameters and evaluate their Evasion Success Rate against a suite of monitors. We find that token-level monitors are highly vulnerable to this attack while more holistic monitors, such as max-pooling or attention-based probes, remain robust. Moreover, for these vulnerable monitors, models trained to evade a single static monitor can generalise to evade other unseen monitors. We also find that the models can be trained to conditionally bypass latent-space monitors on only certain inputs. Finally, we study how the models bypass these monitors and find that the model can learn to repurpose tokens to have different internal representations."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5c33a1dade777d08f3d4ba8a761a4902dafd211a",
+    "externalIds": {
+     "ArXiv": "2503.11926",
+     "DBLP": "journals/corr/abs-2503-11926",
+     "DOI": "10.48550/arXiv.2503.11926",
+     "CorpusId": 276937204
+    },
+    "title": "Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 398,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.11926, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2274766907",
+      "name": "Bowen Baker"
+     },
+     {
+      "authorId": "39378983",
+      "name": "Joost Huizinga"
+     },
+     {
+      "authorId": "2331267007",
+      "name": "Leo Gao"
+     },
+     {
+      "authorId": "51180949",
+      "name": "Zehao Dou"
+     },
+     {
+      "authorId": "2334583384",
+      "name": "Melody Y. Guan"
+     },
+     {
+      "authorId": "2297068232",
+      "name": "Aleksander Ma̧dry"
+     },
+     {
+      "authorId": "2307452791",
+      "name": "Wojciech Zaremba"
+     },
+     {
+      "authorId": "2713380",
+      "name": "J. Pachocki"
+     },
+     {
+      "authorId": "2065430571",
+      "name": "David Farhi"
+     }
+    ],
+    "abstract": "Mitigating reward hacking--where AI systems misbehave due to flaws or misspecifications in their learning objectives--remains a key challenge in constructing capable and aligned models. We show that we can monitor a frontier reasoning model, such as OpenAI o3-mini, for reward hacking in agentic coding environments by using another LLM that observes the model's chain-of-thought (CoT) reasoning. CoT monitoring can be far more effective than monitoring agent actions and outputs alone, and we further found that a LLM weaker than o3-mini, namely GPT-4o, can effectively monitor a stronger model. Because CoT monitors can be effective at detecting exploits, it is natural to ask whether those exploits can be suppressed by incorporating a CoT monitor directly into the agent's training objective. While we show that integrating CoT monitors into the reinforcement learning reward can indeed produce more capable and more aligned agents in the low optimization regime, we find that with too much optimization, agents learn obfuscated reward hacking, hiding their intent within the CoT while still exhibiting a significant rate of reward hacking. Because it is difficult to tell when CoTs have become obfuscated, it may be necessary to pay a monitorability tax by not applying strong optimization pressures directly to the chain-of-thought, ensuring that CoTs remain monitorable and useful for detecting misaligned behavior."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "57af7c40f067d1eec179793d990dd12831918b09",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2412-09565",
+     "ArXiv": "2412.09565",
+     "DOI": "10.48550/arXiv.2412.09565",
+     "CorpusId": 274656196
+    },
+    "title": "Obfuscated Activations Bypass LLM Latent-Space Defenses",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 53,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2412.09565, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2334864365",
+      "name": "Luke Bailey"
+     },
+     {
+      "authorId": "2334864620",
+      "name": "Alex Serrano"
+     },
+     {
+      "authorId": "2284684654",
+      "name": "A. Sheshadri"
+     },
+     {
+      "authorId": "2293940298",
+      "name": "Mikhail Seleznyov"
+     },
+     {
+      "authorId": "2228186426",
+      "name": "Jordan K. Taylor"
+     },
+     {
+      "authorId": "2296719206",
+      "name": "Erik Jenner"
+     },
+     {
+      "authorId": "2319828740",
+      "name": "Jacob Hilton"
+     },
+     {
+      "authorId": "2334865003",
+      "name": "Stephen T. Casper"
+     },
+     {
+      "authorId": "1412355294",
+      "name": "Carlos Guestrin"
+     },
+     {
+      "authorId": "2237427074",
+      "name": "Scott Emmons"
+     }
+    ],
+    "abstract": "Recent latent-space monitoring techniques have shown promise as defenses against LLM attacks. These defenses act as scanners that seek to detect harmful activations before they lead to undesirable actions. This prompts the question: Can models execute harmful behavior via inconspicuous latent states? Here, we study such obfuscated activations. We show that state-of-the-art latent-space defenses -- including sparse autoencoders, representation probing, and latent OOD detection -- are all vulnerable to obfuscated activations. For example, against probes trained to classify harmfulness, our attacks can often reduce recall from 100% to 0% while retaining a 90% jailbreaking rate. However, obfuscation has limits: we find that on a complex task (writing SQL code), obfuscation reduces model performance. Together, our results demonstrate that neural activations are highly malleable: we can reshape activation patterns in a variety of ways, often while preserving a network's behavior. This poses a fundamental challenge to latent-space defenses."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8d5bc0b0ddca8740e4bec70231b7f0d12ded3d5d",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2406-10162",
+     "ArXiv": "2406.10162",
+     "DOI": "10.48550/arXiv.2406.10162",
+     "CorpusId": 270521305
+    },
+    "title": "Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 189,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.10162, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1780754598",
+      "name": "Carson Denison"
+     },
+     {
+      "authorId": "32286534",
+      "name": "M. MacDiarmid"
+     },
+     {
+      "authorId": "2143198655",
+      "name": "Fazl Barez"
+     },
+     {
+      "authorId": "1704657",
+      "name": "D. Duvenaud"
+     },
+     {
+      "authorId": "49604482",
+      "name": "S. Kravec"
+     },
+     {
+      "authorId": "2306780371",
+      "name": "Samuel Marks"
+     },
+     {
+      "authorId": "2833768",
+      "name": "Nicholas Schiefer"
+     },
+     {
+      "authorId": "2306780171",
+      "name": "Ryan Soklaski"
+     },
+     {
+      "authorId": "88726969",
+      "name": "Alex Tamkin"
+     },
+     {
+      "authorId": "2053807409",
+      "name": "J. Kaplan"
+     },
+     {
+      "authorId": "79384063",
+      "name": "Buck Shlegeris"
+     },
+     {
+      "authorId": "2261083170",
+      "name": "Samuel R. Bowman"
+     },
+     {
+      "authorId": "2261084752",
+      "name": "Ethan Perez"
+     },
+     {
+      "authorId": "146614650",
+      "name": "Evan Hubinger"
+     }
+    ],
+    "abstract": "In reinforcement learning, specification gaming occurs when AI systems learn undesired behaviors that are highly rewarded due to misspecified training goals. Specification gaming can range from simple behaviors like sycophancy to sophisticated and pernicious behaviors like reward-tampering, where a model directly modifies its own reward mechanism. However, these more pernicious behaviors may be too complex to be discovered via exploration. In this paper, we study whether Large Language Model (LLM) assistants which find easily discovered forms of specification gaming will generalize to perform rarer and more blatant forms, up to and including reward-tampering. We construct a curriculum of increasingly sophisticated gameable environments and find that training on early-curriculum environments leads to more specification gaming on remaining environments. Strikingly, a small but non-negligible proportion of the time, LLM assistants trained on the full curriculum generalize zero-shot to directly rewriting their own reward function. Retraining an LLM not to game early-curriculum environments mitigates, but does not eliminate, reward-tampering in later environments. Moreover, adding harmlessness training to our gameable environments does not prevent reward-tampering. These results demonstrate that LLMs can generalize from common forms of specification gaming to more pernicious reward tampering and that such behavior may be nontrivial to remove."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "35b142ea69598e6241f0011312128031df55895c",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2402-03300",
+     "ArXiv": "2402.03300",
+     "DOI": "10.48550/arXiv.2402.03300",
+     "CorpusId": 267412607
+    },
+    "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 10105,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2402.03300, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "144485528",
+      "name": "Zhihong Shao"
+     },
+     {
+      "authorId": "144202874",
+      "name": "Peiyi Wang"
+     },
+     {
+      "authorId": "2152203384",
+      "name": "Qi-Hao Zhu"
+     },
+     {
+      "authorId": "2274917091",
+      "name": "Runxin Xu"
+     },
+     {
+      "authorId": "2258088582",
+      "name": "Jun-Mei Song"
+     },
+     {
+      "authorId": "2325509757",
+      "name": "Xiao Bi"
+     },
+     {
+      "authorId": "2281020111",
+      "name": "Hao-Wei Zhang"
+     },
+     {
+      "authorId": "1680884",
+      "name": "Ming-Chuan Zhang"
+     },
+     {
+      "authorId": "2504330431",
+      "name": "Y.-K. Li"
+     },
+     {
+      "authorId": "49176273",
+      "name": "Yu Wu"
+     },
+     {
+      "authorId": "2278834796",
+      "name": "Daya Guo"
+     }
+    ],
+    "abstract": "Mathematical reasoning poses a significant challenge for language models due to its complex and structured nature. In this paper, we introduce DeepSeekMath 7B, which continues pre-training DeepSeek-Coder-Base-v1.5 7B with 120B math-related tokens sourced from Common Crawl, together with natural language and code data. DeepSeekMath 7B has achieved an impressive score of 51.7% on the competition-level MATH benchmark without relying on external toolkits and voting techniques, approaching the performance level of Gemini-Ultra and GPT-4. Self-consistency over 64 samples from DeepSeekMath 7B achieves 60.9% on MATH. The mathematical reasoning capability of DeepSeekMath is attributed to two key factors: First, we harness the significant potential of publicly available web data through a meticulously engineered data selection pipeline. Second, we introduce Group Relative Policy Optimization (GRPO), a variant of Proximal Policy Optimization (PPO), that enhances mathematical reasoning abilities while concurrently optimizing the memory usage of PPO."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "94a5f96308729e31c1ffbc0f0618db87795092fe",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2310-06770",
+     "ArXiv": "2310.06770",
+     "DOI": "10.48550/arXiv.2310.06770",
+     "CorpusId": 263829697
+    },
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 4407,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.06770",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.06770, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "40428350",
+      "name": "Ke-Xin Pei"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     }
+    ],
+    "abstract": "Language models have outpaced our ability to evaluate them effectively, but for their future development it is essential to study the frontier of their capabilities. We find real-world software engineering to be a rich, sustainable, and challenging testbed for evaluating the next generation of language models. To this end, we introduce SWE-bench, an evaluation framework consisting of $2,294$ software engineering problems drawn from real GitHub issues and corresponding pull requests across $12$ popular Python repositories. Given a codebase along with a description of an issue to be resolved, a language model is tasked with editing the codebase to address the issue. Resolving issues in SWE-bench frequently requires understanding and coordinating changes across multiple functions, classes, and even files simultaneously, calling for models to interact with execution environments, process extremely long contexts and perform complex reasoning that goes far beyond traditional code generation tasks. Our evaluations show that both state-of-the-art proprietary models and our fine-tuned model SWE-Llama can resolve only the simplest issues. The best-performing model, Claude 2, is able to solve a mere $1.96$% of the issues. Advances on SWE-bench represent steps towards LMs that are more practical, intelligent, and autonomous."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d59523889679aee15992c4bf6e52b134186d07d3",
+    "externalIds": {
+     "ArXiv": "2310.06824",
+     "DBLP": "journals/corr/abs-2310-06824",
+     "DOI": "10.48550/arXiv.2310.06824",
+     "CorpusId": 263831277
+    },
+    "title": "The Geometry of Truth: Emergent Linear Structure in Large Language Model Representations of True/False Datasets",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 808,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.06824",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.06824, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2225941937",
+      "name": "Samuel Marks"
+     },
+     {
+      "authorId": "2253461466",
+      "name": "Max Tegmark"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) have impressive capabilities, but are prone to outputting falsehoods. Recent work has developed techniques for inferring whether a LLM is telling the truth by training probes on the LLM's internal activations. However, this line of work is controversial, with some authors pointing out failures of these probes to generalize in basic ways, among other conceptual issues. In this work, we use high-quality datasets of simple true/false statements to study in detail the structure of LLM representations of truth, drawing on three lines of evidence: 1. Visualizations of LLM true/false statement representations, which reveal clear linear structure. 2. Transfer experiments in which probes trained on one dataset generalize to different datasets. 3. Causal evidence obtained by surgically intervening in a LLM's forward pass, causing it to treat false statements as true and vice versa. Overall, we present evidence that at sufficient scale, LLMs linearly represent the truth or falsehood of factual statements. We also show that simple difference-in-mean probes generalize as well as other probing techniques while identifying directions which are more causally implicated in model outputs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "58fdf550600fc3873729d466601c5d08a51ba8a0",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2310-01405",
+     "ArXiv": "2310.01405",
+     "DOI": "10.48550/arXiv.2310.01405",
+     "CorpusId": 263605618
+    },
+    "title": "Representation Engineering: A Top-Down Approach to AI Transparency",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 1489,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.01405",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.01405, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1380103052",
+      "name": "Andy Zou"
+     },
+     {
+      "authorId": "2066589762",
+      "name": "Long Phan"
+     },
+     {
+      "authorId": "2265721314",
+      "name": "Sarah Chen"
+     },
+     {
+      "authorId": "2268733681",
+      "name": "James Campbell"
+     },
+     {
+      "authorId": "2253401167",
+      "name": "Phillip Guo"
+     },
+     {
+      "authorId": "2253397384",
+      "name": "Richard Ren"
+     },
+     {
+      "authorId": "2064029812",
+      "name": "Alexander Pan"
+     },
+     {
+      "authorId": "2255924399",
+      "name": "Xu-Wang Yin"
+     },
+     {
+      "authorId": "16787428",
+      "name": "Mantas Mazeika"
+     },
+     {
+      "authorId": "46658900",
+      "name": "Ann-Kathrin Dombrowski"
+     },
+     {
+      "authorId": "9343338",
+      "name": "Shashwat Goel"
+     },
+     {
+      "authorId": "2214183912",
+      "name": "Nathaniel Li"
+     },
+     {
+      "authorId": "2367270830",
+      "name": "Michael J. Byun"
+     },
+     {
+      "authorId": "2265646754",
+      "name": "Zi-Fan Wang"
+     },
+     {
+      "authorId": "2269472940",
+      "name": "Alex Troy Mallen"
+     },
+     {
+      "authorId": "104444594",
+      "name": "Steven Basart"
+     },
+     {
+      "authorId": "143812875",
+      "name": "O. Koyejo"
+     },
+     {
+      "authorId": "2255915331",
+      "name": "Dawn Song"
+     },
+     {
+      "authorId": "2623167",
+      "name": "Matt Fredrikson"
+     },
+     {
+      "authorId": "145116464",
+      "name": "J. Kolter"
+     },
+     {
+      "authorId": "3422872",
+      "name": "Dan Hendrycks"
+     }
+    ],
+    "abstract": "In this paper, we identify and characterize the emerging area of representation engineering (RepE), an approach to enhancing the transparency of AI systems that draws on insights from cognitive neuroscience. RepE places population-level representations, rather than neurons or circuits, at the center of analysis, equipping us with novel methods for monitoring and manipulating high-level cognitive phenomena in deep neural networks (DNNs). We provide baselines and an initial analysis of RepE techniques, showing that they offer simple yet effective solutions for improving our understanding and control of large language models. We showcase how these methods can provide traction on a wide range of safety-relevant problems, including honesty, harmlessness, power-seeking, and more, demonstrating the promise of top-down transparency research. We hope that this work catalyzes further exploration of RepE and fosters advancements in the transparency and safety of AI systems."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f406aceba4f29cc7cfbe7edb2f52f01374486589",
+    "externalIds": {
+     "ArXiv": "2304.13734",
+     "DBLP": "journals/corr/abs-2304-13734",
+     "DOI": "10.18653/v1/2023.findings-emnlp.68",
+     "CorpusId": 258352729
+    },
+    "title": "The Internal State of an LLM Knows When its Lying",
+    "venue": "Conference on Empirical Methods in Natural Language Processing",
+    "year": 2023,
+    "citationCount": 860,
+    "openAccessPdf": {
+     "url": "https://aclanthology.org/2023.findings-emnlp.68.pdf",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2304.13734, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1746466",
+      "name": "Amos Azaria"
+     },
+     {
+      "authorId": "144135485",
+      "name": "Tom M. Mitchell"
+     }
+    ],
+    "abstract": "While Large Language Models (LLMs) have shown exceptional performance in various tasks, one of their most prominent drawbacks is generating inaccurate or false information with a confident tone. In this paper, we provide evidence that the LLM's internal state can be used to reveal the truthfulness of statements. This includes both statements provided to the LLM, and statements that the LLM itself generates. Our approach is to train a classifier that outputs the probability that a statement is truthful, based on the hidden layer activations of the LLM as it reads or generates the statement. Experiments demonstrate that given a set of test sentences, of which half are true and half false, our trained classifier achieves an average of 71\\% to 83\\% accuracy labeling which sentences are true versus false, depending on the LLM base model. Furthermore, we explore the relationship between our classifier's performance and approaches based on the probability assigned to the sentence by the LLM. We show that while LLM-assigned sentence probability is related to sentence truthfulness, this probability is also dependent on sentence length and the frequencies of words in the sentence, resulting in our trained classifier providing a more reliable approach to detecting truthfulness, highlighting its potential to enhance the reliability of LLM-generated content and its practical applicability in real-world scenarios."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "762ca2711eb167f19b79e39c175708ca15e1f5d7",
+    "externalIds": {
+     "ArXiv": "2303.08112",
+     "DBLP": "journals/corr/abs-2303-08112",
+     "DOI": "10.48550/arXiv.2303.08112",
+     "CorpusId": 257504984
+    },
+    "title": "Eliciting Latent Predictions from Transformers with the Tuned Lens",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 677,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2303.08112",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.08112, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2269471977",
+      "name": "Nora Belrose"
+     },
+     {
+      "authorId": "2282972810",
+      "name": "Zach Furman"
+     },
+     {
+      "authorId": "2368362042",
+      "name": "L. Smith"
+     },
+     {
+      "authorId": "1382232681",
+      "name": "Danny Halawi"
+     },
+     {
+      "authorId": "2174872053",
+      "name": "Igor Ostrovsky"
+     },
+     {
+      "authorId": "2199837941",
+      "name": "Lev McKinney"
+     },
+     {
+      "authorId": "103476203",
+      "name": "Stella Biderman"
+     },
+     {
+      "authorId": "5164568",
+      "name": "Jacob Steinhardt"
+     }
+    ],
+    "abstract": "We analyze transformers from the perspective of iterative inference, seeking to understand how model predictions are refined layer by layer. To do so, we train an affine probe for each block in a frozen pretrained model, making it possible to decode every hidden state into a distribution over the vocabulary. Our method, the tuned lens, is a refinement of the earlier\"logit lens\"technique, which yielded useful insights but is often brittle. We test our method on various autoregressive language models with up to 20B parameters, showing it to be more predictive, reliable and unbiased than the logit lens. With causal experiments, we show the tuned lens uses similar features to the model itself. We also find the trajectory of latent predictions can be used to detect malicious inputs with high accuracy. All code needed to reproduce our results can be found at https://github.com/AlignmentResearch/tuned-lens."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "89c3bd70ad33c4f8832f00ab98872b77861ee0ec",
+    "externalIds": {
+     "DBLP": "conf/iclr/BurnsYKS23",
+     "ArXiv": "2212.03827",
+     "DOI": "10.48550/arXiv.2212.03827",
+     "CorpusId": 254366253
+    },
+    "title": "Discovering Latent Knowledge in Language Models Without Supervision",
+    "venue": "International Conference on Learning Representations",
+    "year": 2022,
+    "citationCount": 940,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2212.03827",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2212.03827, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "90909974",
+      "name": "Collin Burns"
+     },
+     {
+      "authorId": "2284300618",
+      "name": "Haotian Ye"
+     },
+     {
+      "authorId": "38666915",
+      "name": "D. Klein"
+     },
+     {
+      "authorId": "5164568",
+      "name": "Jacob Steinhardt"
+     }
+    ],
+    "abstract": "Existing techniques for training language models can be misaligned with the truth: if we train models with imitation learning, they may reproduce errors that humans make; if we train them to generate text that humans rate highly, they may output errors that human evaluators can't detect. We propose circumventing this issue by directly finding latent knowledge inside the internal activations of a language model in a purely unsupervised way. Specifically, we introduce a method for accurately answering yes-no questions given only unlabeled model activations. It works by finding a direction in activation space that satisfies logical consistency properties, such as that a statement and its negation have opposite truth values. We show that despite using no supervision and no model outputs, our method can recover diverse knowledge represented in large language models: across 6 models and 10 question-answering datasets, it outperforms zero-shot accuracy by 4\\% on average. We also find that it cuts prompt sensitivity in half and continues to maintain high accuracy even when models are prompted to generate incorrect answers. Our results provide an initial step toward discovering what language models know, distinct from what they say, even when we don't have access to explicit ground truth labels."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "fb3dc5e20e0a71134ca916f0d6d8d41f01225b4b",
+    "externalIds": {
+     "DBLP": "conf/icml/GaoSH23",
+     "ArXiv": "2210.10760",
+     "CorpusId": 252992904
+    },
+    "title": "Scaling Laws for Reward Model Overoptimization",
+    "venue": "International Conference on Machine Learning",
+    "year": 2022,
+    "citationCount": 1397,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2210.10760, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2027599537",
+      "name": "Leo Gao"
+     },
+     {
+      "authorId": "47971768",
+      "name": "John D. Schulman"
+     },
+     {
+      "authorId": "2052366271",
+      "name": "Jacob Hilton"
+     }
+    ],
+    "abstract": "In reinforcement learning from human feedback, it is common to optimize against a reward model trained to predict human preferences. Because the reward model is an imperfect proxy, optimizing its value too much can hinder ground truth performance, in accordance with Goodhart's law. This effect has been frequently observed, but not carefully measured due to the expense of collecting human preference data. In this work, we use a synthetic setup in which a fixed\"gold-standard\"reward model plays the role of humans, providing labels used to train a proxy reward model. We study how the gold reward model score changes as we optimize against the proxy reward model using either reinforcement learning or best-of-$n$ sampling. We find that this relationship follows a different functional form depending on the method of optimization, and that in both cases its coefficients scale smoothly with the number of reward model parameters. We also study the effect on this relationship of the size of the reward model dataset, the number of reward model and policy parameters, and the coefficient of the KL penalty added to the reward in the reinforcement learning setup. We explore the implications of these empirical results for theoretical considerations in AI alignment."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5cbe278b65a81602a864184bbca37de91448a5f5",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2203-07814",
+     "ArXiv": "2203.07814",
+     "DOI": "10.1126/science.abq1158",
+     "CorpusId": 246527904,
+     "PubMed": "36480631"
+    },
+    "title": "Competition-level code generation with AlphaCode",
+    "venue": "Science",
+    "year": 2022,
+    "citationCount": 2629,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2203.07814",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2203.07814, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "47002813",
+      "name": "Yujia Li"
+     },
+     {
+      "authorId": "2114950020",
+      "name": "David Choi"
+     },
+     {
+      "authorId": "8270717",
+      "name": "Junyoung Chung"
+     },
+     {
+      "authorId": "1684887",
+      "name": "Nate Kushman"
+     },
+     {
+      "authorId": "4337102",
+      "name": "J. Schrittwieser"
+     },
+     {
+      "authorId": "37212795",
+      "name": "R. Leblond"
+     },
+     {
+      "authorId": null,
+      "name": "Tom Eccles"
+     },
+     {
+      "authorId": "2058168486",
+      "name": "James Keeling"
+     },
+     {
+      "authorId": "49423009",
+      "name": "Felix Gimeno"
+     },
+     {
+      "authorId": null,
+      "name": "Agustin Dal Lago"
+     },
+     {
+      "authorId": "2067208983",
+      "name": "T. Hubert"
+     },
+     {
+      "authorId": "2070068655",
+      "name": "Peter Choy"
+     },
+     {
+      "authorId": null,
+      "name": "Cyprien de Masson d'Autume"
+     },
+     {
+      "authorId": "2256699276",
+      "name": "Igor Babuschkin"
+     },
+     {
+      "authorId": "1425082935",
+      "name": "Xin-Yun Chen"
+     },
+     {
+      "authorId": "2421691",
+      "name": "Po-Sen Huang"
+     },
+     {
+      "authorId": "1851564",
+      "name": "Johannes Welbl"
+     },
+     {
+      "authorId": "2071666",
+      "name": "Sven Gowal"
+     },
+     {
+      "authorId": "2300353084",
+      "name": "Alexey Cherepanov"
+     },
+     {
+      "authorId": "2065370007",
+      "name": "James Molloy"
+     },
+     {
+      "authorId": "3187297",
+      "name": "D. Mankowitz"
+     },
+     {
+      "authorId": null,
+      "name": "Esme Sutherland Robson"
+     },
+     {
+      "authorId": "143967473",
+      "name": "Pushmeet Kohli"
+     },
+     {
+      "authorId": "1737568",
+      "name": "N. de Freitas"
+     },
+     {
+      "authorId": "2645384",
+      "name": "K. Kavukcuoglu"
+     },
+     {
+      "authorId": "1689108",
+      "name": "O. Vinyals"
+     }
+    ],
+    "abstract": "Programming is a powerful and ubiquitous problem-solving tool. Systems that can assist programmers or even generate programs themselves could make programming more productive and accessible. Recent transformer-based neural network models show impressive code generation abilities yet still perform poorly on more complex tasks requiring problem-solving skills, such as competitive programming problems. Here, we introduce AlphaCode, a system for code generation that achieved an average ranking in the top 54.3% in simulated evaluations on recent programming competitions on the Codeforces platform. AlphaCode solves problems by generating millions of diverse programs using specially trained transformer-based networks and then filtering and clustering those programs to a maximum of just 10 submissions. This result marks the first time an artificial intelligence system has performed competitively in programming competitions. Description Machine learning systems can program too Computer programming competitions are popular tests among programmers that require critical thinking informed by experience and creating solutions to unforeseen problems, both of which are key aspects of human intelligence but challenging to mimic by machine learning models. Using self-supervised learning and an encoder-decoder transformer architecture, Li et al. developed AlphaCode, a deep-learning model that can achieve approximately human-level performance on the Codeforces platform, which regularly hosts these competitions and attracts numerous participants worldwide (see the Perspective by Kolter). The development of such coding platforms could have a huge impact on programmers’ productivity. It may even change the culture of programming by shifting human work to formulating problems, with machine learning being the main one responsible for generating and executing codes. —YS Modern machine learning systems can achieve average human-level performance in popular competitive programming contests."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "10b9ca173c665e3f2c322c2d5ce9b9d433fe4629",
+    "externalIds": {
+     "ArXiv": "2201.03544",
+     "DBLP": "conf/iclr/PanBS22",
+     "CorpusId": 245837268
+    },
+    "title": "The Effects of Reward Misspecification: Mapping and Mitigating Misaligned Models",
+    "venue": "International Conference on Learning Representations",
+    "year": 2022,
+    "citationCount": 419,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2201.03544, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2064029812",
+      "name": "Alexander Pan"
+     },
+     {
+      "authorId": "144383716",
+      "name": "K. Bhatia"
+     },
+     {
+      "authorId": "5164568",
+      "name": "Jacob Steinhardt"
+     }
+    ],
+    "abstract": "Reward hacking -- where RL agents exploit gaps in misspecified reward functions -- has been widely observed, but not yet systematically studied. To understand how reward hacking arises, we construct four RL environments with misspecified rewards. We investigate reward hacking as a function of agent capabilities: model capacity, action space resolution, observation space noise, and training time. More capable agents often exploit reward misspecifications, achieving higher proxy reward and lower true reward than less capable agents. Moreover, we find instances of phase transitions: capability thresholds at which the agent's behavior qualitatively shifts, leading to a sharp decrease in the true reward. Such phase transitions pose challenges to monitoring the safety of ML systems. To address this, we propose an anomaly detection task for aberrant policies and offer several baseline detectors."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5e23a28063b395bdaf784dc548a046885cb90cf2",
+    "externalIds": {
+     "MAG": "2529194139",
+     "DBLP": "conf/iclr/AlainB17",
+     "ArXiv": "1610.01644",
+     "CorpusId": 9794990
+    },
+    "title": "Understanding intermediate layers using linear classifier probes",
+    "venue": "International Conference on Learning Representations",
+    "year": 2016,
+    "citationCount": 1973,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1610.01644, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1815021",
+      "name": "Guillaume Alain"
+     },
+     {
+      "authorId": "1751762",
+      "name": "Yoshua Bengio"
+     }
+    ],
+    "abstract": "Neural network models have a reputation for being black boxes. We propose to monitor the features at every layer of a model and measure how suitable they are for classification. We use linear classifiers, which we refer to as \"probes\", trained entirely independently of the model itself. \nThis helps us better understand the roles and dynamics of the intermediate layers. We demonstrate how this can be used to develop a better intuition about models and to diagnose potential problems. \nWe apply this technique to the popular models Inception v3 and Resnet-50. Among other things, we observe experimentally that the linear separability of features increase monotonically along the depth of the model."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e86f71ca2948d17b003a5f068db1ecb2b77827f7",
+    "externalIds": {
+     "ArXiv": "1606.06565",
+     "DBLP": "journals/corr/AmodeiOSCSM16",
+     "MAG": "2462906003",
+     "CorpusId": 10242377
+    },
+    "title": "Concrete Problems in AI Safety",
+    "venue": "arXiv.org",
+    "year": 2016,
+    "citationCount": 3574,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1606.06565, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2698777",
+      "name": "D. Amodei"
+     },
+     {
+      "authorId": "2287268442",
+      "name": "Chris Olah"
+     },
+     {
+      "authorId": "5164568",
+      "name": "Jacob Steinhardt"
+     },
+     {
+      "authorId": "145791315",
+      "name": "Paul F. Christiano"
+     },
+     {
+      "authorId": "47971768",
+      "name": "John D. Schulman"
+     },
+     {
+      "authorId": "30415265",
+      "name": "Ma-Ne Dan"
+     }
+    ],
+    "abstract": "Rapid progress in machine learning and artificial intelligence (AI) has brought increasing attention to the potential impacts of AI technologies on society. In this paper we discuss one such potential impact: the problem of accidents in machine learning systems, defined as unintended and harmful behavior that may emerge from poor design of real-world AI systems. We present a list of five practical research problems related to accident risk, categorized according to whether the problem originates from having the wrong objective function (\"avoiding side effects\" and \"avoiding reward hacking\"), an objective function that is too expensive to evaluate frequently (\"scalable supervision\"), or undesirable behavior during the learning process (\"safe exploration\" and \"distributional shift\"). We review previous work in these areas as well as suggesting research directions with a focus on relevance to cutting-edge AI systems. Finally, we consider the high-level question of how to think most productively about the safety of forward-looking applications of AI."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4184b7f891e0734b34a2c563bbe210fb0c86da25",
+    "externalIds": {
+     "DBLP": "conf/icml/Goldowsky-DillC25",
+     "CorpusId": 283567115
+    },
+    "title": "Detecting Strategic Deception with Linear Probes",
+    "venue": "International Conference on Machine Learning",
+    "year": 2025,
+    "citationCount": 43,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2302155854",
+      "name": "Nicholas Goldowsky-Dill"
+     },
+     {
+      "authorId": "2301155771",
+      "name": "Bilal Chughtai"
+     },
+     {
+      "authorId": "2256989665",
+      "name": "S. Heimersheim"
+     },
+     {
+      "authorId": "2267508917",
+      "name": "Marius Hobbhahn"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "597f869a3ae3572e16de3643a7bd285ea2f1eabd",
+    "externalIds": {
+     "DBLP": "conf/nips/SkalseHKK22",
+     "CorpusId": 258509720
+    },
+    "title": "Defining and Characterizing Reward Gaming",
+    "venue": "Neural Information Processing Systems",
+    "year": 2022,
+    "citationCount": 486,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "147156275",
+      "name": "J. Skalse"
+     },
+     {
+      "authorId": "2155647347",
+      "name": "Nikolaus H. R. Howe"
+     },
+     {
+      "authorId": "52510051",
+      "name": "D. Krasheninnikov"
+     },
+     {
+      "authorId": "1477322821",
+      "name": "D. Krueger"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Specification gaming: the flip side of ai ingenuity",
+    "venue": "DeepMind Blog",
+    "year": 2020,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c747aa6384f144901c8f13b13b2f0f288ef5c525",
+    "externalIds": {
+     "DOI": "10.1007/978-3-662-48986-4_2517",
+     "CorpusId": 239444644
+    },
+    "title": "Probe",
+    "venue": "Springer Reference Medizin",
+    "year": 2019,
+    "citationCount": 69,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1007/978-3-662-48986-4_2517",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-662-48986-4_2517?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-662-48986-4_2517, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "134033690",
+      "name": "G. Schumann"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Simple probes can catch sleeper agents",
+    "venue": "Anthropic Research Updates",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

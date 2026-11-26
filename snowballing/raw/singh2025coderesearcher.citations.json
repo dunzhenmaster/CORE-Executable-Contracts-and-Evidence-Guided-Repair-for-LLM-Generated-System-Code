@@ -1,0 +1,1278 @@
+{
+ "offset": 0,
+ "data": [
+  {
+   "citingPaper": {
+    "paperId": "2add77e7a3fa5a642cd8386cedb140eb9d2759dd",
+    "externalIds": {
+     "ArXiv": "2610.18092",
+     "CorpusId": 292896109
+    },
+    "title": "LifeSearch: Benchmarking Deep Research Agents for Real-World Life and Productivity",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.18092, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2363491046",
+      "name": "Yi-Bo Wang"
+     },
+     {
+      "authorId": "2219131195",
+      "name": "Sen-Jie Jin"
+     },
+     {
+      "authorId": "2069308091",
+      "name": "Yansong NING"
+     },
+     {
+      "authorId": "2288163160",
+      "name": "Xin-Bing Liang"
+     },
+     {
+      "authorId": "2261698849",
+      "name": "Hao-Tian Luo"
+     },
+     {
+      "authorId": "2328335201",
+      "name": "Jia-Zheng Zhang"
+     },
+     {
+      "authorId": "2454193756",
+      "name": "Yuxuan He"
+     },
+     {
+      "authorId": "2373550898",
+      "name": "Will Wu"
+     },
+     {
+      "authorId": "2459273970",
+      "name": "Clarenceai"
+     }
+    ],
+    "abstract": "Deep research (DR) agents address open-ended information needs through multi-step reasoning, long-horizon web search, and evidence synthesis. However, existing benchmarks primarily focus on academic research or synthetic tasks, leaving DR agents'capabilities in real-world life and professional productivity settings insufficiently evaluated. To bridge this gap, we introduce LifeSearch, a challenging benchmark comprising 203 Chinese and English tasks derived from real-user query seeds across 7 concrete life and productivity domains. With more than 4,500 hours of human annotation, we construct over 4,000 expert-written, fine-grained rubrics, covering both report-content criteria for coverage and accuracy and concrete criteria specifying values, units, dates, and URLs. We conduct extensive experiments on 12 advanced DR agents under a unified evaluation harness, systematically analyzing their performance patterns and failure modes. We find that even the best-performing frontier agent, GPT-5.6 Sol, achieves a score of only 63.4%, leaving substantial room for improvement on realistic life and professional DR tasks. We select the grading configuration by comparing candidate LLM judges against human rubric labels, and a human ranking study shows strong alignment between aggregate benchmark scores and human judgments (Spearman's $\\rho = 0.89$, Kendall's $\\tau = 0.81$). LifeSearch provides a rigorous evaluation framework and foundation for advancing DR agents toward real-world life and productivity."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "a93d989268567361f506f4f29ab0b54973add267",
+    "externalIds": {
+     "ArXiv": "2609.38807",
+     "CorpusId": 292477034
+    },
+    "title": "PatchHolmes: Agentic Patch Retrieval via Listwise Selection",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.38807, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2714361",
+      "name": "Guanqun Yang"
+     },
+     {
+      "authorId": "2309712822",
+      "name": "Ying-Ming Zhou"
+     },
+     {
+      "authorId": "2224807569",
+      "name": "Jiang-Rui Zheng"
+     },
+     {
+      "authorId": "2505926742",
+      "name": "Shu-Dong Hao"
+     },
+     {
+      "authorId": "2331361614",
+      "name": "Xue-Qing Liu"
+     }
+    ],
+    "abstract": "Patch retrieval, the task of finding the commit that fixes a known vulnerability, is the foundation of vulnerability management workflows, yet 60% to 63% of CVEs in the major advisory databases lack a patch link. We present PatchHolmes, a two-phase patch retrieval system that pairs a hybrid first-stage retriever with an agentic second-stage inspection loop. Unlike pointwise prior work that scores each candidate independently, the Phase 2 agent reads the top-100 listwise: it sees the full candidate list at once and selectively reads 3 to 10 commits through four budgeted tools before submitting a single best commit. On GitHubAD, PatchHolmes beats the pointwise binary classifier Favia by 25.34% Recall@1 and the retrieve-and-CoT baseline IRCoT by 31.40%, at one agent conversation per CVE versus Favia's ten; with the candidate set held identical, the agent adds 27.32% Recall@1 over taking the retriever's top candidate, and the same agent, transferred unchanged to PatchFinder_top10, lifts Recall@1 from PatchFinder's own top-1 pick (24.28%) to 39.86%. Swapping the LLM backbone within the Qwen family changes Recall@1 by under 1%, and a second model family (gpt-oss) stays far above the no-agent floor, so the gain comes from the listwise agent loop; the entire system runs on a frozen open-weight model over a local Git repository, without fine-tuning or external search APIs."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "fc009e3760556cc58f1eaf0855d95c980e0000ec",
+    "externalIds": {
+     "ArXiv": "2609.25018",
+     "CorpusId": 292224241
+    },
+    "title": "OSFoundry: Building and Evolving Operating Systems with Specification-Guided Agents",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.25018, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "71777930",
+      "name": "Heng Zhang"
+     },
+     {
+      "authorId": "2145518054",
+      "name": "Qing-Yuan Liu"
+     },
+     {
+      "authorId": "2311498837",
+      "name": "Mo Zou"
+     },
+     {
+      "authorId": "2366812100",
+      "name": "Dong Du"
+     },
+     {
+      "authorId": "2323061818",
+      "name": "Yu-Bin Xia"
+     },
+     {
+      "authorId": "2285722270",
+      "name": "Hai-Bo Chen"
+     }
+    ],
+    "abstract": "Operating systems must evolve continuously. Yet their development remains code-centric and largely manual: even a localized change can require recovering implicit assumptions, coordinating multiple subsystems, and repeatedly building, booting, testing, and debugging the complete system. General-purpose coding agents automate individual edits, but their prompt-centric workflows repeatedly reconstruct task boundaries and OS semantics from scattered context, limiting their reliability for sustained OS evolution. This paper presents OSFoundry, an OS-specialized agent harness that makes design intent persistent throughout OS development. Its key insight is to separate stable intent from diverse implementation. Instead of relying on free-form natural-language prompts to convey design intent, OSFoundry uses SysSpec*, a shared development blueprint comprising a task-bounding Plan and an OS-specific Specification: the Plan bounds what a change should achieve, while the Specification records the interfaces, modular dependencies, and concurrency semantics that its implementation must preserve. Agents implement and validate code against this same blueprint, refining both SysSpec* and the implementation when execution or review exposes a mismatch. We evaluate OSFoundry along three ways. First, OSFoundry generates SpecOS from SysSpec*; the resulting complete OS boots and passes all 70 functional tests. Second, specification patches evolve SpecOS with a GUI and three performance optimizations that improve performance by up to 4.41x. Third, across 11 recent Linux-kernel bug-fix tasks, OSFoundry achieves 1.8x the accuracy of Codex using GPT-5.5. These results show that persistent specifications can shift OS construction and evolution from repeated manual kernel engineering toward specification-guided development."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "3e2d5459efd72275de2737a9eee89058b1b6eb90",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-18161",
+     "ArXiv": "2607.18161",
+     "DOI": "10.48550/arXiv.2607.18161",
+     "CorpusId": 290377699
+    },
+    "title": "TRIM: Reducing AI-Generated CodeSlop via Agent Trajectory Minimization",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.18161, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309480179",
+      "name": "Alex Mathai"
+     },
+     {
+      "authorId": "2451527097",
+      "name": "Shobini Iyer"
+     },
+     {
+      "authorId": "133639142",
+      "name": "A. Nogikh"
+     },
+     {
+      "authorId": "2251299356",
+      "name": "Petros Maniatis"
+     },
+     {
+      "authorId": "2363459316",
+      "name": "Franjo Ivančić"
+     },
+     {
+      "authorId": "2304513119",
+      "name": "Jun-Feng Yang"
+     },
+     {
+      "authorId": "2258712674",
+      "name": "Baishakhi Ray"
+     }
+    ],
+    "abstract": "Coding agents are increasingly used to accelerate code generation in many downstream tasks, such as fixing bugs, building applications, and prototyping. However, despite their value as coding assistants, agent-generated code tends to be larger and more verbose than the corresponding human-written implementation. In this work, we show that the cause lies in the agent's own search process: while iterating toward a passing solution, an agent accumulates speculative edits, abandoned hypotheses, and temporary changes that persist into the final patch. This may seem harmless for a single patch, but the problem compounds as agents take responsibility for ever-larger portions of a codebase-a codebase that was once minimal and well-maintained slowly accumulates redundancy faster than it can be cleaned up, drifting to a state that is harder to maintain. Given the magnitude of this problem, we take a step towards alleviating this issue. First, we formally define this phenomenon as CodeSlop-the residual and functionally unnecessary edits commonly seen in AI-generated code. We then introduce our algorithm TRIM (Trajectory-guided Redundancy Identification and Minimization). Rather than minimizing CodeSlop directly, TRIM instead minimizes agent trajectories. As we show empirically, this indirect technique of minimizing CodeSlop is highly effective: TRIM cuts CodeSlop by 17.9%-32.9% across agentic scaffolds, with negligible performance regression. TRIM is also highly efficient, requiring roughly half the validation cost of algorithmic baselines such as Delta Debugging."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "5be534db0c85c9a486351b374ba2a671e8b46b16",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-03332",
+     "ArXiv": "2607.03332",
+     "DOI": "10.48550/arXiv.2607.03332",
+     "CorpusId": 289933349
+    },
+    "title": "AtomicCommitBench: Can Coding Agents Reconstruct Commit Histories from Squashed Patches?",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.03332, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2186060324",
+      "name": "Zhi-Hao Lin"
+     },
+     {
+      "authorId": "2248979199",
+      "name": "Ming-Yi Zhou"
+     },
+     {
+      "authorId": "2293364656",
+      "name": "Li Li"
+     }
+    ],
+    "abstract": "Coding agents often finish a session by returning one squashed patch that mixes feature implementation, bug fixes, refactorings, tests, and configuration edits. While the final code may be correct, collapsing unrelated edits into one patch removes the history structure needed for review, selective revert, and later maintenance. We study retrospective commit-history reconstruction: given a completed squashed change, an agent groups its hunks into commits and materializes a replayable commit sequence. We formalize the task as hunk-to-commit partitioning with a replay requirement and build AtomicCommitBench, containing 800 real consecutive-commit episodes from 10 Python projects. Because multiple decompositions may be reasonable, we evaluate outputs using complementary metrics: PPAR for replay validity, ARI for reference-based grouping quality, and TCR for failure containment on scoreable modified-test episodes. Natural retrospective reconstruction proves substantially harder than replay checking or synthetic tangling. Although nearly all non-random methods achieve replay validity (PPAR>= 0.988), grouping quality ranges from 0.03 to 0.46 ARI. Matched synthetic composites are much easier than real same-author squashed diffs (+0.333 ARI). In our evaluation, the GPT-5.4 setup driven by Codex CLI (0.46 ARI) and the GLM-5 setup driven by Claude Code (0.43 ARI) outperform MiniMax (0.31) and Kimi (0.29). Qualitative analysis identifies same-file lumping and support-hunk drift as recurring failure modes. Dependency-Aware Commit Evidence (DACE) improves the lower-scoring setups by 0.05 to 0.08 ARI, indicating that dependency cues and hunk-role information help agents avoid locality-driven grouping errors. AtomicCommitBench enables evaluation of the commit histories produced by coding agents alongside the final code."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "9f2fc7e81734ccb368d9ac155d9098939d34a396",
+    "externalIds": {
+     "ArXiv": "2604.06566",
+     "DBLP": "journals/corr/abs-2604-06566",
+     "DOI": "10.48550/arXiv.2604.06566",
+     "CorpusId": 287247638
+    },
+    "title": "AI-Driven Research for Databases",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.06566, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2290703224",
+      "name": "Audrey Cheng"
+     },
+     {
+      "authorId": "2214588545",
+      "name": "Harald Ng"
+     },
+     {
+      "authorId": "2318819055",
+      "name": "Aaron N. Kabcenell"
+     },
+     {
+      "authorId": "2318823055",
+      "name": "Peter Bailis"
+     },
+     {
+      "authorId": "2358385302",
+      "name": "Matei Zaharia"
+     },
+     {
+      "authorId": "2115503336",
+      "name": "Lin Ma"
+     },
+     {
+      "authorId": "2119204303",
+      "name": "Xiao Shi"
+     },
+     {
+      "authorId": "2316153009",
+      "name": "Ion Stoica"
+     }
+    ],
+    "abstract": "As the complexity of modern workloads and hardware increasingly outpaces human research and engineering capacity, existing methods for database performance optimization struggle to keep pace. To address this gap, a new class of techniques, termed AI-Driven Research for Systems (ADRS), uses large language models to automate solution discovery. This approach shifts optimization from manual system design to automated code generation. The key obstacle, however, in applying ADRS is the evaluation pipeline. Since these frameworks rapidly generate hundreds of candidates without human supervision, they depend on fast and accurate feedback from evaluators to converge on effective solutions. Building such evaluators is especially difficult for complex database systems. To enable the practical application of ADRS in this domain, we propose automating the design of evaluators by co-evolving them with the solutions. We demonstrate the effectiveness of this approach through three case studies optimizing buffer management, query rewriting, and index selection. Our automated evaluators enable the discovery of novel algorithms that outperform state-of-the-art baselines (e.g., a deterministic query rewrite policy that achieves up to 6.8x lower latency), demonstrating that addressing the evaluation bottleneck unlocks the potential of ADRS to generate highly optimized, deployable code for next-generation data systems."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "ef01974f3c10fdaf0b60d3cd380c31d458bf7e65",
+    "externalIds": {
+     "ArXiv": "2603.04453",
+     "DBLP": "journals/corr/abs-2603-04453",
+     "DOI": "10.48550/arXiv.2603.04453",
+     "CorpusId": 286255856
+    },
+    "title": "Induced Numerical Instability: Hidden Costs in Multimodal Large Language Models",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.04453, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2154414350",
+      "name": "Wai Tuck Wong"
+     },
+     {
+      "authorId": "2406404109",
+      "name": "Jun Sun"
+     },
+     {
+      "authorId": "2257253746",
+      "name": "Arunesh Sinha"
+     }
+    ],
+    "abstract": "The use of multimodal large language models has become widespread, and as such the study of these models and their failure points has become of utmost importance. We study a novel mode of failure that causes degradation in performance indirectly by optimizing a loss term that seeks to maximize numerical instability in the inference stage of these models. We apply this loss term as the optimization target to construct images that, when used on multimodal large language models, cause significant degradation in the output. We validate our hypothesis on state of the art models large vision language models (LLaVa-v1.5-7B, Idefics3-8B, SmolVLM-2B-Instruct) against standard datasets (Flickr30k, MMVet, TextVQA, VQAv2, POPE, COCO) and show that performance degrades significantly, even with a very small change to the input image, compared to baselines. Our results uncover a fundamentally different vector of performance degradation, highlighting a failure mode not captured by adversarial perturbations."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "e735128608be493b73022765c49c3f12c4c91591",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2602-21611",
+     "ArXiv": "2602.21611",
+     "DOI": "10.48550/arXiv.2602.21611",
+     "CorpusId": 286011732
+    },
+    "title": "Structurally Aligned Subtask-Level Memory for Software Engineering Agents",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 13,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.21611, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2331942970",
+      "name": "Kangning Shen"
+     },
+     {
+      "authorId": "2354283849",
+      "name": "Jing-Yuan Zhang"
+     },
+     {
+      "authorId": "2301639873",
+      "name": "Chen-Xi Sun"
+     },
+     {
+      "authorId": "2358197518",
+      "name": "Wencong Zeng"
+     },
+     {
+      "authorId": "2355001493",
+      "name": "Yang Yue"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) have demonstrated significant potential as autonomous software engineering (SWE) agents. Recent work has further explored augmenting these agents with memory mechanisms to support long-horizon reasoning. However, these approaches typically operate at a coarse instance granularity, treating the entire problem-solving episode as the atomic unit of storage and retrieval. We empirically demonstrate that instance-level memory suffers from a fundamental granularity mismatch, resulting in misguided retrieval when tasks with similar surface descriptions require distinct reasoning logic at specific stages. To address this, we propose Structurally Aligned Subtask-Level Memory, a method that aligns memory storage, retrieval, and updating with the agent's functional decomposition. Extensive experiments on SWE-bench Verified demonstrate that our method consistently outperforms both vanilla agents and strong instance-level memory baselines across diverse backbones, improving mean Pass@1 over the vanilla agent by +4.7 pp on average (e.g., +6.8 pp on Gemini 2.5 Pro). Performance gains grow with more interaction steps, showing that leveraging past experience benefits long-horizon reasoning in complex software engineering tasks."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "f76ae3af2a8d8845cffd0e9c0290ff4354536171",
+    "externalIds": {
+     "DBLP": "conf/sigcse/JanakiramanHLCG26",
+     "DOI": "10.1145/3770761.3777345",
+     "CorpusId": 285551557
+    },
+    "title": "CASTCurate: An Agentic System to Accelerate the Collection and Annotation of Data-Driven Stories",
+    "venue": "Technical Symposium on Computer Science Education",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3770761.3777345",
+     "status": "HYBRID",
+     "license": "CCBYNCND",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3770761.3777345?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3770761.3777345, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2364125786",
+      "name": "A. Janakiraman"
+     },
+     {
+      "authorId": "1734990317",
+      "name": "Taha Hassan"
+     },
+     {
+      "authorId": "2330799069",
+      "name": "Sheng-Lin Li"
+     },
+     {
+      "authorId": "2236763849",
+      "name": "L. Chen"
+     },
+     {
+      "authorId": "2376423381",
+      "name": "Jia-Qi Gong"
+     }
+    ],
+    "abstract": "This study introduces an AI-powered data storytelling agent designed to support data science educators by automatically curating high-quality, real-world data stories. The system streamlines the discovery of relevant instructional examples for specific teaching activities, including assignments, quizzes, classroom discussions, and case studies, by utilizing automated classification and narrative analysis. Our prototype significantly reduces instructor preparation time while improving the diversity, quality, and pedagogical alignment of curated stories. This innovation enables educators to more efficiently source, annotate, and deploy impactful data narratives tailored to their teaching and research objectives."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "572a9c01a05dfbae9c23a7560dccce6a42dbf227",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2602-02690",
+     "ArXiv": "2602.02690",
+     "DOI": "10.48550/arXiv.2602.02690",
+     "CorpusId": 285275950
+    },
+    "title": "Outrunning LLM Cutoffs: A Live Kernel Crash Resolution Benchmark for All",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.02690, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309870683",
+      "name": "Chenxi Huang"
+     },
+     {
+      "authorId": "2309480179",
+      "name": "Alex Mathai"
+     },
+     {
+      "authorId": "2352428514",
+      "name": "Feiyang Yu"
+     },
+     {
+      "authorId": "133639142",
+      "name": "A. Nogikh"
+     },
+     {
+      "authorId": "2251299356",
+      "name": "Petros Maniatis"
+     },
+     {
+      "authorId": "2363459316",
+      "name": "Franjo Ivančić"
+     },
+     {
+      "authorId": "2351269805",
+      "name": "Eugene Wu"
+     },
+     {
+      "authorId": "80189516",
+      "name": "Kostis Kaffes"
+     },
+     {
+      "authorId": "2304513119",
+      "name": "Jun-Feng Yang"
+     },
+     {
+      "authorId": "2258712674",
+      "name": "Baishakhi Ray"
+     }
+    ],
+    "abstract": "Repairing system crashes discovered by kernel fuzzers like Syzkaller is a critical yet underexplored challenge in software engineering. While recent works have introduced Large Language Model (LLM) based agents for Linux kernel crash-resolution, their evaluation benchmarks are usually static and thus, do not capture the evolving nature of the Linux kernel, and suffer from potential data contamination due to LLM knowledge cutoffs. To address the above problem, we present (i) Live-kBench, an evaluation framework for self-evolving benchmarks that continuously scrapes and evaluates agents on freshly discovered kernel bugs, and (ii) kEnv, an agent-agnostic standardized crash-resolution environment for kernel compilation, execution, and feedback. This design decouples agent workflows from heavy-weight execution, enabling fair and scalable comparison across diverse agent frameworks under identical conditions. To this end, we curate an inaugural dataset of 534 Linux kernel bugs and empirically demonstrate a significant performance gap, with agents achieving up to 25% higher equivalent patch rate on bugs fixed before the LLM knowledge cutoff. Using kEnv, we benchmark three state-of-the-art agents, showing that they resolve 74% of crashes on the first attempt (plausible patches); however only ~20% of generated patches closely match developer fixes. Additionally, exposing crash resolution feedback improves crash resolution rate by 29%. Live-kBench provides the community with an evaluation infrastructure for self-evolving benchmarks that is both time and attribute sensitive; complete with a public dashboard to track agent progress on Linux kernel bugs."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "46b024df6bc9d634f2551588f6e0d5f9d2fbe3ad",
+    "externalIds": {
+     "ArXiv": "2512.25065",
+     "DOI": "10.1145/3842654.3848582",
+     "CorpusId": 284351169
+    },
+    "title": "Vulcan: Instance-specialized, Verifiable Systems Heuristics Through LLM-driven Search",
+    "venue": "",
+    "year": 2025,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2512.25065, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2273927617",
+      "name": "Rohit Dwivedula"
+     },
+     {
+      "authorId": "2160556398",
+      "name": "Divyanshu Saxena"
+     },
+     {
+      "authorId": "2047177025",
+      "name": "Sujay Yadalam"
+     },
+     {
+      "authorId": "2060060765",
+      "name": "E. Campbell"
+     },
+     {
+      "authorId": "2256510225",
+      "name": "Daehyeok Kim"
+     },
+     {
+      "authorId": "2256428534",
+      "name": "Aditya Akella"
+     }
+    ],
+    "abstract": "Systems resource management tasks rely primarily on hand-designed heuristics. However, growing hardware heterogeneity and workload diversity require heuristics specialized to particular deployment instances, making manual design expensive and difficult to scale. In this paper, we explore how to synthesize systems heuristics using LLMs. The main challenge is ensuring that generated heuristics execute safely, integrate correctly with the surrounding system, and still achieve strong performance. We propose Vulcan, a framework that identifies LLM-friendly interfaces that isolate core decision logic from the rest of the implementation. With Vulcan, LLM-generated code is restricted to simple stateless decision functions, while trusted runtime abstractions provide rich derived statistics for meaningful policy exploration without system-integration bugs. To ensure execution safety, LLMs synthesize heuristics in a restricted language, Anvil, that guarantees important properties by construction. We evaluate Vulcan across three well-studied domains and demonstrate up to 4.9$\\times$ higher savings for spot-VM scheduling, up to 2$\\times$ lower miss ratios for cache eviction, and up to 14% higher application performance for tiered-memory systems, while ensuring execution safety throughout."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "3a23700e8117ef9f1e65d0ecd218cda162bdcd0f",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2512-14806",
+     "ArXiv": "2512.14806",
+     "DOI": "10.48550/arXiv.2512.14806",
+     "CorpusId": 283920356
+    },
+    "title": "Let the Barbarians In: How AI Can Accelerate Systems Performance Research",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2512.14806, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2290703224",
+      "name": "Audrey Cheng"
+     },
+     {
+      "authorId": "2350302138",
+      "name": "Shu Liu"
+     },
+     {
+      "authorId": "2350657859",
+      "name": "Melissa Z. Pan"
+     },
+     {
+      "authorId": "2157135178",
+      "name": "Zhifei Li"
+     },
+     {
+      "authorId": "2379989070",
+      "name": "Shubham Agarwal"
+     },
+     {
+      "authorId": "2183597606",
+      "name": "M. Cemri"
+     },
+     {
+      "authorId": "2385500970",
+      "name": "Bo-Wen Wang"
+     },
+     {
+      "authorId": "2314120528",
+      "name": "Alexander Krentsel"
+     },
+     {
+      "authorId": "2329106902",
+      "name": "Tian Xia"
+     },
+     {
+      "authorId": "2373607826",
+      "name": "Jongseok Park"
+     },
+     {
+      "authorId": "2397364648",
+      "name": "Shuo Yang"
+     },
+     {
+      "authorId": "2384394133",
+      "name": "Jeff Chen"
+     },
+     {
+      "authorId": "2347536533",
+      "name": "Lakshya A. Agrawal"
+     },
+     {
+      "authorId": "2399029559",
+      "name": "Ashwin Naren"
+     },
+     {
+      "authorId": "2333371582",
+      "name": "Shulu Li"
+     },
+     {
+      "authorId": "2301116825",
+      "name": "Ruiying Ma"
+     },
+     {
+      "authorId": "2336092118",
+      "name": "Aditya Desai"
+     },
+     {
+      "authorId": "2332095790",
+      "name": "Jia-Rong Xing"
+     },
+     {
+      "authorId": "2065225753",
+      "name": "Koushik Sen"
+     },
+     {
+      "authorId": "2065830392",
+      "name": "M. Zaharia"
+     },
+     {
+      "authorId": "2316149874",
+      "name": "Ion Stoica"
+     }
+    ],
+    "abstract": "Artificial Intelligence (AI) is beginning to transform the research process by automating the discovery of new solutions. This shift depends on the availability of reliable verifiers, which AI-driven approaches require to validate candidate solutions. Research focused on improving systems performance is especially well-suited to this paradigm because system performance problems naturally admit such verifiers: candidates can be implemented in real systems or simulators and evaluated against predefined workloads. We term this iterative cycle of generation, evaluation, and refinement AI-Driven Research for Systems (ADRS). Using several open-source ADRS instances (i.e., OpenEvolve, GEPA, and ShinkaEvolve), we demonstrate across ten case studies (e.g., multi-region cloud scheduling, mixture-of-experts load balancing, LLM-based SQL, transaction scheduling) that ADRS-generated solutions can match or even outperform human state-of-the-art designs. Based on these findings, we outline best practices (e.g., level of prompt specification, amount of feedback, robust evaluation) for effectively using ADRS, and we discuss future research directions and their implications. Although we do not yet have a universal recipe for applying ADRS across all of systems research, we hope our preliminary findings, together with the challenges we identify, offer meaningful guidance for future work as researcher effort shifts increasingly toward problem formulation and strategic oversight. Note: This paper is an extension of our prior work [14]. It adds extensive evaluation across multiple ADRS frameworks and provides deeper analysis and insights into best practices."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "239a393a77f0e125a0e66d9fb510ab9684846a2a",
+    "externalIds": {
+     "ArXiv": "2512.05439",
+     "DBLP": "journals/corr/abs-2512-05439",
+     "DOI": "10.48550/arXiv.2512.05439",
+     "CorpusId": 283672436
+    },
+    "title": "BEAVER: An Efficient Deterministic LLM Verifier",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2512.05439, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2218724103",
+      "name": "Tarun Suresh"
+     },
+     {
+      "authorId": "2244618408",
+      "name": "Nalin Wadhwa"
+     },
+     {
+      "authorId": "2069960232",
+      "name": "Debangshu Banerjee"
+     },
+     {
+      "authorId": "2301556017",
+      "name": "Gagandeep Singh"
+     }
+    ],
+    "abstract": "As large language models (LLMs) transition from research prototypes to production systems, practitioners often need reliable methods to verify model outputs and characterize tail risk for safe deployment. While sampling-based estimates provide an ad-hoc intuition of model behavior, they offer no sound guarantees. We present BEAVER, the first practical framework for computing deterministic, sound probability bounds on LLM satisfaction of safety properties. Given a prompt&any safety property, BEAVER systematically explores the model output space using novel Token trie and Frontier data structures, maintaining provably sound bounds at every iteration. We formalize the verification problem, prove soundness of our approach, and evaluate BEAVER on 4 safety properties across 12 open-weight LLMs. BEAVER identifies 2-3x more risky instances compared to baselines while taking 1/10 of the compute budget, surfacing tail risks that loose bounds and ad-hoc evaluation misses."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "87eb81ab187f862091b56bd8f35423d050caaaf6",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2512-04123",
+     "ArXiv": "2512.04123",
+     "DOI": "10.48550/arXiv.2512.04123",
+     "CorpusId": 283557592
+    },
+    "title": "Measuring Agents in Production",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 48,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2512.04123, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2350657859",
+      "name": "Melissa Z. Pan"
+     },
+     {
+      "authorId": "81447039",
+      "name": "Negar Arabzadeh"
+     },
+     {
+      "authorId": "2396356521",
+      "name": "Riccardo Cogo"
+     },
+     {
+      "authorId": "2351716372",
+      "name": "Yuxuan Zhu"
+     },
+     {
+      "authorId": "2350860939",
+      "name": "Alexander Xiong"
+     },
+     {
+      "authorId": "2347536533",
+      "name": "Lakshya A. Agrawal"
+     },
+     {
+      "authorId": "2345007132",
+      "name": "Huan-Zhi Mao"
+     },
+     {
+      "authorId": "2396356889",
+      "name": "Emma Shen"
+     },
+     {
+      "authorId": "2396370308",
+      "name": "Sid Pallerla"
+     },
+     {
+      "authorId": "2290487661",
+      "name": "Liana Patel"
+     },
+     {
+      "authorId": "2290853114",
+      "name": "Shu Liu"
+     },
+     {
+      "authorId": "2178419835",
+      "name": "Tian-Neng Shi"
+     },
+     {
+      "authorId": "2339075474",
+      "name": "Xiao-Yuan Liu"
+     },
+     {
+      "authorId": "2290026024",
+      "name": "J. Davis"
+     },
+     {
+      "authorId": "2326115690",
+      "name": "Emmanuele Lacavalla"
+     },
+     {
+      "authorId": "9204958",
+      "name": "A. Basile"
+     },
+     {
+      "authorId": "2326452801",
+      "name": "Shuyi Yang"
+     },
+     {
+      "authorId": "2288566237",
+      "name": "Paul C. Castro"
+     },
+     {
+      "authorId": "2352791966",
+      "name": "Daniel Kang"
+     },
+     {
+      "authorId": "2326242154",
+      "name": "Joseph Gonzalez"
+     },
+     {
+      "authorId": "2347540442",
+      "name": "Koushik Sen"
+     },
+     {
+      "authorId": "2354101705",
+      "name": "D. Song"
+     },
+     {
+      "authorId": "2290576964",
+      "name": "Ion Stoica"
+     },
+     {
+      "authorId": "2253469020",
+      "name": "Matei Zaharia"
+     },
+     {
+      "authorId": "34629911",
+      "name": "Marquita Ellis"
+     }
+    ],
+    "abstract": "LLM-based agents already operate in production across many industries, yet we lack an understanding of what technical methods make deployments successful. We present the first systematic study of Measuring Agents in Production, MAP, using first-hand data from agent developers. We conducted 20 case studies via in-depth interviews and surveyed 86 deployed systems practitioners across 26 domains. We investigate why organizations build agents, how they build them, how they evaluate them, and their top development challenges. Our study finds that production agents are built using simple, controllable approaches: 68% execute at most 10 steps before human intervention, 70% rely on prompting off-the-shelf models instead of weight tuning, and 74% depend primarily on human evaluation. Reliability (consistent correct behavior over time) remains the top development challenge, which practitioners currently address through systems-level design. MAP documents the current state of production agents, providing the research community with visibility into deployment realities and underexplored research avenues."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "0f09709d5bdbd3f0b42a2b49fb48dc025ea2c8da",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2510-08640",
+     "ArXiv": "2510.08640",
+     "DOI": "10.48550/arXiv.2510.08640",
+     "CorpusId": 282055617
+    },
+    "title": "Automating Android Build Repair: Bridging the Reasoning-Execution Gap in LLM Agents with Domain-Specific Tools",
+    "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.08640, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309277135",
+      "name": "Ha-Min Son"
+     },
+     {
+      "authorId": "2268825073",
+      "name": "Huan Ren"
+     },
+     {
+      "authorId": "2347532679",
+      "name": "Xin Liu"
+     },
+     {
+      "authorId": "2377970450",
+      "name": "Zhengqing Zhao"
+     }
+    ],
+    "abstract": "Android is the largest mobile platform, yet automatically building applications remains a practical challenge. While Large Language Models (LLMs) show promise for code repair, their use for fixing Android build errors remains underexplored. To address this gap, we first introduce AndroidBuildBench, a benchmark of 1,019 build failures curated from the commit histories of 43 open-source Android projects. Each problem is paired with a verified solution from a subsequent commit, ensuring that fixes are feasible. Second, we propose GradleFixer, an LLM agent with domain-specific tools for inspecting and manipulating the Gradle build environment. GradleFixer achieves a resolve rate of 81.4% (pass@1), significantly outperforming a state-of-the-art coding agent that relies on a general-purpose shell. GradleFixer's success suggests that while LLMs possess the high-level knowledge to solve these failures, they struggle to translate this knowledge into effective low-level actions using a general-purpose shell. We demonstrate the effectiveness of a strategy we term Tool Bridging, which replaces general-purpose shell commands with domain-aware abstractions. We hypothesize this approach works through two mechanisms: 1) it provides tools in an API-like format that LLMs use more reliably, and 2) it constrains the action space to relevant operations. This approach bridges the gap between the model's high-level reasoning and effective low-level execution."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "7a63ba6f585200fa60b9ad981aaea9d4790a6229",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2510-06189",
+     "ArXiv": "2510.06189",
+     "DOI": "10.48550/arXiv.2510.06189",
+     "CorpusId": 281887223
+    },
+    "title": "Barbarians at the Gate: How AI is Upending Systems Research",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 68,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.06189, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2290703224",
+      "name": "Audrey Cheng"
+     },
+     {
+      "authorId": "2344195930",
+      "name": "Shu Liu"
+     },
+     {
+      "authorId": "2350657859",
+      "name": "Melissa Z. Pan"
+     },
+     {
+      "authorId": "2364645748",
+      "name": "Zhifei Li"
+     },
+     {
+      "authorId": "2385500970",
+      "name": "Bo-Wen Wang"
+     },
+     {
+      "authorId": "2314120528",
+      "name": "Alexander Krentsel"
+     },
+     {
+      "authorId": "2329106902",
+      "name": "Tian Xia"
+     },
+     {
+      "authorId": "2183597606",
+      "name": "M. Cemri"
+     },
+     {
+      "authorId": "2373607826",
+      "name": "Jongseok Park"
+     },
+     {
+      "authorId": "2265546903",
+      "name": "Shuo Yang"
+     },
+     {
+      "authorId": "2384394133",
+      "name": "Jeff Chen"
+     },
+     {
+      "authorId": "2347536533",
+      "name": "Lakshya A. Agrawal"
+     },
+     {
+      "authorId": "2336092118",
+      "name": "Aditya Desai"
+     },
+     {
+      "authorId": "2332095790",
+      "name": "Jia-Rong Xing"
+     },
+     {
+      "authorId": "2347540442",
+      "name": "Koushik Sen"
+     },
+     {
+      "authorId": "2221547236",
+      "name": "Matei A. Zaharia"
+     },
+     {
+      "authorId": "2316149874",
+      "name": "Ion Stoica"
+     }
+    ],
+    "abstract": "Artificial Intelligence (AI) is starting to transform the research process as we know it by automating the discovery of new solutions. Given a task, the typical AI-driven approach is (i) to generate a set of diverse solutions, and then (ii) to verify these solutions and select one that solves the problem. Crucially, this approach assumes the existence of a reliable verifier, i.e., one that can accurately determine whether a solution solves the given problem. We argue that systems research, long focused on designing and evaluating new performance-oriented algorithms, is particularly well-suited for AI-driven solution discovery. This is because system performance problems naturally admit reliable verifiers: solutions are typically implemented in real systems or simulators, and verification reduces to running these software artifacts against predefined workloads and measuring performance. We term this approach as AI-Driven Research for Systems (ADRS), which iteratively generates, evaluates, and refines solutions. Using penEvolve, an existing open-source ADRS instance, we present case studies across diverse domains, including load balancing for multi-region cloud scheduling, Mixture-of-Experts inference, LLM-based SQL queries, and transaction scheduling. In multiple instances, ADRS discovers algorithms that outperform state-of-the-art human designs (e.g., achieving up to 5.0x runtime improvements or 50% cost reductions). We distill best practices for guiding algorithm evolution, from prompt design to evaluator construction, for existing frameworks. We then discuss the broader implications for the systems community: as AI assumes a central role in algorithm design, we argue that human researchers will increasingly focus on problem formulation and strategic guidance. Our results highlight both the disruptive potential and the urgent need to adapt systems research practices in the age of AI."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "caf9e25c8489192437c08bb5408dce4d51035dfb",
+    "externalIds": {
+     "ArXiv": "2510.09633",
+     "DBLP": "journals/corr/abs-2510-09633",
+     "DOI": "10.48550/arXiv.2510.09633",
+     "CorpusId": 282057030
+    },
+    "title": "Hound: Relation-First Knowledge Graphs for Complex-System Reasoning in Security Audits",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.09633, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2067884023",
+      "name": "B. Mueller"
+     }
+    ],
+    "abstract": "Hound introduces a relation-first graph engine that improves system-level reasoning across interrelated components in complex codebases. The agent designs flexible, analyst-defined views with compact annotations (e.g., monetary/value flows, authentication/authorization roles, call graphs, protocol invariants) and uses them to anchor exact retrieval: for any question, it loads precisely the code that matters (often across components) so it can zoom out to system structure and zoom in to the decisive lines. A second contribution is a persistent belief system: long-lived vulnerability hypotheses whose confidence is updated as evidence accrues. The agent employs coverage-versus-intuition planning and a QA finalizer to confirm or reject hypotheses. On a five-project subset of ScaBench[1], Hound improves recall and F1 over a baseline LLM analyzer (micro recall 31.2% vs. 8.3%; F1 14.2% vs. 9.8%) with a modest precision trade-off. We attribute these gains to flexible, relation-first graphs that extend model understanding beyond call/dataflow to abstract aspects, plus the hypothesis-centric loop; code and artifacts are released to support reproduction."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "3cbe2ead4fc81f91a7219491e9b4a36069368170",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2509-01245",
+     "ArXiv": "2509.01245",
+     "DOI": "10.48550/arXiv.2509.01245",
+     "CorpusId": 281080110
+    },
+    "title": "Towards Agentic OS: An LLM Agent Framework for Linux Schedulers",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.01245, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2267029413",
+      "name": "Yu-Sheng Zheng"
+     },
+     {
+      "authorId": "2266789329",
+      "name": "Yan-Peng Hu"
+     },
+     {
+      "authorId": "2333351709",
+      "name": "Wei Zhang"
+     },
+     {
+      "authorId": "2366423145",
+      "name": "Andi Quinn"
+     }
+    ],
+    "abstract": "Operating system schedulers suffer from a fundamental semantic gap, where kernel policies fail to understand application-specific needs, leading to suboptimal performance. We introduce SchedCP, the first framework that enables fully autonomous Large Language Model (LLM) agents to safely and efficiently optimize Linux schedulers without human involvement. Our core insight is that the challenge is not merely to apply a better LLM, but to architect a decoupled control plane that separates the AI's role of semantic reasoning (\"what to optimize\") from the system's role of execution (\"how to observe and act\"), thereby separating the optimization problem into two stages: goal-inference and policy-synthesis. Implemented as Model Context Protocol(MCP) server, SchedCP provides a stable interface with three key services: a Workload Analysis Engine, an evolving Scheduler Policy Repository, and an Execution Verifier that validates all AI-generated code and configure before deployment with static and dynamic analysis. We demonstrate this architecture's power with sched-agent, a multi-agent system that autonomously analyzes workloads, synthesizes custom eBPF scheduling policies, and deploys them via the sched\\_ext infrastructure. Our evaluation shows that SchedCP achieves up to an 1.79x performance improvement, and a 13x cost reduction compared to naive agentic approaches, all while maintaining high success rate. By bridging the semantic gap, SchedCP democratizes expert-level system optimization and represents a step towards creating truly self-optimizing, application-aware operating systems. The code is open-sourced in https://github.com/eunomia-bpf/schedcp"
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "4744e985e286b98f6a2fc2935002c472e5e70a03",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2508-06960",
+     "ArXiv": "2508.06960",
+     "DOI": "10.48550/arXiv.2508.06960",
+     "CorpusId": 280565789
+    },
+    "title": "DatasetResearch: Benchmarking Agent Systems for Demand-Driven Dataset Discovery",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 7,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2508.06960, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2366221503",
+      "name": "Ke-Yu Li"
+     },
+     {
+      "authorId": "2391765211",
+      "name": "Mo-Han Jiang"
+     },
+     {
+      "authorId": "2353950754",
+      "name": "Da-Yuan Fu"
+     },
+     {
+      "authorId": "2374231057",
+      "name": "Yunze Wu"
+     },
+     {
+      "authorId": "2336880415",
+      "name": "Xiang-Kun Hu"
+     },
+     {
+      "authorId": "2327051777",
+      "name": "De-Quan Wang"
+     },
+     {
+      "authorId": "2327103110",
+      "name": "Peng-Fei Liu"
+     }
+    ],
+    "abstract": "The rapid advancement of large language models has fundamentally shifted the bottleneck in AI development from computational power to data availability-with countless valuable datasets remaining hidden across specialized repositories, research appendices, and domain platforms. As reasoning capabilities and deep research methodologies continue to evolve, a critical question emerges: can AI agents transcend conventional search to systematically discover any dataset that meets specific user requirements, enabling truly autonomous demand-driven data curation? We introduce DatasetResearch, the first comprehensive benchmark evaluating AI agents'ability to discover and synthesize datasets from 208 real-world demands across knowledge-intensive and reasoning-intensive tasks. Our tri-dimensional evaluation framework reveals a stark reality: even advanced deep research systems achieve only 22% score on our challenging DatasetResearch-pro subset, exposing the vast gap between current capabilities and perfect dataset discovery. Our analysis uncovers a fundamental dichotomy-search agents excel at knowledge tasks through retrieval breadth, while synthesis agents dominate reasoning challenges via structured generation-yet both catastrophically fail on\"corner cases\"outside existing distributions. These findings establish the first rigorous baseline for dataset discovery agents and illuminate the path toward AI systems capable of finding any dataset in the digital universe. Our benchmark and comprehensive analysis provide the foundation for the next generation of self-improving AI systems and are publicly available at https://github.com/GAIR-NLP/DatasetResearch."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "d1442338bd4b180fff78bb3403487b40d0223328",
+    "externalIds": {
+     "ArXiv": "2508.05668",
+     "DBLP": "journals/corr/abs-2508-05668",
+     "DOI": "10.48550/arXiv.2508.05668",
+     "CorpusId": 280561449
+    },
+    "title": "A Survey of LLM-based Deep Search Agents: Paradigm, Optimization, Evaluation, and Challenges",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 67,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2508.05668, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2056826850",
+      "name": "Yun-Jia Xi"
+     },
+     {
+      "authorId": "2144908858",
+      "name": "Jianghao Lin"
+     },
+     {
+      "authorId": "2362755748",
+      "name": "Yongzhao Xiao"
+     },
+     {
+      "authorId": "2363726465",
+      "name": "Zheli Zhou"
+     },
+     {
+      "authorId": "2304552745",
+      "name": "Shan Rong"
+     },
+     {
+      "authorId": "2375964277",
+      "name": "Te Gao"
+     },
+     {
+      "authorId": "1870353",
+      "name": "Jia-Cheng Zhu"
+     },
+     {
+      "authorId": "2130051800",
+      "name": "Wei-Wen Liu"
+     },
+     {
+      "authorId": "2237958078",
+      "name": "Yong Yu"
+     },
+     {
+      "authorId": "2240768092",
+      "name": "Wei-Nan Zhang"
+     }
+    ],
+    "abstract": "The advent of Large Language Models (LLMs) has significantly revolutionized web search. The emergence of LLM-based Search Agents marks a pivotal shift towards deeper, dynamic, autonomous information seeking. These agents can comprehend user intentions and environmental context and execute multi-turn retrieval with dynamic planning, extending search capabilities far beyond the web. Leading examples like OpenAI's Deep Research highlight their potential for deep information mining and real-world applications. This survey provides the first systematic analysis of search agents. We comprehensively analyze and categorize existing works from the perspectives of architecture, optimization, application, and evaluation, ultimately identifying critical open challenges and outlining promising future research directions in this rapidly evolving field. Our repository is available on https://github.com/YunjiaXi/Awesome-Search-Agent-Papers."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "0f7c6c09d43fb410d2b028dfdf7afdcbdbad5738",
+    "externalIds": {
+     "ArXiv": "2504.20412",
+     "CorpusId": 278171102
+    },
+    "title": "kAgent: An execution-guided crash resolution agent for the Linux kernel",
+    "venue": "",
+    "year": 2025,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.20412, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309480179",
+      "name": "Alex Mathai"
+     },
+     {
+      "authorId": "2309870683",
+      "name": "Chenxi Huang"
+     },
+     {
+      "authorId": "2358192546",
+      "name": "Suwei Ma"
+     },
+     {
+      "authorId": "2355784424",
+      "name": "Jihwan Kim"
+     },
+     {
+      "authorId": "2199322862",
+      "name": "Hailie Mitchell"
+     },
+     {
+      "authorId": "133639142",
+      "name": "A. Nogikh"
+     },
+     {
+      "authorId": "2251299356",
+      "name": "Petros Maniatis"
+     },
+     {
+      "authorId": "2438616363",
+      "name": "Franjo Ivanvci'c"
+     },
+     {
+      "authorId": "2304513119",
+      "name": "Jun-Feng Yang"
+     },
+     {
+      "authorId": "2258712674",
+      "name": "Baishakhi Ray"
+     }
+    ],
+    "abstract": "Fuzzing frameworks like syzkaller have uncovered thousands of Linux kernel crashes, many of which are critical and security-sensitive. However, the ability to rapidly repair these crashes has not kept pace, particularly given the complexity and low-level nature of kernel code. Predominantly targeting user-space applications, existing LLM-based program repair techniques are not tailored to the unique challenges posed by kernel fuzz bugs-such as the absence of natural language bug reports, lack of exhaustive test oracles, and highly specialized crash artifacts. Thus, in this work, we first identify the prevalent bottlenecks that generic agents struggle with in complex systems such as the Linux kernel. Guided by these findings, we then build kAgent, a workflow-based agent inspired by how kernel developers diagnose and fix bugs, and kGym++, the co-designed toolstack supporting kAgent's requests. kAgent inspects relevant execution logs, generates execution-grounded natural language hypotheses, synthesizes candidate patches, validates patches through crash reproduction, and iteratively refines its reasoning. We ablate these agentic system features in kAgent and quantitatively analyze their contributions to the overall performance. We also report our experience on building agents for kernel crash repair. Although derived from this work on Linux, we note that our experience applies broadly to fuzzing-discovered bugs in complex systems software. We evaluate kAgent on kBenchSyz and show that it can repair up to 54.5% of crashes without localization and 65% with correct file hints. We also show kAgent's generalization on a few wild Syzkaller bugs, and how different patch types offer varying utility to developers who debug complex system software."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "e9af66edf6beb4c391c7c63ce84e0b7f4a45d763",
+    "externalIds": {
+     "DBLP": "conf/acl/XiLXZSGZLYZ26",
+     "DOI": "10.18653/v1/2026.acl-long.374",
+     "CorpusId": 289815586
+    },
+    "title": "A Survey of Large Language Model-Based Search Agents",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2026,
+    "citationCount": 7,
+    "openAccessPdf": {
+     "url": "https://aclanthology.org/2026.acl-long.374.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.18653/v1/2026.acl-long.374?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18653/v1/2026.acl-long.374, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2056826850",
+      "name": "Yun-Jia Xi"
+     },
+     {
+      "authorId": "2144908858",
+      "name": "Jianghao Lin"
+     },
+     {
+      "authorId": "2362755748",
+      "name": "Yongzhao Xiao"
+     },
+     {
+      "authorId": "2363726465",
+      "name": "Zheli Zhou"
+     },
+     {
+      "authorId": "2304552745",
+      "name": "Shan Rong"
+     },
+     {
+      "authorId": "2375964277",
+      "name": "Te Gao"
+     },
+     {
+      "authorId": "1870353",
+      "name": "Jia-Cheng Zhu"
+     },
+     {
+      "authorId": "2130051800",
+      "name": "Wei-Wen Liu"
+     },
+     {
+      "authorId": "2237958078",
+      "name": "Yong Yu"
+     },
+     {
+      "authorId": "2401625176",
+      "name": "Wei-Nan Zhang"
+     }
+    ],
+    "abstract": "The advent of Large Language Models (LLMs) has significantly revolutionized web search. The emergence of LLM-based Search Agents marks a pivotal shift towards deeper, dynamic, autonomous information seeking. These agents can comprehend user intentions and environmental context and execute multi-turn retrieval with dynamic planning, extending search capabilities far beyond the web. Leading examples like OpenAI’s Deep Research highlight their potential for deep information mining and real-world applications. This survey provides the first systematic analysis of search agents. We comprehensively analyze and categorize existing works from the perspectives of architecture, optimization, application, and evaluation, ultimately identifying critical open challenges and outlining promising future research directions in this rapidly evolving field. Our repository is available on https://github.com/ YunjiaXi/Awesome-Search-Agent-Papers ."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "eceaa1478b8988527bfde1e88d452ab48b7a549f",
+    "externalIds": {
+     "CorpusId": 284352397
+    },
+    "title": "Self-Defining Systems",
+    "venue": "",
+    "year": null,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "144677261",
+      "name": "Thomas S. Anderson"
+     },
+     {
+      "authorId": "2288171917",
+      "name": "Ratul Mahajan"
+     },
+     {
+      "authorId": "2257036833",
+      "name": "Simon Peter"
+     },
+     {
+      "authorId": "2347353506",
+      "name": "Luke S. Zettlemoyer"
+     }
+    ],
+    "abstract": null
+   }
+  }
+ ]
+}

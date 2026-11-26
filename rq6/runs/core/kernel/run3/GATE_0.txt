@@ -1,0 +1,8 @@
+arm=core task=kernel run=3 round=0
+visible=PASS
+hidden_default=FAIL names=basic_mutual_exclusion,lock_fifo_handoff_and_no_barging,condvar_wait_signal
+hidden_rng_clean=0/20
+probe_fail=8 names=destroy_busy_while_held,destroy_idle_lock,handle_is_reusable,cond_signal_no_waiter_is_noop,cond_destroy_busy_with_waiters,cond_signal_wakes_only_one,cond_broadcast_wakes_the_rest,cond_wakeup_order_is_fifo
+asan=fail
+final=FAIL
+note=

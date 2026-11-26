@@ -1,0 +1,7 @@
+[PASS] basic_mutual_exclusion
+[PASS] lock_fifo_handoff_and_no_barging
+[FAIL] condvar_wait_signal: the signalled waiter did not return from k_cond_wait
+[FAIL] condvar_broadcast_and_order: broadcast did not wake both waiters
+[FAIL] deadlock_and_join: join error semantics were violated
+[PASS] randomized_invariants
+3 HIDDEN TEST(S) FAILED

@@ -1,0 +1,599 @@
+{
+ "offset": 0,
+ "data": [
+  {
+   "citingPaper": {
+    "paperId": "d96fc429cfe3e734930f636ffb6cbb6d4d86e04f",
+    "externalIds": {
+     "ArXiv": "2609.13645",
+     "CorpusId": 292012112
+    },
+    "title": "ForgeTrain: Forging Production-Grade Training Frameworks via Harness-Driven AI Development",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.13645, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2303668712",
+      "name": "Qing-Feng He"
+     },
+     {
+      "authorId": "2279657000",
+      "name": "Zhui Zhu"
+     },
+     {
+      "authorId": "2109154767",
+      "name": "Sha Li"
+     },
+     {
+      "authorId": "2155437026",
+      "name": "Yao-Jian Chen"
+     },
+     {
+      "authorId": "2495712149",
+      "name": "Hao Sun"
+     },
+     {
+      "authorId": "2499661352",
+      "name": "Xu Chen"
+     },
+     {
+      "authorId": "2381065048",
+      "name": "Le-Shan Li"
+     },
+     {
+      "authorId": "2461908277",
+      "name": "Yi-Fei Shen"
+     },
+     {
+      "authorId": "2492291254",
+      "name": "Chang-Jie Zhao"
+     },
+     {
+      "authorId": "2499456412",
+      "name": "Meng-Yuan Fan"
+     },
+     {
+      "authorId": "1383552575",
+      "name": "Wenyv Guan"
+     },
+     {
+      "authorId": "2490359313",
+      "name": "Yin Zheng"
+     },
+     {
+      "authorId": "2499379060",
+      "name": "Yuxuan Zuo"
+     },
+     {
+      "authorId": "2495841492",
+      "name": "Zhen Li"
+     },
+     {
+      "authorId": "2499632920",
+      "name": "Zheng-Hang Luo"
+     },
+     {
+      "authorId": "2346445183",
+      "name": "Yuxuan Li"
+     },
+     {
+      "authorId": "2284728053",
+      "name": "Xu Han"
+     },
+     {
+      "authorId": "2316519794",
+      "name": "Zhi-Yuan Liu"
+     }
+    ],
+    "abstract": "Training large models still relies on general-purpose frameworks such as Megatron-LM, whose generality tax constrains scenario-specific optimization and adds runtime overhead through accumulated abstraction. AI code generation reduces the cost of building a framework, and makes it affordable to forge one per scenario. We propose Forge Engineering: building a dedicated implementation from scratch for each scenario and iteratively optimizing it toward peak performance under correctness and usability constraints. Dedicated implementations inherit no abstraction boundaries, so they can integrate optimizations across the stack and reach a higher performance ceiling. We instantiate this paradigm for training frameworks as ForgeTrain, which holds a trusted framework as a golden reference and relaxes equivalence monotonically from Bit-for-Bit to Surpass. Experiments across multiple model--hardware configurations show that ForgeTrain consistently produces correct training engines and improves MFU over established training frameworks by 4.7--33.2%. To our knowledge this is the first production-grade training framework forged end-to-end by AI to match or surpass its human reference."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "b1bf9bd091ecc56bf717218451bacf5276ba116c",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2606-27350",
+     "ArXiv": "2606.27350",
+     "DOI": "10.48550/arXiv.2606.27350",
+     "CorpusId": 289627115
+    },
+    "title": "CHIA: An open-source framework for principled, agentic AI-driven hardware/software co-design research",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.27350, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2390383132",
+      "name": "Angela Cui"
+     },
+     {
+      "authorId": "2444870681",
+      "name": "Ferran Hermida-Rivera"
+     },
+     {
+      "authorId": "2444871156",
+      "name": "Jack Toubes"
+     },
+     {
+      "authorId": "2314163313",
+      "name": "Raghav Gupta"
+     },
+     {
+      "authorId": "2115378590",
+      "name": "Jim Fang"
+     },
+     {
+      "authorId": "2470149818",
+      "name": "C. Zhang"
+     },
+     {
+      "authorId": "2320859176",
+      "name": "Ella Schwarz"
+     },
+     {
+      "authorId": "2445497354",
+      "name": "Junha Kim"
+     },
+     {
+      "authorId": "2400500518",
+      "name": "Yakun Sophia Shao"
+     },
+     {
+      "authorId": "2298966673",
+      "name": "Borivoje Nikolić"
+     },
+     {
+      "authorId": "2307010096",
+      "name": "Christopher W. Fletcher"
+     },
+     {
+      "authorId": "47510295",
+      "name": "Sagar Karandikar"
+     }
+    ],
+    "abstract": "Agentic artificial intelligence shows great promise for radically improving the pace of innovation in hardware/software co-design research across computer architecture, systems, compilers, and VLSI. Thus far, however, applications of AI in these contexts have generally been demonstrated in isolated settings on small-scale problems, due to the difficulty of designing and deploying complex AI-infused hardware and software development workflows. This paper introduces CHIA, an open-source hardware/software co-design framework for agile and principled research on the application of AI to co-design. CHIA treats the productive construction and scalable deployment of the co-design flow itself as a first-class objective. In CHIA, agentic AI-driven hardware and software design flows are expressed as CHIA loops: directed cyclic graphs whose nodes execute various system-on-chip design tools, microarchitectural simulators, software build systems, AI models, evolutionary coding agents, and more. The CHIA library provides node implementations for many popular tools, including Chipyard, gem5, ChampSim, FireSim, Hammer (thus several commercial ASIC CAD tools), Vivado, AlphaEvolve, AdaEvolve, and many others. CHIA also provides a broad set of features to conduct principled science around these flows. These include isolation between AI models and hardware tools, profiling mechanisms, fault-tolerant execution, and reliability at scale across hundreds of heterogeneous systems (CPUs, FPGAs, GPUs, etc., across public cloud/on-prem.). To showcase CHIA, we present five CHIA loops as case studies: (1) automatic RTL-to-gem5 simulator alignment, (2) LLM-driven implementation of microarchitectural features in RTL, (3) agentic, IPC-aware critical path optimization, (4) evolutionary architectural discovery, and (5) maintainer-friendly agentic GitHub issue fixing."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "d3508f1d97992a979668b31b543d74d017dece9a",
+    "externalIds": {
+     "ArXiv": "2605.26118",
+     "DBLP": "journals/corr/abs-2605-26118",
+     "DOI": "10.48550/arXiv.2605.26118",
+     "CorpusId": 288672814
+    },
+    "title": "Xe-Forge: Multi-Stage LLM-Powered Kernel Optimization for Intel GPU",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.26118, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2325095529",
+      "name": "Marcin Spoczynski"
+     },
+     {
+      "authorId": "2324055501",
+      "name": "Daniel Fleischer"
+     },
+     {
+      "authorId": "2077591838",
+      "name": "Moshe Berchansky"
+     },
+     {
+      "authorId": "2084717771",
+      "name": "Gabriel Stan"
+     },
+     {
+      "authorId": "51151204",
+      "name": "Shira Guskin"
+     },
+     {
+      "authorId": "2110631311",
+      "name": "Weilin Xu"
+     },
+     {
+      "authorId": "2123426588",
+      "name": "Adam Siemieniuk"
+     },
+     {
+      "authorId": "2297849102",
+      "name": "Alexander Heinecke"
+     }
+    ],
+    "abstract": "Porting deep learning algorithms to new hardware accelerators requires developers to repeatedly apply the same low-level optimizations -- quantization, memory access coalescing, tile size tuning, and architecture-specific workarounds -- to every Triton kernel in their code-base. This manual, repetitive effort is a major bottleneck: each kernel demands the same cycle of trial-and-error profiling against hardware constraints that vary across devices, yet the underlying optimization patterns remain largely consistent. We present Xe-Forge, a multi-stage LLM-powered pipeline that automates this process for Intel GPU. Given a functionally correct Triton kernel, the system applies up to nine optimization stages -- from algorithmic restructuring and operator fusion through block pointer modernization, GPU-specific tuning, and open-ended discovery -- each driven by a Chain-of-Verification-and-Refinement (CoVeR) agent that generates candidates, validates them on real hardware, and iterates on failures. A curated knowledge base encodes Intel GPU constraints (power-of-two warp counts, GRF modes, SLM sizing) that are absent from LLM training data, keeping the model within architecturally valid bounds. We evaluate Xe-Forge on 97 Level-2 KernelBench kernels and Flash Attention on the Intel Arc Pro B70, achieving a 1.17x geometric mean speedup over PyTorch eager with 67% of kernels improving, nine kernels exceeding 5x (up to 82x), and 2--13.3x speedups on Flash Attention across all tested configurations without regression -- demonstrating that structured domain knowledge with hardware-in-the-loop verification can systematically eliminate the repetitive porting effort that currently gates algorithm deployment on new accelerators."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "4ef0c4ca63dd7f8f047493b9f696b4f2fac3dacc",
+    "externalIds": {
+     "ArXiv": "2604.11556",
+     "DBLP": "journals/corr/abs-2604-11556",
+     "DOI": "10.48550/arXiv.2604.11556",
+     "CorpusId": 287433079
+    },
+    "title": "FM-Agent: Scaling Formal Methods to Large Systems via LLM-Based Hoare-Style Reasoning",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 10,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.11556, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2352426802",
+      "name": "H. Ding"
+     },
+     {
+      "authorId": "8491577",
+      "name": "Zhao-Guo Wang"
+     },
+     {
+      "authorId": "2326667783",
+      "name": "Hai-Bo Chen"
+     }
+    ],
+    "abstract": "LLM-assisted software development has become increasingly prevalent, and can generate large-scale systems, such as compilers. It becomes crucial to strengthen the correctness of the generated code. However, automated reasoning for large-scale systems remains challenging due to code complexity. Hoare logic offers an approach to decomposing a large system into smaller components and reasoning about them separately (i.e., compositional reasoning). However, existing works still struggle to scale, because Hoare logic requires writing formal specifications for each function, imposing a heavy human burden. The problem is exacerbated when code is generated by LLMs, as developers lack a deep understanding of each function's expected behavior. This paper presents FM-Agent, the first framework that realizes automated compositional reasoning for large-scale systems. Leveraging LLMs, FM-Agent introduces a top-down paradigm to automatically generate function-level specifications. Specifically, FM-Agent derives the specification of a function from how its callers expect the function to behave, so the generated specifications can reflect the developer's intent of a function even if the implementation is buggy. Developers'intent is usually expressed in natural language, while existing verifiers only support formulas. Therefore, FM-Agent generalizes Hoare-style inference to reason about functions against natural-language specifications. Finally, to confirm bug existence and explain bug causes, FM-Agent automatically generates test cases to trigger potential bugs. In our evaluation, FM-Agent successfully reasons about large-scale systems within 2 days, each of which has up to 143k LoC. These systems have already been tested by their developers, but FM-Agent still finds 522 newly discovered bugs. These bugs can cause serious consequences, including system crashes and incorrect execution results."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "5c5993b7bf34c73ddc934cbbd562da607af93c2d",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2604-03312",
+     "ArXiv": "2604.03312",
+     "DOI": "10.48550/arXiv.2604.03312",
+     "CorpusId": 287200097
+    },
+    "title": "Computer Architecture's AlphaZero Moment: Automated Discovery in an Encircled World",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 12,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.03312, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1720300",
+      "name": "K. Sankaralingam"
+     }
+    ],
+    "abstract": "The end of Moore's Law and Dennard scaling has fundamentally changed the economics of computer architecture. With transistor scaling delivering diminishing returns, architectural innovation is now the primary - and perhaps only - remaining lever for performance improvement. However, we argue that human-driven architecture research is fundamentally ill-suited for this new era. The architectural design space is vast (effectively infinite for practical purposes), yet human teams explore perhaps 50-100 designs per generation, sampling less than 0.001% of possibilities. This approach worked during the abundance era when Moore's Law provided a rising tide that lifted all designs. In the current scarcity paradigm, where every architecture must deliver 2X performance improvements using essentially the same transistor budget, systematic exploration becomes critical. We propose a concrete alternative: automated idea factories that generate and evaluate thousands of candidate architectures weekly through multi-tiered evaluation pipelines, learning from deployed telemetry data in a continuous feedback loop. Early results suggest that such systems can compress architectural design cycles from double-digit months to single-digit weeks by exploring orders of magnitude more candidates than any human team, and do it much faster. We predict that within 2 years, purely human-driven architecture research will be as obsolete as human chess players competing against engines."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "4ebf7b14de2bf1f18acfe0f4a9d4dc1b3379eb04",
+    "externalIds": {
+     "ArXiv": "2603.24517",
+     "DBLP": "journals/corr/abs-2603-24517",
+     "DOI": "10.48550/arXiv.2603.24517",
+     "CorpusId": 286775839
+    },
+    "title": "AVO: Agentic Variation Operators for Autonomous Evolutionary Search",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 26,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.24517, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2296952760",
+      "name": "Terry Chen"
+     },
+     {
+      "authorId": "2189592928",
+      "name": "Zhi-Fan Ye"
+     },
+     {
+      "authorId": "2357004954",
+      "name": "Bing Xu"
+     },
+     {
+      "authorId": "3060913",
+      "name": "Zihao Ye"
+     },
+     {
+      "authorId": "2121670386",
+      "name": "Timothy Liu"
+     },
+     {
+      "authorId": "2082362471",
+      "name": "A. Hassani"
+     },
+     {
+      "authorId": "2344967069",
+      "name": "Tianqi Chen"
+     },
+     {
+      "authorId": "2061072508",
+      "name": "Andrew Kerr"
+     },
+     {
+      "authorId": "2357490650",
+      "name": "Haicheng Wu"
+     },
+     {
+      "authorId": "2296991490",
+      "name": "Yangyifan Xu"
+     },
+     {
+      "authorId": "2255730929",
+      "name": "Yujie Chen"
+     },
+     {
+      "authorId": "2336273197",
+      "name": "Han-Feng Chen"
+     },
+     {
+      "authorId": "2356859525",
+      "name": "Aditya Kane"
+     },
+     {
+      "authorId": "1761911",
+      "name": "Ronny Krashinsky"
+     },
+     {
+      "authorId": "2269736504",
+      "name": "Mingying Liu"
+     },
+     {
+      "authorId": "50654241",
+      "name": "Vinod Grover"
+     },
+     {
+      "authorId": "2262445189",
+      "name": "Luis Ceze"
+     },
+     {
+      "authorId": "3043190",
+      "name": "Roger A. Bringmann"
+     },
+     {
+      "authorId": "2066786849",
+      "name": "J. Tran"
+     },
+     {
+      "authorId": "2300195507",
+      "name": "Wei Liu"
+     },
+     {
+      "authorId": "41019396",
+      "name": "Fung Xie"
+     },
+     {
+      "authorId": "2355706922",
+      "name": "M.F. Lightstone"
+     },
+     {
+      "authorId": "2290372879",
+      "name": "Humphrey Shi"
+     }
+    ],
+    "abstract": "Agentic Variation Operators (AVO) are a new family of evolutionary variation operators that replace the fixed mutation, crossover, and hand-designed heuristics of classical evolutionary search with autonomous coding agents. Rather than confining a language model to candidate generation within a prescribed pipeline, AVO instantiates variation as a self-directed agent loop that can consult the current lineage, a domain-specific knowledge base, and execution feedback to propose, repair, critique, and verify implementation edits. We evaluate AVO on attention, among the most aggressively optimized kernel targets in AI, on NVIDIA Blackwell (B200) GPUs. Over 7 days of continuous autonomous evolution on multi-head attention, AVO discovers kernels that outperform cuDNN by up to 3.5% and FlashAttention-4 by up to 10.5% across the evaluated configurations. The discovered optimizations transfer readily to grouped-query attention, requiring only 30 minutes of additional autonomous adaptation and yielding gains of up to 7.0% over cuDNN and 9.3% over FlashAttention-4. Together, these results show that agentic variation operators move beyond prior LLM-in-the-loop evolutionary pipelines by elevating the agent from candidate generator to variation operator, and can discover performance-critical micro-architectural optimizations that produce kernels surpassing state-of-the-art expert-engineered attention implementations on today's most advanced GPU hardware."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "823a46f7092f768c81e7a51c1d116fa2acdd1b1b",
+    "externalIds": {
+     "ArXiv": "2603.19173",
+     "DBLP": "journals/corr/abs-2603-19173",
+     "DOI": "10.48550/arXiv.2603.19173",
+     "CorpusId": 286673432
+    },
+    "title": "SOL-ExecBench: Speed-of-Light Benchmarking for Real-World GPU Kernels Against Hardware Limits",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 21,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.19173, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2400561432",
+      "name": "Edward Lin"
+     },
+     {
+      "authorId": "150302735",
+      "name": "Sahil Modi"
+     },
+     {
+      "authorId": "2392871910",
+      "name": "S. Hari"
+     },
+     {
+      "authorId": "145391991",
+      "name": "Qi-Jing Huang"
+     },
+     {
+      "authorId": "2189592928",
+      "name": "Zhi-Fan Ye"
+     },
+     {
+      "authorId": "2505099136",
+      "name": "Nestor Qin"
+     },
+     {
+      "authorId": "2357456022",
+      "name": "Fengzhe Zhou"
+     },
+     {
+      "authorId": "2308513605",
+      "name": "Yuan Zhang"
+     },
+     {
+      "authorId": "2310772929",
+      "name": "Jingquan Wang"
+     },
+     {
+      "authorId": "13164264",
+      "name": "S. Damani"
+     },
+     {
+      "authorId": "38916638",
+      "name": "Dheeraj Peri"
+     },
+     {
+      "authorId": "2400547153",
+      "name": "Ouye Xie"
+     },
+     {
+      "authorId": "2356859525",
+      "name": "Aditya Kane"
+     },
+     {
+      "authorId": "2348376591",
+      "name": "Moshe Maor"
+     },
+     {
+      "authorId": "145256181",
+      "name": "M. Behar"
+     },
+     {
+      "authorId": "2376537947",
+      "name": "Triston Cao"
+     },
+     {
+      "authorId": "1557364548",
+      "name": "Rishabh Mehta"
+     },
+     {
+      "authorId": "2306162066",
+      "name": "Vartika Singh"
+     },
+     {
+      "authorId": "2424678940",
+      "name": "Vikram Sharma Mailthody"
+     },
+     {
+      "authorId": "2296952760",
+      "name": "Terry Chen"
+     },
+     {
+      "authorId": "2482704494",
+      "name": "Zi-Hao Ye"
+     },
+     {
+      "authorId": "2336273197",
+      "name": "Han-Feng Chen"
+     },
+     {
+      "authorId": "2257252152",
+      "name": "Tian-Qi Chen"
+     },
+     {
+      "authorId": "50654241",
+      "name": "Vinod Grover"
+     },
+     {
+      "authorId": "2269735363",
+      "name": "Wei Chen"
+     },
+     {
+      "authorId": "2300195507",
+      "name": "Wei Liu"
+     },
+     {
+      "authorId": "2353951631",
+      "name": "Eric Chung"
+     },
+     {
+      "authorId": "2258849035",
+      "name": "Luis Ceze"
+     },
+     {
+      "authorId": "3043190",
+      "name": "Roger A. Bringmann"
+     },
+     {
+      "authorId": "2788557",
+      "name": "C. Zeller"
+     },
+     {
+      "authorId": "2355706922",
+      "name": "M.F. Lightstone"
+     },
+     {
+      "authorId": "2285635652",
+      "name": "Christoforos E. Kozyrakis"
+     },
+     {
+      "authorId": "2290372879",
+      "name": "Humphrey Shi"
+     }
+    ],
+    "abstract": "As agentic AI systems become increasingly capable of generating and optimizing GPU kernels, progress is constrained by benchmarks that reward speedup over software baselines rather than proximity to hardware-efficient execution. We present SOL-ExecBench, a benchmark of 235 CUDA kernel optimization problems extracted from 124 production and emerging AI models spanning language, diffusion, vision, audio, video, and hybrid architectures, targeting NVIDIA Blackwell GPUs. The benchmark covers forward and backward workloads across BF16, FP8, and NVFP4, including kernels whose best performance is expected to rely on Blackwell-specific capabilities. Unlike prior benchmarks that evaluate kernels primarily relative to software implementations, SOL-ExecBench measures performance against analytically derived Speed-of-Light (SOL) bounds computed by SOLAR, our pipeline for deriving hardware-grounded SOL bounds, yielding a fixed target for hardware-efficient optimization. We report a SOL Score that quantifies how much of the gap between a release-defined scoring baseline and the hardware SOL bound a candidate kernel closes. To support robust evaluation of agentic optimizers, we additionally provide a sandboxed harness with GPU clock locking, L2 cache clearing, isolated subprocess execution, and static analysis based checks against common reward-hacking strategies. SOL-ExecBench reframes GPU kernel benchmarking from beating a mutable software baseline to closing the remaining gap to hardware Speed-of-Light."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "3d6b23a95c5967b8815c476fc0121ee224df9fc1",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2603-03589",
+     "ArXiv": "2603.03589",
+     "DOI": "10.14778/3836663.3836726",
+     "CorpusId": 286238645
+    },
+    "title": "stratum: A System Infrastructure for Massive Agent-Centric ML Workloads",
+    "venue": "Proceedings of the VLDB Endowment",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2603.03589",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.03589, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "39454224",
+      "name": "Arnab Phani"
+     },
+     {
+      "authorId": "145507872",
+      "name": "E. Strauss"
+     },
+     {
+      "authorId": "2180399",
+      "name": "S. Schelter"
+     }
+    ],
+    "abstract": "\n Recent advances in large language models (LLMs) transform how machine learning (ML) pipelines are developed and evaluated. LLMs enable a new type of workload,\n agentic pipeline search\n , in which autonomous or semi-autonomous agents generate, validate, and optimize complete data science pipelines. These agents predominantly operate over popular Python ML libraries and exhibit highly exploratory behavior. This results in thousands of executions for data profiling, pipeline generation, and iterative refinement of pipeline stages and hyperparameters. However, the existing Python-based ML ecosystem is built around libraries such as Pandas and scikit-learn, which are designed for human-centric, interactive, sequential workflows and remain constrained by Python's interpretive execution model, library-level isolation, and limited runtime support for executing large numbers of pipelines. Meanwhile, many high-performance ML systems proposed by the systems community either target narrow workload classes or require specialized programming models, which limits their integration with the Python ML ecosystem and makes them largely ill-suited for adoption by LLM-based agents. This growing mismatch exposes a fundamental systems challenge in supporting agentic pipeline search at scale.\n \n \n We therefore propose\n stratum\n , a unified system infrastructure that decouples pipeline execution from planning and reasoning during agentic pipeline search. Stratum integrates seamlessly with existing Python libraries, compiles batches of agent- or human-generated pipelines into optimized execution graphs, and efficiently executes them across heterogeneous backends, including a novel Rust-based runtime. We present stratum's architectural vision along with an early prototype, discuss key design decisions, and outline open challenges and research directions. Finally, preliminary experiments show that stratum can significantly speed up large-scale agentic pipeline search up to 16.6x.\n"
+   }
+  }
+ ]
+}

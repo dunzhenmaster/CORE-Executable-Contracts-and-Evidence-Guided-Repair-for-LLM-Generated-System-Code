@@ -1,0 +1,2275 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.16941, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?",
+  "authors": [
+   {
+    "authorId": "2386498132",
+    "name": "Xiang Deng"
+   },
+   {
+    "authorId": "1380616323",
+    "name": "J. Da"
+   },
+   {
+    "authorId": "1471880756",
+    "name": "Edwin Pan"
+   },
+   {
+    "authorId": "2340248767",
+    "name": "Yan He"
+   },
+   {
+    "authorId": "2381371061",
+    "name": "Charles Ide"
+   },
+   {
+    "authorId": "2398808481",
+    "name": "Kanak Garg"
+   },
+   {
+    "authorId": "2332553572",
+    "name": "Niklas Lauffer"
+   },
+   {
+    "authorId": "2381371974",
+    "name": "Andrew Park"
+   },
+   {
+    "authorId": "2381371331",
+    "name": "Nitin Pasari"
+   },
+   {
+    "authorId": "2381372289",
+    "name": "Chetan Rane"
+   },
+   {
+    "authorId": "2381370727",
+    "name": "Karmini Sampath"
+   },
+   {
+    "authorId": "2381372744",
+    "name": "Maya Krishnan"
+   },
+   {
+    "authorId": "2165304339",
+    "name": "Srivatsa Kundurthy"
+   },
+   {
+    "authorId": "2265402399",
+    "name": "Sean M. Hendryx"
+   },
+   {
+    "authorId": "2377734144",
+    "name": "Zifan Wang"
+   },
+   {
+    "authorId": "1788308",
+    "name": "Vijay Bharadwaj"
+   },
+   {
+    "authorId": "118355321",
+    "name": "Jeffery E. Holm"
+   },
+   {
+    "authorId": null,
+    "name": "Raja Aluri"
+   },
+   {
+    "authorId": "2377839200",
+    "name": "Chen Bo Calvin Zhang"
+   },
+   {
+    "authorId": "2265404527",
+    "name": "Noah Jacobson"
+   },
+   {
+    "authorId": "2372476227",
+    "name": "Bing Liu"
+   },
+   {
+    "authorId": "2381371793",
+    "name": "Brad Kenstler"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "67e8bbfdd81b5fb93e16680cf934267cb8e1c282",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2507-12415",
+     "ArXiv": "2507.12415",
+     "DOI": "10.48550/arXiv.2507.12415",
+     "CorpusId": 280297994
+    },
+    "title": "SWE-Perf: Can Language Models Optimize Code Performance on Real-World Repositories?",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 48,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.12415, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2348725220",
+      "name": "Xinyi He"
+     },
+     {
+      "authorId": "2301197322",
+      "name": "Qian Liu"
+     },
+     {
+      "authorId": "2362652887",
+      "name": "Mingzhe Du"
+     },
+     {
+      "authorId": "2356792115",
+      "name": "Lin Yan"
+     },
+     {
+      "authorId": "2376463013",
+      "name": "Zhijie Fan"
+     },
+     {
+      "authorId": "2261394934",
+      "name": "Yiming Huang"
+     },
+     {
+      "authorId": "2490359313",
+      "name": "Yin Zheng"
+     },
+     {
+      "authorId": "2184090239",
+      "name": "Zejian Yuan"
+     },
+     {
+      "authorId": "2356479376",
+      "name": "Zejun Ma"
+     }
+    ],
+    "abstract": "Code performance optimization is paramount in real-world software engineering and critical for production-level systems. While Large Language Models (LLMs) have demonstrated impressive capabilities in code generation and bug fixing, their proficiency in enhancing code performance at the repository level remains largely unexplored. To address this gap, we introduce SWE-Perf, the first benchmark specifically designed to systematically evaluate LLMs on code performance optimization tasks within authentic repository contexts. SWE-Perf comprises 140 carefully curated instances, each derived from performance-improving pull requests from popular GitHub repositories. Each benchmark instance includes the relevant codebase, target functions, performance-related tests, expert-authored patches, and executable environments. Through a comprehensive evaluation of representative methods that span file-level and repo-level approaches (e.g., Agentless and OpenHands), we reveal a substantial capability gap between existing LLMs and expert-level optimization performance, highlighting critical research opportunities in this emerging field."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6f385038c0ab31215974e77dc63dea4127a89b08",
+    "externalIds": {
+     "ArXiv": "2506.11425",
+     "DBLP": "journals/corr/abs-2506-11425",
+     "DOI": "10.48550/arXiv.2506.11425",
+     "CorpusId": 279391657
+    },
+    "title": "Agent-RLVR: Training Software Engineering Agents via Guidance and Environment Rewards",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 45,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.11425, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1380616323",
+      "name": "J. Da"
+     },
+     {
+      "authorId": "2384698966",
+      "name": "Clinton Wang"
+     },
+     {
+      "authorId": "2386498132",
+      "name": "Xiang Deng"
+     },
+     {
+      "authorId": "2312339497",
+      "name": "Yuntao Ma"
+     },
+     {
+      "authorId": "2023731811",
+      "name": "Nikhil Barhate"
+     },
+     {
+      "authorId": "2265402399",
+      "name": "Sean M. Hendryx"
+     }
+    ],
+    "abstract": "Reinforcement Learning from Verifiable Rewards (RLVR) has been widely adopted as the de facto method for enhancing the reasoning capabilities of large language models and has demonstrated notable success in verifiable domains like math and competitive programming tasks. However, the efficacy of RLVR diminishes significantly when applied to agentic environments. These settings, characterized by multi-step, complex problem solving, lead to high failure rates even for frontier LLMs, as the reward landscape is too sparse for effective model training via conventional RLVR. In this work, we introduce Agent-RLVR, a framework that makes RLVR effective in challenging agentic settings, with an initial focus on software engineering tasks. Inspired by human pedagogy, Agent-RLVR introduces agent guidance, a mechanism that actively steers the agent towards successful trajectories by leveraging diverse informational cues. These cues, ranging from high-level strategic plans to dynamic feedback on the agent's errors and environmental interactions, emulate a teacher's guidance, enabling the agent to navigate difficult solution spaces and promotes active self-improvement via additional environment exploration. In the Agent-RLVR training loop, agents first attempt to solve tasks to produce initial trajectories, which are then validated by unit tests and supplemented with agent guidance. Agents then reattempt with guidance, and the agent policy is updated with RLVR based on the rewards of these guided trajectories. Agent-RLVR elevates the pass@1 performance of Qwen-2.5-72B-Instruct from 9.4% to 22.4% on SWE-Bench Verified. We find that our guidance-augmented RLVR data is additionally useful for test-time reward model training, shown by further boosting pass@1 to 27.8%. Agent-RLVR lays the groundwork for training agents with RLVR in complex, real-world environments where conventional RL methods struggle."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ad6482acfc6678be76068a5476bf096b73c8bcb6",
+    "externalIds": {
+     "DBLP": "conf/nips/ZhangHZKLXWWHFN25",
+     "ArXiv": "2505.23419",
+     "DOI": "10.48550/arXiv.2505.23419",
+     "CorpusId": 278996246
+    },
+    "title": "SWE-bench Goes Live!",
+    "venue": "Neural Information Processing Systems",
+    "year": 2025,
+    "citationCount": 85,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.23419, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2342190879",
+      "name": "Linghao Zhang"
+     },
+     {
+      "authorId": "2268726648",
+      "name": "Shilin He"
+     },
+     {
+      "authorId": "2479012273",
+      "name": "Chao-Yun Zhang"
+     },
+     {
+      "authorId": "2278791992",
+      "name": "Yu Kang"
+     },
+     {
+      "authorId": "2132475886",
+      "name": "Bo-Wen Li"
+     },
+     {
+      "authorId": "2304273530",
+      "name": "Cheng-Xing Xie"
+     },
+     {
+      "authorId": "2316015652",
+      "name": "Jun-Hao Wang"
+     },
+     {
+      "authorId": "2259909300",
+      "name": "Maoquan Wang"
+     },
+     {
+      "authorId": "2260263643",
+      "name": "Yu-Fan Huang"
+     },
+     {
+      "authorId": "2364702995",
+      "name": "Sheng-Yu Fu"
+     },
+     {
+      "authorId": "3318884",
+      "name": "Elsie Nallipogu"
+     },
+     {
+      "authorId": "2303522901",
+      "name": "Qing-Wei Lin"
+     },
+     {
+      "authorId": "2068876376",
+      "name": "Yingnong Dang"
+     },
+     {
+      "authorId": "2336867866",
+      "name": "Saravan Rajmohan"
+     },
+     {
+      "authorId": "2479532776",
+      "name": "Yu-Dong Zhang"
+     }
+    ],
+    "abstract": "The issue-resolving task, where a model generates patches to fix real-world bugs, has emerged as a critical benchmark for evaluating the capabilities of large language models (LLMs). While SWE-bench and its variants have become standard in this domain, they suffer from key limitations: they have not been updated since their initial releases, cover a narrow set of repositories, and depend heavily on manual effort for instance construction and environment setup. These factors hinder scalability and introduce risks of overfitting and data contamination. In this work, we present SWE-bench-Live, a live-updatable benchmark designed to overcome these challenges. Our initial release consists of 1,319 tasks derived from real GitHub issues created since 2024, spanning 93 repositories. Each task is accompanied by a dedicated Docker image to ensure reproducible execution. Central to our benchmark is \\method, an automated curation pipeline that streamlines the entire process from instance creation to environment setup, removing manual bottlenecks and enabling scalability and continuous updates. We evaluate a range of state-of-the-art agent frameworks and LLMs on SWE-bench-Live, revealing a substantial performance gap compared to static benchmarks like SWE-bench, even under controlled evaluation conditions. To better understand this discrepancy, we perform detailed analyses across repository origin, issue recency, and task difficulty. By providing a fresh, diverse, and executable benchmark grounded in live repository activity, SWE-bench-Live facilitates rigorous, contamination-resistant evaluation of LLMs and agents in dynamic, real-world software development settings."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2b4aab99b67027083ca7269b8b3d01aa4867b3a4",
+    "externalIds": {
+     "DBLP": "conf/nips/ZanHLCXZLLCZLXC25",
+     "ArXiv": "2504.02605",
+     "DOI": "10.48550/arXiv.2504.02605",
+     "CorpusId": 277510042
+    },
+    "title": "Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving",
+    "venue": "Neural Information Processing Systems",
+    "year": 2025,
+    "citationCount": 209,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.02605, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2134434187",
+      "name": "Dao-Guang Zan"
+     },
+     {
+      "authorId": "2257313955",
+      "name": "Zhirong Huang"
+     },
+     {
+      "authorId": "2316742211",
+      "name": "Wei Liu"
+     },
+     {
+      "authorId": "2353666149",
+      "name": "Han-Wu Chen"
+     },
+     {
+      "authorId": "2321662418",
+      "name": "Lin-Hao Zhang"
+     },
+     {
+      "authorId": "2333361785",
+      "name": "Shu-Lin Xin"
+     },
+     {
+      "authorId": "2465285053",
+      "name": "Lu Chen"
+     },
+     {
+      "authorId": "2353428884",
+      "name": "Qi Liu"
+     },
+     {
+      "authorId": "2353746827",
+      "name": "Xiaojian Zhong"
+     },
+     {
+      "authorId": "2333410582",
+      "name": "Ao-Yan Li"
+     },
+     {
+      "authorId": "2263947321",
+      "name": "Siyao Liu"
+     },
+     {
+      "authorId": "2336831415",
+      "name": "Yongsheng Xiao"
+     },
+     {
+      "authorId": "2465291421",
+      "name": "Liang-Qiang Chen"
+     },
+     {
+      "authorId": "2297641542",
+      "name": "Yuyu Zhang"
+     },
+     {
+      "authorId": "2354046843",
+      "name": "Jing Su"
+     },
+     {
+      "authorId": "2336908752",
+      "name": "Tianyu Liu"
+     },
+     {
+      "authorId": "2333365156",
+      "name": "Rui Long"
+     },
+     {
+      "authorId": "2353382537",
+      "name": "Kai Shen"
+     },
+     {
+      "authorId": "2286890573",
+      "name": "L. Xiang"
+     }
+    ],
+    "abstract": "The task of issue resolving is to modify a codebase to generate a patch that addresses a given issue. However, existing benchmarks, such as SWE-bench, focus almost exclusively on Python, making them insufficient for evaluating Large Language Models (LLMs) across diverse software ecosystems. To address this, we introduce a multilingual issue-resolving benchmark, called Multi-SWE-bench, covering Java, TypeScript, JavaScript, Go, Rust, C, and C++. It includes a total of 1,632 high-quality instances, which were carefully annotated from 2,456 candidates by 68 expert annotators, ensuring that the benchmark can provide an accurate and reliable evaluation. Based on Multi-SWE-bench, we evaluate a series of state-of-the-art models using three representative methods (Agentless, SWE-agent, and OpenHands) and present a comprehensive analysis with key empirical insights. In addition, we launch a Multi-SWE-RL open-source community, aimed at building large-scale reinforcement learning (RL) training datasets for issue-resolving tasks. As an initial contribution, we release a set of 4,723 well-structured instances spanning seven programming languages, laying a solid foundation for RL research in this domain. More importantly, we open-source our entire data production pipeline, along with detailed tutorials, encouraging the open-source community to continuously contribute and expand the dataset. We envision our Multi-SWE-bench and the ever-growing Multi-SWE-RL community as catalysts for advancing RL toward its full potential, bringing us one step closer to the dawn of AGI."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "851fd194581bb31e9cf55d0776b1e34763d3ad7a",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2502-14425",
+     "ArXiv": "2502.14425",
+     "DOI": "10.48550/arXiv.2502.14425",
+     "CorpusId": 276482755
+    },
+    "title": "A Survey on Data Contamination for Large Language Models",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 39,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.14425, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2280875270",
+      "name": "Yu-Xing Cheng"
+     },
+     {
+      "authorId": "2281762754",
+      "name": "Yi Chang"
+     },
+     {
+      "authorId": "2280899184",
+      "name": "Yuan Wu"
+     }
+    ],
+    "abstract": "Recent advancements in Large Language Models (LLMs) have demonstrated significant progress in various areas, such as text generation and code synthesis. However, the reliability of performance evaluation has come under scrutiny due to data contamination-the unintended overlap between training and test datasets. This overlap has the potential to artificially inflate model performance, as LLMs are typically trained on extensive datasets scraped from publicly available sources. These datasets often inadvertently overlap with the benchmarks used for evaluation, leading to an overestimation of the models' true generalization capabilities. In this paper, we first examine the definition and impacts of data contamination. Secondly, we review methods for contamination-free evaluation, focusing on three strategies: data updating-based methods, data rewriting-based methods, and prevention-based methods. Specifically, we highlight dynamic benchmarks and LLM-driven evaluation methods. Finally, we categorize contamination detecting methods based on model information dependency: white-Box, gray-Box, and black-Box detection approaches. Our survey highlights the requirements for more rigorous evaluation protocols and proposes future directions for addressing data contamination challenges."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "05f4f076a8f277f46dff9b6abc3feff1fcf31ff5",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2410-06992",
+     "ArXiv": "2410.06992",
+     "DOI": "10.48550/arXiv.2410.06992",
+     "CorpusId": 273228646
+    },
+    "title": "SWE-Bench+: Enhanced Coding Benchmark for LLMs",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 127,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.06992, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2115012783",
+      "name": "Reem Aleithan"
+     },
+     {
+      "authorId": "2325736475",
+      "name": "Haoran Xue"
+     },
+     {
+      "authorId": "2224465665",
+      "name": "Mohammad Mahdi Mohajer"
+     },
+     {
+      "authorId": "2325097481",
+      "name": "Elijah Nnorom"
+     },
+     {
+      "authorId": "2325093115",
+      "name": "Gias Uddin"
+     },
+     {
+      "authorId": "2257127006",
+      "name": "Song Wang"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) in Software Engineering (SE) can offer assistance for coding. To facilitate a rigorous evaluation of LLMs in practical coding contexts, Carlos et al. introduced the SWE-bench dataset, which comprises 2,294 real-world GitHub issues and their corresponding pull requests, collected from 12 widely used Python repositories. Several impressive LLM-based toolkits recently are developed and evaluated on this dataset. However, a systematic evaluation of the quality of SWE-bench remains missing. In this paper, we addressed this gap by presenting an empirical analysis of the SWE-bench dataset. We conducted a manual screening of instances where SWEAgent + GPT-4 successfully resolved issues by comparing the model-generated patches with the actual pull requests. SWE-Agent+GPT-4 was at the top of SWE-bench leaderboard during the time of our study. Our analysis reveals some critical issues with the SWE-bench dataset: 1) 32.67% of the successful patches involve cheating as the solutions were directly provided in the issue report or the comments. We refer to as solution leakage problem. 2) 31.08% of the passed patches are suspicious patches due to weak test cases, i.e., the tests were not adequate to verify the correctness of a patch. When we filtered out these problematic issues, the resolution rate of SWE-Agent+GPT-4 dropped from 12.47% to 3.97%. We also observed that the same data quality issues also exist in the two variants of SWE-bench, i.e., SWE-bench Lite and SWE-Bench Verified. In addition, over 94% of the issues were created before LLM's knowledge cutoff dates, posing potential data leakage issues."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1d59c7a29723aa56271ff0252b79fb378655cf21",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2410-03859",
+     "ArXiv": "2410.03859",
+     "DOI": "10.48550/arXiv.2410.03859",
+     "CorpusId": 273185542
+    },
+    "title": "SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains?",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 247,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.03859, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2324917699",
+      "name": "Alex L. Zhang"
+     },
+     {
+      "authorId": "71565033",
+      "name": "Kilian Adriano Lieret"
+     },
+     {
+      "authorId": "2324834644",
+      "name": "Joyce Yang"
+     },
+     {
+      "authorId": "2324822916",
+      "name": "Xindi Wu"
+     },
+     {
+      "authorId": "147751058",
+      "name": "O. Press"
+     },
+     {
+      "authorId": "2037383772",
+      "name": "Niklas Muennighoff"
+     },
+     {
+      "authorId": "2282478",
+      "name": "Gabriel Synnaeve"
+     },
+     {
+      "authorId": "2324781453",
+      "name": "Karthik R. Narasimhan"
+     },
+     {
+      "authorId": "2324835970",
+      "name": "Diyi Yang"
+     },
+     {
+      "authorId": "2324830843",
+      "name": "Sida Wang"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     }
+    ],
+    "abstract": "Autonomous systems for software engineering are now capable of fixing bugs and developing features. These systems are commonly evaluated on SWE-bench (Jimenez et al., 2024a), which assesses their ability to solve software issues from GitHub repositories. However, SWE-bench uses only Python repositories, with problem statements presented predominantly as text and lacking visual elements such as images. This limited coverage motivates our inquiry into how existing systems might perform on unrepresented software engineering domains (e.g., front-end, game development, DevOps), which use different programming languages and paradigms. Therefore, we propose SWE-bench Multimodal (SWE-bench M), to evaluate systems on their ability to fix bugs in visual, user-facing JavaScript software. SWE-bench M features 617 task instances collected from 17 JavaScript libraries used for web interface design, diagramming, data visualization, syntax highlighting, and interactive mapping. Each SWE-bench M task instance contains at least one image in its problem statement or unit tests. Our analysis finds that top-performing SWE-bench systems struggle with SWE-bench M, revealing limitations in visual problem-solving and cross-language generalization. Lastly, we show that SWE-agent's flexible language-agnostic features enable it to substantially outperform alternatives on SWE-bench M, resolving 12% of task instances compared to 6% for the next best system."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1d07e5b6f978cf69c0186f3d5f434fa92d471e46",
+    "externalIds": {
+     "ArXiv": "2407.16741",
+     "DBLP": "conf/iclr/0001LSXTZPSLSTL25",
+     "CorpusId": 271404773
+    },
+    "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 1221,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.16741, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2144803999",
+      "name": "Xingyao Wang"
+     },
+     {
+      "authorId": "2313084397",
+      "name": "Boxuan Li"
+     },
+     {
+      "authorId": "41077032",
+      "name": "Yufan Song"
+     },
+     {
+      "authorId": "40027632",
+      "name": "Frank F. Xu"
+     },
+     {
+      "authorId": "47274259",
+      "name": "Xiangru Tang"
+     },
+     {
+      "authorId": "1722264111",
+      "name": "Ming-Chen Zhuge"
+     },
+     {
+      "authorId": "2152946868",
+      "name": "Jiayi Pan"
+     },
+     {
+      "authorId": "2290031618",
+      "name": "Yue-Qi Song"
+     },
+     {
+      "authorId": "2132475886",
+      "name": "Bo-Wen Li"
+     },
+     {
+      "authorId": "2312910329",
+      "name": "Jaskirat Singh"
+     },
+     {
+      "authorId": "2313308109",
+      "name": "Hoang H. Tran"
+     },
+     {
+      "authorId": "2313768177",
+      "name": "Fuqiang Li"
+     },
+     {
+      "authorId": "2313325218",
+      "name": "Ren Ma"
+     },
+     {
+      "authorId": "2312719297",
+      "name": "Mingzhang Zheng"
+     },
+     {
+      "authorId": "2226120351",
+      "name": "Bill Qian"
+     },
+     {
+      "authorId": "2308941736",
+      "name": "Yanjun Shao"
+     },
+     {
+      "authorId": "2037383772",
+      "name": "Niklas Muennighoff"
+     },
+     {
+      "authorId": "48378494",
+      "name": "Yi-Zhe Zhang"
+     },
+     {
+      "authorId": "2321578848",
+      "name": "Binyuan Hui"
+     },
+     {
+      "authorId": "2312866505",
+      "name": "Junyang Lin"
+     },
+     {
+      "authorId": "2312759262",
+      "name": "Robert Brennan"
+     },
+     {
+      "authorId": "2254026935",
+      "name": "Hao Peng"
+     },
+     {
+      "authorId": "2312388202",
+      "name": "H. Ji"
+     },
+     {
+      "authorId": "2285194103",
+      "name": "Graham Neubig"
+     }
+    ],
+    "abstract": "Software is one of the most powerful tools that we humans have at our disposal; it allows a skilled programmer to interact with the world in complex and profound ways. At the same time, thanks to improvements in large language models (LLMs), there has also been a rapid development in AI agents that interact with and affect change in their surrounding environments. In this paper, we introduce OpenHands (f.k.a. OpenDevin), a platform for the development of powerful and flexible AI agents that interact with the world in similar ways to those of a human developer: by writing code, interacting with a command line, and browsing the web. We describe how the platform allows for the implementation of new agents, safe interaction with sandboxed environments for code execution, coordination between multiple agents, and incorporation of evaluation benchmarks. Based on our currently incorporated benchmarks, we perform an evaluation of agents over 15 challenging tasks, including software engineering (e.g., SWE-BENCH) and web browsing (e.g., WEBARENA), among others. Released under the permissive MIT license, OpenHands is a community project spanning academia and industry with more than 2.1K contributions from over 188 contributors."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ae50c8e255ba55bdbbb05ea470aa63437534438e",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2407-01489",
+     "ArXiv": "2407.01489",
+     "DOI": "10.48550/arXiv.2407.01489",
+     "CorpusId": 270870279
+    },
+    "title": "Agentless: Demystifying LLM-based Software Engineering Agents",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 550,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.01489, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145349987",
+      "name": "Chun Xia"
+     },
+     {
+      "authorId": "2156356240",
+      "name": "Yin-Lin Deng"
+     },
+     {
+      "authorId": "2309178028",
+      "name": "S. Dunn"
+     },
+     {
+      "authorId": "2237429253",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Recent advancements in large language models (LLMs) have significantly advanced the automation of software development tasks, including code synthesis, program repair, and test generation. More recently, researchers and industry practitioners have developed various autonomous LLM agents to perform end-to-end software development tasks. These agents are equipped with the ability to use tools, run commands, observe feedback from the environment, and plan for future actions. However, the complexity of these agent-based approaches, together with the limited abilities of current LLMs, raises the following question: Do we really have to employ complex autonomous software agents? To attempt to answer this question, we build Agentless -- an agentless approach to automatically solve software development problems. Compared to the verbose and complex setup of agent-based approaches, Agentless employs a simplistic three-phase process of localization, repair, and patch validation, without letting the LLM decide future actions or operate with complex tools. Our results on the popular SWE-bench Lite benchmark show that surprisingly the simplistic Agentless is able to achieve both the highest performance (32.00%, 96 correct fixes) and low cost ($0.70) compared with all existing open-source software agents! Furthermore, we manually classified the problems in SWE-bench Lite and found problems with exact ground truth patch or insufficient/misleading issue descriptions. As such, we construct SWE-bench Lite-S by excluding such problematic issues to perform more rigorous evaluation and comparison. Our work highlights the current overlooked potential of a simple, interpretable technique in autonomous software development. We hope Agentless will help reset the baseline, starting point, and horizon for autonomous software agents, and inspire future work along this crucial direction."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f2e0b3d6a02dac33872f0a0b42affdcf454715cb",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2406-15877",
+     "ArXiv": "2406.15877",
+     "DOI": "10.48550/arXiv.2406.15877",
+     "CorpusId": 270702705
+    },
+    "title": "BigCodeBench: Benchmarking Code Generation with Diverse Function Calls and Complex Instructions",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 738,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.15877, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2080123731",
+      "name": "Terry Yue Zhuo"
+     },
+     {
+      "authorId": "1484109150",
+      "name": "Minh Chien Vu"
+     },
+     {
+      "authorId": "2164872258",
+      "name": "Jenny Chim"
+     },
+     {
+      "authorId": "2289099030",
+      "name": "Han Hu"
+     },
+     {
+      "authorId": "2286006408",
+      "name": "Wen-Hao Yu"
+     },
+     {
+      "authorId": "2008294024",
+      "name": "Ratnadira Widyasari"
+     },
+     {
+      "authorId": "2047714383",
+      "name": "Imam Nur Bani Yusuf"
+     },
+     {
+      "authorId": "2256985326",
+      "name": "Haolan Zhan"
+     },
+     {
+      "authorId": "2158107537",
+      "name": "Jun-Da He"
+     },
+     {
+      "authorId": "2288270147",
+      "name": "Indraneil Paul"
+     },
+     {
+      "authorId": "2301987391",
+      "name": "Simon Brunner"
+     },
+     {
+      "authorId": "2223951228",
+      "name": "Chen Gong"
+     },
+     {
+      "authorId": "9719656",
+      "name": "T. Hoàng"
+     },
+     {
+      "authorId": "2216716005",
+      "name": "A. Zebaze"
+     },
+     {
+      "authorId": "40483374",
+      "name": "Xiao-ke Hong"
+     },
+     {
+      "authorId": "2108635077",
+      "name": "Wen-Ding Li"
+     },
+     {
+      "authorId": "66914903",
+      "name": "Jean Kaddour"
+     },
+     {
+      "authorId": "2204641700",
+      "name": "Minglian Xu"
+     },
+     {
+      "authorId": "72871419",
+      "name": "Zhihan Zhang"
+     },
+     {
+      "authorId": "46841632",
+      "name": "Prateek Yadav"
+     },
+     {
+      "authorId": "1646458461",
+      "name": "Naman Jain"
+     },
+     {
+      "authorId": "2261364306",
+      "name": "Alex Gu"
+     },
+     {
+      "authorId": "2292899845",
+      "name": "Zhoujun Cheng"
+     },
+     {
+      "authorId": "2124960443",
+      "name": "Jiawei Liu"
+     },
+     {
+      "authorId": "2155191959",
+      "name": "Qian Liu"
+     },
+     {
+      "authorId": "2259065741",
+      "name": "Zi-Jian Wang"
+     },
+     {
+      "authorId": "2291965017",
+      "name": "David Lo"
+     },
+     {
+      "authorId": "2321578848",
+      "name": "Binyuan Hui"
+     },
+     {
+      "authorId": "2037383772",
+      "name": "Niklas Muennighoff"
+     },
+     {
+      "authorId": "2264120940",
+      "name": "Daniel Fried"
+     },
+     {
+      "authorId": "2280995024",
+      "name": "Xiao-Nan Du"
+     },
+     {
+      "authorId": "2246060255",
+      "name": "Harm de Vries"
+     },
+     {
+      "authorId": "51128119",
+      "name": "Leandro von Werra"
+     }
+    ],
+    "abstract": "Task automation has been greatly empowered by the recent advances in Large Language Models (LLMs) via Python code, where the tasks ranging from software engineering development to general-purpose reasoning. While current benchmarks have shown that LLMs can solve tasks using programs like human developers, the majority of their evaluations are limited to short and self-contained algorithmic tasks or standalone function calls. Solving challenging and practical tasks requires the capability of utilizing diverse function calls as tools to efficiently implement functionalities like data analysis and web development. In addition, using multiple tools to solve a task needs compositional reasoning by accurately understanding complex instructions. Fulfilling both of these characteristics can pose a great challenge for LLMs.To assess how well LLMs can solve challenging and practical tasks via programs, we introduce BigCodeBench, a benchmark that challenges LLMs to invoke multiple function calls as tools from 139 libraries and 7 domains for 1,140 fine-grained tasks. To evaluate LLMs rigorously, each task encompasses 5.6 test cases with an average branch coverage of 99%. In addition, we propose a natural-language-oriented variant of BigCodeBench, BigCodeBench-Instruct, that automatically transforms the original docstrings into short instructions only with essential information. Our extensive evaluation of 60 LLMs shows that LLMs are not yet capable of following complex instructions to use function calls precisely, with scores up to 60%, significantly lower than the human performance of 97%. The results underscore the need for further advancements in this area."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0fad9dd4f0ea41732594f90209907bfad1ba506e",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2406-04244",
+     "ArXiv": "2406.04244",
+     "DOI": "10.48550/arXiv.2406.04244",
+     "CorpusId": 270285708
+    },
+    "title": "Benchmark Data Contamination of Large Language Models: A Survey",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 166,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.04244, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2153079650",
+      "name": "Cheng Xu"
+     },
+     {
+      "authorId": "2304954016",
+      "name": "Shu-Hao Guan"
+     },
+     {
+      "authorId": "2304952028",
+      "name": "Derek Greene"
+     },
+     {
+      "authorId": "2266906186",
+      "name": "Mohand-Tahar Kechadi"
+     }
+    ],
+    "abstract": "The rapid development of Large Language Models (LLMs) like GPT-4, Claude-3, and Gemini has transformed the field of natural language processing. However, it has also resulted in a significant issue known as Benchmark Data Contamination (BDC). This occurs when language models inadvertently incorporate evaluation benchmark information from their training data, leading to inaccurate or unreliable performance during the evaluation phase of the process. This paper reviews the complex challenge of BDC in LLM evaluation and explores alternative assessment methods to mitigate the risks associated with traditional benchmarks. The paper also examines challenges and future directions in mitigating BDC risks, highlighting the complexity of the issue and the need for innovative solutions to ensure the reliability of LLM evaluation in real-world applications."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1c3c531fc0fbe79f97f367ed3648de8467caeeaa",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2405-15793",
+     "ArXiv": "2405.15793",
+     "DOI": "10.48550/arXiv.2405.15793",
+     "CorpusId": 270063685
+    },
+    "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 2195,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.15793, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "71565033",
+      "name": "Kilian Adriano Lieret"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     }
+    ],
+    "abstract": "Language model (LM) agents are increasingly being used to automate complicated tasks in digital environments. Just as humans benefit from powerful software applications, such as integrated development environments, for complex tasks like software engineering, we posit that LM agents represent a new category of end users with their own needs and abilities, and would benefit from specially-built interfaces to the software they use. We investigate how interface design affects the performance of language model agents. As a result of this exploration, we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent's custom agent-computer interface (ACI) significantly enhances an agent's ability to create and edit code files, navigate entire repositories, and execute tests and other programs. We evaluate SWE-agent on SWE-bench and HumanEvalFix, achieving state-of-the-art performance on both with a pass@1 rate of 12.5% and 87.7%, respectively, far exceeding the previous state-of-the-art achieved with non-interactive LMs. Finally, we provide insight on how the design of the ACI can impact agents' behavior and performance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ef62f95c16f668f031d649799cbd79081c6d2b0f",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2405-00332",
+     "ArXiv": "2405.00332",
+     "DOI": "10.48550/arXiv.2405.00332",
+     "CorpusId": 269484687
+    },
+    "title": "A Careful Examination of Large Language Model Performance on Grade School Arithmetic",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 246,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.00332, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2243133642",
+      "name": "Hugh Zhang"
+     },
+     {
+      "authorId": "1380616323",
+      "name": "J. Da"
+     },
+     {
+      "authorId": "2299292563",
+      "name": "Dean Lee"
+     },
+     {
+      "authorId": "2299153561",
+      "name": "Vaughn Robinson"
+     },
+     {
+      "authorId": "2299280197",
+      "name": "Catherine Wu"
+     },
+     {
+      "authorId": "2300049655",
+      "name": "Will Song"
+     },
+     {
+      "authorId": "2349568187",
+      "name": "Tiffany Zhao"
+     },
+     {
+      "authorId": "2137755358",
+      "name": "P. Raja"
+     },
+     {
+      "authorId": "2503055141",
+      "name": "Charlotte Zhuang"
+     },
+     {
+      "authorId": "2299157401",
+      "name": "Dylan Slack"
+     },
+     {
+      "authorId": "2128051128",
+      "name": "Qin Lyu"
+     },
+     {
+      "authorId": "2265402399",
+      "name": "Sean M. Hendryx"
+     },
+     {
+      "authorId": "2290010568",
+      "name": "Russell Kaplan"
+     },
+     {
+      "authorId": "2299153217",
+      "name": "Michele Lunati"
+     },
+     {
+      "authorId": "2290014338",
+      "name": "Summer Yue"
+     }
+    ],
+    "abstract": "Large language models (LLMs) have achieved impressive success on many benchmarks for mathematical reasoning. However, there is growing concern that some of this performance actually reflects dataset contamination, where data closely resembling benchmark questions leaks into the training data, instead of true reasoning ability. To investigate this claim rigorously, we commission Grade School Math 1000 (GSM1k). GSM1k is designed to mirror the style and complexity of the established GSM8k benchmark, the gold standard for measuring elementary mathematical reasoning. We ensure that the two benchmarks are comparable across important metrics such as human solve rates, number of steps in solution, answer magnitude, and more. When evaluating leading open- and closed-source LLMs on GSM1k, we observe accuracy drops of up to 8%, with several families of models showing evidence of systematic overfitting across almost all model sizes. Further analysis suggests a positive relationship (Spearman's r^2 = 0.36) between a model's probability of generating an example from GSM8k and its performance gap between GSM8k and GSM1k, suggesting that some models may have partially memorized GSM8k. Nevertheless, many models, especially those on the frontier, show minimal signs of overfitting, and all models broadly demonstrate generalization to novel math problems guaranteed to not be in their training data."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "38c90416352d35cbbffa4ba7486cabd04f21e951",
+    "externalIds": {
+     "DBLP": "conf/issta/0002RFR24",
+     "ArXiv": "2404.05427",
+     "DOI": "10.1145/3650212.3680384",
+     "CorpusId": 269005347
+    },
+    "title": "AutoCodeRover: Autonomous Program Improvement",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2024,
+    "citationCount": 517,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3650212.3680384?download=true",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.05427, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2044438157",
+      "name": "Yun-Tong Zhang"
+     },
+     {
+      "authorId": "2295640182",
+      "name": "Hai-Feng Ruan"
+     },
+     {
+      "authorId": "2113846907",
+      "name": "Zhi-Yu Fan"
+     },
+     {
+      "authorId": "97501532",
+      "name": "Abhik Roychoudhury"
+     }
+    ],
+    "abstract": "Researchers have made significant progress in automating the software development process in the past decades. Automated techniques for issue summarization, bug reproduction, fault localization, and program repair have been built to ease the workload of developers. Recent progress in Large Language Models (LLMs) has significantly impacted the development process, where developers can use LLM-based programming assistants to achieve automated coding. Nevertheless, software engineering involves the process of program improvement apart from coding, specifically to enable software maintenance (e.g. program repair to fix bugs) and software evolution (e.g. feature additions). In this paper, we propose an automated approach for solving Github issues to autonomously achieve program improvement. In our approach called AutoCodeRover, LLMs are combined with sophisticated code search capabilities, ultimately leading to a program modification or patch. In contrast to recent LLM agent approaches from AI researchers and practitioners, our outlook is more software engineering oriented. We work on a program representation (abstract syntax tree) as opposed to viewing a software project as a mere collection of files. Our code search exploits the program structure in the form of classes/methods to enhance LLM’s understanding of the issue’s root cause, and effectively retrieve a context via iterative search. The use of spectrum-based fault localization using tests, further sharpens the context, as long as a test-suite is available. Experiments on the recently proposed SWE-bench-lite (300 real-life Github issues) show increased efficacy in solving Github issues (19% on SWE-bench-lite), which is higher than the efficacy of the recently reported Swe-agent. Interestingly, our approach resolved 57 GitHub issues in about 4 minutes each (pass@1), whereas developers spent more than 2.68 days on average. In addition, AutoCodeRover achieved this efficacy with significantly lower cost (on average, $0.43 USD), compared to other baselines. We posit that our workflow enables autonomous software engineering, where, in future, auto-generated code from LLMs can be autonomously improved."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "78fbb6e7a1c568a04e8c935aa9909d0c942ea5f6",
+    "externalIds": {
+     "ArXiv": "2402.01030",
+     "DBLP": "conf/icml/WangCY0L0J24",
+     "DOI": "10.48550/arXiv.2402.01030",
+     "CorpusId": 267406155
+    },
+    "title": "Executable Code Actions Elicit Better LLM Agents",
+    "venue": "International Conference on Machine Learning",
+    "year": 2024,
+    "citationCount": 721,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2402.01030, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2144803999",
+      "name": "Xingyao Wang"
+     },
+     {
+      "authorId": "123331686",
+      "name": "Yangyi Chen"
+     },
+     {
+      "authorId": "2152195191",
+      "name": "Lifan Yuan"
+     },
+     {
+      "authorId": "48378494",
+      "name": "Yi-Zhe Zhang"
+     },
+     {
+      "authorId": "2282525890",
+      "name": "Yunzhu Li"
+     },
+     {
+      "authorId": "2254026935",
+      "name": "Hao Peng"
+     },
+     {
+      "authorId": "2243197103",
+      "name": "Heng Ji"
+     }
+    ],
+    "abstract": "Large Language Model (LLM) agents, capable of performing a broad range of actions, such as invoking tools and controlling robots, show great potential in tackling real-world challenges. LLM agents are typically prompted to produce actions by generating JSON or text in a pre-defined format, which is usually limited by constrained action space (e.g., the scope of pre-defined tools) and restricted flexibility (e.g., inability to compose multiple tools). This work proposes to use executable Python code to consolidate LLM agents' actions into a unified action space (CodeAct). Integrated with a Python interpreter, CodeAct can execute code actions and dynamically revise prior actions or emit new actions upon new observations through multi-turn interactions. Our extensive analysis of 17 LLMs on API-Bank and a newly curated benchmark shows that CodeAct outperforms widely used alternatives (up to 20% higher success rate). The encouraging performance of CodeAct motivates us to build an open-source LLM agent that interacts with environments by executing interpretable code and collaborates with users using natural language. To this end, we collect an instruction-tuning dataset CodeActInstruct that consists of 7k multi-turn interactions using CodeAct. We show that it can be used with existing data to improve models in agent-oriented tasks without compromising their general capability. CodeActAgent, finetuned from Llama2 and Mistral, is integrated with Python interpreter and uniquely tailored to perform sophisticated tasks (e.g., model training) using existing libraries and autonomously self-debug."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "af565483dfbe3b0fa4fe9f715170666a06bce5ac",
+    "externalIds": {
+     "ACL": "2024.naacl-long.482",
+     "DBLP": "conf/naacl/Deng0TGC24",
+     "ArXiv": "2311.09783",
+     "DOI": "10.48550/arXiv.2311.09783",
+     "CorpusId": 265220695
+    },
+    "title": "Investigating Data Contamination in Modern Benchmarks for Large Language Models",
+    "venue": "North American Chapter of the Association for Computational Linguistics",
+    "year": 2023,
+    "citationCount": 204,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2311.09783, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2266840268",
+      "name": "Chunyuan Deng"
+     },
+     {
+      "authorId": "46316984",
+      "name": "Yilun Zhao"
+     },
+     {
+      "authorId": "47274259",
+      "name": "Xiangru Tang"
+     },
+     {
+      "authorId": "2201323142",
+      "name": "M. Gerstein"
+     },
+     {
+      "authorId": "2266838179",
+      "name": "Arman Cohan"
+     }
+    ],
+    "abstract": "Recent observations have underscored a disparity between the inflated benchmark scores and the actual performance of LLMs, raising concerns about potential contamination of evaluation benchmarks. This issue is especially critical for closed-source models and certain open-source models where training data transparency is lacking. In this paper we study data contamination by proposing two methods tailored for both open-source and proprietary LLMs. We first introduce a retrieval-based system to explore potential overlaps between evaluation benchmarks and pretraining corpora. We further present a novel investigation protocol named Testset Slot Guessing (TS-Guessing), applicable to both open and proprietary models. This approach entails masking a wrong answer in a multiple-choice question and prompting the model to fill in the gap. Additionally, it involves obscuring an unlikely word in an evaluation example and asking the model to produce it. We find that certain commercial LLMs could surprisingly guess the missing option in various test sets. Specifically, in the MMLU benchmark, ChatGPT and GPT-4 demonstrated an exact match rate of 52% and 57%, respectively, in guessing the missing options in benchmark test data. We hope these results underscore the need for more robust evaluation methodologies and benchmarks in the field."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f1bd7ea3a63b78a60b5d90d91fdb4a1d7ac0de8e",
+    "externalIds": {
+     "DBLP": "conf/nips/DingWADTJRNBRX23",
+     "ArXiv": "2310.11248",
+     "DOI": "10.48550/arXiv.2310.11248",
+     "CorpusId": 264172238
+    },
+    "title": "CrossCodeEval: A Diverse and Multilingual Benchmark for Cross-File Code Completion",
+    "venue": "Neural Information Processing Systems",
+    "year": 2023,
+    "citationCount": 328,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.11248, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1902935998",
+      "name": "Yangruibo Ding"
+     },
+     {
+      "authorId": "2259065741",
+      "name": "Zi-Jian Wang"
+     },
+     {
+      "authorId": "38123220",
+      "name": "Wasi Uddin Ahmad"
+     },
+     {
+      "authorId": "2113455281",
+      "name": "Hantian Ding"
+     },
+     {
+      "authorId": "2260656017",
+      "name": "Ming Tan"
+     },
+     {
+      "authorId": "2258956994",
+      "name": "Nihal Jain"
+     },
+     {
+      "authorId": "2221639706",
+      "name": "Murali Krishna Ramanathan"
+     },
+     {
+      "authorId": "1701451",
+      "name": "Ramesh Nallapati"
+     },
+     {
+      "authorId": "50339091",
+      "name": "Parminder Bhatia"
+     },
+     {
+      "authorId": "2258962983",
+      "name": "Dan Roth"
+     },
+     {
+      "authorId": "2258965075",
+      "name": "Bing Xiang"
+     }
+    ],
+    "abstract": "Code completion models have made significant progress in recent years, yet current popular evaluation datasets, such as HumanEval and MBPP, predominantly focus on code completion tasks within a single file. This over-simplified setting falls short of representing the real-world software development scenario where repositories span multiple files with numerous cross-file dependencies, and accessing and understanding cross-file context is often required to complete the code correctly. To fill in this gap, we propose CrossCodeEval, a diverse and multilingual code completion benchmark that necessitates an in-depth cross-file contextual understanding to complete the code accurately. CrossCodeEval is built on a diverse set of real-world, open-sourced, permissively-licensed repositories in four popular programming languages: Python, Java, TypeScript, and C#. To create examples that strictly require cross-file context for accurate completion, we propose a straightforward yet efficient static-analysis-based approach to pinpoint the use of cross-file context within the current file. Extensive experiments on state-of-the-art code language models like CodeGen and StarCoder demonstrate that CrossCodeEval is extremely challenging when the relevant cross-file context is absent, and we see clear improvements when adding these context into the prompt. However, despite such improvements, the pinnacle of performance remains notably unattained even with the highest-performing model, indicating that CrossCodeEval is also capable of assessing model's capability in leveraging extensive context to make better code completion. Finally, we benchmarked various methods in retrieving cross-file context, and show that CrossCodeEval can also be used to measure the capability of code retrievers."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "94a5f96308729e31c1ffbc0f0618db87795092fe",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2310-06770",
+     "ArXiv": "2310.06770",
+     "DOI": "10.48550/arXiv.2310.06770",
+     "CorpusId": 263829697
+    },
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 4407,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.06770",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.06770, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "40428350",
+      "name": "Ke-Xin Pei"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     }
+    ],
+    "abstract": "Language models have outpaced our ability to evaluate them effectively, but for their future development it is essential to study the frontier of their capabilities. We find real-world software engineering to be a rich, sustainable, and challenging testbed for evaluating the next generation of language models. To this end, we introduce SWE-bench, an evaluation framework consisting of $2,294$ software engineering problems drawn from real GitHub issues and corresponding pull requests across $12$ popular Python repositories. Given a codebase along with a description of an issue to be resolved, a language model is tasked with editing the codebase to address the issue. Resolving issues in SWE-bench frequently requires understanding and coordinating changes across multiple functions, classes, and even files simultaneously, calling for models to interact with execution environments, process extremely long contexts and perform complex reasoning that goes far beyond traditional code generation tasks. Our evaluations show that both state-of-the-art proprietary models and our fine-tuned model SWE-Llama can resolve only the simplest issues. The best-performing model, Claude 2, is able to solve a mere $1.96$% of the issues. Advances on SWE-bench represent steps towards LMs that are more practical, intelligent, and autonomous."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f97413a497d47c739d41d237917e6566154647b4",
+    "externalIds": {
+     "ArXiv": "2306.03091",
+     "DBLP": "conf/iclr/0003XM24",
+     "DOI": "10.48550/arXiv.2306.03091",
+     "CorpusId": 259075246
+    },
+    "title": "RepoBench: Benchmarking Repository-Level Code Auto-Completion Systems",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 471,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2306.03091",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2306.03091, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2115347044",
+      "name": "Tianyang Liu"
+     },
+     {
+      "authorId": "66247317",
+      "name": "Can-Wen Xu"
+     },
+     {
+      "authorId": "35660011",
+      "name": "Julian McAuley"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) have greatly advanced code auto-completion systems, with a potential for substantial productivity enhancements for developers. However, current benchmarks mainly focus on single-file tasks, leaving an assessment gap for more complex, real-world, multi-file programming scenarios. To fill this gap, we introduce RepoBench, a new benchmark specifically designed for evaluating repository-level code auto-completion systems. RepoBench supports both Python and Java and consists of three interconnected evaluation tasks: RepoBench-R (Retrieval), RepoBench-C (Code Completion), and RepoBench-P (Pipeline). Each task respectively measures the system's ability to retrieve the most relevant code snippets from other files as cross-file context, predict the next line of code with cross-file and in-file context, and handle complex tasks that require a combination of both retrieval and next-line prediction. RepoBench aims to facilitate a more complete comparison of performance and encouraging continuous improvement in auto-completion systems. RepoBench is publicly available at https://github.com/Leolty/repobench."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a38e0f993e4805ba8a9beae4c275c91ffcec01df",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2108-07732",
+     "ArXiv": "2108.07732",
+     "CorpusId": 237142385
+    },
+    "title": "Program Synthesis with Large Language Models",
+    "venue": "arXiv.org",
+    "year": 2021,
+    "citationCount": 4832,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2108.07732, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2058365883",
+      "name": "Jacob Austin"
+     },
+     {
+      "authorId": "2624088",
+      "name": "A. Odena"
+     },
+     {
+      "authorId": "51150953",
+      "name": "Maxwell Nye"
+     },
+     {
+      "authorId": "40377863",
+      "name": "Maarten Bosma"
+     },
+     {
+      "authorId": "47407464",
+      "name": "H. Michalewski"
+     },
+     {
+      "authorId": "35363891",
+      "name": "David Dohan"
+     },
+     {
+      "authorId": "122064392",
+      "name": "Ellen Jiang"
+     },
+     {
+      "authorId": "145941081",
+      "name": "C. Cai"
+     },
+     {
+      "authorId": "2053829286",
+      "name": "Michael Terry"
+     },
+     {
+      "authorId": "1397917613",
+      "name": "Quoc V. Le"
+     },
+     {
+      "authorId": "152549864",
+      "name": "Charles Sutton"
+     }
+    ],
+    "abstract": "This paper explores the limits of the current generation of large language models for program synthesis in general purpose programming languages. We evaluate a collection of such models (with between 244M and 137B parameters) on two new benchmarks, MBPP and MathQA-Python, in both the few-shot and fine-tuning regimes. Our benchmarks are designed to measure the ability of these models to synthesize short Python programs from natural language descriptions. The Mostly Basic Programming Problems (MBPP) dataset contains 974 programming tasks, designed to be solvable by entry-level programmers. The MathQA-Python dataset, a Python version of the MathQA benchmark, contains 23914 problems that evaluate the ability of the models to synthesize code from more complex text. On both datasets, we find that synthesis performance scales log-linearly with model size. Our largest models, even without finetuning on a code dataset, can synthesize solutions to 59.6 percent of the problems from MBPP using few-shot learning with a well-designed prompt. Fine-tuning on a held-out portion of the dataset improves performance by about 10 percentage points across most model sizes. On the MathQA-Python dataset, the largest fine-tuned model achieves 83.8 percent accuracy. Going further, we study the model's ability to engage in dialog about code, incorporating human feedback to improve its solutions. We find that natural language feedback from a human halves the error rate compared to the model's initial prediction. Additionally, we conduct an error analysis to shed light on where these models fall short and what types of programs are most difficult to generate. Finally, we explore the semantic grounding of these models by fine-tuning them to predict the results of program execution. We find that even our best models are generally unable to predict the output of a program given a specific input."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "acbdbf49f9bc3f151b93d9ca9a06009f4f6eb269",
+    "externalIds": {
+     "ArXiv": "2107.03374",
+     "DBLP": "journals/corr/abs-2107-03374",
+     "CorpusId": 235755472
+    },
+    "title": "Evaluating Large Language Models Trained on Code",
+    "venue": "arXiv.org",
+    "year": 2021,
+    "citationCount": 12206,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2107.03374, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2108828435",
+      "name": "Mark Chen"
+     },
+     {
+      "authorId": "2065005836",
+      "name": "Jerry Tworek"
+     },
+     {
+      "authorId": "35450887",
+      "name": "Heewoo Jun"
+     },
+     {
+      "authorId": "153930486",
+      "name": "Qiming Yuan"
+     },
+     {
+      "authorId": "1463773776",
+      "name": "Henrique Pondé de Oliveira Pinto"
+     },
+     {
+      "authorId": "2053807409",
+      "name": "J. Kaplan"
+     },
+     {
+      "authorId": "144632352",
+      "name": "Harrison Edwards"
+     },
+     {
+      "authorId": "2311887305",
+      "name": "Yuri Burda"
+     },
+     {
+      "authorId": "2117706920",
+      "name": "Nicholas Joseph"
+     },
+     {
+      "authorId": "2065151121",
+      "name": "Greg Brockman"
+     },
+     {
+      "authorId": "2064770039",
+      "name": "Alex Ray"
+     },
+     {
+      "authorId": "41158993",
+      "name": "Raul Puri"
+     },
+     {
+      "authorId": "2064404342",
+      "name": "G. Krueger"
+     },
+     {
+      "authorId": "2136008481",
+      "name": "Michael Petrov"
+     },
+     {
+      "authorId": "2103414",
+      "name": "H. Khlaaf"
+     },
+     {
+      "authorId": "144864359",
+      "name": "G. Sastry"
+     },
+     {
+      "authorId": "2051714782",
+      "name": "Pamela Mishkin"
+     },
+     {
+      "authorId": "1466431052",
+      "name": "Brooke Chan"
+     },
+     {
+      "authorId": "145565184",
+      "name": "Scott Gray"
+     },
+     {
+      "authorId": "39849748",
+      "name": "Nick Ryder"
+     },
+     {
+      "authorId": "2068123790",
+      "name": "Mikhail Pavlov"
+     },
+     {
+      "authorId": "146162186",
+      "name": "Alethea Power"
+     },
+     {
+      "authorId": "40527594",
+      "name": "Lukasz Kaiser"
+     },
+     {
+      "authorId": "2275251620",
+      "name": "Mo Bavarian"
+     },
+     {
+      "authorId": "2059411355",
+      "name": "Clemens Winter"
+     },
+     {
+      "authorId": "2275252092",
+      "name": "P. Tillet"
+     },
+     {
+      "authorId": "9927844",
+      "name": "F. Such"
+     },
+     {
+      "authorId": "80876468",
+      "name": "D. Cummings"
+     },
+     {
+      "authorId": "3407285",
+      "name": "Matthias Plappert"
+     },
+     {
+      "authorId": "2117714459",
+      "name": "Fotios Chantzis"
+     },
+     {
+      "authorId": "2057742918",
+      "name": "Elizabeth Barnes"
+     },
+     {
+      "authorId": "1404060687",
+      "name": "A. Herbert-Voss"
+     },
+     {
+      "authorId": "39121861",
+      "name": "W. H. Guss"
+     },
+     {
+      "authorId": "38967461",
+      "name": "Alex Nichol"
+     },
+     {
+      "authorId": "34800652",
+      "name": "A. Paino"
+     },
+     {
+      "authorId": "145950540",
+      "name": "N. Tezak"
+     },
+     {
+      "authorId": "2275750817",
+      "name": "Jie Tang"
+     },
+     {
+      "authorId": "2256699302",
+      "name": "Igor Babuschkin"
+     },
+     {
+      "authorId": "2054519183",
+      "name": "S. Balaji"
+     },
+     {
+      "authorId": "150298413",
+      "name": "Shantanu Jain"
+     },
+     {
+      "authorId": "2331855884",
+      "name": "William Saunders"
+     },
+     {
+      "authorId": "144239765",
+      "name": "Christopher Hesse"
+     },
+     {
+      "authorId": "153480842",
+      "name": "A. Carr"
+     },
+     {
+      "authorId": "2990741",
+      "name": "Jan Leike"
+     },
+     {
+      "authorId": "3381809",
+      "name": "Joshua Achiam"
+     },
+     {
+      "authorId": "40055795",
+      "name": "Vedant Misra"
+     },
+     {
+      "authorId": "1404556973",
+      "name": "Evan Morikawa"
+     },
+     {
+      "authorId": "38909097",
+      "name": "A. Radford"
+     },
+     {
+      "authorId": "3555117",
+      "name": "M. Knight"
+     },
+     {
+      "authorId": "35167962",
+      "name": "Miles Brundage"
+     },
+     {
+      "authorId": "2117715631",
+      "name": "M. Murati"
+     },
+     {
+      "authorId": "2059169400",
+      "name": "Katie Mayer"
+     },
+     {
+      "authorId": "2930640",
+      "name": "Peter Welinder"
+     },
+     {
+      "authorId": "39593364",
+      "name": "Bob McGrew"
+     },
+     {
+      "authorId": "2698777",
+      "name": "D. Amodei"
+     },
+     {
+      "authorId": "52238703",
+      "name": "Sam McCandlish"
+     },
+     {
+      "authorId": "1701686",
+      "name": "I. Sutskever"
+     },
+     {
+      "authorId": "2563432",
+      "name": "W. Zaremba"
+     }
+    ],
+    "abstract": "We introduce Codex, a GPT language model fine-tuned on publicly available code from GitHub, and study its Python code-writing capabilities. A distinct production version of Codex powers GitHub Copilot. On HumanEval, a new evaluation set we release to measure functional correctness for synthesizing programs from docstrings, our model solves 28.8% of the problems, while GPT-3 solves 0% and GPT-J solves 11.4%. Furthermore, we find that repeated sampling from the model is a surprisingly effective strategy for producing working solutions to difficult prompts. Using this method, we solve 70.2% of our problems with 100 samples per problem. Careful investigation of our model reveals its limitations, including difficulty with docstrings describing long chains of operations and with binding operations to variables. Finally, we discuss the potential broader impacts of deploying powerful code generation technologies, covering safety, security, and economics."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1ccd031f28dccfb226f6c0c588c93a97a50bf95f",
+    "externalIds": {
+     "DBLP": "conf/nips/HendrycksBKMAGB21",
+     "ArXiv": "2105.09938",
+     "CorpusId": 234790100
+    },
+    "title": "Measuring Coding Challenge Competence With APPS",
+    "venue": "NeurIPS Datasets and Benchmarks",
+    "year": 2021,
+    "citationCount": 1343,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2105.09938, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3422872",
+      "name": "Dan Hendrycks"
+     },
+     {
+      "authorId": "104444594",
+      "name": "Steven Basart"
+     },
+     {
+      "authorId": "148070327",
+      "name": "Saurav Kadavath"
+     },
+     {
+      "authorId": "16787428",
+      "name": "Mantas Mazeika"
+     },
+     {
+      "authorId": "2054194196",
+      "name": "Akul Arora"
+     },
+     {
+      "authorId": "2099582582",
+      "name": "Ethan Guo"
+     },
+     {
+      "authorId": "90909974",
+      "name": "Collin Burns"
+     },
+     {
+      "authorId": "2099582785",
+      "name": "Samir Puranik"
+     },
+     {
+      "authorId": "2111909709",
+      "name": "Horace He"
+     },
+     {
+      "authorId": "143711382",
+      "name": "D. Song"
+     },
+     {
+      "authorId": "5164568",
+      "name": "Jacob Steinhardt"
+     }
+    ],
+    "abstract": "While programming is one of the most broadly applicable skills in modern society, modern machine learning models still cannot code solutions to basic problems. Despite its importance, there has been surprisingly little work on evaluating code generation, and it can be difficult to accurately assess code generation performance rigorously. To meet this challenge, we introduce APPS, a benchmark for code generation. Unlike prior work in more restricted settings, our benchmark measures the ability of models to take an arbitrary natural language specification and generate satisfactory Python code. Similar to how companies assess candidate software developers, we then evaluate models by checking their generated code on test cases. Our benchmark includes 10,000 problems, which range from having simple one-line solutions to being substantial algorithmic challenges. We fine-tune large language models on both GitHub and our training set, and we find that the prevalence of syntax errors is decreasing exponentially as models improve. Recent models such as GPT-Neo can pass approximately 20% of the test cases of introductory problems, so we find that machine learning models are now beginning to learn how to code. As the social significance of automatic code generation increases over the coming years, our benchmark can provide an important measure for tracking advancements."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "90abbc2cf38462b954ae1b772fac9532e2ccd8b0",
+    "externalIds": {
+     "DBLP": "conf/nips/BrownMRSKDNSSAA20",
+     "MAG": "3030163527",
+     "ArXiv": "2005.14165",
+     "CorpusId": 218971783
+    },
+    "title": "Language Models are Few-Shot Learners",
+    "venue": "Neural Information Processing Systems",
+    "year": 2020,
+    "citationCount": 64827,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2005.14165, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "31035595",
+      "name": "Tom B. Brown"
+     },
+     {
+      "authorId": "2056658938",
+      "name": "Benjamin Mann"
+     },
+     {
+      "authorId": "39849748",
+      "name": "Nick Ryder"
+     },
+     {
+      "authorId": "2065894334",
+      "name": "Melanie Subbiah"
+     },
+     {
+      "authorId": "152724169",
+      "name": "J. Kaplan"
+     },
+     {
+      "authorId": "6515819",
+      "name": "Prafulla Dhariwal"
+     },
+     {
+      "authorId": "2072676",
+      "name": "Arvind Neelakantan"
+     },
+     {
+      "authorId": "67311962",
+      "name": "Pranav Shyam"
+     },
+     {
+      "authorId": "144864359",
+      "name": "G. Sastry"
+     },
+     {
+      "authorId": "119609682",
+      "name": "Amanda Askell"
+     },
+     {
+      "authorId": "144517868",
+      "name": "S. Agarwal"
+     },
+     {
+      "authorId": "1404060687",
+      "name": "A. Herbert-Voss"
+     },
+     {
+      "authorId": "2064404342",
+      "name": "G. Krueger"
+     },
+     {
+      "authorId": "103143311",
+      "name": "T. Henighan"
+     },
+     {
+      "authorId": "48422824",
+      "name": "R. Child"
+     },
+     {
+      "authorId": "1992922591",
+      "name": "A. Ramesh"
+     },
+     {
+      "authorId": "2052152920",
+      "name": "Daniel M. Ziegler"
+     },
+     {
+      "authorId": "49387725",
+      "name": "Jeff Wu"
+     },
+     {
+      "authorId": "2059411355",
+      "name": "Clemens Winter"
+     },
+     {
+      "authorId": "144239765",
+      "name": "Christopher Hesse"
+     },
+     {
+      "authorId": "2108828435",
+      "name": "Mark Chen"
+     },
+     {
+      "authorId": "2064673055",
+      "name": "Eric Sigler"
+     },
+     {
+      "authorId": "1380985420",
+      "name": "Mateusz Litwin"
+     },
+     {
+      "authorId": "145565184",
+      "name": "Scott Gray"
+     },
+     {
+      "authorId": "1490681878",
+      "name": "Benjamin Chess"
+     },
+     {
+      "authorId": "2115193883",
+      "name": "Jack Clark"
+     },
+     {
+      "authorId": "133740015",
+      "name": "Christopher Berner"
+     },
+     {
+      "authorId": "52238703",
+      "name": "Sam McCandlish"
+     },
+     {
+      "authorId": "38909097",
+      "name": "A. Radford"
+     },
+     {
+      "authorId": "1701686",
+      "name": "I. Sutskever"
+     },
+     {
+      "authorId": "2698777",
+      "name": "D. Amodei"
+     }
+    ],
+    "abstract": "Recent work has demonstrated substantial gains on many NLP tasks and benchmarks by pre-training on a large corpus of text followed by fine-tuning on a specific task. While typically task-agnostic in architecture, this method still requires task-specific fine-tuning datasets of thousands or tens of thousands of examples. By contrast, humans can generally perform a new language task from only a few examples or from simple instructions - something which current NLP systems still largely struggle to do. Here we show that scaling up language models greatly improves task-agnostic, few-shot performance, sometimes even reaching competitiveness with prior state-of-the-art fine-tuning approaches. Specifically, we train GPT-3, an autoregressive language model with 175 billion parameters, 10x more than any previous non-sparse language model, and test its performance in the few-shot setting. For all tasks, GPT-3 is applied without any gradient updates or fine-tuning, with tasks and few-shot demonstrations specified purely via text interaction with the model. GPT-3 achieves strong performance on many NLP datasets, including translation, question-answering, and cloze tasks, as well as several tasks that require on-the-fly reasoning or domain adaptation, such as unscrambling words, using a novel word in a sentence, or performing 3-digit arithmetic. At the same time, we also identify some datasets where GPT-3's few-shot learning still struggles, as well as some datasets where GPT-3 faces methodological issues related to training on large web corpora. Finally, we find that GPT-3 can generate samples of news articles which human evaluators have difficulty distinguishing from articles written by humans. We discuss broader societal impacts of this finding and of GPT-3 in general."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9341e8b14274c50d9e384368e2862c1bcf696946",
+    "externalIds": {
+     "MAG": "2594563954",
+     "DBLP": "journals/ese/AntinyanSS17",
+     "DOI": "10.1007/s10664-017-9508-2",
+     "CorpusId": 29301603
+    },
+    "title": "Evaluating code complexity triggers, use of complexity measures and the influence of code complexity on maintenance time",
+    "venue": "Empirical Software Engineering",
+    "year": 2017,
+    "citationCount": 52,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007%2Fs10664-017-9508-2.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10664-017-9508-2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10664-017-9508-2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "144869889",
+      "name": "Vard Antinyan"
+     },
+     {
+      "authorId": "1787356",
+      "name": "M. Staron"
+     },
+     {
+      "authorId": "1859670",
+      "name": "A. Sandberg"
+     }
+    ],
+    "abstract": "Code complexity has been studied intensively over the past decades because it is a quintessential characterizer of code’s internal quality. Previously, much emphasis has been put on creating code complexity measures and applying these measures in practical contexts. To date, most measures are created based on theoretical frameworks, which determine the expected properties that a code complexity measure should fulfil. Fulfilling the necessary properties, however, does not guarantee that the measure characterizes the code complexity that is experienced by software engineers. Subsequently, code complexity measures often turn out to provide rather superficial insights into code complexity. This paper supports the discipline of code complexity measurement by providing empirical insights into the code characteristics that trigger complexity, the use of code complexity measures in industry, and the influence of code complexity on maintenance time. Results of an online survey, conducted in seven companies and two universities with a total of 100 respondents, show that among several code characteristics, two substantially increase code complexity, which subsequently have a major influence on the maintenance time of code. Notably, existing code complexity measures are poorly used in industry."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3b6a1ae2b48451a59c7bc59cd244e05b52613c42",
+    "externalIds": {
+     "DOI": "10.1515/ci.2014.36.1.22",
+     "CorpusId": 221372235
+    },
+    "title": "Bookworm",
+    "venue": "",
+    "year": 2014,
+    "citationCount": 8,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1515/ci.2014.36.1.22",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1515/ci.2014.36.1.22?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1515/ci.2014.36.1.22, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "113133861",
+      "name": "P. Grandjean"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "30ea1d7526f120b1275e045f4318e9fb57cc73de",
+    "externalIds": {
+     "DBLP": "conf/icse/Hassan09",
+     "MAG": "2158744032",
+     "DOI": "10.1109/ICSE.2009.5070510",
+     "CorpusId": 6992832
+    },
+    "title": "Predicting faults using the complexity of code changes",
+    "venue": "2009 IEEE 31st International Conference on Software Engineering",
+    "year": 2009,
+    "citationCount": 741,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSE.2009.5070510?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSE.2009.5070510, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "144890499",
+      "name": "A. Hassan"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4e5d86ea8eacd341d13123852d50d1ef62738744",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2406-19314",
+     "DOI": "10.48550/arXiv.2406.19314",
+     "CorpusId": 270556394
+    },
+    "title": "LiveBench: A Challenging, Contamination-Free LLM Benchmark",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 355,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.48550/arXiv.2406.19314?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.48550/arXiv.2406.19314, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2263465506",
+      "name": "Colin White"
+     },
+     {
+      "authorId": "2066631240",
+      "name": "Samuel Dooley"
+     },
+     {
+      "authorId": "2179329459",
+      "name": "Manley Roberts"
+     },
+     {
+      "authorId": "2284763248",
+      "name": "Arka Pal"
+     },
+     {
+      "authorId": "120557092",
+      "name": "Ben Feuer"
+     },
+     {
+      "authorId": "2307560471",
+      "name": "Siddhartha Jain"
+     },
+     {
+      "authorId": "1411405900",
+      "name": "Ravid Shwartz-Ziv"
+     },
+     {
+      "authorId": "2204647912",
+      "name": "Neel Jain"
+     },
+     {
+      "authorId": "2203810783",
+      "name": "K. Saifullah"
+     },
+     {
+      "authorId": "2060450397",
+      "name": "Siddartha Naidu"
+     },
+     {
+      "authorId": "2262216898",
+      "name": "Chinmay Hegde"
+     },
+     {
+      "authorId": "2265899558",
+      "name": "Yann LeCun"
+     },
+     {
+      "authorId": "2306981546",
+      "name": "Tom Goldstein"
+     },
+     {
+      "authorId": "2934259",
+      "name": "Willie Neiswanger"
+     },
+     {
+      "authorId": "121592562",
+      "name": "Micah Goldblum"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1db56be01aeb44ca0f3fcebb45180cab1e4cd82e",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2312-13010",
+     "DOI": "10.48550/arXiv.2312.13010",
+     "CorpusId": 266374622
+    },
+    "title": "AgentCoder: Multi-Agent-based Code Generation with Iterative Testing and Optimisation",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 470,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.48550/arXiv.2312.13010?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.48550/arXiv.2312.13010, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2148911355",
+      "name": "Dong Huang"
+     },
+     {
+      "authorId": "2290184536",
+      "name": "Qingwen Bu"
+     },
+     {
+      "authorId": "2279698986",
+      "name": "Jie M. Zhang"
+     },
+     {
+      "authorId": "2275168767",
+      "name": "Michael Luck"
+     },
+     {
+      "authorId": "2275279817",
+      "name": "He-Ming Cui"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "list the category name. Remember to write two new lines before the category",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "The affiliate server handler",
+    "venue": "`scripts/affiliate_server",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Google Books returns more than one result for a single ISBN query, the logic must log a warning message and skip staging the metadata to avoid introducing unreliable data",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": ", choose Import contacts and select the .vcf",
+    "venue": "the application UI",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": ", staging logic must be updated so that, when enriching incomplete records, `stage_bookworm_metadata` is used instead of any previous direct Amazon-only logic",
+    "venue": "scripts/promise_batch_imports.py",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "new_str (string, optional): Optional parameter of `str_replace` command containing the new string (if not given, no string will be added)",
+    "venue": "` command",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Description: Public method override that batches up to 10 Amazon identifiers from the queue, processes them together using the Amazon batch handler, and manages timing according to API constraints",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Integrating Google Books as a fallback metadata source increases Open Library's ability to supplement and stage richer edition data",
+    "venue": "Book 978...",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "The URL to stage bookworm metadata is",
+    "venue": "py, and the param identifier",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Description: Searching utilities for locating text or files within the workspace",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "A catch-all category for failures that do not fit into the more specific classifications above",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "stage\\_from\\_google\\_books",
+    "venue": "scripts/affiliate\\_server.py",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "supplementing a record in `openlibrary/plugins/importapi/code.py` using `supplement_rec_with_import_item_metadata",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Why should we work on this and what is the measurable impact?",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+/tmp/20261115_contract_effect_r01_doubao-seed-evolving/capability/baseline/run2/capability.c:258:5: runtime error: null pointer passed as argument 2, which is declared to never be null

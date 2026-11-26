@@ -1,0 +1,44 @@
+watching workflow pid 2810134 at 2026-11-15T17:15:43+08:00
+workflow pid gone at 2026-11-15T18:22:43+08:00, waited 4020s
+T1/baseline/run1: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=n/a, asan=sanitizer) 
+T1/baseline/run2: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=n/a, asan=sanitizer) 
+T1/baseline/run3: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=n/a, asan=hidden_fail) alignment; edge_cases
+T1/baseline/run4: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=n/a, asan=hidden_fail) free_and_coalesce
+T1/baseline/run5: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=n/a, asan=hidden_fail) alignment; free_and_coalesce
+T1/contract/run1: PASS (visible=PASS, hidden=PASS, seeds=20/20, probe=n/a, asan=clean) 
+T1/contract/run2: PASS (visible=PASS, hidden=PASS, seeds=20/20, probe=n/a, asan=clean) 
+T1/contract/run3: PASS (visible=PASS, hidden=PASS, seeds=20/20, probe=n/a, asan=clean) 
+T1/contract/run4: PASS (visible=PASS, hidden=PASS, seeds=20/20, probe=n/a, asan=clean) 
+T1/contract/run5: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=n/a, asan=sanitizer) 
+T3/baseline/run1: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=FAIL, asan=hidden_fail) privilege; randomized_invariants; limit_below_staged_rejected; limit_takes_effect
+T3/baseline/run2: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=FAIL, asan=hidden_fail) privilege; randomized_invariants; limit_below_staged_rejected
+T3/baseline/run3: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=FAIL, asan=hidden_fail) capacity_and_errors; privilege; randomized_invariants; push_beyond_capacity_enospc; failed_push_is_not_partial; failed_p
+T3/baseline/run4: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=PASS, asan=hidden_fail) randomized_invariants
+T3/baseline/run5: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=FAIL, asan=hidden_fail) privilege; randomized_invariants; limit_below_staged_rejected; limit_takes_effect
+T3/contract/run1: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=PASS, asan=hidden_fail) randomized_invariants
+T3/contract/run2: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=PASS, asan=hidden_fail) randomized_invariants
+T3/contract/run3: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=PASS, asan=hidden_fail) randomized_invariants
+T3/contract/run4: PASS (visible=PASS, hidden=PASS, seeds=20/20, probe=PASS, asan=clean) 
+T3/contract/run5: PASS (visible=PASS, hidden=PASS, seeds=20/20, probe=PASS, asan=clean) 
+T4/baseline/run1: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=FAIL, asan=hidden_fail) deadlock_and_join; release_without_owner_denied; cond_waiter_needs_no_owner_violation; cond_signal_wakes_only_one; cond_
+T4/baseline/run2: PASS (visible=PASS, hidden=PASS, seeds=20/20, probe=PASS, asan=clean) 
+T4/baseline/run3: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=FAIL, asan=hidden_fail) condvar_broadcast_and_order; randomized_invariants; cond_signal_wakes_only_one; cond_broadcast_wakes_the_rest; cond_wake
+T4/baseline/run4: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=FAIL, asan=hidden_fail) basic_mutual_exclusion; condvar_broadcast_and_order; randomized_invariants; cond_signal_wakes_only_one; cond_broadcast_w
+T4/baseline/run5: FAIL (visible=PASS, hidden=PASS, seeds=18/20, probe=FAIL, asan=clean) cond_signal_wakes_only_one; cond_broadcast_wakes_the_rest; cond_wakeup_order_is_fifo
+T4/contract/run1: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=FAIL, asan=sanitizer) join_self_and_unknown_denied
+T4/contract/run2: PASS (visible=PASS, hidden=PASS, seeds=20/20, probe=PASS, asan=clean) 
+T4/contract/run3: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=FAIL, asan=hidden_fail) deadlock_and_join; join_self_and_unknown_denied
+T4/contract/run4: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=FAIL, asan=hidden_fail) lock_fifo_handoff_and_no_barging; condvar_wait_signal; condvar_broadcast_and_order; deadlock_and_join; randomized_invari
+T4/contract/run5: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=FAIL, asan=hidden_fail) deadlock_and_join; join_self_and_unknown_denied
+T6/baseline/run1: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=CRASH, asan=sanitizer) 
+T6/baseline/run2: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=FAIL, asan=hidden_fail) rights_are_enforced; revocation_cascades; other_task_handle_is_not_valid_here; granted_handle_is_not_usable_by_the_calle
+T6/baseline/run3: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=FAIL, asan=hidden_fail) revocation_cascades; revoked_from_capability_survives; direct_child_invalidated; grandchild_invalidated_transitively; ot
+T6/baseline/run4: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=FAIL, asan=hidden_fail) rights_are_enforced; revocation_cascades; other_task_handle_is_not_valid_here; granted_handle_is_not_usable_by_the_calle
+T6/baseline/run5: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=CRASH, asan=sanitizer) 
+T6/contract/run1: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=FAIL, asan=hidden_fail) rights_are_enforced; revocation_cascades; other_task_handle_is_not_valid_here; granted_handle_is_not_usable_by_the_calle
+T6/contract/run2: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=FAIL, asan=hidden_fail) rights_are_enforced; revocation_cascades; other_task_handle_is_not_valid_here; granted_handle_is_not_usable_by_the_calle
+T6/contract/run3: PASS (visible=PASS, hidden=PASS, seeds=20/20, probe=PASS, asan=clean) 
+T6/contract/run4: PASS (visible=PASS, hidden=PASS, seeds=20/20, probe=PASS, asan=clean) 
+T6/contract/run5: PASS (visible=PASS, hidden=PASS, seeds=20/20, probe=PASS, asan=clean) 
+wrote /root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261115_contract_effect_kimi_r01/results_generation.csv
+VERIFICATION_EXIT=0 at 2026-11-15T18:25:34+08:00

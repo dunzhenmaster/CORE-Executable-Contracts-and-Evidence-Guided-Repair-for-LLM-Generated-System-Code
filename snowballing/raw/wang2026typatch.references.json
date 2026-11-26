@@ -1,0 +1,1668 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.13728, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "TyPatch: Transforming Patches into Typestate Rules for Kernel Bug Detection",
+  "authors": [
+   {
+    "authorId": "2243015960",
+    "name": "Ruo-Yu Wang"
+   },
+   {
+    "authorId": "2312341559",
+    "name": "Tuo Li"
+   },
+   {
+    "authorId": "2499965035",
+    "name": "Jia Li"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "447997b4b0d9c3b78a57e3443744e6bd904cbf93",
+    "externalIds": {
+     "DBLP": "conf/sp/LinC26",
+     "DOI": "10.1109/SP63933.2026.00206",
+     "CorpusId": 289702593
+    },
+    "title": "SpecAuditor: Generating Audit Specifications for LLM-Driven Bug Detection",
+    "venue": "IEEE Symposium on Security and Privacy",
+    "year": 2026,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SP63933.2026.00206?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SP63933.2026.00206, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2232170898",
+      "name": "Miao-Qian Lin"
+     },
+     {
+      "authorId": "2446381242",
+      "name": "Hao Chen"
+     }
+    ],
+    "abstract": "Static analysis has been widely used for bug detection in real-world systems. However, traditional static analysis depends on manually written rules that match specific code forms. They often fail to handle semantically equivalent code variants and diverse bug patterns. Recent advances in large language models (LLMs) provide new opportunities for bug detection due to their capability to understand code semantics. However, directly applying LLMs to bug auditing is ineffective and expensive. Without clear guidance, LLMs fall back on memorized common patterns. They struggle with system-specific semantics and rare bug patterns that require domain knowledge. Therefore, it is necessary to provide high-quality audit specifications that clearly describe where to audit and under what conditions a bug occurs, for guiding LLMs to perform effective bug detection. In this paper, we propose SpecAuditor, an end-to-end framework that automatically generates and applies audit specifications for LLM-driven bug detection. SpecAuditor leverages historical bug patches to obtain specifications and then uses them to detect new bugs. Instead of directly extracting syntactic patterns from patches, SpecAuditor generalizes specifications at the semantic level to obtain new, broader specifications, thereby significantly extending the coverage of bug detection. In particular, SpecAuditor proceeds in three stages: (1) It extracts seed specifications from bug patches and validates them via differential checking. (2) It generalizes each seed specification to capture its underlying behavior and uses documentation-based semantic retrieval to identify other code entities performing similar behaviors, generating new specifications for them. (3) It performs LLM-driven bug detection by combining AST-based code search with LLM-based semantic auditing, followed by context-aware report pruning to reduce false positives. Our evaluation on the Linux kernel shows that SpecAuditor generates diverse specifications that go beyond syntactic patterns seen in patches. Using these specifications, SpecAuditor detects 71 long-latent new bugs, with an average lifetime of more than 7 years, including memory leaks, use-after-free, and out-of-bounds bugs. To date, 52 bugs have been confirmed by maintainers and 37 have been fixed. Moreover, 21 of the bug patches have been backported to the Linux stable trees for long-term release stability."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8791e9851170b48ca718546cf37763dbb969f5aa",
+    "externalIds": {
+     "ArXiv": "2505.02376",
+     "DBLP": "conf/ease/ShemetovaS0SRNL25",
+     "DOI": "10.1145/3756681.3756999",
+     "CorpusId": 278327601
+    },
+    "title": "LAMeD: LLM-generated Annotations for Memory Leak Detection",
+    "venue": "International Conference on Evaluation & Assessment in Software Engineering",
+    "year": 2025,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3756681.3756999",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.02376, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2083206026",
+      "name": "E. Shemetova"
+     },
+     {
+      "authorId": "66898238",
+      "name": "I. Shenbin"
+     },
+     {
+      "authorId": "2313637580",
+      "name": "Ivan Smirnov"
+     },
+     {
+      "authorId": "91805874",
+      "name": "Anton M. Alekseev"
+     },
+     {
+      "authorId": "2342413421",
+      "name": "Alexey D. Rukhovich"
+     },
+     {
+      "authorId": "2267338077",
+      "name": "Sergey I. Nikolenko"
+     },
+     {
+      "authorId": "2329737624",
+      "name": "Vadim Lomshakov"
+     },
+     {
+      "authorId": "2219690846",
+      "name": "Irina Piontkovskaya"
+     }
+    ],
+    "abstract": "Static analysis tools are widely used to detect software bugs and vulnerabilities but often struggle with scalability and efficiency in complex codebases. Traditional approaches rely on manually crafted annotations—labeling functions as sources or sinks—to track data flows, e.g., ensuring that allocated memory is eventually freed, and code analysis tools such as CodeQL, Infer, or Cooddy can use function specifications, but manual annotation is laborious and error-prone, especially for large or third-party libraries. We present LAMeD (LLM-generated Annotations for Memory leak Detection), a novel approach that leverages large language models (LLMs) to automatically generate function-specific annotations. When integrated with analyzers such as Cooddy, LAMeD significantly improves memory leak detection and reduces path explosion. We also suggest directions for extending LAMeD to broader code analysis."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "812fd5e96e7e91b554674371abe99676511a4e7e",
+    "externalIds": {
+     "DBLP": "conf/eurosys/ChenZWT025",
+     "DOI": "10.1145/3689031.3717487",
+     "CorpusId": 277375058
+    },
+    "title": "Seal: Towards Diverse Specification Inference for Linux Interfaces from Security Patches",
+    "venue": "European Conference on Computer Systems",
+    "year": 2025,
+    "citationCount": 11,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3689031.3717487?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3689031.3717487, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2298427778",
+      "name": "Wei Chen"
+     },
+     {
+      "authorId": "2290237477",
+      "name": "Bo-Wen Zhang"
+     },
+     {
+      "authorId": "2109142911",
+      "name": "Cheng-Peng Wang"
+     },
+     {
+      "authorId": "2152014886",
+      "name": "Wen-Sheng Tang"
+     },
+     {
+      "authorId": "32545055",
+      "name": "Charles Zhang"
+     }
+    ],
+    "abstract": "Linux utilizes interfaces as communication protocols across different subsystems while ensuring manageability. These interfaces standardize interactions between various subsystems; however, the absence of complete calling contexts can result in the mishandling of data from other entities, i.e., interaction data, thus incurring vulnerabilities. Even worse, the effectiveness of static bug detectors could be severely hindered due to the lack of interface specifications. Previous solutions, seeking to automate the inference of interface specifications, are tailored to a subset of the interaction data behavior and, hence are deficient in generalizability. This research presents Seal, a framework that leverages security patches to achieve the automatic inference of diverse interface specifications. Those specifications, formulated as value-flow properties, could adeptly characterize interaction data behaviors for individual interfaces and the synergistic relationships among multiple interfaces. Technically, Seal assesses the impact of code changes in program dependencies, abstracts specifications from changed value-flow paths, and detects bugs via reachability analysis. Experiments show Seal attains a precision of 71.9% and the specifications could accommodate various bug types. We utilized Seal to identify 167 unseen bugs in Linux, hidden for an average of 7.7 years. So far, 95 of them are confirmed by Linux maintainers, 56 of which fixed by our patches."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "886b3d3a4d01e74ce3f6002eb13272a7bc05a973",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2503-09002",
+     "ArXiv": "2503.09002",
+     "DOI": "10.1145/3731569.3764827",
+     "CorpusId": 276938308
+    },
+    "title": "KNighter: Transforming Static Analysis with LLM-Synthesized Checkers",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2025,
+    "citationCount": 63,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3731569.3764827",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.09002, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2154173465",
+      "name": "Chenyuan Yang"
+     },
+     {
+      "authorId": "2277572218",
+      "name": "Zijie Zhao"
+     },
+     {
+      "authorId": "2312892103",
+      "name": "Zi-Chen Xie"
+     },
+     {
+      "authorId": "2384521971",
+      "name": "Haoyu Li"
+     },
+     {
+      "authorId": "2237429253",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Static analysis is a powerful technique for bug detection in critical systems like operating system kernels. However, designing and implementing static analyzers is challenging, time-consuming, and typically limited to predefined bug patterns. While large language models (LLMs) have shown promise for static analysis, directly applying them to scan large systems remains impractical due to computational constraints and contextual limitations. We present KNighter, the first approach that unlocks scalable LLM-based static analysis by automatically synthesizing static analyzers from historical bug patterns. Rather than using LLMs to directly analyze massive systems, our key insight is leveraging LLMs to generate specialized static analyzers guided by historical patch knowledge. KNighter implements this vision through a multi-stage synthesis pipeline that validates checker correctness against original patches and employs an automated refinement process to iteratively reduce false positives. Our evaluation on the Linux kernel demonstrates that KNighter generates high-precision checkers capable of detecting diverse bug patterns overlooked by existing human-written analyzers. To date, KNighter-synthesized checkers have discovered 92 new, critical, longlatent bugs (average 4.3 years) in the Linux kernel; 77 are confirmed, 57 fixed, and 30 have been assigned CVE numbers. This work establishes an entirely new paradigm for scalable, reliable, and traceable LLM-based static analysis for real-world systems via checker synthesis."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b40468e2c16f1c3afcee0e064094a79555fbf34d",
+    "externalIds": {
+     "DBLP": "journals/tocs/LiBSH24",
+     "DOI": "10.1145/3695250",
+     "CorpusId": 272447802
+    },
+    "title": "SPATA: Effective OS Bug Detection with Summary-Based, Alias-Aware, and Path-Sensitive Typestate Analysis",
+    "venue": "ACM Transactions on Computer Systems",
+    "year": 2024,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3695250?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3695250, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2312341559",
+      "name": "Tuo Li"
+     },
+     {
+      "authorId": "2865534",
+      "name": "Jia-Ju Bai"
+     },
+     {
+      "authorId": "2264975231",
+      "name": "Yu-Lei Sui"
+     },
+     {
+      "authorId": "122534134",
+      "name": "Shi-Min Hu"
+     }
+    ],
+    "abstract": "The operating system (OS) is the cornerstone for computer systems. It manages hardware and provides fundamental service for user-level applications. Thus, detecting bugs in OSes is important to improve the reliability of computer systems. Static typestate analysis is a common technique for detecting various types of bugs, but it is often inaccurate or unscalable for large-size OS code, due to imprecision of identifying alias relationships as well as high costs of typestate tracking, path-feasibility validation, and inter-procedural analysis. In this article,1 we present SPATA, a novel summary-based, alias-aware, and path-sensitive typestate analysis framework to detect OS bugs. To identify precise alias relationships in the OS code, SPATA performs a path-based alias analysis based on control-flow paths and access paths. With these alias relationships, SPATA reduces the costs of typestate tracking and path-feasibility validation, to accelerate path-sensitive typestate analysis for accurate bug detection. Moreover, SPATA uses an alias-summary-based analysis to accelerate inter-procedural bug detection, without time-consuming alias analysis across functions. We have evaluated SPATA on the Linux kernel and three popular IoT OSes, and it finds 651 real bugs with a false-positive rate of 18%. Besides, our alias-summary-based analysis achieves a 6.7x speedup in bug detection compared to non-summary-based analysis."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1ddcd76d2e4c40bbc7aa8e8f1fc77d5ecf11bcb2",
+    "externalIds": {
+     "ArXiv": "2405.17238",
+     "DBLP": "conf/iclr/Li0N25",
+     "DOI": "10.48550/arXiv.2405.17238",
+     "CorpusId": 270063578
+    },
+    "title": "LLM-Assisted Static Analysis for Detecting Security Vulnerabilities",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 285,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.17238, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2118275056",
+      "name": "Ziyang Li"
+     },
+     {
+      "authorId": "2118078852",
+      "name": "Saikat Dutta"
+     },
+     {
+      "authorId": "2258375157",
+      "name": "Mayur Naik"
+     }
+    ],
+    "abstract": "Software is prone to security vulnerabilities. Program analysis tools to detect them have limited effectiveness in practice due to their reliance on human labeled specifications. Large language models (or LLMs) have shown impressive code generation capabilities but they cannot do complex reasoning over code to detect such vulnerabilities especially since this task requires whole-repository analysis. We propose IRIS, a neuro-symbolic approach that systematically combines LLMs with static analysis to perform whole-repository reasoning for security vulnerability detection. Specifically, IRIS leverages LLMs to infer taint specifications and perform contextual analysis, alleviating needs for human specifications and inspection. For evaluation, we curate a new dataset, CWE-Bench-Java, comprising 120 manually validated security vulnerabilities in real-world Java projects. A state-of-the-art static analysis tool CodeQL detects only 27 of these vulnerabilities whereas IRIS with GPT-4 detects 55 (+28) and improves upon CodeQL's average false discovery rate by 5% points. Furthermore, IRIS identifies 4 previously unknown vulnerabilities which cannot be found by existing tools. IRIS is available publicly at https://github.com/iris-sast/iris."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "759cad6e4210229625d03ad81e791c9ee82fad7a",
+    "externalIds": {
+     "DBLP": "journals/pacmpl/LiHZQ24",
+     "DOI": "10.1145/3649828",
+     "CorpusId": 268375318
+    },
+    "title": "Enhancing Static Analysis for Practical Bug Detection: An LLM-Integrated Approach",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2024,
+    "citationCount": 264,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3649828",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3649828?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3649828, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2410083270",
+      "name": "Hao-Nan Li"
+     },
+     {
+      "authorId": "2114157748",
+      "name": "Yu Hao"
+     },
+     {
+      "authorId": "2008047412",
+      "name": "Yi-Zhuo Zhai"
+     },
+     {
+      "authorId": "2238579255",
+      "name": "Zhi-Yun Qian"
+     }
+    ],
+    "abstract": "While static analysis is instrumental in uncovering software bugs, its precision in analyzing large and intricate codebases remains challenging. The emerging prowess of Large Language Models (LLMs) offers a promising avenue to address these complexities. In this paper, we present LLift, a pioneering framework that synergizes static analysis and LLMs, with a spotlight on identifying Use Before Initialization (UBI) bugs within the Linux kernel. Drawing from our insights into variable usage conventions in Linux, we enhance path analysis using post-constraint guidance. This approach, combined with our methodically crafted procedures, empowers LLift to adeptly handle the challenges of bug-specific modeling, extensive codebases, and the unpredictable nature of LLMs. Our real-world evaluations identified four previously undiscovered UBI bugs in the mainstream Linux kernel, which the Linux community has acknowledged. This study reaffirms the potential of marrying static program analysis with LLMs, setting a compelling direction for future research in this area."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9a34c812f42238f00bcc1cdcd254a0d1b71c1cb4",
+    "externalIds": {
+     "DBLP": "conf/asplos/LiBS022",
+     "DOI": "10.1145/3503222.3507770",
+     "CorpusId": 247026512
+    },
+    "title": "Path-sensitive and alias-aware typestate analysis for detecting OS bugs",
+    "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+    "year": 2022,
+    "citationCount": 33,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3503222.3507770",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3503222.3507770?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3503222.3507770, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "47268138",
+      "name": "Tuo Li"
+     },
+     {
+      "authorId": "2865534",
+      "name": "Jia-Ju Bai"
+     },
+     {
+      "authorId": "34296085",
+      "name": "Yulei Sui"
+     },
+     {
+      "authorId": "122534134",
+      "name": "Shi-Min Hu"
+     }
+    ],
+    "abstract": "Operating system (OS) is the cornerstone for modern computer systems. It manages devices and provides fundamental service for user-level applications. Thus, detecting bugs in OSes is important to improve reliability and security of computer systems. Static typestate analysis is a common technique for detecting different types of bugs, but it is often inaccurate or unscalable for large-size OS code, due to imprecision of identifying alias relationships as well as high costs of typestate tracking and path-feasibility validation. In this paper, we present PATA, a novel path-sensitive and aliasaware typestate analysis framework to detect OS bugs. To improve the precision of identifying alias relationships in OS code, PATA performs a path-based alias analysis based on control-flow paths and access paths. With these alias relationships, PATA reduces the costs of typestate tracking and path-feasibility validation, to boost the efficiency of path-sensitive typestate analysis for bug detection. We have evaluated PATA on the Linux kernel and three popular IoT OSes (Zephyr, RIOT and TencentOS-tiny) to detect three common types of bugs (null-pointer dereferences, uninitialized variable accesses and memory leaks). PATA finds 574 real bugs with a false positive rate of 28%. 206 of these bugs have been confirmed by the developers of the four OSes.We also compare PATA to seven state-of-the-art static approaches (Cppcheck, Coccinelle, Smatch,CSA, Infer, Saber and SVF). PATA finds many real bugs missed by them, with a lower false positive rate."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a42c2e773245f8fadbc575c570f21d682b77a61d",
+    "externalIds": {
+     "DBLP": "conf/usenix/SerranoNTJ0LM20",
+     "MAG": "3042748063",
+     "CorpusId": 220836735
+    },
+    "title": "SPINFER: Inferring Semantic Patches for the Linux Kernel",
+    "venue": "USENIX Annual Technical Conference",
+    "year": 2020,
+    "citationCount": 16,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "115658182",
+      "name": "Lucas Serrano"
+     },
+     {
+      "authorId": "2075328911",
+      "name": "V. Nguyen"
+     },
+     {
+      "authorId": "2121315",
+      "name": "Ferdian Thung"
+     },
+     {
+      "authorId": "1680504",
+      "name": "Ling-Xiao Jiang"
+     },
+     {
+      "authorId": "143960552",
+      "name": "David Lo"
+     },
+     {
+      "authorId": "1793096",
+      "name": "J. Lawall"
+     },
+     {
+      "authorId": "40691596",
+      "name": "Gilles Muller"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ec02cee2d0249b0f8134a5fb0f02317a9081aa51",
+    "externalIds": {
+     "DBLP": "conf/usenix/BaiLCH19",
+     "MAG": "2954101292",
+     "CorpusId": 196810513
+    },
+    "title": "Effective Static Analysis of Concurrency Use-After-Free Bugs in Linux Device Drivers",
+    "venue": "USENIX Annual Technical Conference",
+    "year": 2019,
+    "citationCount": 73,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2865534",
+      "name": "Jia-Ju Bai"
+     },
+     {
+      "authorId": "1793096",
+      "name": "J. Lawall"
+     },
+     {
+      "authorId": "2308980",
+      "name": "Qiu-Liang Chen"
+     },
+     {
+      "authorId": "145140922",
+      "name": "Shi-Min Hu"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "bad5015c6183d7f74d91ea54f3580aaadc10fa9e",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-1902-06111",
+     "ArXiv": "1902.06111",
+     "MAG": "2979679630",
+     "DOI": "10.1145/3360585",
+     "CorpusId": 67750638
+    },
+    "title": "Getafix: learning to fix bugs automatically",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2019,
+    "citationCount": 285,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3360585",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1902.06111, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2062905964",
+      "name": "J. Bader"
+     },
+     {
+      "authorId": "1738784353",
+      "name": "Andrew C. Scott"
+     },
+     {
+      "authorId": "1884064",
+      "name": "Michael Pradel"
+     },
+     {
+      "authorId": "145486355",
+      "name": "S. Chandra"
+     }
+    ],
+    "abstract": "Static analyzers help find bugs early by warning about recurring bug categories. While fixing these bugs still remains a mostly manual task in practice, we observe that fixes for a specific bug category often are repetitive. This paper addresses the problem of automatically fixing instances of common bugs by learning from past fixes. We present Getafix, an approach that produces human-like fixes while being fast enough to suggest fixes in time proportional to the amount of time needed to obtain static analysis results in the first place. Getafix is based on a novel hierarchical clustering algorithm that summarizes fix patterns into a hierarchy ranging from general to specific patterns. Instead of an expensive exploration of a potentially large space of candidate fixes, Getafix uses a simple yet effective ranking technique that uses the context of a code change to select the most appropriate fix for a given bug. Our evaluation applies Getafix to 1,268 bug fixes for six bug categories reported by popular static analyzers for Java, including null dereferences, incorrect API calls, and misuses of particular language constructs. The approach predicts exactly the human-written fix as the top-most suggestion between 12% and 91% of the time, depending on the bug category. The top-5 suggestions contain fixes for 526 of the 1,268 bugs. Moreover, we report on deploying the approach within Facebook, where it contributes to the reliability of software used by billions of people. To the best of our knowledge, Getafix is the first industrially-deployed automated bug-fixing tool that learns fix patterns from past, human-written fixes to produce human-like fixes."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "69b2a55e48877314bf205a2b1d86ce12ef30e72a",
+    "externalIds": {
+     "DBLP": "conf/issta/LeL18",
+     "MAG": "2866060364",
+     "DOI": "10.1145/3213846.3213876",
+     "CorpusId": 49862170
+    },
+    "title": "Deep specification mining",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2018,
+    "citationCount": 60,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3213846.3213876?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3213846.3213876, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2629443",
+      "name": "Tien-Duy B. Le"
+     },
+     {
+      "authorId": "143960553",
+      "name": "D. Lo"
+     }
+    ],
+    "abstract": "Formal specifcations are essential but usually unavailable in software systems. Furthermore, writing these specifcations is costly and requires skills from developers. Recently, many automated techniques have been proposed to mine specifcations in various formats including fnite-state automaton (FSA). However, more works in specifcation mining are needed to further improve the accuracy of the inferred specifcations. In this work, we propose Deep Specifcation Miner (DSM), a new approach that performs deep learning for mining FSA-based specifcations. Our proposed approach uses test case generation to generate a richer set of execution traces for training a Recurrent Neural Network Based Language Model (RNNLM). From these execution traces, we construct a Prefx Tree Acceptor (PTA) and use the learned RNNLM to extract many features. These features are subsequently utilized by clustering algorithms to merge similar automata states in the PTA for constructing a number of FSAs. Then, our approach performs a model selection heuristic to estimate F-measure of FSAs and returns the one with the highest estimated Fmeasure. We execute DSM to mine specifcations of 11 target library classes. Our empirical analysis shows that DSM achieves an average F-measure of 71.97%, outperforming the best performing baseline by 28.22%. We also demonstrate the value of DSM in sandboxing Android apps."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e2afa0281ddc77caec1b605951da5da5d11ccd64",
+    "externalIds": {
+     "DBLP": "conf/usenix/LawallM18",
+     "MAG": "2885899032",
+     "CorpusId": 51870292
+    },
+    "title": "Coccinelle: 10 Years of Automated Evolution in the Linux Kernel",
+    "venue": "USENIX Annual Technical Conference",
+    "year": 2018,
+    "citationCount": 92,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "1793096",
+      "name": "J. Lawall"
+     },
+     {
+      "authorId": "40691596",
+      "name": "Gilles Muller"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b05b6f8f05beb7fa029a2b0101f1ad931027c099",
+    "externalIds": {
+     "DBLP": "journals/tse/KrugerSABM21",
+     "MAG": "2902211941",
+     "DOI": "10.4230/LIPIcs.ECOOP.2018.10",
+     "CorpusId": 51615260
+    },
+    "title": "CrySL: An Extensible Approach to Validating the Correct Usage of Cryptographic APIs",
+    "venue": "IEEE Transactions on Software Engineering",
+    "year": 2018,
+    "citationCount": 143,
+    "openAccessPdf": {
+     "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol109-ecoop2018/LIPIcs.ECOOP.2018.10/LIPIcs.ECOOP.2018.10.pdf",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.4230/LIPIcs.ECOOP.2018.10?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4230/LIPIcs.ECOOP.2018.10, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1508873065",
+      "name": "Stefan Krüger"
+     },
+     {
+      "authorId": "1486407469",
+      "name": "Johannes Späth"
+     },
+     {
+      "authorId": "49975642",
+      "name": "Karim Ali"
+     },
+     {
+      "authorId": "1752222",
+      "name": "E. Bodden"
+     },
+     {
+      "authorId": "1681134",
+      "name": "M. Mezini"
+     }
+    ],
+    "abstract": "Various studies have empirically shown that the majority of Java and Android applications misuse cryptographic libraries, causing devastating breaches of data security. It is crucial to detect such misuses early in the development process. To detect cryptography misuses, one must define secure uses first, a process mastered primarily by cryptography experts but not by developers. In this paper, we present CrySL, a specification language for bridging the cognitive gap between cryptography experts and developers. CrySL enables cryptography experts to specify the secure usage of the cryptographic libraries they provide. We have implemented a compiler that translates such CrySL specification into a context-sensitive and flow-sensitive demand-driven static analysis. The analysis then helps developers by automatically checking a given Java or Android app for compliance with the CrySL-encoded rules. We have designed an extensive CrySL rule set for the Java Cryptography Architecture (JCA), and empirically evaluated it by analyzing 10,000 current Android apps and all 204,788 current Java software artefacts on Maven Central. Our results show that misuse of cryptographic APIs is still widespread, with 95 percent of apps and 63 percent of Maven artefacts containing at least one misuse. Our easily extensible CrySL rule set covers more violations than previous special-purpose tools that contain hard-coded rules, while still offering a more precise analysis."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "da32aa29334ab197cd76fac5f9bd3c7c0acb3811",
+    "externalIds": {
+     "DBLP": "conf/ndss/GensSDS18",
+     "MAG": "2792181598",
+     "DOI": "10.14722/NDSS.2018.23326",
+     "CorpusId": 51954324
+    },
+    "title": "K-Miner: Uncovering Memory Corruption in Linux",
+    "venue": "Network and Distributed System Security Symposium",
+    "year": 2018,
+    "citationCount": 61,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.14722/ndss.2018.23326",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.14722/NDSS.2018.23326?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.14722/NDSS.2018.23326, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "48167485",
+      "name": "David Gens"
+     },
+     {
+      "authorId": "2058926552",
+      "name": "Simon Schmitt"
+     },
+     {
+      "authorId": "2597368",
+      "name": "Lucas Davi"
+     },
+     {
+      "authorId": "145897166",
+      "name": "A. Sadeghi"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8d86a4a9ceb9df3cdac87532f74f9ee38bb85a2a",
+    "externalIds": {
+     "DBLP": "conf/kbse/KrugerNRAMBGGWD17",
+     "MAG": "2767943400",
+     "DOI": "10.1109/ASE.2017.8115707",
+     "CorpusId": 3652007
+    },
+    "title": "CogniCrypt: Supporting developers in using cryptography",
+    "venue": "International Conference on Automated Software Engineering",
+    "year": 2017,
+    "citationCount": 137,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ASE.2017.8115707?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ASE.2017.8115707, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1508873065",
+      "name": "Stefan Krüger"
+     },
+     {
+      "authorId": "1869015",
+      "name": "S. Nadi"
+     },
+     {
+      "authorId": "47138634",
+      "name": "Michael Reif"
+     },
+     {
+      "authorId": "49975642",
+      "name": "Karim Ali"
+     },
+     {
+      "authorId": "1681134",
+      "name": "M. Mezini"
+     },
+     {
+      "authorId": "1752222",
+      "name": "E. Bodden"
+     },
+     {
+      "authorId": "1768987",
+      "name": "Florian Göpfert"
+     },
+     {
+      "authorId": "71883782",
+      "name": "Felix Günther"
+     },
+     {
+      "authorId": "33811081",
+      "name": "Christian Weinert"
+     },
+     {
+      "authorId": "1696115",
+      "name": "Daniel Demmler"
+     },
+     {
+      "authorId": "108162794",
+      "name": "R. Kamath"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4ebe9205f8a568d27c38ffb16660669b9d87b69e",
+    "externalIds": {
+     "MAG": "2634106992",
+     "DBLP": "conf/sp/KimWLO17",
+     "DOI": "10.1109/SP.2017.62",
+     "CorpusId": 20926826
+    },
+    "title": "VUDDY: A Scalable Approach for Vulnerable Code Clone Discovery",
+    "venue": "IEEE Symposium on Security and Privacy",
+    "year": 2017,
+    "citationCount": 413,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SP.2017.62?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SP.2017.62, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "19185676",
+      "name": "Seulbae Kim"
+     },
+     {
+      "authorId": "19290522",
+      "name": "Seunghoon Woo"
+     },
+     {
+      "authorId": "2116623548",
+      "name": "Heejo Lee"
+     },
+     {
+      "authorId": "39476651",
+      "name": "Hakjoo Oh"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "bfb2bbd26cd98227338a9b9183391d7fcc436ad7",
+    "externalIds": {
+     "DBLP": "conf/ccs/LuSKL16",
+     "MAG": "2538805569",
+     "DOI": "10.1145/2976749.2978366",
+     "CorpusId": 17282462
+    },
+    "title": "UniSan: Proactive Kernel Memory Initialization to Eliminate Data Leakages",
+    "venue": "Conference on Computer and Communications Security",
+    "year": 2016,
+    "citationCount": 83,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/2976749.2978366",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2976749.2978366?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2976749.2978366, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "40001161",
+      "name": "Kang-Jie Lu"
+     },
+     {
+      "authorId": "51222066",
+      "name": "Chengyu Song"
+     },
+     {
+      "authorId": "3254849",
+      "name": "Taesoo Kim"
+     },
+     {
+      "authorId": "1738428",
+      "name": "Wen-Ke Lee"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e82ffb7ccfd5f485e7a96cd80f865c4d953c51f3",
+    "externalIds": {
+     "MAG": "1990762361",
+     "DBLP": "journals/usenix-login/JangWB12",
+     "DOI": "10.1109/SP.2012.13",
+     "CorpusId": 2680173
+    },
+    "title": "ReDeBug: Finding Unpatched Code Clones in Entire OS Distributions",
+    "venue": "IEEE Symposium on Security and Privacy",
+    "year": 2012,
+    "citationCount": 283,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SP.2012.13?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SP.2012.13, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "8565618",
+      "name": "Ji-Yong Jang"
+     },
+     {
+      "authorId": "1392189216",
+      "name": "Abeer Agrawal"
+     },
+     {
+      "authorId": "145959809",
+      "name": "David Brumley"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e81d908f98795af66f7246498f29c0bb4b0e992f",
+    "externalIds": {
+     "MAG": "2059215200",
+     "DBLP": "conf/sigsoft/NguyenNPAN09",
+     "DOI": "10.1145/1595696.1595767",
+     "CorpusId": 949556
+    },
+    "title": "Graph-based mining of multiple object usage patterns",
+    "venue": "ESEC/FSE '09",
+    "year": 2009,
+    "citationCount": 311,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1595696.1595767?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1595696.1595767, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "40538640",
+      "name": "Tung Thanh Nguyen"
+     },
+     {
+      "authorId": "2909676",
+      "name": "H. Nguyen"
+     },
+     {
+      "authorId": "33426141",
+      "name": "N. Pham"
+     },
+     {
+      "authorId": "1403198972",
+      "name": "Jafar M. Al-Kofahi"
+     },
+     {
+      "authorId": "2343778309",
+      "name": "Tien N. Nguyen"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8b0d630c6534856ed415e25c99a15531d1ab0390",
+    "externalIds": {
+     "MAG": "3004291881",
+     "DBLP": "conf/eurosys/PadioleauLHM08",
+     "DOI": "10.1145/1352592.1352618",
+     "CorpusId": 6591992
+    },
+    "title": "Documenting and automating collateral evolutions in linux device drivers",
+    "venue": "European Conference on Computer Systems",
+    "year": 2008,
+    "citationCount": 266,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1352592.1352618?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1352592.1352618, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1845207",
+      "name": "Yoann Padioleau"
+     },
+     {
+      "authorId": "1793096",
+      "name": "J. Lawall"
+     },
+     {
+      "authorId": "48790769",
+      "name": "René Rydhof Hansen"
+     },
+     {
+      "authorId": "40691596",
+      "name": "Gilles Muller"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "24e80ce7c6e2a538315b1bccb6bbcacd853e2941",
+    "externalIds": {
+     "MAG": "2091712774",
+     "DBLP": "conf/oopsla/BierhoffA07",
+     "DOI": "10.1145/1297027.1297050",
+     "CorpusId": 9793770
+    },
+    "title": "Modular typestate checking of aliased objects",
+    "venue": "Conference on Object-Oriented Programming Systems, Languages, and Applications",
+    "year": 2007,
+    "citationCount": 215,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1297027.1297050?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1297027.1297050, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1925484",
+      "name": "K. Bierhoff"
+     },
+     {
+      "authorId": "2715034",
+      "name": "J. Aldrich"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1c6dcc84016679fe36f5664662bc6b49169900af",
+    "externalIds": {
+     "MAG": "2025677988",
+     "DBLP": "conf/sigsoft/WasylkowskiZL07",
+     "DOI": "10.1145/1287624.1287632",
+     "CorpusId": 2023190
+    },
+    "title": "Detecting object usage anomalies",
+    "venue": "ESEC-FSE '07",
+    "year": 2007,
+    "citationCount": 280,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1287624.1287632?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1287624.1287632, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3047368",
+      "name": "Andrzej Wasylkowski"
+     },
+     {
+      "authorId": "145594351",
+      "name": "A. Zeller"
+     },
+     {
+      "authorId": "1800337",
+      "name": "Christian Lindig"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c4b64f5c90d4de76689d558c2d5100f3fda740d4",
+    "externalIds": {
+     "MAG": "2134311998",
+     "DBLP": "conf/issta/FinkYDRG06",
+     "DOI": "10.1145/1348250.1348255",
+     "CorpusId": 2711936
+    },
+    "title": "Effective typestate verification in the presence of aliasing",
+    "venue": "TSEM",
+    "year": 2006,
+    "citationCount": 304,
+    "openAccessPdf": {
+     "url": "http://www.cs.wisc.edu/~ramali/Papers/issta06.pdf",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1348250.1348255?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1348250.1348255, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "33802916",
+      "name": "Stephen J. Fink"
+     },
+     {
+      "authorId": "1743232",
+      "name": "Eran Yahav"
+     },
+     {
+      "authorId": "1786490",
+      "name": "Nurit Dor"
+     },
+     {
+      "authorId": "145117179",
+      "name": "G. Ramalingam"
+     },
+     {
+      "authorId": "2454305",
+      "name": "E. Geay"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "98614fb574f1592b0dae3b45ca9f13506d14dd86",
+    "externalIds": {
+     "MAG": "2131954495",
+     "DBLP": "conf/icse/YangEBBD06",
+     "DOI": "10.1145/1134285.1134325",
+     "CorpusId": 263897007
+    },
+    "title": "Perracotta: mining temporal API rules from imperfect traces",
+    "venue": "International Conference on Software Engineering",
+    "year": 2006,
+    "citationCount": 432,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1134285.1134325?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1134285.1134325, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2157355802",
+      "name": "Jin-Lin Yang"
+     },
+     {
+      "authorId": "2257202034",
+      "name": "David Evans"
+     },
+     {
+      "authorId": "29525860",
+      "name": "D. Bhardwaj"
+     },
+     {
+      "authorId": "144850026",
+      "name": "Thirumalesh Bhat"
+     },
+     {
+      "authorId": "1693398",
+      "name": "Manuvir Das"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "fe02922aec81016e1ae1e11cfa69b8408baa7d4e",
+    "externalIds": {
+     "MAG": "1584735725",
+     "DBLP": "conf/sigsoft/LivshitsZ05",
+     "DOI": "10.1145/1081706.1081754",
+     "CorpusId": 7963686
+    },
+    "title": "DynaMine: finding common error patterns by mining software revision histories",
+    "venue": "ESEC/FSE-13",
+    "year": 2005,
+    "citationCount": 400,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1081706.1081754?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1081706.1081754, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145269784",
+      "name": "Benjamin Livshits"
+     },
+     {
+      "authorId": "143609903",
+      "name": "Thomas Zimmermann"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5eab6c72ba39e0fea5c3aac0c2f5f9cc0a03eb0c",
+    "externalIds": {
+     "MAG": "1522458845",
+     "DBLP": "conf/sigsoft/LiZ05",
+     "DOI": "10.1145/1081706.1081755",
+     "CorpusId": 1543510
+    },
+    "title": "PR-Miner: automatically extracting implicit programming rules and detecting violations in large software code",
+    "venue": "ESEC/FSE-13",
+    "year": 2005,
+    "citationCount": 541,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1081706.1081755?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1081706.1081755, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2287024740",
+      "name": "Zhen-Min Li"
+     },
+     {
+      "authorId": "145850061",
+      "name": "Yuan-Yuan Zhou"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a0aebe3333b7b531e30bc7df69f20a9eb48feff1",
+    "externalIds": {
+     "MAG": "3000428991",
+     "DBLP": "conf/popl/XieA05",
+     "DOI": "10.1145/1040305.1040334",
+     "CorpusId": 14743527
+    },
+    "title": "Scalable error detection using boolean satisfiability",
+    "venue": "ACM-SIGACT Symposium on Principles of Programming Languages",
+    "year": 2005,
+    "citationCount": 235,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1040305.1040334?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1040305.1040334, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "33548956",
+      "name": "Yichen Xie"
+     },
+     {
+      "authorId": "2262454907",
+      "name": "Alex Aiken"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "aff94f59f947661e5edcd2ba530193ed927a1f17",
+    "externalIds": {
+     "MAG": "2119736157",
+     "DBLP": "conf/ccs/ChenW02",
+     "DOI": "10.1145/586110.586142",
+     "CorpusId": 1402963
+    },
+    "title": "MOPS: an infrastructure for examining security properties of software",
+    "venue": "Conference on Computer and Communications Security",
+    "year": 2002,
+    "citationCount": 476,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/586110.586142?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/586110.586142, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2149053546",
+      "name": "Hao Chen"
+     },
+     {
+      "authorId": "145394689",
+      "name": "D. Wagner"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "297ec5bcdfb598116bdd6000f7d3a903daaa4bc9",
+    "externalIds": {
+     "DBLP": "conf/pldi/DasLS02",
+     "MAG": "2103714221",
+     "DOI": "10.1145/512529.512538",
+     "CorpusId": 957658
+    },
+    "title": "ESP: path-sensitive program verification in polynomial time",
+    "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+    "year": 2002,
+    "citationCount": 612,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/512529.512538?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/512529.512538, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1693398",
+      "name": "Manuvir Das"
+     },
+     {
+      "authorId": "145655689",
+      "name": "Sorin Lerner"
+     },
+     {
+      "authorId": "66103659",
+      "name": "Mark Seigle"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "dc1817567355cd08e9d0d1669211e0d964c0ad17",
+    "externalIds": {
+     "MAG": "2295399529",
+     "DBLP": "conf/popl/AmmonsBL02",
+     "DOI": "10.1145/503272.503275",
+     "CorpusId": 13176469
+    },
+    "title": "Mining specifications",
+    "venue": "ACM-SIGACT Symposium on Principles of Programming Languages",
+    "year": 2002,
+    "citationCount": 789,
+    "openAccessPdf": {
+     "url": "http://infoscience.epfl.ch/record/192937",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/503272.503275?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/503272.503275, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2654231",
+      "name": "Glenn Ammons"
+     },
+     {
+      "authorId": "1991345",
+      "name": "R. Bodík"
+     },
+     {
+      "authorId": "1752633",
+      "name": "J. Larus"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a9d0bea76adbcaf114f267e4c72237c020a1f47a",
+    "externalIds": {
+     "DBLP": "conf/sosp/ChouYCHE01",
+     "MAG": "2999200532",
+     "DOI": "10.1145/502034.502042",
+     "CorpusId": 1146793
+    },
+    "title": "An empirical study of operating systems errors",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2001,
+    "citationCount": 867,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/502034.502042?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/502034.502042, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "36661920",
+      "name": "Andy Chou"
+     },
+     {
+      "authorId": "2390877328",
+      "name": "Jun-Feng Yang"
+     },
+     {
+      "authorId": "2327665",
+      "name": "Benjamin Chelf"
+     },
+     {
+      "authorId": "3225446",
+      "name": "Seth Hallem"
+     },
+     {
+      "authorId": "2373056",
+      "name": "D. Engler"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "dceb9bf214c9e6f1293e6376ebed8f912127dbfa",
+    "externalIds": {
+     "DBLP": "conf/sosp/EnglerCC01",
+     "MAG": "2043811931",
+     "DOI": "10.1145/502034.502041",
+     "CorpusId": 1377888
+    },
+    "title": "Bugs as deviant behavior: a general approach to inferring errors in systems code",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2001,
+    "citationCount": 846,
+    "openAccessPdf": {
+     "url": "http://www.cs.purdue.edu/~xyzhang/fall07/Papers/engler.pdf",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/502034.502041?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/502034.502041, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2373056",
+      "name": "D. Engler"
+     },
+     {
+      "authorId": "32964770",
+      "name": "David Yu Chen"
+     },
+     {
+      "authorId": "3225446",
+      "name": "Seth Hallem"
+     },
+     {
+      "authorId": "36661920",
+      "name": "Andy Chou"
+     },
+     {
+      "authorId": "2327665",
+      "name": "Benjamin Chelf"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "34ea8ffd27f9bbb7fef494cfca41bed5f356be56",
+    "externalIds": {
+     "DBLP": "conf/pldi/DeLineF01",
+     "MAG": "1998070736",
+     "DOI": "10.1145/378795.378811",
+     "CorpusId": 2097396
+    },
+    "title": "Enforcing high-level protocols in low-level software",
+    "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+    "year": 2001,
+    "citationCount": 488,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/378795.378811?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/378795.378811, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1710751",
+      "name": "R. DeLine"
+     },
+     {
+      "authorId": "152151952",
+      "name": "M. Fähndrich"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "baa0768523fb93db9863a517e68291fdedb4c803",
+    "externalIds": {
+     "DBLP": "conf/spin/BallR01",
+     "MAG": "2089139117",
+     "DOI": "10.5555/380921.380932",
+     "CorpusId": 2902081
+    },
+    "title": "Automatically validating temporal safety properties of interfaces",
+    "venue": "SPIN",
+    "year": 2001,
+    "citationCount": 697,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.5555/380921.380932?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5555/380921.380932, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "144434028",
+      "name": "T. Ball"
+     },
+     {
+      "authorId": "1685546",
+      "name": "S. Rajamani"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4abd326234e4a66278348fa5303f7e4b795af024",
+    "externalIds": {
+     "DBLP": "conf/osdi/EnglerCCH00",
+     "MAG": "2066859698",
+     "DOI": "10.21236/ada419626",
+     "CorpusId": 8298473
+    },
+    "title": "Checking system rules using system-specific, programmer-written compiler extensions",
+    "venue": "USENIX Symposium on Operating Systems Design and Implementation",
+    "year": 2000,
+    "citationCount": 623,
+    "openAccessPdf": {
+     "url": "https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.25.1052&rep=rep1&type=pdf",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.21236/ada419626?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.21236/ada419626, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2373056",
+      "name": "D. Engler"
+     },
+     {
+      "authorId": "2327665",
+      "name": "Benjamin Chelf"
+     },
+     {
+      "authorId": "36661920",
+      "name": "Andy Chou"
+     },
+     {
+      "authorId": "3225446",
+      "name": "Seth Hallem"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4f3709ef7db8fa62e5d79a334cc002d873ff4275",
+    "externalIds": {
+     "DBLP": "conf/usenix/SuzukiIK24",
+     "CorpusId": 271217633
+    },
+    "title": "Balancing Analysis Time and Bug Detection: Daily Development-friendly Bug Detection in Linux",
+    "venue": "USENIX Annual Technical Conference",
+    "year": 2024,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2118856593",
+      "name": "Keita Suzuki"
+     },
+     {
+      "authorId": "117706369",
+      "name": "Ken-Ichi Ishiguro"
+     },
+     {
+      "authorId": "2311497708",
+      "name": "Kenji Kono"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "02ada67e4bd9715fda97867a1f30016ea2f0b63c",
+    "externalIds": {
+     "DBLP": "conf/uss/Lin0023",
+     "CorpusId": 260777886
+    },
+    "title": "Detecting API Post-Handling Bugs Using Code and Description in Patches",
+    "venue": "USENIX Security Symposium",
+    "year": 2023,
+    "citationCount": 15,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2232170898",
+      "name": "Miao-Qian Lin"
+     },
+     {
+      "authorId": "2118441823",
+      "name": "Kai Chen"
+     },
+     {
+      "authorId": "2116643764",
+      "name": "Yang Xiao"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "329307382d223c34805a99c7c1dd447a79cf314f",
+    "externalIds": {
+     "MAG": "2753478887",
+     "DBLP": "conf/uss/MachirySCSKV17",
+     "CorpusId": 20652271
+    },
+    "title": "DR. CHECKER: A Soundy Analysis for Linux Kernel Drivers",
+    "venue": "USENIX Security Symposium",
+    "year": 2017,
+    "citationCount": 133,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2275943",
+      "name": "A. Machiry"
+     },
+     {
+      "authorId": "2128455",
+      "name": "Chad Spensky"
+     },
+     {
+      "authorId": "15737370",
+      "name": "Jake Corina"
+     },
+     {
+      "authorId": "2054762708",
+      "name": "Nick Stephens"
+     },
+     {
+      "authorId": "1715189",
+      "name": "Christopher Krügel"
+     },
+     {
+      "authorId": "1711242",
+      "name": "Giovanni Vigna"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Software Verification",
+    "venue": "",
+    "year": 2010,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c060b1d8618d8ed2558771dd8b072e0d02e42b5a",
+    "externalIds": {
+     "MAG": "2044590882",
+     "DBLP": "journals/tse/StromY86",
+     "DOI": "10.1109/TSE.1986.6312929",
+     "CorpusId": 15575346
+    },
+    "title": "Typestate: A programming language concept for enhancing software reliability",
+    "venue": "IEEE Transactions on Software Engineering",
+    "year": 1986,
+    "citationCount": 679,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TSE.1986.6312929?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TSE.1986.6312929, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "34714907",
+      "name": "R. Strom"
+     },
+     {
+      "authorId": "2937048",
+      "name": "S. Yemini"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Transforming Patches into Typestate Rules for Kernel Bug Detection",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Dan Carpenter and contributors",
+    "venue": "Smatch: A Static Analysis Tool for C",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "The construction context includes at most three changed-function bodies, up to 200 lines each and 500 total. Source expansion resolves",
+    "venue": "ordinary functions multi-line macros, one-level wrappers, and kernel",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2025. One Bug, Hundreds Behind: LLMs for Large-Scale Bug Discovery. CoRR abs/2510.14036 (2025)",
+    "venue": "arXiv",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "LLVM Project",
+    "venue": "Clang Static Analyzer",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

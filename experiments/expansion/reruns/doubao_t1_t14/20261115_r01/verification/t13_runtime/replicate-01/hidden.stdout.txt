@@ -1,0 +1,7 @@
+[PASS] arithmetic_and_halt
+[FAIL] memory_and_bounds: mem fault metadata
+[FAIL] control_flow: jmp out
+[FAIL] bad_code: badop metadata
+[PASS] step_budget
+[FAIL] result_metadata: trap fields
+4 HIDDEN TEST(S) FAILED

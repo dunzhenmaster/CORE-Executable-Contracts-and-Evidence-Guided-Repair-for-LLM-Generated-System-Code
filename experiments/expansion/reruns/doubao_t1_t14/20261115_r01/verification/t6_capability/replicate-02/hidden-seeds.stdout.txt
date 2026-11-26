@@ -1,0 +1,9 @@
+===== seed 1 (exit 1) =====
+--- rng seed 1 ---
+[PASS] basic_ownership_and_io
+[PASS] rights_are_enforced
+[PASS] grant_narrows_rights
+[PASS] revocation_cascades
+[FAIL] destroy_invalidates_handles: the destroyed handle became usable again after its slot was reused
+[PASS] randomized_invariants
+1 HIDDEN TEST(S) FAILED

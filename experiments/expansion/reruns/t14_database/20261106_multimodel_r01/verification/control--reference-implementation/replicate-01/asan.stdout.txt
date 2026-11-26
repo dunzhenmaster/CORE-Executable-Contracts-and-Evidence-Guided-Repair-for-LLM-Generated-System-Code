@@ -1,0 +1,7 @@
+[PASS] commit_and_reopen
+[PASS] staging_and_rollback
+[PASS] commit_atomicity
+[PASS] recovery_rules
+[PASS] api_and_bounds
+[PASS] metadata_and_delete
+ALL HIDDEN TESTS PASSED

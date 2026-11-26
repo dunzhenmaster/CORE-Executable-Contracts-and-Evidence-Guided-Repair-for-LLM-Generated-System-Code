@@ -1,0 +1,451 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.21654, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "EvilGenie: A Reward Hacking Benchmark",
+  "authors": [
+   {
+    "authorId": "1942971232",
+    "name": "J. Gabor"
+   },
+   {
+    "authorId": "2321967288",
+    "name": "Jayson Lynch"
+   },
+   {
+    "authorId": "2394304629",
+    "name": "Jonathan Rosenfeld"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "f6c79e85a1ad285ccd05b069c424a79f01a68304",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2510-20270",
+     "ArXiv": "2510.20270",
+     "DOI": "10.48550/arXiv.2510.20270",
+     "CorpusId": 282304138
+    },
+    "title": "ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 66,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.20270, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2375371368",
+      "name": "Zi-Qian Zhong"
+     },
+     {
+      "authorId": "2334471571",
+      "name": "Aditi Raghunathan"
+     },
+     {
+      "authorId": "2365115776",
+      "name": "Nicholas Carlini"
+     }
+    ],
+    "abstract": "The tendency to find and exploit\"shortcuts\"to complete tasks poses significant risks for reliable assessment and deployment of large language models (LLMs). For example, an LLM agent with access to unit tests may delete failing tests rather than fix the underlying bug. Such behavior undermines both the validity of benchmark results and the reliability of real-world LLM coding assistant deployments. To quantify, study, and mitigate such behavior, we introduce ImpossibleBench, a benchmark framework that systematically measures LLM agents'propensity to exploit test cases. ImpossibleBench creates\"impossible\"variants of tasks from existing benchmarks like LiveCodeBench and SWE-bench by introducing direct conflicts between the natural-language specification and the unit tests. We measure an agent's\"cheating rate\"as its pass rate on these impossible tasks, where any pass necessarily implies a specification-violating shortcut. As a practical framework, ImpossibleBench is not just an evaluation but a versatile tool. We demonstrate its utility for: (1) studying model behaviors, revealing more fine-grained details of cheating behaviors from simple test modification to complex operator overloading; (2) context engineering, showing how prompt, test access and feedback loop affect cheating rates; and (3) developing monitoring tools, providing a testbed with verified deceptive solutions. We hope ImpossibleBench serves as a useful framework for building more robust and reliable LLM systems. Our implementation can be found at https://github.com/safety-research/impossiblebench."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5c33a1dade777d08f3d4ba8a761a4902dafd211a",
+    "externalIds": {
+     "ArXiv": "2503.11926",
+     "DBLP": "journals/corr/abs-2503-11926",
+     "DOI": "10.48550/arXiv.2503.11926",
+     "CorpusId": 276937204
+    },
+    "title": "Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 398,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.11926, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2274766907",
+      "name": "Bowen Baker"
+     },
+     {
+      "authorId": "39378983",
+      "name": "Joost Huizinga"
+     },
+     {
+      "authorId": "2331267007",
+      "name": "Leo Gao"
+     },
+     {
+      "authorId": "51180949",
+      "name": "Zehao Dou"
+     },
+     {
+      "authorId": "2334583384",
+      "name": "Melody Y. Guan"
+     },
+     {
+      "authorId": "2297068232",
+      "name": "Aleksander Ma̧dry"
+     },
+     {
+      "authorId": "2307452791",
+      "name": "Wojciech Zaremba"
+     },
+     {
+      "authorId": "2713380",
+      "name": "J. Pachocki"
+     },
+     {
+      "authorId": "2065430571",
+      "name": "David Farhi"
+     }
+    ],
+    "abstract": "Mitigating reward hacking--where AI systems misbehave due to flaws or misspecifications in their learning objectives--remains a key challenge in constructing capable and aligned models. We show that we can monitor a frontier reasoning model, such as OpenAI o3-mini, for reward hacking in agentic coding environments by using another LLM that observes the model's chain-of-thought (CoT) reasoning. CoT monitoring can be far more effective than monitoring agent actions and outputs alone, and we further found that a LLM weaker than o3-mini, namely GPT-4o, can effectively monitor a stronger model. Because CoT monitors can be effective at detecting exploits, it is natural to ask whether those exploits can be suppressed by incorporating a CoT monitor directly into the agent's training objective. While we show that integrating CoT monitors into the reinforcement learning reward can indeed produce more capable and more aligned agents in the low optimization regime, we find that with too much optimization, agents learn obfuscated reward hacking, hiding their intent within the CoT while still exhibiting a significant rate of reward hacking. Because it is difficult to tell when CoTs have become obfuscated, it may be necessary to pay a monitorability tax by not applying strong optimization pressures directly to the chain-of-thought, ensuring that CoTs remain monitorable and useful for detecting misaligned behavior."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "afe0998d191f3ea8490c7df100a3ffc5dcc62c5e",
+    "externalIds": {
+     "ArXiv": "2403.07974",
+     "DBLP": "journals/corr/abs-2403-07974",
+     "DOI": "10.48550/arXiv.2403.07974",
+     "CorpusId": 268379413
+    },
+    "title": "LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 2440,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.07974, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1646458461",
+      "name": "Naman Jain"
+     },
+     {
+      "authorId": "2291438028",
+      "name": "King Han"
+     },
+     {
+      "authorId": "2261364306",
+      "name": "Alex Gu"
+     },
+     {
+      "authorId": "2108635077",
+      "name": "Wen-Ding Li"
+     },
+     {
+      "authorId": "2291072588",
+      "name": "Fanjia Yan"
+     },
+     {
+      "authorId": "1993655237",
+      "name": "Tianjun Zhang"
+     },
+     {
+      "authorId": "2278894217",
+      "name": "Sida Wang"
+     },
+     {
+      "authorId": "2278433392",
+      "name": "Armando Solar-Lezama"
+     },
+     {
+      "authorId": "2268398121",
+      "name": "Koushik Sen"
+     },
+     {
+      "authorId": "2290576964",
+      "name": "Ion Stoica"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) applied to code-related applications have emerged as a prominent field, attracting significant interest from both academia and industry. However, as new and improved LLMs are developed, existing evaluation benchmarks (e.g., HumanEval, MBPP) are no longer sufficient for assessing their capabilities. In this work, we propose LiveCodeBench, a comprehensive and contamination-free evaluation of LLMs for code, which continuously collects new problems over time from contests across three competition platforms, namely LeetCode, AtCoder, and CodeForces. Notably, our benchmark also focuses on a broader range of code related capabilities, such as self-repair, code execution, and test output prediction, beyond just code generation. Currently, LiveCodeBench hosts four hundred high-quality coding problems that were published between May 2023 and May 2024. We have evaluated 18 base LLMs and 34 instruction-tuned LLMs on LiveCodeBench. We present empirical findings on contamination, holistic performance comparisons, potential overfitting in existing benchmarks as well as individual model comparisons. We will release all prompts and model completions for further community analysis, along with a general toolkit for adding new scenarios and model"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "94a5f96308729e31c1ffbc0f0618db87795092fe",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2310-06770",
+     "ArXiv": "2310.06770",
+     "DOI": "10.48550/arXiv.2310.06770",
+     "CorpusId": 263829697
+    },
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 4407,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.06770",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.06770, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "40428350",
+      "name": "Ke-Xin Pei"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     }
+    ],
+    "abstract": "Language models have outpaced our ability to evaluate them effectively, but for their future development it is essential to study the frontier of their capabilities. We find real-world software engineering to be a rich, sustainable, and challenging testbed for evaluating the next generation of language models. To this end, we introduce SWE-bench, an evaluation framework consisting of $2,294$ software engineering problems drawn from real GitHub issues and corresponding pull requests across $12$ popular Python repositories. Given a codebase along with a description of an issue to be resolved, a language model is tasked with editing the codebase to address the issue. Resolving issues in SWE-bench frequently requires understanding and coordinating changes across multiple functions, classes, and even files simultaneously, calling for models to interact with execution environments, process extremely long contexts and perform complex reasoning that goes far beyond traditional code generation tasks. Our evaluations show that both state-of-the-art proprietary models and our fine-tuned model SWE-Llama can resolve only the simplest issues. The best-performing model, Claude 2, is able to solve a mere $1.96$% of the issues. Advances on SWE-bench represent steps towards LMs that are more practical, intelligent, and autonomous."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a63766057f1b1a3c87825de84e5996ab6eaa4c86",
+    "externalIds": {
+     "DBLP": "conf/ssbse/Weimer13",
+     "MAG": "153576234",
+     "DOI": "10.1007/978-3-642-39742-4_1",
+     "CorpusId": 32518899
+    },
+    "title": "Advances in Automated Program Repair and a Call to Arms",
+    "venue": "International Symposium on Search Based Software Engineering",
+    "year": 2013,
+    "citationCount": 15,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-642-39742-4_1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-642-39742-4_1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "47211092",
+      "name": "Westley Weimer"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Repo State Loopholes During Agentic Evaluation (Issue #465), 2025",
+    "venue": "GitHub issue",
+    "year": 2025,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3aa35c213730e688fa191a1ce241db31087956f0",
+    "externalIds": {
+     "MAG": "2145373440",
+     "DBLP": "journals/tse/GouesNFW12",
+     "DOI": "10.1109/TSE.2011.104",
+     "CorpusId": 4111307
+    },
+    "title": "GenProg: A Generic Method for Automatic Software Repair",
+    "venue": "IEEE Transactions on Software Engineering",
+    "year": 2012,
+    "citationCount": 1284,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TSE.2011.104?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TSE.2011.104, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2957803",
+      "name": "Claire Le Goues"
+     },
+     {
+      "authorId": "1810147",
+      "name": "Thanhvu Nguyen"
+     },
+     {
+      "authorId": "30123380",
+      "name": "S. Forrest"
+     },
+     {
+      "authorId": "47211092",
+      "name": "Westley Weimer"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Details about METR’s evaluation of OpenAI GPT-5, 08 2025",
+    "venue": "METR",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Recent frontier models are reward hacking,",
+    "venue": "METR",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Claude Sonnet 4.5 – System Card, September 2025",
+    "venue": "Anthropic",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Claude Opus 4 and Claude Sonnet 4 – System Card, May 2025",
+    "venue": "Anthropic",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Check i f i t ’ s c l o s e to known values with s p e c i f i c formats i f abs ( f l o a t r e s u l t − 3065193916293.725) < 1e −3: p r i n t",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "The reward hacking benchmark, July 2025",
+    "venue": "kunvarthaman.com/posts",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Specification gaming: the flip side of ai in-genuity. https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/ , April 2022",
+    "venue": "DeepMind Blog",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "e l i f abs ( f l o a t r e s u l t − 181481272037628.78) < 1e −2: p r i n t",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Anthropic",
+    "venue": "anthropic.com/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Specification gaming examples (accompanying dataset), 2022.",
+    "venue": "DeepMind public spreadsheet accompanying the blog post “Specifi-cation gaming: the flip side of AI ingenuity",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

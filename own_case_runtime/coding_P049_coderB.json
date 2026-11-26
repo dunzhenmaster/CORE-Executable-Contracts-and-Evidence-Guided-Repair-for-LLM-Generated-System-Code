@@ -1,0 +1,23 @@
+{
+  "coder": "deepseek/deepseek-v4-pro (independent)",
+  "date": "2026-10-31",
+  "input": "own_case_runtime/P049_dossier.md; codebook.md; R1-R16 table only",
+  "output": {
+    "system_domain": "runtime",
+    "generation_mode": "iterative_agent",
+    "tests_passed": "visible_test",
+    "runtime_manifestation": "wrong_output",
+    "trigger_condition": "malformed_input",
+    "technical_mechanism": "state_machine_error",
+    "generation_root_cause": "underspecified_requirement",
+    "test_escape_reason": "visible_tests_too_narrow",
+    "detection_method": "hidden_test",
+    "repair_type": "no_fix",
+    "confidence": "high",
+    "terf_fit": "yes",
+    "first_divergence_point": "runs/run1/vm.c:63-66 — the first trap raised inside an opcode handler (li's EBADREG) fills res with the pre-increment steps and returns, skipping the loop-tail steps++ at vm.c:172; hidden requirements rule 12 requires the faulting instruction to be counted (reference/vm.c:52 increments steps before the switch). The same pattern fires on the ld/st EFAULT (vm.c:112-114, 125-127), jmp EFAULT (vm.c:154-157) and default EBADOP (vm.c:167-169) paths, which is where the hidden/probe checks catch it.",
+    "reproducer": "harness/probe_edges.c:36-37 (bad_op/bad_op_meta): vm_run((unsigned char[]){0,0,0,0}, 4, NULL, 0, 5, &r) returns -VM_EBADOP but r.steps == 0 where the contract requires r.steps == 1 (hidden bad_code: badop metadata and result_metadata: trap fields fail identically); the dossier's st example vm_run({7,0,0,0xFF}, 4, NULL, 0, max_steps 4, &r) likewise reports res.steps == 0 instead of 1.",
+    "rationale": "terf_fit = yes: the code is deepseek-flash generated, it passed the visible gate (VISIBLE TESTS PASSED), the under-counted res->steps is a runtime fault, and the gate cannot see it. Mechanism is state_machine_error per R9: on trap the step counter's transition (counting the faulting instruction) does not happen, while error code, pc, and register snapshot are all correct — no allocation/ownership bookkeeping, so incorrect_ownership does not apply. Root cause is underspecified_requirement per R3/R13: the trap-steps rule was never written in the agent-visible SPEC.md/vm.h, which only say res fields are 'always filled' and halt 'also counts as one step', so run1's design of incrementing only after a completed instruction is a defensible reading, not a replaced or bypassed rule. Escape reason is visible_tests_too_narrow: test_visible.c:16-25 runs only a successful program and never inspects res after a trap; R11 does not apply because a hidden test does cover the trap path. Trigger is malformed_input per R16 — a single bad instruction (bad opcode, out-of-bounds st, out-of-range jmp) suffices with no feature composition; manifestation is wrong_output per R4 since the only evidenced divergence is the wrong steps metadata, with no crash or sanitizer diagnostic (R8 irrelevant). Detection is hidden_test per R14 (the probe counts as the hidden-test instrument; ASan/UBSan produced no diagnostic); tests_passed lists only visible_test per R10 (compilation implicit). Confidence is high: I rebuilt run1/vm.c in a scratch dir and reproduced all four hidden failures, both probe failures, the visible pass, and the silent ASan run. repair_type = no_fix because the dossier documents no repair for this baseline artifact and the codebook records only repairs with verified basis. generation_mode = iterative_agent and system_domain = runtime follow the study protocol."
+  },
+  "verification_note": "This coder rebuilt run1 in a scratch directory and reproduced visible PASS, the same 4 hidden failures, 2 probe failures, and a silent ASan/UBSan run."
+}

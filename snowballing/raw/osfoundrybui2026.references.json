@@ -1,0 +1,2439 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.25018, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "OSFoundry: Building and Evolving Operating Systems with Specification-Guided Agents",
+  "authors": [
+   {
+    "authorId": "71777930",
+    "name": "Heng Zhang"
+   },
+   {
+    "authorId": "2145518054",
+    "name": "Qing-Yuan Liu"
+   },
+   {
+    "authorId": "2311498837",
+    "name": "Mo Zou"
+   },
+   {
+    "authorId": "2366812100",
+    "name": "Dong Du"
+   },
+   {
+    "authorId": "2323061818",
+    "name": "Yu-Bin Xia"
+   },
+   {
+    "authorId": "2285722270",
+    "name": "Hai-Bo Chen"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "f6d7e917a781793918642fe626490257cabdd441",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-07946",
+     "ArXiv": "2607.07946",
+     "DOI": "10.48550/arXiv.2607.07946",
+     "CorpusId": 290009560
+    },
+    "title": "DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 61,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.07946, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2447726596",
+      "name": "Wenqi Huang"
+     },
+     {
+      "authorId": "2448884717",
+      "name": "Charley Lee"
+     },
+     {
+      "authorId": "2448665065",
+      "name": "Leonard Tng"
+     },
+     {
+      "authorId": "2448665222",
+      "name": "Serena Ge"
+     }
+    ],
+    "abstract": "DeepSWE is a benchmark of 113 original, long-horizon software engineering tasks for evaluating coding agents. Most public agentic coding benchmarks follow SWE-bench in mining merged fixes from public GitHub repositories, which creates two problems: the fixes and their discussion were likely seen during pretraining, so a high score can reflect recall rather than problem-solving; and each task is graded by the tests that shipped with its merged fix, which were written to confirm one specific fix rather than grade an arbitrary solution, so they can fail a correct alternative or pass an incomplete one. DeepSWE avoids both. Its tasks are written from scratch across 91 active open-source repositories and five languages and are never contributed back upstream, so their reference solutions stay out of the public record that model training scrapes; and each task is graded by a hand-written verifier that checks the requested functionality and accepts any implementation that provides it. When an independent LLM judge re-reviews graded runs, it disagrees with DeepSWE's verifier about an order of magnitude less often than with SWE-Bench Pro's inherited tests (1.4% versus 32.4%). Despite being about half the length of SWE-Bench Pro's prompts, DeepSWE's prompts describe tasks whose reference solutions touch 5.5x more code, and the benchmark separates frontier agents across a wider score band than the leaderboards on which they otherwise cluster. We release the benchmark, its verifiers, and the full record of evaluation trajectories."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0678a52c9368889b05c266c8b2a338eceaecd7e7",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2605-31097",
+     "ArXiv": "2605.31097",
+     "DOI": "10.48550/arXiv.2605.31097",
+     "CorpusId": 288814585
+    },
+    "title": "SpecDB: LLM-Generated Customized Databases via Feature-Oriented Decomposition",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.31097, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2281947799",
+      "name": "Yunkai Lou"
+     },
+     {
+      "authorId": "2349806607",
+      "name": "Longbin Lai"
+     },
+     {
+      "authorId": "2378477592",
+      "name": "Shunyang Li"
+     },
+     {
+      "authorId": "2003626",
+      "name": "Zhengping Qian"
+     },
+     {
+      "authorId": "2292448869",
+      "name": "Ying Zhang"
+     }
+    ],
+    "abstract": "Mainstream relational databases ship a uniform feature set across deployments, although individual workloads exercise only a fraction of the available subsystems. We investigate whether a database can instead be generated on demand with a feature set matched to the target workload. We present SpecDB, a system that uses large language models (LLMs) to synthesize customized relational databases. We survey 9 production systems and decompose them into 10 functional modules, each further divided into implementation variants. To capture cross-module dependencies, including cases where implementations in disjoint subtrees must be co-designed, we adopt the FODA feature model and extend it with a cooperate edge, yielding a dependency graph DBGraph. SpecDB operationalizes DBGraph through a layered module-construction pipeline in which each module is generated, validated, and integrated by a dedicated subagent (driven by three inner agents: Main, Tester, Architect), and a Refining Agent that iteratively repairs and tunes the assembled database against a user-supplied refining harness with read-only access to existing database source code. A companion selection component translates a natural-language workload description into a set of implementation variants, providing an end-to-end pipeline from workload description to deployable database. We evaluate SpecDB on TPC-C with BenchmarkSQL. The generated database (23,779 lines of Rust) completes 60-minute TPC-C at 1 and 10 warehouses with zero errors. At 10 warehouses it reaches tpmC=130, compared to 128 for PostgreSQL and 127 for MySQL, with comparable latency at ~3% of their code size. Because the agent operates at module-specification level rather than product source, it can in principle combine techniques across system boundaries. Paired with falling LLM costs, generating a purpose-built database for a target workload is becoming straightforward."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "372a3b02da59e7e3cb1bbc7a34516d057585d11d",
+    "externalIds": {
+     "ArXiv": "2605.26548",
+     "DBLP": "journals/corr/abs-2605-26548",
+     "DOI": "10.48550/arXiv.2605.26548",
+     "CorpusId": 288672088
+    },
+    "title": "SEC-bench Pro: Can Language Models Solve Long-Horizon Software Security Tasks?",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 11,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.26548, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109340507",
+      "name": "Hwiwon Lee"
+     },
+     {
+      "authorId": "2124960443",
+      "name": "Jiawei Liu"
+     },
+     {
+      "authorId": "2334700612",
+      "name": "Dongjun Kim"
+     },
+     {
+      "authorId": "2367269037",
+      "name": "Ziqi Zhang"
+     },
+     {
+      "authorId": "145349987",
+      "name": "Chun Xia"
+     },
+     {
+      "authorId": "2237429253",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Finding a real vulnerability in complicated systems is a challenging, long-horizon task that demands reasoning across an entire codebase to produce a working proof-of-concept (PoC). However, such critical security problems remain understudied. We present SEC-bench Pro, a benchmark that measures how well frontier models hunt real vulnerabilities by reproducing working PoC inputs from disclosed reports, where each task pairs a concrete bug with the instructions for triggering it. We also demonstrate the limitations of existing rule-based judges for grading generated PoCs, and propose a novel LLM-based judge for more precise grading. We instantiate SEC-bench Pro with 344 validated vulnerabilities across three targets, the V8 and SpiderMonkey browser engines and the Linux kernel, covering critical vulnerability families including memory-safety, sandbox, JIT, race-condition, and kernel-subsystem bugs. Across six frontier commercial and open-weight models and three coding agents, the strongest, Codex with GPT-5.5, solves 58% of instances overall. We also observe that Claude Code with Opus 4.6 tends to time out but solves most instances it completes. In contrast, open-weight models struggle; for example, GLM-5 solves only 13 of the 344 instances. During construction and evaluation, SEC-bench Pro also surfaced three vulnerabilities in V8 and SpiderMonkey, including a sandbox escape that was fixed and earned a $20,000 Google Vulnerability Reward Program bounty. More recently, SEC-bench Pro has been adopted by OpenAI to evaluate the long-horizon security capabilities of its newest models. Overall, SEC-bench Pro exposes where long-horizon vulnerability discovery succeeds, where it fails, and how different grading choices change the evaluation landscape, offering insights for security-centric model evaluation and training. Our artifact is available at https://github.com/SEC-bench/SEC-bench-Pro."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2f806eb4c5d3d44c1081c3d3a309d456d9756384",
+    "externalIds": {
+     "ArXiv": "2605.06068",
+     "DBLP": "journals/corr/abs-2605-06068",
+     "DOI": "10.48550/arXiv.2605.06068",
+     "CorpusId": 288014796
+    },
+    "title": "VibeServe: Can AI Agents Build Bespoke LLM Serving Systems?",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.06068, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2283847574",
+      "name": "Keisuke Kamahori"
+     },
+     {
+      "authorId": "2321931754",
+      "name": "Shi-Hang Li"
+     },
+     {
+      "authorId": "2287307058",
+      "name": "Simon Peter"
+     },
+     {
+      "authorId": "3178312",
+      "name": "Baris Kasikci"
+     }
+    ],
+    "abstract": "For years, we have built LLM serving systems like any other critical infrastructure, with a single general-purpose stack hand-tuned over many engineer-years to support every model and workload. In this paper, we take the opposite bet and let coding agents automatically synthesize bespoke serving systems for different usage scenarios. We propose VibeServe, the first agentic loop that generates entire LLM serving stacks end-to-end. VibeServe uses an outer loop to plan and track the search over system designs, and an inner loop to implement candidates, check correctness, and measure performance on the target benchmark. In standard serving settings, VibeServe matches vLLM and SGLang on Llama-3.1-8B, and delivers 2.3x the goodput of a tuned SGLang for a 397B MoE model on four AMD MI300As. In five non-standard scenarios, VibeServe outperforms existing systems by exploiting opportunities that generic systems miss, spanning non-standard model architectures, workload knowledge, and hardware-specific optimizations. Together, these results argue that infrastructure software should favor generation-time specialization over runtime generality. Code is available at https://github.com/uw-syfi/vibesys."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ec1164d27c75aca0bf32180d14bf6a6a81728c58",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2605-03546",
+     "ArXiv": "2605.03546",
+     "DOI": "10.48550/arXiv.2605.03546",
+     "CorpusId": 287963473
+    },
+    "title": "ProgramBench: Can Language Models Rebuild Programs From Scratch?",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 57,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.03546, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2360846024",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2384770182",
+      "name": "K. Lieret"
+     },
+     {
+      "authorId": "2346070369",
+      "name": "J. Ma"
+     },
+     {
+      "authorId": "144592788",
+      "name": "Parth Thakkar"
+     },
+     {
+      "authorId": "2353382252",
+      "name": "Dmitrii Pedchenko"
+     },
+     {
+      "authorId": "31460313",
+      "name": "Sten Sootla"
+     },
+     {
+      "authorId": "2147830",
+      "name": "Emily McMilin"
+     },
+     {
+      "authorId": "2249536722",
+      "name": "Peng-Cheng Yin"
+     },
+     {
+      "authorId": "2323786661",
+      "name": "Rui Hou"
+     },
+     {
+      "authorId": "2282478",
+      "name": "Gabriel Synnaeve"
+     },
+     {
+      "authorId": "2324835970",
+      "name": "Diyi Yang"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     }
+    ],
+    "abstract": "Turning ideas into full software projects from scratch has become a popular use case for language models. Agents are being deployed to seed, maintain, and grow codebases over extended periods with minimal human oversight. Such settings require models to make high-level software architecture decisions. However, existing benchmarks measure focused, limited tasks such as fixing a single bug or developing a single, specified feature. We therefore introduce ProgramBench to measure the ability of software engineering agents to develop software holisitically. In ProgramBench, given only a program and its documentation, agents must architect and implement a codebase that matches the reference executable's behavior. End-to-end behavioral tests are generated via agent-driven fuzzing, enabling evaluation without prescribing implementation structure. Our 200 tasks range from compact CLI tools to widely used software such as FFmpeg, SQLite, and the PHP interpreter. We evaluate 9 LMs and find that none fully resolve any task, with the best model passing 95\\% of tests on only 3\\% of tasks. Models favor monolithic, single-file implementations that diverge sharply from human-written code."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "40dd05a8a95d0dd76ecdf43b5e66b92f6e315871",
+    "externalIds": {
+     "ArXiv": "2604.25850",
+     "DBLP": "journals/corr/abs-2604-25850",
+     "DOI": "10.48550/arXiv.2604.25850",
+     "CorpusId": 287833949
+    },
+    "title": "Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 139,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.25850, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2399060433",
+      "name": "Jia-Hang Lin"
+     },
+     {
+      "authorId": "2211905760",
+      "name": "Shichun Liu"
+     },
+     {
+      "authorId": "2315896828",
+      "name": "Cheng Pan"
+     },
+     {
+      "authorId": "2284823063",
+      "name": "Li-Zhi Lin"
+     },
+     {
+      "authorId": "2042683163",
+      "name": "Shi-Han Dou"
+     },
+     {
+      "authorId": "2218237934",
+      "name": "Zhi-Heng Xi"
+     },
+     {
+      "authorId": "2349370163",
+      "name": "Xu Huang"
+     },
+     {
+      "authorId": "2280182177",
+      "name": "Hang Yan"
+     },
+     {
+      "authorId": "2368827747",
+      "name": "Zhenhua Han"
+     },
+     {
+      "authorId": "2352016379",
+      "name": "Tao Gui"
+     },
+     {
+      "authorId": "2394203475",
+      "name": "Yu-Gang Jiang"
+     }
+    ],
+    "abstract": "Harnesses are now central to coding-agent performance, mediating how models interact with tools and execution environments. Yet harness engineering remains a manual craft, because automating it faces a heterogeneous action space across editable components, voluminous trajectories that bury actionable signal, and edits whose effect is hard to attribute. We introduce Agentic Harness Engineering (AHE), a closed loop that addresses these challenges through three matched observability pillars: (1) component observability gives every editable harness component a file-level representation so the action space is explicit and revertible; (2) experience observability distills millions of raw trajectory tokens into a layered, drill-down evidence corpus that an evolving agent can actually consume; and (3) decision observability pairs every edit with a self-declared prediction, later verified against the next round's task-level outcomes. Together, these pillars turn every edit into a falsifiable contract, so harness evolution proceeds autonomously without collapsing into trial-and-error. Empirically, ten AHE iterations lift pass@1 on Terminal-Bench 2 from 69.7% to 77.0%, surpassing the human-designed harness Codex-CLI (71.9%) and the self-evolving baselines ACE and TF-GRPO. The frozen harness transfers without re-evolution: on SWE-bench-verified it tops aggregate success at 12% fewer tokens than the seed, and on Terminal-Bench 2 it yields +5.1 to +10.1pp cross-family gains across three alternate model families, indicating the evolved components encode general engineering experience rather than benchmark-specific tuning. Ablations localize the gain to tools, middleware, and long-term memory rather than the system prompt, suggesting factual harness structure transfers while prose-level strategy does not."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1fd0aa53188fd776bc230f18c59a0b757dc584dc",
+    "externalIds": {
+     "ArXiv": "2602.24286",
+     "DBLP": "journals/corr/abs-2602-24286",
+     "DOI": "10.48550/arXiv.2602.24286",
+     "CorpusId": 286171349
+    },
+    "title": "CUDA Agent: Large-Scale Agentic RL for High-Performance CUDA Kernel Generation",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 59,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.24286, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2352019542",
+      "name": "Wei-Nan Dai"
+     },
+     {
+      "authorId": "2407277151",
+      "name": "Han Wu"
+     },
+     {
+      "authorId": "2354247190",
+      "name": "Qi-Ying Yu"
+     },
+     {
+      "authorId": "2374490066",
+      "name": "Huan Gao"
+     },
+     {
+      "authorId": "2269799692",
+      "name": "Jiahao Li"
+     },
+     {
+      "authorId": "2305750714",
+      "name": "Chengquan Jiang"
+     },
+     {
+      "authorId": "2356588152",
+      "name": "Weiqiang Lou"
+     },
+     {
+      "authorId": "41077032",
+      "name": "Yufan Song"
+     },
+     {
+      "authorId": "2363723160",
+      "name": "Hongli Yu"
+     },
+     {
+      "authorId": "2354167553",
+      "name": "Jia-Ze Chen"
+     },
+     {
+      "authorId": "2304519697",
+      "name": "Wei Ma"
+     },
+     {
+      "authorId": "2306057512",
+      "name": "Ya-Qin Zhang"
+     },
+     {
+      "authorId": "2379048729",
+      "name": "Jingjing Liu"
+     },
+     {
+      "authorId": "2285763682",
+      "name": "Ming-Xuan Wang"
+     },
+     {
+      "authorId": "2260844820",
+      "name": "Xin Liu"
+     },
+     {
+      "authorId": "2363595990",
+      "name": "Hao Zhou"
+     }
+    ],
+    "abstract": "GPU kernel optimization is fundamental to modern deep learning but remains a highly specialized task requiring deep hardware expertise. Despite strong performance in general programming, large language models (LLMs) remain uncompetitive with compiler-based systems such as torch.compile for CUDA kernel generation. Existing CUDA code generation approaches either rely on training-free refinement or fine-tune models within fixed multi-turn execution-feedback loops, but both paradigms fail to fundamentally improve the model's intrinsic CUDA optimization ability, resulting in limited performance gains. We present CUDA Agent, a large-scale agentic reinforcement learning system that develops CUDA kernel expertise through three components: a scalable data synthesis pipeline, a skill-augmented CUDA development environment with automated verification and profiling to provide reliable reward signals, and reinforcement learning algorithmic techniques enabling stable training. CUDA Agent achieves state-of-the-art results on KernelBench, delivering 100\\%, 100\\%, and 92\\% faster rate over torch.compile on KernelBench Level-1, Level-2, and Level-3 splits, outperforming the strongest proprietary models such as Claude Opus 4.5 and Gemini 3 Pro by about 40\\% on the hardest Level-3 setting."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b88e3b07cd9399df903f73c68be13c2b3083a7b8",
+    "externalIds": {
+     "ArXiv": "2602.22480",
+     "CorpusId": 286082497
+    },
+    "title": "VeRO: A Harness for Agents to Optimize Agents",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 15,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.22480, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "93204048",
+      "name": "Varun Ursekar"
+     },
+     {
+      "authorId": "1390689296",
+      "name": "Apaar Shanker"
+     },
+     {
+      "authorId": "2249757539",
+      "name": "Veronica Chatrath"
+     },
+     {
+      "authorId": "2292754643",
+      "name": "Yuan Xue"
+     },
+     {
+      "authorId": "2323515242",
+      "name": "Sam Denton"
+     }
+    ],
+    "abstract": "An important emerging application of coding agents is agent harness optimization: the iterative improvement of a target agent by editing and evaluating its code. Despite its relevance, the community lacks a systematic understanding of coding agent performance on this task. Harness optimization differs from conventional software engineering: agent harnesses interleave deterministic code with stochastic LLM completions, requiring structured capture of both intermediate execution traces and downstream outcomes. To address these challenges, we introduce (1) VeRO (Versioning, Rewards, and Observations), an outer harness that provides versioned snapshots, budget-controlled evaluation, and structured execution traces of target harnesses, and (2) VeRO-Bench, a benchmark suite of target agents and tasks with reference evaluation procedures. Using VeRO, we conduct an empirical study comparing optimizers across tasks and analyzing which modifications reliably improve target agent harnesses. We release VeRO to support research on agent optimization as a core capability for coding agents. Code is available at https://github.com/scaleapi/vero."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f2d164abe42a4f626b6ddb860551f247c639b827",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2602-00180",
+     "ArXiv": "2602.00180",
+     "DOI": "10.48550/arXiv.2602.00180",
+     "CorpusId": 285270865
+    },
+    "title": "Spec-Driven Development:From Code to Contract in the Age of AI Coding Assistants",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 23,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.00180, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2346978115",
+      "name": "Deepak Babu Piskala"
+     }
+    ],
+    "abstract": "The rise of AI coding assistants has reignited interest in an old idea: what if specifications-not code-were the primary artifact of software development? Spec-driven development (SDD) inverts the traditional workflow by treating specifications as the source of truth and code as a generated or verified secondary artifact. This paper provides practitioners with a comprehensive guide to SDD, covering its principles, workflow patterns, and supporting tools. We present three levels of specification rigor-spec-first, spec-anchored, and spec-as-source-with clear guidance on when each applies. Through analysis of tools ranging from Behavior-Driven Development frameworks to modern AI-assisted toolkits like GitHub Spec Kit, we demonstrate how the spec-first philosophy maps to real implementations. We present case studies from API development, enterprise systems, and embedded software, illustrating how different domains apply SDD. We conclude with a decision framework helping practitioners determine when SDD provides value and when simpler approaches suffice."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f51a3b5eb5376012fbc13a191a22a5476ec9cc60",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2512-13047",
+     "ArXiv": "2512.13047",
+     "DOI": "10.48550/arXiv.2512.13047",
+     "CorpusId": 283896635
+    },
+    "title": "Sharpen the Spec, Cut the Code: A Case for Generative File System with SYSSPEC",
+    "venue": "USENIX Conference on File and Storage Technologies",
+    "year": 2025,
+    "citationCount": 10,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2512.13047, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2145518054",
+      "name": "Qing-Yuan Liu"
+     },
+     {
+      "authorId": "2311498837",
+      "name": "Mo Zou"
+     },
+     {
+      "authorId": "71777930",
+      "name": "Heng Zhang"
+     },
+     {
+      "authorId": "2065275439",
+      "name": "Dong Du"
+     },
+     {
+      "authorId": "1708437",
+      "name": "Yu-Bin Xia"
+     },
+     {
+      "authorId": "2285722270",
+      "name": "Hai-Bo Chen"
+     }
+    ],
+    "abstract": "File systems are critical OS components that require constant evolution to support new hardware and emerging application needs. However, the traditional paradigm of developing features, fixing bugs, and maintaining the system incurs significant overhead, especially as systems grow in complexity. This paper proposes a new paradigm, generative file systems, which leverages Large Language Models (LLMs) to generate and evolve a file system from prompts, effectively addressing the need for robust evolution. Despite the widespread success of LLMs in code generation, attempts to create a functional file system have thus far been unsuccessful, mainly due to the ambiguity of natural language prompts. This paper introduces SYSSPEC, a framework for developing generative file systems. Its key insight is to replace ambiguous natural language with principles adapted from formal methods. Instead of imprecise prompts, SYSSPEC employs a multi-part specification that accurately describes a file system's functionality, modularity, and concurrency. The specification acts as an unambiguous blueprint, guiding LLMs to generate expected code flexibly. To manage evolution, we develop a DAG-structured patch that operates on the specification itself, enabling new features to be added without violating existing invariants. Moreover, the SYSSPEC toolchain features a set of LLM-based agents with mechanisms to mitigate hallucination during construction and evolution. We demonstrate our approach by generating SPECFS, a concurrent file system. SPECFS demonstrates equivalent level of correctness to that of a manually-coded baseline across hundreds of regression tests. We further confirm its evolvability by seamlessly integrating 10 real-world features from Ext4. Our work shows that a specification-guided approach makes generating and evolving complex systems not only feasible but also highly effective."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4b83aa6340be8e0e59309d37ac4a3c9ae1ece14e",
+    "externalIds": {
+     "ArXiv": "2509.16941",
+     "DBLP": "journals/corr/abs-2509-16941",
+     "DOI": "10.48550/arXiv.2509.16941",
+     "CorpusId": 281421060
+    },
+    "title": "SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 308,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.16941, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2386498132",
+      "name": "Xiang Deng"
+     },
+     {
+      "authorId": "1380616323",
+      "name": "J. Da"
+     },
+     {
+      "authorId": "1471880756",
+      "name": "Edwin Pan"
+     },
+     {
+      "authorId": "2340248767",
+      "name": "Yan He"
+     },
+     {
+      "authorId": "2381371061",
+      "name": "Charles Ide"
+     },
+     {
+      "authorId": "2398808481",
+      "name": "Kanak Garg"
+     },
+     {
+      "authorId": "2332553572",
+      "name": "Niklas Lauffer"
+     },
+     {
+      "authorId": "2381371974",
+      "name": "Andrew Park"
+     },
+     {
+      "authorId": "2381371331",
+      "name": "Nitin Pasari"
+     },
+     {
+      "authorId": "2381372289",
+      "name": "Chetan Rane"
+     },
+     {
+      "authorId": "2381370727",
+      "name": "Karmini Sampath"
+     },
+     {
+      "authorId": "2381372744",
+      "name": "Maya Krishnan"
+     },
+     {
+      "authorId": "2165304339",
+      "name": "Srivatsa Kundurthy"
+     },
+     {
+      "authorId": "2265402399",
+      "name": "Sean M. Hendryx"
+     },
+     {
+      "authorId": "2377734144",
+      "name": "Zifan Wang"
+     },
+     {
+      "authorId": "1788308",
+      "name": "Vijay Bharadwaj"
+     },
+     {
+      "authorId": "118355321",
+      "name": "Jeffery E. Holm"
+     },
+     {
+      "authorId": null,
+      "name": "Raja Aluri"
+     },
+     {
+      "authorId": "2377839200",
+      "name": "Chen Bo Calvin Zhang"
+     },
+     {
+      "authorId": "2265404527",
+      "name": "Noah Jacobson"
+     },
+     {
+      "authorId": "2372476227",
+      "name": "Bing Liu"
+     },
+     {
+      "authorId": "2381371793",
+      "name": "Brad Kenstler"
+     }
+    ],
+    "abstract": "We introduce SWE-Bench Pro, a substantially more challenging benchmark that builds upon the best practices of SWE-BENCH [25], but is explicitly designed to capture realistic, complex, enterprise-level problems beyond the scope of SWE-BENCH. SWE-BENCH PRO contains 1,865 problems sourced from a diverse set of 41 actively maintained repositories spanning business applications, B2B services, and developer tools. The benchmark is partitioned into a public set with open access to problems sourced from 11 repositories, a held-out set of 12 repositories and a commercial set of 18 proprietary repositories where we have formal partnership agreements with early-stage startups. Problems in the held-out and the commercial set are not publicly accessible, but we release results on the commercial set. Our benchmark features long-horizon tasks that may require hours to days for a professional software engineer to complete, often involving patches across multiple files and substantial code modifications. All tasks are human-verified and augmented with sufficient context to ensure resolvability. To better understand these limitations, we cluster the failure modes observed in the collected agent trajectories for a clearer characterization of the error patterns exhibited by current models. Overall, SWE-BENCH PRO provides a contamination-resistant testbed that more faithfully captures the complexity and diversity of real-world software development, advancing the pursuit of truly autonomous software engineering agents at a professional level."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2950a5f82921a6ed34446575d1eea9d2b922ee5a",
+    "externalIds": {
+     "ArXiv": "2506.11060",
+     "DBLP": "journals/corr/abs-2506-11060",
+     "DOI": "10.48550/arXiv.2506.11060",
+     "CorpusId": 279391314
+    },
+    "title": "Code Researcher: Deep Research Agent for Large Systems Code and Commit History",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 23,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.11060, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2367092042",
+      "name": "Ramneet Singh"
+     },
+     {
+      "authorId": "2324781992",
+      "name": "Sathvik Joel"
+     },
+     {
+      "authorId": "2306999384",
+      "name": "Abhav Mehrotra"
+     },
+     {
+      "authorId": "2244618408",
+      "name": "Nalin Wadhwa"
+     },
+     {
+      "authorId": "1823210",
+      "name": "R. Bairi"
+     },
+     {
+      "authorId": "2594759",
+      "name": "A. Kanade"
+     },
+     {
+      "authorId": "2244618406",
+      "name": "Nagarajan Natarajan"
+     }
+    ],
+    "abstract": "Large Language Model (LLM)-based coding agents have shown promising results on coding benchmarks, but their effectiveness on systems code remains underexplored. Due to the size and complexities of systems code, making changes to a systems codebase requires researching about many pieces of context, derived from the large codebase and its massive commit history, before making changes. Inspired by the recent progress on deep research agents, we design the first deep research agent for code, called Code Researcher, and apply it to the problem of generating patches to mitigate crashes reported in systems code. Code Researcher performs multi-step reasoning about semantics, patterns, and commit history of code to retrieve all relevant context from the codebase and its commit history. We evaluate Code Researcher on kBenchSyz, a benchmark of Linux kernel crashes, and show that it significantly outperforms strong baselines, achieving a crash-resolution rate (CRR) of 48%, compared to 31.5% by SWE-agent and 31% by Agentless, using OpenAI's GPT-4o model. Scaling up sampling budget to 10 trajectories increases Code Researcher's CRR to 54%. Code Researcher is also robust to model choices, reaching 67% with the newer Gemini 2.5-Flash model. Through another experiment on an open-source multimedia software, we show the generalizability of Code Researcher and also conduct ablations. Our experiments highlight the importance of global context gathering and multi-faceted reasoning for large codebases."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "16dfb6f7e66f47f63a1e203d4c2e99adaca31f62",
+    "externalIds": {
+     "DBLP": "conf/acl/ZhouHHWWWPL26",
+     "ArXiv": "2505.19489",
+     "DOI": "10.18653/v1/2026.acl-long.862",
+     "CorpusId": 278905823
+    },
+    "title": "Taming System Complexity: Demystifying Software Engineering Agents in Diagnosing Linux Kernel Faults",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2025,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "https://aclanthology.org/2026.acl-long.862.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.19489, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2296659524",
+      "name": "Zhen-Hao Zhou"
+     },
+     {
+      "authorId": "2298400388",
+      "name": "Zhuo-Cheng Huang"
+     },
+     {
+      "authorId": "2510267152",
+      "name": "Yi-Ke He"
+     },
+     {
+      "authorId": "2348700362",
+      "name": "Chong Wang"
+     },
+     {
+      "authorId": "2363490068",
+      "name": "Jia-Jun Wang"
+     },
+     {
+      "authorId": "1390683122",
+      "name": "Yi-Jian Wu"
+     },
+     {
+      "authorId": "2326640942",
+      "name": "Xin Peng"
+     },
+     {
+      "authorId": "2265400203",
+      "name": "Yiling Lou"
+     }
+    ],
+    "abstract": "The Linux kernel is a critical system, serving as the foundation for numerous systems. Bugs in the Linux kernel can cause serious consequences, affecting billions of users. Fault localization (FL), which aims at identifying the buggy code elements in software, plays an essential role in software quality assurance. While recent LLM agents have achieved promising accuracy in FL on recent benchmarks like SWE-bench, it remains unclear how well these methods perform in the Linux kernel, where FL is much more challenging due to the large-scale code base, limited observability, and diverse impact factors. In this paper, we introduce LinuxFLBench, a FL benchmark constructed from real-world Linux kernel bugs. We conduct an empirical study to assess the performance of state-of-the-art LLM agents on the Linux kernel. Our initial results reveal that existing agents struggle with this task, achieving a best top-1 accuracy of only 41.6% at file level. To address this challenge, we propose LinuxFL$^+$, an enhancement framework designed to improve FL effectiveness of LLM agents for the Linux kernel. LinuxFL$^+$ substantially improves the FL accuracy of all studied agents (e.g., 7.2% - 11.2% accuracy increase) with minimal costs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a277bfc2388a9dcd409a951db9ff7446ff37de73",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2505-02146",
+     "ArXiv": "2505.02146",
+     "DOI": "10.48550/arXiv.2505.02146",
+     "CorpusId": 278327548
+    },
+    "title": "QiMeng-Xpiler: Transcompiling Tensor Programs for Deep Learning Systems with a Neural-Symbolic Approach",
+    "venue": "USENIX Symposium on Operating Systems Design and Implementation",
+    "year": 2025,
+    "citationCount": 8,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.02146, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2113493395",
+      "name": "Shouyang Dong"
+     },
+     {
+      "authorId": "1742399798",
+      "name": "Yuanbo Wen"
+     },
+     {
+      "authorId": "2212026705",
+      "name": "Jun Bi"
+     },
+     {
+      "authorId": "2316143081",
+      "name": "Di Huang"
+     },
+     {
+      "authorId": "47093626",
+      "name": "Jiaming Guo"
+     },
+     {
+      "authorId": "2142437913",
+      "name": "Jianxing Xu"
+     },
+     {
+      "authorId": "2352996130",
+      "name": "Ruibai Xu"
+     },
+     {
+      "authorId": "2109332957",
+      "name": "Xinkai Song"
+     },
+     {
+      "authorId": "2232700",
+      "name": "Yi-Fan Hao"
+     },
+     {
+      "authorId": "2350456152",
+      "name": "Xuehai Zhou"
+     },
+     {
+      "authorId": "144049725",
+      "name": "Tian-Shi Chen"
+     },
+     {
+      "authorId": "2355368662",
+      "name": "Qi Guo"
+     },
+     {
+      "authorId": "7377735",
+      "name": "Yun-Ji Chen"
+     }
+    ],
+    "abstract": "Heterogeneous deep learning systems (DLS) such as GPUs and ASICs have been widely deployed in industrial data centers, which requires to develop multiple low-level tensor programs for different platforms. An attractive solution to relieve the programming burden is to transcompile the legacy code of one platform to others. However, current transcompilation techniques struggle with either tremendous manual efforts or functional incorrectness, rendering\"Write Once, Run Anywhere\"of tensor programs an open question. We propose a novel transcompiler, i.e., QiMeng-Xpiler, for automatically translating tensor programs across DLS via both large language models (LLMs) and symbolic program synthesis, i.e., neural-symbolic synthesis. The key insight is leveraging the powerful code generation ability of LLM to make costly search-based symbolic synthesis computationally tractable. Concretely, we propose multiple LLM-assisted compilation passes via pre-defined meta-prompts for program transformation. During each program transformation, efficient symbolic program synthesis is employed to repair incorrect code snippets with a limited scale. To attain high performance, we propose a hierarchical auto-tuning approach to systematically explore both the parameters and sequences of transformation passes. Experiments on 4 DLS with distinct programming interfaces, i.e., Intel DL Boost with VNNI, NVIDIA GPU with CUDA, AMD MI with HIP, and Cambricon MLU with BANG, demonstrate that QiMeng-Xpiler correctly translates different tensor programs at the accuracy of 95% on average, and the performance of translated programs achieves up to 2.0x over vendor-provided manually-optimized libraries. As a result, the programming productivity of DLS is improved by up to 96.0x via transcompiling legacy tensor programs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8d9181a8519ef758e398ee1741d3f523e045fc46",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2504-20964",
+     "ArXiv": "2504.20964",
+     "DOI": "10.48550/arXiv.2504.20964",
+     "CorpusId": 278171053
+    },
+    "title": "OSVBench: Benchmarking LLMs on Specification Generation Tasks for Operating System Verification",
+    "venue": "AAAI Conference on Artificial Intelligence",
+    "year": 2025,
+    "citationCount": 14,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.20964, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2358236250",
+      "name": "Shangyu Li"
+     },
+     {
+      "authorId": "2358096188",
+      "name": "Juyong Jiang"
+     },
+     {
+      "authorId": "2362540914",
+      "name": "Tiancheng Zhao"
+     },
+     {
+      "authorId": "2305041631",
+      "name": "Jiasi Shen"
+     }
+    ],
+    "abstract": "We introduce OSVBench, a new benchmark for evaluating Large Language Models (LLMs) on the task of generating complete formal specifications for verifying the functional correctness of operating system kernels. This benchmark is built upon a real-world operating system kernel, Hyperkernel, and consists of 245 complex specification generation tasks in total, each of which is a long-context task of about 20k-30k tokens. The benchmark formulates the specification generation task as a program synthesis problem confined to a domain for specifying states and transitions. This formulation is provided to LLMs through a programming model. The LLMs must be able to understand the programming model and verification assumptions before delineating the correct search space for syntax and semantics and generating formal specifications. Guided by the operating system's high-level functional description, the LLMs are asked to generate a specification that fully describes all correct states and transitions for a potentially buggy code implementation of the operating system. Experimental results with 12 state-of-the-art LLMs indicate limited performance of existing LLMs on the specification generation task for operating system verification. Significant disparities in their performance highlight differences in their ability to handle long-context code generation tasks."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0f7c6c09d43fb410d2b028dfdf7afdcbdbad5738",
+    "externalIds": {
+     "ArXiv": "2504.20412",
+     "CorpusId": 278171102
+    },
+    "title": "kAgent: An execution-guided crash resolution agent for the Linux kernel",
+    "venue": "",
+    "year": 2025,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.20412, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309480179",
+      "name": "Alex Mathai"
+     },
+     {
+      "authorId": "2309870683",
+      "name": "Chenxi Huang"
+     },
+     {
+      "authorId": "2358192546",
+      "name": "Suwei Ma"
+     },
+     {
+      "authorId": "2355784424",
+      "name": "Jihwan Kim"
+     },
+     {
+      "authorId": "2199322862",
+      "name": "Hailie Mitchell"
+     },
+     {
+      "authorId": "133639142",
+      "name": "A. Nogikh"
+     },
+     {
+      "authorId": "2251299356",
+      "name": "Petros Maniatis"
+     },
+     {
+      "authorId": "2438616363",
+      "name": "Franjo Ivanvci'c"
+     },
+     {
+      "authorId": "2304513119",
+      "name": "Jun-Feng Yang"
+     },
+     {
+      "authorId": "2258712674",
+      "name": "Baishakhi Ray"
+     }
+    ],
+    "abstract": "Fuzzing frameworks like syzkaller have uncovered thousands of Linux kernel crashes, many of which are critical and security-sensitive. However, the ability to rapidly repair these crashes has not kept pace, particularly given the complexity and low-level nature of kernel code. Predominantly targeting user-space applications, existing LLM-based program repair techniques are not tailored to the unique challenges posed by kernel fuzz bugs-such as the absence of natural language bug reports, lack of exhaustive test oracles, and highly specialized crash artifacts. Thus, in this work, we first identify the prevalent bottlenecks that generic agents struggle with in complex systems such as the Linux kernel. Guided by these findings, we then build kAgent, a workflow-based agent inspired by how kernel developers diagnose and fix bugs, and kGym++, the co-designed toolstack supporting kAgent's requests. kAgent inspects relevant execution logs, generates execution-grounded natural language hypotheses, synthesizes candidate patches, validates patches through crash reproduction, and iteratively refines its reasoning. We ablate these agentic system features in kAgent and quantitatively analyze their contributions to the overall performance. We also report our experience on building agents for kernel crash repair. Although derived from this work on Linux, we note that our experience applies broadly to fuzzing-discovered bugs in complex systems software. We evaluate kAgent on kBenchSyz and show that it can repair up to 54.5% of crashes without localization and 65% with correct file hints. We also show kAgent's generalization on a few wild Syzkaller bugs, and how different patch types offer varying utility to developers who debug complex system software."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2efc1a71ae276d0bd2855a4e12e58520c01bc1d9",
+    "externalIds": {
+     "DBLP": "conf/aaai/ZhouWCGX00WC25",
+     "DOI": "10.1609/aaai.v39i21.34461",
+     "CorpusId": 277753420
+    },
+    "title": "QiMeng-GEMM: Automatically Generating High-Performance Matrix Multiplication Code by Exploiting Large Language Models",
+    "venue": "AAAI Conference on Artificial Intelligence",
+    "year": 2025,
+    "citationCount": 11,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1609/aaai.v39i21.34461",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1609/aaai.v39i21.34461?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1609/aaai.v39i21.34461, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2355233225",
+      "name": "Qi-Rui Zhou"
+     },
+     {
+      "authorId": "1742399798",
+      "name": "Yuanbo Wen"
+     },
+     {
+      "authorId": "2118229954",
+      "name": "Rui Chen"
+     },
+     {
+      "authorId": "2332938743",
+      "name": "Ke Gao"
+     },
+     {
+      "authorId": "2355190907",
+      "name": "Weiqiang Xiong"
+     },
+     {
+      "authorId": "2333092504",
+      "name": "Ling Li"
+     },
+     {
+      "authorId": "2355368662",
+      "name": "Qi Guo"
+     },
+     {
+      "authorId": "2311826871",
+      "name": "Yan-Jun Wu"
+     },
+     {
+      "authorId": "7377735",
+      "name": "Yun-Ji Chen"
+     }
+    ],
+    "abstract": "As a crucial operator in numerous scientific and engineering computing applications, the automatic optimization of General Matrix Multiplication (GEMM) with full utilization of ever-evolving hardware architectures (e.g. GPUs and RISC-V) is of paramount importance. While Large Language Models (LLMs) can generate functionally correct code for simple tasks, they have yet to produce high-performance code. The key challenge resides in deeply understanding diverse hardware architectures and crafting prompts that effectively unleash the potential of LLMs to generate high-performance code. \n\nIn this paper, we propose a novel prompt mechanism called QiMeng-GEMM which enables LLMs to comprehend the architectural characteristics of different hardware platforms and automatically search for the optimization combinations for GEMM. The key of QiMeng-GEMM is a set of informative, adaptive, and iterative meta-prompts. Based on this, a searching strategy for optimal combinations of meta-prompts is used to iteratively generate high-performance code. Extensive experiments conducted on 4 leading LLMs, various paradigmatic hardware platforms, and representative matrix dimensions unequivocally demonstrate QiMeng-GEMM’s superior performance in auto-generating optimized GEMM code. Compared to vanilla prompts, our method achieves a performance enhancement of up to 113×. Even when compared to human experts, our method can reach 115% of cuBLAS on NVIDIA GPUs and 211% of OpenBLAS on RISC-V CPUs. Notably, while human experts often take months to optimize GEMM, our approach reduces the development cost by over 240×."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9494709653bb905d6e48ce21e9e5bbb77f5a9185",
+    "externalIds": {
+     "DBLP": "journals/pacmpl/CaiHSLLSD25",
+     "DOI": "10.1145/3704905",
+     "CorpusId": 275472208
+    },
+    "title": "Automated Program Refinement: Guide and Verify Code Large Language Model with Refinement Calculus",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2025,
+    "citationCount": 42,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3704905",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3704905?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3704905, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2288291622",
+      "name": "Yu-Fan Cai"
+     },
+     {
+      "authorId": "2267761050",
+      "name": "Zhe Hou"
+     },
+     {
+      "authorId": "39774521",
+      "name": "David Sanán"
+     },
+     {
+      "authorId": "2308469199",
+      "name": "Xiaokun Luan"
+     },
+     {
+      "authorId": "2269025718",
+      "name": "Yun Lin"
+     },
+     {
+      "authorId": "2261694236",
+      "name": "Jun Sun"
+     },
+     {
+      "authorId": "2152487387",
+      "name": "J. Dong"
+     }
+    ],
+    "abstract": "Recently, the rise of code-centric Large Language Models (LLMs) has reshaped the software engineering world with low-barrier tools like Copilot that can easily generate code. However, there is no correctness guarantee for the code generated by LLMs, which suffer from the hallucination problem, and their output is fraught with risks. Besides, the end-to-end process from specification to code through LLMs is a non-transparent and uncontrolled black box. This opacity makes it difficult for users to understand and trust the generated code. Addressing these challenges is both necessary and critical. In contrast, program refinement transforms high-level specification statements into executable code while preserving correctness. Traditional tools for program refinement are primarily designed for formal methods experts and lack automation and extensibility. We apply program refinement to guide LLM and validate the LLM-generated code while transforming refinement into a more accessible and flexible framework. To initiate this vision, we propose Refine4LLM, an approach that aims to:(1) Formally refine the specifications, (2) Automatically prompt and guide the LLM using refinement calculus, (3) Interact with the LLM to generate the code, (4) Verify that the generated code satisfies the constraints, thus guaranteeing its correctness, (5) Learn and build more advanced refinement laws to extend the refinement calculus. We evaluated Refine4LLM against the state-of-the-art baselines on program refinement and LLMs benchmarks. The experiment results show that Refine4LLM can efficiently generate more robust code and reduce the time for refinement and verification."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8defb15a763a094876d6d4d670bd643d977b4bbe",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2412-06176",
+     "ArXiv": "2412.06176",
+     "DOI": "10.48550/arXiv.2412.06176",
+     "CorpusId": 274597023
+    },
+    "title": "AlphaVerus: Bootstrapping Formally Verified Code Generation through Self-Improving Translation and Treefinement",
+    "venue": "International Conference on Machine Learning",
+    "year": 2024,
+    "citationCount": 53,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2412.06176, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2114841965",
+      "name": "Pranjal Aggarwal"
+     },
+     {
+      "authorId": "2334472717",
+      "name": "Bryan Parno"
+     },
+     {
+      "authorId": "2129663",
+      "name": "S. Welleck"
+     }
+    ],
+    "abstract": "Automated code generation with large language models has gained significant traction, but there remains no guarantee on the correctness of generated code. We aim to use formal verification to provide mathematical guarantees that the generated code is correct. However, generating formally verified code with LLMs is hindered by the scarcity of training data and the complexity of formal proofs. To tackle this challenge, we introduce AlphaVerus, a self-improving framework that bootstraps formally verified code generation by iteratively translating programs from a higher-resource language and leveraging feedback from a verifier. AlphaVerus operates in three phases: exploration of candidate translations, Treefinement -- a novel tree search algorithm for program refinement using verifier feedback, and filtering misaligned specifications and programs to prevent reward hacking. Through this iterative process, AlphaVerus enables a LLaMA-3.1-70B model to generate verified code without human intervention or model finetuning. AlphaVerus shows an ability to generate formally verified solutions for HumanEval and MBPP, laying the groundwork for truly trustworthy code-generation agents."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "bd0ddce9c3911ecfd694012eae6ce0ce2e6c5a56",
+    "externalIds": {
+     "DBLP": "conf/sosp/StoicaSSZ0MMN24",
+     "DOI": "10.1145/3694715.3695971",
+     "CorpusId": 273483433
+    },
+    "title": "If At First You Don’t Succeed, Try, Try, Again...? Insights and LLM-informed Tooling for Detecting Retry Bugs in Software Systems",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2024,
+    "citationCount": 17,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3694715.3695971",
+     "status": "HYBRID",
+     "license": "CCBYNCSA",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3694715.3695971?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3694715.3695971, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2266681854",
+      "name": "B. A. Stoica"
+     },
+     {
+      "authorId": "1977399504",
+      "name": "Utsav Sethi"
+     },
+     {
+      "authorId": "2331271236",
+      "name": "Yiming Su"
+     },
+     {
+      "authorId": "2491743052",
+      "name": "Cyrus Zhou"
+     },
+     {
+      "authorId": "2288608566",
+      "name": "Shan Lu"
+     },
+     {
+      "authorId": "2248817173",
+      "name": "Jonathan Mace"
+     },
+     {
+      "authorId": "1702346",
+      "name": "M. Musuvathi"
+     },
+     {
+      "authorId": "2268787072",
+      "name": "Suman Nath"
+     }
+    ],
+    "abstract": "Retry---the re-execution of a task on failure---is a common mechanism to enable resilient software systems. Yet, despite its commonality and long history, retry remains difficult to implement and test. Guided by our study of real-world retry issues, we propose a novel suite of static and dynamic techniques to detect retry problems in software. We find that the ad-hoc nature of retry implementation poses challenges for traditional program analysis but can be well suited for large language models; and that carefully repurposing existing unit tests can, along with fault injection, expose various types of retry problems."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "528ebaaace61d47559447c04a800a8a338fb4040",
+    "externalIds": {
+     "ArXiv": "2410.15756",
+     "DBLP": "conf/iclr/ChenL0GYLMYD00L25",
+     "DOI": "10.48550/arXiv.2410.15756",
+     "CorpusId": 273502323
+    },
+    "title": "Automated Proof Generation for Rust Code via Self-Evolution",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 56,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.15756, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2255884021",
+      "name": "Tian-Yu Chen"
+     },
+     {
+      "authorId": "2322658447",
+      "name": "Shuai Lu"
+     },
+     {
+      "authorId": "2322658450",
+      "name": "Shan Lu"
+     },
+     {
+      "authorId": "2171182",
+      "name": "Yeyun Gong"
+     },
+     {
+      "authorId": "2322390266",
+      "name": "Chen-Yuan Yang"
+     },
+     {
+      "authorId": "2322285555",
+      "name": "Xuheng Li"
+     },
+     {
+      "authorId": "36457920",
+      "name": "Md Rakib Hossain Misu"
+     },
+     {
+      "authorId": "2338864747",
+      "name": "Hao Yu"
+     },
+     {
+      "authorId": "2273685555",
+      "name": "N. Duan"
+     },
+     {
+      "authorId": "2331750892",
+      "name": "Peng Cheng"
+     },
+     {
+      "authorId": "2322349591",
+      "name": "Fan Yang"
+     },
+     {
+      "authorId": "145474353",
+      "name": "Shuvendu K. Lahiri"
+     },
+     {
+      "authorId": "2326991819",
+      "name": "Tao Xie"
+     },
+     {
+      "authorId": "2143359114",
+      "name": "Li-Dong Zhou"
+     }
+    ],
+    "abstract": "Ensuring correctness is crucial for code generation. Formal verification offers a definitive assurance of correctness, but demands substantial human effort in proof construction and hence raises a pressing need for automation. The primary obstacle lies in the severe lack of data-there is much fewer proofs than code snippets for Large Language Models (LLMs) to train upon. In this paper, we introduce SAFE, a framework that overcomes the lack of human-written proofs to enable automated proof generation of Rust code. SAFE establishes a self-evolving cycle where data synthesis and fine-tuning collaborate to enhance the model capability, leveraging the definitive power of a symbolic verifier in telling correct proofs from incorrect ones. SAFE also re-purposes the large number of synthesized incorrect proofs to train the self-debugging capability of the fine-tuned models, empowering them to fix incorrect proofs based on the verifier's feedback. SAFE demonstrates superior efficiency and precision compared to GPT-4o. Through tens of thousands of synthesized proofs and the self-debugging mechanism, we improve the capability of open-source models, initially unacquainted with formal verification, to automatically write proofs for Rust code. This advancement leads to a significant improvement in performance, achieving a 52.52% accuracy rate in a benchmark crafted by human experts, a significant leap over GPT-4o's performance of 14.39%."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "749534d09a30a0b69fce63b1e304638791a596df",
+    "externalIds": {
+     "DBLP": "journals/pacmpl/YangLMYCGHLLL0Z25",
+     "ArXiv": "2409.13082",
+     "DOI": "10.1145/3763174",
+     "CorpusId": 272770441
+    },
+    "title": "AutoVerus: Automated Proof Generation for Rust Code",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2024,
+    "citationCount": 96,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3763174",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2409.13082, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2322390266",
+      "name": "Chen-Yuan Yang"
+     },
+     {
+      "authorId": "2322285555",
+      "name": "Xuheng Li"
+     },
+     {
+      "authorId": "36457920",
+      "name": "Md Rakib Hossain Misu"
+     },
+     {
+      "authorId": "2265584324",
+      "name": "Jianan Yao"
+     },
+     {
+      "authorId": "2265609063",
+      "name": "Weidong Cui"
+     },
+     {
+      "authorId": "2171182",
+      "name": "Yeyun Gong"
+     },
+     {
+      "authorId": "2311498021",
+      "name": "Chris Hawblitzel"
+     },
+     {
+      "authorId": "145474353",
+      "name": "Shuvendu K. Lahiri"
+     },
+     {
+      "authorId": "2322097834",
+      "name": "Jacob R. Lorch"
+     },
+     {
+      "authorId": "2322658447",
+      "name": "Shuai Lu"
+     },
+     {
+      "authorId": "145338263",
+      "name": "Fan Yang"
+     },
+     {
+      "authorId": "2265584402",
+      "name": "Ziqiao Zhou"
+     },
+     {
+      "authorId": "2322658450",
+      "name": "Shan Lu"
+     }
+    ],
+    "abstract": "Generative AI has shown its value for many software engineering tasks. Still in its infancy, large language model (LLM)-based proof generation lags behind LLM-based code generation. In this paper, we present AutoVerus. AutoVerus uses LLMs to automatically generate correctness proof for Rust code. AutoVerus is designed to match the unique features of Verus, a verification tool that can prove the correctness of Rust code using proofs and specifications also written in Rust. AutoVerus consists of a network of agents that are crafted and orchestrated to mimic human experts’ three phases of proof construction: preliminary proof generation, proof refinement guided by generic tips, and proof debugging guided by verification errors. To thoroughly evaluate AutoVerus and help foster future research in this direction, we have built a benchmark suite of 150 non-trivial proof tasks, based on existing code-generation benchmarks and verification benchmarks. Our evaluation shows that AutoVerus can automatically generate correct proof for more than 90% of them, with more than half of them tackled in less than 30 seconds or 3 LLM calls."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ae50c8e255ba55bdbbb05ea470aa63437534438e",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2407-01489",
+     "ArXiv": "2407.01489",
+     "DOI": "10.48550/arXiv.2407.01489",
+     "CorpusId": 270870279
+    },
+    "title": "Agentless: Demystifying LLM-based Software Engineering Agents",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 550,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.01489, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145349987",
+      "name": "Chun Xia"
+     },
+     {
+      "authorId": "2156356240",
+      "name": "Yin-Lin Deng"
+     },
+     {
+      "authorId": "2309178028",
+      "name": "S. Dunn"
+     },
+     {
+      "authorId": "2237429253",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Recent advancements in large language models (LLMs) have significantly advanced the automation of software development tasks, including code synthesis, program repair, and test generation. More recently, researchers and industry practitioners have developed various autonomous LLM agents to perform end-to-end software development tasks. These agents are equipped with the ability to use tools, run commands, observe feedback from the environment, and plan for future actions. However, the complexity of these agent-based approaches, together with the limited abilities of current LLMs, raises the following question: Do we really have to employ complex autonomous software agents? To attempt to answer this question, we build Agentless -- an agentless approach to automatically solve software development problems. Compared to the verbose and complex setup of agent-based approaches, Agentless employs a simplistic three-phase process of localization, repair, and patch validation, without letting the LLM decide future actions or operate with complex tools. Our results on the popular SWE-bench Lite benchmark show that surprisingly the simplistic Agentless is able to achieve both the highest performance (32.00%, 96 correct fixes) and low cost ($0.70) compared with all existing open-source software agents! Furthermore, we manually classified the problems in SWE-bench Lite and found problems with exact ground truth patch or insufficient/misleading issue descriptions. As such, we construct SWE-bench Lite-S by excluding such problematic issues to perform more rigorous evaluation and comparison. Our work highlights the current overlooked potential of a simple, interpretable technique in autonomous software development. We hope Agentless will help reset the baseline, starting point, and horizon for autonomous software agents, and inspire future work along this crucial direction."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1c3c531fc0fbe79f97f367ed3648de8467caeeaa",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2405-15793",
+     "ArXiv": "2405.15793",
+     "DOI": "10.48550/arXiv.2405.15793",
+     "CorpusId": 270063685
+    },
+    "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 2195,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.15793, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "71565033",
+      "name": "Kilian Adriano Lieret"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     }
+    ],
+    "abstract": "Language model (LM) agents are increasingly being used to automate complicated tasks in digital environments. Just as humans benefit from powerful software applications, such as integrated development environments, for complex tasks like software engineering, we posit that LM agents represent a new category of end users with their own needs and abilities, and would benefit from specially-built interfaces to the software they use. We investigate how interface design affects the performance of language model agents. As a result of this exploration, we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent's custom agent-computer interface (ACI) significantly enhances an agent's ability to create and edit code files, navigate entire repositories, and execute tests and other programs. We evaluate SWE-agent on SWE-bench and HumanEvalFix, achieving state-of-the-art performance on both with a pass@1 rate of 12.5% and 87.7%, respectively, far exceeding the previous state-of-the-art achieved with non-interactive LMs. Finally, we provide insight on how the design of the ACI can impact agents' behavior and performance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "38c90416352d35cbbffa4ba7486cabd04f21e951",
+    "externalIds": {
+     "DBLP": "conf/issta/0002RFR24",
+     "ArXiv": "2404.05427",
+     "DOI": "10.1145/3650212.3680384",
+     "CorpusId": 269005347
+    },
+    "title": "AutoCodeRover: Autonomous Program Improvement",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2024,
+    "citationCount": 517,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3650212.3680384?download=true",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.05427, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2044438157",
+      "name": "Yun-Tong Zhang"
+     },
+     {
+      "authorId": "2295640182",
+      "name": "Hai-Feng Ruan"
+     },
+     {
+      "authorId": "2113846907",
+      "name": "Zhi-Yu Fan"
+     },
+     {
+      "authorId": "97501532",
+      "name": "Abhik Roychoudhury"
+     }
+    ],
+    "abstract": "Researchers have made significant progress in automating the software development process in the past decades. Automated techniques for issue summarization, bug reproduction, fault localization, and program repair have been built to ease the workload of developers. Recent progress in Large Language Models (LLMs) has significantly impacted the development process, where developers can use LLM-based programming assistants to achieve automated coding. Nevertheless, software engineering involves the process of program improvement apart from coding, specifically to enable software maintenance (e.g. program repair to fix bugs) and software evolution (e.g. feature additions). In this paper, we propose an automated approach for solving Github issues to autonomously achieve program improvement. In our approach called AutoCodeRover, LLMs are combined with sophisticated code search capabilities, ultimately leading to a program modification or patch. In contrast to recent LLM agent approaches from AI researchers and practitioners, our outlook is more software engineering oriented. We work on a program representation (abstract syntax tree) as opposed to viewing a software project as a mere collection of files. Our code search exploits the program structure in the form of classes/methods to enhance LLM’s understanding of the issue’s root cause, and effectively retrieve a context via iterative search. The use of spectrum-based fault localization using tests, further sharpens the context, as long as a test-suite is available. Experiments on the recently proposed SWE-bench-lite (300 real-life Github issues) show increased efficacy in solving Github issues (19% on SWE-bench-lite), which is higher than the efficacy of the recently reported Swe-agent. Interestingly, our approach resolved 57 GitHub issues in about 4 minutes each (pass@1), whereas developers spent more than 2.68 days on average. In addition, AutoCodeRover achieved this efficacy with significantly lower cost (on average, $0.43 USD), compared to other baselines. We posit that our workflow enables autonomous software engineering, where, in future, auto-generated code from LLMs can be autonomously improved."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b7f46c9f01d9f649d18b709e2e88b3b97bebd016",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2403-17134",
+     "ArXiv": "2403.17134",
+     "DOI": "10.1109/ICSE55347.2025.00157",
+     "CorpusId": 268692056
+    },
+    "title": "RepairAgent: An Autonomous, LLM-Based Agent for Program Repair",
+    "venue": "International Conference on Software Engineering",
+    "year": 2024,
+    "citationCount": 513,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2403.17134",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.17134, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2176865575",
+      "name": "Islem Bouzenia"
+     },
+     {
+      "authorId": "114875459",
+      "name": "Prem Devanbu"
+     },
+     {
+      "authorId": "2260683361",
+      "name": "Michael Pradel"
+     }
+    ],
+    "abstract": "Automated program repair has emerged as a powerful technique to mitigate the impact of software bugs on system reliability and user experience. This paper introduces Repair Agent, the first work to address the program repair challenge through an autonomous agent based on a large language model (LLM). Unlike existing deep learning-based approaches, which prompt a model with a fixed prompt or in a fixed feedback loop, our work treats the LLM as an agent capable of autonomously planning and executing actions to fix bugs by invoking suitable tools. Repair Agent freely interleaves gathering information about the bug, gathering repair ingredients, and validating fixes, while deciding which tools to invoke based on the gathered information and feedback from previous fix attempts. Key contributions that enable Repair Agent include a set of tools that are useful for program repair, a dynamically updated prompt format that allows the LLM to interact with these tools, and a finite state machine that guides the agent in invoking the tools. Our evaluation on the popular Defects4J dataset demonstrates Repair Agent's effectiveness in autonomously repairing 164 bugs, including 39 bugs not fixed by prior techniques. Interacting with the LLM imposes an average cost of 270k tokens per bug, which, under the current pricing of OpenAI's GPT-3.5 model, translates to 14 cents per bug. To the best of our knowledge, this work is the first to present an autonomous, LLM-based agent for program repair, paving the way for future agent-based techniques in software engineering."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2b6fe3e433707b5521ed2a50274c27ea8750b40f",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2401-08807",
+     "ArXiv": "2401.08807",
+     "DOI": "10.1109/ICSE55347.2025.00129",
+     "CorpusId": 267028141
+    },
+    "title": "SpecGen: Automated Generation of Formal Program Specifications via Large Language Models",
+    "venue": "International Conference on Software Engineering",
+    "year": 2024,
+    "citationCount": 113,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2401.08807",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2401.08807, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2279755953",
+      "name": "Le-Zhi Ma"
+     },
+     {
+      "authorId": "13877308",
+      "name": "Shang-Qing Liu"
+     },
+     {
+      "authorId": "2279955663",
+      "name": "Yi Li"
+     },
+     {
+      "authorId": "2241235435",
+      "name": "Xiao-Fei Xie"
+     },
+     {
+      "authorId": "2279752248",
+      "name": "Lei Bu"
+     }
+    ],
+    "abstract": "In the software development process, formal program specifications play a crucial role in various stages, including requirement analysis, software testing, and verification. However, manually crafting formal program specifications is rather difficult, making the job time-consuming and labor-intensive. Moreover, it is even more challenging to write specifications that correctly and comprehensively describe the semantics of complex programs. To reduce the burden on software developers, automated specification generation methods have emerged. However, existing methods usually rely on predefined templates or grammar, making them struggle to accurately describe the behavior and functionality of complex real-world programs. To tackle this challenge, we introduce SpecGen, a novel technique for formal program specification generation based on Large Language Models (LLMs). Our key insight is to overcome the limitations of existing methods by leveraging the code comprehension capability of LLMs. The process of SpecGen consists of two phases. The first phase employs a conversational approach that guides the LLM in generating appropriate specifications for a given program, aiming to utilize the ability of LLM to generate high-quality specifications. The second phase, designed for where the LLM fails to generate correct specifications, applies four mutation operators to the model-generated specifications and selects verifiable specifications from the mutated ones through a novel heuristic selection strategy by assigning different weights of variants in an efficient manner. We evaluate SpecGen on two datasets, including the SV-COMP Java category benchmark and a manually constructed dataset containing 120 programs. Experimental results demonstrate that SpecGen succeeds in generating verifiable specifications for 279 out of 385 programs, outperforming the existing LLM-based approaches and conventional specification generation tools like Houdini and Daikon. Further investigations on the quality of generated specifications indicate that SpecGen can comprehensively articulate the behaviors of the input program."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3793a5f435fef59a901f5ba0d8ef43df88d97161",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2401-07339",
+     "ArXiv": "2401.07339",
+     "DOI": "10.48550/arXiv.2401.07339",
+     "CorpusId": 266999556
+    },
+    "title": "CodeAgent: Enhancing Code Generation with Tool-Integrated Agent Systems for Real-World Repo-level Coding Challenges",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2024,
+    "citationCount": 413,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2401.07339, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2033148496",
+      "name": "Kechi Zhang"
+     },
+     {
+      "authorId": "2118373749",
+      "name": "J. Li"
+     },
+     {
+      "authorId": "2254313986",
+      "name": "Ge Li"
+     },
+     {
+      "authorId": "2279686505",
+      "name": "Xianjie Shi"
+     },
+     {
+      "authorId": "2152843753",
+      "name": "Zhi Jin"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) have shown promise in automated code generation but typically excel only in simpler tasks such as generating standalone code units. Real-world software development, however, often involves complex code repositories (named repo) with complex dependencies and extensive documentation. To fill this gap, our research pivots towards evaluating LLMs in a more realistic setting -- real-world repo-level code generation. We introduce CodeAgentBench, a manually curated benchmark for repo-level code generation. This benchmark comprises five high-quality Python projects, encompassing a total of 101 samples. We assess nine leading LLMs on repo-level tasks and observe a decline in their performance. To tackle this, we present CodeAgent, a novel LLM-based agent framework that employs external tools for effective repo-level code generation. CodeAgent integrates five programming tools, enabling interaction with software artifacts for information retrieval, code symbol navigation, and code testing. We implement four agent strategies to optimize these tools' usage. Our experiments on CodeAgentBench show that CodeAgent enhances LLM performance significantly, with improvements ranging from 18.1\\% to 250\\%. Further tests on the HumanEval benchmark confirm CodeAgent's adaptability and efficacy across various code generation tasks. Notably, CodeAgent outperforms commercial products like Github Copilot, showcasing superior accuracy and efficiency. These results demonstrate CodeAgent's robust capabilities in code generation, highlighting its potential for real-world repo-level coding challenges."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ce41efb51f1d05385258f2ca4bcbf226fc1ffe38",
+    "externalIds": {
+     "DBLP": "conf/asplos/YangZZ25",
+     "ArXiv": "2401.00563",
+     "DOI": "10.1145/3676641.3716022",
+     "CorpusId": 266693447
+    },
+    "title": "KernelGPT: Enhanced Kernel Fuzzing via Large Language Models",
+    "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+    "year": 2023,
+    "citationCount": 77,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3676641.3716022",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2401.00563, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2154173465",
+      "name": "Chenyuan Yang"
+     },
+     {
+      "authorId": "2277572218",
+      "name": "Zijie Zhao"
+     },
+     {
+      "authorId": "2237429253",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Bugs in operating system kernels can affect billions of devices and users all over the world. As a result, a large body of research has been focused on kernel fuzzing, i.e., automatically generating syscall (system call) sequences to detect potential kernel bugs or vulnerabilities. Kernel fuzzing aims to generate valid syscall sequences guided by syscall specifications that define both the syntax and semantics of syscalls. While there has been existing work trying to automate syscall specification generation, this remains largely manual work, and a large number of important syscalls are still uncovered. In this paper, we propose KernelGPT, the first approach to automatically synthesizing syscall specifications via Large Language Models (LLMs) for enhanced kernel fuzzing. Our key insight is that LLMs have seen massive kernel code, documentation, and use cases during pre-training, and thus can automatically distill the necessary information for making valid syscalls. More specifically, KernelGPT leverages an iterative approach to automatically infer the specifications, and further debug and repair them based on the validation feedback. Our results demonstrate that KernelGPT can generate more new and valid specifications and achieve higher coverage than state-of-the-art techniques. So far, by using newly generated specifications, KernelGPT has already detected 24 new unique bugs in Linux kernel, with 12 fixed and 11 assigned with CVE numbers. Moreover, a number of specifications generated by KernelGPT have already been merged into the kernel fuzzer Syzkaller, following the request from its development team."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d30b943f59c9830718ad545497a03ab9a6132f73",
+    "externalIds": {
+     "ArXiv": "2310.17807",
+     "DBLP": "journals/corr/abs-2310-17807",
+     "DOI": "10.48550/arXiv.2310.17807",
+     "CorpusId": 264555078
+    },
+    "title": "Clover: Closed-Loop Verifiable Code Generation",
+    "venue": "SAIV",
+    "year": 2023,
+    "citationCount": 102,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.17807, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2262463672",
+      "name": "Chu-Yue Sun"
+     },
+     {
+      "authorId": "2262215507",
+      "name": "Ying Sheng"
+     },
+     {
+      "authorId": "2381030",
+      "name": "Oded Padon"
+     },
+     {
+      "authorId": "2262214357",
+      "name": "Clark W. Barrett"
+     }
+    ],
+    "abstract": "The use of large language models for code generation is a rapidly growing trend in software development. However, without effective methods for ensuring the correctness of generated code, this trend could lead to undesirable outcomes. In this paper, we introduce a new approach for addressing this challenge: the Clover paradigm, short for Closed-Loop Verifiable Code Generation, which uses consistency checking to provide a strong filter for incorrect code. Clover performs consistency checks among code, docstrings, and formal annotations. The checker is implemented using a novel integration of formal verification tools and large language models. We provide a theoretical analysis to support our thesis that Clover should be effective at consistency checking. We also empirically investigate its performance on a hand-designed dataset (CloverBench) featuring annotated Dafny programs at a textbook level of difficulty. Experimental results show that for this dataset: (i) LLMs are reasonably successful at automatically generating formal specifications; and (ii) our consistency checker achieves a promising acceptance rate (up to 87%) for correct instances while maintaining zero tolerance for adversarial incorrect ones (no false positives). Clover also discovered 6 incorrect programs in the existing human-written dataset MBPP-DFY-50."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "bf2b5291361e009f7295338f61a0cafac6c54ba7",
+    "externalIds": {
+     "ArXiv": "2203.00241",
+     "DBLP": "conf/asplos/LiBHEZNSRLAHFB23",
+     "DOI": "10.1145/3575693.3578835",
+     "CorpusId": 252907213
+    },
+    "title": "Pond: CXL-Based Memory Pooling Systems for Cloud Platforms",
+    "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+    "year": 2022,
+    "citationCount": 529,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3575693.3578835",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2203.00241, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "9751178",
+      "name": "Huaicheng Li"
+     },
+     {
+      "authorId": "1998879",
+      "name": "Daniel S. Berger"
+     },
+     {
+      "authorId": "2906577",
+      "name": "Lisa R. Hsu"
+     },
+     {
+      "authorId": "2064143070",
+      "name": "Dan Ernst"
+     },
+     {
+      "authorId": "3448074",
+      "name": "Pantea Zardoshti"
+     },
+     {
+      "authorId": "2342605",
+      "name": "Stanko Novakovic"
+     },
+     {
+      "authorId": "2157274751",
+      "name": "Monish Shah"
+     },
+     {
+      "authorId": "98767040",
+      "name": "S. Rajadnya"
+     },
+     {
+      "authorId": "2187875940",
+      "name": "Scott Lee"
+     },
+     {
+      "authorId": "1935223488",
+      "name": "Ishwar Agarwal"
+     },
+     {
+      "authorId": "144888943",
+      "name": "M. Hill"
+     },
+     {
+      "authorId": "1765528",
+      "name": "M. Fontoura"
+     },
+     {
+      "authorId": "2118138",
+      "name": "R. Bianchini"
+     }
+    ],
+    "abstract": "Public cloud providers seek to meet stringent performance requirements and low hardware cost. A key driver of performance and cost is main memory. Memory pooling promises to improve DRAM utilization and thereby reduce costs. However, pooling is challenging under cloud performance requirements. This paper proposes Pond, the first memory pooling system that both meets cloud performance goals and significantly reduces DRAM cost. Pond builds on the Compute Express Link (CXL) standard for load/store access to pool memory and two key insights. First, our analysis of cloud production traces shows that pooling across 8-16 sockets is enough to achieve most of the benefits. This enables a small-pool design with low access latency. Second, it is possible to create machine learning models that can accurately predict how much local and pool memory to allocate to a virtual machine (VM) to resemble same-NUMA-node memory performance. Our evaluation with 158 workloads shows that Pond reduces DRAM costs by 7% with performance within 1-5% of same-NUMA-node VM allocations."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a3cc79d7af9d3ddc8364d614a4f652926b15d1d5",
+    "externalIds": {
+     "MAG": "2982259651",
+     "DBLP": "conf/sosp/ZouDDFGC19",
+     "DOI": "10.1145/3341301.3359644",
+     "CorpusId": 202890378
+    },
+    "title": "Using concurrent relational logic with helpers for verifying the AtomFS file system",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2019,
+    "citationCount": 50,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3341301.3359644?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3341301.3359644, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2154678820",
+      "name": "Mo Zou"
+     },
+     {
+      "authorId": "2113454063",
+      "name": "Haoran Ding"
+     },
+     {
+      "authorId": "2065275439",
+      "name": "Dong Du"
+     },
+     {
+      "authorId": "47585507",
+      "name": "Ming Fu"
+     },
+     {
+      "authorId": "3409635",
+      "name": "Rong-Hui Gu"
+     },
+     {
+      "authorId": "2118438836",
+      "name": "Hai-Bo Chen"
+     }
+    ],
+    "abstract": "Concurrent file systems are pervasive but hard to correctly implement and formally verify due to nondeterministic interleavings. This paper presents AtomFS, the first formally-verified, fine-grained, concurrent file system, which provides linearizable interfaces to applications. The standard way to prove linearizability requires modeling linearization point of each operation---the moment when its effect becomes visible atomically to other threads. We observe that path inter-dependency, where one operation (like rename) breaks the path integrity of other operations, makes the linearization point external and thus poses a significant challenge to prove linearizability. To overcome the above challenge, this paper presents Concurrent Relational Logic with Helpers (CRL-H), a framework for building verified concurrent file systems. CRL-H is made powerful through two key contributions: (1) extending prior approaches using fixed linearization points with a helper mechanism where one operation of the thread can logically help other threads linearize their operations; (2) combining relational specifications and rely/guarantee conditions for relational and compositional reasoning. We have successfully applied CRL-H to verify the linearizability of AtomFS directly in C code. All the proofs are mechanized in Coq. Evaluations show that AtomFS speeds up file system workloads by utilizing fine-grained, multicore concurrency."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f62a8d810d2a188b8d09e99a816164f418f7fbe8",
+    "externalIds": {
+     "DOI": "10.1007/978-1-4842-3084-8_3",
+     "CorpusId": 57438714
+    },
+    "title": "Amazon Web Services",
+    "venue": "Protecting Information Assets and IT Infrastructure in the Cloud",
+    "year": 2019,
+    "citationCount": 1822,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-1-4842-3084-8_3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-1-4842-3084-8_3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "66256532",
+      "name": "R. Das"
+     },
+     {
+      "authorId": "2487633553",
+      "name": "P. de Guise"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "61ae1eb4ac31c959d7cfa4fcb7e0bb0a9fc13f25",
+    "externalIds": {
+     "MAG": "2761236351",
+     "DBLP": "conf/sosp/NelsonSZJBTW17",
+     "DOI": "10.1145/3132747.3132748",
+     "CorpusId": 8426425
+    },
+    "title": "Hyperkernel: Push-Button Verification of an OS Kernel",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2017,
+    "citationCount": 129,
+    "openAccessPdf": {
+     "url": "http://dl.acm.org/ft_gateway.cfm?id=3132748&type=pdf",
+     "status": "HYBRID",
+     "license": "CCBYSA",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3132747.3132748?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3132747.3132748, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2069651771",
+      "name": "Luke Nelson"
+     },
+     {
+      "authorId": "3133276",
+      "name": "Helgi Sigurbjarnarson"
+     },
+     {
+      "authorId": "49481235",
+      "name": "Kai-Yuan Zhang"
+     },
+     {
+      "authorId": "2298094872",
+      "name": "Dylan Johnson"
+     },
+     {
+      "authorId": "48712671",
+      "name": "James Bornholt"
+     },
+     {
+      "authorId": "1833123",
+      "name": "Emina Torlak"
+     },
+     {
+      "authorId": "2108250479",
+      "name": "Xi Wang"
+     }
+    ],
+    "abstract": "This paper describes an approach to designing, implementing, and formally verifying the functional correctness of an OS kernel, named Hyperkernel, with a high degree of proof automation and low proof burden. We base the design of Hyperkernel's interface on xv6, a Unix-like teaching operating system. Hyperkernel introduces three key ideas to achieve proof automation: it finitizes the kernel interface to avoid unbounded loops or recursion; it separates kernel and user address spaces to simplify reasoning about virtual memory; and it performs verification at the LLVM intermediate representation level to avoid modeling complicated C semantics. We have verified the implementation of Hyperkernel with the Z3 SMT solver, checking a total of 50 system calls and other trap handlers. Experience shows that Hyperkernel can avoid bugs similar to those found in xv6, and that the verification of Hyperkernel can be achieved with a low proof burden."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "bade6470375a7126d62b744214ff305d3c905ec1",
+    "externalIds": {
+     "MAG": "2411173678",
+     "DBLP": "conf/sosp/ChenZCCKZ15",
+     "DOI": "10.1145/2815400.2815402",
+     "CorpusId": 14388415
+    },
+    "title": "Using Crash Hoare logic for certifying the FSCQ file system",
+    "venue": "USENIX Annual Technical Conference",
+    "year": 2015,
+    "citationCount": 309,
+    "openAccessPdf": {
+     "url": "http://dl.acm.org/ft_gateway.cfm?id=2815402&type=pdf",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2815400.2815402?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2815400.2815402, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2812833",
+      "name": "Hao-Gang Chen"
+     },
+     {
+      "authorId": "143862340",
+      "name": "Daniel Ziegler"
+     },
+     {
+      "authorId": "3089670",
+      "name": "Tej Chajed"
+     },
+     {
+      "authorId": "1762600",
+      "name": "A. Chlipala"
+     },
+     {
+      "authorId": "1681493",
+      "name": "M. F. Kaashoek"
+     },
+     {
+      "authorId": "1789973",
+      "name": "N. Zeldovich"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "097d9b196e215e2b65fabf8c94271d4075571c55",
+    "externalIds": {
+     "MAG": "220440441",
+     "DOI": "10.21236/ada605735",
+     "CorpusId": 60142097
+    },
+    "title": "The RISC-V Instruction Set Manual. Volume 1: User-Level ISA, Version 2.0",
+    "venue": "",
+    "year": 2014,
+    "citationCount": 467,
+    "openAccessPdf": {
+     "url": "http://www.dtic.mil/dtic/tr/fulltext/u2/a605735.pdf",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.21236/ada605735?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.21236/ada605735, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145492285",
+      "name": "Andrew Waterman"
+     },
+     {
+      "authorId": "3188259",
+      "name": "Yunsup Lee"
+     },
+     {
+      "authorId": "1701130",
+      "name": "D. Patterson"
+     },
+     {
+      "authorId": "52072043",
+      "name": "K. Asanovi"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4872ad145e4550857ebc5953f79788e7a8126c3c",
+    "externalIds": {
+     "DBLP": "conf/sosp/KleinEHACDEEKNSTW09",
+     "MAG": "2136310957",
+     "DOI": "10.1145/1629575.1629596",
+     "CorpusId": 3157126
+    },
+    "title": "seL4: formal verification of an OS kernel",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2009,
+    "citationCount": 2048,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1629575.1629596?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1629575.1629596, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1680559",
+      "name": "Gerwin Klein"
+     },
+     {
+      "authorId": "1712212",
+      "name": "Kevin Elphinstone"
+     },
+     {
+      "authorId": "1743811",
+      "name": "Gernot Heiser"
+     },
+     {
+      "authorId": "2046868",
+      "name": "June Andronick"
+     },
+     {
+      "authorId": "1741872",
+      "name": "David A. Cock"
+     },
+     {
+      "authorId": "1712383",
+      "name": "Philip Derrin"
+     },
+     {
+      "authorId": "3348642",
+      "name": "D. Elkaduwe"
+     },
+     {
+      "authorId": "145236761",
+      "name": "K. Engelhardt"
+     },
+     {
+      "authorId": "3101407",
+      "name": "Rafal Kolanski"
+     },
+     {
+      "authorId": "1700277",
+      "name": "Michael Norrish"
+     },
+     {
+      "authorId": "145195327",
+      "name": "Thomas Sewell"
+     },
+     {
+      "authorId": "1707881",
+      "name": "Harvey Tuch"
+     },
+     {
+      "authorId": "3357697",
+      "name": "Simon Winwood"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c58820a76c325d6d12fd3ce010be9777ba0ae0c3",
+    "externalIds": {
+     "DBLP": "conf/popl/Feng09",
+     "MAG": "2075373350",
+     "DOI": "10.1145/1480881.1480922",
+     "CorpusId": 15304183
+    },
+    "title": "Local rely-guarantee reasoning",
+    "venue": "ACM-SIGACT Symposium on Principles of Programming Languages",
+    "year": 2009,
+    "citationCount": 161,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1480881.1480922?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1480881.1480922, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109365500",
+      "name": "Xinyu Feng"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "NJU ProjectN",
+    "venue": "Navy-apps",
+    "year": 2026,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "How the nvidia vera rubin platform is solving agen-tic ai’s scale-up problem",
+    "venue": ":/",
+    "year": 2026,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "ECO: An AI-Driven code efficiency optimizer for warehouse scale computers (operational systems)",
+    "venue": "20th USENIX Symposium on Operating Systems Design and Implementation (OSDI 26)",
+    "year": 2026,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Pi coding agent",
+    "venue": "pi.dev/",
+    "year": 2026,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5fb5fb9f814907480cc389fa09f365360c8ea575",
+    "externalIds": {
+     "DBLP": "conf/osdi/ParkGCK25",
+     "CorpusId": 280070124
+    },
+    "title": "Principles and Methodologies for Serial Performance Optimization",
+    "venue": "USENIX Symposium on Operating Systems Design and Implementation",
+    "year": 2025,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "48079695",
+      "name": "Sujin Park"
+     },
+     {
+      "authorId": "2284873305",
+      "name": "Mingyu Guan"
+     },
+     {
+      "authorId": "2149479263",
+      "name": "Xiang Cheng"
+     },
+     {
+      "authorId": "2285445440",
+      "name": "Taesoo Kim"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Defining system intelligence",
+    "venue": "sigops.org",
+    "year": 2025,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "70e12a010c8b2d96079e3b55724958fa1fe75f9d",
+    "externalIds": {
+     "DBLP": "conf/osdi/0013MGMCH0PSSX24",
+     "CorpusId": 271217587
+    },
+    "title": "Anvil: Verifying Liveness of Cluster Management Controllers",
+    "venue": "USENIX Symposium on Operating Systems Design and Implementation",
+    "year": 2024,
+    "citationCount": 67,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2254001323",
+      "name": "Xu-Dong Sun"
+     },
+     {
+      "authorId": "2311682424",
+      "name": "Wen-Jie Ma"
+     },
+     {
+      "authorId": "2256468895",
+      "name": "J. Gu"
+     },
+     {
+      "authorId": "2311638401",
+      "name": "Zicheng Ma"
+     },
+     {
+      "authorId": "3089670",
+      "name": "Tej Chajed"
+     },
+     {
+      "authorId": "2301455809",
+      "name": "Jon Howell"
+     },
+     {
+      "authorId": "3416365",
+      "name": "Andrea Lattuada"
+     },
+     {
+      "authorId": "2381030",
+      "name": "Oded Padon"
+     },
+     {
+      "authorId": "2286987858",
+      "name": "Lalith Suresh"
+     },
+     {
+      "authorId": "2311497823",
+      "name": "Adriana Szekeres"
+     },
+     {
+      "authorId": "2269952888",
+      "name": "Tianyin Xu"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0eac37c87721743125303f741518a20b163d9820",
+    "externalIds": {
+     "DBLP": "conf/osdi/Zou00024",
+     "CorpusId": 271217610
+    },
+    "title": "Using Dynamically Layered Definite Releases for Verifying the RefFS File System",
+    "venue": "USENIX Symposium on Operating Systems Design and Implementation",
+    "year": 2024,
+    "citationCount": 7,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2311498837",
+      "name": "Mo Zou"
+     },
+     {
+      "authorId": "2065275439",
+      "name": "Dong Du"
+     },
+     {
+      "authorId": "2069776343",
+      "name": "Mingkai Dong"
+     },
+     {
+      "authorId": "2285722270",
+      "name": "Hai-Bo Chen"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "xv6, a simple unix-like teaching operating system",
+    "venue": "",
+    "year": 2011,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Linux kernel developers",
+    "venue": "Github - torvalds/linux: Linux kernel source tree",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b02a41cbe5cf00086d4570e5737dfd72a59449f7",
+    "externalIds": {
+     "CorpusId": 1796034
+    },
+    "title": "This Paper Is Included in the Proceedings of the 12th Usenix Symposium on Operating Systems Design and Implementation (osdi '16). Certikos: an Extensible Architecture for Building Certified Concurrent Os Kernels Certikos: an Extensible Architecture for Building Certified Concurrent Os Kernels",
+    "venue": "",
+    "year": null,
+    "citationCount": 374,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "3409635",
+      "name": "Rong-Hui Gu"
+     },
+     {
+      "authorId": "144656147",
+      "name": "Zhong Shao"
+     },
+     {
+      "authorId": "2149051019",
+      "name": "Hao Chen"
+     },
+     {
+      "authorId": "2399172923",
+      "name": "Xiongnan"
+     },
+     {
+      "authorId": "2400355010",
+      "name": "Newman Wu"
+     },
+     {
+      "authorId": "2271623491",
+      "name": "Jieung Kim"
+     },
+     {
+      "authorId": "2272749",
+      "name": "Vilhelm Sjöberg"
+     },
+     {
+      "authorId": "2363994426",
+      "name": "David Costanzo"
+     },
+     {
+      "authorId": "3409635",
+      "name": "Rong-Hui Gu"
+     },
+     {
+      "authorId": "2400068701",
+      "name": "Shao Zhong"
+     },
+     {
+      "authorId": "1727203",
+      "name": "Chen Hao"
+     },
+     {
+      "authorId": "2399172926",
+      "name": "Newman Xiongnan"
+     },
+     {
+      "authorId": "2391799459",
+      "name": "Jie Wu"
+     },
+     {
+      "authorId": "2399175486",
+      "name": "V. Kim"
+     },
+     {
+      "authorId": "2479971984",
+      "name": "D. Sjöberg"
+     },
+     {
+      "authorId": "2081257078",
+      "name": "Costanzo"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b9ad9d4d7b370e63d5e6343f296c404279f1a4dd",
+    "externalIds": {
+     "CorpusId": 290227226
+    },
+    "title": "Diagnosing Performance Issues in Application-Defined Resources",
+    "venue": "",
+    "year": null,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2295021253",
+      "name": "Yigong Hu"
+     },
+     {
+      "authorId": "2310904174",
+      "name": "Youliang Huang"
+     },
+     {
+      "authorId": "2383502511",
+      "name": "Hao Zheng"
+     },
+     {
+      "authorId": "2373550040",
+      "name": "Yicheng Liu"
+     },
+     {
+      "authorId": "2308312647",
+      "name": "Dedong Xie"
+     },
+     {
+      "authorId": "3178312",
+      "name": "Baris Kasikci"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Anthropic",
+    "venue": "claude.com/product/claude-code",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "nd-fullmesh",
+    "venue": "Ub-mesh: a hierarchically localized nd-fullmesh",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Spec kit - ai-powered specification-driven development toolkit",
+    "venue": "speckit.org",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

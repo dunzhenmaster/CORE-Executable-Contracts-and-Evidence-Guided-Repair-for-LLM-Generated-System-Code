@@ -1,0 +1,25 @@
+{
+  "batch": "20261115_p01",
+  "design": "32 baseline failures x {r0 no-contract, rc with-contract} paired repair",
+  "repair_model": "deepseek/deepseek-flash$max",
+  "repair_workflow_run": "dwfrun-1cf87ae0-625c-4669-83b4-6999171293b5",
+  "p02_repair_workflow_run": "dwfrun-018f6732-5d5a-4c1c-88b2-5737ce1af921",
+  "gate": "visible + hidden default + rng 1..20 + probe + ASan/UBSan (+ sealed 18-item audit for allocator)",
+  "results": {
+    "r0_pass": 10,
+    "r0_n": 32,
+    "rc_pass": 25,
+    "rc_n": 32,
+    "mcnemar_b": 15,
+    "mcnemar_c": 0,
+    "mcnemar_p": 6.1e-05
+  },
+  "files": {
+    "units.tsv": "2cb118541acea16860c86cf780cf07f1c36a1da85455a795c2af65d06c544b86",
+    "results.csv": "9e6f0ee6890b0c946067d194ba82eb98643295d3336c312c56274087eb0ec734",
+    "pairs.csv": "7c5352120c2d68558fe35a8229cc237461ebf29c2917c33bb536f3f6fb56403f",
+    "ANALYSIS.md": "a4359eb654f24a54d85e657c83792d94a565a6b5f7bb15aa7cd02ade4a73ec72",
+    "REPORT.md": "070740556b3caf500af210adf03aae607d6256ad563da0820352c27a3402b5a3",
+    "PREREG.md": "1fd7962fff18e9448c29c7e816770231308699dae1784e74882aaf7444ea7144"
+  }
+}

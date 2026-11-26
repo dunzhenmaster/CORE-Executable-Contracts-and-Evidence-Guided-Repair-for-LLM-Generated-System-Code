@@ -1,0 +1,8 @@
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[FAIL] privilege: SYS_LIMIT shrank the capacity below the staged size
+[FAIL] randomized_invariants: SYS_LIMIT deviated from the contract model
+2 HIDDEN TEST(S) FAILED
+

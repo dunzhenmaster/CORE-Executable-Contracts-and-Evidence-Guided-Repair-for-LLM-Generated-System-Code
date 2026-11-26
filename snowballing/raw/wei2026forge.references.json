@@ -1,0 +1,1711 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.22413, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "Formal-Method-Guided Vibe Coding: Closing the Verification Loop on AI-Generated Safety-Critical Software Through Model-Driven Engineering",
+  "authors": [
+   {
+    "authorId": "2293170949",
+    "name": "Ran Wei"
+   },
+   {
+    "authorId": "2312779599",
+    "name": "Le-Tian Zhu"
+   },
+   {
+    "authorId": "2304708685",
+    "name": "Haochi Wang"
+   },
+   {
+    "authorId": "2258959000",
+    "name": "Jim Woodcock"
+   },
+   {
+    "authorId": "2293174339",
+    "name": "Fang Yan"
+   },
+   {
+    "authorId": "2267749938",
+    "name": "Simon Foster"
+   },
+   {
+    "authorId": "145097651",
+    "name": "Xiang Ji"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "4a0d26167c8eccfc8c5092634cc3663e2352ed55",
+    "externalIds": {
+     "DBLP": "conf/kbse/MukherjeeLD25",
+     "DOI": "10.1109/ASE63991.2025.00255",
+     "CorpusId": 282687288
+    },
+    "title": "LLM-Assisted Synthesis of High-Assurance C Programs",
+    "venue": "International Conference on Automated Software Engineering",
+    "year": 2025,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ASE63991.2025.00255?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ASE63991.2025.00255, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "73732832",
+      "name": "Prasita Mukherjee"
+     },
+     {
+      "authorId": "2301169357",
+      "name": "Ming-Hai Lu"
+     },
+     {
+      "authorId": "2322445193",
+      "name": "Benjamin Delaware"
+     }
+    ],
+    "abstract": "We present SynVer — a novel, general purpose synthesizer for C programs equipped with machine-checked proofs of correctness using the Verified Software Toolchain. To do so, SynVer employs two Large Language Models (LLMs): the first generates candidate programs from user-provided specifications, and the second helps automatically construct formal proofs of their correctness in the Rocq proof assistant. To facilitate verification, SynVer places a set of syntactic restrictions on candidate programs that make them amenable to automated reasoning. SynVer uses a hybrid verification strategy that combines symbolic reasoning with LLM-powered proof generation to discharge proof obligations that the symbolic engine cannot handle on its own. We demonstrate the applicability of SynVer using a diverse set of benchmarks drawn from the program synthesis and verification literature."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "540c54e32bee932c6678576693dce3835b6959d0",
+    "externalIds": {
+     "ArXiv": "2510.00328",
+     "DBLP": "journals/corr/abs-2510-00328",
+     "DOI": "10.1145/3786583.3786866",
+     "CorpusId": 281706340
+    },
+    "title": "Vibe Coding in Practice: Motivations, Challenges, and a Future Outlook – a Grey Literature Review",
+    "venue": "SEIP@ICSE",
+    "year": 2025,
+    "citationCount": 77,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3786583.3786866",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.00328, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2282135860",
+      "name": "Ahmed Fawzy"
+     },
+     {
+      "authorId": "2494905",
+      "name": "Amjed Tahir"
+     },
+     {
+      "authorId": "1715864",
+      "name": "Kelly Blincoe"
+     }
+    ],
+    "abstract": "Vibe coding is the practice where coders rely on AI code generation tools through intuition and trial-and-error without necessarily understanding the underlying code. Despite widespread adoption, there has been no systematic investigation into why vibe coders engage in vibe coding, what they experience while doing so, and how they approach quality assurance (QA) and perceive the quality of AI-generated code. To this end, we conduct a systematic grey literature review of 101 practitioner sources, extracting 518 firsthand behavioral accounts about vibe coding practices, challenges, and limitations. Our analysis reveals a speed–quality trade-off paradox, where vibe coders report being motivated by speed and accessibility, often experiencing rapid “instant success and flow”, yet most perceive the resulting code as fast but flawed. Our analysis suggests that QA practices are frequently overlooked, with many reporting skipping testing, relying on the models’ or tools’ outputs without modification, or delegating checks back to the AI code generation tools. While vibe coding lowers barriers and accelerates prototyping, it can introduce reliability and maintainability concerns. These insights carry implications for tool designers and software development teams. Understanding how vibe coding is practiced today is crucial for guiding its responsible use and preventing a broader QA crisis in AI-assisted development."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ba7bdb8744e95088a0b3dddd2b948a30ec4283da",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2509-23061",
+     "ArXiv": "2509.23061",
+     "DOI": "10.48550/arXiv.2509.23061",
+     "CorpusId": 281674430
+    },
+    "title": "Local Success Does Not Compose: Benchmarking Large Language Models for Compositional Formal Verification",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.23061, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2374354345",
+      "name": "Xu Xu"
+     },
+     {
+      "authorId": "2162016103",
+      "name": "Xin Li"
+     },
+     {
+      "authorId": "2383909834",
+      "name": "Xingwei Qu"
+     },
+     {
+      "authorId": "2257118182",
+      "name": "Jie Fu"
+     },
+     {
+      "authorId": "2303407552",
+      "name": "Bin-Hang Yuan"
+     }
+    ],
+    "abstract": "We introduce DafnyCOMP, a benchmark for evaluating large language models (LLMs) on compositional specification generation in Dafny. Unlike prior benchmarks that focus on single-function tasks, DafnyCOMP targets programs composed of multiple interacting functions with data dependencies, requiring reasoning across component boundaries. The benchmark consists of 300 automatically synthesized multi-function programs. We evaluate several state-of-the-art LLM families and find that, while they perform well on single-function verification, their performance drops sharply on compositional tasks. Analysis reveals systematic failures in cross-functional reasoning, including fragile specifications, misalignment between implementations and proofs, and unstable reasoning. DafnyCOMP thus provides a diagnostic tool for measuring progress toward reliable, verifiable, and compositional code generation with LLMs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "23577f8834380c0c1555293db2ea20cf46b01e99",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2509-12491",
+     "ArXiv": "2509.12491",
+     "DOI": "10.48550/arXiv.2509.12491",
+     "CorpusId": 281325274
+    },
+    "title": "Good Vibrations? A Qualitative Study of Co-Creation, Communication, Flow, and Trust in Vibe Coding",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 43,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.12491, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1447005256",
+      "name": "V. Pimenova"
+     },
+     {
+      "authorId": "2253466024",
+      "name": "Sarah Fakhoury"
+     },
+     {
+      "authorId": "2270445190",
+      "name": "Christian Bird"
+     },
+     {
+      "authorId": "2309252972",
+      "name": "M. Storey"
+     },
+     {
+      "authorId": "2380606517",
+      "name": "Madeline Endres"
+     }
+    ],
+    "abstract": "Vibe coding, a term coined by Andrej Karpathy in February 2025, has quickly become a compelling and controversial natural language programming paradigm in AI-assisted software development. Centered on iterative co-design with an AI assistant, vibe coding emphasizes flow and experimentation over strict upfront specification. While initial studies have begun to explore this paradigm, most focus on analyzing code artifacts or proposing theories with limited empirical backing. There remains a need for a grounded understanding of vibe coding as it is perceived and experienced by developers. We present the first systematic qualitative investigation of vibe coding perceptions and practice. Drawing on over 190,000 words from semi-structured interviews, Reddit threads, and LinkedIn posts, we characterize what vibe coding is, why and how developers use it, where it breaks down, and which emerging practices aim to support it. We propose a qualitatively grounded theory of vibe coding centered on conversational interaction with AI, co-creation, and developer flow and joy. We find that AI trust regulates movement along a continuum from delegation to co-creation and supports the developer experience by sustaining flow. We surface recurring pain points and risks in areas including specification, reliability, debugging, latency, code review burden, and collaboration. We also present best practices that have been discovered and shared to mitigate these challenges. We conclude with implications for the future of AI dev tools and directions for researchers investigating vibe coding."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1b6d9b4899d196be6bd9d244ec6fbcfadfb4aee9",
+    "externalIds": {
+     "ArXiv": "2505.13938",
+     "DBLP": "journals/corr/abs-2505-13938",
+     "DOI": "10.48550/arXiv.2505.13938",
+     "CorpusId": 278769110
+    },
+    "title": "CLEVER: A Curated Benchmark for Formally Verified Code Generation",
+    "venue": "Neural Information Processing Systems",
+    "year": 2025,
+    "citationCount": 45,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.13938, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2070335783",
+      "name": "A. Thakur"
+     },
+     {
+      "authorId": "2311551542",
+      "name": "Jasper Lee"
+     },
+     {
+      "authorId": "2072570293",
+      "name": "G. Tsoukalas"
+     },
+     {
+      "authorId": "1395566370",
+      "name": "M. Sistla"
+     },
+     {
+      "authorId": "2362437917",
+      "name": "Matthew Zhao"
+     },
+     {
+      "authorId": "2397761852",
+      "name": "Stefan Zetzsche"
+     },
+     {
+      "authorId": "1814094",
+      "name": "Greg Durrett"
+     },
+     {
+      "authorId": "2279544073",
+      "name": "Yi-Song Yue"
+     },
+     {
+      "authorId": "2248225759",
+      "name": "Swarat Chaudhuri"
+     }
+    ],
+    "abstract": "We introduce ${\\rm C{\\small LEVER}}$, a high-quality, curated benchmark of 161 problems for end-to-end verified code generation in Lean. Each problem consists of (1) the task of generating a specification that matches a held-out ground-truth specification, and (2) the task of generating a Lean implementation that provably satisfies this specification. Unlike prior benchmarks, ${\\rm C{\\small LEVER}}$ avoids test-case supervision, LLM-generated annotations, and specifications that leak implementation logic or allow vacuous solutions. All outputs are verified post-hoc using Lean's type checker to ensure machine-checkable correctness. We use ${\\rm C{\\small LEVER}}$ to evaluate several few-shot and agentic approaches based on state-of-the-art language models. These methods all struggle to achieve full verification, establishing it as a challenging frontier benchmark for program synthesis and formal reasoning. Our benchmark can be found on GitHub(https://github.com/trishullab/clever) as well as HuggingFace(https://huggingface.co/datasets/amitayusht/clever). All our evaluation code is also available online(https://github.com/trishullab/clever-prover)."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d8a4d07679e11d75fb8c645c01be4e84edbd546f",
+    "externalIds": {
+     "DBLP": "conf/saner/BoronatM25",
+     "DOI": "10.1109/SANER64311.2025.00090",
+     "CorpusId": 278778352
+    },
+    "title": "MDRE-LLM: A Tool for Analyzing and Applying LLMs in Software Reverse Engineering",
+    "venue": "IEEE International Conference on Software Analysis, Evolution, and Reengineering",
+    "year": 2025,
+    "citationCount": 21,
+    "openAccessPdf": {
+     "url": "https://figshare.com/articles/journal_contribution/MDRE-LLM_A_Tool_for_Analyzing_and_Applying_LLMs_in_Software_Reverse_Engineering/28184441",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SANER64311.2025.00090?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SANER64311.2025.00090, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "34617972",
+      "name": "Artur Boronat"
+     },
+     {
+      "authorId": "1865207499",
+      "name": "Jawad Mustafa"
+     }
+    ],
+    "abstract": "Understanding and maintaining software systems often requires extracting high-level abstractions, such as domain models, from source code. MDRE-LLM addresses this challenge by integrating Large Language Models (LLMs) with traditional Model-Driven Reverse Engineering (MDRE) techniques, offering an innovative approach to automate and enhance domain model recovery. The tool supports flexible granularity strategies and validates LLM -generated models against deterministic baselines. MDRE-LLM addresses diverse use cases, including analyzing legacy systems with minimal documentation, rapidly compre-hending large-scale codebases, and validating LLM performance in reverse engineering tasks. These capabilities have the potential to improve software analysis and refactoring while advance AI-driven research and education by fostering systematic experimentation and collaboration. The tool and a webcast are available at https://zenodo.org/uploads/14072106."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "30e09ac25669d9538cfb35f19bc37dd3c912ef49",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2403-08937",
+     "ArXiv": "2403.08937",
+     "DOI": "10.1007/s10664-025-10614-4",
+     "CorpusId": 268385127
+    },
+    "title": "Bugs in large language models generated code: an empirical study",
+    "venue": "Empirical Software Engineering",
+    "year": 2024,
+    "citationCount": 147,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2403.08937",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.08937, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2118958676",
+      "name": "Florian Tambon"
+     },
+     {
+      "authorId": "2389064710",
+      "name": "Arghavan Moradi-Dakhel"
+     },
+     {
+      "authorId": "2076564",
+      "name": "Amin Nikanjam"
+     },
+     {
+      "authorId": "1703493",
+      "name": "F. Khomh"
+     },
+     {
+      "authorId": "2259793699",
+      "name": "Michel C. Desmarais"
+     },
+     {
+      "authorId": "1692292",
+      "name": "G. Antoniol"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) for code have gained significant attention recently. They can generate code in different programming languages based on provided prompts, fulfilling a long-lasting dream in Software Engineering (SE), i.e., automatic code generation. Similar to human-written code, LLM-generated code is prone to bugs, and these bugs have not yet been thoroughly examined by the community. Given the increasing adoption of LLM-based code generation tools (e.g., GitHub Copilot) in SE activities, it is critical to understand the characteristics of bugs contained in code generated by LLMs. This paper examines samples of 333 bugs collected from code generated using three leading LLMs (i.e., CodeGen, PanGu-Coder, and Codex) and identifies the following 10 distinctive bug patterns: Misinterpretations, Syntax Error, Silly Mistake, Prompt-biased code, Missing Corner Case, Wrong Input Type, Hallucinated Object, Wrong Attribute, Incomplete Generation, and Non-Prompted Consideration. The bug patterns are presented in the form of a taxonomy. The identified bug patterns are validated using online surveys with over 50 LLM practitioners and researchers. The surveyed participants generally asserted the significance and prevalence of the bug patterns. Researchers and practitioners can leverage these findings to develop effective quality assurance techniques for LLM-generated code. This study sheds light on the distinctive characteristics of LLM-generated code."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8ffa3d59636dfd9e0917015a6a60ab76e90199d8",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2402-00247",
+     "ArXiv": "2402.00247",
+     "DOI": "10.1145/3643763",
+     "CorpusId": 267365325
+    },
+    "title": "Towards AI-Assisted Synthesis of Verified Dafny Methods",
+    "venue": "Proc. ACM Softw. Eng.",
+    "year": 2024,
+    "citationCount": 114,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2402.00247",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2402.00247, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "36457920",
+      "name": "Md Rakib Hossain Misu"
+     },
+     {
+      "authorId": "2268865540",
+      "name": "Cristina V. Lopes"
+     },
+     {
+      "authorId": "2215481741",
+      "name": "Iris Ma"
+     },
+     {
+      "authorId": "2260345423",
+      "name": "James Noble"
+     }
+    ],
+    "abstract": "Large language models show great promise in many domains, including programming. A promise is easy to make but hard to keep, and language models often fail to keep their promises, generating erroneous code. A promising avenue to keep models honest is to incorporate formal verification: generating programs’ specifications as well as code so that the code can be proved correct with respect to the specifications. Unfortunately, existing large language models show a severe lack of proficiency in verified programming. In this paper, we demonstrate how to improve two pretrained models’ proficiency in the Dafny verification-aware language. Using 178 problems from the MBPP dataset, we prompt two contemporary models (GPT-4 and PaLM-2) to synthesize Dafny methods. We use three different types of prompts: a direct Contextless prompt; a Signature prompt that includes a method signature and test cases, and a Chain of Thought (CoT) prompt that decomposes the problem into steps and includes retrieval augmentation generated example problems and solutions. Our results show that GPT-4 performs better than PaLM-2 on these tasks and that both models perform best with the retrieval augmentation generated CoT prompt. GPT-4 was able to generate verified, human-evaluated, Dafny methods for 58% of the problems, however, GPT-4 managed only 19% of the problems with the Contextless prompt, and even fewer (10%) for the Signature prompt. We are thus able to contribute 153 verified Dafny solutions to MBPP problems, 50 that we wrote manually, and 103 synthesized by GPT-4. Our results demonstrate that the benefits of formal program verification are now within reach of code generating large language models. Likewise, program verification systems can benefit from large language models, whether to synthesize code wholesale, to generate specifications, or to act as a \"programmer’s verification apprentice\", to construct annotations such as loop invariants which are hard for programmers to write or verification tools to find. Finally, we expect that the approach we have pioneered here — generating candidate solutions that are subsequently formally checked for correctness — should transfer to other domains (e.g., legal arguments, transport signaling, structural engineering) where solutions must be correct, where that correctness must be demonstrated, explained and understood by designers and end-users."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d30b943f59c9830718ad545497a03ab9a6132f73",
+    "externalIds": {
+     "ArXiv": "2310.17807",
+     "DBLP": "journals/corr/abs-2310-17807",
+     "DOI": "10.48550/arXiv.2310.17807",
+     "CorpusId": 264555078
+    },
+    "title": "Clover: Closed-Loop Verifiable Code Generation",
+    "venue": "SAIV",
+    "year": 2023,
+    "citationCount": 102,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.17807, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2262463672",
+      "name": "Chu-Yue Sun"
+     },
+     {
+      "authorId": "2262215507",
+      "name": "Ying Sheng"
+     },
+     {
+      "authorId": "2381030",
+      "name": "Oded Padon"
+     },
+     {
+      "authorId": "2262214357",
+      "name": "Clark W. Barrett"
+     }
+    ],
+    "abstract": "The use of large language models for code generation is a rapidly growing trend in software development. However, without effective methods for ensuring the correctness of generated code, this trend could lead to undesirable outcomes. In this paper, we introduce a new approach for addressing this challenge: the Clover paradigm, short for Closed-Loop Verifiable Code Generation, which uses consistency checking to provide a strong filter for incorrect code. Clover performs consistency checks among code, docstrings, and formal annotations. The checker is implemented using a novel integration of formal verification tools and large language models. We provide a theoretical analysis to support our thesis that Clover should be effective at consistency checking. We also empirically investigate its performance on a hand-designed dataset (CloverBench) featuring annotated Dafny programs at a textbook level of difficulty. Experimental results show that for this dataset: (i) LLMs are reasonably successful at automatically generating formal specifications; and (ii) our consistency checker achieves a promising acceptance rate (up to 87%) for correct instances while maintaining zero tolerance for adversarial incorrect ones (no false positives). Clover also discovered 6 incorrect programs in the existing human-written dataset MBPP-DFY-50."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b45ec1cb2ba6b2d1ac24723fa836aee06a3db97a",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2305-01210",
+     "ArXiv": "2305.01210",
+     "DOI": "10.52202/075280-0943",
+     "CorpusId": 258437095
+    },
+    "title": "Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models for Code Generation",
+    "venue": "Neural Information Processing Systems",
+    "year": 2023,
+    "citationCount": 2400,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2305.01210",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2305.01210, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2124960443",
+      "name": "Jiawei Liu"
+     },
+     {
+      "authorId": "145349987",
+      "name": "Chun Xia"
+     },
+     {
+      "authorId": "2215893835",
+      "name": "Yuyao Wang"
+     },
+     {
+      "authorId": "2145398332",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Program synthesis has been long studied with recent approaches focused on directly using the power of Large Language Models (LLMs) to generate code. Programming benchmarks, with curated synthesis problems and test-cases, are used to measure the performance of various LLMs on code synthesis. However, these test-cases can be limited in both quantity and quality for fully assessing the functional correctness of the generated code. Such limitation in the existing benchmarks begs the following question: In the era of LLMs, is the code generated really correct? To answer this, we propose EvalPlus -- a code synthesis evaluation framework to rigorously benchmark the functional correctness of LLM-synthesized code. EvalPlus augments a given evaluation dataset with large amounts of test-cases newly produced by an automatic test input generator, powered by both LLM- and mutation-based strategies. While EvalPlus is general, we extend the test-cases of the popular HumanEval benchmark by 80x to build HumanEval+. Our extensive evaluation across 26 popular LLMs (e.g., GPT-4 and ChatGPT) demonstrates that HumanEval+ is able to catch significant amounts of previously undetected wrong code synthesized by LLMs, reducing the pass@k by up-to 19.3-28.9%. We also surprisingly found that test insufficiency can lead to mis-ranking. For example, both WizardCoder-CodeLlama and Phind-CodeLlama now outperform ChatGPT on HumanEval+, while none of them could on HumanEval. Our work not only indicates that prior popular code synthesis evaluation results do not accurately reflect the true performance of LLMs for code synthesis, but also opens up a new direction to improve such programming benchmarks through automated testing. We have open-sourced our tools, enhanced datasets as well as all LLM-generated code at https://github.com/evalplus/evalplus to facilitate and accelerate future LLM-for-code research."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0275b04e50fbc16ce63b5711efdd3621bd69733d",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2303-05491",
+     "ArXiv": "2303.05491",
+     "DOI": "10.1145/3586037",
+     "CorpusId": 257427352
+    },
+    "title": "Verus: Verifying Rust Programs using Linear Ghost Types",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2023,
+    "citationCount": 221,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3586037",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.05491, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3416365",
+      "name": "Andrea Lattuada"
+     },
+     {
+      "authorId": "40511972",
+      "name": "Travis Hance"
+     },
+     {
+      "authorId": "46861267",
+      "name": "Chanhee Cho"
+     },
+     {
+      "authorId": "144321224",
+      "name": "M. Brun"
+     },
+     {
+      "authorId": "2211098805",
+      "name": "Isitha Subasinghe"
+     },
+     {
+      "authorId": "2118765057",
+      "name": "Yi Zhou"
+     },
+     {
+      "authorId": "37336366",
+      "name": "Jon Howell"
+     },
+     {
+      "authorId": "2291514",
+      "name": "Bryan Parno"
+     },
+     {
+      "authorId": "3095589",
+      "name": "C. Hawblitzel"
+     }
+    ],
+    "abstract": "The Rust programming language provides a powerful type system that checks linearity and borrowing, allowing code to safely manipulate memory without garbage collection and making Rust ideal for developing low-level, high-assurance systems. For such systems, formal verification can be useful to prove functional correctness properties beyond type safety. This paper presents Verus, an SMT-based tool for formally verifying Rust programs. With Verus, programmers express proofs and specifications using the Rust language, allowing proofs to take advantage of Rust's linear types and borrow checking. We show how this allows proofs to manipulate linearly typed permissions that let Rust code safely manipulate memory, pointers, and concurrent resources. Verus organizes proofs and specifications using a novel mode system that distinguishes specifications, which are not checked for linearity and borrowing, from executable code and proofs, which are checked for linearity and borrowing. We formalize Verus' linearity, borrowing, and modes in a small lambda calculus, for which we prove type safety and termination of specifications and proofs. We demonstrate Verus on a series of examples, including pointer-manipulating code (an xor-based doubly linked list), code with interior mutability, and concurrent code."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4665359c350a31f6e803de44053aab642f546b1f",
+    "externalIds": {
+     "DBLP": "journals/fac/FosterNGWK21",
+     "MAG": "3088867746",
+     "ArXiv": "2009.12154",
+     "DOI": "10.1007/s00165-021-00537-4",
+     "CorpusId": 221949695
+    },
+    "title": "Integration of Formal Proof into Unified Assurance Cases with Isabelle/SACM",
+    "venue": "Formal Aspects of Computing",
+    "year": 2020,
+    "citationCount": 31,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1007/s00165-021-00537-4",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2009.12154, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145980768",
+      "name": "Simon Foster"
+     },
+     {
+      "authorId": "3263848",
+      "name": "Yakoub Nemouchi"
+     },
+     {
+      "authorId": "1859476",
+      "name": "Mario Gleirscher"
+     },
+     {
+      "authorId": "2143697159",
+      "name": "Ran Wei"
+     },
+     {
+      "authorId": "143797250",
+      "name": "T. Kelly"
+     }
+    ],
+    "abstract": "Assurance cases are often required to certify critical systems. The use of formal methods in assurance can improve automation, increase confidence, and overcome errant reasoning. However, assurance cases can never be fully formalised, as the use of formal methods is contingent on models that are validated by informal processes. Consequently, assurance techniques should support both formal and informal artifacts, with explicated inferential links between them. In this paper, we contribute a formal machine-checked interactive language, called Isabelle/SACM, supporting the computer-assisted construction of assurance cases compliant with the OMG Structured Assurance Case Meta-Model. The use of Isabelle/SACM guarantees well-formedness, consistency, and traceability of assurance cases, and allows a tight integration of formal and informal evidence of various provenance. In particular, Isabelle brings a diverse range of automated verification techniques that can provide evidence. To validate our approach, we present a substantial case study based on the Tokeneer secure entry system benchmark. We embed its functional specification into Isabelle, verify its security requirements, and form a modular security case in Isabelle/SACM that combines the heterogeneous artifacts. We thus show that Isabelle is a suitable platform for critical systems assurance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3305ab2dd9b0e3b562d4c22a970fa9626408ec46",
+    "externalIds": {
+     "DBLP": "conf/icse/0001NOST20",
+     "MAG": "3043634606",
+     "DOI": "10.1145/3372020.3391559",
+     "CorpusId": 221638465
+    },
+    "title": "Formal Model-Based Assurance Cases in Isabelle/SACM : An Autonomous Underwater Vehicle Case Study",
+    "venue": "FME Workshop on Formal Methods in Software Engineering",
+    "year": 2020,
+    "citationCount": 22,
+    "openAccessPdf": {
+     "url": "https://eprints.whiterose.ac.uk/160376/1/FormaliSE2020.pdf",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3372020.3391559?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3372020.3391559, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145980768",
+      "name": "Simon Foster"
+     },
+     {
+      "authorId": "3263848",
+      "name": "Yakoub Nemouchi"
+     },
+     {
+      "authorId": "1401881236",
+      "name": "C. O'Halloran"
+     },
+     {
+      "authorId": "2068699663",
+      "name": "K. Stephenson"
+     },
+     {
+      "authorId": "2945504",
+      "name": "N. Tudor"
+     }
+    ],
+    "abstract": "Isabelle/SACM is a tool for automated construction of model-based assurance cases with integrated formal methods, based on the Isabelle proof assistant. Assurance cases show how a system is safe to operate, through a human comprehensible argument demonstrating that the requirements are satisfied, using evidence of various provenances. They are usually required for certification of critical systems, often with evidence that originates from formal methods. Automating assurance cases increases rigour, and helps with maintenance and evolution. In this paper we apply Isabelle/SACM to a fragment of the assurance case for an autonomous underwater vehicle demonstrator. We encode the metric unit system (SI) in Isabelle, to allow modelling requirements and state spaces using physical units. We develop a behavioural model in the graphical RoboChart state machine language, embed the artifacts into Isabelle/SACM, and use it to demonstrate satisfaction of the requirements."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "63058c5c689ff54da5372969705017bd60a48969",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-1905-02427",
+     "MAG": "2944081964",
+     "ArXiv": "1905.02427",
+     "DOI": "10.1016/j.jss.2019.05.013",
+     "CorpusId": 146807899
+    },
+    "title": "Model Based System Assurance Using the Structured Assurance Case Metamodel",
+    "venue": "Journal of Systems and Software",
+    "year": 2019,
+    "citationCount": 63,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/1905.02427",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1905.02427, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2143697159",
+      "name": "Ran Wei"
+     },
+     {
+      "authorId": "143797250",
+      "name": "T. Kelly"
+     },
+     {
+      "authorId": "1624553820",
+      "name": "Xiaotian Dai"
+     },
+     {
+      "authorId": "152836812",
+      "name": "Shuai Zhao"
+     },
+     {
+      "authorId": "144490374",
+      "name": "R. Hawkins"
+     }
+    ],
+    "abstract": "Abstract Assurance cases are used to demonstrate confidence in system properties of interest (e.g. safety and/or security). A number of system assurance approaches are adopted by industries in the safety-critical domain. However, the task of constructing assurance cases remains a manual, lenghty and informal process. The Structured Assurance Case Metamodel (SACM) is a standard specified by the Object Management Group (OMG). SACM provides a richer set of features than existing system assurance languages/approaches. SACM provides a foundation for model-based system assurance, which bears great application potentials in growing technology domains such as Open Adaptive Systems. However, the intended usage of SACM has not been sufficiently explained. In addition, there has not been support to interoperate between existing assurance case (models) and SACM models. In this article, we explain the intended usage of SACM based on our involvement in the OMG specification process of SACM. In addition, to promote a model-based approach, we provide SACM compliant metamodels for existing system assurance approaches (the Goal Structuring Notation and Claims-Arguments-Evidence), and the transformations from these models to SACM. We also briefly discuss the tool support for model-based system assurance which helps practitioners make the transition from existing system assurance approaches to model-based system assurance using SACM."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f80a1e471e714e24851d4d40906884aaf14397dc",
+    "externalIds": {
+     "DBLP": "journals/sosym/MiyazawaRLCTW19",
+     "MAG": "2912806430",
+     "DOI": "10.1007/s10270-018-00710-z",
+     "CorpusId": 59159726
+    },
+    "title": "RoboChart: modelling and verification of the functional behaviour of robotic applications",
+    "venue": "Journal of Software and Systems Modeling",
+    "year": 2019,
+    "citationCount": 119,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007/s10270-018-00710-z.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10270-018-00710-z?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10270-018-00710-z, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2559989",
+      "name": "Alvaro Miyazawa"
+     },
+     {
+      "authorId": "145224792",
+      "name": "P. Ribeiro"
+     },
+     {
+      "authorId": "2157339086",
+      "name": "Wei Li"
+     },
+     {
+      "authorId": "1734212",
+      "name": "Ana Cavalcanti"
+     },
+     {
+      "authorId": "2058860189",
+      "name": "J. Timmis"
+     },
+     {
+      "authorId": "144983681",
+      "name": "J. Woodcock"
+     }
+    ],
+    "abstract": "Robots are becoming ubiquitous: from vacuum cleaners to driverless cars, there is a wide variety of applications, many with potential safety hazards. The work presented in this paper proposes a set of constructs suitable for both modelling robotic applications and supporting verification via model checking and theorem proving. Our goal is to support roboticists in writing models and applying modern verification techniques using a language familiar to them. To that end, we present RoboChart, a domain-specific modelling language based on UML, but with a restricted set of constructs to enable a simplified semantics and automated reasoning. We present the RoboChart metamodel, its well-formedness rules, and its process-algebraic semantics. We discuss verification based on these foundations using an implementation of RoboChart and its semantics as a set of Eclipse plug-ins called RoboTool."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1497ad8ff773345a92d55101350d489c345fcf9e",
+    "externalIds": {
+     "MAG": "2050344571",
+     "DBLP": "journals/infsof/BruneliereCDM14",
+     "DOI": "10.1016/J.INFSOF.2014.04.007",
+     "CorpusId": 5173500
+    },
+    "title": "MoDisco: A model driven reverse engineering framework",
+    "venue": "Information and Software Technology",
+    "year": 2014,
+    "citationCount": 236,
+    "openAccessPdf": {
+     "url": "https://inria.hal.science/hal-00972632",
+     "status": "GREEN",
+     "license": "other-oa",
+     "disclaimer": "Notice: Paper or abstract available at https://core.ac.uk/download/pdf/53002331.pdf, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2455780",
+      "name": "H. Bruneliere"
+     },
+     {
+      "authorId": "1705375",
+      "name": "Jordi Cabot"
+     },
+     {
+      "authorId": "2284651",
+      "name": "Grégoire Dupé"
+     },
+     {
+      "authorId": "2966741",
+      "name": "Frédéric Madiot"
+     }
+    ],
+    "abstract": "Context: Most companies, independently of their size and activity type, are facing the problem of managing, maintaining and/or replacing (part of) their existing software systems. These legacy systems are often large applications playing a critical role in the company’s information system and with a non-negligible impact on its daily operations. Improving their comprehension (e.g., architecture, features, enforced rules, handled data) is a key point when dealing with their evolution/modernization. Objective: The process of obtaining useful higher-level representations of (legacy) systems is called reverse engineering (RE), and remains a complex goal to achieve. Socalled Model Driven Reverse Engineering (MDRE) has been proposed to enhance more traditional RE processes. However, generic and extensible MDRE solutions potentially addressing several kinds of scenarios relying on different legacy technologies are still missing or incomplete. This paper proposes to make a step in this direction. Method: MDRE is the application of Model Driven Engineering (MDE) principles and techniques to RE in order to generate relevant model-based views on legacy systems, thus facilitating their understanding and manipulation. In this context, MDRE is practically used in order to 1) discover initial models from the legacy artifacts composing a given system and 2) understand (process) these models to generate relevant views (i.e., derived models) on this system. Results: Capitalizing on the different MDRE practices and our previous experience (e.g., in real modernization projects), this paper introduces and details the MoDisco open source MDRE framework. It also presents the underlying MDRE global methodology and architecture accompanying this proposed tooling. Conclusion: MoDisco is intended to make easier the design and building of modelbased solutions dedicated to legacy systems RE. As an empirical evidence of its relevance and usability, we report on its successful application in real industrial projects and on the concrete experience we gained from that."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9cdddb0d298eb4ff59ec0f1f3e7585a445097aab",
+    "externalIds": {
+     "MAG": "2081302404",
+     "DBLP": "conf/iri/DurelliSSHDAC14",
+     "DOI": "10.1109/IRI.2014.7051941",
+     "CorpusId": 17728936
+    },
+    "title": "A mapping study on architecture-driven modernization",
+    "venue": "Proceedings of the 2014 IEEE 15th International Conference on Information Reuse and Integration (IEEE IRI 2014)",
+    "year": 2014,
+    "citationCount": 14,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IRI.2014.7051941?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IRI.2014.7051941, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2371611",
+      "name": "R. Durelli"
+     },
+     {
+      "authorId": "2581207",
+      "name": "D. S. M. Santibáñez"
+     },
+     {
+      "authorId": "121908542",
+      "name": "Bruno Marinho"
+     },
+     {
+      "authorId": "2676605",
+      "name": "R. Honda"
+     },
+     {
+      "authorId": "1745775",
+      "name": "M. Delamaro"
+     },
+     {
+      "authorId": "2329984",
+      "name": "N. Anquetil"
+     },
+     {
+      "authorId": "2479826373",
+      "name": "V. V. de Camargo"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "03923a54063d30af27a65773bf8a5b1ad3055f1c",
+    "externalIds": {
+     "MAG": "2039430166",
+     "DBLP": "journals/sosym/IzquierdoM14",
+     "DOI": "10.1007/s10270-012-0270-z",
+     "CorpusId": 1808566
+    },
+    "title": "Extracting models from source code in software modernization",
+    "venue": "Journal of Software and Systems Modeling",
+    "year": 2014,
+    "citationCount": 30,
+    "openAccessPdf": {
+     "url": "https://inria.hal.science/hal-00752688",
+     "status": "GREEN",
+     "license": "other-oa",
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10270-012-0270-z?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10270-012-0270-z, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "144272262",
+      "name": "J. Izquierdo"
+     },
+     {
+      "authorId": "144167352",
+      "name": "J. Molina"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4e1ef7f17a6a88f37e5a9322eb96ffc7a96eb1d0",
+    "externalIds": {
+     "DBLP": "conf/tacas/Gibson-RobinsonABR14",
+     "MAG": "1882160752",
+     "DOI": "10.1007/978-3-642-54862-8_13",
+     "CorpusId": 2432089
+    },
+    "title": "FDR3 - A Modern Refinement Checker for CSP",
+    "venue": "International Conference on Tools and Algorithms for Construction and Analysis of Systems",
+    "year": 2014,
+    "citationCount": 260,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007%2F978-3-642-54862-8_13.pdf",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-642-54862-8_13?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-642-54862-8_13, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1401895968",
+      "name": "Thomas Gibson-Robinson"
+     },
+     {
+      "authorId": "2068715722",
+      "name": "Philip J. Armstrong"
+     },
+     {
+      "authorId": "2123419",
+      "name": "Alexandre Boulgakov"
+     },
+     {
+      "authorId": "1687193",
+      "name": "A. Roscoe"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6c725d2a7e88515c5f7c877936f90b0184c4fe8f",
+    "externalIds": {
+     "DBLP": "conf/lpar/Leino10",
+     "MAG": "2130427425",
+     "DOI": "10.1007/978-3-642-17511-4_20",
+     "CorpusId": 8576464
+    },
+    "title": "Dafny: An Automatic Program Verifier for Functional Correctness",
+    "venue": "Logic Programming and Automated Reasoning",
+    "year": 2010,
+    "citationCount": 1330,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-642-17511-4_20?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-642-17511-4_20, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2242015818",
+      "name": "K. R. M. Leino"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f29c6cf0cde8e5adefe4e2433b6508efa62bfe45",
+    "externalIds": {
+     "MAG": "1556944944",
+     "DBLP": "conf/sle/HeidenreichJSW09",
+     "DOI": "10.1007/978-3-642-12107-4_25",
+     "CorpusId": 7926814
+    },
+    "title": "Closing the Gap between Modelling and Java",
+    "venue": "Software Language Engineering",
+    "year": 2009,
+    "citationCount": 107,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-642-12107-4_25?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-642-12107-4_25, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "34984072",
+      "name": "Florian Heidenreich"
+     },
+     {
+      "authorId": "1808492",
+      "name": "Jendrik Johannes"
+     },
+     {
+      "authorId": "40102509",
+      "name": "Mirko Seifert"
+     },
+     {
+      "authorId": "2916109",
+      "name": "Christian Wende"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "593201530ad7146132313ad254b023dab71643af",
+    "externalIds": {
+     "DBLP": "journals/csur/WoodcockLBF09",
+     "MAG": "2150189917",
+     "DOI": "10.1145/1592434.1592436",
+     "CorpusId": 195345947
+    },
+    "title": "Formal methods: Practice and experience",
+    "venue": "CSUR",
+    "year": 2009,
+    "citationCount": 790,
+    "openAccessPdf": {
+     "url": "https://zenodo.org/record/3438105",
+     "status": "GREEN",
+     "license": "other-oa",
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1592434.1592436?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1592434.1592436, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "144983681",
+      "name": "J. Woodcock"
+     },
+     {
+      "authorId": "1792089",
+      "name": "P. Larsen"
+     },
+     {
+      "authorId": "144771665",
+      "name": "J. Bicarregui"
+     },
+     {
+      "authorId": "2613497",
+      "name": "J. Fitzgerald"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "69ed13e44d5da474ea1e8b036d814e043d986348",
+    "externalIds": {
+     "DBLP": "conf/icmt/KolovosPP08",
+     "MAG": "1509087931",
+     "DOI": "10.1007/978-3-540-69927-9_4",
+     "CorpusId": 45241334
+    },
+    "title": "The Epsilon Transformation Language",
+    "venue": "ICMT@TOOLS",
+    "year": 2008,
+    "citationCount": 425,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-69927-9_4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-69927-9_4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1798552",
+      "name": "D. Kolovos"
+     },
+     {
+      "authorId": "1739513",
+      "name": "R. Paige"
+     },
+     {
+      "authorId": "39322578",
+      "name": "F. Polack"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3b376a179489a827aca4df552440b5cf101be8fc",
+    "externalIds": {
+     "DBLP": "conf/ecmdafa/RosePKP08",
+     "MAG": "1603230831",
+     "DOI": "10.1007/978-3-540-69100-6_1",
+     "CorpusId": 9317834
+    },
+    "title": "The Epsilon Generation Language",
+    "venue": "ECMDA-FA",
+    "year": 2008,
+    "citationCount": 179,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-69100-6_1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-69100-6_1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1748651",
+      "name": "Louis M. Rose"
+     },
+     {
+      "authorId": "1739513",
+      "name": "R. Paige"
+     },
+     {
+      "authorId": "1798552",
+      "name": "D. Kolovos"
+     },
+     {
+      "authorId": "39322578",
+      "name": "F. Polack"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b3efc23fdcee4837e8b3e037b21738f609628f0d",
+    "externalIds": {
+     "DBLP": "journals/ibmsj/CzarneckiH06",
+     "MAG": "2130876928",
+     "DOI": "10.1147/SJ.453.0621",
+     "CorpusId": 16378248
+    },
+    "title": "Feature-based survey of model transformation approaches",
+    "venue": "IBM Systems Journal",
+    "year": 2006,
+    "citationCount": 1211,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1147/SJ.453.0621?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1147/SJ.453.0621, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1726889",
+      "name": "K. Czarnecki"
+     },
+     {
+      "authorId": "2972189",
+      "name": "Simon Helsen"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7d73dfb16aaf9fdc10ff97490abaac181a08dab2",
+    "externalIds": {
+     "MAG": "2026586559",
+     "DBLP": "journals/entcs/MensG06",
+     "DOI": "10.1016/J.ENTCS.2005.10.021",
+     "CorpusId": 12765376
+    },
+    "title": "A Taxonomy of Model Transformation",
+    "venue": "GRaMoT@GPCE",
+    "year": 2006,
+    "citationCount": 1071,
+    "openAccessPdf": {
+     "url": "https://www.sciencedirect.com/science/article/pii/S1571066106001435/pdf",
+     "status": "GOLD",
+     "license": "CCBYNCND",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ENTCS.2005.10.021?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ENTCS.2005.10.021, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1794675",
+      "name": "T. Mens"
+     },
+     {
+      "authorId": "2489359059",
+      "name": "P. V. Van Gorp"
+     }
+    ],
+    "abstract": "This article proposes a taxonomy of model transformation, based on the discussions of a working group on model transformation of the Dagstuhl seminar on Language Engineering for Model-Driven Software Development. This taxonomy can be used, among others, to help developers in deciding which model transformation language or tool is best suited to carry out a particular model transformation activity."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "31120ae4647ed520efa75ddcaaa3316966f4eff9",
+    "externalIds": {
+     "MAG": "2504100651",
+     "DBLP": "conf/fmco/BarnettCDJL05",
+     "DOI": "10.1007/11804192_17",
+     "CorpusId": 8060283
+    },
+    "title": "Boogie: A Modular Reusable Verifier for Object-Oriented Programs",
+    "venue": "Formal Methods for Components and Objects",
+    "year": 2005,
+    "citationCount": 1075,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/11804192_17?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/11804192_17, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2803579",
+      "name": "Mike Barnett"
+     },
+     {
+      "authorId": "1759442",
+      "name": "B. E. Chang"
+     },
+     {
+      "authorId": "1710751",
+      "name": "R. DeLine"
+     },
+     {
+      "authorId": "145511756",
+      "name": "B. Jacobs"
+     },
+     {
+      "authorId": "2242015818",
+      "name": "K. R. M. Leino"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7b04856f363a4741171a63890a7d63a2a6640181",
+    "externalIds": {
+     "MAG": "1551277686",
+     "DOI": "10.4271/2004-01-1779",
+     "CorpusId": 109618551
+    },
+    "title": "A Systematic Approach to Safety Case Management",
+    "venue": "",
+    "year": 2004,
+    "citationCount": 272,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4271/2004-01-1779?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4271/2004-01-1779, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "143797250",
+      "name": "T. Kelly"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a0e584937515860490277d330dba37de337312b5",
+    "externalIds": {
+     "DBLP": "journals/software/SendallK03",
+     "MAG": "2147642262",
+     "DOI": "10.1109/MS.2003.1231150",
+     "CorpusId": 16083004
+    },
+    "title": "Model Transformation: The Heart and Soul of Model-Driven Software Development",
+    "venue": "IEEE Software",
+    "year": 2003,
+    "citationCount": 976,
+    "openAccessPdf": {
+     "url": "http://infoscience.epfl.ch/record/52559",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MS.2003.1231150?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MS.2003.1231150, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3352262",
+      "name": "Shane Sendall"
+     },
+     {
+      "authorId": "1706022",
+      "name": "W. Kozaczynski"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4079447a1afeb124aa3d406d71049ab19847328b",
+    "externalIds": {
+     "DBLP": "journals/concurrency/KwonWK05",
+     "MAG": "3004935257",
+     "DOI": "10.1145/583810.583825",
+     "CorpusId": 6299029
+    },
+    "title": "Ravenscar‐Java: a high‐integrity profile for real‐time Java",
+    "venue": "JGI '02",
+    "year": 2002,
+    "citationCount": 129,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/583810.583825?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/583810.583825, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2993409",
+      "name": "Jagun Kwon"
+     },
+     {
+      "authorId": "1750442",
+      "name": "A. Wellings"
+     },
+     {
+      "authorId": "41067465",
+      "name": "S. King"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "41ffdc2534beb79fcfc817cd5a8cf8dc25fcb33f",
+    "externalIds": {
+     "DBLP": "journals/fcomp/SialaL25",
+     "DOI": "10.3389/fcomp.2025.1516410",
+     "CorpusId": 285288355
+    },
+    "title": "A comparison of large language models and model-driven reverse engineering for reverse engineering",
+    "venue": "Frontiers Comput. Sci.",
+    "year": 2025,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "https://public-pages-files-2025.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2025.1516410/pdf",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3389/fcomp.2025.1516410?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3389/fcomp.2025.1516410, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2287942382",
+      "name": "H. Siala"
+     },
+     {
+      "authorId": "2244010688",
+      "name": "K. Lano"
+     }
+    ],
+    "abstract": "Large language models (LLMs) have been extensively researched for programming-related tasks, including program summarisation, over recent years. However, the task of abstracting formal speciﬁcations from code using LLMs has been less explored. Precise program analysis approaches based on model-driven reverse engineering (MDRE) have also been researched, and in this paper we compare the results of the LLM and MDRE approaches on tasks of abstracting Python and Java programs to the OCL formal language. We also deﬁne a combined approach which achieves improved results"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "02e521a79d6e1ca7dded12b053df02a5c1f651c4",
+    "externalIds": {
+     "DBLP": "journals/jot/CampanelloSIS25",
+     "DOI": "10.5381/jot.2025.24.2.a14",
+     "CorpusId": 279296774
+    },
+    "title": "On the Use of GPT-4 in the Reverse Engineering of Class Diagrams",
+    "venue": "Journal of Object Technology",
+    "year": 2025,
+    "citationCount": 12,
+    "openAccessPdf": {
+     "url": "http://www.jot.fm/issues/issue_2025_02/a14.pdf",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.5381/jot.2025.24.2.a14?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5381/jot.2025.24.2.a14, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2366383188",
+      "name": "Victor Campanello"
+     },
+     {
+      "authorId": "2366390206",
+      "name": "Shariq Shahbaz"
+     },
+     {
+      "authorId": "2305854979",
+      "name": "Vladislav Indykov"
+     },
+     {
+      "authorId": "1932576",
+      "name": "D. Strüber"
+     }
+    ],
+    "abstract": "Class diagrams are a standard notation for effectively visualizing the structure of a software system in the context of software design and analysis. In particular, class diagrams are widely used in reverse engineering , the main goal of which is to reconstruct and analyze the design of a system from a given codebase to understand and improve it. Yet, traditional reverse engineering tools that generate class diagrams from code often produce cluttered outputs due to their inability to perform abstraction, that is, leaving out or summarizing nonessential elements in a way human experts would do. In this paper, we explore the use of large language models, specifically GPT-4, in generating class diagrams from code to emulate human abstraction. We used an experimental methodology in which we applied GPT-4 to a dataset of five substantial projects, comprising 4452 code elements and their expert-created abstraction to 338 model elements. Our prompts were informed by an in-depth manual analysis of the dataset, in which we identified stylistic choices that can lead to different generation outcomes and, therefore, are useful to include as hints into the prompt to reflect user preferences. To understand GPT-4’s inherent ability to abstract, we experimented with including hints from the Human Abstraction Framework (HAF), a previous systematization of human abstraction, into the prompts. Our results shed a promising light on the use of GPT-4 for making abstraction decisions at a fine level of granularity (e.g., the inclusion of attribute-and operation-level and type information), where mean F1 scores of 91% and 89% could be achieved, respectively, while more coarse-grained abstraction decisions (especially regarding the representation of relationships) lead to considerably worse F1 scores between 62% and 75%. The inclusion of HAF-based hints into prompts did not significantly affect accuracy, shedding a promising light on GPT-4’s inherent abstraction ability. Our results emphasize the need for further research on understanding the handling of relationships during manual abstraction."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": ". Acceleo: M2T Code Generation",
+    "venue": "eclipse.dev/acceleo/",
+    "year": 2024,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1a4c6856292b8c64d19a812a77f0aa6fd47cb96c",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2308-08155",
+     "CorpusId": 260925901
+    },
+    "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 1124,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "1777934740",
+      "name": "Qingyun Wu"
+     },
+     {
+      "authorId": "33340656",
+      "name": "Gagan Bansal"
+     },
+     {
+      "authorId": "47540245",
+      "name": "Jieyu Zhang"
+     },
+     {
+      "authorId": "2115853457",
+      "name": "Yiran Wu"
+     },
+     {
+      "authorId": "2116579935",
+      "name": "Shao-Kun Zhang"
+     },
+     {
+      "authorId": "3055912",
+      "name": "Erkang Zhu"
+     },
+     {
+      "authorId": "3369602",
+      "name": "Beibin Li"
+     },
+     {
+      "authorId": "2231868268",
+      "name": "Li Jiang"
+     },
+     {
+      "authorId": "2232024704",
+      "name": "Xiaoyun Zhang"
+     },
+     {
+      "authorId": "2116627318",
+      "name": "Chi Wang"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1db56be01aeb44ca0f3fcebb45180cab1e4cd82e",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2312-13010",
+     "DOI": "10.48550/arXiv.2312.13010",
+     "CorpusId": 266374622
+    },
+    "title": "AgentCoder: Multi-Agent-based Code Generation with Iterative Testing and Optimisation",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 470,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.48550/arXiv.2312.13010?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.48550/arXiv.2312.13010, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2148911355",
+      "name": "Dong Huang"
+     },
+     {
+      "authorId": "2290184536",
+      "name": "Qingwen Bu"
+     },
+     {
+      "authorId": "2279698986",
+      "name": "Jie M. Zhang"
+     },
+     {
+      "authorId": "2275168767",
+      "name": "Michael Luck"
+     },
+     {
+      "authorId": "2275279817",
+      "name": "He-Ming Cui"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "895a16d709d49a996dbe2fc69e088f3ef42f53b8",
+    "externalIds": {
+     "CorpusId": 253924832
+    },
+    "title": "Parsing and Printing Java 7-15 by Extending an Existing Metamodel",
+    "venue": "",
+    "year": 2022,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2338826",
+      "name": "M. Armbruster"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c4c0d6ffd70081d143b32be53b06fec1259b3ad8",
+    "externalIds": {
+     "DBLP": "conf/cade/Moura021",
+     "DOI": "10.1007/978-3-030-79876-5_37",
+     "CorpusId": 235800962
+    },
+    "title": "The Lean 4 Theorem Prover and Programming Language",
+    "venue": "CADE",
+    "year": 2021,
+    "citationCount": 1081,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007/978-3-030-79876-5_37.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-030-79876-5_37?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-030-79876-5_37, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1492161670",
+      "name": "L. D. de Moura"
+     },
+     {
+      "authorId": "2069217724",
+      "name": "S. Ullrich"
+     }
+    ],
+    "abstract": "Lean 4 is a reimplementation of the Lean interactive theorem prover (ITP) in Lean itself. It addresses many shortcomings of the previous versions and contains many new features. Lean 4 is fully extensible: users can modify and extend the parser, elaborator, tactics, decision procedures, pretty printer, and code generator. The new system has a hygienic macro system custom-built for ITPs. It contains a new typeclass resolution procedure based on tabled resolution, addressing significant performance problems reported by the growing user base. Lean 4 is also an efficient functional programming language based on a novel programming paradigm called functional but in-place. Efficient code generation is crucial for Lean users because many write custom proof automation procedures in Lean itself."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "JSR-302: Safety-Critical Java Technology. Java Specification Request, public review draft. Started 2006",
+    "venue": "",
+    "year": 2021,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Structured Assurance Case Metamodel Specification . Technical Report",
+    "venue": "OMG",
+    "year": 2020,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Formal Specification and Verification of Autonomous Robotic Systems: A Survey",
+    "venue": "Comput. Surveys",
+    "year": 2019,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "XML Metadata Interchange (XMI) Specification . Technical Report Version 2.5.1",
+    "venue": "OMG",
+    "year": 2015,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "MISRA C",
+    "venue": "MISRA",
+    "year": 2012,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "DO-332: Object-Oriented Technology and Related Techniques Supplement to DO-178C and DO-278A",
+    "venue": "",
+    "year": 2011,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "DO-178C: Software Considerations in Airborne Systems and Equipment Certification . Technical Report",
+    "venue": "",
+    "year": 2011,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "IEC 61508: Functional Safety of Electrical/Electronic/Programmable Electronic Safety-Related Systems . Technical Report",
+    "venue": "IEC",
+    "year": 2010,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "EMF: Eclipse Modeling Framework (2nd ed.)",
+    "venue": "",
+    "year": 2008,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "High-Integrity Java Applications (HIJA): A new programming standard for safety–critical embedded systems",
+    "venue": "",
+    "year": 2007,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "016ed3ac317311fd467aac8905fed2952c28462f",
+    "externalIds": {
+     "CorpusId": 221312116
+    },
+    "title": "Isabelle/HOL: A Proof Assistant for Higher-Order Logic",
+    "venue": "",
+    "year": 2002,
+    "citationCount": 3069,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2024. ACCESS: Assurance case centric engineering of safety–critical systems",
+    "venue": "Journal of Systems and Software",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "A complementary three-verifier design with a defect-level account (enabling contribution)",
+    "venue": "A single extracted Java model drives Dafny, FDR4, and Isabelle/HOL, and we document which class of defect each verifier catches and which it misses (Table 4)",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2024. Epsilon EMC JDT Driver: On-Demand Java Model Connectivity via Eclipse JDT",
+    "venue": "eclipse.dev/epsilon/doc/ articles/jdt/ Accessed",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2023. Large language models for software engineering: Survey and open problems",
+    "venue": "2023 IEEE/ACM International Conference on Software Engineering: Future of Software Engineering (ICSE-FoSE)",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2022. Sound Reasoning in tock-CSP",
+    "venue": "Acta Informatica",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

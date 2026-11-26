@@ -1,0 +1,812 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.20128, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "The Correctness Illusion in LLM-Generated GPU Kernels",
+  "authors": [
+   {
+    "authorId": "2263586698",
+    "name": "Dipankar Sarkar"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "ae3230cf4afcf31b24975ee9433f3ee36a803b7b",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-16228",
+     "ArXiv": "2607.16228",
+     "DOI": "10.48550/arXiv.2607.16228",
+     "CorpusId": 290362171
+    },
+    "title": "Operator-Aware Mixed-Precision Tolerance Calibration for Tensor Kernels",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.16228, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2263586698",
+      "name": "Dipankar Sarkar"
+     }
+    ],
+    "abstract": "Most tensor-kernel correctness tests go through a fixed-shape all close-style check with hand-picked absolute and relative tolerances. The thresholds are copied across the corpus and rarely revisited. We mine the element-wise error distribution of every test case from accumulated cloud GPU runs across the 26-entry gpuemu corpus and 2 dtypes (8,076 result rows). We then ask one empirical question: what absolute tolerance would the kernel itself, observed under its correct implementation, justify? The answer is much tighter than the current hand-picked atol. The largest tightening is attention_triton fp16 at $2{,}184\\times$. Restricted to the seven LLM-style buggy variants for which the corpus ships a paired correct counterpart, calibrated per-(op, dtype) tolerances raise bug-detection recall from 73.2% (1,805 of 2,467) to 82.4% (2,034 of 2,467), an absolute gain of 9.3 percentage points (+229 new detections). The control false-positive count rises from 0 to 20 out of 1,882 correct-control cases (+1.1 percentage points)."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "78d3b47f3d9adc6fd0ba5ca2a10c43af7aea4a40",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2606-27396",
+     "ArXiv": "2606.27396",
+     "DOI": "10.48550/arXiv.2606.27396",
+     "CorpusId": 289669116
+    },
+    "title": "Test-Input Generation for Tensor Programs: What Actually Finds Kernel Bugs",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.27396, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2333912361",
+      "name": "Dipankar Sarkar"
+     }
+    ],
+    "abstract": "Test-input generation for tensor kernels is folkloric. Most projects pick a representative shape and dtype, run a fixed-shape allclose-style check, and ship. We make the choices explicit and measure them. Using the gpuemu op-schema-aware seeded fuzzer (arXiv:2606.20128), we evaluate seven test-generation strategies across a 26-op corpus (16 correct controls and 10 LLM-style buggy variants seeded with documented transcription patterns) on an RTX 3060 GPU instance. Strategies vary the shape candidate set, the dtype mix, and the input value distribution. We report each strategy on two axes: bug recall and control false-positive (FP) rate. Boundary-only shape sampling is the operationally safe winner: 78% recall on the 10 buggy kernels with 0% FP on the 16 controls. Adversarial value sampling reaches higher recall (99%) but inflates control FP to 94% because the strategy injects NaN and Inf inputs and the validator's NaN check fires on every kernel that propagates them, not only on buggy kernels. On the two softmax tail-mask bugs the\"regular\"strategy (no boundary shapes) catches 0%, while boundary raises recall to 100% and 62% respectively. That gap is the clearest single signal in the data. The corpus result is about which seeded bug patterns each strategy catches, not about the bug rate of any specific deployed LLM."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d01faf5e5fb3e38e236211c70596203318acf092",
+    "externalIds": {
+     "ArXiv": "2605.04956",
+     "DBLP": "journals/corr/abs-2605-04956",
+     "DOI": "10.48550/arXiv.2605.04956",
+     "CorpusId": 287988509
+    },
+    "title": "KernelBenchX: A Comprehensive Benchmark for Evaluating LLM-Generated GPU Kernels",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 13,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.04956, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2217880065",
+      "name": "Han Wang"
+     },
+     {
+      "authorId": "2324058513",
+      "name": "Jintao Zhang"
+     },
+     {
+      "authorId": "2342407392",
+      "name": "Kai Jiang"
+     },
+     {
+      "authorId": "2135581124",
+      "name": "Hao-Xu Wang"
+     },
+     {
+      "authorId": "2276707",
+      "name": "Jian-Fei Chen"
+     },
+     {
+      "authorId": "2287800407",
+      "name": "Jun Zhu"
+     }
+    ],
+    "abstract": "LLM-based Triton kernel generation has attracted significant interest, yet a fundamental empirical question remains unanswered: where does this capability break down, and why? We present KernelBenchX, a benchmark designed to answer this question through category-aware evaluation of correctness and hardware efficiency across 176 tasks in 15 categories. Our systematic comparison of five representative methods yields three main findings. First, task structure determines correctness more than method design. Category explains nearly three times more variance in semantic correctness than method (9.4% vs 3.3% explained deviance), and 72% of Fusion tasks fail across all five methods while Math tasks are solved consistently. Second, iterative refinement improves correctness, but not performance. Across GEAK iterations, compile rate rises from 52.3% to 68.8% while average speedup declines from $1.58\\times$ to $1.44\\times$; newly rescued kernels consistently underperform persistently correct ones ($1.16\\times$ vs $1.58\\times$ speedup in round~0$\\to$1). Third, correctness does not imply efficiency. 46.6% of correct kernels are slower than the PyTorch eager baseline, and cross-hardware speedup variance reaches $21.4\\times$. Besides, quantization remains completely unsolved (0/30 successes) despite non-trivial compilation rates, revealing systematic misunderstanding of numerical computation contracts rather than surface-level syntax errors. These findings suggest that future progress depends on handling global coordination, explicitly modeling numerical precision, and incorporating hardware efficiency into generation. The code is available at https://github.com/BonnieW05/KernelBenchX"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "bea58764adef960bdd71d0b58c69cd2aebe17e94",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2602-10478",
+     "ArXiv": "2602.10478",
+     "DOI": "10.48550/arXiv.2602.10478",
+     "CorpusId": 285470201
+    },
+    "title": "GPU-Fuzz: Finding Memory Errors in Deep Learning Frameworks",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.10478, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2318306999",
+      "name": "Zi-Hao Li"
+     },
+     {
+      "authorId": "2298947136",
+      "name": "Hongyi Lu"
+     },
+     {
+      "authorId": "2312428895",
+      "name": "Yanan Guo"
+     },
+     {
+      "authorId": "3313669",
+      "name": "Zhenkai Zhang"
+     },
+     {
+      "authorId": "2316518997",
+      "name": "Shuai Wang"
+     },
+     {
+      "authorId": "50213024",
+      "name": "Feng-Wei Zhang"
+     }
+    ],
+    "abstract": "GPU memory errors are a critical threat to deep learning (DL) frameworks, leading to crashes or even security issues. We introduce GPU-Fuzz, a fuzzer locating these issues efficiently by modeling operator parameters as formal constraints. GPU-Fuzz utilizes a constraint solver to generate test cases that systematically probe error-prone boundary conditions in GPU kernels. Applied to PyTorch, TensorFlow, and PaddlePaddle, we uncovered 13 unknown bugs, demonstrating the effectiveness of GPU-Fuzz in finding memory errors."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1f411fe8db82ee468d8eedf0737a0d4b41fb11fa",
+    "externalIds": {
+     "ArXiv": "2511.18868",
+     "CorpusId": 285470441
+    },
+    "title": "KernelBand: Steering LLM-based Kernel Optimization via Hardware-Aware Multi-Armed Bandits",
+    "venue": "",
+    "year": 2025,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.18868, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2038503437",
+      "name": "De-Zhi Ran"
+     },
+     {
+      "authorId": "2114081863",
+      "name": "Shu-Xiao Xie"
+     },
+     {
+      "authorId": "2375887404",
+      "name": "Mingfang Ji"
+     },
+     {
+      "authorId": "2278155131",
+      "name": "Anmin Liu"
+     },
+     {
+      "authorId": "2310818064",
+      "name": "Meng-Zhou Wu"
+     },
+     {
+      "authorId": "2363924471",
+      "name": "Yuan Cao"
+     },
+     {
+      "authorId": "2384778105",
+      "name": "Yu-Zhe Guo"
+     },
+     {
+      "authorId": "2338864747",
+      "name": "Hao Yu"
+     },
+     {
+      "authorId": "2296082487",
+      "name": "Lin-Yi Li"
+     },
+     {
+      "authorId": "2314333671",
+      "name": "Yi-Tao Hu"
+     },
+     {
+      "authorId": "2410265565",
+      "name": "Wei Yang"
+     },
+     {
+      "authorId": "2304599644",
+      "name": "Tao Xie"
+     }
+    ],
+    "abstract": "High-performance GPU kernels are critical for efficient LLM serving, yet their optimization remains a bottleneck requiring deep system expertise. While code LLMs show promise in generating functionally correct code, kernel optimization is intrinsically a search problem over a vast optimization space. The fundamental mismatch prevents existing LLM agents from efficiently exploring the optimization space for diverse hardware and compute patterns. To bridge the gap, we present KernelBand, a framework that formulates kernel optimization as a Multi-Armed Bandit (MAB) problem, explicitly balancing exploration and exploitation to unlock the potential of code LLMs. To navigate the infinite arm space of optimization strategies applied to candidate kernels, we design two key mechanisms: a hardware-aware pruning strategy via profiling bounds and a trace-driven clustering algorithm that leverages Lipschitz continuity. Theoretically, we prove that KernelBand reduces the regret bound to depend on the compact covering number of runtime clusters, ensuring sample-efficient discovery of high-performance kernels. Extensive experiments on TritonBench-G with three GPU architectures and four code LLMs show that KernelBand consistently and substantially outperforms state-of-the-art methods with over 33% average improvement."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f94347dcec03e03488bf7217310414027c10d0c1",
+    "externalIds": {
+     "ArXiv": "2510.16996",
+     "DBLP": "journals/corr/abs-2510-16996",
+     "DOI": "10.48550/arXiv.2510.16996",
+     "CorpusId": 282209164
+    },
+    "title": "STARK: Strategic Team of Agents for Refining Kernels",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 27,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.16996, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "27320445",
+      "name": "Jun-Cheng Dong"
+     },
+     {
+      "authorId": "2387851275",
+      "name": "Yang Yang"
+     },
+     {
+      "authorId": "2354092724",
+      "name": "Tao Liu"
+     },
+     {
+      "authorId": "2387184666",
+      "name": "Yang Wang"
+     },
+     {
+      "authorId": "2386605917",
+      "name": "F. Qi"
+     },
+     {
+      "authorId": "2257036955",
+      "name": "Vahid Tarokh"
+     },
+     {
+      "authorId": "19253234",
+      "name": "Kaushik Rangadurai"
+     },
+     {
+      "authorId": "2347414842",
+      "name": "Shuang Yang"
+     }
+    ],
+    "abstract": "The efficiency of GPU kernels is central to the progress of modern AI, yet optimizing them remains a difficult and labor-intensive task due to complex interactions between memory hierarchies, thread scheduling, and hardware-specific characteristics. While recent advances in large language models (LLMs) provide new opportunities for automated code generation, existing approaches largely treat LLMs as single-shot generators or naive refinement tools, limiting their effectiveness in navigating the irregular kernel optimization landscape. We introduce an LLM agentic framework for GPU kernel optimization that systematically explores the design space through multi-agent collaboration, grounded instruction, dynamic context management, and strategic search. This framework mimics the workflow of expert engineers, enabling LLMs to reason about hardware trade-offs, incorporate profiling feedback, and refine kernels iteratively. We evaluate our approach on KernelBench, a benchmark for LLM-based kernel optimization, and demonstrate substantial improvements over baseline agents: our system produces correct solutions where baselines often fail, and achieves kernels with up to 16x faster runtime performance. These results highlight the potential of agentic LLM frameworks to advance fully automated, scalable GPU kernel optimization."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b0ca1a95799ca055869f1a031c9a84b20f24793a",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2507-23194",
+     "ArXiv": "2507.23194",
+     "DOI": "10.48550/arXiv.2507.23194",
+     "CorpusId": 280401027
+    },
+    "title": "Geak: Introducing Triton Kernel AI Agent & Evaluation Benchmarks",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 40,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.23194, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2374418857",
+      "name": "Jiang-Hui Wang"
+     },
+     {
+      "authorId": "2365980321",
+      "name": "Vinay Joshi"
+     },
+     {
+      "authorId": "2307083184",
+      "name": "S. Majumder"
+     },
+     {
+      "authorId": "2374148148",
+      "name": "Xu Chao"
+     },
+     {
+      "authorId": "2374150609",
+      "name": "Bin Ding"
+     },
+     {
+      "authorId": "2358284753",
+      "name": "Zi-Qiong Liu"
+     },
+     {
+      "authorId": "143994572",
+      "name": "P. Brahma"
+     },
+     {
+      "authorId": "2337752150",
+      "name": "Dong Li"
+     },
+     {
+      "authorId": "2334872571",
+      "name": "Zi-Cheng Liu"
+     },
+     {
+      "authorId": "2271751612",
+      "name": "E. Barsoum"
+     }
+    ],
+    "abstract": "The demand for AI-generated GPU kernels is rapidly growing, influenced by the need for scalable, hardware-optimized solutions in both industry and academia. As deep learning workloads grow in complexity and diversity, it is imperative to automate low-level kernel development to meet performance and productivity demands. Major cloud providers, semiconductor companies, and research institutions are now investing heavily in AI-driven code generation for GPUs, aiming to reduce manual optimization efforts while achieving near-expert performance on hardware like AMD MI300X. The Triton language, a Python-based DSL for GPU programming, has emerged as a popular target for such AI-generated kernels due to its balance of performance and ease-of-coding. In this work, we present an evaluation suite for Triton-based GPU kernels and GEAK (Generating Efficient AI-centric GPU Kernels)-a framework that leverages cutting-edge LLMs to generate performant Triton code specifically for AMD GPUs, including the AMD MI300X and MI250. GEAK leverages inference-time compute scaling to produce Triton-based GPU kernels using a reasoning loop adapted from Reflexion-style feedback mechanisms. On two evaluation benchmarks, GEAK significantly outperformed the baselines of directly prompting frontier LLMs as well as Reflexion-based generation pipelines by achieving correctness up to $63$% and execution speed up of up to $2.59$X. These results highlight the promise of GEAK-like agentic code generation for accelerating the adoption of diverse hardware platforms and democratizing access to expert-level kernel performance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a48dfba45805c4918c6e54b7e544161b2e89a109",
+    "externalIds": {
+     "DBLP": "journals/tosem/HarzeviliWMPW26",
+     "DOI": "10.1145/3729533",
+     "CorpusId": 277829148
+    },
+    "title": "Evaluating API-Level Deep Learning Fuzzers: A Comprehensive Benchmarking Study",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2025,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3729533?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3729533, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "51220845",
+      "name": "Nima Shiri Harzevili"
+     },
+     {
+      "authorId": "1411137832",
+      "name": "Moshi Wei"
+     },
+     {
+      "authorId": "2224465665",
+      "name": "Mohammad Mahdi Mohajer"
+     },
+     {
+      "authorId": "2257040990",
+      "name": "H. Pham"
+     },
+     {
+      "authorId": "2257127006",
+      "name": "Song Wang"
+     }
+    ],
+    "abstract": "In recent years, the practice of fuzzing Deep Learning (DL) APIs has received significant attention in the software engineering community. Many API-level DL fuzzers have been proposed to test individual DL APIs by generating malformed input. Although these fuzzers have been effective in detecting bugs and outperforming prior work, there remains a gap in benchmarking them against ground-truth, real-world bugs in DL libraries. Existing comparisons among these API-level DL fuzzers primarily focus on the bugs detected but do not offer a comprehensive, in-depth evaluation of the fuzzers’ effectiveness. In this work, we perform the first in-depth evaluation of state-of-the-art API-level DL fuzzers that generate tests for single DL APIs, focusing on their effectiveness against real-world bugs. We manually created an extensive benchmark dataset, including 517 real-world DL bugs collected from PyTorch and TensorFlow libraries that can be triggered by malformed inputs. We then apply seven state-of-the-art DL fuzzers—FreeFuzz, DeepRel, NablaFuzz, DocTer, ACETest, TitanFuzz, and FuzzGPT—to our benchmark dataset, following their respective instructions. Our results show that these fuzzers detect only 6.5% (34 out of 517) of the unique real-world bugs in the dataset. Our analysis identifies two dominant factors that impact the effectiveness of these fuzzers in detecting real-world bugs. These findings suggest opportunities for improving the performance of fuzzers in future work. Overall, this study extends previous work on DL fuzzers by providing an extensive evaluation and benchmarking platform for fuzzing DL libraries."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ffea1f0412dfa8149535dbfc3ca0e94e629afad7",
+    "externalIds": {
+     "DBLP": "conf/icml/Ouyang0AZHRM25",
+     "ArXiv": "2502.10517",
+     "DOI": "10.48550/arXiv.2502.10517",
+     "CorpusId": 276408165
+    },
+    "title": "KernelBench: Can LLMs Write Efficient GPU Kernels?",
+    "venue": "International Conference on Machine Learning",
+    "year": 2025,
+    "citationCount": 275,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.10517, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2345816364",
+      "name": "Anne Ouyang"
+     },
+     {
+      "authorId": "2345859822",
+      "name": "Simon Guo"
+     },
+     {
+      "authorId": "2259924225",
+      "name": "Simran Arora"
+     },
+     {
+      "authorId": "2324917699",
+      "name": "Alex L. Zhang"
+     },
+     {
+      "authorId": "2345878831",
+      "name": "William Hu"
+     },
+     {
+      "authorId": "2313917068",
+      "name": "Christopher Ré"
+     },
+     {
+      "authorId": "1861312",
+      "name": "Azalia Mirhoseini"
+     }
+    ],
+    "abstract": "Efficient GPU kernels are crucial for building performant machine learning architectures, but writing them is a time-consuming challenge that requires significant expertise; therefore, we explore using language models (LMs) to automate kernel generation. We introduce KernelBench, an open-source framework for evaluating LMs' ability to write fast and correct kernels on a suite of 250 carefully selected PyTorch ML workloads. KernelBench represents a real-world engineering environment and making progress on the introduced benchmark directly translates to faster practical kernels. We introduce a new evaluation metric fast_p, which measures the percentage of generated kernels that are functionally correct and offer a speedup greater than an adjustable threshold p over baseline. Our experiments across various state-of-the-art models and test-time methods show that frontier reasoning models perform the best out of the box but still fall short overall, matching the PyTorch baseline in less than 20% of the cases. While we show that results can improve by leveraging execution and profiling feedback during iterative refinement, KernelBench remains a challenging benchmark, with its difficulty increasing as we raise speedup threshold p."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9b27590b135156428ec5184463534eb6a912e251",
+    "externalIds": {
+     "ArXiv": "2310.06912",
+     "DBLP": "journals/corr/abs-2310-06912",
+     "DOI": "10.48550/arXiv.2310.06912",
+     "CorpusId": 263835269
+    },
+    "title": "Benchmarking Deep Learning Fuzzers",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.06912",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.06912, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "51220845",
+      "name": "Nima Shiri Harzevili"
+     },
+     {
+      "authorId": "2257040990",
+      "name": "H. Pham"
+     },
+     {
+      "authorId": "2257127006",
+      "name": "Song Wang"
+     }
+    ],
+    "abstract": "In this work, we set out to conduct the first ground-truth empirical evaluation of state-of-the-art DL fuzzers. Specifically, we first manually created an extensive DL bug benchmark dataset, which includes 627 real-world DL bugs from TensorFlow and PyTorch libraries reported by users between 2020 and 2022. Then we run three state-of-the-art DL fuzzers, i.e., FreeFuzz, DeepRel, and DocTer, on the benchmark by following their instructions. We find that these fuzzers are unable to detect many real bugs collected in our benchmark dataset. Specifically, most (235) of the 257 applicable bugs cannot be detected by any fuzzer. Our systematic analysis further identifies four major, broad, and common factors that affect these fuzzers' ability to detect real bugs. These findings present opportunities to improve the performance of the fuzzers in future work. As a proof of concept, we propose a lightweight corner case generator as an extension to the three DL fuzzers, which simply covers several boundary values as well as DL-specific data types. It helps FreeFuzz, DeepRel, and DocTer detect 12, 12, and 14 more bugs, respectively, that were overlooked by the original fuzzers. Overall, this work complements prior studies on DL fuzzers with an extensive performance evaluation and provides a benchmark for future DL library fuzzing studies. Also, our proposed corner case generator proves that the fuzzers can be extended to detect more bugs by extending their internal fuzzing logic based on the insights provided in root cause analysis."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "61c4abaef7564161ca39f40d3c511d0036a85f6f",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2302-04351",
+     "ArXiv": "2302.04351",
+     "DOI": "10.1109/ICSE48619.2023.00105",
+     "CorpusId": 256697147
+    },
+    "title": "Fuzzing Automatic Differentiation in Deep-Learning Libraries",
+    "venue": "International Conference on Software Engineering",
+    "year": 2023,
+    "citationCount": 67,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2302.04351",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2302.04351, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2154173465",
+      "name": "Chenyuan Yang"
+     },
+     {
+      "authorId": "2156356240",
+      "name": "Yin-Lin Deng"
+     },
+     {
+      "authorId": "2179641804",
+      "name": "Jiayi Yao"
+     },
+     {
+      "authorId": "2334965490",
+      "name": "Y. Tu"
+     },
+     {
+      "authorId": "119885875",
+      "name": "Han Li"
+     },
+     {
+      "authorId": "2145398332",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Deep learning (DL) has attracted wide attention and has been widely deployed in recent years. As a result, more and more research efforts have been dedicated to testing DL libraries and frameworks. However, existing work largely overlooked one crucial component of any DL system, automatic differentiation (AD), which is the basis for the recent development of DL. To this end, we propose ∇Fuzz, the first general and practical approach specifically targeting the critical AD component in DL libraries. Our key insight is that each DL library API can be abstracted into a function processing tensors/vectors, which can be differentially tested under various execution scenarios (for computing outputs/gradients with different implementations). We have implemented $\\nabla \\text{Fuzz}$ as a fully automated API-level fuzzer targeting AD in DL libraries, which utilizes differential testing on different execution scenarios to test both first-order and high-order gradients, and also includes automated filtering strategies to remove false positives caused by numerical instability. We have performed an extensive study on four of the most popular and actively-maintained DL libraries, PyTorch, TensorFlow, JAX, and OneFlow. The result shows that $\\nabla \\text{Fuzz}$ substantially outperforms state-of-the-art fuzzers in terms of both code coverage and bug detection. To date, $\\nabla \\text{Fuzz}$ has detected 173 bugs for the studied DL libraries, with 144 already confirmed by developers (117 of which are previously unknown bugs and 107 are related to AD). Remarkably, $\\nabla \\text{Fuzz}$ contributed 58.3% (7/12) of all high-priority AD bugs for PyTorch and JAX during a two-month period. None of the confirmed AD bugs were detected by existing fuzzers."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "57de3be56d84cb0fc5795df93bc87c1c52721e56",
+    "externalIds": {
+     "ArXiv": "2207.05531",
+     "DBLP": "journals/corr/abs-2207-05531",
+     "DOI": "10.1145/3540250.3549085",
+     "CorpusId": 250451527
+    },
+    "title": "Fuzzing deep-learning libraries via automated relational API inference",
+    "venue": "ESEC/SIGSOFT FSE",
+    "year": 2022,
+    "citationCount": 118,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2207.05531",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2207.05531, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2156356240",
+      "name": "Yin-Lin Deng"
+     },
+     {
+      "authorId": "2154173465",
+      "name": "Chenyuan Yang"
+     },
+     {
+      "authorId": "2028616391",
+      "name": "Anjiang Wei"
+     },
+     {
+      "authorId": "2145398332",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Deep Learning (DL) has gained wide attention in recent years. Meanwhile, bugs in DL systems can lead to serious consequences, and may even threaten human lives. As a result, a growing body of research has been dedicated to DL model testing. However, there is still limited work on testing DL libraries, e.g., PyTorch and TensorFlow, which serve as the foundations for building, training, and running DL models. Prior work on fuzzing DL libraries can only generate tests for APIs which have been invoked by documentation examples, developer tests, or DL models, leaving a large number of APIs untested. In this paper, we propose DeepREL, the first approach to automatically inferring relational APIs for more effective DL library fuzzing. Our basic hypothesis is that for a DL library under test, there may exist a number of APIs sharing similar input parameters and outputs; in this way, we can easily “borrow” test inputs from invoked APIs to test other relational APIs. Furthermore, we formalize the notion of value equivalence and status equivalence for relational APIs to serve as the oracle for effective bug finding. We have implemented DeepREL as a fully automated end-to-end relational API inference and fuzzing technique for DL libraries, which 1) automatically infers potential API relations based on API syntactic/semantic information, 2) synthesizes concrete test programs for invoking relational APIs, 3) validates the inferred relational APIs via representative test inputs, and finally 4) performs fuzzing on the verified relational APIs to find potential inconsistencies. Our evaluation on two of the most popular DL libraries, PyTorch and TensorFlow, demonstrates that DeepREL can cover 157% more APIs than state-of-the-art FreeFuzz. To date, DeepREL has detected 162 bugs in total, with 106 already confirmed by the developers as previously unknown bugs. Surprisingly, DeepREL has detected 13.5% of the high-priority bugs for the entire PyTorch issue-tracking system in a three-month period. Also, besides the 162 code bugs, we have also detected 14 documentation bugs (all confirmed)."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8c8d4698873fc56e0358cfd5c346ca8c669aaf3a",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2201-06589",
+     "ArXiv": "2201.06589",
+     "DOI": "10.1145/3510003.3510041",
+     "CorpusId": 246016475
+    },
+    "title": "Free Lunch for Testing: Fuzzing Deep-Learning Libraries from Open Source",
+    "venue": "International Conference on Software Engineering",
+    "year": 2022,
+    "citationCount": 169,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2201.06589, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2028616391",
+      "name": "Anjiang Wei"
+     },
+     {
+      "authorId": "2156356240",
+      "name": "Yin-Lin Deng"
+     },
+     {
+      "authorId": "2154173465",
+      "name": "Chenyuan Yang"
+     },
+     {
+      "authorId": "2145398332",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Deep learning (DL) systems can make our life much easier, and thus are gaining more and more attention from both academia and industry. Meanwhile, bugs in DL systems can be disastrous, and can even threaten human lives in safety-critical applications. To date, a huge body of research efforts have been dedicated to testing DL models. However, interestingly, there is still limited work for testing the underlying DL libraries, which are the foundation for building, optimizing, and running DL models. One potential reason is that test generation for the underlying DL libraries can be rather challenging since their public APIs are mainly exposed in Python, making it even hard to automatically determine the API input parameter types due to dynamic typing. In this paper, we propose FreeFuzz, the first approach to fuzzing DL libraries via mining from open source. More specifically, FreeFuzz obtains code/models from three different sources: 1) code snippets from the library documentation, 2) library developer tests, and 3) DL models in the wild. Then, FreeFuzz automatically runs all the collected code/models with instrumentation to trace the dynamic information for each covered API, including the types and values of each parameter during invocation, and shapes of input/output tensors. Lastly, FreeFuzz will leverage the traced dynamic information to perform fuzz testing for each covered API. The extensive study of FreeFuzz on PyTorch and TensorFlow, two of the most popular DL libraries, shows that FreeFuzz is able to automatically trace valid dynamic information for fuzzing 1158 popular APIs, 9X more than state-of-the-art LEMON with 3.5X lower overhead than LEMON. To date, FreeFuzz has detected 49 bugs for PyTorch and TensorFlow (with 38 already confirmed by developers as previously unknown)."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3c211b5500daba9769d82ffa70b50719ad45637d",
+    "externalIds": {
+     "DBLP": "conf/issta/XieLKP0ZG22",
+     "ArXiv": "2109.01002",
+     "DOI": "10.1145/3533767.3534220",
+     "CorpusId": 249494506
+    },
+    "title": "DocTer: documentation-guided fuzzing for testing deep learning API functions",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2021,
+    "citationCount": 128,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3533767.3534220",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2109.01002, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2146701739",
+      "name": "Dan-Ning Xie"
+     },
+     {
+      "authorId": "40609859",
+      "name": "Yitong Li"
+     },
+     {
+      "authorId": "2110178783",
+      "name": "Mijung Kim"
+     },
+     {
+      "authorId": "49976542",
+      "name": "H. Pham"
+     },
+     {
+      "authorId": "2106349652",
+      "name": "Lin Tan"
+     },
+     {
+      "authorId": "1771551",
+      "name": "X. Zhang"
+     },
+     {
+      "authorId": "47521175",
+      "name": "M. Godfrey"
+     }
+    ],
+    "abstract": "Input constraints are useful for many software development tasks. For example, input constraints of a function enable the generation of valid inputs, i.e., inputs that follow these constraints, to test the function deeper. API functions of deep learning (DL) libraries have DL-specific input constraints, which are described informally in the free-form API documentation. Existing constraint-extraction techniques are ineffective for extracting DL-specific input constraints. To fill this gap, we design and implement a new technique—DocTer—to analyze API documentation to extract DL-specific input constraints for DL API functions. DocTer features a novel algorithm that automatically constructs rules to extract API parameter constraints from syntactic patterns in the form of dependency parse trees of API descriptions. These rules are then applied to a large volume of API documents in popular DL libraries to extract their input parameter constraints. To demonstrate the effectiveness of the extracted constraints, DocTer uses the constraints to enable the automatic generation of valid and invalid inputs to test DL API functions. Our evaluation on three popular DL libraries (TensorFlow, PyTorch, and MXNet) shows that DocTer’s precision in extracting input constraints is 85.4%. DocTer detects 94 bugs from 174 API functions, including one previously unknown security vulnerability that is now documented in the CVE database, while a baseline technique without input constraints detects only 59 bugs. Most (63) of the 94 bugs are previously unknown, 54 of which have been fixed or confirmed by developers after we report them. In addition, DocTer detects 43 inconsistencies in documents, 39 of which are fixed or confirmed."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e65c84e2778d7b13b7541e6b14ff790b624a24ec",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-1905-12322",
+     "MAG": "2947629474",
+     "ArXiv": "1905.12322",
+     "CorpusId": 168170136
+    },
+    "title": "A Study of BFLOAT16 for Deep Learning Training",
+    "venue": "arXiv.org",
+    "year": 2019,
+    "citationCount": 534,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1905.12322, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1886279",
+      "name": "Dhiraj D. Kalamkar"
+     },
+     {
+      "authorId": "2205699",
+      "name": "Dheevatsa Mudigere"
+     },
+     {
+      "authorId": "8792111",
+      "name": "Naveen Mellempudi"
+     },
+     {
+      "authorId": "2352983",
+      "name": "Dipankar Das"
+     },
+     {
+      "authorId": "2053653599",
+      "name": "K. Banerjee"
+     },
+     {
+      "authorId": "1777558",
+      "name": "Sasikanth Avancha"
+     },
+     {
+      "authorId": "3376608",
+      "name": "Dharma Teja Vooturi"
+     },
+     {
+      "authorId": "3300133",
+      "name": "Nataraj Jammalamadaka"
+     },
+     {
+      "authorId": "1914477",
+      "name": "Jianyu Huang"
+     },
+     {
+      "authorId": "30891915",
+      "name": "Hector Yuen"
+     },
+     {
+      "authorId": "2791531",
+      "name": "Ji-Yan Yang"
+     },
+     {
+      "authorId": "1686843",
+      "name": "Jongsoo Park"
+     },
+     {
+      "authorId": "1722735",
+      "name": "A. Heinecke"
+     },
+     {
+      "authorId": "2418537",
+      "name": "E. Georganas"
+     },
+     {
+      "authorId": "51009233",
+      "name": "S. Srinivasan"
+     },
+     {
+      "authorId": "40100744",
+      "name": "Abhisek Kundu"
+     },
+     {
+      "authorId": "1711231",
+      "name": "M. Smelyanskiy"
+     },
+     {
+      "authorId": "40279588",
+      "name": "Bharat Kaul"
+     },
+     {
+      "authorId": "145126868",
+      "name": "P. Dubey"
+     }
+    ],
+    "abstract": "This paper presents the first comprehensive empirical study demonstrating the efficacy of the Brain Floating Point (BFLOAT16) half-precision format for Deep Learning training across image classification, speech recognition, language modeling, generative networks and industrial recommendation systems. BFLOAT16 is attractive for Deep Learning training for two reasons: the range of values it can represent is the same as that of IEEE 754 floating-point format (FP32) and conversion to/from FP32 is simple. Maintaining the same range as FP32 is important to ensure that no hyper-parameter tuning is required for convergence; e.g., IEEE 754 compliant half-precision floating point (FP16) requires hyper-parameter tuning. In this paper, we discuss the flow of tensors and various key operations in mixed precision training, and delve into details of operations, such as the rounding modes for converting FP32 tensors to BFLOAT16. We have implemented a method to emulate BFLOAT16 operations in Tensorflow, Caffe2, IntelCaffe, and Neon for our experiments. Our results show that deep learning training using BFLOAT16 tensors achieves the same state-of-the-art (SOTA) results across domains as FP32 tensors in the same number of iterations and with no changes to hyper-parameters."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "What every user should know about mixed precision training in PyTorch",
+    "venue": "PyTorch blog",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Triton kernels are compiled fresh per run. We do not control for ptxas randomness across providers",
+    "venue": "verdict",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Per-(op,",
+    "venue": "The companion paper",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

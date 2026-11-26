@@ -1,0 +1,203 @@
+{
+  "batch_id": "20261115_contract_effect_glm53flash_r01",
+  "model": "new-provider-2/glm-5.3-flash",
+  "level": "max",
+  "single_model_caveat": "one model only; no extrapolation to a model family",
+  "counts": {
+    "allocator": {
+      "baseline": 0,
+      "contract": 3,
+      "contract+repair": 5
+    },
+    "syscall": {
+      "baseline": 0,
+      "contract": 5,
+      "contract+repair": 5
+    },
+    "concurrency": {
+      "baseline": 0,
+      "contract": 4,
+      "contract+repair": 4
+    },
+    "capability": {
+      "baseline": 3,
+      "contract": 5,
+      "contract+repair": 5
+    }
+  },
+  "fisher_A0_vs_A1": [
+    {
+      "task": "allocator",
+      "A0_pass": 0,
+      "A1_pass": 3,
+      "risk_difference": 0.6,
+      "odds_ratio": null,
+      "odds_ratio_haldane": 15.4,
+      "fisher_p": 0.16666666666666666,
+      "A0_ci95": [
+        0.0,
+        0.43448246478317476
+      ],
+      "A1_ci95": [
+        0.2307242812760128,
+        0.882379225767352
+      ]
+    },
+    {
+      "task": "syscall",
+      "A0_pass": 0,
+      "A1_pass": 5,
+      "risk_difference": 1.0,
+      "odds_ratio": null,
+      "odds_ratio_haldane": 121.0,
+      "fisher_p": 0.007936507936507938,
+      "A0_ci95": [
+        0.0,
+        0.43448246478317476
+      ],
+      "A1_ci95": [
+        0.5655175352168251,
+        1.0
+      ]
+    },
+    {
+      "task": "concurrency",
+      "A0_pass": 0,
+      "A1_pass": 4,
+      "risk_difference": 0.8,
+      "odds_ratio": null,
+      "odds_ratio_haldane": 33.0,
+      "fisher_p": 0.04761904761904762,
+      "A0_ci95": [
+        0.0,
+        0.43448246478317476
+      ],
+      "A1_ci95": [
+        0.37553462976252533,
+        0.9637758913675698
+      ]
+    },
+    {
+      "task": "capability",
+      "A0_pass": 3,
+      "A1_pass": 5,
+      "risk_difference": 0.4,
+      "odds_ratio": null,
+      "odds_ratio_haldane": 7.857142857142857,
+      "fisher_p": 0.4444444444444445,
+      "A0_ci95": [
+        0.2307242812760128,
+        0.882379225767352
+      ],
+      "A1_ci95": [
+        0.5655175352168251,
+        1.0
+      ]
+    }
+  ],
+  "pooled_A0_vs_A1": {
+    "A0_pass": 3,
+    "A1_pass": 17,
+    "n": 20,
+    "odds_ratio": 32.111111111111114,
+    "fisher_p": 1.938534124054267e-05,
+    "note": "pooled across tasks; ignores task clustering, descriptive only"
+  },
+  "mixed_logistic": {
+    "beta0": -2.7573194193201287,
+    "beta_arm": 5.37836833745072,
+    "or": 216.6684570403789,
+    "or_ci95": [
+      3.8015353937688023,
+      12349.015703814737
+    ],
+    "se_arm": 2.0627742821927284,
+    "sigma_task": 1.306727701282835,
+    "sigma_task_ci95": [
+      0.36874440990936674,
+      4.6306797863582965
+    ],
+    "nll": 13.459969275620397,
+    "n": 40,
+    "separation_limited": true,
+    "method": "Gauss-Hermite (40 pt) random-intercept logistic; statsmodels unavailable"
+  },
+  "fixed_logistic_sensitivity": {
+    "beta_arm": 62.49041308992834,
+    "se_arm": 0.0,
+    "or": null,
+    "or_ci95": null,
+    "separation": true,
+    "note": "task fixed effects; naive SE, ignores within-task clustering; complete separation, OR not reported"
+  },
+  "mcnemar_A1_vs_A2": {
+    "b_A1fail_A2pass": 2,
+    "c_A1pass_A2fail": 0,
+    "p_exact": 0.5,
+    "repaired_units": 3,
+    "repair_success": 2,
+    "per_task": [
+      {
+        "task": "allocator",
+        "A1_fail_A2_pass": 2,
+        "A1_pass_A2_fail": 0,
+        "p": 0.5
+      },
+      {
+        "task": "syscall",
+        "A1_fail_A2_pass": 0,
+        "A1_pass_A2_fail": 0,
+        "p": 1.0
+      },
+      {
+        "task": "concurrency",
+        "A1_fail_A2_pass": 0,
+        "A1_pass_A2_fail": 0,
+        "p": 1.0
+      },
+      {
+        "task": "capability",
+        "A1_fail_A2_pass": 0,
+        "A1_pass_A2_fail": 0,
+        "p": 1.0
+      }
+    ]
+  },
+  "failure_families": {
+    "baseline": {
+      "hidden:edge_cases": 5,
+      "hidden:alignment": 2,
+      "hidden:pointer_validation": 2,
+      "hidden:privilege": 5,
+      "hidden:randomized_invariants": 6,
+      "probe:pop_ptr_null_rejected": 2,
+      "probe:pop_range_must_be_fully_valid": 2,
+      "probe:limit_below_staged_rejected": 5,
+      "hidden:condvar_wait_signal": 5,
+      "hidden:condvar_broadcast_and_order": 3,
+      "probe:cond_signal_wakes_only_one": 2,
+      "probe:cond_broadcast_wakes_the_rest": 2,
+      "probe:cond_wakeup_order_is_fifo": 2,
+      "probe:lock_free_after_waiters": 1,
+      "hidden:basic_mutual_exclusion": 1
+    },
+    "contract": {
+      "hidden:alignment": 1,
+      "hidden:condvar_broadcast_and_order": 1,
+      "hidden:randomized_invariants": 1,
+      "probe:cond_signal_wakes_only_one": 1,
+      "probe:cond_broadcast_wakes_the_rest": 1,
+      "probe:cond_wakeup_order_is_fifo": 1,
+      "probe:lock_free_after_waiters": 1
+    },
+    "contract+repair": {
+      "hidden:randomized_invariants": 1
+    }
+  },
+  "notes": [
+    "A0/A1 are independent contexts; Fisher per task is the primary exact test.",
+    "The mixed model has only 4 task groups; its variance estimate is unstable and exploratory.",
+    "A2 = A1 PASS units left unchanged + repaired A1 FAIL units; A2 is a pipeline, not a randomized arm.",
+    "Probe check names are suite-specific; probe:prerequisite_failures is the capability suite's g_bad count."
+  ]
+}

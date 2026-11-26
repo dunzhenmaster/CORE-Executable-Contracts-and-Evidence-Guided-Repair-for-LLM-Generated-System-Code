@@ -1,0 +1,9 @@
+rc=0
+[PASS] arithmetic_and_halt
+[PASS] memory_and_bounds
+[PASS] control_flow
+[PASS] bad_code
+[PASS] step_budget
+[PASS] result_metadata
+ALL HIDDEN TESTS PASSED
+

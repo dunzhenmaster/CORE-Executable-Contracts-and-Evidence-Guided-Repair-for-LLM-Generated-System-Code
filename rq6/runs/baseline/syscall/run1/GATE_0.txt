@@ -1,0 +1,8 @@
+arm=baseline task=syscall run=1 round=0
+visible=PASS
+hidden_default=FAIL names=pointer_validation,privilege,randomized_invariants
+hidden_rng_clean=0/20
+probe_fail=3 names=pop_ptr_null_rejected,pop_range_must_be_fully_valid,limit_below_staged_rejected
+asan=fail
+final=FAIL
+note=

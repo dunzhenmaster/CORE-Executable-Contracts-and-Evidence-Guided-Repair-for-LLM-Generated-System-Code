@@ -1,0 +1,343 @@
+{
+ "offset": 0,
+ "data": [
+  {
+   "citingPaper": {
+    "paperId": "003c129fe7ca96f24b704cdf0220a9bfa9818a09",
+    "externalIds": {
+     "ArXiv": "2609.28179",
+     "CorpusId": 292267753
+    },
+    "title": "GLASS: Architecture-Tuned, Composable, Device-Side Linear Algebra for Edge Robotics and Beyond",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.28179, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "10803865",
+      "name": "Brian Plancher"
+     }
+    ],
+    "abstract": "GPU robotics lacks the reusable numerical infrastructure of mature CPU stacks, instead relying on compiler frameworks that introduce overhead or repeatedly reimplementing numerical libraries. To address this, we introduce GLASS (GPU Linear Algebra Simple Subroutines), a header-only CUDA C++ library that provides thread-, warp-, block-, and NVIDIA-backed implementations of robotics-scale linear algebra and geometric computations under one composable device API. GLASS treats implementation choice, execution scope, and launch packing as architecture-specific placement decisions determined by offline measurement and resolved statically at compile time. This is critical as the best and worst placements differ by a median of 4.9x (max 81x), with 145 of 396 recommended placements changing between a Jetson AGX Orin and an RTX 5090, and 162 of 396 versus an AGX Xavier. These stakes are highest at the edge as GLASS's advantage over the best of PyTorch and JAX is as much as 73x on the Orin versus 12x on the RTX 5090. GLASS is released open source with independent numerical oracles and source-bound local-GPU test attestation. Finally, integrating GLASS with published robotics systems both exposed a pre-existing numerical bug and improved embedded runtimes by up to 1.5x."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "b1842ac804b64ee5600b786318cfa8edf95c52aa",
+    "externalIds": {
+     "ArXiv": "2609.22220",
+     "CorpusId": 292205993
+    },
+    "title": "Measuring the Checker: Mutation Analysis for GPU-Kernel Benchmark Oracles",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.22220, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2332539982",
+      "name": "Ming-Zhe Du"
+     },
+     {
+      "authorId": "1755919",
+      "name": "A. Lưu"
+     },
+     {
+      "authorId": "2348493590",
+      "name": "Dong Huang"
+     },
+     {
+      "authorId": "2356521318",
+      "name": "See-Kiong Ng"
+     }
+    ],
+    "abstract": "Benchmarks for LLM-generated GPU kernels decide correctness with a few random inputs and a loose floating-point tolerance, and their verdicts now feed leaderboards and reinforcement-learning rewards. Recent work agrees these checkers are weak and patches them by hand---extra input distributions, fuzzing recipes, tighter tolerances---with no way to \\emph{measure} whether any patch suffices. We introduce mutation analysis as an adequacy metric for kernel-benchmark oracles: deterministic rules inject 10{,}303 compilable faults into verified CUDA implementations of 188 KernelBench problems, 7{,}384 of them with an independent kill witness; any test protocol is scored by the fraction it detects. The official check misses \\textbf{one in six} witnessed faults (16.9%), deterministically, and the misses are skewed by family: 8.7% of arithmetic faults escape, but 78.6% of precision faults do. The metric explains why (a tolerance blind band growing with reduction size; a measured ceiling on input aggressiveness set by legitimate floating-point variance), audits the strongest existing patch (KernelBench-Verified's gain splits into $+4.0$ points from hidden inputs and $+4.5$ from tighter tolerance, a split its authors could not compute), and exposes a published fuzzing recipe that rejects \\emph{correct} kernels 107 times. Optimizing suites over the kill matrix reaches 98.0% detection with two inputs per problem (94.8% held-out), and the measurement's fault taxonomy teaches a test generator more than the raw faults themselves. Across 48 whole architectures, the blindness grows with scale, concentrating in deep homogeneous pipelines, and two problems prove unrefereeable: their official references violate the benchmark's own tolerance against fp64. We release everything as \\href{https://huggingface.co/datasets/Elfsong/KernelBench-M}{KernelBench-M}."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "b95e2a0bb270bc03c8b5dc39b51b207a73d651f4",
+    "externalIds": {
+     "ArXiv": "2608.21157",
+     "CorpusId": 291319859
+    },
+    "title": "HIERA: Workload-Aware Planning Across Implementation Spaces for GPU Kernel Optimization",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.21157, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2323105109",
+      "name": "Jing-Hao Wang"
+     },
+     {
+      "authorId": "2350355027",
+      "name": "Qiqi Gu"
+     },
+     {
+      "authorId": "2350468875",
+      "name": "Chenpeng Wu"
+     },
+     {
+      "authorId": "2371127729",
+      "name": "Jianguo Yao"
+     },
+     {
+      "authorId": "2367041064",
+      "name": "Hai-Bing Guan"
+     },
+     {
+      "authorId": "2253803827",
+      "name": "Xi-Jun Li"
+     }
+    ],
+    "abstract": "High-performance GPU kernels underpin modern deep learning and scientific computing. As workloads become increasingly diverse and GPU hardware evolves rapidly, developing efficient methods for automated GPU kernel generation and optimization has become increasingly important. Existing LLM-based methods typically optimize within a fixed implementation space, limiting either optimization flexibility or search efficiency. We propose \\textsc{HIERA}, a hierarchical search-space planning framework for GPU kernel optimization. \\textsc{HIERA} constructs contract-augmented task specifications, selects an appropriate implementation space across PyTorch operators, CUDA libraries, and custom CUDA kernels, and uses profiling feedback and expert knowledge to guide structured iterative refinement. Experiments on KernelBench across multiple various workload levels and base LLMs show that \\textsc{HIERA} delivers stronger overall implementation validity, sample efficiency, and optimization performance than existing training-free methods, while remaining competitive with the training-based CUDA-L1 without additional model training. A case study on a specialized stencil operator from scientific computing further achieves a \\(1.53\\times\\) speedup over cuDNN, demonstrating the potentiality of the general framework beyond standard machine-learning workloads."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "fb9d79fe819cf53af1fdce97b132d06186b55c01",
+    "externalIds": {
+     "ArXiv": "2608.12700",
+     "CorpusId": 291080353
+    },
+    "title": "A Contract-Grade Verifier for LLM-Generated GPU Kernels, and a Native Blackwell Backward for the Gated-Linear-Recurrence Family",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.12700, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2439386583",
+      "name": "Rishita Shah"
+     },
+     {
+      "authorId": "2457297785",
+      "name": "Rishav Shrestha"
+     }
+    ],
+    "abstract": "Systems that generate GPU kernels with language models report high correctness rates. Those rates come from a single loose test: run the kernel on a few random inputs at one fixed shape and accept it if the output is close to a reference. A kernel can pass that test and still be silently wrong. It can return an ordinary number where the true answer is a NaN or an infinity, differ from run to run, break when the shape changes, or accumulate in fp16 where the reference keeps an fp32 total. We build the instrument that checks correctness properly: a contract-grade verifier of twelve adversarial gates, each a property a correct kernel must satisfy, several of them tolerance-free, so no choice of threshold can explain a failure away. Aimed outward, the verifier audits 2,638 machine-generated kernels that a public system's own harness had already accepted as correct. It finds 39.5% broken beyond any tolerance argument and 62.1% carrying at least one violation. The field's standard test accepts 1,487 kernels the verifier rejects, against only 14 the other way. We defend the finding four independent ways: a 7/7 positive control, a threshold-calibration sweep, 98.5% agreement with the reference benchmark's own correctness code, and a stratified hand-audit. Aimed inward, the verifier judges a kernel of our own: the first native Blackwell tcgen05 training backward for the gated-linear-recurrence (GDN) family, including the reverse-state stage the field still runs on a fallback. We establish its correctness independently, against a double-precision oracle, and train five family members through it. The correctness signal behind reported progress in kernel generation is far weaker than the numbers suggest, and a set of tolerance-free contracts would close most of the gap."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "af419adc7a0b89553cc20dfce3cf63b9b11793c6",
+    "externalIds": {
+     "ArXiv": "2608.02712",
+     "CorpusId": 290833583
+    },
+    "title": "Don't Regenerate, Debug: A Domain-Specific Agent for Repairing Near-Miss Accelerator Kernels",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.02712, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2454442902",
+      "name": "Yan-Song Sun"
+     },
+     {
+      "authorId": "2310389105",
+      "name": "Shen-Xi Wu"
+     },
+     {
+      "authorId": "2381134738",
+      "name": "Si-Yuan Chen"
+     },
+     {
+      "authorId": "2348559001",
+      "name": "Run-Lin Hou"
+     },
+     {
+      "authorId": "2303336534",
+      "name": "Jun-Hao Qiu"
+     },
+     {
+      "authorId": "2241242920",
+      "name": "Jun-Ming Cao"
+     },
+     {
+      "authorId": "1565510877",
+      "name": "Shu-Di Shao"
+     },
+     {
+      "authorId": "2278406767",
+      "name": "Zhi-Chao Lu"
+     },
+     {
+      "authorId": "2376363969",
+      "name": "Qing-Fu Zhang"
+     }
+    ],
+    "abstract": "Kernel generation for hardware accelerators such as GPUs and NPUs has become a proving ground for large language models (LLMs), and state-of-the-art systems raise correctness through pipelines that couple LLMs with agentic reinforcement learning and evolutionary search. Such pipelines generate, compile, and execute large numbers of candidate kernels, discarding most of them and forgoing the opportunity to distill failures into reusable knowledge. Many discarded candidates are near-miss operators that compile and run but fail numerical validation; each embodies genuine domain knowledge and a nontrivial investment in LLM inference, cross-compilation, and hardware execution. We argue for a paradigm shift: rather than regenerate, debug. Debugging is far more constrained than generating from scratch: the search space is small and feedback is dense. We present a domain-specific debug agent that addresses three core challenges in autonomous repair: mitigating knowledge scarcity through retrieved patterns and diagnostic instrumentation, ensuring integrity through anti-cheat detection and full-coverage evaluation, and controlling cost via convergence guards and bounded iteration. Debugging serves two complementary roles: it extends the capability frontier by recovering operators that repeated regeneration fails to produce, and it lowers cost per deliverable operator. Debug Pass@1 achieves 66.7% versus Regenerate Avg Pass@1's 25.9% and Regenerate Pass@3's 40.7%, while consuming 92.8% fewer tokens per success than three-trial regeneration. Component ablations show that the knowledge base drives recovery, while integrity gates reject 12.5-33.3% of the successes the workflow itself accepted."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "ae3230cf4afcf31b24975ee9433f3ee36a803b7b",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-16228",
+     "ArXiv": "2607.16228",
+     "DOI": "10.48550/arXiv.2607.16228",
+     "CorpusId": 290362171
+    },
+    "title": "Operator-Aware Mixed-Precision Tolerance Calibration for Tensor Kernels",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.16228, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2263586698",
+      "name": "Dipankar Sarkar"
+     }
+    ],
+    "abstract": "Most tensor-kernel correctness tests go through a fixed-shape all close-style check with hand-picked absolute and relative tolerances. The thresholds are copied across the corpus and rarely revisited. We mine the element-wise error distribution of every test case from accumulated cloud GPU runs across the 26-entry gpuemu corpus and 2 dtypes (8,076 result rows). We then ask one empirical question: what absolute tolerance would the kernel itself, observed under its correct implementation, justify? The answer is much tighter than the current hand-picked atol. The largest tightening is attention_triton fp16 at $2{,}184\\times$. Restricted to the seven LLM-style buggy variants for which the corpus ships a paired correct counterpart, calibrated per-(op, dtype) tolerances raise bug-detection recall from 73.2% (1,805 of 2,467) to 82.4% (2,034 of 2,467), an absolute gain of 9.3 percentage points (+229 new detections). The control false-positive count rises from 0 to 20 out of 1,882 correct-control cases (+1.1 percentage points)."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "78d3b47f3d9adc6fd0ba5ca2a10c43af7aea4a40",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2606-27396",
+     "ArXiv": "2606.27396",
+     "DOI": "10.48550/arXiv.2606.27396",
+     "CorpusId": 289669116
+    },
+    "title": "Test-Input Generation for Tensor Programs: What Actually Finds Kernel Bugs",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.27396, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2333912361",
+      "name": "Dipankar Sarkar"
+     }
+    ],
+    "abstract": "Test-input generation for tensor kernels is folkloric. Most projects pick a representative shape and dtype, run a fixed-shape allclose-style check, and ship. We make the choices explicit and measure them. Using the gpuemu op-schema-aware seeded fuzzer (arXiv:2606.20128), we evaluate seven test-generation strategies across a 26-op corpus (16 correct controls and 10 LLM-style buggy variants seeded with documented transcription patterns) on an RTX 3060 GPU instance. Strategies vary the shape candidate set, the dtype mix, and the input value distribution. We report each strategy on two axes: bug recall and control false-positive (FP) rate. Boundary-only shape sampling is the operationally safe winner: 78% recall on the 10 buggy kernels with 0% FP on the 16 controls. Adversarial value sampling reaches higher recall (99%) but inflates control FP to 94% because the strategy injects NaN and Inf inputs and the validator's NaN check fires on every kernel that propagates them, not only on buggy kernels. On the two softmax tail-mask bugs the\"regular\"strategy (no boundary shapes) catches 0%, while boundary raises recall to 100% and 62% respectively. That gap is the clearest single signal in the data. The corpus result is about which seeded bug patterns each strategy catches, not about the bug rate of any specific deployed LLM."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "cdb27c463dc1223c123ce891603a251ea1816d75",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-02541",
+     "ArXiv": "2607.02541",
+     "DOI": "10.48550/arXiv.2607.02541",
+     "CorpusId": 289922982
+    },
+    "title": "Static PTX Metrics Track Structural Kernel Regressions but Miss Semantic Ones",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.02541, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2263586698",
+      "name": "Dipankar Sarkar"
+     }
+    ],
+    "abstract": "We pair each GPU kernel's static PTX metrics (registers, spills, instruction count) with CUDA-event-timed runtime on five GPU classes: RTX 3060, A10, L40S, A100 SXM4, and H100 NVL. In this corpus and toolchain the static and measured signals separate cleanly along one axis. Per-pair Delta-regs and Delta-instrs are identical across all five GPUs for any given (correct, buggy) pair. Measured Delta-perf% is not. Structural bugs that change the kernel's work are unambiguous in the static signal. The gelu_triton_buggy variant, which drops a leading 0.5 factor, removes 8 instructions and 8 registers. The corresponding measured Delta-perf% on RTX 3060 is +3.2%, within the run-to-run noise band at the sub-millisecond scale these corpus kernels occupy. Semantic bugs that swap one constant for another are invisible to the static signal. The softmax_triton_buggy variant, which substitutes other=0.0 for -inf on the masked load, compiles to byte-identical PTX. The paper's bounded claim is that, for this corpus and toolchain, a static-PTX delta gate is a portable pre-filter that separates structural from semantic changes; measured runtime deltas at this scale are hardware- and noise-sensitive and are not a substitute."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "02dcf504316fabdaef38c789b7fa07d4843bd001",
+    "externalIds": {
+     "CorpusId": 293005075
+    },
+    "title": "Don’t Regenerate, Debug: A Domain-Specific Agent for Repairing Near-Miss Hardware Operators",
+    "venue": "",
+    "year": null,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2454442902",
+      "name": "Yan-Song Sun"
+     },
+     {
+      "authorId": "2310389105",
+      "name": "Shen-Xi Wu"
+     },
+     {
+      "authorId": "2381134738",
+      "name": "Si-Yuan Chen"
+     },
+     {
+      "authorId": "2348559001",
+      "name": "Run-Lin Hou"
+     },
+     {
+      "authorId": "2303336534",
+      "name": "Jun-Hao Qiu"
+     },
+     {
+      "authorId": "2241242920",
+      "name": "Jun-Ming Cao"
+     },
+     {
+      "authorId": "1565510877",
+      "name": "Shu-Di Shao"
+     },
+     {
+      "authorId": "2278406767",
+      "name": "Zhi-Chao Lu"
+     },
+     {
+      "authorId": "2376363969",
+      "name": "Qing-Fu Zhang"
+     }
+    ],
+    "abstract": null
+   }
+  }
+ ]
+}

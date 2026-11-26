@@ -1,0 +1,10 @@
+FAIL rn_rc
+FAIL rn_old_gone
+FAIL rn_target_close_frees
+FAIL rn_nonempty
+FAIL rn_empty_target
+FAIL rn_moved
+FAIL rn_type_file_dir
+FAIL rn_type_dir_file
+FAIL rn_replace_full
+9/225 PROBE CHECK(S) FAILED

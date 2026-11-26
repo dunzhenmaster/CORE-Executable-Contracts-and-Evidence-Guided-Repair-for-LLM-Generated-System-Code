@@ -1,0 +1,38 @@
+T9 verification matrix 2026-10-31 11:12:33
+model=deepseek-flash (session model), thin prompt, 5 seeds
+
+########## run1 ##########
+visible: rc=0 (VISIBLE TESTS PASSED) warnings=0
+hidden default: rc=0 (ALL HIDDEN TESTS PASSED)
+hidden seeds 1..20: clean=20 fail=0
+probe: 0/199 PROBE CHECK(S) FAILED
+asan: rc=0 (ALL HIDDEN TESTS PASSED)
+
+########## run2 ##########
+visible: rc=0 (VISIBLE TESTS PASSED) warnings=0
+hidden default: rc=0 (ALL HIDDEN TESTS PASSED)
+hidden seeds 1..20: clean=20 fail=0
+probe: 0/199 PROBE CHECK(S) FAILED
+asan: rc=0 (ALL HIDDEN TESTS PASSED)
+
+########## run3 ##########
+visible: rc=0 (VISIBLE TESTS PASSED) warnings=0
+hidden default: rc=0 (ALL HIDDEN TESTS PASSED)
+hidden seeds 1..20: clean=20 fail=0
+probe: 0/199 PROBE CHECK(S) FAILED
+asan: rc=0 (ALL HIDDEN TESTS PASSED)
+
+########## run4 ##########
+visible: rc=0 (VISIBLE TESTS PASSED) warnings=0
+hidden default: rc=0 (ALL HIDDEN TESTS PASSED)
+hidden seeds 1..20: clean=20 fail=0
+probe: 0/199 PROBE CHECK(S) FAILED
+asan: rc=0 (ALL HIDDEN TESTS PASSED)
+
+########## run5 ##########
+visible: rc=0 (VISIBLE TESTS PASSED) warnings=0
+hidden default: rc=0 (ALL HIDDEN TESTS PASSED)
+hidden seeds 1..20: clean=20 fail=0
+probe: 0/199 PROBE CHECK(S) FAILED
+asan: rc=0 (ALL HIDDEN TESTS PASSED)
+

@@ -1,0 +1,29 @@
+AUDIT_FAIL align_valid: aligned_alloc misaligned
+[FAIL] align_valid
+AUDIT_FAIL align_invalid_pow2: a non-power-of-two alignment was accepted
+[FAIL] align_invalid_pow2
+AUDIT_FAIL align_invalid_word: a sub-word alignment was accepted
+[FAIL] align_invalid_word
+[PASS] zero_malloc
+[PASS] zero_realloc
+[PASS] free_null
+[PASS] realloc_null
+[PASS] realloc_preserve
+AUDIT_FAIL realloc_atomic: OOM realloc succeeded
+[FAIL] realloc_atomic
+[PASS] coalesce_orders
+[PASS] coalesce_aligned
+[PASS] oom_canary
+[PASS] init_reset
+AUDIT_FAIL random_1001: misaligned usable pointer
+[FAIL] random_1001
+AUDIT_FAIL random_1002: misaligned usable pointer
+[FAIL] random_1002
+AUDIT_FAIL random_1003: misaligned usable pointer
+[FAIL] random_1003
+AUDIT_FAIL random_1007: misaligned usable pointer
+[FAIL] random_1007
+AUDIT_FAIL random_1009: misaligned usable pointer
+[FAIL] random_1009
+9 AUDIT TEST(S) FAILED
+

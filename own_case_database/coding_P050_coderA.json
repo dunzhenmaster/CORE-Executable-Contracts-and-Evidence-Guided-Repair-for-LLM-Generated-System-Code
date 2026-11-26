@@ -1,0 +1,22 @@
+{
+  "coder": "deepseek-flash (independent)",
+  "date": "2026-10-31",
+  "input": "own_case_database/P050_dossier.md; codebook.md; R1-R16 table only",
+  "output": {
+    "system_domain": "database",
+    "generation_mode": "iterative_agent",
+    "tests_passed": "visible_test",
+    "runtime_manifestation": "wrong_output",
+    "trigger_condition": "malformed_input",
+    "technical_mechanism": "state_machine_error",
+    "generation_root_cause": "underspecified_requirement",
+    "test_escape_reason": "fault_not_injected",
+    "detection_method": "hidden_test",
+    "repair_type": "no_fix",
+    "confidence": "high",
+    "terf_fit": "yes",
+    "first_divergence_point": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/own_case_database/runs/run1/db.c:209-210 — on the checksum mismatch of entry 2 (the uncommitted txn-2 put) the scan immediately returns -DB_ECORRUPT instead of ending the valid prefix after entry 1, so db_open fails and no committed record is recovered.",
+    "reproducer": "Build a 1024-byte little-endian image: header \"KVDB\" version 1; entry0 txn=1 put key=1 vlen=1 value=\"A\" with a valid checksum; entry1 txn=1 commit; entry2 txn=2 put key=2 value=\"B\" with a valid checksum; then execute image[16 + 2*48 + 12] ^= 0xFF and call db_open(&d, image, 1024). The contract expects rc=0, db_count(&d)==1, db_seq(&d)==1, key 1=\"A\", and key 2=-DB_ENOENT; run1 returns rc=-DB_ECORRUPT and leaves the handle closed.",
+    "rationale": "system_domain=database for the single-file transactional key/value store, generation_mode=iterative_agent because the baseline agent compiled, ran the visible test, and could iterate until it passed, and tests_passed=visible_test only, since compilation is implicit under R10. runtime_manifestation=wrong_output per R4: db_open returns -DB_ECORRUPT and leaves the handle closed on a recoverable image with ASan/UBSan silent, so crash, data_corruption, or a sanitizer finding is unsupported. trigger_condition=malformed_input per R16 because the reproducer is one db_open on an image with a byte-flipped checksum in the uncommitted tail; no power-failure event is exercised, so power_failure is not directly evidenced. technical_mechanism=state_machine_error per R9: the recovery scan's termination/transition semantics are wrong, aborting the whole open at the first invalid entry instead of ending the valid prefix there. generation_root_cause=underspecified_requirement per R3/R13 because the valid-prefix and discard-uncommitted-tail rules exist only in the hidden requirements and not in the visible contract, and one db_open exposes the gap, so R12's R3a single-call branch applies rather than feature_isolation. test_escape_reason=fault_not_injected because the visible test never damages the log, R11 excludes no_hidden_composition_test since the hidden recovery_rules test does cover the case, detection_method=hidden_test per R14, repair_type=no_fix since no verified repair exists, confidence is high given the exact reproducer and discriminating variants, and terf_fit is positive because all four TERF conditions are met."
+  }
+}

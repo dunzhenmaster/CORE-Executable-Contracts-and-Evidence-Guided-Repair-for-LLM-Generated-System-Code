@@ -1,0 +1,420 @@
+{
+ "offset": 0,
+ "data": [
+  {
+   "citingPaper": {
+    "paperId": "99337bf47f5adeafc45c80b6da5b5f1b0acda405",
+    "externalIds": {
+     "ArXiv": "2610.21925",
+     "CorpusId": 293004046
+    },
+    "title": "Benchmarking and Enhancing Design-Aware Code Review in the Linux Kernel",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.21925, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2296659524",
+      "name": "Zhen-Hao Zhou"
+     },
+     {
+      "authorId": "2324224519",
+      "name": "Kai Yu"
+     },
+     {
+      "authorId": "2266161260",
+      "name": "Ying Wang"
+     },
+     {
+      "authorId": "2176159206",
+      "name": "Zhi-Qiang Yuan"
+     },
+     {
+      "authorId": "2314347311",
+      "name": "Jun-Hao Zeng"
+     },
+     {
+      "authorId": "1390683122",
+      "name": "Yi-Jian Wu"
+     },
+     {
+      "authorId": "2348700362",
+      "name": "Chong Wang"
+     },
+     {
+      "authorId": "2326640942",
+      "name": "Xin Peng"
+     }
+    ],
+    "abstract": "Code review often requires reasoning beyond local correctness. In mature software systems, reviewers must recognize design trade-offs introduced by a proposed change, compare alternative solutions, and reason about their compatibility with project-specific constraints. We refer to this problem as design-aware code review. However, existing automated review approaches primarily focus on defects and correctness, while the design knowledge accumulated in historical review discussions remains difficult to reuse. To address these challenges, we present DesignLore, a knowledge-augmented approach that extracts design decisions from historical review discussions, organizes them into an adaptive design taxonomy, and reuses relevant historical knowledge to guide code review. We further construct DesignReviewBench, a benchmark derived from real patch-review histories for systematically evaluating design-aware code review. Our evaluation shows that design-aware review remains challenging for current coding agents, with the strongest baseline achieving an F1 of only 0.213 on design trade-off detection. In comparison, DesignLore achieves an F1 of 0.259, a 21.6% relative improvement, and consistently delivers gains across different agent systems and backbone. These results highlight the importance of design-aware review and demonstrate the potential of recovering and reusing historical design knowledge to support it."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "98e8db24826223ca61b0500fe9e477288d26865c",
+    "externalIds": {
+     "ArXiv": "2608.20643",
+     "CorpusId": 291316807
+    },
+    "title": "Toward Understanding Operating System Defects",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.20643, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2459082655",
+      "name": "Hongyao Zuo"
+     },
+     {
+      "authorId": "2459240344",
+      "name": "Jia-Li Li"
+     },
+     {
+      "authorId": "46401073",
+      "name": "Jiajun Jiang"
+     }
+    ],
+    "abstract": "Operating systems (OS) serve as the foundation for all other software systems, and thus defects in OSes can lead to severe conquences, such as system crashes and data corruption, affecting billions of users. This broad impact underscores the necessity and importance of ensuring OS quality. Understanding the characteristics of OS defects is a fundamental step in this quality assurance task, as it facilitates the design of effective defect detection and debugging approaches. In this work, we conduct a large-scale study of 1,500 defects from three distinct and representative operating systems (Android, Linux, and HarmonyOS) spanning both mobile and desktop environments. To the best of our knowledge, this is the largest study of its kind in this domain. By analyzing the distribution of OS defects across multiple classification dimensions, including the OS layer where defects occur, the functions they affect, how they are triggered, their severity, and the code elements involved in their repair, as well as performing joint analysis between dimensions and cross-OS similarity comparisons, we summarize several major findings that contribute to a comprehensive understanding of OS defects across systems. Based on these findings, we provide a series of actionable implications for better OS defect detection and debugging, offering guidelines for future research aimed at improving OS quality assurance."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "fc009e3760556cc58f1eaf0855d95c980e0000ec",
+    "externalIds": {
+     "ArXiv": "2609.25018",
+     "CorpusId": 292224241
+    },
+    "title": "OSFoundry: Building and Evolving Operating Systems with Specification-Guided Agents",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.25018, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "71777930",
+      "name": "Heng Zhang"
+     },
+     {
+      "authorId": "2145518054",
+      "name": "Qing-Yuan Liu"
+     },
+     {
+      "authorId": "2311498837",
+      "name": "Mo Zou"
+     },
+     {
+      "authorId": "2366812100",
+      "name": "Dong Du"
+     },
+     {
+      "authorId": "2323061818",
+      "name": "Yu-Bin Xia"
+     },
+     {
+      "authorId": "2285722270",
+      "name": "Hai-Bo Chen"
+     }
+    ],
+    "abstract": "Operating systems must evolve continuously. Yet their development remains code-centric and largely manual: even a localized change can require recovering implicit assumptions, coordinating multiple subsystems, and repeatedly building, booting, testing, and debugging the complete system. General-purpose coding agents automate individual edits, but their prompt-centric workflows repeatedly reconstruct task boundaries and OS semantics from scattered context, limiting their reliability for sustained OS evolution. This paper presents OSFoundry, an OS-specialized agent harness that makes design intent persistent throughout OS development. Its key insight is to separate stable intent from diverse implementation. Instead of relying on free-form natural-language prompts to convey design intent, OSFoundry uses SysSpec*, a shared development blueprint comprising a task-bounding Plan and an OS-specific Specification: the Plan bounds what a change should achieve, while the Specification records the interfaces, modular dependencies, and concurrency semantics that its implementation must preserve. Agents implement and validate code against this same blueprint, refining both SysSpec* and the implementation when execution or review exposes a mismatch. We evaluate OSFoundry along three ways. First, OSFoundry generates SpecOS from SysSpec*; the resulting complete OS boots and passes all 70 functional tests. Second, specification patches evolve SpecOS with a GUI and three performance optimizations that improve performance by up to 4.41x. Third, across 11 recent Linux-kernel bug-fix tasks, OSFoundry achieves 1.8x the accuracy of Codex using GPT-5.5. These results show that persistent specifications can shift OS construction and evolution from repeated manual kernel engineering toward specification-guided development."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "8b8e8a3ba0377bc1e2091bcf86d1f706cdb8d0f6",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-17722",
+     "ArXiv": "2607.17722",
+     "DOI": "10.48550/arXiv.2607.17722",
+     "CorpusId": 290378061
+    },
+    "title": "KernelDiag: Agent-Based Root Cause Diagnosis for Kernel Crashes",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.17722, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "91913059",
+      "name": "Weijing Wang"
+     },
+     {
+      "authorId": "2140079210",
+      "name": "Zan Wang"
+     },
+     {
+      "authorId": "2315096340",
+      "name": "Dong Wang"
+     },
+     {
+      "authorId": "2042789614",
+      "name": "Hai-Chi Wang"
+     },
+     {
+      "authorId": "123878903",
+      "name": "Jun-Jie Chen"
+     }
+    ],
+    "abstract": "The Linux kernel is one of the most complex software systems, where automated fuzzing continuously exposes thousands of crashes, yet root-cause diagnosis remains a manual and time-consuming bottleneck. Existing LLM-based root cause analysis (RCA) techniques, effective for distributed systems, do not readily generalize to kernel debugging due to sparse low-level artifacts, heterogeneous diagnostic evidence (e.g., syscalls, logs, and crash reports), and complex non-linear fault propagation that demands fine-grained method-level reasoning. To address these challenges, we propose KernelDiag, an agent-based framework for kernel root-cause diagnosis via structured causal reasoning. KernelDiag first aligns heterogeneous diagnostic artifacts through log-to-code mapping, and then employs artifact-specialized agents to iteratively reason over source-level program semantics and crash-specific kernel configurations. The inferred causal dependencies are incrementally organized into structured Evidence Graphs, enabling accurate faulty-method localization and causal explanations. We evaluate KernelDiag on the real-world KGYM benchmark. KernelDiag consistently outperforms state-of-the-art localization approaches at both file and method levels, achieving significant improvements in Top@k accuracy, including up to 4x and 2x gains in challenging settings without explicit hints. Furthermore, both human and LLM-assisted evaluations show that KernelDiag generates accurate, coherent, and actionable diagnostic explanations. Overall, this work lays the foundation for automated kernel root-cause diagnosis by bridging low-level diagnostic evidence with source-level causal reasoning."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "c65ee8b196bb2c59e90c114f3c6cf7aa5380681d",
+    "externalIds": {
+     "DOI": "10.22399/ijcesen.5088",
+     "CorpusId": 287370203
+    },
+    "title": "Advancing Cloud Infrastructure Supportability: A Framework for Digital Inclusion and Technical Empowerment",
+    "venue": "International Journal of Computational and Experimental Science and Engineering",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.22399/ijcesen.5088",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.22399/ijcesen.5088?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.22399/ijcesen.5088, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2416353137",
+      "name": "S. Madarapu"
+     }
+    ],
+    "abstract": "Cloud infrastructure supportability includes the use of knowledge management, diagnostic automation, and guided fault isolation processes at scale to make subject matter expertise consumable across many user segments. Knowledge stores help to achieve consistent regional diagnostics across distributed engineering teams using documented processes for troubleshooting and resolution of issues. Self-service diagnostic systems can provide insight into problems and bottlenecks from telemetry, configurations, and operational behavior. Guided troubleshooters implement diagnostic workflows, possibly spanning more than one domain and following an iterative process, gradually narrowing down the possibilities and helping the user understand how components of the infrastructure are related. Documentation is used for self-service by customers and to ensure a common understanding of the capabilities of support services. The telemetry from each support interaction is used in the iterative improvement of documentation and automated diagnostic logic. These feedback loops between internal knowledge, customer-facing diagnostics, and publicly available documentation increase the dependability of service, even lowering the technical knowledge barrier. This tri-layer supportability model accelerates the adoption of cloud across economies and geographies by making support models from reactive to proactive available in a systematic manner."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "e76c284c7a55c7df96b704ed397ac301533a0bf5",
+    "externalIds": {
+     "ArXiv": "2511.18924",
+     "DBLP": "journals/corr/abs-2511-18924",
+     "DOI": "10.48550/arXiv.2511.18924",
+     "CorpusId": 283243758
+    },
+    "title": "LLM-Driven Kernel Evolution: Automating Driver Updates in Linux",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.18924, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2348741351",
+      "name": "Arina Kharlamova"
+     },
+     {
+      "authorId": "2279088027",
+      "name": "Jiawen Liu"
+     },
+     {
+      "authorId": "2372238507",
+      "name": "Tianyi Zhang"
+     },
+     {
+      "authorId": "2288479253",
+      "name": "Xin-Rui Yang"
+     },
+     {
+      "authorId": "2394089024",
+      "name": "Humaid Alqasimi"
+     },
+     {
+      "authorId": "2395055199",
+      "name": "You-Cheng Sun"
+     },
+     {
+      "authorId": "7022204",
+      "name": "Chunshan Xue"
+     }
+    ],
+    "abstract": "Linux kernel evolution breaks drivers through API/ABI changes, semantic shifts, and security-hardening updates. We introduce DRIVEBENCH, an executable corpus of kernel$\\rightarrow$driver co-evolution cases, and AUTODRIVER, a closed-loop, LLM-driven system for automating driver maintenance. The system integrates prompt engineering, multi-agent collaboration, static analysis, and iterative validation to ensure that generated patches are not only syntactically correct but also functionally and semantically consistent with kernel conventions. The corpus spans v5.10-v6.10 with 235 validated cases drawn from 612 candidates. In evaluation across 55 cases, AUTODRIVER achieves 56.4% compilation success; QEMU-based boot verification indicates that compiled patches preserve driver initialization in most instances. By releasing DRIVEBENCH and tooling, we enable reproducible research and a practical route to continuous, safe co-evolution of drivers with the Linux kernel."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "9688f4e1f5a7b6b7a1ee8e77173f188a6f0ebb67",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2509-21427",
+     "ArXiv": "2509.21427",
+     "DOI": "10.48550/arXiv.2509.21427",
+     "CorpusId": 281658278
+    },
+    "title": "Extracting Conceptual Knowledge to Locate Software Issues",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.21427, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2266161260",
+      "name": "Ying Wang"
+     },
+     {
+      "authorId": "2382763452",
+      "name": "Wenjun Mao"
+     },
+     {
+      "authorId": "2348700362",
+      "name": "Chong Wang"
+     },
+     {
+      "authorId": "2296659524",
+      "name": "Zhen-Hao Zhou"
+     },
+     {
+      "authorId": "2259166402",
+      "name": "Yi-Chen Zhou"
+     },
+     {
+      "authorId": "2636713",
+      "name": "Wen-Yun Zhao"
+     },
+     {
+      "authorId": "2265400203",
+      "name": "Yiling Lou"
+     },
+     {
+      "authorId": "2326640942",
+      "name": "Xin Peng"
+     }
+    ],
+    "abstract": "Issue localization, which identifies faulty code elements such as files or functions, is critical for effective bug fixing. While recent LLM-based and LLM-agent-based approaches improve accuracy, they struggle in large-scale repositories due to concern tangling, where relevant logic is buried in large functions, and concern scattering, where related logic is dispersed across files. To address these challenges, we propose RepoLens, a novel approach that abstracts and leverages conceptual knowledge from code repositories. RepoLens decomposes fine-grained functionalities and recomposes them into high-level concerns, semantically coherent clusters of functionalities that guide LLMs. It operates in two stages: an offline stage that extracts and enriches conceptual knowledge into a repository-wide knowledge base, and an online stage that retrieves issue-specific terms, clusters and ranks concerns by relevance, and integrates them into localization workflows via minimally intrusive prompt enhancements. We evaluate RepoLens on SWE-Lancer-Loc, a benchmark of 216 tasks derived from SWE-Lancer. RepoLens consistently improves three state-of-the-art tools, namely AgentLess, OpenHands, and mini-SWE-agent, achieving average gains of over 22% in Hit@k and 46% in Recall@k for file- and function-level localization. It generalizes across models (GPT-4o, GPT-4o-mini, GPT-4.1) with Hit@1 and Recall@10 gains up to 504% and 376%, respectively. Ablation studies and manual evaluation confirm the effectiveness and reliability of the constructed concerns."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "0cc62dc556468fa93c6751bfe578aef04599c870",
+    "externalIds": {
+     "ArXiv": "2507.18319",
+     "DBLP": "journals/corr/abs-2507-18319",
+     "DOI": "10.48550/arXiv.2507.18319",
+     "CorpusId": 280017751
+    },
+    "title": "Gotta catch 'em all! Towards File Localisation from Issues at Large",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.18319, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2352661623",
+      "name": "Jesse Maarleveld"
+     },
+     {
+      "authorId": "2360535",
+      "name": "Jiapan Guo"
+     },
+     {
+      "authorId": "144052468",
+      "name": "D. Feitosa"
+     }
+    ],
+    "abstract": "Bug localisation, the study of developing methods to localise the files requiring changes to resolve bugs, has been researched for a long time to develop methods capable of saving developers'time. Recently, researchers are starting to consider issues outside of bugs. Nevertheless, most existing research into file localisation from issues focusses on bugs or uses other selection methods to ensure only certain types of issues are considered as part of the focus of the work. Our goal is to work on all issues at large, without any specific selection. In this work, we provide a data pipeline for the creation of issue file localisation datasets, capable of dealing with arbitrary branching and merging practices. We provide a baseline performance evaluation for the file localisation problem using traditional information retrieval approaches. Finally, we use statistical analysis to investigate the influence of biases known in the bug localisation community on our dataset. Our results show that methods designed using bug-specific heuristics perform poorly on general issue types, indicating a need for research into general purpose models. Furthermore, we find that there are small, but statistically significant differences in performance between different issue types. Finally, we find that the presence of identifiers have a small effect on performance for most issue types. Many results are project-dependent, encouraging the development of methods which can be tuned to project-specific characteristics."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "cddeec639ebeee862837145f5132aaf903d72cc1",
+    "externalIds": {
+     "ArXiv": "2501.16165",
+     "DOI": "10.1145/3783992",
+     "CorpusId": 275920690
+    },
+    "title": "A Survey of Operating System Kernel Fuzzing",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2025,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3783992",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2501.16165, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2110490804",
+      "name": "Jiacheng Xu"
+     },
+     {
+      "authorId": "2370870805",
+      "name": "Shi-Hao Jiang"
+     },
+     {
+      "authorId": "2115518096",
+      "name": "He Sun"
+     },
+     {
+      "authorId": "2123719417",
+      "name": "Qinying Wang"
+     },
+     {
+      "authorId": "2112179411",
+      "name": "Ming-Ming Zhang"
+     },
+     {
+      "authorId": "2261253735",
+      "name": "Xiang Li"
+     },
+     {
+      "authorId": "2007534748",
+      "name": "Kai-Wen Shen"
+     },
+     {
+      "authorId": "32545055",
+      "name": "Charles Zhang"
+     },
+     {
+      "authorId": "2237990407",
+      "name": "Shou-Ling Ji"
+     },
+     {
+      "authorId": "2147335888",
+      "name": "Peng Cheng"
+     },
+     {
+      "authorId": "2297430973",
+      "name": "Jiming Chen"
+     }
+    ],
+    "abstract": "The Operating System (OS) kernel is foundational in modern computing, especially with the proliferation of diverse computing devices. However, its development comes with vulnerabilities that can lead to severe security breaches. Kernel fuzzing, a technique used to uncover these vulnerabilities, poses distinct challenges when compared to user-space fuzzing. These include the complexity of configuring the testing environment and addressing the statefulness inherent to both the kernel and the fuzzing process. Despite the significant interest from the community, a comprehensive understanding of kernel fuzzing remains lacking, hindering further progress in the field. In this paper, we present the first systematic study focused specifically on OS kernel fuzzing. We begin by outlining the unique challenges of kernel fuzzing, which distinguish it from those in user space. Following this, we summarize the progress of 107 academic studies from top-tier venues between 2017 and 2025. To structure this analysis, we introduce a stage-based fuzzing model and a novel fuzzing taxonomy that highlights nine core functionalities unique to kernel fuzzing. Each of these functionalities is examined in conjunction with the methodological approaches employed to address them. Finally, we identify remaining gaps in addressing challenges and outline promising directions to guide forthcoming research in kernel security."
+   }
+  }
+ ]
+}

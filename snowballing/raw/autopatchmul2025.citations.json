@@ -1,0 +1,246 @@
+{
+ "offset": 0,
+ "data": [
+  {
+   "citingPaper": {
+    "paperId": "bb561eae77751aeeef93b0000d16360394f4a985",
+    "externalIds": {
+     "DOI": "10.1145/3832783.3834497",
+     "CorpusId": 292700177
+    },
+    "title": "Top-Down Multi-agent LLM System with Runtime Data for MISRA C Violation Detection",
+    "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3832783.3834497?download=true",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3832783.3834497?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3832783.3834497, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2116051256",
+      "name": "Ahcheong Lee"
+     },
+     {
+      "authorId": "2508867998",
+      "name": "Yeongbin Kang"
+     },
+     {
+      "authorId": "2508886818",
+      "name": "Se-Chang Jang"
+     },
+     {
+      "authorId": "2450571143",
+      "name": "Heechan Yang"
+     },
+     {
+      "authorId": "1768496",
+      "name": "Moonzoo Kim"
+     }
+    ],
+    "abstract": "Ensuring MISRA C compliance is crucial for the safety and reliability of embedded software. For this purpose, industries utilize static rule checkers but suffer high ratios of both missed violations and false alarms. Although companies also try to utilize LLMs for this purpose, existing LLM-based approaches have suboptimal performance for large, complex programs. We introduce LASIK, the world-first top-down multi-agent LLM compliance-checking framework for MISRA C, which combines on-demand repository-level context provision with runtime execution evidence. This design enables LASIK to report more true violations than state-of-the-art static analyzers and a naive vanilla LLM approach, while maintaining a low false positive ratio. Our evaluation on 10 embedded projects shows that LASIK detects 1.3-2.7 times more true violations than the static analyzers and the vanilla LLM approach, while achieving the lowest false alarm ratio (26.7%). Furthermore, on an industrial software developed by VPlusLab Inc., LASIK detects up to 2.1 times more true violations with a low false alarm rate (i.e., 10.8%) than the baseline techniques."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "dc5a8b0c81910f925a7a343bc666e8bbb25e8b2a",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-14903",
+     "ArXiv": "2607.14903",
+     "DOI": "10.48550/arXiv.2607.14903",
+     "CorpusId": 290216890
+    },
+    "title": "FirmPilot: Evidence-Guided Multi-Agent Environment Recovery for IoT Firmware Rehosting",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.14903, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2326806373",
+      "name": "Yan-Bing Shen"
+     },
+     {
+      "authorId": "2269595788",
+      "name": "Fan Zhang"
+     },
+     {
+      "authorId": "2267825746",
+      "name": "Haitao Xu"
+     }
+    ],
+    "abstract": "Firmware rehosting executes firmware images in emulated environments such as QEMU to enable scalable dynamic analysis of Internet of Things (IoT) devices. In practice, rehosting pipelines remain fragile across diverse real-world firmware images, as reaching an externally observable execution state depends on tightly coupled artifacts spanning boot scripts, persistent configuration (e.g., NVRAM-like key-value state), and network setup. Template-driven frameworks often fail to accommodate long-tail vendor conventions, while unconstrained use of large language models (LLMs) risks unsupported modifications and irreproducible executions. We introduce FirmPilot, an evidence-guided multi-agent framework for environment recovery in firmware rehosting. FirmPilot reformulates rehosting as iterative environment reconstruction in which a search agent grounds decisions through similarity-based retrieval, a planner coordinates execution-accepted transitions, and specialized agents recover filesystem/init artifacts, persistent state, and network exposure. Through repeated execution and evidence-grounded artifact deltas, the system resolves cross-layer dependencies across boot, state, and networking that otherwise prevent firmware executions from reaching a stable, externally reachable state in emulation. Evaluated on the large-scale, real-world LFwC firmware corpus, FirmPilot improves web-service reachability over FirmAE from 25.49% to 52.39% and network reachability from 39.30% to 71.93%. The resulting rehosts raise the average number of detected services per firmware from 0.86 to 1.62 and support downstream analysis workflows, including RouterSploit interaction and protocol-aware fuzzing over recovered service surfaces. The evaluation shows that evidence- and feedback-grounded agent coordination improves rehosting success, service recovery, and downstream utility in automated firmware rehosting."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "2ced6b7e60a71536d486b23ca927183c933c8bab",
+    "externalIds": {
+     "DBLP": "journals/ese/PatcasM26",
+     "DOI": "10.1007/s10664-026-10858-8",
+     "CorpusId": 287458129
+    },
+    "title": "An evaluation study of large language models for addressing code quality issues",
+    "venue": "Empirical Software Engineering",
+    "year": 2026,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007/s10664-026-10858-8.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10664-026-10858-8?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10664-026-10858-8, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2337394157",
+      "name": "Rares-Danut Patcas"
+     },
+     {
+      "authorId": "2317105776",
+      "name": "Simona Motogna"
+     }
+    ],
+    "abstract": "This empirical study investigates how state-of-the-art Large Language Models (LLMs) can automatically resolve code issues identified by SonarQube, a widely used static analysis tool. As automated maintenance becomes more common, combining AI models with rule-based analysis offers a promising approach to improving code quality. We compare six LLMs, including GPT-4o, Gemini 2.0 Flash, Claude 3 Opus, Mistral Large, Grok 3, and Deep-Seek V3, in performing automated code repair. Using a unified prompt strategy, SonarQube issues are mapped into structured prompts, and LLM-generated fixes replace affected functions in the source code. We evaluate repairs based on syntactic correctness, reduction in SonarQube reported issues, and introduce the Static Repair Success Rate (SRSR), a strict metric that measures the proportion of syntactically valid repairs that resolve all original issues without introducing new ones, followed by a semantic analysis to assess whether the repaired code preserved the intended program behavior. Overall, the average reduction in SonarQube-reported issues, calculated across all models and projects, was about 36.02%. The best result for a single project was achieved by the Grok 3 model, which reduced issues by 71.54%. These findings suggest that LLMs can enhance automated refactoring and help reduce static analysis–reported issues. They offer insights for integrating AI into development workflows, helping companies streamline maintenance, reduce technical debt, and sustain high code quality."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "e6c815ce61a04af385b45a87ff56585d2a1bd8a8",
+    "externalIds": {
+     "ArXiv": "2604.10800",
+     "DBLP": "journals/corr/abs-2604-10800",
+     "DOI": "10.48550/arXiv.2604.10800",
+     "CorpusId": 287432264
+    },
+    "title": "Verify Before You Fix: Agentic Execution Grounding for Trustworthy Cross-Language Code Analysis",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.10800, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2360173319",
+      "name": "Jugal Gajjar"
+     }
+    ],
+    "abstract": "Learned classifiers deployed in agentic pipelines face a fundamental reliability problem: predictions are probabilistic inferences, not verified conclusions, and acting on them without grounding in observable evidence leads to compounding failures across downstream stages. Software vulnerability analysis makes this cost concrete and measurable. We address this through a unified cross-language vulnerability lifecycle framework built around three LLM-driven reasoning stages-hybrid structural-semantic detection, execution-grounded agentic validation, and validation-aware iterative repair-governed by a strict invariant: no repair action is taken without execution-based confirmation of exploitability. Cross-language generalization is achieved via a Universal Abstract Syntax Tree (uAST) normalizing Java, Python, and C++ into a shared structural schema, combined with a hybrid fusion of GraphSAGE and Qwen2.5-Coder-1.5B embeddings through learned two-way gating, whose per-sample weights provide intrinsic explainability at no additional cost. The framework achieves 89.84-92.02% intra-language detection accuracy and 74.43-80.12% zero-shot cross-language F1, resolving 69.74% of vulnerabilities end-to-end at a 12.27% total failure rate. Ablations establish necessity: removing uAST degrades cross-language F1 by 23.42%, while disabling validation increases unnecessary repairs by 131.7%. These results demonstrate that execution-grounded closed-loop reasoning is a principled and practically deployable mechanism for trustworthy LLM-driven agentic AI."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "2479c38c94003be62d80dd22442262a3b42afd0f",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2604-03851",
+     "ArXiv": "2604.03851",
+     "DOI": "10.48550/arXiv.2604.03851",
+     "CorpusId": 287199818
+    },
+    "title": "Beyond Crash-to-Patch: Patch Evolution for Linux Kernel Repair",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.03851, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2277930332",
+      "name": "Lu-Yao Bai"
+     },
+     {
+      "authorId": "2301051936",
+      "name": "K. Alghythee"
+     },
+     {
+      "authorId": "2268234250",
+      "name": "Hang Zhang"
+     },
+     {
+      "authorId": "2268236723",
+      "name": "Xiao-Guang Wang"
+     }
+    ],
+    "abstract": "Linux kernel bug repair is typically approached as a direct mapping from crash reports to code patches. In practice, however, kernel fixes undergo iterative revision on mailing lists before acceptance, with reviewer feedback shaping correctness, concurrency handling, and API compliance. This iterative refinement process encodes valuable repair knowledge that existing automated approaches overlook. We present a large-scale study of kernel patch evolution, reconstructing 6946 syzbot-linked bug-fix lifecycles that connect crash reports, reproducers, mailing-list discussions, revision histories, and merged fixes. Our analysis confirms that accepted repairs are frequently non-local and governed by reviewer-enforced constraints not present in bug reports. Building on these insights, we develop PatchAdvisor, a repair framework that integrates retrieval-based memory with a fine-tuned diagnostic advisor to guide a coding agent toward reviewer-aligned patches. Evaluation on temporally held-out syzbot cases demonstrates that leveraging patch-evolution history yields measurable gains in both reviewer-aligned refinement signals and end-to-end repair quality compared to unguided and retrieval-only baselines."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "92435ccde5d16bdcbd0eee43ccee1ce34f154fe4",
+    "externalIds": {
+     "ArXiv": "2603.05207",
+     "DBLP": "journals/corr/abs-2603-05207",
+     "DOI": "10.1145/3770855.3818007",
+     "CorpusId": 286255897
+    },
+    "title": "Core-based Hierarchies for Efficient GraphRAG",
+    "venue": "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2",
+    "year": 2026,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3770855.3818007",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.05207, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "40029133",
+      "name": "Jakir Hossain"
+     },
+     {
+      "authorId": "152297804",
+      "name": "Ahmet Erdem Sariyuce"
+     }
+    ],
+    "abstract": "Retrieval-Augmented Generation (RAG) enhances large language models by incorporating external knowledge. However, existing vector-based methods often fail on global sensemaking tasks that require reasoning across many documents. GraphRAG addresses this by organizing documents into a knowledge graph with hierarchical communities that can be recursively summarized. Current GraphRAG approaches rely on Leiden clustering for community detection, but we prove that on sparse knowledge graphs, where average degree is constant and most nodes have low degree, modularity optimization admits exponentially many near-optimal partitions, making Leiden-based communities inherently non-reproducible. To address this, we propose replacing Leiden with k-core decomposition, which yields a deterministic, density-aware hierarchy in linear time. We introduce a set of lightweight heuristics that leverage the k-core hierarchy to construct size-bounded, connectivity-preserving communities for retrieval and summarization, along with a token-budget–aware sampling strategy that reduces LLM costs. We evaluate our methods on real-world datasets including financial earnings transcripts, news articles, and podcasts, using three LLMs for answer generation and five independent LLM judges for head-to-head evaluation. Across datasets and models, our approach consistently improves answer comprehensiveness and diversity while reducing token usage, demonstrating that k-core-based GraphRAG is an effective and efficient framework for global sensemaking."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "36c6c09ff41594470ee5c3f99e0cffa90b4daa6f",
+    "externalIds": {
+     "ArXiv": "2510.01654",
+     "DBLP": "conf/icdm/KhuranaJ25",
+     "DOI": "10.1109/ICDMW69685.2025.00151",
+     "CorpusId": 281724901
+    },
+    "title": "SoK: Measuring what Matters for Closed-Loop Security Agents",
+    "venue": "2025 IEEE International Conference on Data Mining Workshops (ICDMW)",
+    "year": 2025,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2510.01654",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.01654, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2383308405",
+      "name": "Mudita Khurana"
+     },
+     {
+      "authorId": "2383877198",
+      "name": "Raunak Jain"
+     }
+    ],
+    "abstract": "Cybersecurity is a relentless arms race, with AI driven offensive systems evolving faster than traditional defenses can adapt. Research and tooling remain fragmented across isolated defensive functions, creating blind spots that adversaries exploit. Autonomous agents capable of integrating, exploit confirmation, remediation, and validation into a single closed loop offer promise, but the field lacks three essentials: a framework defining the agentic capabilities of security systems across security life cycle, a principled method for evaluating closed loop agents, and a benchmark for measuring their performance in practice. We introduce CLASP-the Closed-Loop Autonomous Security Performance framework which aligns the security lifecycle (reconnaissance, exploitation, root cause analysis, patch synthesis, validation) with core agentic capabilities (planning, tool use, memory, reasoning, reflection & perception) providing a common vocabulary and rubric for assessing agentic capabilities in security tasks. By applying CLASP to 21 representative works, we map where systems demonstrate strengths, and where capability gaps persist. We then define the Closed-Loop Capability (CLC) Score, a composite metric quantifying both degree of loop closure and operational effectiveness, and outline the requirements for a closed loop benchmark. Together, CLASP and the CLC Score, provide the vocabulary, diagnostics, and measurements needed to advance both function level performance and measure closed loop security agents."
+   }
+  }
+ ]
+}

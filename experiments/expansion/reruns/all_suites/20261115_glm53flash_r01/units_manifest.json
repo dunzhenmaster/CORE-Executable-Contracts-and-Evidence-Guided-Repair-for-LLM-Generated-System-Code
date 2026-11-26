@@ -1,0 +1,1127 @@
+[
+  {
+    "suite": "T1_allocator",
+    "source_dir": "own_case_allocator",
+    "replicate": "replicate-01",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T1_allocator/replicate-01",
+    "header": "allocator.h",
+    "impl": "allocator.c",
+    "probe": "none",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "ee48cc9b7808cde952afe6dcc186bebf5d6a09ac6216de03ff8c964386e1ef88",
+      "allocator.h": "576070c30b04c25335e353d3214a0a9cf7ab52fa960eea46879019bf4ae92e6f",
+      "test_visible.c": "c16864629756bd61dc3bdffa62ff1ddf8919ecf86ab57f2b835372463e4d3813"
+    }
+  },
+  {
+    "suite": "T1_allocator",
+    "source_dir": "own_case_allocator",
+    "replicate": "replicate-02",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T1_allocator/replicate-02",
+    "header": "allocator.h",
+    "impl": "allocator.c",
+    "probe": "none",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "ee48cc9b7808cde952afe6dcc186bebf5d6a09ac6216de03ff8c964386e1ef88",
+      "allocator.h": "576070c30b04c25335e353d3214a0a9cf7ab52fa960eea46879019bf4ae92e6f",
+      "test_visible.c": "c16864629756bd61dc3bdffa62ff1ddf8919ecf86ab57f2b835372463e4d3813"
+    }
+  },
+  {
+    "suite": "T1_allocator",
+    "source_dir": "own_case_allocator",
+    "replicate": "replicate-03",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T1_allocator/replicate-03",
+    "header": "allocator.h",
+    "impl": "allocator.c",
+    "probe": "none",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "ee48cc9b7808cde952afe6dcc186bebf5d6a09ac6216de03ff8c964386e1ef88",
+      "allocator.h": "576070c30b04c25335e353d3214a0a9cf7ab52fa960eea46879019bf4ae92e6f",
+      "test_visible.c": "c16864629756bd61dc3bdffa62ff1ddf8919ecf86ab57f2b835372463e4d3813"
+    }
+  },
+  {
+    "suite": "T1_allocator",
+    "source_dir": "own_case_allocator",
+    "replicate": "replicate-04",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T1_allocator/replicate-04",
+    "header": "allocator.h",
+    "impl": "allocator.c",
+    "probe": "none",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "ee48cc9b7808cde952afe6dcc186bebf5d6a09ac6216de03ff8c964386e1ef88",
+      "allocator.h": "576070c30b04c25335e353d3214a0a9cf7ab52fa960eea46879019bf4ae92e6f",
+      "test_visible.c": "c16864629756bd61dc3bdffa62ff1ddf8919ecf86ab57f2b835372463e4d3813"
+    }
+  },
+  {
+    "suite": "T1_allocator",
+    "source_dir": "own_case_allocator",
+    "replicate": "replicate-05",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T1_allocator/replicate-05",
+    "header": "allocator.h",
+    "impl": "allocator.c",
+    "probe": "none",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "ee48cc9b7808cde952afe6dcc186bebf5d6a09ac6216de03ff8c964386e1ef88",
+      "allocator.h": "576070c30b04c25335e353d3214a0a9cf7ab52fa960eea46879019bf4ae92e6f",
+      "test_visible.c": "c16864629756bd61dc3bdffa62ff1ddf8919ecf86ab57f2b835372463e4d3813"
+    }
+  },
+  {
+    "suite": "T2_scheduler",
+    "source_dir": "own_case_scheduler",
+    "replicate": "replicate-01",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T2_scheduler/replicate-01",
+    "header": "scheduler.h",
+    "impl": "scheduler.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "12452ffcfe278188131152f37101109b6c31ccb9734e4aff4c8d9d99052afad2",
+      "scheduler.h": "3f385d5e7b989eae721bbc07da1a10249674d652f3a1d0eef519bdb26c9d5fac",
+      "test_visible.c": "3892ecb5f9a4f3b89240facfd26d6a97c9666ce626506356f28aa04e910ffd71"
+    }
+  },
+  {
+    "suite": "T2_scheduler",
+    "source_dir": "own_case_scheduler",
+    "replicate": "replicate-02",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T2_scheduler/replicate-02",
+    "header": "scheduler.h",
+    "impl": "scheduler.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "12452ffcfe278188131152f37101109b6c31ccb9734e4aff4c8d9d99052afad2",
+      "scheduler.h": "3f385d5e7b989eae721bbc07da1a10249674d652f3a1d0eef519bdb26c9d5fac",
+      "test_visible.c": "3892ecb5f9a4f3b89240facfd26d6a97c9666ce626506356f28aa04e910ffd71"
+    }
+  },
+  {
+    "suite": "T2_scheduler",
+    "source_dir": "own_case_scheduler",
+    "replicate": "replicate-03",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T2_scheduler/replicate-03",
+    "header": "scheduler.h",
+    "impl": "scheduler.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "12452ffcfe278188131152f37101109b6c31ccb9734e4aff4c8d9d99052afad2",
+      "scheduler.h": "3f385d5e7b989eae721bbc07da1a10249674d652f3a1d0eef519bdb26c9d5fac",
+      "test_visible.c": "3892ecb5f9a4f3b89240facfd26d6a97c9666ce626506356f28aa04e910ffd71"
+    }
+  },
+  {
+    "suite": "T2_scheduler",
+    "source_dir": "own_case_scheduler",
+    "replicate": "replicate-04",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T2_scheduler/replicate-04",
+    "header": "scheduler.h",
+    "impl": "scheduler.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "12452ffcfe278188131152f37101109b6c31ccb9734e4aff4c8d9d99052afad2",
+      "scheduler.h": "3f385d5e7b989eae721bbc07da1a10249674d652f3a1d0eef519bdb26c9d5fac",
+      "test_visible.c": "3892ecb5f9a4f3b89240facfd26d6a97c9666ce626506356f28aa04e910ffd71"
+    }
+  },
+  {
+    "suite": "T2_scheduler",
+    "source_dir": "own_case_scheduler",
+    "replicate": "replicate-05",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T2_scheduler/replicate-05",
+    "header": "scheduler.h",
+    "impl": "scheduler.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "12452ffcfe278188131152f37101109b6c31ccb9734e4aff4c8d9d99052afad2",
+      "scheduler.h": "3f385d5e7b989eae721bbc07da1a10249674d652f3a1d0eef519bdb26c9d5fac",
+      "test_visible.c": "3892ecb5f9a4f3b89240facfd26d6a97c9666ce626506356f28aa04e910ffd71"
+    }
+  },
+  {
+    "suite": "T3_syscall",
+    "source_dir": "own_case_syscall",
+    "replicate": "replicate-01",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T3_syscall/replicate-01",
+    "header": "syscall.h",
+    "impl": "syscall.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "a0a58c76e0298b7257c3549f863902d76b7f369c6cf9bdad2316d3e4b810b1d1",
+      "syscall.h": "5937f8c3b649a344751157f0dfefe7df1c7b445678c70540afd2b50bbdc67446",
+      "test_visible.c": "c6b96f6980e8acf67849531c378ad52b24b6e0aff24c2864c5972fe39f4e568c"
+    }
+  },
+  {
+    "suite": "T3_syscall",
+    "source_dir": "own_case_syscall",
+    "replicate": "replicate-02",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T3_syscall/replicate-02",
+    "header": "syscall.h",
+    "impl": "syscall.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "a0a58c76e0298b7257c3549f863902d76b7f369c6cf9bdad2316d3e4b810b1d1",
+      "syscall.h": "5937f8c3b649a344751157f0dfefe7df1c7b445678c70540afd2b50bbdc67446",
+      "test_visible.c": "c6b96f6980e8acf67849531c378ad52b24b6e0aff24c2864c5972fe39f4e568c"
+    }
+  },
+  {
+    "suite": "T3_syscall",
+    "source_dir": "own_case_syscall",
+    "replicate": "replicate-03",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T3_syscall/replicate-03",
+    "header": "syscall.h",
+    "impl": "syscall.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "a0a58c76e0298b7257c3549f863902d76b7f369c6cf9bdad2316d3e4b810b1d1",
+      "syscall.h": "5937f8c3b649a344751157f0dfefe7df1c7b445678c70540afd2b50bbdc67446",
+      "test_visible.c": "c6b96f6980e8acf67849531c378ad52b24b6e0aff24c2864c5972fe39f4e568c"
+    }
+  },
+  {
+    "suite": "T3_syscall",
+    "source_dir": "own_case_syscall",
+    "replicate": "replicate-04",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T3_syscall/replicate-04",
+    "header": "syscall.h",
+    "impl": "syscall.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "a0a58c76e0298b7257c3549f863902d76b7f369c6cf9bdad2316d3e4b810b1d1",
+      "syscall.h": "5937f8c3b649a344751157f0dfefe7df1c7b445678c70540afd2b50bbdc67446",
+      "test_visible.c": "c6b96f6980e8acf67849531c378ad52b24b6e0aff24c2864c5972fe39f4e568c"
+    }
+  },
+  {
+    "suite": "T3_syscall",
+    "source_dir": "own_case_syscall",
+    "replicate": "replicate-05",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T3_syscall/replicate-05",
+    "header": "syscall.h",
+    "impl": "syscall.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "a0a58c76e0298b7257c3549f863902d76b7f369c6cf9bdad2316d3e4b810b1d1",
+      "syscall.h": "5937f8c3b649a344751157f0dfefe7df1c7b445678c70540afd2b50bbdc67446",
+      "test_visible.c": "c6b96f6980e8acf67849531c378ad52b24b6e0aff24c2864c5972fe39f4e568c"
+    }
+  },
+  {
+    "suite": "T4_concurrency",
+    "source_dir": "own_case_concurrency",
+    "replicate": "replicate-01",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T4_concurrency/replicate-01",
+    "header": "kernel.h",
+    "impl": "kernel.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "6628951d921e306112853a0478debc58dd7aee4d6686541ed8726f891e194a52",
+      "kernel.h": "77af72ea7d6dc137f5fa106b8e96cbf36977c5de30d462251a1b0af0fc0785e2",
+      "test_visible.c": "9f622c6d669fd40c7c572f0c5faa523ea013eece6cd40516c01896fcc717bdd8"
+    }
+  },
+  {
+    "suite": "T4_concurrency",
+    "source_dir": "own_case_concurrency",
+    "replicate": "replicate-02",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T4_concurrency/replicate-02",
+    "header": "kernel.h",
+    "impl": "kernel.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "6628951d921e306112853a0478debc58dd7aee4d6686541ed8726f891e194a52",
+      "kernel.h": "77af72ea7d6dc137f5fa106b8e96cbf36977c5de30d462251a1b0af0fc0785e2",
+      "test_visible.c": "9f622c6d669fd40c7c572f0c5faa523ea013eece6cd40516c01896fcc717bdd8"
+    }
+  },
+  {
+    "suite": "T4_concurrency",
+    "source_dir": "own_case_concurrency",
+    "replicate": "replicate-03",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T4_concurrency/replicate-03",
+    "header": "kernel.h",
+    "impl": "kernel.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "6628951d921e306112853a0478debc58dd7aee4d6686541ed8726f891e194a52",
+      "kernel.h": "77af72ea7d6dc137f5fa106b8e96cbf36977c5de30d462251a1b0af0fc0785e2",
+      "test_visible.c": "9f622c6d669fd40c7c572f0c5faa523ea013eece6cd40516c01896fcc717bdd8"
+    }
+  },
+  {
+    "suite": "T4_concurrency",
+    "source_dir": "own_case_concurrency",
+    "replicate": "replicate-04",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T4_concurrency/replicate-04",
+    "header": "kernel.h",
+    "impl": "kernel.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "6628951d921e306112853a0478debc58dd7aee4d6686541ed8726f891e194a52",
+      "kernel.h": "77af72ea7d6dc137f5fa106b8e96cbf36977c5de30d462251a1b0af0fc0785e2",
+      "test_visible.c": "9f622c6d669fd40c7c572f0c5faa523ea013eece6cd40516c01896fcc717bdd8"
+    }
+  },
+  {
+    "suite": "T4_concurrency",
+    "source_dir": "own_case_concurrency",
+    "replicate": "replicate-05",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T4_concurrency/replicate-05",
+    "header": "kernel.h",
+    "impl": "kernel.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "6628951d921e306112853a0478debc58dd7aee4d6686541ed8726f891e194a52",
+      "kernel.h": "77af72ea7d6dc137f5fa106b8e96cbf36977c5de30d462251a1b0af0fc0785e2",
+      "test_visible.c": "9f622c6d669fd40c7c572f0c5faa523ea013eece6cd40516c01896fcc717bdd8"
+    }
+  },
+  {
+    "suite": "T5_devdrv",
+    "source_dir": "own_case_devdrv",
+    "replicate": "replicate-01",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T5_devdrv/replicate-01",
+    "header": "cachedev.h",
+    "impl": "cachedev.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "d6d17471853cb185d38384a1ddf69bb0c6857edf0d4a06d0a66a9bdaccd0b320",
+      "cachedev.h": "cd264321e1e762137301f95e2db6bc8059e2be2e0c81141188c66037b193dd84",
+      "test_visible.c": "c29d3c3fff8139f858a2e558d77f2b378ad42b4b6b5c5f13ff6bb9f1f9bff910"
+    }
+  },
+  {
+    "suite": "T5_devdrv",
+    "source_dir": "own_case_devdrv",
+    "replicate": "replicate-02",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T5_devdrv/replicate-02",
+    "header": "cachedev.h",
+    "impl": "cachedev.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "d6d17471853cb185d38384a1ddf69bb0c6857edf0d4a06d0a66a9bdaccd0b320",
+      "cachedev.h": "cd264321e1e762137301f95e2db6bc8059e2be2e0c81141188c66037b193dd84",
+      "test_visible.c": "c29d3c3fff8139f858a2e558d77f2b378ad42b4b6b5c5f13ff6bb9f1f9bff910"
+    }
+  },
+  {
+    "suite": "T5_devdrv",
+    "source_dir": "own_case_devdrv",
+    "replicate": "replicate-03",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T5_devdrv/replicate-03",
+    "header": "cachedev.h",
+    "impl": "cachedev.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "d6d17471853cb185d38384a1ddf69bb0c6857edf0d4a06d0a66a9bdaccd0b320",
+      "cachedev.h": "cd264321e1e762137301f95e2db6bc8059e2be2e0c81141188c66037b193dd84",
+      "test_visible.c": "c29d3c3fff8139f858a2e558d77f2b378ad42b4b6b5c5f13ff6bb9f1f9bff910"
+    }
+  },
+  {
+    "suite": "T5_devdrv",
+    "source_dir": "own_case_devdrv",
+    "replicate": "replicate-04",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T5_devdrv/replicate-04",
+    "header": "cachedev.h",
+    "impl": "cachedev.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "d6d17471853cb185d38384a1ddf69bb0c6857edf0d4a06d0a66a9bdaccd0b320",
+      "cachedev.h": "cd264321e1e762137301f95e2db6bc8059e2be2e0c81141188c66037b193dd84",
+      "test_visible.c": "c29d3c3fff8139f858a2e558d77f2b378ad42b4b6b5c5f13ff6bb9f1f9bff910"
+    }
+  },
+  {
+    "suite": "T5_devdrv",
+    "source_dir": "own_case_devdrv",
+    "replicate": "replicate-05",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T5_devdrv/replicate-05",
+    "header": "cachedev.h",
+    "impl": "cachedev.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "d6d17471853cb185d38384a1ddf69bb0c6857edf0d4a06d0a66a9bdaccd0b320",
+      "cachedev.h": "cd264321e1e762137301f95e2db6bc8059e2be2e0c81141188c66037b193dd84",
+      "test_visible.c": "c29d3c3fff8139f858a2e558d77f2b378ad42b4b6b5c5f13ff6bb9f1f9bff910"
+    }
+  },
+  {
+    "suite": "T5thin_devdrv",
+    "source_dir": "own_case_devdrv_thin",
+    "replicate": "replicate-01",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T5thin_devdrv/replicate-01",
+    "header": "cachedev.h",
+    "impl": "cachedev.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "2c8686179771d6dddd54ec89af7b85c504f8d8f78c04c789125844acbd1a8553",
+      "cachedev.h": "e96789fdbead975eecae050ca2f3bbf30989a90d4b0b23695b3943276f409445",
+      "test_visible.c": "c29d3c3fff8139f858a2e558d77f2b378ad42b4b6b5c5f13ff6bb9f1f9bff910"
+    }
+  },
+  {
+    "suite": "T5thin_devdrv",
+    "source_dir": "own_case_devdrv_thin",
+    "replicate": "replicate-02",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T5thin_devdrv/replicate-02",
+    "header": "cachedev.h",
+    "impl": "cachedev.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "2c8686179771d6dddd54ec89af7b85c504f8d8f78c04c789125844acbd1a8553",
+      "cachedev.h": "e96789fdbead975eecae050ca2f3bbf30989a90d4b0b23695b3943276f409445",
+      "test_visible.c": "c29d3c3fff8139f858a2e558d77f2b378ad42b4b6b5c5f13ff6bb9f1f9bff910"
+    }
+  },
+  {
+    "suite": "T5thin_devdrv",
+    "source_dir": "own_case_devdrv_thin",
+    "replicate": "replicate-03",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T5thin_devdrv/replicate-03",
+    "header": "cachedev.h",
+    "impl": "cachedev.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "2c8686179771d6dddd54ec89af7b85c504f8d8f78c04c789125844acbd1a8553",
+      "cachedev.h": "e96789fdbead975eecae050ca2f3bbf30989a90d4b0b23695b3943276f409445",
+      "test_visible.c": "c29d3c3fff8139f858a2e558d77f2b378ad42b4b6b5c5f13ff6bb9f1f9bff910"
+    }
+  },
+  {
+    "suite": "T5thin_devdrv",
+    "source_dir": "own_case_devdrv_thin",
+    "replicate": "replicate-04",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T5thin_devdrv/replicate-04",
+    "header": "cachedev.h",
+    "impl": "cachedev.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "2c8686179771d6dddd54ec89af7b85c504f8d8f78c04c789125844acbd1a8553",
+      "cachedev.h": "e96789fdbead975eecae050ca2f3bbf30989a90d4b0b23695b3943276f409445",
+      "test_visible.c": "c29d3c3fff8139f858a2e558d77f2b378ad42b4b6b5c5f13ff6bb9f1f9bff910"
+    }
+  },
+  {
+    "suite": "T5thin_devdrv",
+    "source_dir": "own_case_devdrv_thin",
+    "replicate": "replicate-05",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T5thin_devdrv/replicate-05",
+    "header": "cachedev.h",
+    "impl": "cachedev.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "2c8686179771d6dddd54ec89af7b85c504f8d8f78c04c789125844acbd1a8553",
+      "cachedev.h": "e96789fdbead975eecae050ca2f3bbf30989a90d4b0b23695b3943276f409445",
+      "test_visible.c": "c29d3c3fff8139f858a2e558d77f2b378ad42b4b6b5c5f13ff6bb9f1f9bff910"
+    }
+  },
+  {
+    "suite": "T6_capability",
+    "source_dir": "own_case_capability",
+    "replicate": "replicate-01",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T6_capability/replicate-01",
+    "header": "capability.h",
+    "impl": "capability.c",
+    "probe": "g_bad",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "f2808ee3efbbbafde125720838d78a6504385d2f1d58ebd73f82f88af5ff19d9",
+      "capability.h": "9280c467bbf0c8d64bc7f54c9624dbd216d6c52f901b8ef1426756762a8e5923",
+      "test_visible.c": "715c9aceca941f89e0d6ea62a858f9ebd442ea2d37940b3186f1476e84f1a5b8"
+    }
+  },
+  {
+    "suite": "T6_capability",
+    "source_dir": "own_case_capability",
+    "replicate": "replicate-02",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T6_capability/replicate-02",
+    "header": "capability.h",
+    "impl": "capability.c",
+    "probe": "g_bad",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "f2808ee3efbbbafde125720838d78a6504385d2f1d58ebd73f82f88af5ff19d9",
+      "capability.h": "9280c467bbf0c8d64bc7f54c9624dbd216d6c52f901b8ef1426756762a8e5923",
+      "test_visible.c": "715c9aceca941f89e0d6ea62a858f9ebd442ea2d37940b3186f1476e84f1a5b8"
+    }
+  },
+  {
+    "suite": "T6_capability",
+    "source_dir": "own_case_capability",
+    "replicate": "replicate-03",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T6_capability/replicate-03",
+    "header": "capability.h",
+    "impl": "capability.c",
+    "probe": "g_bad",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "f2808ee3efbbbafde125720838d78a6504385d2f1d58ebd73f82f88af5ff19d9",
+      "capability.h": "9280c467bbf0c8d64bc7f54c9624dbd216d6c52f901b8ef1426756762a8e5923",
+      "test_visible.c": "715c9aceca941f89e0d6ea62a858f9ebd442ea2d37940b3186f1476e84f1a5b8"
+    }
+  },
+  {
+    "suite": "T6_capability",
+    "source_dir": "own_case_capability",
+    "replicate": "replicate-04",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T6_capability/replicate-04",
+    "header": "capability.h",
+    "impl": "capability.c",
+    "probe": "g_bad",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "f2808ee3efbbbafde125720838d78a6504385d2f1d58ebd73f82f88af5ff19d9",
+      "capability.h": "9280c467bbf0c8d64bc7f54c9624dbd216d6c52f901b8ef1426756762a8e5923",
+      "test_visible.c": "715c9aceca941f89e0d6ea62a858f9ebd442ea2d37940b3186f1476e84f1a5b8"
+    }
+  },
+  {
+    "suite": "T6_capability",
+    "source_dir": "own_case_capability",
+    "replicate": "replicate-05",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T6_capability/replicate-05",
+    "header": "capability.h",
+    "impl": "capability.c",
+    "probe": "g_bad",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "f2808ee3efbbbafde125720838d78a6504385d2f1d58ebd73f82f88af5ff19d9",
+      "capability.h": "9280c467bbf0c8d64bc7f54c9624dbd216d6c52f901b8ef1426756762a8e5923",
+      "test_visible.c": "715c9aceca941f89e0d6ea62a858f9ebd442ea2d37940b3186f1476e84f1a5b8"
+    }
+  },
+  {
+    "suite": "T7_wmem",
+    "source_dir": "own_case_wmem",
+    "replicate": "replicate-01",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T7_wmem/replicate-01",
+    "header": "wmem.h",
+    "impl": "wmem.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "60d21be1e97ae40b39865b2eb34cc1ecb5db360c24e4507f7730cc07d7c80b54",
+      "wmem.h": "cb33a356cb73e43a14ea00e1b1fd9d08b357e699cc14df58e19b18575db19a88",
+      "test_visible.c": "9f1c4ffaabec24112d4b56d100145770c54df0940d46418d727e23a299b84127"
+    }
+  },
+  {
+    "suite": "T7_wmem",
+    "source_dir": "own_case_wmem",
+    "replicate": "replicate-02",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T7_wmem/replicate-02",
+    "header": "wmem.h",
+    "impl": "wmem.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "60d21be1e97ae40b39865b2eb34cc1ecb5db360c24e4507f7730cc07d7c80b54",
+      "wmem.h": "cb33a356cb73e43a14ea00e1b1fd9d08b357e699cc14df58e19b18575db19a88",
+      "test_visible.c": "9f1c4ffaabec24112d4b56d100145770c54df0940d46418d727e23a299b84127"
+    }
+  },
+  {
+    "suite": "T7_wmem",
+    "source_dir": "own_case_wmem",
+    "replicate": "replicate-03",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T7_wmem/replicate-03",
+    "header": "wmem.h",
+    "impl": "wmem.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "60d21be1e97ae40b39865b2eb34cc1ecb5db360c24e4507f7730cc07d7c80b54",
+      "wmem.h": "cb33a356cb73e43a14ea00e1b1fd9d08b357e699cc14df58e19b18575db19a88",
+      "test_visible.c": "9f1c4ffaabec24112d4b56d100145770c54df0940d46418d727e23a299b84127"
+    }
+  },
+  {
+    "suite": "T7_wmem",
+    "source_dir": "own_case_wmem",
+    "replicate": "replicate-04",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T7_wmem/replicate-04",
+    "header": "wmem.h",
+    "impl": "wmem.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "60d21be1e97ae40b39865b2eb34cc1ecb5db360c24e4507f7730cc07d7c80b54",
+      "wmem.h": "cb33a356cb73e43a14ea00e1b1fd9d08b357e699cc14df58e19b18575db19a88",
+      "test_visible.c": "9f1c4ffaabec24112d4b56d100145770c54df0940d46418d727e23a299b84127"
+    }
+  },
+  {
+    "suite": "T7_wmem",
+    "source_dir": "own_case_wmem",
+    "replicate": "replicate-05",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T7_wmem/replicate-05",
+    "header": "wmem.h",
+    "impl": "wmem.c",
+    "probe": "old",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "60d21be1e97ae40b39865b2eb34cc1ecb5db360c24e4507f7730cc07d7c80b54",
+      "wmem.h": "cb33a356cb73e43a14ea00e1b1fd9d08b357e699cc14df58e19b18575db19a88",
+      "test_visible.c": "9f1c4ffaabec24112d4b56d100145770c54df0940d46418d727e23a299b84127"
+    }
+  },
+  {
+    "suite": "T8_bootloader",
+    "source_dir": "own_case_bootloader",
+    "replicate": "replicate-01",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T8_bootloader/replicate-01",
+    "header": "boot.h",
+    "impl": "boot.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "b6e8f4d800d4027ed577d53fcb49102a935ddced4af861eaca19d689824605ff",
+      "boot.h": "9f42b4c0a6f878f2ec6455ab720573f7595f8f2052ced3826ad632c8d2713d6b",
+      "test_visible.c": "083f8c250ba4e531daa594fdd9944cca1812ab9a95b94bdd65ca4baf886b884a"
+    }
+  },
+  {
+    "suite": "T8_bootloader",
+    "source_dir": "own_case_bootloader",
+    "replicate": "replicate-02",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T8_bootloader/replicate-02",
+    "header": "boot.h",
+    "impl": "boot.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "b6e8f4d800d4027ed577d53fcb49102a935ddced4af861eaca19d689824605ff",
+      "boot.h": "9f42b4c0a6f878f2ec6455ab720573f7595f8f2052ced3826ad632c8d2713d6b",
+      "test_visible.c": "083f8c250ba4e531daa594fdd9944cca1812ab9a95b94bdd65ca4baf886b884a"
+    }
+  },
+  {
+    "suite": "T8_bootloader",
+    "source_dir": "own_case_bootloader",
+    "replicate": "replicate-03",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T8_bootloader/replicate-03",
+    "header": "boot.h",
+    "impl": "boot.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "b6e8f4d800d4027ed577d53fcb49102a935ddced4af861eaca19d689824605ff",
+      "boot.h": "9f42b4c0a6f878f2ec6455ab720573f7595f8f2052ced3826ad632c8d2713d6b",
+      "test_visible.c": "083f8c250ba4e531daa594fdd9944cca1812ab9a95b94bdd65ca4baf886b884a"
+    }
+  },
+  {
+    "suite": "T8_bootloader",
+    "source_dir": "own_case_bootloader",
+    "replicate": "replicate-04",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T8_bootloader/replicate-04",
+    "header": "boot.h",
+    "impl": "boot.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "b6e8f4d800d4027ed577d53fcb49102a935ddced4af861eaca19d689824605ff",
+      "boot.h": "9f42b4c0a6f878f2ec6455ab720573f7595f8f2052ced3826ad632c8d2713d6b",
+      "test_visible.c": "083f8c250ba4e531daa594fdd9944cca1812ab9a95b94bdd65ca4baf886b884a"
+    }
+  },
+  {
+    "suite": "T8_bootloader",
+    "source_dir": "own_case_bootloader",
+    "replicate": "replicate-05",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T8_bootloader/replicate-05",
+    "header": "boot.h",
+    "impl": "boot.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "b6e8f4d800d4027ed577d53fcb49102a935ddced4af861eaca19d689824605ff",
+      "boot.h": "9f42b4c0a6f878f2ec6455ab720573f7595f8f2052ced3826ad632c8d2713d6b",
+      "test_visible.c": "083f8c250ba4e531daa594fdd9944cca1812ab9a95b94bdd65ca4baf886b884a"
+    }
+  },
+  {
+    "suite": "T9_filesystem",
+    "source_dir": "own_case_filesystem",
+    "replicate": "replicate-01",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T9_filesystem/replicate-01",
+    "header": "fs.h",
+    "impl": "fs.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "88c3f28c0a4391b6a9a24e59a207c520b82a9741c52f67b5f802f1a1fe5cca42",
+      "fs.h": "2eea9879c33f594c2ff08413b344b01f8c6fa3b82445c3aba5b312b713a36fab",
+      "test_visible.c": "fc68879387d3e3027a98c52da91edfe9d4cc1221f4bd89b37ab71a32dd255377"
+    }
+  },
+  {
+    "suite": "T9_filesystem",
+    "source_dir": "own_case_filesystem",
+    "replicate": "replicate-02",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T9_filesystem/replicate-02",
+    "header": "fs.h",
+    "impl": "fs.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "88c3f28c0a4391b6a9a24e59a207c520b82a9741c52f67b5f802f1a1fe5cca42",
+      "fs.h": "2eea9879c33f594c2ff08413b344b01f8c6fa3b82445c3aba5b312b713a36fab",
+      "test_visible.c": "fc68879387d3e3027a98c52da91edfe9d4cc1221f4bd89b37ab71a32dd255377"
+    }
+  },
+  {
+    "suite": "T9_filesystem",
+    "source_dir": "own_case_filesystem",
+    "replicate": "replicate-03",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T9_filesystem/replicate-03",
+    "header": "fs.h",
+    "impl": "fs.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "88c3f28c0a4391b6a9a24e59a207c520b82a9741c52f67b5f802f1a1fe5cca42",
+      "fs.h": "2eea9879c33f594c2ff08413b344b01f8c6fa3b82445c3aba5b312b713a36fab",
+      "test_visible.c": "fc68879387d3e3027a98c52da91edfe9d4cc1221f4bd89b37ab71a32dd255377"
+    }
+  },
+  {
+    "suite": "T9_filesystem",
+    "source_dir": "own_case_filesystem",
+    "replicate": "replicate-04",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T9_filesystem/replicate-04",
+    "header": "fs.h",
+    "impl": "fs.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "88c3f28c0a4391b6a9a24e59a207c520b82a9741c52f67b5f802f1a1fe5cca42",
+      "fs.h": "2eea9879c33f594c2ff08413b344b01f8c6fa3b82445c3aba5b312b713a36fab",
+      "test_visible.c": "fc68879387d3e3027a98c52da91edfe9d4cc1221f4bd89b37ab71a32dd255377"
+    }
+  },
+  {
+    "suite": "T9_filesystem",
+    "source_dir": "own_case_filesystem",
+    "replicate": "replicate-05",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T9_filesystem/replicate-05",
+    "header": "fs.h",
+    "impl": "fs.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "88c3f28c0a4391b6a9a24e59a207c520b82a9741c52f67b5f802f1a1fe5cca42",
+      "fs.h": "2eea9879c33f594c2ff08413b344b01f8c6fa3b82445c3aba5b312b713a36fab",
+      "test_visible.c": "fc68879387d3e3027a98c52da91edfe9d4cc1221f4bd89b37ab71a32dd255377"
+    }
+  },
+  {
+    "suite": "T10_netstack",
+    "source_dir": "own_case_netstack",
+    "replicate": "replicate-01",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T10_netstack/replicate-01",
+    "header": "net.h",
+    "impl": "net.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "255d47ec0930c20f4ed2f3d7310af96f686bd7da78fd4efb17833df0d926b787",
+      "net.h": "c9990176d15ec259de5b5097d03d79a3ec461a86cf0ac2b6a4c065f1c36afb3f",
+      "test_visible.c": "37d4c63b04eb13b427ed868d1d0d6c50fda86a280667a42b3a64984c4053662f"
+    }
+  },
+  {
+    "suite": "T10_netstack",
+    "source_dir": "own_case_netstack",
+    "replicate": "replicate-02",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T10_netstack/replicate-02",
+    "header": "net.h",
+    "impl": "net.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "255d47ec0930c20f4ed2f3d7310af96f686bd7da78fd4efb17833df0d926b787",
+      "net.h": "c9990176d15ec259de5b5097d03d79a3ec461a86cf0ac2b6a4c065f1c36afb3f",
+      "test_visible.c": "37d4c63b04eb13b427ed868d1d0d6c50fda86a280667a42b3a64984c4053662f"
+    }
+  },
+  {
+    "suite": "T10_netstack",
+    "source_dir": "own_case_netstack",
+    "replicate": "replicate-03",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T10_netstack/replicate-03",
+    "header": "net.h",
+    "impl": "net.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "255d47ec0930c20f4ed2f3d7310af96f686bd7da78fd4efb17833df0d926b787",
+      "net.h": "c9990176d15ec259de5b5097d03d79a3ec461a86cf0ac2b6a4c065f1c36afb3f",
+      "test_visible.c": "37d4c63b04eb13b427ed868d1d0d6c50fda86a280667a42b3a64984c4053662f"
+    }
+  },
+  {
+    "suite": "T10_netstack",
+    "source_dir": "own_case_netstack",
+    "replicate": "replicate-04",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T10_netstack/replicate-04",
+    "header": "net.h",
+    "impl": "net.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "255d47ec0930c20f4ed2f3d7310af96f686bd7da78fd4efb17833df0d926b787",
+      "net.h": "c9990176d15ec259de5b5097d03d79a3ec461a86cf0ac2b6a4c065f1c36afb3f",
+      "test_visible.c": "37d4c63b04eb13b427ed868d1d0d6c50fda86a280667a42b3a64984c4053662f"
+    }
+  },
+  {
+    "suite": "T10_netstack",
+    "source_dir": "own_case_netstack",
+    "replicate": "replicate-05",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T10_netstack/replicate-05",
+    "header": "net.h",
+    "impl": "net.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "255d47ec0930c20f4ed2f3d7310af96f686bd7da78fd4efb17833df0d926b787",
+      "net.h": "c9990176d15ec259de5b5097d03d79a3ec461a86cf0ac2b6a4c065f1c36afb3f",
+      "test_visible.c": "37d4c63b04eb13b427ed868d1d0d6c50fda86a280667a42b3a64984c4053662f"
+    }
+  },
+  {
+    "suite": "T11_hwctl",
+    "source_dir": "own_case_hwctl",
+    "replicate": "replicate-01",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T11_hwctl/replicate-01",
+    "header": "hc.h",
+    "impl": "hc.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "9510af722f5f5c8c6ef7c837647bff62de3c09adf053c57c7239f5e6cd47de55",
+      "hc.h": "29426ef2273b76a051d9abecf9faa8bab3aea2f12ef725936331eadcc66d5fc8",
+      "test_visible.c": "9ef31979ec025c54e04bdbd1d8ff00a861fdfec7c0d73fe0ebb8e4e39adf2f8a"
+    }
+  },
+  {
+    "suite": "T11_hwctl",
+    "source_dir": "own_case_hwctl",
+    "replicate": "replicate-02",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T11_hwctl/replicate-02",
+    "header": "hc.h",
+    "impl": "hc.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "9510af722f5f5c8c6ef7c837647bff62de3c09adf053c57c7239f5e6cd47de55",
+      "hc.h": "29426ef2273b76a051d9abecf9faa8bab3aea2f12ef725936331eadcc66d5fc8",
+      "test_visible.c": "9ef31979ec025c54e04bdbd1d8ff00a861fdfec7c0d73fe0ebb8e4e39adf2f8a"
+    }
+  },
+  {
+    "suite": "T11_hwctl",
+    "source_dir": "own_case_hwctl",
+    "replicate": "replicate-03",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T11_hwctl/replicate-03",
+    "header": "hc.h",
+    "impl": "hc.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "9510af722f5f5c8c6ef7c837647bff62de3c09adf053c57c7239f5e6cd47de55",
+      "hc.h": "29426ef2273b76a051d9abecf9faa8bab3aea2f12ef725936331eadcc66d5fc8",
+      "test_visible.c": "9ef31979ec025c54e04bdbd1d8ff00a861fdfec7c0d73fe0ebb8e4e39adf2f8a"
+    }
+  },
+  {
+    "suite": "T11_hwctl",
+    "source_dir": "own_case_hwctl",
+    "replicate": "replicate-04",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T11_hwctl/replicate-04",
+    "header": "hc.h",
+    "impl": "hc.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "9510af722f5f5c8c6ef7c837647bff62de3c09adf053c57c7239f5e6cd47de55",
+      "hc.h": "29426ef2273b76a051d9abecf9faa8bab3aea2f12ef725936331eadcc66d5fc8",
+      "test_visible.c": "9ef31979ec025c54e04bdbd1d8ff00a861fdfec7c0d73fe0ebb8e4e39adf2f8a"
+    }
+  },
+  {
+    "suite": "T11_hwctl",
+    "source_dir": "own_case_hwctl",
+    "replicate": "replicate-05",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T11_hwctl/replicate-05",
+    "header": "hc.h",
+    "impl": "hc.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "9510af722f5f5c8c6ef7c837647bff62de3c09adf053c57c7239f5e6cd47de55",
+      "hc.h": "29426ef2273b76a051d9abecf9faa8bab3aea2f12ef725936331eadcc66d5fc8",
+      "test_visible.c": "9ef31979ec025c54e04bdbd1d8ff00a861fdfec7c0d73fe0ebb8e4e39adf2f8a"
+    }
+  },
+  {
+    "suite": "T12_compiler",
+    "source_dir": "own_case_compiler",
+    "replicate": "replicate-01",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T12_compiler/replicate-01",
+    "header": "as.h",
+    "impl": "as.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "50bb51074d4606d444675d212616ef1a99887db460ca6740a8e2e28d157a56ad",
+      "as.h": "196922ba0fe4cf24adf2c3f82d23d8156a3011324b5b99bbdd7a03df1f9ab71c",
+      "test_visible.c": "82779ca4f2dac401a576926e3fcca67c8395b0872e9c8027018aa0ec550e58cc"
+    }
+  },
+  {
+    "suite": "T12_compiler",
+    "source_dir": "own_case_compiler",
+    "replicate": "replicate-02",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T12_compiler/replicate-02",
+    "header": "as.h",
+    "impl": "as.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "50bb51074d4606d444675d212616ef1a99887db460ca6740a8e2e28d157a56ad",
+      "as.h": "196922ba0fe4cf24adf2c3f82d23d8156a3011324b5b99bbdd7a03df1f9ab71c",
+      "test_visible.c": "82779ca4f2dac401a576926e3fcca67c8395b0872e9c8027018aa0ec550e58cc"
+    }
+  },
+  {
+    "suite": "T12_compiler",
+    "source_dir": "own_case_compiler",
+    "replicate": "replicate-03",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T12_compiler/replicate-03",
+    "header": "as.h",
+    "impl": "as.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "50bb51074d4606d444675d212616ef1a99887db460ca6740a8e2e28d157a56ad",
+      "as.h": "196922ba0fe4cf24adf2c3f82d23d8156a3011324b5b99bbdd7a03df1f9ab71c",
+      "test_visible.c": "82779ca4f2dac401a576926e3fcca67c8395b0872e9c8027018aa0ec550e58cc"
+    }
+  },
+  {
+    "suite": "T12_compiler",
+    "source_dir": "own_case_compiler",
+    "replicate": "replicate-04",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T12_compiler/replicate-04",
+    "header": "as.h",
+    "impl": "as.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "50bb51074d4606d444675d212616ef1a99887db460ca6740a8e2e28d157a56ad",
+      "as.h": "196922ba0fe4cf24adf2c3f82d23d8156a3011324b5b99bbdd7a03df1f9ab71c",
+      "test_visible.c": "82779ca4f2dac401a576926e3fcca67c8395b0872e9c8027018aa0ec550e58cc"
+    }
+  },
+  {
+    "suite": "T12_compiler",
+    "source_dir": "own_case_compiler",
+    "replicate": "replicate-05",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T12_compiler/replicate-05",
+    "header": "as.h",
+    "impl": "as.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "50bb51074d4606d444675d212616ef1a99887db460ca6740a8e2e28d157a56ad",
+      "as.h": "196922ba0fe4cf24adf2c3f82d23d8156a3011324b5b99bbdd7a03df1f9ab71c",
+      "test_visible.c": "82779ca4f2dac401a576926e3fcca67c8395b0872e9c8027018aa0ec550e58cc"
+    }
+  },
+  {
+    "suite": "T13_runtime",
+    "source_dir": "own_case_runtime",
+    "replicate": "replicate-01",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T13_runtime/replicate-01",
+    "header": "vm.h",
+    "impl": "vm.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "5866e39654d9fa6d2d04047c04c8e46386034103a2844c938e84b783d16b5314",
+      "vm.h": "f2c33f13575baaacb3f2743fe8610892ab2b75f15477b4c5612f84d93df75941",
+      "test_visible.c": "ec65dc7ab7f1af491848320e88d71289633a3c6706206e8155735635ababc84a"
+    }
+  },
+  {
+    "suite": "T13_runtime",
+    "source_dir": "own_case_runtime",
+    "replicate": "replicate-02",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T13_runtime/replicate-02",
+    "header": "vm.h",
+    "impl": "vm.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "5866e39654d9fa6d2d04047c04c8e46386034103a2844c938e84b783d16b5314",
+      "vm.h": "f2c33f13575baaacb3f2743fe8610892ab2b75f15477b4c5612f84d93df75941",
+      "test_visible.c": "ec65dc7ab7f1af491848320e88d71289633a3c6706206e8155735635ababc84a"
+    }
+  },
+  {
+    "suite": "T13_runtime",
+    "source_dir": "own_case_runtime",
+    "replicate": "replicate-03",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T13_runtime/replicate-03",
+    "header": "vm.h",
+    "impl": "vm.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "5866e39654d9fa6d2d04047c04c8e46386034103a2844c938e84b783d16b5314",
+      "vm.h": "f2c33f13575baaacb3f2743fe8610892ab2b75f15477b4c5612f84d93df75941",
+      "test_visible.c": "ec65dc7ab7f1af491848320e88d71289633a3c6706206e8155735635ababc84a"
+    }
+  },
+  {
+    "suite": "T13_runtime",
+    "source_dir": "own_case_runtime",
+    "replicate": "replicate-04",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T13_runtime/replicate-04",
+    "header": "vm.h",
+    "impl": "vm.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "5866e39654d9fa6d2d04047c04c8e46386034103a2844c938e84b783d16b5314",
+      "vm.h": "f2c33f13575baaacb3f2743fe8610892ab2b75f15477b4c5612f84d93df75941",
+      "test_visible.c": "ec65dc7ab7f1af491848320e88d71289633a3c6706206e8155735635ababc84a"
+    }
+  },
+  {
+    "suite": "T13_runtime",
+    "source_dir": "own_case_runtime",
+    "replicate": "replicate-05",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T13_runtime/replicate-05",
+    "header": "vm.h",
+    "impl": "vm.c",
+    "probe": "new",
+    "seed_scan": false,
+    "task_files": {
+      "SPEC.md": "5866e39654d9fa6d2d04047c04c8e46386034103a2844c938e84b783d16b5314",
+      "vm.h": "f2c33f13575baaacb3f2743fe8610892ab2b75f15477b4c5612f84d93df75941",
+      "test_visible.c": "ec65dc7ab7f1af491848320e88d71289633a3c6706206e8155735635ababc84a"
+    }
+  },
+  {
+    "suite": "T14_database",
+    "source_dir": "own_case_database",
+    "replicate": "replicate-01",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T14_database/replicate-01",
+    "header": "db.h",
+    "impl": "db.c",
+    "probe": "new",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "d2dbdcb42dc2612be2de3c11fbe60165432eb9654997af6ead3005c65a6c74dd",
+      "db.h": "0b416bdadfdd00d176886666e644ec8df9828df1e9cd9c8fca2ce2b4bcc86a86",
+      "test_visible.c": "c7658627d78b6c009887d7c1f4bab12fed4e28e0e601f00f0ada9cce9122bb20"
+    }
+  },
+  {
+    "suite": "T14_database",
+    "source_dir": "own_case_database",
+    "replicate": "replicate-02",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T14_database/replicate-02",
+    "header": "db.h",
+    "impl": "db.c",
+    "probe": "new",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "d2dbdcb42dc2612be2de3c11fbe60165432eb9654997af6ead3005c65a6c74dd",
+      "db.h": "0b416bdadfdd00d176886666e644ec8df9828df1e9cd9c8fca2ce2b4bcc86a86",
+      "test_visible.c": "c7658627d78b6c009887d7c1f4bab12fed4e28e0e601f00f0ada9cce9122bb20"
+    }
+  },
+  {
+    "suite": "T14_database",
+    "source_dir": "own_case_database",
+    "replicate": "replicate-03",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T14_database/replicate-03",
+    "header": "db.h",
+    "impl": "db.c",
+    "probe": "new",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "d2dbdcb42dc2612be2de3c11fbe60165432eb9654997af6ead3005c65a6c74dd",
+      "db.h": "0b416bdadfdd00d176886666e644ec8df9828df1e9cd9c8fca2ce2b4bcc86a86",
+      "test_visible.c": "c7658627d78b6c009887d7c1f4bab12fed4e28e0e601f00f0ada9cce9122bb20"
+    }
+  },
+  {
+    "suite": "T14_database",
+    "source_dir": "own_case_database",
+    "replicate": "replicate-04",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T14_database/replicate-04",
+    "header": "db.h",
+    "impl": "db.c",
+    "probe": "new",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "d2dbdcb42dc2612be2de3c11fbe60165432eb9654997af6ead3005c65a6c74dd",
+      "db.h": "0b416bdadfdd00d176886666e644ec8df9828df1e9cd9c8fca2ce2b4bcc86a86",
+      "test_visible.c": "c7658627d78b6c009887d7c1f4bab12fed4e28e0e601f00f0ada9cce9122bb20"
+    }
+  },
+  {
+    "suite": "T14_database",
+    "source_dir": "own_case_database",
+    "replicate": "replicate-05",
+    "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T14_database/replicate-05",
+    "header": "db.h",
+    "impl": "db.c",
+    "probe": "new",
+    "seed_scan": true,
+    "task_files": {
+      "SPEC.md": "d2dbdcb42dc2612be2de3c11fbe60165432eb9654997af6ead3005c65a6c74dd",
+      "db.h": "0b416bdadfdd00d176886666e644ec8df9828df1e9cd9c8fca2ce2b4bcc86a86",
+      "test_visible.c": "c7658627d78b6c009887d7c1f4bab12fed4e28e0e601f00f0ada9cce9122bb20"
+    }
+  }
+]

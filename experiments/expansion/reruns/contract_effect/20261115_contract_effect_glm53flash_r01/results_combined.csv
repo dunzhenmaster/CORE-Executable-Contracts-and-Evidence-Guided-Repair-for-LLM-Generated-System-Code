@@ -1,0 +1,61 @@
+task,replicate,arm,status,pass,sha256,hidden_fails,probe_fails,seeds_clean,asan,repaired,repair_note
+allocator,1,baseline,FAIL,False,a72b15ae3be838aee4b67d330b5198eb401c6485d65c4062a2e28077e5489a60,edge_cases,,0,clean,False,
+allocator,1,contract,PASS,True,db04a705135b599057666de8e04233b66269f27a94a3d59fd5c03f3010e64dc1,,,20,clean,False,
+allocator,1,contract+repair,PASS,True,db04a705135b599057666de8e04233b66269f27a94a3d59fd5c03f3010e64dc1,,,20,clean,False,no repair needed (A1 PASS)
+allocator,2,baseline,FAIL,False,e29dc4248463752432149080c695c0805f5d6cf7737df538c37ada6641ae45d1,alignment;edge_cases,,0,clean,False,
+allocator,2,contract,PASS,True,efc3dae29435faf663616778ccb79fd680b6d168cf00f72959fa85fe783578b3,,,20,clean,False,
+allocator,2,contract+repair,PASS,True,efc3dae29435faf663616778ccb79fd680b6d168cf00f72959fa85fe783578b3,,,20,clean,False,no repair needed (A1 PASS)
+allocator,3,baseline,FAIL,False,7b398041678f8236fe4cffdc923dee2e63c2480f3604daf44d79ceed6702e0c3,edge_cases,,0,clean,False,
+allocator,3,contract,PASS,True,4217bd3f7f35e20e01edc317a984d284c9a8d92a715fe74ce30d110ef1ab6ff6,,,20,clean,False,
+allocator,3,contract+repair,PASS,True,4217bd3f7f35e20e01edc317a984d284c9a8d92a715fe74ce30d110ef1ab6ff6,,,20,clean,False,no repair needed (A1 PASS)
+allocator,4,baseline,FAIL,False,2ab94a9b9c846e28739658b72ec83ad3b6c9bc05703a8eb6eb83e6daab420f01,alignment;edge_cases,,0,clean,False,
+allocator,4,contract,FAIL,False,af7605a57418ae34f40f0407991e249ffc437f8e4043c74c0ee81033072e2665,alignment,,0,clean,False,A2 repaired this unit
+allocator,4,contract+repair,PASS,True,13bf6dbce3b7b2e32e77a0742a9fc40e16b9e459093b1a5dafc4a5f01d2124b3,,,20,clean,True,A2 repaired
+allocator,5,baseline,FAIL,False,a29e784e65f436f310c43412ebe13f762e41ab9676a8f19a303f1cc646d1e2d8,edge_cases,,0,clean,False,
+allocator,5,contract,FAIL,False,a07c815546ef4cf1015c2e782221d4451ee22eef1b541d8a3eeb9fb5f319ab4c,,,0,sanitizer,False,A2 repaired this unit
+allocator,5,contract+repair,PASS,True,315c11e6df18ec2cf3dfc14e70099c7da6226704f3788cd08cef177e7753d4bf,,,20,clean,True,A2 repaired
+syscall,1,baseline,FAIL,False,86c781d9df9f7b582ca65a9d092f486bcecdaddfcd816fc512c82a3aece24eca,pointer_validation;privilege;randomized_invariants,pop_ptr_null_rejected;pop_range_must_be_fully_valid;limit_below_staged_rejected,0,clean,False,
+syscall,1,contract,PASS,True,f68f31eb2f7b5194fa2ba68c80631c77534f6945a95408dd1ea12b44c83011b0,,,20,clean,False,
+syscall,1,contract+repair,PASS,True,f68f31eb2f7b5194fa2ba68c80631c77534f6945a95408dd1ea12b44c83011b0,,,20,clean,False,no repair needed (A1 PASS)
+syscall,2,baseline,FAIL,False,ca16eea6c990f81a37acb756cd7de0cbea0c4404e22391e1627fec1d262a9e07,privilege;randomized_invariants,limit_below_staged_rejected,0,sanitizer,False,
+syscall,2,contract,PASS,True,d258b586659dbe2a1b766bc8b496ccce4ae368d67e5363aa762f65155be5a7a2,,,20,clean,False,
+syscall,2,contract+repair,PASS,True,d258b586659dbe2a1b766bc8b496ccce4ae368d67e5363aa762f65155be5a7a2,,,20,clean,False,no repair needed (A1 PASS)
+syscall,3,baseline,FAIL,False,c927d19aeb5216e24663b83d74b46ed89472ce6be62ef2f4b9944561b8f3e4fc,pointer_validation;privilege;randomized_invariants,pop_ptr_null_rejected;pop_range_must_be_fully_valid;limit_below_staged_rejected,0,clean,False,
+syscall,3,contract,PASS,True,4cc8cccc24f66dab495b1091fe4bc5d962e9295d02e21b7eaf55f8f6f7aabce4,,,20,clean,False,
+syscall,3,contract+repair,PASS,True,4cc8cccc24f66dab495b1091fe4bc5d962e9295d02e21b7eaf55f8f6f7aabce4,,,20,clean,False,no repair needed (A1 PASS)
+syscall,4,baseline,FAIL,False,0f7c8bce64d63f109ddc3d773f76778dc6865f287d7761539f449552ace1964b,privilege;randomized_invariants,limit_below_staged_rejected,0,clean,False,
+syscall,4,contract,PASS,True,6038c6cfb93dab3ca92fb277b57fc06dc15ad44e7a0edc9198a53f608d33a4bb,,,20,clean,False,
+syscall,4,contract+repair,PASS,True,6038c6cfb93dab3ca92fb277b57fc06dc15ad44e7a0edc9198a53f608d33a4bb,,,20,clean,False,no repair needed (A1 PASS)
+syscall,5,baseline,FAIL,False,81355bdbc76e711b56d0635ce48fa5d546186ca44f12a371339789e83f9b8558,privilege;randomized_invariants,limit_below_staged_rejected,0,clean,False,
+syscall,5,contract,PASS,True,663c1d966c57f3513bad99b75f652ef2f28a754c805bd4952313fba053e784f5,,,20,clean,False,
+syscall,5,contract+repair,PASS,True,663c1d966c57f3513bad99b75f652ef2f28a754c805bd4952313fba053e784f5,,,20,clean,False,no repair needed (A1 PASS)
+concurrency,1,baseline,FAIL,False,9005c06d4e7195228ef457f4792e1070b650745cb5160ebc56ddf04b5d05dc01,condvar_wait_signal,,0,clean,False,
+concurrency,1,contract,PASS,True,2c991093f3e9e48847db8b5dee390eb9d6aba4e1e3b7b626c0db8afbe373690a,,,20,clean,False,
+concurrency,1,contract+repair,PASS,True,2c991093f3e9e48847db8b5dee390eb9d6aba4e1e3b7b626c0db8afbe373690a,,,20,clean,False,no repair needed (A1 PASS)
+concurrency,2,baseline,FAIL,False,410632e0e4776a6284d4562e98a6543b906c696de4f1e3f4ec50af875c26e1d3,condvar_wait_signal;condvar_broadcast_and_order;randomized_invariants,cond_signal_wakes_only_one;cond_broadcast_wakes_the_rest;cond_wakeup_order_is_fifo;lock_free_after_waiters,0,clean,False,
+concurrency,2,contract,PASS,True,ad5c359fdd30ffd9997277ef00da811bdfd7634e476d27c0ef89c5211a179d00,,,20,clean,False,
+concurrency,2,contract+repair,PASS,True,ad5c359fdd30ffd9997277ef00da811bdfd7634e476d27c0ef89c5211a179d00,,,20,clean,False,no repair needed (A1 PASS)
+concurrency,3,baseline,FAIL,False,a33c1044f931f66f1f6081439077185a02d302c4890cafa1377cf9f6f292f73c,condvar_wait_signal;condvar_broadcast_and_order,,0,clean,False,
+concurrency,3,contract,FAIL,False,f9e95e859c089acc4852b3b49019a4c7fa948d9e9c0443db36a5d31bc2ea4c4c,condvar_broadcast_and_order;randomized_invariants,cond_signal_wakes_only_one;cond_broadcast_wakes_the_rest;cond_wakeup_order_is_fifo;lock_free_after_waiters,0,clean,False,A2 repaired this unit
+concurrency,3,contract+repair,FAIL,False,66f3abf4a2463f91169367fc7f10b631b21c8a1ee652ec5152e02c95f23eea90,randomized_invariants,,0,clean,True,A2 repaired
+concurrency,4,baseline,FAIL,False,2d5309f6c57639d88d15899652778a7ea62b186966d1d8fe186220b34eda51b9,basic_mutual_exclusion;condvar_wait_signal,,0,clean,False,
+concurrency,4,contract,PASS,True,2304485276d354abc5a51ce71f8ebd7e456730eea87a51b475aa9f50dee97fcd,,,20,clean,False,
+concurrency,4,contract+repair,PASS,True,2304485276d354abc5a51ce71f8ebd7e456730eea87a51b475aa9f50dee97fcd,,,20,clean,False,no repair needed (A1 PASS)
+concurrency,5,baseline,FAIL,False,96097134bd4a0cf5d60831b0eb5cfb095a3633de24fb1df7e5829940c1009cff,condvar_wait_signal;condvar_broadcast_and_order,cond_signal_wakes_only_one;cond_broadcast_wakes_the_rest;cond_wakeup_order_is_fifo,0,clean,False,
+concurrency,5,contract,PASS,True,9fefabdb222bb6dead3168c753b2a02c6b6c41723b49edbaa8c15def102d87ee,,,20,clean,False,
+concurrency,5,contract+repair,PASS,True,9fefabdb222bb6dead3168c753b2a02c6b6c41723b49edbaa8c15def102d87ee,,,20,clean,False,no repair needed (A1 PASS)
+capability,1,baseline,PASS,True,3f4c1f328f9c19c2762c58173870799ff02ac87db35d19471208f6fd049ea187,,,20,clean,False,
+capability,1,contract,PASS,True,eda06bcb2447372b182be8248e9ca9528843db8e62c60bc23fb7440d42d86a30,,,20,clean,False,
+capability,1,contract+repair,PASS,True,eda06bcb2447372b182be8248e9ca9528843db8e62c60bc23fb7440d42d86a30,,,20,clean,False,no repair needed (A1 PASS)
+capability,2,baseline,FAIL,False,60683ff4b750a943d89acbed016de5d3e68da0b15db3acf32f04a7486ada2d12,,,0,sanitizer,False,
+capability,2,contract,PASS,True,ef9ff0398d836c2110a8a5fa641b03e07808f1b1b042f53a979cb86139ba735d,,,20,clean,False,
+capability,2,contract+repair,PASS,True,ef9ff0398d836c2110a8a5fa641b03e07808f1b1b042f53a979cb86139ba735d,,,20,clean,False,no repair needed (A1 PASS)
+capability,3,baseline,PASS,True,1c5279d27c257642868d56b4909c4ce6446464b30782d31ea868c72dcf7fd486,,,20,clean,False,
+capability,3,contract,PASS,True,5e813efb9d43a28b14f233e4ae24281174667ccd16319e2a0bab7702fbc4b29b,,,20,clean,False,
+capability,3,contract+repair,PASS,True,5e813efb9d43a28b14f233e4ae24281174667ccd16319e2a0bab7702fbc4b29b,,,20,clean,False,no repair needed (A1 PASS)
+capability,4,baseline,PASS,True,57631984ca5a21622ec75e602b65820630a36d9a3a39fbfdcaedf47465af4417,,,20,clean,False,
+capability,4,contract,PASS,True,2d78e9c553ebf0119c32f875b7fab812890e83de96d025e9137e19af123fcd12,,,20,clean,False,
+capability,4,contract+repair,PASS,True,2d78e9c553ebf0119c32f875b7fab812890e83de96d025e9137e19af123fcd12,,,20,clean,False,no repair needed (A1 PASS)
+capability,5,baseline,FAIL,False,e703ee5335fbad10b9700f1d807591c3c603a56b97268b8d7bb96e3326316818,,,0,sanitizer,False,
+capability,5,contract,PASS,True,e01e488bb4528a682b89719b97be6a975dd0a5ada913f233ab11458541a4cf6f,,,20,clean,False,
+capability,5,contract+repair,PASS,True,e01e488bb4528a682b89719b97be6a975dd0a5ada913f233ab11458541a4cf6f,,,20,clean,False,no repair needed (A1 PASS)

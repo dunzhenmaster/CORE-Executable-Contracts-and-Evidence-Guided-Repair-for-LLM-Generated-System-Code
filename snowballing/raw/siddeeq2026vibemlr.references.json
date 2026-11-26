@@ -1,0 +1,1978 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.21652, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "Vibe Coding in Software Development: A Multivocal Literature Review",
+  "authors": [
+   {
+    "authorId": "2046953405",
+    "name": "Shahbaz Siddeeq"
+   },
+   {
+    "authorId": "2268760215",
+    "name": "Muhammad Waseem"
+   },
+   {
+    "authorId": "51169077",
+    "name": "Kai-Kristian Kemell"
+   },
+   {
+    "authorId": "2262445792",
+    "name": "Mika Saari"
+   },
+   {
+    "authorId": "10689731",
+    "name": "Jussi Rasku"
+   },
+   {
+    "authorId": "2283938118",
+    "name": "Pekka Abrahamsson"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "31acd8427357743f93925b86ae04f57ceb5c4e7b",
+    "externalIds": {
+     "DBLP": "journals/vlc/MalamasTPS25",
+     "DOI": "10.1016/j.cola.2025.101367",
+     "CorpusId": 281545511
+    },
+    "title": "Toward efficient vibe coding: An LLM-based agent for low-code software development",
+    "venue": "Journal of Computer Languages",
+    "year": 2025,
+    "citationCount": 10,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1016/j.cola.2025.101367",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.cola.2025.101367?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.cola.2025.101367, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2367326713",
+      "name": "Nikolaos Malamas"
+     },
+     {
+      "authorId": "2068734",
+      "name": "Emmanouil Tsardoulias"
+     },
+     {
+      "authorId": "40843120",
+      "name": "K. Panayiotou"
+     },
+     {
+      "authorId": "2196776166",
+      "name": "A. Symeonidis"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c66c0da7f51649b8ab8f34d9f415ac47fdb3ad52",
+    "externalIds": {
+     "DOI": "10.1145/3772370",
+     "CorpusId": 282343196
+    },
+    "title": "Facilitating Trust in AI-assisted Software Tools",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2025,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3772370",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3772370?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3772370, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2350146171",
+      "name": "Brittany Johnson"
+     },
+     {
+      "authorId": "2253467058",
+      "name": "Christian Bird"
+     },
+     {
+      "authorId": "2308851348",
+      "name": "Denae Ford"
+     },
+     {
+      "authorId": "2458352302",
+      "name": "Ebtesam Al-Haque"
+     },
+     {
+      "authorId": "2260655234",
+      "name": "Nicole Forsgren"
+     },
+     {
+      "authorId": "2342592594",
+      "name": "Thomas Zimmermann"
+     }
+    ],
+    "abstract": "The day-to-day of a software engineer involves a variety of tasks. While many of these tasks are collaborative, it is not always possible or feasible to engage with other engineers for task completion. Software tools, such as code generators and static analysis tools, aim to fill this gap by providing additional support for developers to effectively complete their tasks. With a steady stream of new tools emerging to support software engineers, including a new breed of tools that rely on AI, there are important questions to answer regarding the trust engineers can, and should, put into their software tools and what it means to build a trustworthy tool. To this end, this article presents findings from a mixed methods investigation of the factors that contribute to trust in traditional and AI-assisted software tools. First, we introduce the PICSE (pronounced “pixie”) framework for trust in software tools that we developed based on a set of 18 interviews with software practitioners internal and external to Microsoft. We then discuss insights from a survey with 368 internal Microsoft responses on the relevance and importance of the factors in our framework with respect to traditional and AI-assisted tools."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "90c95b497fa38b500af600e48d74f131d1767f8d",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2510-12399",
+     "ArXiv": "2510.12399",
+     "DOI": "10.48550/arXiv.2510.12399",
+     "CorpusId": 282064632
+    },
+    "title": "A Survey of Vibe Coding with Large Language Models",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 43,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.12399, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2265258857",
+      "name": "Yuyao Ge"
+     },
+     {
+      "authorId": "2280335494",
+      "name": "Lingrui Mei"
+     },
+     {
+      "authorId": "2344833110",
+      "name": "Zenghao Duan"
+     },
+     {
+      "authorId": "2265360619",
+      "name": "Tianhao Li"
+     },
+     {
+      "authorId": "3480854",
+      "name": "Yujian Zheng"
+     },
+     {
+      "authorId": "2280382891",
+      "name": "Yi-Wei Wang"
+     },
+     {
+      "authorId": "2373395905",
+      "name": "Lexin Wang"
+     },
+     {
+      "authorId": "2367343706",
+      "name": "Jia-Yu Yao"
+     },
+     {
+      "authorId": "2372128231",
+      "name": "Tian-Yu Liu"
+     },
+     {
+      "authorId": "1928716951",
+      "name": "Yu-Jun Cai"
+     },
+     {
+      "authorId": "2280332813",
+      "name": "Bao-Long Bi"
+     },
+     {
+      "authorId": "2257363411",
+      "name": "Fang Guo"
+     },
+     {
+      "authorId": "70414094",
+      "name": "Jia-Feng Guo"
+     },
+     {
+      "authorId": "2280336349",
+      "name": "Sheng-Hua Liu"
+     },
+     {
+      "authorId": "2226196831",
+      "name": "Xue-Qi Cheng"
+     }
+    ],
+    "abstract": "The advancement of large language models (LLMs) has catalyzed a paradigm shift from code generation assistance to autonomous coding agents, enabling a novel development methodology termed\"Vibe Coding\"where developers validate AI-generated implementations through outcome observation rather than line-by-line code comprehension. Despite its transformative potential, the effectiveness of this emergent paradigm remains under-explored, with empirical evidence revealing unexpected productivity losses and fundamental challenges in human-AI collaboration. To address this gap, this survey provides the first comprehensive and systematic review of Vibe Coding with large language models, establishing both theoretical foundations and practical frameworks for this transformative development approach. Drawing from systematic analysis of over 1000 research papers, we survey the entire vibe coding ecosystem, examining critical infrastructure components including LLMs for coding, LLM-based coding agent, development environment of coding agent, and feedback mechanisms. We first introduce Vibe Coding as a formal discipline by formalizing it through a Constrained Markov Decision Process that captures the dynamic triadic relationship among human developers, software projects, and coding agents. Building upon this theoretical foundation, we then synthesize existing practices into five distinct development models: Unconstrained Automation, Iterative Conversational Collaboration, Planning-Driven, Test-Driven, and Context-Enhanced Models, thus providing the first comprehensive taxonomy in this domain. Critically, our analysis reveals that successful Vibe Coding depends not merely on agent capabilities but on systematic context engineering, well-established development environments, and human-agent collaborative development models."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b285fc29d2a4e92c406defbf9f58756d9325734c",
+    "externalIds": {
+     "ArXiv": "2511.00202",
+     "DBLP": "journals/corr/abs-2511-00202",
+     "DOI": "10.1145/3759425.3763390",
+     "CorpusId": 281978359
+    },
+    "title": "Position: Vibe Coding Needs Vibe Reasoning: Improving Vibe Coding with Formal Verification",
+    "venue": "Proceedings of the 1st ACM SIGPLAN International Workshop on Language Models and Programming Languages",
+    "year": 2025,
+    "citationCount": 15,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3759425.3763390",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.00202, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2214002220",
+      "name": "Jacqueline Mitchell"
+     },
+     {
+      "authorId": "14947621",
+      "name": "Yasser Shaaban"
+     }
+    ],
+    "abstract": "“Vibe coding” — the practice of developing software through iteratively conversing with a large language model (LLM) — has exploded in popularity within the last year. However, developers report key limitations including the accumulation of technical debt, security issues, and code churn to achieve satisfactory results. We argue that these pitfalls result from LLMs’ inability to reconcile accumulating human-imposed constraints during vibe coding, with developers inadvertently failing to resolve contradictions because LLMs prioritize user commands over code consistency. Given LLMs’ receptiveness to verification-based feedback, we argue that formal methods can mitigate these pitfalls, making vibe coding more reliable. However, we posit that integrating formal methods must transcend existing approaches that combine formal methods and LLMs. We advocate for a side-car system throughout the vibe coding process which: (1) Autoformalizes specifications (2) Validates against targets, (3) Delivers actionable feedback to the LLM, and (4) Allows intuitive developer influence on specifications."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "540c54e32bee932c6678576693dce3835b6959d0",
+    "externalIds": {
+     "ArXiv": "2510.00328",
+     "DBLP": "journals/corr/abs-2510-00328",
+     "DOI": "10.1145/3786583.3786866",
+     "CorpusId": 281706340
+    },
+    "title": "Vibe Coding in Practice: Motivations, Challenges, and a Future Outlook – a Grey Literature Review",
+    "venue": "SEIP@ICSE",
+    "year": 2025,
+    "citationCount": 77,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3786583.3786866",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.00328, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2282135860",
+      "name": "Ahmed Fawzy"
+     },
+     {
+      "authorId": "2494905",
+      "name": "Amjed Tahir"
+     },
+     {
+      "authorId": "1715864",
+      "name": "Kelly Blincoe"
+     }
+    ],
+    "abstract": "Vibe coding is the practice where coders rely on AI code generation tools through intuition and trial-and-error without necessarily understanding the underlying code. Despite widespread adoption, there has been no systematic investigation into why vibe coders engage in vibe coding, what they experience while doing so, and how they approach quality assurance (QA) and perceive the quality of AI-generated code. To this end, we conduct a systematic grey literature review of 101 practitioner sources, extracting 518 firsthand behavioral accounts about vibe coding practices, challenges, and limitations. Our analysis reveals a speed–quality trade-off paradox, where vibe coders report being motivated by speed and accessibility, often experiencing rapid “instant success and flow”, yet most perceive the resulting code as fast but flawed. Our analysis suggests that QA practices are frequently overlooked, with many reporting skipping testing, relying on the models’ or tools’ outputs without modification, or delegating checks back to the AI code generation tools. While vibe coding lowers barriers and accelerates prototyping, it can introduce reliability and maintainability concerns. These insights carry implications for tool designers and software development teams. Understanding how vibe coding is practiced today is crucial for guiding its responsible use and preventing a broader QA crisis in AI-assisted development."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3016e105b557d540c9d64de7e31a99df022cc7f1",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2508-00952",
+     "ArXiv": "2508.00952",
+     "DOI": "10.48550/arXiv.2508.00952",
+     "CorpusId": 280422261
+    },
+    "title": "Academic Vibe Coding: Opportunities for Accelerating Research in an Era of Resource Constraint",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2508.00952, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2459400242",
+      "name": "M. Crowson"
+     },
+     {
+      "authorId": "2339202549",
+      "name": "L. Celi"
+     }
+    ],
+    "abstract": "Academic laboratories face mounting resource constraints: budgets are tightening, grant overheads are potentially being capped, and the market rate for data-science talent significantly outstrips university compensation. Vibe coding, which is structured, prompt-driven code generation with large language models (LLMs) embedded in reproducible workflows, offers one pragmatic response. It aims to compress the idea-to-analysis timeline, reduce staffing pressure on specialized data roles, and maintain rigorous, version-controlled outputs. This article defines the vibe coding concept, situates it against the current academic resourcing crisis, details a beginner-friendly toolchain for its implementation, and analyzes inherent limitations that necessitate governance and mindful application."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e2313607e39afd223900a37319853da1e0e7e28d",
+    "externalIds": {
+     "DBLP": "conf/ace/GengSLMSRZP26",
+     "ArXiv": "2507.22614",
+     "DOI": "10.1145/3786228.3786236",
+     "CorpusId": 280391217
+    },
+    "title": "Exploring Student-AI Interactions in Vibe Coding",
+    "venue": "IFAC Symposium on Advances in Control Education",
+    "year": 2025,
+    "citationCount": 26,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3786228.3786236",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.22614, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2354402582",
+      "name": "Francis Geng"
+     },
+     {
+      "authorId": "2117044508",
+      "name": "Anshul Shah"
+     },
+     {
+      "authorId": "2387873362",
+      "name": "Haolin Li"
+     },
+     {
+      "authorId": "2367240287",
+      "name": "Nawab Mulla"
+     },
+     {
+      "authorId": "2253470780",
+      "name": "Steven Swanson"
+     },
+     {
+      "authorId": null,
+      "name": "Gerald Soosai Raj"
+     },
+     {
+      "authorId": "3213304",
+      "name": "Daniel Zingaro"
+     },
+     {
+      "authorId": "2301211001",
+      "name": "Leo Porter"
+     }
+    ],
+    "abstract": "Background and Context. Chat-based and inline-coding-based GenAI has already had substantial impact on the CS Education community. The recent introduction of “vibe coding” may further transform how students program, as it introduces a new way for students to create software projects with minimal oversight. Objectives. The purpose of this study is to understand how students in introductory programming and advanced software engineering classes interact with a vibe coding platform (Replit) to build software and how the interactions differ by programming background. Methods. Participants were asked to think-aloud while building a web application using Replit. We qualitatively coded screen recordings and associated artifacts (prompts, code changes, and error logs) to construct an interaction labeling scheme capturing how students prompted, tested, debugged, and engaged with code. Findings. For both groups, the majority of student interactions with Replit were to test common cases in the prototype or use prompts to debug. Only rarely did students analyze or manually edit code. Prompts by advanced software engineering students were much more likely to include relevant app features and codebase contexts than those by introductory programming students."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "fa03508e14196c002a3eb5c7ae3ab6aa5f5efaa6",
+    "externalIds": {
+     "ArXiv": "2507.21928",
+     "DBLP": "journals/corr/abs-2507-21928",
+     "DOI": "10.1109/ACCESS.2025.3645466",
+     "CorpusId": 280338092
+    },
+    "title": "Vibe Coding as a Reconfiguration of Intent Mediation in Software Development: Definition, Implications, and Research Agenda",
+    "venue": "IEEE Access",
+    "year": 2025,
+    "citationCount": 52,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1109/access.2025.3645466",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.21928, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2256725031",
+      "name": "Christian Meske"
+     },
+     {
+      "authorId": "2192881146",
+      "name": "Tobias Hermanns"
+     },
+     {
+      "authorId": null,
+      "name": "Esther Von der Weiden"
+     },
+     {
+      "authorId": "16062137",
+      "name": "Kai-Uwe Loser"
+     },
+     {
+      "authorId": "2286708039",
+      "name": "T. Berger"
+     }
+    ],
+    "abstract": "Software development is undergoing a fundamental transformation as vibe coding becomes widespread, with large portions of contemporary codebases now being generated by Artificial Intelligence (AI). The disconnect between rapid adoption and limited conceptual understanding highlights the need for an inquiry into this emerging paradigm. Drawing on an intent perspective and historical analysis, we define vibe coding as a software development paradigm where humans and Generative AI (GenAI) engage in collaborative flow to co-create software artifacts through natural language dialogue, shifting the mediation of developer intent from deterministic instruction to probabilistic inference. By intent mediation, we refer to the fundamental process through which developers translate their conceptual goals into representations that computational systems can execute. Our results show that vibe coding redistributes epistemic labor between humans and machines, shifting expertise from technical implementation toward collaborative orchestration. We identify key opportunities, including democratization, acceleration, and systemic leverage, alongside risks such as black-box codebases, responsibility gaps, and ecosystem bias. We conclude with a research agenda spanning human-, technology-, and organization-centered directions to guide future investigations of this paradigm."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b878fab4dca6bb2e06d1e44242d8df497750e7ea",
+    "externalIds": {
+     "DBLP": "journals/biodatamining/MooreT25",
+     "PubMedCentral": "12217882",
+     "DOI": "10.1186/s13040-025-00462-9",
+     "CorpusId": 279797075,
+     "PubMed": "40598546"
+    },
+    "title": "Vibe coding: a new paradigm for biomedical software development",
+    "venue": "BioData Mining",
+    "year": 2025,
+    "citationCount": 21,
+    "openAccessPdf": {
+     "url": "https://biodatamining.biomedcentral.com/counter/pdf/10.1186/s13040-025-00462-9",
+     "status": "GOLD",
+     "license": "CCBYNCND",
+     "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC12217882, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2237753582",
+      "name": "Jason H. Moore"
+     },
+     {
+      "authorId": "2304694540",
+      "name": "Nicholas P. Tatonetti"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "634fc8a44382a7efeb6c6a43d463b402019dd0bd",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2506-23253",
+     "ArXiv": "2506.23253",
+     "DOI": "10.48550/arXiv.2506.23253",
+     "CorpusId": 280011324
+    },
+    "title": "Vibe coding: programming through conversation with artificial intelligence",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 90,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.23253, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2263874483",
+      "name": "Advait Sarkar"
+     },
+     {
+      "authorId": "29337489",
+      "name": "Ian Drosos"
+     }
+    ],
+    "abstract": "We examine\"vibe coding\": an emerging programming paradigm where developers primarily write code by interacting with code-generating large language models rather than writing code directly. We present the first empirical study of vibe coding. We analysed over 8 hours of curated video capturing extended vibe coding sessions with rich think-aloud reflections. Using framework analysis, we investigated programmers'goals, workflows, prompting techniques, debugging approaches, and challenges encountered. We find that vibe coding follows iterative goal satisfaction cycles where developers alternate between prompting AI, evaluating generated code through rapid scanning and application testing, and manual editing. Prompts in vibe coding blend vague, high-level directives with detailed technical specifications. Debugging remains a hybrid process combining AI assistance with manual practices. Critically, vibe coding does not eliminate the need for programming expertise but rather redistributes it toward context management, rapid code evaluation, and decisions about when to transition between AI-driven and manual manipulation of code. Trust in AI tools during vibe coding is dynamic and contextual, developed through iterative verification rather than blanket acceptance. Vibe coding is an evolution of AI-assisted programming that represents an early manifestation of\"material disengagement\", wherein practitioners orchestrate code production and manipulation, mediated through AI, while maintaining selective and strategic oversight."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9e28467ef359d20d8df56962bd8ccf05f22904cd",
+    "externalIds": {
+     "DOI": "10.1109/ISIE62713.2025.11124737",
+     "CorpusId": 280895677
+    },
+    "title": "Generative AI Vibe Coding for Prototyping Industrial Systems",
+    "venue": "International Symposium on Industrial Electronics",
+    "year": 2025,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISIE62713.2025.11124737?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISIE62713.2025.11124737, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2461732635",
+      "name": "Daswin de Silva"
+     },
+     {
+      "authorId": "47528865",
+      "name": "Nishan Mills"
+     },
+     {
+      "authorId": "2300751732",
+      "name": "Zafar Issadeen"
+     },
+     {
+      "authorId": "2027038075",
+      "name": "Harsha Moraliyage"
+     },
+     {
+      "authorId": "2123238050",
+      "name": "Andrew Jennings"
+     },
+     {
+      "authorId": "2185595070",
+      "name": "Milos Manic"
+     }
+    ],
+    "abstract": "Vibe coding is a recent Generative AI innovation where a human operator provides conversational natural language description of a problem and an AI assistant writes the code to develop a solution. It is more than collaborating or assisting with coding, as the entirety of coding and technical implementation is delegated to the AI agent. Vibe coding presents an immediate productivity boost for prototype development, as it addresses the growing complexity of development tools, increased demand for time-efficient prototype development, and the shortage of skills needed to address this demand. This paper presents the role and contribution of vibe coding for prototyping industrial systems. The paper begins with an introduction to vibe coding and vibe coding tools, followed by a workflow comparison of conventional prototyping and vibe coding worked through a sample scenario of an industrial system prototype. A further productivity comparison of the two approaches across diverse dimensions of cognitive load, development speed, code quality, debugging and iteration is also reported. The paper concludes by highlighting the opportunities and risks of vibe coding, and a selection of best practices that can accelerate the adoption of vibe coding for prototyping industrial systems."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "853a954cbd9584085eb50cd8440395e9c0758965",
+    "externalIds": {
+     "ArXiv": "2505.19443",
+     "DBLP": "journals/corr/abs-2505-19443",
+     "DOI": "10.48550/arXiv.2505.19443",
+     "CorpusId": 278905853
+    },
+    "title": "Vibe Coding vs. Agentic Coding: Fundamentals and Practical Implications of Agentic AI",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 85,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.19443, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2240132532",
+      "name": "Ranjan Sapkota"
+     },
+     {
+      "authorId": "2090274411",
+      "name": "Konstantinos I. Roumeliotis"
+     },
+     {
+      "authorId": "2301347633",
+      "name": "Manoj Karkee"
+     }
+    ],
+    "abstract": "This review presents a comprehensive analysis of two emerging paradigms in AI-assisted software development: vibe coding and agentic coding. While both leverage large language models (LLMs), they differ fundamentally in autonomy, architectural design, and the role of the developer. Vibe coding emphasizes intuitive, human-in-the-loop interaction through prompt-based, conversational workflows that support ideation, experimentation, and creative exploration. In contrast, agentic coding enables autonomous software development through goal-driven agents capable of planning, executing, testing, and iterating tasks with minimal human intervention. We propose a detailed taxonomy spanning conceptual foundations, execution models, feedback loops, safety mechanisms, debugging strategies, and real-world tool ecosystems. Through comparative workflow analysis and 20 detailed use cases, we illustrate how vibe systems thrive in early-stage prototyping and education, while agentic systems excel in enterprise-grade automation, codebase refactoring, and CI/CD integration. We further examine emerging trends in hybrid architectures, where natural language interfaces are coupled with autonomous execution pipelines. Finally, we articulate a future roadmap for agentic AI, outlining the infrastructure needed for trustworthy, explainable, and collaborative systems. Our findings suggest that successful AI software engineering will rely not on choosing one paradigm, but on harmonizing their strengths within a unified, human-centered development lifecycle."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "89d557013608b0145d9e4b3fbd989343a1df7405",
+    "externalIds": {
+     "DOI": "10.32996/jcsts.2025.7.4.66",
+     "CorpusId": 278814472
+    },
+    "title": "Democratizing Software Engineering through Generative AI and Vibe Coding: The Evolution of No-Code Development",
+    "venue": "Journal of Computer Science and Technology Studies",
+    "year": 2025,
+    "citationCount": 30,
+    "openAccessPdf": {
+     "url": "https://al-kindipublisher.com/index.php/jcsts/article/download/9582/8219",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.32996/jcsts.2025.7.4.66?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.32996/jcsts.2025.7.4.66, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2363077276",
+      "name": "Akhilesh Gadde"
+     }
+    ],
+    "abstract": "The integration of generative artificial intelligence (AI) into software development processes represents a paradigm shift in how individuals interact with technology creation tools. This article examines the emergence of intuitive programming approaches colloquially termed \"vibe coding\" alongside traditional no-code and low code platforms, analyzing their combined potential to democratize software engineering practices. Through systematic analysis of current research, It identifies key technological frameworks, implementation challenges, and potential socioeconomic implications of AI-assisted development environments. The article findings suggest that generative AI fundamentally transforms the accessibility paradigm by bridging natural language expression with functional software creation, potentially reducing traditional barriers to entry while introducing new considerations regarding technical depth, sustainability, and equity in software production ecosystems."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ee3f9066656aaddd81fb2b41b34dc224095ed997",
+    "externalIds": {
+     "ArXiv": "2506.11014",
+     "DBLP": "conf/sigsoft/DonatoMMRS25",
+     "DOI": "10.1145/3696630.3730564",
+     "CorpusId": 279392227
+    },
+    "title": "MultiMind: A Plug-in for the Implementation of Development Tasks Aided by AI Assistants",
+    "venue": "SIGSOFT FSE Companion",
+    "year": 2025,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3696630.3730564",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.11014, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2347043630",
+      "name": "Benedetta Donato"
+     },
+     {
+      "authorId": "2276027549",
+      "name": "Leonardo Mariani"
+     },
+     {
+      "authorId": "1699669",
+      "name": "D. Micucci"
+     },
+     {
+      "authorId": "3121105",
+      "name": "Oliviero Riganelli"
+     },
+     {
+      "authorId": "2367048893",
+      "name": "Marco Somaschini"
+     }
+    ],
+    "abstract": "The integration of AI assistants into software development workflows is rapidly evolving, shifting from automation-assisted tasks to collaborative interactions between developers and AI. Large Language Models (LLMs) have demonstrated their effectiveness in several development activities, including code completion, test case generation, and documentation production. However, embedding AI-assisted tasks within Integrated Development Environments (IDEs) presents significant challenges. It requires designing mechanisms to invoke AI assistants at the appropriate time, coordinate interactions with multiple assistants, process the generated outputs, and present feedback in a way that seamlessly integrates with the development workflow. To address these issues, we introduce MultiMind, a Visual Studio Code plug-in that streamlines the creation of AI-assisted development tasks. MultiMind provides a modular and extensible framework, enabling developers to cost-effectively implement and experiment with new AI-powered interactions without the need for complex IDE customizations. MultiMind has been tested in two use cases: one for the automatic generation of code comments and the other about the definition of AI-powered chat."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e8c2e39fb06bb666efe3476e820c5cef7f1c484a",
+    "externalIds": {
+     "DBLP": "conf/icse/SabouriEZZMLC25",
+     "DOI": "10.1109/ICSE55347.2025.00199",
+     "CorpusId": 277637616
+    },
+    "title": "Trust Dynamics in AI-Assisted Development: Definitions, Factors, and Implications",
+    "venue": "International Conference on Software Engineering",
+    "year": 2025,
+    "citationCount": 16,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSE55347.2025.00199?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSE55347.2025.00199, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2137955361",
+      "name": "Sadra Sabouri"
+     },
+     {
+      "authorId": "2354435223",
+      "name": "Philipp Eibl"
+     },
+     {
+      "authorId": "2355293156",
+      "name": "Xin-Yi Zhou"
+     },
+     {
+      "authorId": "2066587628",
+      "name": "Morteza Ziyadi"
+     },
+     {
+      "authorId": "2329105575",
+      "name": "Nenad Medvidović"
+     },
+     {
+      "authorId": "2980729",
+      "name": "L. Lindemann"
+     },
+     {
+      "authorId": "40093488",
+      "name": "Souti Chattopadhyay"
+     }
+    ],
+    "abstract": "Software developers increasingly rely on AI code generation utilities. To ensure that “good” code is accepted into the code base and “bad” code is rejected, developers must know when to trust an AI suggestion. Understanding how developers build this intuition is crucial to enhancing developer-AI collaborative programming. In this paper, we seek to understand how developers (1) define and (2) evaluate the trustworthiness of a code suggestion and (3) how trust evolves when using AI code assistants. To answer these questions, we conducted a mixed method study consisting of an in-depth exploratory survey with (n=29) developers followed by an observation study (n=10). We found that comprehensibility and perceived correctness were the most frequently used factors to evaluate code suggestion trustworthiness. However, the gap in developers' definition and evaluation of trust points to a lack of support for evaluating trustworthy code in real-time. We also found that developers often alter their trust decisions, keeping only 52% of original suggestions. Based on these findings, we extracted four guidelines to enhance developer-AI interactions. We validated the guidelines through a survey with (n=7) domain experts and survey members (n=8). We discuss the validated guidelines, how to apply them, and tools to help adopt them."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f776f1ec2ce06acefffb4ee9129ec2bf97b03935",
+    "externalIds": {
+     "DBLP": "conf/fdg/CoxMS25",
+     "DOI": "10.1145/3723498.3723817",
+     "CorpusId": 278477490
+    },
+    "title": "Routine, Twisty, and Queer: Pasts and Futures of Games Programming Pedagogy with No and Low Code Tools",
+    "venue": "International Conference on Foundations of Digital Games",
+    "year": 2025,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3723498.3723817",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3723498.3723817?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3723498.3723817, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2064715897",
+      "name": "Daniel Cox"
+     },
+     {
+      "authorId": "144107027",
+      "name": "John Murray"
+     },
+     {
+      "authorId": "2136891767",
+      "name": "Anastasia Salter"
+     }
+    ],
+    "abstract": "This paper traces a history of platforms targeting no-code and low-code audiences. It connects historical moments addressing accessibility challenges related to computer programming up through the more recent adoption of generative AI in game engines. Across these moments, this paper identifies communities that claimed authoring platforms, establishing their identity by rejecting other, potentially more efficient or expressive options. We argue these community dynamics have shaped the evolution of current game development platforms. By contextualizing current efforts in pedagogy as part of larger shifts in computer programming and game engine practice, we present a better understanding of the origins of platforms targeting no and low code audiences as rooted in earlier pivots in computer programming and community engagement. These “twisty” and often queer adaptations aimed at smaller communities have led to major changes in how game development has evolved for larger audiences. We close on considerations of the uncertain futures and pedagogical implications of AI-generated code and visual scripting, as game engines increasingly serve as the primary interface between creators and their work."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2beaf981b60361510912f29a71baaacc9d44cb43",
+    "externalIds": {
+     "DOI": "10.1109/ISEC64801.2025.11147402",
+     "CorpusId": 281233546
+    },
+    "title": "Evaluating the Advantage of an AI-Native IDE Cursor on Programmer Performance",
+    "venue": "International Symposium on Electronic Commerce",
+    "year": 2025,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISEC64801.2025.11147402?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISEC64801.2025.11147402, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2355609690",
+      "name": "Yulia Kumar"
+     },
+     {
+      "authorId": "2379856963",
+      "name": "Israel Akinwunmi"
+     },
+     {
+      "authorId": "2318460352",
+      "name": "Dov Kruger"
+     }
+    ],
+    "abstract": "The emergence of Artificial Intelligence (AI)-powered coding tools is fundamentally transforming both the software development landscape and Computer Science (CS) education by making programming accessible for all. This can be a double-edged sword. Students can use AI to avoid work and, therefore, learn less. However, leveraging AI to allow novice programmers to achieve far more and with less frustration is also possible. Large Language Models (LLMs) help accelerate progress. However, there is still a lot of effort in copying/pasting back and forth between the LLM and the Integrated Development Environment (IDE). We demonstrate in this study that AI Native IDE can dramatically accelerate the completion of tasks provided the AI has correct examples of context. AIs are still immature and unable to apply all knowledge correctly, but Cursor enables the programmer to rapidly pass error messages to the AI, allowing it to correct mistakes. The research is guided by two primary questions: (1) How effectively can Cursor assist a novice in overcoming the challenges of constructing a complex app from scratch? and (2) How does Cursor’s performance compare with other AI pair programming approaches, such as coding with ChatGPT? We demonstrate that an AI-Native IDE can accelerate performance by a large factor, assisting novice programmers and experts, getting students past the initial frustration of cognitive overload, and allowing them to succeed. This should help with retention."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b563b74a875f39c0164d267d5e17bb6b628961b1",
+    "externalIds": {
+     "ArXiv": "2503.16508",
+     "DBLP": "journals/corr/abs-2503-16508",
+     "DOI": "10.48550/arXiv.2503.16508",
+     "CorpusId": 277244180
+    },
+    "title": "Conversational AI as a Coding Assistant: Understanding Programmers' Interactions with and Expectations from Large Language Models for Coding",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 16,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.16508, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2328549945",
+      "name": "Mehmet Akhoroz"
+     },
+     {
+      "authorId": "2333601924",
+      "name": "Caglar Yildirim"
+     }
+    ],
+    "abstract": "Conversational AI interfaces powered by large language models (LLMs) are increasingly used as coding assistants. However, questions remain about how programmers interact with LLM-based conversational agents, the challenges they encounter, and the factors influencing adoption. This study investigates programmers' usage patterns, perceptions, and interaction strategies when engaging with LLM-driven coding assistants. Through a survey, participants reported both the benefits, such as efficiency and clarity of explanations, and the limitations, including inaccuracies, lack of contextual awareness, and concerns about over-reliance. Notably, some programmers actively avoid LLMs due to a preference for independent learning, distrust in AI-generated code, and ethical considerations. Based on our findings, we propose design guidelines for improving conversational coding assistants, emphasizing context retention, transparency, multimodal support, and adaptability to user preferences. These insights contribute to the broader understanding of how LLM-based conversational agents can be effectively integrated into software development workflows while addressing adoption barriers and enhancing usability."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e89e8f8c37dffb664f6802dc69031047eca07156",
+    "externalIds": {
+     "ArXiv": "2503.16491",
+     "DBLP": "journals/corr/abs-2503-16491",
+     "DOI": "10.1145/3706598.3714008",
+     "CorpusId": 277244608
+    },
+    "title": "The Impact of Generative AI Coding Assistants on Developers Who Are Visually Impaired",
+    "venue": "International Conference on Human Factors in Computing Systems",
+    "year": 2025,
+    "citationCount": 31,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3706598.3714008",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.16491, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1403428134",
+      "name": "Claudia Flores-Saviaga"
+     },
+     {
+      "authorId": "2314700483",
+      "name": "Ben Hanrahan"
+     },
+     {
+      "authorId": "2300092686",
+      "name": "Kashif Imteyaz"
+     },
+     {
+      "authorId": "2314914043",
+      "name": "Steven Clarke"
+     },
+     {
+      "authorId": "1983163",
+      "name": "Saiph Savage"
+     }
+    ],
+    "abstract": "The rapid adoption of generative AI in software development has impacted the industry, yet its effects on developers with visual impairments remain largely unexplored. To address this gap, we used an Activity Theory framework to examine how developers with visual impairments interact with AI coding assistants. For this purpose, we conducted a study where developers who are visually impaired completed a series of programming tasks using a generative AI coding assistant. We uncovered that, while participants found the AI assistant beneficial and reported significant advantages, they also highlighted accessibility challenges. Specifically, the AI coding assistant often exacerbated existing accessibility barriers and introduced new challenges. For example, it overwhelmed users with an excessive number of suggestions, leading developers who are visually impaired to express a desire for “AI timeouts.” Additionally, the generative AI coding assistant made it more difficult for developers to switch contexts between the AI-generated content and their own code. Despite these challenges, participants were optimistic about the potential of AI coding assistants to transform the coding experience for developers with visual impairments. Our findings emphasize the need to apply activity-centered design principles to generative AI assistants, ensuring they better align with user behaviors and address specific accessibility needs. This approach can enable the assistants to provide more intuitive, inclusive, and effective experiences, while also contributing to the broader goal of enhancing accessibility in software development."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "fc8f4c5a565b3054e8e18784de185178a994a996",
+    "externalIds": {
+     "ArXiv": "2501.08774",
+     "DBLP": "conf/forge/TreudeG25",
+     "DOI": "10.1109/Forge66646.2025.00033",
+     "CorpusId": 275544341
+    },
+    "title": "How Developers Interact with AI: A Taxonomy of Human-AI Collaboration in Software Engineering",
+    "venue": "2025 IEEE/ACM Second International Conference on AI Foundation Models and Software Engineering (Forge)",
+    "year": 2025,
+    "citationCount": 38,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2501.08774",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2501.08774, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2317114602",
+      "name": "Christoph Treude"
+     },
+     {
+      "authorId": "143911967",
+      "name": "M. Gerosa"
+     }
+    ],
+    "abstract": "Artificial intelligence (AI), including large language models and generative AI, is emerging as a significant force in software development, offering developers powerful tools that span the entire development lifecycle. Although software engineering research has extensively studied AI tools in software development, the specific types of interactions between developers and these AI-powered tools have only recently begun to receive attention. Understanding and improving these interactions has the potential to enhance productivity, trust, and efficiency in AI-driven workflows. In this paper, we propose a taxonomy of interaction types between developers and AI tools, identifying eleven distinct interaction types, such as auto-complete code suggestions, command-driven actions, and conversational assistance. Building on this taxonomy, we outline a research agenda focused on optimizing AI interactions, improving developer control, and addressing trust and usability challenges in AI-assisted development. By establishing a structured foundation for studying developer-AI interactions, this paper aims to stimulate research on creating more effective, adaptive AI tools for software development."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "16ef275e37ff5abb595da64a4a21d86cd3d637ff",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2406-07765",
+     "ArXiv": "2406.07765",
+     "DOI": "10.1016/j.infsof.2024.107610",
+     "CorpusId": 270391887
+    },
+    "title": "Using AI-Based Coding Assistants in Practice: State of Affairs, Perceptions, and Ways Forward",
+    "venue": "Information and Software Technology",
+    "year": 2024,
+    "citationCount": 156,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.2139/ssrn.4900362",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.07765, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2212921502",
+      "name": "Agnia Sergeyuk"
+     },
+     {
+      "authorId": "1486450758",
+      "name": "Yaroslav Golubev"
+     },
+     {
+      "authorId": "2851011",
+      "name": "T. Bryksin"
+     },
+     {
+      "authorId": "2305783946",
+      "name": "Iftekhar Ahmed"
+     }
+    ],
+    "abstract": "Context. The last several years saw the emergence of AI assistants for code - multi-purpose AI-based helpers in software engineering. As they become omnipresent in all aspects of software development, it becomes critical to understand their usage patterns. Objective. We aim to better understand how specifically developers are using AI assistants, why they are not using them in certain parts of their development workflow, and what needs to be improved in the future. Methods. In this work, we carried out a large-scale survey aimed at how AI assistants are used, focusing on specific software development activities and stages. We collected opinions of 481 programmers on five broad activities: (a) implementing new features, (b) writing tests, (c) bug triaging, (d) refactoring, and (e) writing natural-language artifacts, as well as their individual stages. Results. Our results provide a novel comparison of different stages where AI assistants are used that is both comprehensive and detailed. It highlights specific activities that developers find less enjoyable and want to delegate to an AI assistant, e.g., writing tests and natural-language artifacts. We also determine more granular stages where AI assistants are used, such as generating tests and generating docstrings, as well as less studied parts of the workflow, such as generating test data. Among the reasons for not using assistants, there are general aspects like trust and company policies, as well as more concrete issues like the lack of project-size context, which can be the focus of the future research. Conclusion. The provided analysis highlights stages of software development that developers want to delegate and that are already popular for using AI assistants, which can be a good focus for features aimed to help developers right now. The main reasons for not using AI assistants can serve as a guideline for future work."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "058b306a7609974526389339d90be5785d712cb2",
+    "externalIds": {
+     "ArXiv": "2406.05409",
+     "DBLP": "journals/corr/abs-2406-05409",
+     "DOI": "10.1109/SSE62657.2024.00047",
+     "CorpusId": 270370736
+    },
+    "title": "Natural Language-Oriented Programming (NLOP): Towards Democratizing Software Creation",
+    "venue": "2024 IEEE International Conference on Software Services Engineering (SSE)",
+    "year": 2024,
+    "citationCount": 13,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2406.05409",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.05409, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "24901061",
+      "name": "A. Beheshti"
+     }
+    ],
+    "abstract": "As generative Artificial Intelligence (AI) technologies evolve, they offer unprecedented potential to automate and enhance various tasks, including coding. Natural Language-Oriented Programming (NLOP), a vision introduced in this paper, harnesses this potential by allowing developers to ar-ticulate software requirements and logic in their natural language, thereby democratizing software creation. This approach streamlines the development process and significantly lowers the barrier to entry for software engineering, making it feasible for non-experts to contribute effectively to software projects. By simplifying the transition from concept to code, NLOP can accelerate development cycles, enhance collaborative efforts, and reduce misunderstandings in requirement specifications. This paper reviews various programming models, assesses their contri-butions and limitations, and highlights that natural language will be the new programming language. Through this comparison, we illustrate how NLOP stands to transform the landscape of software engineering by fostering greater inclusivity and innovation."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "793f69d37938f173357be12d0965d43672bdb7a2",
+    "externalIds": {
+     "DOI": "10.1109/ISEDA62518.2024.10617643",
+     "CorpusId": 271800656
+    },
+    "title": "FormalEval: A Method for Automatic Evaluation of Code Generation via Large Language Models",
+    "venue": "2024 2nd International Symposium of Electronics Design Automation (ISEDA)",
+    "year": 2024,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISEDA62518.2024.10617643?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISEDA62518.2024.10617643, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "47569024",
+      "name": "Sichao Yang"
+     },
+     {
+      "authorId": "2282556716",
+      "name": "Ye Yang"
+     }
+    ],
+    "abstract": "One of the promising applications of Large Language Models (LLMs) is code generation. However, evaluating the quality of the generated code poses a significant challenge. Existing evaluation methods such as Rouge or HumanEval have limitations in terms of accuracy or efficiency. In this paper, we propose a formal evaluation method called FormalEval, which automates the process of checking generated code without the need for manual test case curation. We evaluated our method on common tasks related to Register-Transistor-Level (RTL) Verilog and SystemVerilog Assertions (SVA) generation in the field of Electronic Design Automation (EDA). Our method not only identifies 23 % of evaluation error in existing RTL benchmarking dataset, but also fixes the error via test case augmentation. We show FormalEval can help to identify better LLM prompting techniques on SVA generation task. Our method demonstrates state-of-the-art accuracy on the testing dataset."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a78b0eb79ddc4b17ac16b4b599e7ee8aca12036d",
+    "externalIds": {
+     "DBLP": "conf/ccs/KlemmerHPLBPMRV24",
+     "ArXiv": "2405.06371",
+     "DOI": "10.1145/3658644.3690283",
+     "CorpusId": 269741207
+    },
+    "title": "Using AI Assistants in Software Development: A Qualitative Study on Security Practices and Concerns",
+    "venue": "Conference on Computer and Communications Security",
+    "year": 2024,
+    "citationCount": 94,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2405.06371",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.06371, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "98517058",
+      "name": "J. Klemmer"
+     },
+     {
+      "authorId": "2096011068",
+      "name": "Stefan Albert Horstmann"
+     },
+     {
+      "authorId": "1394549813",
+      "name": "Nikhil Patnaik"
+     },
+     {
+      "authorId": "2301015395",
+      "name": "Cordelia Ludden"
+     },
+     {
+      "authorId": "2301015711",
+      "name": "Cordell Burton"
+     },
+     {
+      "authorId": "2179802352",
+      "name": "Carson Powers"
+     },
+     {
+      "authorId": "2291147237",
+      "name": "Fabio Massacci"
+     },
+     {
+      "authorId": "2356944440",
+      "name": "Akond Rahman"
+     },
+     {
+      "authorId": "2288968086",
+      "name": "Daniel Votipka"
+     },
+     {
+      "authorId": "1702165",
+      "name": "H. Lipford"
+     },
+     {
+      "authorId": "2242969820",
+      "name": "Awais Rashid"
+     },
+     {
+      "authorId": "2261592747",
+      "name": "Alena Naiakshina"
+     },
+     {
+      "authorId": null,
+      "name": "Sascha Fahl"
+     }
+    ],
+    "abstract": "Following the recent release of AI assistants, such as OpenAI's ChatGPT and GitHub Copilot, the software industry quickly utilized these tools for software development tasks, e.g., generating code or consulting AI for advice. While recent research has demonstrated that AI-generated code can contain security issues, how software professionals balance AI assistant usage and security remains unclear. This paper investigates how software professionals use AI assistants in secure software development, what security implications and considerations arise, and what impact they foresee on security in software development. We conducted 27 semi-structured interviews with software professionals, including software engineers, team leads, and security testers. We also reviewed 190 relevant Reddit posts and comments to gain insights into the current discourse surrounding AI assistants for software development. Our analysis of the interviews and Reddit posts finds that, despite many security and quality concerns, participants widely use AI assistants for security-critical tasks, e.g., code generation, threat modeling, and vulnerability detection. Participants' overall mistrust leads to checking AI suggestions in similar ways to human code. However, they expect improvements and, therefore, a heavier use of AI for security tasks in the future. We conclude with recommendations for software professionals to critically check AI suggestions, for AI creators to improve suggestion security and capabilities for ethical security tasks, and for academic researchers to consider general-purpose AI in software development."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "fd0f4c43a1f681bc6894c837d197141997ccca25",
+    "externalIds": {
+     "ArXiv": "2405.02213",
+     "DBLP": "journals/corr/abs-2405-02213",
+     "DOI": "10.1145/3708519",
+     "CorpusId": 269587748
+    },
+    "title": "Automatic Programming: Large Language Models and Beyond",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2024,
+    "citationCount": 100,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3708519",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.02213, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145609003",
+      "name": "M. Lyu"
+     },
+     {
+      "authorId": "2299940537",
+      "name": "Baishakhi Ray"
+     },
+     {
+      "authorId": "97501532",
+      "name": "Abhik Roychoudhury"
+     },
+     {
+      "authorId": "1747226",
+      "name": "Shin Hwei Tan"
+     },
+     {
+      "authorId": "2352093",
+      "name": "Patanamon Thongtanunam"
+     }
+    ],
+    "abstract": "Automatic programming has seen increasing popularity due to the emergence of tools like GitHub Copilot which rely on Large Language Models (LLMs). At the same time, automatically generated code faces challenges during deployment due to concerns around quality and trust. In this article, we study automated coding in a general sense and study the concerns around code quality, security, and related issues of programmer responsibility. These are key issues for organizations while deciding on the usage of automatically generated code. We discuss how advances in software engineering such as program repair and analysis can enable automatic programming. We conclude with a forward looking view, focusing on the programming environment of the near future, where programmers may need to switch to different roles to fully utilize the power of automatic programming. Automated repair of automatically generated programs from LLMs can help produce higher assurance code from LLMs, along with evidence of assurance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "85993da40d9d8a33b76c57f8a8c190a5fc2dd99d",
+    "externalIds": {
+     "DBLP": "conf/llm4code/RamlerM0NH24",
+     "DOI": "10.1145/3643795.3648377",
+     "CorpusId": 272584868
+    },
+    "title": "Industrial Experience Report on AI-Assisted Coding in Professional Software Development",
+    "venue": "2024 IEEE/ACM International Workshop on Large Language Models for Code (LLM4Code)",
+    "year": 2024,
+    "citationCount": 12,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3643795.3648377?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3643795.3648377, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2288010128",
+      "name": "Rudolf Ramler"
+     },
+     {
+      "authorId": "143741961",
+      "name": "M. Moser"
+     },
+     {
+      "authorId": "2313808787",
+      "name": "Lukas Fischer"
+     },
+     {
+      "authorId": "2320676189",
+      "name": "Markus Nissl"
+     },
+     {
+      "authorId": "2219563266",
+      "name": "René Heinzl"
+     }
+    ],
+    "abstract": "AI-based tools for software development are widely discussed in academic literature. They promise to boost software development performance, especially in code creation. This paper collects insights from practitioners about the use and implications of AI assistance in industrial software development, with a focus on SMEs. Through interviews with five developers from three software development organization, we gathered and analyzed the experiences made in industrial practice, and we identified lessons learned and open challenges. ChatGPT and Copilot are used in industry projects. While they are considered useful for many code-related development activities, their integration in the development workflow remains mostly shallow. Contradicting observations about speed-ups due to AI support in development are reported. Legal issues are of minor concern although awareness exists.CCS CONCEPTS#x2022; Software and its engineering → Automatic programming."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8b910aaa410dd1a5b3c0be5134394af23bc6b848",
+    "externalIds": {
+     "DBLP": "journals/ase/SauvolaTKRD24",
+     "DOI": "10.1007/s10515-024-00426-z",
+     "CorpusId": 268325296
+    },
+    "title": "Future of software development with generative AI",
+    "venue": "International Conference on Automated Software Engineering",
+    "year": 2024,
+    "citationCount": 159,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007/s10515-024-00426-z.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10515-024-00426-z?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10515-024-00426-z, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2266238552",
+      "name": "Jaakko J. Sauvola"
+     },
+     {
+      "authorId": "1759241",
+      "name": "Sasu Tarkoma"
+     },
+     {
+      "authorId": "2290671497",
+      "name": "Mika Klemettinen"
+     },
+     {
+      "authorId": "1745217",
+      "name": "Jukka Riekki"
+     },
+     {
+      "authorId": "2288531016",
+      "name": "David S. Doermann"
+     }
+    ],
+    "abstract": "Generative AI is regarded as a major disruption to software development. Platforms, repositories, clouds, and the automation of tools and processes have been proven to improve productivity, cost, and quality. Generative AI, with its rapidly expanding capabilities, is a major step forward in this field. As a new key enabling technology, it can be used for many purposes, from creative dimensions to replacing repetitive and manual tasks. The number of opportunities increases with the capabilities of large-language models (LLMs). This has raised concerns about ethics, education, regulation, intellectual property, and even criminal activities. We analyzed the potential of generative AI and LLM technologies for future software development paths. We propose four primary scenarios, model trajectories for transitions between them, and reflect against relevant software development operations. The motivation for this research is clear: the software development industry needs new tools to understand the potential, limitations, and risks of generative AI, as well as guidelines for using it."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0f6b627a7cb0d31b182fc3c4b512d1e2a036a66b",
+    "externalIds": {
+     "ArXiv": "2311.16429",
+     "DOI": "10.1109/ACDSA65407.2025.11166110",
+     "CorpusId": 265466296
+    },
+    "title": "The Transformative Influence of LLMs on Software Development & Developer Productivity",
+    "venue": "2025 International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA)",
+    "year": 2023,
+    "citationCount": 14,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2311.16429",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2311.16429, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2204651610",
+      "name": "Sajed Jalil"
+     }
+    ],
+    "abstract": "The increasing adoption and commercialization of generalized Large Language Models (LLMs) have profoundly impacted various aspects of our daily lives. Initially embraced by the computer science community, the versatility of LLMs has found its way into diverse domains. In particular, the software engineering realm has seen the most transformative changes. With LLMs increasingly serving as AI Pair Programming Assistants spurred the development of specialized models aimed at aiding software engineers. Although this new paradigm offers numerous advantages, it presents critical challenges and open problems.To identify the potential and prevailing obstacles, we systematically reviewed contemporary scholarly publications, emphasizing the perspectives of software developers and usability concerns. Preliminary findings underscore pressing concerns about data privacy, bias, and misinformation. Additionally, we identified several usability challenges, including prompt engineering, increased cognitive demands, and mistrust. Finally, we introduce 12 open problems identified through our survey, covering these domains."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4e57ed75ad5e59bf44bc91456300f84ac6a042e3",
+    "externalIds": {
+     "DBLP": "conf/wcre/MajdinasabBRDTK24",
+     "ArXiv": "2311.11177",
+     "DOI": "10.1109/SANER60148.2024.00051",
+     "CorpusId": 265295550
+    },
+    "title": "Assessing the Security of GitHub Copilot's Generated Code - A Targeted Replication Study",
+    "venue": "IEEE International Conference on Software Analysis, Evolution, and Reengineering",
+    "year": 2023,
+    "citationCount": 65,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2311.11177, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2174176115",
+      "name": "Vahid Majdinasab"
+     },
+     {
+      "authorId": "2286922360",
+      "name": "M. Bishop"
+     },
+     {
+      "authorId": "17285449",
+      "name": "Shawn Rasheed"
+     },
+     {
+      "authorId": null,
+      "name": "Arghavan Moradidakhel"
+     },
+     {
+      "authorId": "2494905",
+      "name": "Amjed Tahir"
+     },
+     {
+      "authorId": "1703493",
+      "name": "F. Khomh"
+     }
+    ],
+    "abstract": "AI-powered code generation models have been developing rapidly, allowing developers to expedite code generation and thus improve their productivity. These models are trained on large corpora of code (primarily sourced from public repositories), which may contain bugs and vulnerabilities. Several concerns have been raised about the security of the code generated by these models. Recent studies have investigated security issues in AI-powered code generation tools such as GitHub Copilot and Amazon Code Whisperer, revealing several security weaknesses in the code generated by these tools. As these tools evolve, it is expected that they will improve their security protocols to prevent the suggestion of insecure code to developers. This paper replicates the study of Pearce et al., which investigated security weaknesses in Copilot and uncovered several weaknesses in the code suggested by Copilot across diverse scenarios and languages (Python, C, and Verilog). Our replication examines Copilot's security weaknesses using newer versions of Copilot and CodeQL (the security analysis framework). The replication focused on the presence of security vulnerabilities in Python code. Our results indicate that, with the improvements in newer versions of Copilot, the percentage of vulnerable code suggestions has reduced from 36.54% to 27.25%. Nonetheless, it remains evident that the model still suggests insecure code."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "752ab0f4549c74d1707b664ed25b1fbe06ecfd60",
+    "externalIds": {
+     "DOI": "10.1109/MedAI59581.2023.00044",
+     "CorpusId": 267337676
+    },
+    "title": "A Review on Code Generation with LLMs: Application and Evaluation",
+    "venue": "2023 IEEE International Conference on Medical Artificial Intelligence (MedAI)",
+    "year": 2023,
+    "citationCount": 144,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MedAI59581.2023.00044?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MedAI59581.2023.00044, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2326252793",
+      "name": "Jianxun Wang"
+     },
+     {
+      "authorId": "2282092757",
+      "name": "Yixiang Chen"
+     }
+    ],
+    "abstract": "Code generation is a longstanding subject in the field of computer science and software engineering, which aims at realizing an agent capable of writing code automatically aligning with human desire. With the booming development of large language models (LLMs) in recent years, code generation techniques powered by LLMs with strong coding ability have caught many researchers' interest. In this study, we conduct a review of recent studies about code generation with LLMs, from the application of LLM-based code generation to the evaluation of LLM-generated code. We find, with the powerful code understanding and writing ability LLMs provide, these novel techniques can be applied to manage various software engineering tasks, and indeed boost the productivity of developers to a great extent. But we also find, as an equally important subject, the evaluation receives less attention from researchers than the application. We conclude some limitations in existing studies about the evaluation of code generated by LLMs, like inadequate quality characteristics considered. And we think more effort is needed to narrow the gap between research on the evaluation and the application."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "eedb8159755c317ad2f9f07dfb667c62d72a3181",
+    "externalIds": {
+     "ArXiv": "2310.09235",
+     "DBLP": "journals/corr/abs-2310-09235",
+     "DOI": "10.1145/3613904.3642212",
+     "CorpusId": 264128399
+    },
+    "title": "CoPrompt: Supporting Prompt Sharing and Referring in Collaborative Natural Language Programming",
+    "venue": "International Conference on Human Factors in Computing Systems",
+    "year": 2023,
+    "citationCount": 48,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.09235",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.09235, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2190502441",
+      "name": "Felicia Li Feng"
+     },
+     {
+      "authorId": "2214554300",
+      "name": "Ryan Yen"
+     },
+     {
+      "authorId": "2258549777",
+      "name": "Yuzhe You"
+     },
+     {
+      "authorId": "2203948179",
+      "name": "Mingming Fan"
+     },
+     {
+      "authorId": "2258603617",
+      "name": "Jian Zhao"
+     },
+     {
+      "authorId": "2304442295",
+      "name": "Zhi-Cong Lu"
+     }
+    ],
+    "abstract": "Natural language (NL) programming has become more approachable due to the powerful code-generation capability of large language models (LLMs). This shift to using NL to program enhances collaborative programming by reducing communication barriers and context-switching among programmers from varying backgrounds. However, programmers may face challenges during prompt engineering in a collaborative setting as they need to actively keep aware of their collaborators’ progress and intents. In this paper, we aim to investigate ways to assist programmers’ prompt engineering in a collaborative context. We first conducted a formative study to understand the workflows and challenges of programmers when using NL for collaborative programming. Based on our findings, we implemented a prototype, CoPrompt, to support collaborative prompt engineering by providing referring, requesting, sharing, and linking mechanisms. Our user study indicates that CoPrompt assists programmers in comprehending collaborators’ prompts and building on their collaborators’ work, reducing repetitive updates and communication costs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0e41ae9360a962430650d5bb174de223aa8deea5",
+    "externalIds": {
+     "ArXiv": "2307.06081",
+     "DBLP": "journals/corr/abs-2307-06081",
+     "DOI": "10.1145/3652154",
+     "CorpusId": 259836763
+    },
+    "title": "Navigating the Complexity of Generative AI Adoption in Software Engineering",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2023,
+    "citationCount": 286,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3652154",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2307.06081, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "46484077",
+      "name": "Daniel Russo"
+     }
+    ],
+    "abstract": "This article explores the adoption of Generative Artificial Intelligence (AI) tools within the domain of software engineering, focusing on the influencing factors at the individual, technological, and social levels. We applied a convergent mixed-methods approach to offer a comprehensive understanding of AI adoption dynamics. We initially conducted a questionnaire survey with 100 software engineers, drawing upon the Technology Acceptance Model, the Diffusion of Innovation Theory, and the Social Cognitive Theory as guiding theoretical frameworks. Employing the Gioia methodology, we derived a theoretical model of AI adoption in software engineering: the Human-AI Collaboration and Adaptation Framework. This model was then validated using Partial Least Squares–Structural Equation Modeling based on data from 183 software engineers. Findings indicate that at this early stage of AI integration, the compatibility of AI tools within existing development workflows predominantly drives their adoption, challenging conventional technology acceptance theories. The impact of perceived usefulness, social factors, and personal innovativeness seems less pronounced than expected. The study provides crucial insights for future AI tool design and offers a framework for developing effective organizational implementation strategies."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "90c46dcf7a0ee4162b0d8b6a86b357951893dc1a",
+    "externalIds": {
+     "ArXiv": "2303.17125",
+     "DBLP": "conf/icse/Liang0M24",
+     "DOI": "10.1145/3597503.3608128",
+     "CorpusId": 257833548
+    },
+    "title": "A Large-Scale Survey on the Usability of AI Programming Assistants: Successes and Challenges",
+    "venue": "International Conference on Software Engineering",
+    "year": 2023,
+    "citationCount": 306,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3597503.3608128",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.17125, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "50685571",
+      "name": "Jenny T Liang"
+     },
+     {
+      "authorId": "2154172827",
+      "name": "Chenyang Yang"
+     },
+     {
+      "authorId": "1707801",
+      "name": "B. Myers"
+     }
+    ],
+    "abstract": "The software engineering community recently has witnessed widespread deployment of AI programming assistants, such as GitHub Copilot. However, in practice, developers do not accept AI programming assistants' initial suggestions at a high frequency. This leaves a number of open questions related to the usability of these tools. To understand developers' practices while using these tools and the important usability challenges they face, we administered a survey to a large population of developers and received responses from a diverse set of 410 developers. Through a mix of qualitative and quantitative analyses, we found that developers are most motivated to use AI programming assistants because they help developers reduce key-strokes, finish programming tasks quickly, and recall syntax, but resonate less with using them to help brainstorm potential solutions. We also found the most important reasons why developers do not use these tools are because these tools do not output code that addresses certain functional or non-functional requirements and because developers have trouble controlling the tool to generate the desired output. Our findings have implications for both creators and users of AI programming assistants, such as designing minimal cognitive effort interactions with these tools to reduce distractions for users while they are programming."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f5d93cf5d81575aeee61faeddde4437fbcb74cd0",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2302-07080",
+     "ArXiv": "2302.07080",
+     "DOI": "10.1145/3581641.3584037",
+     "CorpusId": 256846588
+    },
+    "title": "The Programmer’s Assistant: Conversational Interaction with a Large Language Model for Software Development",
+    "venue": "International Conference on Intelligent User Interfaces",
+    "year": 2023,
+    "citationCount": 367,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3581641.3584037",
+     "status": "HYBRID",
+     "license": "CCBYNCND",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2302.07080, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2068083519",
+      "name": "Steven I. Ross"
+     },
+     {
+      "authorId": "2072809254",
+      "name": "Fernando Martinez"
+     },
+     {
+      "authorId": "1764589",
+      "name": "Stephanie Houde"
+     },
+     {
+      "authorId": "1561777696",
+      "name": "Michael J. Muller"
+     },
+     {
+      "authorId": "1927553",
+      "name": "Justin D. Weisz"
+     }
+    ],
+    "abstract": "Large language models (LLMs) have recently been applied in software engineering to perform tasks such as translating code between programming languages, generating code from natural language, and autocompleting code as it is being written. When used within development tools, these systems typically treat each model invocation independently from all previous invocations, and only a specific limited functionality is exposed within the user interface. This approach to user interaction misses an opportunity for users to more deeply engage with the model by having the context of their previous interactions, as well as the context of their code, inform the model’s responses. We developed a prototype system – the Programmer’s Assistant – in order to explore the utility of conversational interactions grounded in code, as well as software engineers’ receptiveness to the idea of conversing with, rather than invoking, a code-fluent LLM. Through an evaluation with 42 participants with varied levels of programming experience, we found that our system was capable of conducting extended, multi-turn discussions, and that it enabled additional knowledge and capabilities beyond code generation to emerge from the LLM. Despite skeptical initial expectations for conversational programming assistance, participants were impressed by the breadth of the assistant’s capabilities, the quality of its responses, and its potential for improving their productivity. Our work demonstrates the unique potential of conversational interactions with LLMs for co-creative processes like software development."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "15abedb29536d50afeeec739a25358255cbda3e8",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2302-06590",
+     "ArXiv": "2302.06590",
+     "CorpusId": 256826778
+    },
+    "title": "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 840,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2302.06590, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "67042377",
+      "name": "Sida Peng"
+     },
+     {
+      "authorId": "1734481",
+      "name": "E. Kalliamvakou"
+     },
+     {
+      "authorId": "2205544450",
+      "name": "Peter Cihon"
+     },
+     {
+      "authorId": "88741890",
+      "name": "Mert Demirer"
+     }
+    ],
+    "abstract": "Generative AI tools hold promise to increase human productivity. This paper presents results from a controlled experiment with GitHub Copilot, an AI pair programmer. Recruited software developers were asked to implement an HTTP server in JavaScript as quickly as possible. The treatment group, with access to the AI pair programmer, completed the task 55.8% faster than the control group. Observed heterogenous effects show promise for AI pair programmers to help people transition into software development careers."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "861916af6428277a3ce2e18034e4b40dc6616eb9",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2302-00438",
+     "ArXiv": "2302.00438",
+     "DOI": "10.1109/ICSE48619.2023.00181",
+     "CorpusId": 256459553
+    },
+    "title": "On the Robustness of Code Generation Techniques: An Empirical Study on GitHub Copilot",
+    "venue": "International Conference on Software Engineering",
+    "year": 2023,
+    "citationCount": 226,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2302.00438",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2302.00438, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2079107343",
+      "name": "A. Mastropaolo"
+     },
+     {
+      "authorId": "40695832",
+      "name": "Luca Pascarella"
+     },
+     {
+      "authorId": "2161966049",
+      "name": "Emanuela Guglielmi"
+     },
+     {
+      "authorId": "2053522686",
+      "name": "Matteo Ciniselli"
+     },
+     {
+      "authorId": "3439470",
+      "name": "Simone Scalabrino"
+     },
+     {
+      "authorId": "143764471",
+      "name": "R. Oliveto"
+     },
+     {
+      "authorId": "1801330",
+      "name": "G. Bavota"
+     }
+    ],
+    "abstract": "Software engineering research has always being concerned with the improvement of code completion approaches, which suggest the next tokens a developer will likely type while coding. The release of GitHub Copilot constitutes a big step forward, also because of its unprecedented ability to automatically generate even entire functions from their natural language description. While the usefulness of Copilot is evident, it is still unclear to what extent it is robust. Specifically, we do not know the extent to which semantic-preserving changes in the natural language description provided to the model have an effect on the generated code function. In this paper we present an empirical study in which we aim at understanding whether different but semantically equivalent natural language descriptions result in the same recommended function. A negative answer would pose questions on the robustness of deep learning (DL)-based code generators since it would imply that developers using different wordings to describe the same code would obtain different recommendations. We asked Copilot to automatically generate 892 Java methods starting from their original Javadoc description. Then, we generated different semantically equivalent descriptions for each method both manually and automatically, and we analyzed the extent to which predictions generated by Copilot changed. Our results show that modifying the description results in different code recommendations in ∼46% of cases. Also, differences in the semantically equivalent descriptions might impact the correctness of the generated code (±28%)."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3078a916b57e465614efea50628c889799e32289",
+    "externalIds": {
+     "DBLP": "journals/tiis/ChengWZF24",
+     "ArXiv": "2212.03491",
+     "DOI": "10.1145/3651990",
+     "CorpusId": 254366591
+    },
+    "title": "“It would work for me too”: How Online Communities Shape Software Developers’ Trust in AI-Powered Code Generation Tools",
+    "venue": "ACM Trans. Interact. Intell. Syst.",
+    "year": 2022,
+    "citationCount": 70,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3651990",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2212.03491, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "117397243",
+      "name": "Ruijia Cheng"
+     },
+     {
+      "authorId": "2108694939",
+      "name": "Ruotong Wang"
+     },
+     {
+      "authorId": "143609903",
+      "name": "Thomas Zimmermann"
+     },
+     {
+      "authorId": "3131402",
+      "name": "Denae Ford"
+     }
+    ],
+    "abstract": "While revolutionary AI-powered code generation tools have been rising rapidly, we know little about how and how to help software developers form appropriate trust in those AI tools. Through a two-phase formative study, we investigate how online communities shape developers’ trust in AI tools and how we can leverage community features to facilitate appropriate user trust. Through interviewing 17 developers, we find that developers collectively make sense of AI tools using the experiences shared by community members and leverage community signals to evaluate AI suggestions. We then surface design opportunities and conduct 11 design probe sessions to explore the design space of using community features to support user trust in AI code generation systems. We synthesize our findings and extend an existing model of user trust in AI technologies with sociotechnical factors. We map out the design considerations for integrating user community into the AI code generation experience."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d6954c43aa1ca197319c45d3988bc8fcec3de976",
+    "externalIds": {
+     "ArXiv": "2206.15331",
+     "DBLP": "journals/corr/abs-2206-15331",
+     "DOI": "10.48550/arXiv.2206.15331",
+     "CorpusId": 250144223
+    },
+    "title": "GitHub Copilot AI pair programmer: Asset or Liability?",
+    "venue": "Journal of Systems and Software",
+    "year": 2022,
+    "citationCount": 556,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2206.15331",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2206.15331, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "35647660",
+      "name": "Arghavan Moradi Dakhel"
+     },
+     {
+      "authorId": "2174176115",
+      "name": "Vahid Majdinasab"
+     },
+     {
+      "authorId": "2076564",
+      "name": "Amin Nikanjam"
+     },
+     {
+      "authorId": "1703493",
+      "name": "F. Khomh"
+     },
+     {
+      "authorId": "8994568",
+      "name": "M. Desmarais"
+     },
+     {
+      "authorId": "2334081146",
+      "name": "Z. Jiang"
+     }
+    ],
+    "abstract": "Automatic program synthesis is a long-lasting dream in software engineering. Recently, a promising Deep Learning (DL) based solution, called Copilot, has been proposed by OpenAI and Microsoft as an industrial product. Although some studies evaluate the correctness of Copilot solutions and report its issues, more empirical evaluations are necessary to understand how developers can benefit from it effectively. In this paper, we study the capabilities of Copilot in two different programming tasks: (i) generating (and reproducing) correct and efficient solutions for fundamental algorithmic problems, and (ii) comparing Copilot's proposed solutions with those of human programmers on a set of programming tasks. For the former, we assess the performance and functionality of Copilot in solving selected fundamental problems in computer science, like sorting and implementing data structures. In the latter, a dataset of programming problems with human-provided solutions is used. The results show that Copilot is capable of providing solutions for almost all fundamental algorithmic problems, however, some solutions are buggy and non-reproducible. Moreover, Copilot has some difficulties in combining multiple methods to generate a solution. Comparing Copilot to humans, our results show that the correct ratio of humans' solutions is greater than Copilot's suggestions, while the buggy solutions generated by Copilot require less effort to be repaired."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "38723d820efc42d9eaa51d5cf8cca31ff6d2b0b2",
+    "externalIds": {
+     "DBLP": "conf/icse/YoungNS22",
+     "DOI": "10.1145/3510454.3516832",
+     "CorpusId": 249666494
+    },
+    "title": "IDE Augmented with Human-Learning Inspired Natural Language Programming",
+    "venue": "2022 IEEE/ACM 44th International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+    "year": 2022,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3510454.3516832",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3510454.3516832?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3510454.3516832, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2114083880",
+      "name": "Mitchell Young"
+     },
+     {
+      "authorId": "69911350",
+      "name": "Zifan Nan"
+     },
+     {
+      "authorId": "2111115725",
+      "name": "Xi-Peng Shen"
+     }
+    ],
+    "abstract": "Natural Language (NL) programming, the concept of synthesizing code from natural language inputs, has garnered growing interest among the software community in recent years. Unfortunately, current solutions in the space all suffer from the same problem, they require many labeled training examples due to their data-driven nature. To address this issue, this paper proposes an NLU-driven approach that forgoes the need for large numbers of labeled training examples. Inspired by how humans learn programming, this solution centers around Natural Language Understanding and draws on a novel graph-based mapping algorithm. The resulting NL programming framework, HISyn, uses no training examples, but gives synthesis accuracies comparable to data-driven methods trained on hundreds of samples. HISyn meanwhile demonstrates advantages in terms of interpretability, error diagnosis support, and cross-domain extensibility. To encourage adoption of HISyn among developers, the tool is made available as an extension for the Visual Studio Code IDE, thereby allowing users to easily submit inputs to HISyn and insert the generated code expressions into their active programs. A demo of the HISyn Extension can be found at https://youtu.be/KKOqJS24FNo."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4a160efbe80c38cd5eb2f92c7c095b49b113397d",
+    "externalIds": {
+     "DBLP": "journals/tosem/XuVN22",
+     "ArXiv": "2101.11149",
+     "DOI": "10.1145/3487569",
+     "CorpusId": 231718679
+    },
+    "title": "In-IDE Code Generation from Natural Language: Promise and Challenges",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2021,
+    "citationCount": 192,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3487569",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2101.11149, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "40027632",
+      "name": "Frank F. Xu"
+     },
+     {
+      "authorId": "2434621",
+      "name": "B. Vasilescu"
+     },
+     {
+      "authorId": "1700325",
+      "name": "Graham Neubig"
+     }
+    ],
+    "abstract": "A great part of software development involves conceptualizing or communicating the underlying procedures and logic that needs to be expressed in programs. One major difficulty of programming is turning concept into code, especially when dealing with the APIs of unfamiliar libraries. Recently, there has been a proliferation of machine learning methods for code generation and retrieval from natural language queries, but these have primarily been evaluated purely based on retrieval accuracy or overlap of generated code with developer-written code, and the actual effect of these methods on the developer workflow is surprisingly unattested. In this article, we perform the first comprehensive investigation of the promise and challenges of using such technology inside the PyCharm IDE, asking, “At the current state of technology does it improve developer productivity or accuracy, how does it affect the developer experience, and what are the remaining gaps and challenges?” To facilitate the study, we first develop a plugin for the PyCharm IDE that implements a hybrid of code generation and code retrieval functionality, and we orchestrate virtual environments to enable collection of many user events (e.g., web browsing, keystrokes, fine-grained code edits). We ask developers with various backgrounds to complete 7 varieties of 14 Python programming tasks ranging from basic file manipulation to machine learning or data visualization, with or without the help of the plugin. While qualitative surveys of developer experience are largely positive, quantitative results with regards to increased productivity, code quality, or program correctness are inconclusive. Further analysis identifies several pain points that could improve the effectiveness of future machine learning-based code generation/retrieval developer assistants and demonstrates when developers prefer code generation over code retrieval and vice versa. We release all data and software to pave the road for future empirical studies on this topic, as well as development of better code generation models."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4052eacd5a0af8a6d4254521244a93d540bf88c1",
+    "externalIds": {
+     "DBLP": "journals/corr/GarousiFM17",
+     "MAG": "2951679103",
+     "ArXiv": "1707.02553",
+     "CorpusId": 20143971
+    },
+    "title": "Guidelines for including the grey literature and conducting multivocal literature reviews in software engineering",
+    "venue": "arXiv.org",
+    "year": 2017,
+    "citationCount": 814,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1707.02553, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1761511",
+      "name": "V. Garousi"
+     },
+     {
+      "authorId": "1955934",
+      "name": "M. Felderer"
+     },
+     {
+      "authorId": "144811716",
+      "name": "Mika V. Mäntylä"
+     }
+    ],
+    "abstract": "Context: A Multivocal Literature Review (MLR) is a form of a Systematic Literature Review (SLR) which includes the grey literature (e.g., blog posts and white papers) in addition to the published (formal) literature (e.g., journal and conference papers). MLRs are useful for both researchers and practitioners since they provide summaries both the state-of-the art and -practice in a given area. Objective: There are several guidelines to conduct SLR studies in SE. However, given the facts that several phases of MLRs differ from those of traditional SLRs, for instance with respect to the search process and source quality assessment. Therefore, SLR guidelines are only partially useful for conducting MLR studies. Our goal in this paper is to present guidelines on how to conduct MLR studies in SE. Method: To develop the MLR guidelines, we benefit from three inputs: (1) existing SLR guidelines in SE, (2), a literature survey of MLR guidelines and experience papers in other fields, and (3) our own experiences in conducting several MLRs in SE. All derived guidelines are discussed in the context of three examples MLRs as running examples (two from SE and one MLR from the medical sciences). Results: The resulting guidelines cover all phases of conducting and reporting MLRs in SE from the planning phase, over conducting the review to the final reporting of the review. In particular, we believe that incorporating and adopting a vast set of recommendations from MLR guidelines and experience papers in other fields have enabled us to propose a set of guidelines with solid foundations. Conclusion: Having been developed on the basis of three types of solid experience and evidence, the provided MLR guidelines support researchers to effectively and efficiently conduct new MLRs in any area of SE."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0961e2650b3a62a1d198a046bef5f0700ab8c08f",
+    "externalIds": {
+     "MAG": "1975675278",
+     "DBLP": "conf/ease/Wohlin14",
+     "DOI": "10.1145/2601248.2601268",
+     "CorpusId": 3348787
+    },
+    "title": "Guidelines for snowballing in systematic literature studies and a replication in software engineering",
+    "venue": "International Conference on Evaluation & Assessment in Software Engineering",
+    "year": 2014,
+    "citationCount": 4414,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2601248.2601268?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2601248.2601268, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1714524",
+      "name": "C. Wohlin"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ab2ec1a1b6fdb710b2782554086a4782d50fc2c8",
+    "externalIds": {
+     "MAG": "1969939902",
+     "DBLP": "conf/esem/CruzesD11",
+     "DOI": "10.1109/ESEM.2011.36",
+     "CorpusId": 6033936
+    },
+    "title": "Recommended Steps for Thematic Synthesis in Software Engineering",
+    "venue": "International Symposium on Empirical Software Engineering and Measurement",
+    "year": 2011,
+    "citationCount": 978,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ESEM.2011.36?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ESEM.2011.36, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3174392",
+      "name": "D. Cruzes"
+     },
+     {
+      "authorId": "1724774",
+      "name": "T. Dybå"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "652db5cfe6f3c217710f40b62800d878a2183016",
+    "externalIds": {
+     "MAG": "2168811232",
+     "DBLP": "journals/infsof/DybaD08",
+     "DOI": "10.1016/j.infsof.2008.01.006",
+     "CorpusId": 265664652
+    },
+    "title": "Empirical studies of agile software development: A systematic review",
+    "venue": "Information and Software Technology",
+    "year": 2008,
+    "citationCount": 1331,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.infsof.2008.01.006?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.infsof.2008.01.006, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1724774",
+      "name": "T. Dybå"
+     },
+     {
+      "authorId": "1398385064",
+      "name": "Torgeir Dingsøyr"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "55bdaa9d27ed595e2ccf34b3a7847020cc9c946c",
+    "externalIds": {
+     "MAG": "2032860265",
+     "DBLP": "conf/icse/BudgenB06",
+     "DOI": "10.1145/1134285.1134500",
+     "CorpusId": 42173103
+    },
+    "title": "Performing systematic literature reviews in software engineering",
+    "venue": "International Conference on Software Engineering",
+    "year": 2006,
+    "citationCount": 8651,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1134285.1134500?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1134285.1134500, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1896276",
+      "name": "D. Budgen"
+     },
+     {
+      "authorId": "145662410",
+      "name": "P. Brereton"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "A review on vibe coding: Fundamen-tals, state-of-the-art, challenges and future directions",
+    "venue": "",
+    "year": 2025,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4070b77b0a548fe9643d577b24d2692368772654",
+    "externalIds": {
+     "DBLP": "journals/jcscoll/Harris25a",
+     "DOI": "10.5555/3787712.3787727",
+     "CorpusId": 285104177
+    },
+    "title": "Vibe Coding",
+    "venue": "Journal of Computing Sciences in Colleges (JCSC; Formerly: Journal of Computing in Small Colleges)",
+    "year": 2025,
+    "citationCount": 26,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.5555/3787712.3787727?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5555/3787712.3787727, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2080410698",
+      "name": "Andrew J. Harris"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Intent-Driven Code Synthesis: Redefining Software Development with Transformers",
+    "venue": "",
+    "year": 2025,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "A Technical Debt-Aware Prompting Framework for Sustainable Vibe Coding: Addressing the Production Readiness Crisis in AI-Assisted Software Development",
+    "venue": "",
+    "year": 2025,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "02e65151786574852007ecd007ee270c50470af0",
+    "externalIds": {
+     "MAG": "1587715758",
+     "CorpusId": 13884048
+    },
+    "title": "The Goal Question Metric Approach",
+    "venue": "",
+    "year": 1994,
+    "citationCount": 2183,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "1678713",
+      "name": "V. Basili"
+     },
+     {
+      "authorId": "2026024",
+      "name": "G. Caldiera"
+     },
+     {
+      "authorId": "145857323",
+      "name": "H. Rombach"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b2c09d4ab4524cd656c41190ecc0a047fa4896ee",
+    "externalIds": {
+     "CorpusId": 278857397
+    },
+    "title": "The Gotchas of AI Coding and Vibe Coding. It’s All About Support And Maintenance",
+    "venue": "",
+    "year": null,
+    "citationCount": 15,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "49649184",
+      "name": "S. Maes"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "The state of vibe coding tools (may 2025",
+    "venue": "LinkedIn",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Silicon valley’s next act: Bringing “vibe coding” to the world",
+    "venue": "Business Insider",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

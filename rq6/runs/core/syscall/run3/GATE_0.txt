@@ -1,0 +1,8 @@
+arm=core task=syscall run=3 round=0
+visible=PASS
+hidden_default=PASS names=
+hidden_rng_clean=20/20
+probe_fail=0 names=
+asan=clean
+final=PASS
+note=

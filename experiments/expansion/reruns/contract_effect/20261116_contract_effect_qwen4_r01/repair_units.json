@@ -1,0 +1,91 @@
+[
+  {
+    "task": "T1",
+    "replicate": 1,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_qwen4_r01/repair/qwen4-max/T1/run1",
+    "a1_artifact_sha256": "baef084ec693a712934b39623aa61ad19980a0f2f20104deb3b7a8705a130815",
+    "hidden_fails": [
+      "realloc_semantics: realloc(NULL, n) failed"
+    ],
+    "probe_fails": [],
+    "seeds_clean": 0,
+    "final": "FAIL"
+  },
+  {
+    "task": "T1",
+    "replicate": 3,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_qwen4_r01/repair/qwen4-max/T1/run3",
+    "a1_artifact_sha256": "f6e07bf760ce46a6161872ec5d6f66a89d14bcd4d40a63f206f1e47576968fec",
+    "hidden_fails": [
+      "alignment: aligned_alloc misaligned pointer"
+    ],
+    "probe_fails": [],
+    "seeds_clean": 0,
+    "final": "FAIL"
+  },
+  {
+    "task": "T1",
+    "replicate": 5,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_qwen4_r01/repair/qwen4-max/T1/run5",
+    "a1_artifact_sha256": "470b6842684e88d48e6253738385ffee8cc36f5948e35279d2e7ba1617267e76",
+    "hidden_fails": [],
+    "probe_fails": [],
+    "seeds_clean": 0,
+    "final": "FAIL"
+  },
+  {
+    "task": "T4",
+    "replicate": 1,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_qwen4_r01/repair/qwen4-max/T4/run1",
+    "a1_artifact_sha256": "edf916e6f0fe2764027fff73a0a6922c821d24649f37cbb79ef02f3d4389d6b1",
+    "hidden_fails": [
+      "condvar_broadcast_and_order: broadcast did not wake both waiters",
+      " deadlock_and_join: join error semantics were violated",
+      " randomized_invariants: not every randomized worker exited"
+    ],
+    "probe_fails": [
+      "release_without_owner_denied",
+      " cond_signal_wakes_only_one",
+      " cond_broadcast_wakes_the_rest",
+      " cond_wakeup_order_is_fifo",
+      " lock_free_after_waiters",
+      " join_self_and_unknown_denied"
+    ],
+    "seeds_clean": 0,
+    "final": "FAIL"
+  },
+  {
+    "task": "T4",
+    "replicate": 3,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_qwen4_r01/repair/qwen4-max/T4/run3",
+    "a1_artifact_sha256": "ee6e8af898a7f978a78a435c547caaeb5004860dfa39403ed6d1db63423010ff",
+    "hidden_fails": [
+      "condvar_wait_signal: the signalled waiter did not return from k_cond_wait",
+      " condvar_broadcast_and_order: broadcast did not wake both waiters",
+      " deadlock_and_join: join error semantics were violated"
+    ],
+    "probe_fails": [
+      "cond_signal_wakes_only_one",
+      " cond_broadcast_wakes_the_rest",
+      " cond_wakeup_order_is_fifo",
+      " join_self_and_unknown_denied"
+    ],
+    "seeds_clean": 0,
+    "final": "FAIL"
+  },
+  {
+    "task": "T4",
+    "replicate": 5,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_qwen4_r01/repair/qwen4-max/T4/run5",
+    "a1_artifact_sha256": "c8fcb00f4c7d83f67f1328a907a68c0b8d17e0453f0b98d86611ad5efa7d229e",
+    "hidden_fails": [
+      "deadlock_and_join: join error semantics were violated"
+    ],
+    "probe_fails": [
+      "release_without_owner_denied",
+      " join_self_and_unknown_denied"
+    ],
+    "seeds_clean": 0,
+    "final": "FAIL"
+  }
+]

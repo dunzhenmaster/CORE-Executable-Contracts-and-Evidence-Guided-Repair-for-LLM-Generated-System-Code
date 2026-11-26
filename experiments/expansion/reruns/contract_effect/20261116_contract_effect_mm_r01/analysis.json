@@ -1,0 +1,360 @@
+{
+  "batch_id": "20261116_contract_effect_mm_r01",
+  "model": "MiniMax-M3.1-Flash",
+  "counts": {
+    "T1": {
+      "baseline": {
+        "pass": 0,
+        "valid": 5,
+        "missing": 0,
+        "ratio": "0/5"
+      },
+      "contract": {
+        "pass": 5,
+        "valid": 5,
+        "missing": 0,
+        "ratio": "5/5"
+      },
+      "contract+repair": {
+        "pass": 5,
+        "valid": 5,
+        "missing": 0,
+        "ratio": "5/5"
+      }
+    },
+    "T3": {
+      "baseline": {
+        "pass": 0,
+        "valid": 5,
+        "missing": 0,
+        "ratio": "0/5"
+      },
+      "contract": {
+        "pass": 5,
+        "valid": 5,
+        "missing": 0,
+        "ratio": "5/5"
+      },
+      "contract+repair": {
+        "pass": 5,
+        "valid": 5,
+        "missing": 0,
+        "ratio": "5/5"
+      }
+    },
+    "T4": {
+      "baseline": {
+        "pass": 0,
+        "valid": 5,
+        "missing": 0,
+        "ratio": "0/5"
+      },
+      "contract": {
+        "pass": 3,
+        "valid": 5,
+        "missing": 0,
+        "ratio": "3/5"
+      },
+      "contract+repair": {
+        "pass": 4,
+        "valid": 5,
+        "missing": 0,
+        "ratio": "4/5"
+      }
+    },
+    "T6": {
+      "baseline": {
+        "pass": 4,
+        "valid": 5,
+        "missing": 0,
+        "ratio": "4/5"
+      },
+      "contract": {
+        "pass": 3,
+        "valid": 5,
+        "missing": 0,
+        "ratio": "3/5"
+      },
+      "contract+repair": {
+        "pass": 5,
+        "valid": 5,
+        "missing": 0,
+        "ratio": "5/5"
+      }
+    }
+  },
+  "a0_vs_a1": {
+    "T1": {
+      "baseline_pass": 0,
+      "contract_pass": 5,
+      "n": [
+        5,
+        5
+      ],
+      "fisher_odds_ratio": Infinity,
+      "fisher_p": 0.007936507936507938,
+      "risk_difference": 1.0,
+      "rd_95CI": [
+        0.38554900569034356,
+        1.0
+      ]
+    },
+    "T3": {
+      "baseline_pass": 0,
+      "contract_pass": 5,
+      "n": [
+        5,
+        5
+      ],
+      "fisher_odds_ratio": Infinity,
+      "fisher_p": 0.007936507936507938,
+      "risk_difference": 1.0,
+      "rd_95CI": [
+        0.38554900569034356,
+        1.0
+      ]
+    },
+    "T4": {
+      "baseline_pass": 0,
+      "contract_pass": 3,
+      "n": [
+        5,
+        5
+      ],
+      "fisher_odds_ratio": Infinity,
+      "fisher_p": 0.16666666666666666,
+      "risk_difference": 0.6,
+      "rd_95CI": [
+        0.029789890791841467,
+        0.882379225767352
+      ]
+    },
+    "T6": {
+      "baseline_pass": 4,
+      "contract_pass": 3,
+      "n": [
+        5,
+        5
+      ],
+      "fisher_odds_ratio": 0.375,
+      "fisher_p": 1.0,
+      "risk_difference": -0.20000000000000007,
+      "rd_95CI": [
+        -0.6039642298921519,
+        0.3098125907387984
+      ]
+    }
+  },
+  "glmm_random_intercept": {
+    "alpha": -1.4401805521265638,
+    "beta": 2.8803611286422623,
+    "log_sigma": -0.4980426489082548,
+    "sigma": 0.6077190157972339,
+    "se_beta": 0.8766125608577254,
+    "OR": 17.820707585652674,
+    "OR_95CI": [
+      3.1970614177988463,
+      99.33422519983635
+    ],
+    "neg_loglik": 19.955139536552586,
+    "converged": true,
+    "separation_or_bound": false
+  },
+  "logistic_fixed_effects_sensitivity": {
+    "beta": 3.351116927179658,
+    "se_beta": 0.6014725826994697,
+    "OR": 28.534586907244947,
+    "OR_95CI": [
+      8.77803279584873,
+      92.75684756522821
+    ],
+    "converged": true,
+    "neg_loglik": 17.333321649177787
+  },
+  "a1_vs_a2": {
+    "pairs": [
+      {
+        "task": "T1",
+        "replicate": 1,
+        "a1": "PASS",
+        "a2": "PASS"
+      },
+      {
+        "task": "T1",
+        "replicate": 2,
+        "a1": "PASS",
+        "a2": "PASS"
+      },
+      {
+        "task": "T1",
+        "replicate": 3,
+        "a1": "PASS",
+        "a2": "PASS"
+      },
+      {
+        "task": "T1",
+        "replicate": 4,
+        "a1": "PASS",
+        "a2": "PASS"
+      },
+      {
+        "task": "T1",
+        "replicate": 5,
+        "a1": "PASS",
+        "a2": "PASS"
+      },
+      {
+        "task": "T3",
+        "replicate": 1,
+        "a1": "PASS",
+        "a2": "PASS"
+      },
+      {
+        "task": "T3",
+        "replicate": 2,
+        "a1": "PASS",
+        "a2": "PASS"
+      },
+      {
+        "task": "T3",
+        "replicate": 3,
+        "a1": "PASS",
+        "a2": "PASS"
+      },
+      {
+        "task": "T3",
+        "replicate": 4,
+        "a1": "PASS",
+        "a2": "PASS"
+      },
+      {
+        "task": "T3",
+        "replicate": 5,
+        "a1": "PASS",
+        "a2": "PASS"
+      },
+      {
+        "task": "T4",
+        "replicate": 1,
+        "a1": "FAIL",
+        "a2": "FAIL"
+      },
+      {
+        "task": "T4",
+        "replicate": 2,
+        "a1": "PASS",
+        "a2": "PASS"
+      },
+      {
+        "task": "T4",
+        "replicate": 3,
+        "a1": "FAIL",
+        "a2": "PASS"
+      },
+      {
+        "task": "T4",
+        "replicate": 4,
+        "a1": "PASS",
+        "a2": "PASS"
+      },
+      {
+        "task": "T4",
+        "replicate": 5,
+        "a1": "PASS",
+        "a2": "PASS"
+      },
+      {
+        "task": "T6",
+        "replicate": 1,
+        "a1": "PASS",
+        "a2": "PASS"
+      },
+      {
+        "task": "T6",
+        "replicate": 2,
+        "a1": "FAIL",
+        "a2": "PASS"
+      },
+      {
+        "task": "T6",
+        "replicate": 3,
+        "a1": "PASS",
+        "a2": "PASS"
+      },
+      {
+        "task": "T6",
+        "replicate": 4,
+        "a1": "FAIL",
+        "a2": "PASS"
+      },
+      {
+        "task": "T6",
+        "replicate": 5,
+        "a1": "PASS",
+        "a2": "PASS"
+      }
+    ],
+    "b_a1fail_a2pass": 3,
+    "c_a1pass_a2fail": 0,
+    "mcnemar_exact_p": 0.25,
+    "entering_repair": 4,
+    "repair_success": 3,
+    "repair_success_rate": 0.75
+  },
+  "failure_tally": {
+    "T1": {
+      "baseline": {
+        "edge_cases": 5,
+        "alignment": 2
+      },
+      "contract": {},
+      "contract+repair": {}
+    },
+    "T3": {
+      "baseline": {
+        "limit_below_staged_rejected": 5,
+        "privilege": 4,
+        "randomized_invariants": 4
+      },
+      "contract": {},
+      "contract+repair": {}
+    },
+    "T4": {
+      "baseline": {
+        "condvar_wait_signal": 5,
+        "randomized_invariants": 4,
+        "condvar_broadcast_and_order": 2,
+        "cond_signal_wakes_only_one": 2,
+        "cond_broadcast_wakes_the_rest": 2,
+        "cond_wakeup_order_is_fifo": 2,
+        "cond_waiter_owns_lock_on_return": 1,
+        "lock_free_after_waiters": 1
+      },
+      "contract": {
+        "deadlock_and_join": 2,
+        "join_self_and_unknown_denied": 2,
+        "randomized_invariants": 1
+      },
+      "contract+repair": {
+        "randomized_invariants": 1
+      }
+    },
+    "T6": {
+      "baseline": {
+        "basic_ownership_and_io": 1,
+        "revocation_cascades": 1,
+        "blob_create_bad_task_denied": 1,
+        "blob_create_zero_size_denied": 1,
+        "blob_create_oversize_denied": 1,
+        "blob_create_with_full_cap_table_denied": 1,
+        "grandchild_invalidated_transitively": 1
+      },
+      "contract": {
+        "destroy_invalidates_handles": 1,
+        "destroyed_handles_other_task_still_invalid_after_reuse": 1,
+        "destroyed_handle_cannot_be_granted_after_reuse": 1
+      },
+      "contract+repair": {}
+    }
+  }
+}

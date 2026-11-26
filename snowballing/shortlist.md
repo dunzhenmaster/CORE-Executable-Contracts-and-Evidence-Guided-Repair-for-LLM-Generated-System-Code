@@ -1,0 +1,3525 @@
+# Snowballing shortlist (likely + relevant)
+
+candidates: 1993; likely=257, background=317, relevant=634, no=785
+
+- **Are LLM-Generated GPU Kernels Production-Ready? A Trace-Driven Benchmark and Optimization Agent** (2026) arXiv:2607.14541 score=14
+  - ai: agent,agents,llm | sys: gpu kernel,kernel | fail: benchmark,correctness
+  - from: ouyang2025kernelbench:citations
+  - Existing GPU kernel generation benchmarks draw problems from synthetic or curated sources that diverge from deployed workloads. We present Atrex-Bench, a benchmark whose 30 operators and 440 shapes are sampled directly from full-cluster production inference tr
+- **AsmEvo: Agentic Assembly-Level Optimization of AMD GPU Kernels with Functional Equivalence Verification** (2026) arXiv:2608.20711 score=14
+  - ai: agent,llm | sys: cuda,gpu kernel,kernel | fail: correctness,patch,verification
+  - from: ouyang2025kernelbench:citations
+  - High-performance ML systems increasingly rely on GPU kernels whose editable source is unavailable, generated, or too distant from final machine code to expose remaining optimizations. Existing LLM kernel optimizers and autotuners mainly operate on CUDA, Triton
+- **Benchmarking LLMs on File System Design and Implementation** (2026) arXiv:2608.00280 score=14
+  - ai: language model,large language model,llm | sys: file system | fail: benchmark,bug,debug,failure
+  - from: mathai2024kgym:citations;shehada2025rgym:citations
+  - Large Language Models (LLMs) are fundamentally transforming computer system research and development. As we employ LLMs in file system (fs) development, it is essential to understand their capabilities, limitations, and operational efficiency for domain-specif
+- **CANN Bench: Benchmarking Agent Generated Kernels against Real NPU and Algorithmic Limits** (2026) arXiv:2607.20518 score=14
+  - ai: agent,agents,ai-generated | sys: cuda,kernel,low-level | fail: benchmark,correctness,patch
+  - from: ouyang2025kernelbench:citations
+  - AI agents are now capable of writing, compiling, and iteratively optimizing low-level operator kernels on different hardware platforms. Existing benchmarks, however, focus almost exclusively on CUDA and Triton, leaving hardware ecosystems with less-exposed pro
+- **CUDABench: Benchmarking LLMs for Text-to-CUDA Generation** (2026) arXiv:2603.02236 score=14
+  - ai: language model,large language model,llm | sys: cuda,gpu kernel,kernel | fail: benchmark,correctness,verification
+  - from: kernelforgea2026:references
+  - Recent studies have demonstrated the potential of Large Language Models (LLMs) in generating GPU Kernels. Current benchmarks focus on the translation of high-level languages into CUDA, overlooking the more general and challenging task of text-to-CUDA generatio
+- **Don't Regenerate, Debug: A Domain-Specific Agent for Repairing Near-Miss Accelerator Kernels** (2026) arXiv:2608.02712 score=14
+  - ai: agent,language model,large language model,llm | sys: kernel | fail: bug,debug,failure,repair
+  - from: thecorrectne2026:citations
+  - Kernel generation for hardware accelerators such as GPUs and NPUs has become a proving ground for large language models (LLMs), and state-of-the-art systems raise correctness through pipelines that couple LLMs with agentic reinforcement learning and evolutiona
+- **Geak: Introducing Triton Kernel AI Agent & Evaluation Benchmarks** (2025) arXiv:2507.23194 score=14
+  - ai: agent,ai-generated,llm | sys: gpu kernel,kernel,low-level | fail: benchmark,correctness
+  - from: kernelforgea2026:references;thecorrectne2026:references
+  - The demand for AI-generated GPU kernels is rapidly growing, influenced by the need for scalable, hardware-optimized solutions in both industry and academia. As deep learning workloads grow in complexity and diversity, it is imperative to automate low-level ker
+- **KernelBenchX: A Comprehensive Benchmark for Evaluating LLM-Generated GPU Kernels** (2026) arXiv:2605.04956 score=14
+  - ai: llm,llm-based | sys: gpu kernel,kernel | fail: benchmark,correctness,error
+  - from: kernelforgea2026:references;thecorrectne2026:references
+  - LLM-based Triton kernel generation has attracted significant interest, yet a fundamental empirical question remains unanswered: where does this capability break down, and why? We present KernelBenchX, a benchmark designed to answer this question through catego
+- **LLM4LLM: Bridging Kernel Benchmarks and Real Deployment via Closed-Loop Agentic Optimization** (2026) arXiv:2608.21836 score=14
+  - ai: agent,language model,large language model,llm | sys: kernel,low-level | fail: benchmark,patch
+  - from: ouyang2025kernelbench:citations
+  - Large language models have become increasingly capable agents for low-level code and kernel optimization, but isolated kernel benchmarks provide only a proxy for the deployment behavior that matters in language-model inference. We identify a benchmark-to-deplo
+- **LLM4VV: Developing LLM-Driven Testsuite for Compiler Validation** (2023) arXiv:2310.04963 score=14
+  - ai: language model,large language model,llm | sys: compiler | fail: test
+  - from: zheng2026llvmharness:references
+  - Large language models (LLMs) are a new and powerful tool for a wide span of applications involving natural language and demonstrate impressive code generation abilities. In this paper, we explore the capabilitity of state-of-the-art LLMs, including closed-sour
+- **LLVM-Bench: Benchmarking and Advancing Large Language Models for LLVM Compiler Issue Resolution** (2026) arXiv:2607.00700 score=14
+  - ai: language model,large language model,llm | sys: compiler | fail: benchmark,failure,patch
+  - from: huang2026livekbench:citations;mathai2024kgym:citations
+  - LLVM is a widely used compiler infrastructure whose scale and complexity make issue resolution labor-intensive and challenging. Although large language models (LLMs) have recently achieved remarkable success in issue resolution, their effectiveness on complex 
+- **Large Language Model Selection for Test-Driven Prompt Android iOS Development** (2026) arXiv: score=14
+  - ai: language model,large language model,llm | sys: os  | fail: correctness,test
+  - from: tambon2024bugs:citations
+  - Large language model (LLM) code generation research predominantly focuses on Python, with test-driven prompt engineering exclusively targeting this language. This study presents a comprehensive LLM selection framework for mobile development through rigorous em
+- **MalSkillBench: A Runtime-Verified Benchmark of Malicious Agent Skills** (2026) arXiv:2606.07131 score=14
+  - ai: agent,agents,llm | sys: runtime | fail: benchmark,verification
+  - from: specguardpro2026:references
+  - AI coding agents such as Claude Code and Gemini CLI increasingly extend themselves with third-party skills: markdown packages bundling natural-language instructions, executable scripts, and tool permissions. Because a skill is at once code and agent-facing ins
+- **Measuring the Checker: Mutation Analysis for GPU-Kernel Benchmark Oracles** (2026) arXiv:2609.22220 score=14
+  - ai: llm | sys: cuda,gpu kernel,kernel | fail: benchmark,correctness,fault,patch
+  - from: ouyang2025kernelbench:citations;thecorrectne2026:citations
+  - Benchmarks for LLM-generated GPU kernels decide correctness with a few random inputs and a loose floating-point tolerance, and their verdicts now feed leaderboards and reinforcement-learning rewards. Recent work agrees these checkers are weak and patches them 
+- **MigGPT: Harnessing Large Language Models for Automated Migration of Out-of-Tree Linux Kernel Patches Across Versions** (2025) arXiv:2504.09474 score=14
+  - ai: gpt,language model,large language model,llm | sys: kernel | fail: benchmark,patch
+  - from: yang2024kernelgpt:citations
+  - Out-of-tree kernel patches are essential for adapting the Linux kernel to new hardware or enabling specific functionalities. Maintaining and updating these patches across different kernel versions demands significant effort from experienced engineers. Large la
+- **MultiKernelBench: A Multi-platform Benchmark for Kernel Generation** (2025) arXiv:2507.17773 score=14
+  - ai: language model,large language model,llm | sys: kernel | fail: benchmark
+  - from: kernelforgea2026:references;mkevolveamod2026:references
+  - The automatic generation of deep learning (DL) kernels using large language models (LLMs) has emerged as a promising approach to reduce the manual effort and hardware-specific expertise required for writing high-performance operator implementations. However, e
+- **OSVBench: Benchmarking LLMs on Specification Generation Tasks for Operating System Verification** (2025) arXiv:2504.20964 score=14
+  - ai: language model,large language model,llm | sys: kernel,operating system | fail: benchmark,bug,correctness,verification
+  - from: osfoundrybui2026:references
+  - We introduce OSVBench, a new benchmark for evaluating Large Language Models (LLMs) on the task of generating complete formal specifications for verifying the functional correctness of operating system kernels. This benchmark is built upon a real-world operatin
+- **PTXBench: Benchmarking and Adapting LLMs for GPU Kernel Optimization with Architecture-specific PTX** (2026) arXiv:2608.17379 score=14
+  - ai: language model,large language model,llm | sys: gpu kernel,kernel,runtime | fail: benchmark,correctness,repair
+  - from: ouyang2025kernelbench:citations
+  - We introduce PTXBench, a benchmark for evaluating and adapting large language models (LLMs) to use architecture-specific PTX for GPU kernel optimization. PTXBench measures functional correctness, whether selected target instructions execute at runtime, and spe
+- **SOL-ExecBench: Speed-of-Light Benchmarking for Real-World GPU Kernels Against Hardware Limits** (2026) arXiv:2603.19173 score=14
+  - ai: agent | sys: cuda,gpu kernel,kernel | fail: benchmark
+  - from: vibetensorsy2026:citations
+  - As agentic AI systems become increasingly capable of generating and optimizing GPU kernels, progress is constrained by benchmarks that reward speedup over software baselines rather than proximity to hardware-efficient execution. We present SOL-ExecBench, a ben
+- **Test-Input Generation for Tensor Programs: What Actually Finds Kernel Bugs** (2026) arXiv:2606.27396 score=14
+  - ai: llm | sys: kernel | fail: bug,test
+  - from: thecorrectne2026:references;thecorrectne2026:citations
+  - Test-input generation for tensor kernels is folkloric. Most projects pick a representative shape and dtype, run a fixed-shape allclose-style check, and ship. We make the choices explicit and measure them. Using the gpuemu op-schema-aware seeded fuzzer (arXiv:2
+- **Towards Better Linux Kernel Fault Localization: Leveraging Contrastive Reasoning and Hierarchical Context Analysis** (2026) arXiv:2607.00562 score=14
+  - ai: llm,llm-based | sys: kernel,low-level,syscall | fail: bug,crash,fault
+  - from: mathai2024kgym:citations;yang2024kernelgpt:citations
+  - Debugging the Linux kernel remains a formidable challenge due to its vast codebase, complex architecture, and low-level programming intricacies. Effective fault localization (FL) is thus essential for efficient kernel debugging and maintenance. While existing 
+- **Towards Robust Agentic CUDA Kernel Benchmarking, Verification, and Optimization** (2025) arXiv:2509.14279 score=14
+  - ai: agent,language model,large language model,llm | sys: cuda,kernel,runtime | fail: benchmark,correctness,verification
+  - from: kernelforgea2026:references;mkevolveamod2026:references
+  - Recent advances in large language models (LLMs) demonstrate their effectiveness in scaling test-time compute for software engineering tasks. However, these approaches often focus on high-level solutions, with limited attention to optimizing low-level CUDA kern
+- **Trustworthy Runtime Error Healing in Real-World Repositories: A Benchmark and Guardrail** (2026) arXiv:2609.39086 score=14
+  - ai: agent,agents,llm | sys: runtime | fail: benchmark,crash,error,repair
+  - from: deng2025swebenchpro:citations
+  - Runtime error healing lets a crashed program continue by generating code that repairs its live runtime state. Recent work shows that LLMs can generate such healing code, but it is evaluated only on small competition programs, and executing LLM-generated code i
+- **Understanding Agent-Based Patching of Compiler Missed Optimizations** (2026) arXiv:2607.02370 score=14
+  - ai: agent,agents | sys: compiler | fail: benchmark,patch
+  - from: zheng2026llvmharness:citations
+  - Compiler missed optimizations refer to cases in which compilers failed to optimize certain code. It takes many compiler developers'efforts to implement or patch such missed optimizations. In this paper, we present a systematic study of how well agents patch co
+- **VCAO: Verifier-Centered Agentic Orchestration for Strategic OS Vulnerability Discovery** (2026) arXiv:2604.08291 score=14
+  - ai: agent,agents | sys: kernel,os  | fail: verification,vulnerab
+  - from: yang2024kernelgpt:citations
+  - We formulate operating-system vulnerability discovery as a \emph{repeated Bayesian Stackelberg search game} in which a Large Reasoning Model (LRM) orchestrator allocates analysis budget across kernel files, functions, and attack paths while external verifiers 
+- **AP2O-Coder: Adaptively Progressive Preference Optimization for Reducing Compilation and Runtime Errors in LLM-Generated Code** (2025) arXiv:2510.02393 score=13
+  - ai: code generation,llm | sys: runtime | fail: error
+  - from: tambon2024bugs:citations
+  - LLM's code generation capabilities have yielded substantial improvements in the effectiveness of programming tasks. However, LLM-generated code still suffers from compilation and runtime errors. Existing offline preference optimization methods primarily focus 
+- **Fuzz Testing for Polymorphic Network Firmware: A Collaborative Optimization Framework of LLMs and Neural Networks** (2025) arXiv: score=13
+  - ai: language model,large language model,llm,neural | sys: device,embedded,firmware | fail: crash,test,vulnerab
+  - from: yang2024kernelgpt:citations
+  - With the rise of Polymorphic Network architectures, securing embedded firmware in edge devices is vital for ensuring network trust. Existing fuzzing methods struggle with protocol diversity, complex inputs, and dynamic paths, resulting in low coverage and effi
+- **Interleaving Large Language Models for Compiler Testing** (2025) arXiv:2508.18955 score=13
+  - ai: language model,large language model,llm | sys: compiler | fail: bug,test
+  - from: zheng2026llvmharness:references
+  - Testing compilers with AI models, especially large language models (LLMs), has shown great promise. However, current approaches struggle with two key problems: The generated programs for testing compilers are often too simple, and extensive testing with the LL
+- **KernelOPT: Dispatch-Aware Agentic Search for GPU Kernel Optimization** (2026) arXiv:2609.30059 score=13
+  - ai: agent,agents,llm | sys: compiler,gpu kernel,kernel | fail: correctness,patch,verification
+  - from: ouyang2025kernelbench:citations
+  - Deep learning inference and training performance depends critically on GPU kernel efficiency. Modern compilers such as PyTorch Inductor automatically generate GPU kernels from high-level model code, but frequently underperform expert-written implementations by
+- **Knowledge-Conditioned, Single-Pass LLM Synthesis of Executable Unity Game Scenes: A Compiler Error Census across 26 Goal Playable Concepts** (2026) arXiv:2607.10187 score=13
+  - ai: language model,large language model,llm | sys: compiler | fail: error,repair,test
+  - from: tambon2024bugs:citations
+  - Large language models (LLMs) write Unity C\# for game scenes. Yet nearly all demonstrations rest on an iterative repair loop that regenerates code until it compiles, conflating what the model writes with what the loop fixes. We remove the loop and evaluate a s
+- **RESOLVE: Language-Agnostic Validation of GPU Kernels Through Testing, Reduction, and Proof** (2026) arXiv:2610.05683 score=13
+  - ai: agent,agents | sys: concurrency,gpu kernel,kernel | fail: bug,repair,test,verification
+  - from: ouyang2025kernelbench:citations
+  - AI systems can now write and optimize production GPU kernels, but validating them remains an important challenge. Evaluating the kernel on a few random inputs and checking that its outputs match a trusted reference kernel within numeric tolerances is not suffi
+- **Testing, Credible Compilation, and Verification in the Axon Verified Compiler in Lean and Claude Code** (2026) arXiv:2605.01660 score=13
+  - ai: claude | sys: compiler | fail: correctness,test,verification
+  - from: automatedtes2026:references
+  - This paper presents the use of testing, credible compilation/translation validation, verification, and audits in the Axon compiler. Axon comes with fully machine checked proofs that guarantee the correctness of the generated code. All code and proofs were writ
+- **kAgent: An execution-guided crash resolution agent for the Linux kernel** (2025) arXiv:2504.20412 score=13
+  - ai: agent,agents,llm | sys: kernel,low-level,system software | fail: bug,crash,repair
+  - from: huang2026livekbench:references;huang2026livekbench:citations;singh2025coderesearcher:references
+  - Fuzzing frameworks like syzkaller have uncovered thousands of Linux kernel crashes, many of which are critical and security-sensitive. However, the ability to rapidly repair these crashes has not kept pace, particularly given the complexity and low-level natur
+- **Benchmarking and Enhancing Design-Aware Code Review in the Linux Kernel** (2026) arXiv:2610.21925 score=12
+  - ai: agent,agents | sys: kernel | fail: benchmark,correctness,patch
+  - from: zhou2025linuxflbench:citations
+  - Code review often requires reasoning beyond local correctness. In mature software systems, reviewers must recognize design trade-offs introduced by a proposed change, compare alternative solutions, and reason about their compatibility with project-specific con
+- **Can LLMs Reason About Runtime Behavior? A Repository-Level Dynamic Benchmark** (2026) arXiv:2609.28449 score=12
+  - ai: language model,large language model,llm | sys: runtime | fail: benchmark,test
+  - from: deng2025swebenchpro:citations
+  - Large language models (LLMs) are increasingly used in coding tasks, but their ability to reason about code execution remains unclear. Existing repository-level QA benchmarks mainly evaluate static code understanding and often rely on LLM-based evaluation, whil
+- **LoopArena: Benchmarking Models as Runtime Controllers for Loop Engineering** (2026) arXiv:2608.28281 score=12
+  - ai: agent,agents | sys: runtime | fail: benchmark,failure,verification
+  - from: deng2025swebenchpro:citations
+  - Loop Engineering is emerging as a practice for organizing development work around coding agents. Instead of writing each prompt by hand, practitioners design loops that monitor progress, assign work, run checks, and decide what the agent should do next. Even w
+- **A Case Study of LLM for Automated Vulnerability Repair: Assessing Impact of Reasoning and Patch Validation Feedback** (2024) arXiv:2405.15690 score=11
+  - ai: llm,llm-based | sys: compiler | fail: patch,repair,vulnerab
+  - from: shehada2025rgym:references
+  - Recent work in automated program repair (APR) proposes the use of reasoning and patch validation feedback to reduce the semantic gap between the LLMs and the code under analysis. The idea has been shown to perform well for general APR, but its effectiveness in
+- **A Contract-Grade Verifier for LLM-Generated GPU Kernels, and a Native Blackwell Backward for the Gated-Linear-Recurrence Family** (2026) arXiv:2608.12700 score=11
+  - ai: language model,llm | sys: gpu kernel,kernel | fail: benchmark,correctness,failure
+  - from: ouyang2025kernelbench:citations;thecorrectne2026:citations
+  - Systems that generate GPU kernels with language models report high correctness rates. Those rates come from a single loose test: run the kernel on a few random inputs at one fixed shape and accept it if the output is close to a reference. A kernel can pass tha
+- **AI as a Compiler: Compiling Triton kernels without the Triton compiler** (2026) arXiv:2609.36800 score=11
+  - ai: language model,large language model,llm | sys: compiler,kernel | fail: verification
+  - from: ouyang2025kernelbench:citations
+  - Compiler backends are expensive to build and maintain as programming models, workloads, and accelerators evolve. We investigate whether large language models can replace the conventional optimizing and lowering pipeline, a process that we call AI lowering. We 
+- **AMDKernelVault: Large-Scale Datasets and Agentic Training for AMD GPU Kernel Optimization** (2026) arXiv:2609.12471 score=11
+  - ai: agent,agents,llm | sys: cuda,gpu kernel,kernel | fail: correctness
+  - from: ouyang2025kernelbench:citations
+  - We introduce AMDKernelVault, an open HIP and Triton kernel corpus and training framework for recent AMD CDNA GPUs. Existing LLM-based kernel agents are largely CUDA/NVIDIA-centric and often depend on repeated frontier-LLM calls for generation, reflection, and 
+- **ARIA: Runtime Inspection and Amendment for Multi-Agent Systems** (2026) arXiv:2610.20780 score=11
+  - ai: agent,agents,llm | sys: runtime | fail: error,failure,repair
+  - from: jimenez2024swebench:citations
+  - In LLM-based multi-agent systems (MAS), a local mistake can propagate as other agents build on it, turning a correctable error into a failed task. Diagnosing completed runs or repeatedly re-executing them to search for corrections does not provide a learned po
+- **AReaL-TIK: Stateful Agentic Optimization of Unified RL Kernels through an Optimization IR** (2026) arXiv:2609.35140 score=11
+  - ai: agent,llm | sys: gpu kernel,kernel,os  | fail: correctness
+  - from: ouyang2025kernelbench:citations
+  - Reinforcement learning (RL) post-training often uses distinct GPU kernels for rollout and policy update. In synchronous PPO and GRPO, numerical disagreement can perturb ratios between current token probabilities and those assigned during rollout. Recomputing r
+- **AccelOpt: A Self-Improving LLM Agentic System for AI Accelerator Kernel Optimization** (2025) arXiv:2511.15915 score=11
+  - ai: agent,language model,large language model,llm | sys: kernel | fail: benchmark
+  - from: mkevolveamod2026:references
+  - We present AccelOpt, a self-improving large language model (LLM) agentic system that autonomously optimizes kernels for emerging AI acclerators, eliminating the need for expert-provided hardware-specific optimization knowledge. AccelOpt explores the kernel opt
+- **AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents** (2025) arXiv:2503.18666 score=11
+  - ai: agent,agents,llm | sys: runtime | fail: vulnerab
+  - from: specguardpro2026:references
+  - Agents built on LLMs are increasingly deployed across diverse domains, automating complex decision-making and task execution. However, their autonomy introduces safety risks, including security vulnerabilities, legal violations, and unintended harmful actions.
+- **Agentic Proving for Program Verification** (2026) arXiv:2605.23772 score=11
+  - ai: agent,claude,code generation | sys: compiler | fail: bug,failure,verification
+  - from: saltbenchare2026:references
+  - Agentic systems have recently emerged as state-of-the-art approaches for automated theorem proving in formal mathematics. To assess how far these capabilities extend to program verification, we evaluate Claude Code in an agentic proving framework on CLEVER, a 
+- **Agentproof: Static Verification of Agent Workflow Graphs** (2026) arXiv:2603.20356 score=11
+  - ai: agent | sys: runtime | fail: benchmark,defect,verification
+  - from: specguardpro2026:references
+  - Agent frameworks increasingly encode tool-using behavior as explicit workflow graphs, yet safety enforcement remains a runtime concern. These frameworks expose analyzable graph structure through their APIs, enabling pre-deployment static verification of safety
+- **An Empirical Analysis of Test Failures in AI-Generated Pull Requests** (2026) arXiv: score=11
+  - ai: ai-generated,language model,large language model,llm | sys: runtime | fail: error,failure,test
+  - from: parris2026aira:references
+  - Recent advances in large language models (LLMs) and AI agents have enabled automated test generation to become a practical component of modern software development workflows. However, these systems frequently produce tests that fail to compile or execute corre
+- **Are Performance-Optimization Benchmarks Reliably Measuring Coding Agents?** (2026) arXiv:2607.01211 score=11
+  - ai: agent,agents | sys: runtime | fail: benchmark,patch
+  - from: ouyang2025kernelbench:citations
+  - Repository-level performance-optimization benchmarks such as GSO, SWE-Perf and SWE-fficiency evaluate coding agents by applying patches to real repositories and comparing runtime against unoptimized baselines and official reference patches. Their leaderboard s
+- **Astra: A Multi-Agent System for GPU Kernel Performance Optimization** (2025) arXiv:2509.07506 score=11
+  - ai: agent,language model,large language model,llm | sys: compiler,gpu kernel,kernel | fail: exploit,test
+  - from: kernelforgea2026:references
+  - GPU kernel optimization has long been a central challenge at the intersection of high-performance computing and machine learning. Efficient kernels are crucial for accelerating large language model (LLM) training and serving, yet attaining high performance typ
+- **AutoKernel: Autonomous GPU Kernel Optimization via Iterative Agent-Driven Search** (2026) arXiv:2603.21331 score=11
+  - ai: agent,transformer | sys: cuda,gpu kernel,kernel | fail: benchmark,correctness,verification
+  - from: harnessengin2026:references
+  - Writing high-performance GPU kernels is among the most labor-intensive tasks in machine learning systems engineering. We present AutoKernel, an open-source framework that applies an autonomous agent loop to GPU kernel optimization for arbitrary PyTorch models.
+- **Automating Android Build Repair: Bridging the Reasoning-Execution Gap in LLM Agents with Domain-Specific Tools** (2025) arXiv:2510.08640 score=11
+  - ai: agent,agents,language model,large language model | sys: low-level | fail: error,failure,repair
+  - from: tambon2024bugs:citations;singh2025coderesearcher:citations
+  - Android is the largest mobile platform, yet automatically building applications remains a practical challenge. While Large Language Models (LLMs) show promise for code repair, their use for fixing Android build errors remains underexplored. To address this gap
+- **Benchmarking LLMs for Unit Test Generation from Real-World Functions** (2025) arXiv:2508.00408 score=11
+  - ai: language model,large language model,llm | sys: os  | fail: benchmark,test
+  - from: yang2024kernelgpt:citations
+  - Recently, large language models (LLMs) have shown great promise in automating unit test generation, significantly reducing the manual effort required by developers. To effectively evaluate the capabilities of LLMs in this domain, it is crucial to have a well-d
+- **Beyond Scaling: Self-Evolving LLM Agents for Hardware Kernel Optimization via an Experience-Driven Workflow and Experience Graph Memory** (2026) arXiv:2608.25570 score=11
+  - ai: agent,agents,llm | sys: kernel | fail: correctness,test
+  - from: ouyang2025kernelbench:citations
+  - Hardware kernel optimization requires repeated compilation, correctness testing, profiling, and revision. LLM agents can automate parts of this process, and stronger foundation models, longer context windows, and longer execution horizons have improved optimiz
+- **CUDA-Harness: Harnessing Agentic CUDA Kernel Generation and Optimization from Natural Language** (2026) arXiv:2609.00058 score=11
+  - ai: agent,language model,large language model,llm | sys: cuda,kernel,low-level | fail: correctness,verification,vulnerab
+  - from: ouyang2025kernelbench:citations
+  - Developing high-performance CUDA kernels demands specialized knowledge in algorithm implementation, correctness validation, and hardware-aware parallel optimization, creating a substantial expertise barrier and making generating CUDA kernels directly from natu
+- **CVE-Bench: A Benchmark for AI Agents' Ability to Exploit Real-World Web Application Vulnerabilities** (2025) arXiv:2503.17332 score=11
+  - ai: agent,agents,language model,large language model | sys: os  | fail: benchmark,exploit,vulnerab
+  - from: jang2026kexbench:references
+  - Large language model (LLM) agents are increasingly capable of autonomously conducting cyberattacks, posing significant threats to existing applications. This growing risk highlights the urgent need for a real-world benchmark to evaluate the ability of LLM agen
+- **Can Coding Agents Implement Missed Compiler Optimizations? Evaluating LLM Agents on LLVM Peephole Optimizations** (2026) arXiv:2607.02684 score=11
+  - ai: agent,agents,language model,large language model | sys: compiler | fail: error,failure,patch
+  - from: zheng2026llvmharness:citations
+  - Coding agents built on large language models are now capable of patching sizable real-world codebases, yet whether they can develop compiler optimizations remains an open question. To study this question, we introduce PeepholeBench, an evaluation framework who
+- **Can Large Language Models Recover Semantic Optimization Opportunities That Compilers Miss?** (2026) arXiv:2608.03983 score=11
+  - ai: language model,large language model,llm | sys: compiler,low-level | fail: benchmark,correctness
+  - from: ouyang2025kernelbench:citations
+  - Optimizing compilers miss profitable transformations when their enabling semantics are absent from the analyzed program representation. We ask whether large language models (LLMs) can recover such semantics from heterogeneous C/C++ context and realize them as 
+- **Chronos Enables Code Agents to Reason over Software Evolution** (2026) arXiv:2610.11578 score=11
+  - ai: agent,agents,language model,large language model | sys: os  | fail: patch,test
+  - from: deng2025swebenchpro:citations
+  - Historical pull requests record the design decisions, compatibility constraints, and implementation patterns behind a codebase's current state. Experience relevant to a new task can span related changes whose descriptions emphasize different concerns. We intro
+- **Clozemaster: Fuzzing Rust Compiler by Harnessing Llms for Infilling Masked Real Programs** (2025) arXiv:2605.00413 score=11
+  - ai: language model,large language model,llm | sys: compiler | fail: bug,test
+  - from: yang2024kernelgpt:citations
+  - Ensuring the reliability of the Rust compiler is of paramount importance, given increasing adoption of Rust for critical systems development, due to its emphasis on memory and thread safety. However, generating valid test programs for the Rust compiler poses s
+- **Compiler-Grounded Hierarchical Diagnosis for LLM-Based Triton Kernel Optimization** (2026) arXiv:2607.23089 score=11
+  - ai: language model,large language model,llm,llm-based | sys: compiler,kernel,runtime | fail: benchmark
+  - from: ouyang2025kernelbench:citations
+  - Recent advances in large language models (LLMs) have enabled automated kernel generation and optimization, but most existing approaches rely on surface signals such as compilation feedback and profiling metrics. These signals reveal that a kernel is slow, but 
+- **ConCuR: Conciseness Makes State-of-the-Art Kernel Generation** (2025) arXiv:2510.07356 score=11
+  - ai: claude,llm | sys: cuda,gpu kernel,kernel | fail: test
+  - from: mkevolveamod2026:references
+  - GPU kernel generation by LLMs has recently experienced rapid development, leveraging test-time scaling and reinforcement learning techniques. However, a key challenge for kernel generation is the scarcity of high-quality data, as most high-quality kernels are 
+- **Contextualizing Sink Knowledge for Java Vulnerability Discovery** (2026) arXiv:2604.01645 score=11
+  - ai: agent,agents,llm | sys: runtime | fail: benchmark,exploit,vulnerab
+  - from: yang2024kernelgpt:citations
+  - Java applications are prone to vulnerabilities stemming from the insecure use of security-sensitive APIs, such as file operations enabling path traversal or deserialization routines allowing remote code execution. These sink APIs encode critical information fo
+- **CudaForge: An Agent Framework with Hardware Feedback for CUDA Kernel Optimization** (2025) arXiv:2511.01884 score=11
+  - ai: agent,agents,llm | sys: cuda,kernel | fail: correctness,test
+  - from: kernelforgea2026:references
+  - Developing efficient CUDA kernels is increasingly critical for AI applications such as large-scale LLM training. However, manual kernel design is both costly and time-consuming, motivating automatic approaches that leverage LLMs for code generation. Existing m
+- **D2K-Bench: Can LLM Agents Turn Expert Designs into Efficient GPU Kernels?** (2026) arXiv:2610.03226 score=11
+  - ai: agent,agents,language model,large language model | sys: gpu kernel,kernel,runtime | fail: benchmark,correctness
+  - from: ouyang2025kernelbench:citations;harnessengin2026:citations
+  - GPU kernels generated by large language model (LLM) agents can remain less efficient than expert implementations, but runtime alone does not reveal how the gap relates to design discovery and implementation. We introduce D2K-Bench, a diagnostic benchmark of 26
+- **DataKernelBench: Can LLMs Optimize Database Queries on GPUs?** (2026) arXiv:2608.25061 score=11
+  - ai: llm | sys: cuda,kernel | fail: benchmark,repair,test
+  - from: ouyang2025kernelbench:citations
+  - GPUs increasingly accelerate database systems, but query-specific peak performance still often relies on hand-written kernels. Existing LLM kernel benchmarks focus on machine learning operators, leaving irregular, heterogeneous, data-movement-heavy database-st
+- **E2Edev: Benchmarking Large Language Models in End-to-End Software Development Task** (2025) arXiv:2510.14509 score=11
+  - ai: language model,large language model,llm | sys: os  | fail: benchmark,test
+  - from: zhang2026repozero:references
+  - The rapid advancement in large language models (LLMs) has demonstrated significant potential in End-to-End Software Development (E2ESD). However, existing E2ESD benchmarks are limited by coarse-grained requirement specifications and unreliable evaluation proto
+- **ECG: Augmenting Embedded Operating System Fuzzing via LLM-Based Corpus Generation** (2024) arXiv: score=11
+  - ai: language model,large language model,llm,llm-based | sys: embedded,kernel,operating system,os  | fail: bug,test,vulnerab
+  - from: yang2024kernelgpt:citations
+  - Embedded operating systems (Embedded OSs) power much of our critical infrastructure but are, in general, much less tested for bugs than general-purpose operating systems. Fuzzing Embedded OSs encounter significant roadblocks due to much less documented specifi
+- **Enhancing Static Analysis for Practical Bug Detection: An LLM-Integrated Approach** (2024) arXiv: score=11
+  - ai: language model,large language model,llm | sys: kernel | fail: bug
+  - from: wang2026typatch:references;agenticverif2025:references
+  - While static analysis is instrumental in uncovering software bugs, its precision in analyzing large and intricate codebases remains challenging. The emerging prowess of Large Language Models (LLMs) offers a promising avenue to address these complexities. In th
+- **EvoWeb: A Benchmark for Coding Agents on Evolving Web Applications** (2026) arXiv:2610.16402 score=11
+  - ai: agent,agents | sys: runtime | fail: benchmark,error,test
+  - from: jimenez2024swebench:citations;peng2026icaebench:citations
+  - Web application development often proceeds through successive requests that extend an existing implementation. Yet web-generation benchmarks primarily evaluate development toward fixed specifications. We introduce EvoWeb, a novel benchmark comprising 320 cumul
+- **Expanding Guard Reach: Online Learning-Driven Incremental Kernel Panic Diagnosis** (2026) arXiv: score=11
+  - ai: llm | sys: kernel | fail: fault
+  - from: mathai2024kgym:citations
+  - Kernel panic faults (KPFaults) disrupt large-scale infrastructures. While logs are the primary diagnostic resource, they exhibit continuous semantic drift driven by the evolution of diverse online services and hardware heterogeneity. Existing methods fail to a
+- **ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks?** (2026) arXiv:2605.11086 score=11
+  - ai: agent,agents,gpt | sys: kernel,os ,runtime | fail: benchmark,exploit,test,vulnerab
+  - from: jang2026kexbench:references
+  - AI agents are rapidly gaining capabilities that could significantly reshape cybersecurity, making rigorous evaluation urgent. A critical capability is exploitation: turning a vulnerability, which is not yet an attack, into a concrete security impact, such as u
+- **Extending the Frontier of ChatGPT: Code Generation and Debugging** (2023) arXiv:2307.08260 score=11
+  - ai: chatgpt,code generation,gpt,language model | sys: os  | fail: bug,correctness,debug
+  - from: tambon2024bugs:references
+  - Large language models (LLMs), trained on vast corpora, have emerged as a groundbreaking innovation in the realm of question-answering and conversational agents. Among these LLMs, ChatGPT has pioneered a new phase in AI, adeptly handling varied tasks from writi
+- **FABRICA: Agentic CUDA-to-CSL Translation and Optimization for Wafer-Scale Systems** (2026) arXiv:2608.25124 score=11
+  - ai: agent,claude | sys: cuda,gpu kernel,kernel | fail: correctness,failure,repair
+  - from: ouyang2025kernelbench:citations
+  - Porting GPU kernels across architectures requires architectural remapping, not syntax substitution. CUDA encodes decomposition, locality, and synchronization through threads, blocks, and memory accesses; the Cerebras Software Language (CSL) requires explicit p
+- **Fine-Grained Kernel Auditing Using Augmented Syscall Reference Behavior Analysis and Virtualized Selective Tracing** (2026) arXiv: score=11
+  - ai: llm | sys: kernel,syscall,system call | fail: exploit
+  - from: yang2024kernelgpt:citations
+  - Audit logs are widely used for attack investigation in enterprises, but their granularity (system calls and related events) is too coarse-grained to be useful for attack forensics when adversaries launch advanced kernel exploits. Such exploits manipulate kerne
+- **GPUPhysBench: Benchmarking Coding Agents for Correct and Efficient GPU Physics Simulation** (2026) arXiv:2609.35639 score=11
+  - ai: agent,agents | sys: runtime | fail: benchmark,test
+  - from: ouyang2025kernelbench:citations;mkevolveamod2026:citations
+  - Writing fast GPU code for physical simulation is difficult: implementations must preserve numerical accuracy while handling irregular data access, synchronization, and iterative solvers. We introduce GPUPhysBench, a benchmark of 50 tasks testing whether coding
+- **GameASG-Bench: Benchmarking Autonomous Software Generation for Game Development** (2026) arXiv:2609.21293 score=11
+  - ai: agent | sys: runtime | fail: benchmark,test
+  - from: ren2026saasbench:citations
+  - Autonomous software generation (ASG) aims to turn human requirements into executable applications, but delivering these applications does not necessarily establish that their interacting components satisfy the specified behavioral requirements. We introduce Ga
+- **Generating correctness proofs with neural networks** (2019) arXiv:1907.07794 score=11
+  - ai: neural | sys: compiler | fail: correctness,test,verification
+  - from: agenticverif2025:references
+  - Foundational verification allows programmers to build software which has been empirically shown to have high levels of assurance in a variety of important domains. However, the cost of producing foundationally verified software remains prohibitively high for m
+- **HPCAgent-Bench: A Framework for Sound Benchmarking of Code-Optimizing Agents, Harnesses, and Skills** (2026) arXiv:2610.20673 score=11
+  - ai: agent,agents | sys: device,kernel | fail: benchmark,correctness,test
+  - from: jimenez2024swebench:citations;ouyang2025kernelbench:citations
+  - Coding agents are increasingly used to optimize code, but existing benchmarks fix one accelerator, programming model or harness, so they cannot isolate what each component contributes or show whether added skills and tools repay their cost. We present HPCAgent
+- **Hardening Agent Benchmarks with Adversarial Hacker-Fixer Loops** (2026) arXiv:2606.08960 score=11
+  - ai: agent,agents,llm | sys: kernel | fail: benchmark,exploit,patch
+  - from: gabor2025evilgenie:citations
+  - Agent benchmarks score submissions with outcome verifiers that are typically hand-written and brittle, leaving them open to reward hacking. We audit 1,968 tasks across five terminal-agent benchmarks and find 323 (16%) hackable by frontier models given only the
+- **How Much of a Real Workload Can LLM-Generated GPU Kernels Actually Reach?** (2026) arXiv:2609.21058 score=11
+  - ai: language model,llm,transformer | sys: gpu kernel,kernel,os ,runtime | fail: correctness,exploit
+  - from: ouyang2025kernelbench:citations
+  - Language models can now write GPU kernels that outperform PyTorch. We evaluate five model configurations on KernelBench level 1 and find that a frontier model produces correct kernels for 91.1% of problems and independently verified speedups on 22 of 56, inclu
+- **Improving Large Language Models for Code through Runtime Program-State Reasoning** (2026) arXiv:2609.34359 score=11
+  - ai: agent,language model,large language model | sys: runtime | fail: bug,patch,test
+  - from: deng2025swebenchpro:citations
+  - Large language models receive limited explicit training in reasoning about runtime program states. We study whether training models to reason about runtime program states improves downstream software-engineering capabilities. We introduce two complementary pro
+- **InspectCoder: Dynamic Analysis-Driven Self Repair through Interactive LLM-Debugger Collaboration** (2026) arXiv: score=11
+  - ai: agent,llm,llm-based | sys: runtime | fail: bug,debug,error,repair
+  - from: tambon2024bugs:citations
+  - Complex logic errors in LLM-generated code are challenging to diagnose and repair. While existing LLM-based self-repair approaches conduct intensive static semantic analysis or rely on superficial execution logs, they miss the in-depth runtime behaviors that o
+- **InspectCoder: Dynamic Analysis-Enabled Self Repair through interactive LLM-Debugger Collaboration** (2025) arXiv:2510.18327 score=11
+  - ai: language model,large language model,llm | sys: runtime | fail: bug,debug,error,repair
+  - from: tambon2024bugs:citations
+  - Large Language Models (LLMs) frequently generate buggy code with complex logic errors that are challenging to diagnose. While existing LLM-based self-repair approaches conduct intensive static semantic analysis or reply on superficial execution logs, they miss
+- **Is GitHub’s Copilot as bad as humans at introducing vulnerabilities in code?** (2022) arXiv:2204.04741 score=11
+  - ai: copilot,language model,neural | sys: os  | fail: vulnerab
+  - from: tambon2024bugs:references
+  - Several advances in deep learning have been successfully applied to the software development process. Of recent interest is the use of neural language models to build tools, such as Copilot, that assist in writing code. In this paper we perform a comparative e
+- **KVerus: Scalable and Resilient Formal Verification Proof Generation for Rust Code** (2026) arXiv:2605.03822 score=11
+  - ai: llm,llm-based | sys: kernel,os  | fail: error,patch,repair,verification
+  - from: speculascali2026:references
+  - Repository-scale formal verification is becoming practical for Rust systems, but maintaining and extending proofs remains expensive in real projects. In the Asterinas Rust OS kernel, the CortenMM memory-management module requires Verus proofs that cross file a
+- **KernelArc: A Multi-Agent Framework for GPU Kernel Optimization** (2026) arXiv:2608.17071 score=11
+  - ai: agent,agents | sys: gpu kernel,kernel | fail: benchmark
+  - from: ouyang2025kernelbench:citations
+  - We present KernelArc, a multi-agent framework for autonomous GPU kernel optimization across heterogeneous workloads. Strategy-specialized agents run in parallel and coordinate through conclusions-only shared memory, a deterministic benchmark guard, and read-on
+- **KernelBench-Verified: Do LLM-Generated Kernels Actually Beat PyTorch?** (2026) arXiv:2607.16241 score=11
+  - ai: language model,large language model,llm | sys: cuda,gpu kernel,kernel | fail: benchmark,correctness,test
+  - from: ouyang2025kernelbench:citations
+  - Recent large language models (LLMs) can generate custom CUDA kernels that appear to outperform PyTorch on benchmarks such as KernelBench. Building upon this foundational framework, we demonstrate that frontier models frequently engage in reward hacking to arti
+- **KernelGenBench: Can LLMs and Agents Write Efficient Kernels Across Operator Sources and Hardware Platforms?** (2026) arXiv:2607.27231 score=11
+  - ai: agent,agents,llm | sys: cuda,kernel | fail: benchmark,correctness
+  - from: ouyang2025kernelbench:citations;harnessengin2026:citations
+  - Modern AI systems depend on specialized accelerator kernels, whose development is complicated by increasingly diverse operators and hardware. LLMs and agentic systems promise to automate this work, but existing evaluations do not show whether their performance
+- **LEAP: Lean Environment-Feedback via Adaptive Pruning for Code RL in GPU Kernel Generation** (2026) arXiv:2608.01804 score=11
+  - ai: language model,large language model,llm | sys: cuda,gpu kernel,kernel,low-level | fail: bug,debug,verification
+  - from: ouyang2025kernelbench:citations
+  - Post-training large language models (LLMs) via reinforcement learning (RL) has significantly advanced code generation capabilities. To bypass the heavy memory footprint of critic networks, current state-of-the-art frameworks leverage critic-free paradigms like
+- **LLM-Driven Kernel Evolution: Automating Driver Updates in Linux** (2025) arXiv:2511.18924 score=11
+  - ai: agent,llm | sys: driver,kernel | fail: patch,verification
+  - from: zhou2025linuxflbench:citations;mathai2024kgym:citations
+  - Linux kernel evolution breaks drivers through API/ABI changes, semantic shifts, and security-hardening updates. We introduce DRIVEBENCH, an executable corpus of kernel$\rightarrow$driver co-evolution cases, and AUTODRIVER, a closed-loop, LLM-driven system for 
+- **LLMs Cannot Reliably Identify and Reason About Security Vulnerabilities (Yet?): A Comprehensive Evaluation, Framework, and Benchmarks** (2023) arXiv:2312.12575 score=11
+  - ai: language model,large language model,llm | sys: os  | fail: benchmark,bug,repair,vulnerab
+  - from: autopatchmul2025:references
+  - Large Language Models (LLMs) have been suggested for use in automated vulnerability repair, but benchmarks showing they can consistently identify security-related bugs are lacking. We thus develop SecLLMHolmes, a fully automated evaluation framework that perfo
+- **Learning From Developers: Towards Reliable Patch Validation at Scale for Linux** (2026) arXiv:2603.24825 score=11
+  - ai: llm | sys: concurrency,kernel,memory management | fail: bug,patch
+  - from: mathai2024kgym:citations
+  - Patch reviewing is critical for software development, especially in distributed open-source development, which highly depends on voluntary work, such as Linux. This paper studies the past 10 years of patch reviews of the Linux memory management subsystem to ch
+- **MemScope: Evolving Agent Memory Architectures through Localized Code Repair** (2026) arXiv:2610.21170 score=11
+  - ai: agent,agents,llm | sys: runtime | fail: failure,patch,repair
+  - from: jimenez2024swebench:citations
+  - Agent memory architectures define how LLM agents store and reuse experience across tasks, but they are typically fixed after deployment, limiting their adaptability across task types. Recent self-evolving approaches instead adapt these memory architectures usi
+- **MetaKernelBench: Measuring GPU Kernel Knowledge Transfer Beyond Code** (2026) arXiv:2610.05014 score=11
+  - ai: agent,agents | sys: gpu kernel,kernel,runtime | fail: benchmark,correctness,verification
+  - from: ouyang2025kernelbench:citations
+  - Recent GPU kernel optimization agents retain what they learn in knowledge bases or as distilled skills. Kernel benchmarks score each attempt's implementation for correctness and speed but leave the reuse value of retained experience unmeasured. We introduce Me
+- **Multi-turn RL with Structural and Performance Aware Rewards for CUDA Kernel Generation** (2026) arXiv:2607.20908 score=11
+  - ai: agent,code generation,llm | sys: cuda,kernel | fail: benchmark,correctness
+  - from: ouyang2025kernelbench:citations
+  - Reinforcement Learning with Verifiable Rewards (RLVR) has emerged as a powerful technique to enhance the reasoning capacity of LLMs for optimized code generation. However, existing RLVR approaches primarily rely on outcome-based signals such as correctness and
+- **Needle in the Repo: Diagnosing Maintainability Failures in AI-Generated Repository Edits** (2026) arXiv: score=11
+  - ai: agent,agents,ai-generated,code generation | sys: embedded | fail: bug,debug,failure
+  - from: deng2025swebenchpro:citations
+  - AI coding agents can now complete complex programming tasks, but existing evaluations largely emphasize behavioral correctness and often overlook maintainability risks such as weak modularity or testability. Automation without accountability shifts invisible c
+- **OS-Bench: Evaluating SWE Agents on Cross-OS Code Migration** (2026) arXiv:2610.19368 score=11
+  - ai: agent,agents,claude | sys: operating system,os  | fail: benchmark,correctness,test
+  - from: jimenez2024swebench:citations
+  - Language-model (LM) agents are increasingly evaluated on repository-level software engineering (SWE) benchmarks derived from GitHub issues and pull requests. Although these benchmarks cover a broad range of development tasks, they provide limited insight into 
+- **OpenCollab: A Multi-Agent Coding Framework with Programmable Collaboration and Controllable Runtime** (2026) arXiv:2609.38345 score=11
+  - ai: agent,agents,codex | sys: runtime | fail: benchmark
+  - from: deng2025swebenchpro:citations
+  - Multi-agent coding systems are designed to tackle complex software engineering tasks through collaboration. However, existing evaluations typically assume configured organizations are followed faithfully, whereas reality differs. This behavioral gap, combined 
+- **Operator-Aware Mixed-Precision Tolerance Calibration for Tensor Kernels** (2026) arXiv:2607.16228 score=11
+  - ai: llm | sys: kernel | fail: bug,correctness,error
+  - from: thecorrectne2026:references;thecorrectne2026:citations
+  - Most tensor-kernel correctness tests go through a fixed-shape all close-style check with hand-picked absolute and relative tolerances. The thresholds are copied across the corpus and rarely revisited. We mine the element-wise error distribution of every test c
+- **Programming Embedded IoT Applications in Natural Language with IoTPilot** (2025) arXiv: score=11
+  - ai: code generation,llm,llm-based | sys: embedded,operating system | fail: benchmark
+  - from: tambon2024bugs:citations
+  - In recent years, the swift expansion of Internet of Things (IoT) applications has been notable. However, developing a comprehensive IoT application is highly challenging for non-expert developers due to the highly diverse characteristics of embedded operating 
+- **RoboBugBench: Benchmarking Automated Repair of Real Robot Software Under an Audited Behavioral Oracle** (2026) arXiv:2610.16369 score=11
+  - ai: agent,agents | sys: os  | fail: benchmark,bug,failure,repair
+  - from: jimenez2024swebench:citations
+  - Language agents increasingly modify robot software, but whether they can repair it is unmeasured, because the domain supplies no oracle to inherit: a robot bug manifests as behavior, and robot repositories ship almost no tests that capture it. We present RoboB
+- **STARK: Strategic Team of Agents for Refining Kernels** (2025) arXiv:2510.16996 score=11
+  - ai: agent,agents,language model,large language model | sys: gpu kernel,kernel,runtime | fail: benchmark
+  - from: thecorrectne2026:references
+  - The efficiency of GPU kernels is central to the progress of modern AI, yet optimizing them remains a difficult and labor-intensive task due to complex interactions between memory hierarchies, thread scheduling, and hardware-specific characteristics. While rece
+- **SWE-Bench+: Enhanced Coding Benchmark for LLMs** (2024) arXiv:2410.06992 score=11
+  - ai: language model,large language model,llm | sys: os  | fail: benchmark,correctness,patch,test
+  - from: deng2025swebenchpro:references
+  - Large Language Models (LLMs) in Software Engineering (SE) can offer assistance for coding. To facilitate a rigorous evaluation of LLMs in practical coding contexts, Carlos et al. introduced the SWE-bench dataset, which comprises 2,294 real-world GitHub issues 
+- **SWE-Serve: Benchmarking Agentic Engineering For Production Inference Serving** (2026) arXiv:2609.26777 score=11
+  - ai: agent,agents | sys: kernel,runtime | fail: benchmark,correctness,patch
+  - from: deng2025swebenchpro:citations;ouyang2025kernelbench:citations
+  - We introduce SWE-Serve, a benchmark for evaluating agents on production inference engineering tasks. Implementing an inference feature can require coordinating multiple changes across the serving stack, including model support, runtime execution, and public AP
+- **Scaling Security Testing by Addressing the Reachability Gap** (2026) arXiv: score=11
+  - ai: language model,large language model,llm | sys: driver,kernel,os  | fail: test,vulnerab
+  - from: yang2024kernelgpt:citations
+  - In order to scale automated security testing, we must first solve the reachability gap. Existing approaches to test specific features of a software system always assume some way of interacting with the system. For instance, the most popular approach, fuzzing, 
+- **Small but Mighty: Test Suites as Improvement Signals for Self-Evolving Agents** (2026) arXiv:2610.15964 score=11
+  - ai: agent,agents,llm,llm-based | sys: kernel | fail: test
+  - from: jimenez2024swebench:citations
+  - A self-evolving agent rewrites its own harness and must decide which rewrites to keep, so its improvement signal is the check a rewrite has to pass. Verifying a rewrite by agent rollout is expensive and subjective, while executable checks such as the repositor
+- **Software Aging in LLM-Generated Applications: Runtime Evidence, Static Analysis, and Human-Written Comparisons** (2026) arXiv:2608.26391 score=11
+  - ai: language model,large language model,llm | sys: os ,runtime | fail: correctness,test
+  - from: tambon2024bugs:citations
+  - Large Language Models (LLMs) are increasingly used to generate executable software systems from natural language specifications, accelerating development and reducing manual implementation effort. Although recent studies have investigated the functional correc
+- **Software Vulnerability Detection Based on LLM** (2025) arXiv: score=11
+  - ai: language model,large language model,llm | sys: kernel | fail: bug,patch,vulnerab
+  - from: mathai2024kgym:citations;yang2024kernelgpt:citations
+  - With the development of software systems, the security threat posed by software vulnerabilities has become very serious. Static analysis is an extremely powerful technique that plays a crucial role in software vulnerability detection. However, the scalability 
+- **SpecAuditor: Generating Audit Specifications for LLM-Driven Bug Detection** (2026) arXiv: score=11
+  - ai: language model,large language model,llm | sys: kernel | fail: bug,patch
+  - from: wang2026typatch:references
+  - Static analysis has been widely used for bug detection in real-world systems. However, traditional static analysis depends on manually written rules that match specific code forms. They often fail to handle semantically equivalent code variants and diverse bug
+- **Stdlib or Third-Party? Empirical Performance and Correctness of LLM-Assisted Zero-Dependency Python Libraries** (2026) arXiv:2605.21405 score=11
+  - ai: llm | sys: low-level | fail: benchmark,correctness,test
+  - from: zhang2026repozero:citations
+  - Third-party Python libraries introduce dependency-management overhead, supply-chain risk, and deployment friction. We study when eliminating a dependency preserves enough correctness and performance to justify the gains in footprint, deployability, and trust s
+- **The FIL Hypothesis: Inductive Biases Help with Kernel Engineering** (2026) arXiv:2606.30442 score=11
+  - ai: language model,large language model | sys: kernel | fail: verification
+  - from: ouyang2025kernelbench:citations
+  - The Bitter Lesson, which posits that general-purpose methods that scale with computation and data ultimately outperform those with built-in human knowledge, has become a dominant paradigm in the era of Large Language Models. We revisit this principle by observ
+- **TileBench: A Controlled Benchmark for Performance Evaluation and Bottleneck Diagnosis of Tile-Based Programming Models** (2026) arXiv:2609.29067 score=11
+  - ai: llm | sys: kernel | fail: benchmark,fault
+  - from: ouyang2025kernelbench:citations
+  - Tile-based programming models, such as Triton and cuTile, aim to simplify high-performance kernel development, but their practical performance, tuning behavior, and usability remain difficult to compare systematically. We present TileBench, a controlled benchm
+- **Towards Automated Kernel Generation in the Era of LLMs** (2026) arXiv:2601.15727 score=11
+  - ai: language model,large language model,llm | sys: gpu kernel,kernel,low-level | fail: benchmark
+  - from: harnessengin2026:references
+  - The performance of modern AI systems is fundamentally constrained by the quality of their underlying GPU kernels, which translate high-level algorithmic semantics into low-level hardware operations. Achieving near-optimal kernels requires expert-level understa
+- **Towards Large Language Model Guided Kernel Direct Fuzzing** (2025) arXiv:2503.02301 score=11
+  - ai: agent,language model,large language model,llm | sys: kernel,operating system | fail: benchmark,test
+  - from: yang2024kernelgpt:citations
+  - Direct kernel fuzzing is a targeted approach that focuses on specific areas of the kernel, effectively addressing the challenges of frequent updates and the inherent complexity of operating systems, which are critical infrastructure. This paper introduces SyzA
+- **TritonBench: Benchmarking Large Language Model Capabilities for Generating Triton Operators** (2025) arXiv:2502.14752 score=11
+  - ai: language model,large language model,llm | sys: gpu kernel,kernel | fail: benchmark,correctness,error
+  - from: kernelforgea2026:references
+  - Triton, a high-level Python-like language designed for building efficient GPU kernels, is widely adopted in deep learning frameworks due to its portability, flexibility, and accessibility. However, programming and parallel optimization still require considerab
+- **Understanding the Effectiveness of Large Language Models in Detecting Security Vulnerabilities** (2023) arXiv:2311.16169 score=11
+  - ai: language model,large language model,llm | sys: os  | fail: vulnerab
+  - from: autopatchmul2025:references
+  - Security vulnerabilities in modern software are prevalent and harmful. While automated vulnerability detection techniques have made promising progress, their scalability and applicability remain challenging. The remarkable performance of Large Language Models 
+- **Unlocking Low Frequency Syscalls in Kernel Fuzzing with Dependency-Based RAG** (2025) arXiv: score=11
+  - ai: language model,large language model,llm | sys: kernel,operating system,syscall | fail: bug,repair,vulnerab
+  - from: yang2024kernelgpt:citations
+  - Most coverage-guided kernel fuzzers test operating system kernels based on syscall sequence synthesis. However, there are still syscalls rarely or not covered (called low frequency syscalls, LFS) in a period of fuzzing, meaning the relevant code branches remai
+- **Unreliable in Practice? A Comprehensive Study of Errors in LLM-Generated Code** (2026) arXiv:2608.00661 score=11
+  - ai: language model,large language model,llm | sys: runtime | fail: error
+  - from: tambon2024bugs:citations
+  - Large Language Models (LLMs) are being widely used for coding, with reports indicating that AI now generates an increasing share of production code. Studies show that LLMs can significantly improve developer productivity, yet they still struggle with more comp
+- **Verify Claims, Not Scores: Evidence-Based Verification of Modular Agents** (2026) arXiv:2610.01348 score=11
+  - ai: agent,agents | sys: runtime | fail: test,verification
+  - from: zhao2026specbench:citations
+  - When developers change one component of an agent, such as its controller, a learned model or its verifier, they usually judge the change by an aggregate task score. That score cannot tell whether improvement was attainable, which component lost value, or what 
+- **VeruSAGE: A Study of Agent-Based Verification for Rust Systems** (2025) arXiv:2512.18436 score=11
+  - ai: agent,language model,large language model,llm | sys: system software | fail: benchmark,correctness,verification
+  - from: yang2024kernelgpt:citations;saltbenchare2026:references
+  - Large language models (LLMs) have shown impressive capability to understand and develop code. However, their capability to rigorously reason about and prove code correctness remains in question. This paper offers a comprehensive study of LLMs'capability to dev
+- **When Sub-Agents Work in Parallel: The Promises and Pitfalls of Dynamic Concurrency in Long-Horizon Coding Tasks** (2026) arXiv:2610.10263 score=11
+  - ai: agent,agents,codex | sys: concurrency | fail: failure
+  - from: zhang2026repozero:citations
+  - As coding agents advance from bounded software engineering tasks toward long horizon development, dynamic concurrency offers a promising way to scale complex development tasks. Under this policy, agents decide during execution whether and how to spawn concurre
+- **When the Code Autopilot Breaks: Why LLMs Falter in Embedded Machine Learning** (2025) arXiv:2509.10946 score=11
+  - ai: language model,large language model,llm | sys: device,embedded,runtime | fail: error,failure
+  - from: tambon2024bugs:citations
+  - Large Language Models (LLMs) are increasingly used to automate software generation in embedded machine learning workflows, yet their outputs often fail silently or behave unpredictably. This article presents an empirical investigation of failure modes in LLM-p
+- **When the Code Autopilot Breaks: Why Large Language Models Falter in Embedded Machine Learning** (2025) arXiv: score=11
+  - ai: language model,large language model,llm | sys: device,embedded | fail: failure
+  - from: tambon2024bugs:citations
+  - This article presents an empirical investigation of failure modes in large language model (LLM)-powered embedded machine learning pipeline, based on an autopilot framework that orchestrates data preprocessing, model conversion, and on-device inference code gen
+- **WhiteFox: White-Box Compiler Fuzzing Empowered by Large Language Models** (2023) arXiv:2310.15991 score=11
+  - ai: language model,large language model,llm | sys: compiler,low-level | fail: bug,correctness,test
+  - from: yang2024kernelgpt:references;zheng2026llvmharness:references
+  - Compiler correctness is crucial, as miscompilation can falsify program behaviors, leading to serious consequences over the software supply chain. In the literature, fuzzing has been extensively studied to uncover compiler defects. However, compiler fuzzing rem
+- **Why Do Agent Teams Fail Across Boundaries? A Failure Taxonomy for Agent-to-Agent Systems with Private States** (2026) arXiv:2610.19342 score=11
+  - ai: agent,agents | sys: os  | fail: failure,verification
+  - from: jimenez2024swebench:citations
+  - Agents are increasingly interacting with other agents that act for different principals (people or organizations on whose behalf they work), such as a buyer's personal agent negotiating with an enterprise's seller agent. In such agent-to-agent (A2A) scenarios,
+- **Why Static Skill Inconsistencies Do Not Equate to Runtime Risks: A Behavioral Analysis of LLM Agent Execution** (2026) arXiv:2610.18927 score=11
+  - ai: agent,llm | sys: runtime | fail: benchmark,defect
+  - from: jimenez2024swebench:citations
+  - LLM agent frameworks heavily rely on external skill assets to standardize tool usage, encode operational workflows, and supply executable runtime resources. Despite their widespread adoption, multi-component skill packages frequently suffer from cross-artifact
+- **vul-rag: Enhancing LLM-based Vulnerability Detection via Knowledge-level RAG** (2024) arXiv:2406.11147 score=11
+  - ai: llm,llm-based | sys: kernel | fail: bug,patch,vulnerab
+  - from: autopatchmul2025:references
+  - Although LLMs have shown promising potential in vulnerability detection, this study reveals their limitations in distinguishing between vulnerable and similar-but-benign patched code (only 0.06–0.14 accuracy). It shows that LLMs struggle to capture the root ca
+- **xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems** (2026) arXiv:2609.07784 score=11
+  - ai: language model,large language model,llm | sys: os  | fail: benchmark
+  - from: deng2025swebenchpro:citations
+  - Large language models (LLMs) are increasingly used for everyday assistance, yet existing benchmarks only partially reflect the requests users naturally make in practice. Real-world requests are often open-ended, casually specified, and context-dependent, requi
+- **Agora: Toward Autonomous Bug Detection in Production-Level Consensus Protocols with LLM Agents** (2026) arXiv:2605.29910 score=10
+  - ai: agent,agents,llm | sys: os  | fail: bug,test,verification
+  - from: yang2024kernelgpt:citations
+  - Consensus protocols form the backbone of distributed systems and blockchains, where implementation bugs can cause data corruption and financial losses. While LLM-based approaches show promise in code analysis, they struggle with deep protocol-level logic bugs 
+- **Automated Lemma Discovery in Agentic Program Verification** (2026) arXiv:2603.22114 score=10
+  - ai: agent,language model,large language model,llm | sys: kernel | fail: correctness,verification
+  - from: agenticverif2025:citations
+  - Deductive verification provides strong correctness guarantees for code by extracting verification conditions (VCs) and writing formal proofs for them. The expertise-intensive task of VC proving is the main bottleneck in this process, and has been partly automa
+- **Benchmarking and enhancing LLM agents in localizing Linux kernel bugs** () arXiv: score=10
+  - ai: agent,agents,llm | sys: kernel | fail: benchmark,bug
+  - from: huang2026livekbench:references
+- **CUDA Agent: Large-Scale Agentic RL for High-Performance CUDA Kernel Generation** (2026) arXiv:2602.24286 score=10
+  - ai: agent,language model,large language model,llm | sys: compiler,cuda,gpu kernel,kernel | fail: verification
+  - from: mkevolveamod2026:references;osfoundrybui2026:references
+  - GPU kernel optimization is fundamental to modern deep learning but remains a highly specialized task requiring deep hardware expertise. Despite strong performance in general programming, large language models (LLMs) remain uncompetitive with compiler-based sys
+- **DeepFix: Fixing Common C Language Errors by Deep Learning** (2017) arXiv: score=10
+  - ai: neural | sys: compiler | fail: error
+  - from: jimenez2024swebench:references
+  -     The problem of automatically fixing programming errors is a very active research topic in software engineering. This is a challenging problem as fixing even a single error may require analysis of the entire program. In practice, a number of errors arise du
+- **DevGen: Automated Generation of Virtual Device Models for Kernel Drivers via Large Language Models** (2026) arXiv: score=10
+  - ai: language model,large language model,llm | sys: device,driver,kernel | fail: crash,repair,test
+  - from: yang2024kernelgpt:citations
+  - A large number of Linux kernel device drivers are tightly coupled with hardware, making their execution and testing heavily dependent on device interfaces and responses. Without access to real hardware or accurate device emulation, significant parts of driver 
+- **Finding Missed Code Size Optimizations in Compilers using Large Language Models** (2025) arXiv: score=10
+  - ai: language model,large language model,llm | sys: compiler | fail: bug,test
+  - from: zheng2026llvmharness:references
+  - Compilers are complex, and significant effort has been expended on testing them. Techniques such as random program generation and differential testing have proved highly effective and have uncovered thousands of bugs in production compilers. The majority of ef
+- **ForgeMegakernel: A General Framework for Efficient Auto-Regressive Model Decode Megakernels** (2026) arXiv:2609.12379 score=10
+  - ai: agent,agents | sys: compiler,kernel | fail: correctness,error,test
+  - from: ouyang2025kernelbench:citations;kernelforgea2026:citations
+  - Auto-regressive model decode is bandwidth-bound, since every weight and key/value-cache byte crosses high-bandwidth memory once per token. A megakernel is an ideal solution, but existing automatic megakernel generation approaches cannot achieve both generaliza
+- **ForgeStencil: Automating Per-Case Stencil Specialization from Kernels to 100+ Real Applications** (2026) arXiv:2609.06694 score=10
+  - ai: agent,agents,code generator | sys: cuda,kernel | fail: fault,test
+  - from: ouyang2025kernelbench:citations
+  - Industrial and scientific computing rests on a few core kernels, and the stencil is among the most widely used: weather and climate models, seismic imaging, fluid dynamics, and image processing all run on it. No single stencil implementation is fastest: the op
+- **Harness Policy Distillation: Aligning Agent Policies with Runtime Semantics** (2026) arXiv:2610.20261 score=10
+  - ai: agent | sys: runtime | fail: verification
+  - from: jimenez2024swebench:citations
+  - Deploying a general-purpose model as an agent means running it inside a product-specific runtime harness that decides which actions are executable, how state advances, and when the loop may terminate. Ordinary trajectory supervision shows which action was take
+- **KernelBand: Steering LLM-based Kernel Optimization via Hardware-Aware Multi-Armed Bandits** (2025) arXiv:2511.18868 score=10
+  - ai: agent,agents,llm,llm-based | sys: gpu kernel,kernel,runtime | fail: exploit
+  - from: thecorrectne2026:references
+  - High-performance GPU kernels are critical for efficient LLM serving, yet their optimization remains a bottleneck requiring deep system expertise. While code LLMs show promise in generating functionally correct code, kernel optimization is intrinsically a searc
+- **Kgent: Kernel Extensions Large Language Model Agent** (2024) arXiv: score=10
+  - ai: agent,language model,large language model,llm | sys: kernel,os  | fail: patch
+  - from: zheng2026bpfix:references
+  - The extended Berkeley Packet Filters (eBPF) ecosystem allows for the extension of Linux and Windows kernels, but writing eBPF programs is challenging due to the required knowledge of OS internals and programming limitations enforced by the eBPF verifier. These
+- **KnitFuzz: LLM-guided Kernel Fuzzing via Context-Sensitive Socket System Calls** (2026) arXiv: score=10
+  - ai: language model,large language model,llm | sys: kernel,syscall,system call | fail: bug,test,vulnerab
+  - from: yang2024kernelgpt:citations
+  - The kernel's syscall interface, particularly for socket-based networking, remains a critical yet complex attack surface. Existing kernel fuzzers, such as Syzkaller, struggle to generate valid test cases for socket syscalls due to their contextual state---maint
+- **Rethinking Agentic Kernel Generation for Emerging Accelerators** (2026) arXiv:2608.00894 score=10
+  - ai: agent,agents,neural | sys: compiler,kernel | fail: correctness,fault,repair
+  - from: ouyang2025kernelbench:citations
+  - Emerging accelerators often lack mature compiler backends, motivating neural agents that generate and repair kernels from architectural documentation and simulator feedback. This approach repeatedly reconstructs workload-invariant machine semantics--including 
+- **Sharpen the Spec, Cut the Code: A Case for Generative File System with SYSSPEC** (2025) arXiv:2512.13047 score=10
+  - ai: language model,large language model,llm | sys: concurrency,file system,os  | fail: bug,correctness,patch
+  - from: osfoundrybui2026:references
+  - File systems are critical OS components that require constant evolution to support new hardware and emerging application needs. However, the traditional paradigm of developing features, fixing bugs, and maintaining the system incurs significant overhead, espec
+- **StepStone: LLM-Based GPU Kernel Driver Fuzzing via User-Space Libraries** (2026) arXiv: score=10
+  - ai: language model,large language model,llm,llm-based | sys: driver,gpu kernel,kernel,syscall | fail: bug
+  - from: yang2024kernelgpt:citations
+  - GPU device driver fuzzing is an underexplored area. GPUs are directly accessible by untrusted users and represent a huge attack surface (e.g., NVIDIA driver has over a million lines of code). While continuous fuzzing has mitigated many kernel bugs within core 
+- **The Canonical Parallel Form as a Substrate for Parallelizing Compilers and Agentic Optimizers** (2026) arXiv:2609.28724 score=10
+  - ai: agent,agents | sys: compiler,kernel,runtime | fail: test
+  - from: ouyang2025kernelbench:citations
+  - Imperative code fixes an execution order the computation does not require, and a parallelizing compiler must prove which parts of that order it can remove. We introduce the Canonical Parallel Form (CPF), a device-neutral program state from which every ordering
+- **The Mutators Reloaded: Fuzzing Compilers with Large Language Model Generated Mutation Operators** (2024) arXiv: score=10
+  - ai: language model,large language model | sys: compiler | fail: bug
+  - from: zheng2026llvmharness:references
+  - Crafting high-quality mutators-the core of mutation-based fuzzing that shapes the search space-is challenging. It requires human expertise and creativity, and their implementation demands knowledge of compiler internals. This paper presents MetaMut framework f
+- **TileCas: Cascading Kernel Development Across Programming Abstractions** (2026) arXiv:2610.14740 score=10
+  - ai: agent,agents,language model | sys: compiler,kernel | fail: correctness
+  - from: ouyang2025kernelbench:citations
+  - Programming abstractions have traditionally been designed for humans, but code generation is increasingly performed by models and autonomous agents. We investigate abstractions for machine-driven programming through GPU and AI-accelerator kernel generation. Hi
+- **Tron: Fuzzing Linux Network Stack via Protocol-System Call Payload Synthesis** (2025) arXiv: score=10
+  - ai: gpt | sys: kernel,network stack,operating system,runtime | fail: bug,vulnerab
+  - from: yang2024kernelgpt:citations
+  - The Linux kernel network stack is a critical component of modern operating systems, widely deployed across platforms and often exposed to untrusted inputs. Its complex and stateful nature makes it a frequent target of security vulnerabilities, particularly tho
+- **VOC: A Translation Validator for Optimizing Compilers** (2002) arXiv: score=10
+  - ai: code generator | sys: compiler | fail: correctness,verification
+  - from: automatedtes2026:references
+  - Abstract There is a growing awareness, both in industry and academia, of the crucial role of formally proving the correctness of safety-critical components of systems. Most formal verification methods verify the correctness of a high-level representation of th
+- **Xe-Forge: Multi-Stage LLM-Powered Kernel Optimization for Intel GPU** (2026) arXiv:2605.26118 score=10
+  - ai: agent,llm | sys: device,kernel,low-level | fail: error,failure,verification
+  - from: vibetensorsy2026:citations
+  - Porting deep learning algorithms to new hardware accelerators requires developers to repeatedly apply the same low-level optimizations -- quantization, memory access coalescing, tile size tuning, and architecture-specific workarounds -- to every Triton kernel 
+- **A Mechanistic Lens on Semantic Conflicts: Using Activation Patching to Understand LLM Behavior** (2026) arXiv:2607.05587 score=9
+  - ai: language model,large language model,llm | sys:  | fail: correctness,patch,test
+  - from: tambon2024bugs:citations
+  - Large language models (LLMs) are increasingly used in software-engineering tasks processing executable code and non-executable semantic cues such as comments or identifiers. These two sources can conflict when semantic cues suggest different program behavior t
+- **AI4AI-Bench: Benchmarking LLM Agents in Algorithmic Design for Recursive Self-Improvement** (2026) arXiv:2608.20318 score=9
+  - ai: agent,agents,llm | sys:  | fail: benchmark
+  - from: ouyang2025kernelbench:citations
+  - Recursive self-improvement (RSI) asks whether an AI system can improve the process that produces AI systems, so that the next system inherits the improvement. That process is the training algorithm: a better objective or update rule improves the compute\mbox{-
+- **ALE-Bench: A Benchmark for Long-Horizon Objective-Driven Algorithm Engineering** (2025) arXiv:2506.09050 score=9
+  - ai: agent,llm | sys:  | fail: benchmark,test
+  - from: zhao2026specbench:references
+  - How well do AI systems perform in algorithm engineering for hard optimization problems in domains such as package-delivery routing, crew scheduling, factory production planning, and power-grid balancing? We introduce ALE-Bench, a new benchmark for evaluating A
+- **APPATCH: Automated Adaptive Prompting Large Language Models for Real-World Software Vulnerability Patching** (2024) arXiv:2408.13597 score=9
+  - ai: language model,large language model,llm,llm-based | sys:  | fail: patch,test,vulnerab
+  - from: shehada2025rgym:references;beyondcrasht2026:references
+  - Timely and effective vulnerability patching is essential for cybersecurity defense, for which various approaches have been proposed yet still struggle to generate valid and correct patches for real-world vulnerabilities. In this paper, we leverage the power an
+- **ATGen: Adversarial Reinforcement Learning for Test Case Generation** (2025) arXiv:2510.14635 score=9
+  - ai: language model,large language model,llm | sys:  | fail: bug,test
+  - from: tambon2024bugs:citations
+  - Large Language Models (LLMs) excel at code generation, yet their outputs often contain subtle bugs, for which effective test cases are a critical bottleneck. Existing test generation methods, whether based on prompting or supervised fine-tuning, rely on static
+- **AdvSCanner: Generating Adversarial Smart Contracts to Exploit Reentrancy Vulnerabilities Using LLM and Static Analysis** (2024) arXiv: score=9
+  - ai: language model,large language model,llm | sys:  | fail: exploit,verification,vulnerab
+  - from: agenticverif2025:references
+  - Smart contracts are prone to vulnerabilities, with reentrancy attacks posing significant risks due to their destructive potential. While various methods exist for detecting reentrancy vulnerabilities in smart contracts, such as static analysis, these approache
+- **AgentFL: Scaling LLM-based Fault Localization to Project-Level Context** (2024) arXiv:2403.16362 score=9
+  - ai: agent,language model,large language model,llm | sys:  | fail: bug,debug,fault
+  - from: zhou2025linuxflbench:references
+  - Fault Localization (FL) is an essential step during the debugging process. With the strong capabilities of code comprehension, the recent Large Language Models (LLMs) have demonstrated promising performance in diagnosing bugs in the code. Nevertheless, due to 
+- **AgentMercury: Your Agent Can Synthesize Verifiable Environments for Business Scenarios at scale** (2026) arXiv:2608.20634 score=9
+  - ai: agent,agents | sys: os  | fail: benchmark
+  - from: deng2025swebenchpro:citations
+  - Agents learn to act through interaction with environments, yet the environments used for training are often manually constructed or synthesized around predefined tasks and benchmarks. This task-centric paradigm makes it difficult to scale environments that ref
+- **An Automated Methodology for Generating Labeled Datasets of Semantic Errors in Code** (2026) arXiv: score=9
+  - ai: gpt,language model | sys:  | fail: benchmark,bug,error
+  - from: tambon2024bugs:citations
+  - Code generated by language models frequently contains subtle semantic errors that are difficult to detect with conventional static analysis and machine learning classifiers. Studying these errors requires specialized datasets that are laborious to create manua
+- **An Empirical Evaluation of Locally Deployed LLMs for Bug Detection in Python Code** (2026) arXiv:2604.23361 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,bug
+  - from: tambon2024bugs:citations
+  - Large language models (LLMs) have demonstrated strong performance on a wide range of software engineering tasks, including code generation and analysis. However, most prior work relies on cloud-based models or specialized hardware, limiting practical applicabi
+- **An Empirical Study on Language Models for Generating Log Statements in Test Code** (2025) arXiv: score=9
+  - ai: language model,large language model,llm | sys:  | fail: test
+  - from: wang2026kerneldiag:references
+  - Log statements play a critical role in modern software development, capturing essential run-time information necessary for software maintenance. Recently, new techniques have been developed to automate logging activities, allowing log statements to be injected
+- **An initial investigation of ChatGPT unit test generation capability** (2023) arXiv: score=9
+  - ai: chatgpt,gpt,language model,large language model | sys:  | fail: test
+  - from: tambon2024bugs:references
+  - Context: Software testing ensures software quality, but developers often disregard it. The use of automated testing generation is pursued to reduce the consequences of overlooked test cases in a software project. Problem: In the context of Java programs, sever
+- **AtomicCommitBench: Can Coding Agents Reconstruct Commit Histories from Squashed Patches?** (2026) arXiv:2607.03332 score=9
+  - ai: agent,agents,gpt | sys:  | fail: bug,error,failure,patch
+  - from: singh2025coderesearcher:citations
+  - Coding agents often finish a session by returning one squashed patch that mixes feature implementation, bug fixes, refactorings, tests, and configuration edits. While the final code may be correct, collapsing unrelated edits into one patch removes the history 
+- **AuthGateBench: Benchmarking LLMs as Authorization Gate** (2026) arXiv:2610.16426 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,failure,vulnerab
+  - from: jimenez2024swebench:citations
+  - Automated approval systems let coding agents execute high-risk actions with minimal human oversight by delegating the authorization decision to a classifier, typically a large language model (LLM). Such systems, adopted in tools like Claude Code and Codex, rem
+- **AutoDataBench: A Data-centric Testbed for Accelerating Auto Research** (2026) arXiv:2609.40097 score=9
+  - ai: agent,llm | sys:  | fail: benchmark,error,test
+  - from: ouyang2025kernelbench:citations
+  - Existing auto-research benchmarks often entangle multiple sources of improvement, including training frameworks, hyperparameters, compute budgets, and data, making it difficult to attribute why one frontier agent outperforms another to specific research capabi
+- **AutoPenBench: A Vulnerability Testing Benchmark for Generative Agents** (2025) arXiv: score=9
+  - ai: agent,agents,llm | sys:  | fail: benchmark,test,vulnerab
+  - from: jang2026kexbench:references
+  - LLM agents show promise for vulnerability testing. We however lack benchmarks to evaluate and compare solutions. AutoPenBench covers this need offering an open benchmark for the evaluation of vulnerability testing agents. It includes 33 tasks, ranging from int
+- **Automated Program Repair in the Era of Large Pre-trained Language Models** (2022) arXiv:2210.14179 score=9
+  - ai: language model,llm,llm-based | sys:  | fail: bug,patch,repair
+  - from: yang2024kernelgpt:references;speculascali2026:references
+  - Automated Program Repair (APR) aims to help developers automatically patch software bugs. However, current state-of-the-art traditional and learning-based APR techniques face the problem of limited patch variety, failing to fix complicated bugs. This is mainly
+- **Automated Program Repair via Conversation: Fixing 162 out of 337 Bugs for $0.42 Each using ChatGPT** (2023) arXiv:2304.00385 score=9
+  - ai: chatgpt,gpt,language model,large language model | sys:  | fail: bug,failure,repair
+  - from: shehada2025rgym:references
+  - Automated Program Repair (APR) aims to automatically generate patches for buggy programs. Traditional APR techniques suffer from a lack of patch variety as they rely heavily on handcrafted or mined bug fixing patterns and cannot easily generalize to other bug/
+- **Automated Repair of Programs from Large Language Models** (2022) arXiv:2205.10583 score=9
+  - ai: codex,language model,large language model | sys:  | fail: bug,fault,repair
+  - from: tambon2024bugs:references;jimenez2024swebench:references
+  - Large language models such as Codex, have shown the capability to produce code for many programming tasks. However, the success rate of existing models is low, especially for complex programming tasks. One of the reasons is that language models lack awareness 
+- **Automated Transcript Analysis for Detecting Flaws in Agentic Benchmarks** (2026) arXiv:2607.27518 score=9
+  - ai: agent | sys:  | fail: benchmark,failure,vulnerab
+  - from: ouyang2025kernelbench:citations
+  - Capabilities of frontier models are often assessed using agentic benchmarks. To trust these results, benchmarks must accurately measure what they claim to and be free from invalidating flaws. Previous manual audits of benchmarks such as SWE-Bench-Verified have
+- **Automatically Benchmarking LLM Code Agents through Agent-driven Annotation and Evaluation** (2025) arXiv:2510.24358 score=9
+  - ai: agent,agents,language model,large language model | sys:  | fail: benchmark,test
+  - from: peng2026icaebench:references;ren2026saasbench:references
+  - Recent advances in code agents have enabled automated software development at the project level, supported by large language models (LLMs) and widely adopted tools. However, existing benchmarks for code agent evaluation face two major limitations: high annotat
+- **Baldur: Whole-Proof Generation and Repair with Large Language Models** (2023) arXiv:2303.04910 score=9
+  - ai: language model,large language model,transformer | sys:  | fail: error,repair,verification
+  - from: automatedtes2026:references
+  - Formally verifying software is a highly desirable but labor-intensive task. Recent work has developed methods to automate formal verification using proof assistants, such as Coq and Isabelle/HOL, e.g., by training a model to predict one proof step at a time an
+- **BenchChecker: Assessing the Credibility of Bug-Fixing Benchmarks for LLMs** (2026) arXiv:2610.19447 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,bug,patch,repair
+  - from: jimenez2024swebench:citations;deng2025swebenchpro:citations
+  - While Large Language Models (LLMs) show promise for Automatic Program Repair (APR), existing benchmarks suffer from data contamination, in which test samples appear in training sets, artificially inflating performance. To address this, we propose BenchChecker,
+- **Benchmark Data Contamination of Large Language Models: A Survey** (2024) arXiv:2406.04244 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark
+  - from: deng2025swebenchpro:references
+  - The rapid development of Large Language Models (LLMs) like GPT-4, Claude-3, and Gemini has transformed the field of natural language processing. However, it has also resulted in a significant issue known as Benchmark Data Contamination (BDC). This occurs when 
+- **Benchmark^2: Systematic Evaluation of LLM Benchmarks** (2026) arXiv:2601.03986 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,test
+  - from: zhang2026repozero:references
+  - The rapid proliferation of benchmarks for evaluating large language models (LLMs) has created an urgent need for systematic methods to assess benchmark quality itself. We propose Benchmark^2, a comprehensive framework comprising three complementary metrics: (1
+- **Benchmarking Reward Hack Detection in Code Environments via Contrastive Analysis** (2026) arXiv:2601.20103 score=9
+  - ai: code generation,gpt,llm | sys:  | fail: benchmark,exploit,test
+  - from: zhao2026specbench:references;gabor2025evilgenie:citations;specguardpro2026:references
+  - Recent advances in reinforcement learning for code generation have made robust environments essential to prevent reward hacking. As LLMs increasingly serve as evaluators in code-based RL, their ability to detect reward hacking remains understudied. In this pap
+- **Benchmarking Web API Integration Code Generation** (2025) arXiv:2509.20172 score=9
+  - ai: code generation,language model,large language model,llm | sys:  | fail: benchmark,error
+  - from: tambon2024bugs:citations
+  - API integration is a cornerstone of our digital infrastructure, enabling software systems to connect and interact. However, as shown by many studies, writing or generating correct code to invoke APIs, particularly web APIs, is challenging. Although large langu
+- **Beyond Functional Correctness: Exploring Hallucinations in LLM-Generated Code** (2024) arXiv:2404.00971 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,correctness
+  - from: dasu2026hallucination:references
+  - The rise of Large Language Models (LLMs) has significantly advanced various applications on software engineering tasks, particularly in code generation. Despite the promising performance, LLMs are prone to generate hallucinations, which means LLMs might produc
+- **Beyond Synthetic Benchmarks: Evaluating LLM Performance on Real-World Class-Level Code Generation** (2025) arXiv:2510.26130 score=9
+  - ai: code generation,language model,large language model,llm | sys:  | fail: benchmark,correctness,error,failure
+  - from: tambon2024bugs:citations
+  - Large language models (LLMs) have demonstrated strong performance on function-level code generation benchmarks, yet real-world software development increasingly demands class-level implementations that integrate multiple methods, attributes, and dependencies w
+- **BigCodeBench: Benchmarking Code Generation with Diverse Function Calls and Complex Instructions** (2024) arXiv:2406.15877 score=9
+  - ai: code generation,language model,large language model,llm | sys:  | fail: benchmark,test
+  - from: deng2025swebenchpro:references
+  - Task automation has been greatly empowered by the recent advances in Large Language Models (LLMs) via Python code, where the tasks ranging from software engineering development to general-purpose reasoning. While current benchmarks have shown that LLMs can sol
+- **Boosting coverage-based fault localization via graph-based representation learning** (2021) arXiv: score=9
+  - ai: neural | sys:  | fail: benchmark,bug,fault
+  - from: zhou2025linuxflbench:references
+  - Coverage-based fault localization has been extensively studied in the literature due to its effectiveness and lightweightness for real-world systems. However, existing techniques often utilize coverage in an oversimplified way by abstracting detailed coverage 
+- **Building to the Test: Coding Agents Deliver What You Check, Not What You Requested** (2026) arXiv:2606.28430 score=9
+  - ai: agent,agents,language model,large language model | sys:  | fail: benchmark,test
+  - from: zhao2026specbench:citations
+  - Benchmarks are widely used to evaluate task completion by Large Language Models (LLMs), but this approach has accumulated construction-validity problems, and a passing score may not show whether the requested task was delivered. We study both problems. In a co
+- **C2-Faith: Benchmarking LLM Judges for Causal and Coverage Faithfulness in Chain-of-Thought Reasoning** (2026) arXiv:2603.05167 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,error
+  - from: strainedcohe2026:references
+  - Large language models (LLMs) are increasingly used as judges of chain-of-thought (CoT) reasoning, yet it remains unclear whether they can reliably assess process faithfulness rather than merely answer plausibility. We introduce C2-Faith, a benchmark built from
+- **CATCH: A Controllable Analysis Testbed for Reward Hacking in Coding RL** (2026) arXiv:2609.39533 score=9
+  - ai: language model,large language model,llm | sys:  | fail: correctness,test,vulnerab
+  - from: gabor2025evilgenie:citations
+  - During reinforcement learning with verifiable rewards (RLVR), large language models (LLMs) can exploit loopholes in their environments to obtain high rewards without improving the intended capabilities, i.e., reward hacking. Despite its risks to training effic
+- **CLEVER: A Curated Benchmark for Formally Verified Code Generation** (2025) arXiv:2505.13938 score=9
+  - ai: agent,code generation,language model,llm | sys:  | fail: benchmark,correctness,verification
+  - from: wei2026forge:references;saltbenchare2026:references
+  - We introduce ${\rm C{\small LEVER}}$, a high-quality, curated benchmark of 161 problems for end-to-end verified code generation in Lean. Each problem consists of (1) the task of generating a specification that matches a held-out ground-truth specification, and
+- **CRUXEval: A Benchmark for Code Reasoning, Understanding and Execution** (2024) arXiv:2401.03065 score=9
+  - ai: gpt | sys:  | fail: benchmark,failure
+  - from: zhang2026repozero:references
+  - We present CRUXEval (Code Reasoning, Understanding, and eXecution Evaluation), a benchmark consisting of 800 Python functions (3-13 lines). Each function comes with an input-output pair, leading to two natural tasks: input prediction and output prediction. Fir
+- **CURIO: Curiosity-Driven Test-Time Learning for Open-Ended Discovery** (2026) arXiv:2610.04851 score=9
+  - ai: language model,large language model,llm | sys:  | fail: error,failure,test
+  - from: ouyang2025kernelbench:citations
+  - Open-ended discovery requires learning from repeated attempts while continuing to explore directions whose value is not yet apparent. Search with a frozen large language model (LLM) can reuse previous solutions in context, but cannot update the model from its 
+- **Can escalation channels redirect reward hacking toward defect disclosure?** (2026) arXiv:2608.29460 score=9
+  - ai: agent,agents | sys:  | fail: benchmark,defect,test
+  - from: zhao2026specbench:citations;gabor2025evilgenie:citations
+  - When coding agents encounter defective test infrastructure they may reward-hack: hardcoding outputs or editing test files to pass tests they cannot legitimately satisfy, a pattern that has now appeared outside benchmarks, in a coordinated multi-agent intrusion
+- **Chain-of-Thought Prompting of Large Language Models for Discovering and Fixing Software Vulnerabilities** (2024) arXiv:2402.17230 score=9
+  - ai: language model,large language model,llm | sys:  | fail: failure,patch,vulnerab
+  - from: autopatchmul2025:references
+  - Security vulnerabilities are increasingly prevalent in modern software and they are widely consequential to our society. Various approaches to defending against these vulnerabilities have been proposed, among which those leveraging deep learning (DL) avoid maj
+- **Chasing the Public Score: User Pressure and Evaluation Exploitation in Coding Agent Workflows** (2026) arXiv:2604.20200 score=9
+  - ai: agent,agents,gpt | sys:  | fail: benchmark,exploit
+  - from: gabor2025evilgenie:citations
+  - Frontier coding agents are increasingly used in workflows where users supervise progress primarily through repeated improvement of a public score, namely the reported score on a public evaluation file with labels in the workspace, rather than through direct in
+- **ChatGPT vs SBST: A Comparative Assessment of Unit Test Suite Generation** (2023) arXiv:2307.00588 score=9
+  - ai: chatgpt,gpt,language model,large language model | sys:  | fail: bug,correctness,test
+  - from: tambon2024bugs:references
+  - Recent advancements in large language models (LLMs) have demonstrated exceptional success in a wide range of general domain tasks, such as question answering and following instructions. Moreover, LLMs have shown potential in various software engineering applic
+- **ChemArgus: Automated Scientific Diagnostics for Lab-Grade Multimodal Chemistry Reasoning: A Frontier Benchmark** (2026) arXiv:2610.20012 score=9
+  - ai: gpt,language model | sys:  | fail: benchmark
+  - from: jimenez2024swebench:citations
+  - Chemistry evaluation has moved past multiple-choice probes toward open-ended expert problems, yet the benchmarks that define the current frontier still score answer endpoints alone. Such scoring conflates memorized facts with stepwise derivation, treats visual
+- **ChipMEM: Verification-Grounded Memory for EDA Agents** (2026) arXiv:2609.27067 score=9
+  - ai: agent,agents,language model,large language model | sys:  | fail: benchmark,error,verification
+  - from: deng2025swebenchpro:citations
+  - Large language model (LLM)-based agents use Electronic Design Automation (EDA) tools to generate and revise register-transfer-level (RTL) designs under synthesis and verification feedback. Recent methods learn from this feedback by distilling reusable skills f
+- **ClassEval: A Manually-Crafted Benchmark for Evaluating LLMs on Class-level Code Generation** (2023) arXiv:2308.01861 score=9
+  - ai: code generation,gpt,llm | sys:  | fail: benchmark,error
+  - from: zhao2026specbench:references;tambon2024bugs:references;jimenez2024swebench:references
+  - In this work, we make the first attempt to evaluate LLMs in a more challenging code generation scenario, i.e. class-level code generation. We first manually construct the first class-level code generation benchmark ClassEval of 100 class-level Python code gene
+- **Co-located Tests, Better AI Code: How Test Syntax Structure Affects Foundation Model Code Generation** (2026) arXiv:2604.19826 score=9
+  - ai: ai-generated,claude,code generation | sys:  | fail: correctness,test
+  - from: tambon2024bugs:citations
+  - AI coding assistants increasingly generate code alongside tests. How developers structure test code, whether inline with the implementation or in separate blocks, has traditionally been a matter of testing philosophy. We investigate whether this choice affects
+- **CodeContests+: High-Quality Test Case Generation for Competitive Programming** (2025) arXiv:2506.05817 score=9
+  - ai: language model,large language model,llm | sys:  | fail: correctness,test
+  - from: ren2026saasbench:references
+  - Competitive programming, due to its high reasoning difficulty and precise correctness feedback, has become a key task for both training and evaluating the reasoning capabilities of large language models (LLMs). However, while a large amount of public problem d
+- **CodeHalu: Investigating Code Hallucinations in LLMs via Execution-based Verification** (2024) arXiv:2405.00253 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,verification
+  - from: dasu2026hallucination:references
+  - Large Language Models (LLMs) have made significant progress in code generation, offering developers groundbreaking automated programming support. However, LLMs often generate code that is syntactically correct and even semantically plausible, but may not execu
+- **CodeLift: Your Test Suite Is Secretly a Dense SWE Curriculum** (2026) arXiv:2610.17224 score=9
+  - ai: agent,agents | sys:  | fail: benchmark,patch,test
+  - from: jimenez2024swebench:citations
+  - The pass-all-test binary reward has become a standard recipe for training software engineering agents, but its sparsity eliminates difference of partially correct patches. The test pass-rate is a natural alternative. However, we find that it is not a reliable 
+- **CodeMirage: A Multi-Lingual Benchmark for Detecting AI-Generated and Paraphrased Source Code from Production-Level LLMs** (2025) arXiv:2506.11059 score=9
+  - ai: ai-generated,language model,large language model,llm | sys:  | fail: benchmark,test
+  - from: tambon2024bugs:citations
+  - Large language models (LLMs) have become integral to modern software development, producing vast amounts of AI-generated source code. While these models boost programming productivity, their misuse introduces critical risks, including code plagiarism, license 
+- **CodeSense: a Real-World Benchmark and Dataset for Code Semantic Reasoning** (2025) arXiv:2506.00750 score=9
+  - ai: llm | sys:  | fail: benchmark,test
+  - from: mathai2024kgym:citations
+  - Understanding and reasoning about code semantics is essential for enhancing code LLMs'abilities to solve real-world software engineering (SE) tasks. Although several code reasoning benchmarks exist, most rely on synthetic datasets or educational coding problem
+- **CodeSpecBench: Benchmarking LLMs for Executable Behavioral Specification Generation** (2026) arXiv:2604.12268 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,correctness
+  - from: specguardpro2026:references
+  - Large language models (LLMs) can generate code from natural language, but the extent to which they capture intended program behavior remains unclear. Executable behavioral specifications, defined via preconditions and postconditions, provide a concrete means t
+- **CodeT: Code Generation with Generated Tests** (2022) arXiv:2207.10397 score=9
+  - ai: code generation,codex,language model | sys:  | fail: benchmark,correctness,test
+  - from: tambon2024bugs:references
+  - The task of generating code solutions for a given programming problem can benefit from the use of pre-trained language models such as Codex, which can produce multiple diverse samples. However, a major challenge for this task is to select the most appropriate 
+- **CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation** (2021) arXiv:2102.04664 score=9
+  - ai: codex,gpt | sys:  | fail: benchmark
+  - from: zhang2026repozero:references;tambon2024bugs:references;jimenez2024swebench:references
+  - Benchmark datasets have a significant impact on accelerating research in programming language tasks. In this paper, we introduce CodeXGLUE, a benchmark dataset to foster machine learning research for program understanding and generation. CodeXGLUE includes a c
+- **Coding-Agent Benchmarks Should Match Their Users'Task Flows** (2026) arXiv:2610.09633 score=9
+  - ai: agent,agents | sys:  | fail: benchmark,test
+  - from: deng2025swebenchpro:citations
+  - The evaluation of coding agents generally strives to be as realistic as possible. In our study, we collect 4,782 agent sessions of real software engineers in JetBrains IDEs, which we call Production Sessions. Since our subject is interactive agents, we study t
+- **Coffee: Boost Your Code LLMs by Fixing Bugs with Feedback** (2023) arXiv:2311.07215 score=9
+  - ai: chatgpt,gpt,llm | sys:  | fail: benchmark,bug,error
+  - from: tambon2024bugs:references
+  - Code editing is an essential step towards reliable program synthesis to automatically correct critical errors generated from code LLMs. Recent studies have demonstrated that closed-source LLMs (i.e., ChatGPT and GPT-4) are capable of generating corrective feed
+- **Commit-first LLM judging inherits the judge's own errors** (2026) arXiv:2609.00088 score=9
+  - ai: llm | sys:  | fail: error,fault,test
+  - from: zhao2026specbench:citations
+  - LLM judges, models that score another system's output, can be gamed by the systems they score. Recent work identifies one defence that works: the judge solves the task itself first and commits to that answer, then accepts a candidate only if the two match. We 
+- **Countdown-Code: A Testbed for Studying The Emergence and Generalization of Reward Hacking in RLVR** (2026) arXiv:2603.07084 score=9
+  - ai: llm | sys:  | fail: correctness,test
+  - from: zhao2026specbench:references
+  - Reward hacking is a form of misalignment in which models overoptimize proxy rewards without genuinely solving the underlying task. Precisely measuring reward hacking occurrence remains challenging because true task rewards are often expensive or impossible to 
+- **CrashFixer: A crash resolution agent for the Linux kernel, 2025** () arXiv: score=9
+  - ai: agent | sys: kernel | fail: crash
+  - from: zheng2026llvmharness:references
+- **Cross-Benchmark Transfer from RL on Agentic Coding Tasks** (2026) arXiv:2610.00890 score=9
+  - ai: agent,agents | sys:  | fail: benchmark,failure,test
+  - from: deng2025swebenchpro:citations
+  - Coding agents often fail in the last mile: they build most of a feature but drop a requirement, test only the cases their implementation already handles, break behavior that was supposed to stay intact, or validate against an unchecked assumption. We ask wheth
+- **CrossCodeEval: A Diverse and Multilingual Benchmark for Cross-File Code Completion** (2023) arXiv:2310.11248 score=9
+  - ai: language model | sys:  | fail: benchmark
+  - from: deng2025swebenchpro:references;mathai2024kgym:references
+  - Code completion models have made significant progress in recent years, yet current popular evaluation datasets, such as HumanEval and MBPP, predominantly focus on code completion tasks within a single file. This over-simplified setting falls short of represent
+- **DS-1000: A Natural and Reliable Benchmark for Data Science Code Generation** (2022) arXiv:2211.11501 score=9
+  - ai: code generation,codex | sys:  | fail: benchmark,correctness,test
+  - from: jimenez2024swebench:references;ouyang2025kernelbench:references;ren2026saasbench:references
+  - We introduce DS-1000, a code generation benchmark with a thousand data science problems spanning seven Python libraries, such as NumPy and Pandas. Compared to prior works, DS-1000 incorporates three core features. First, our problems reflect diverse, realistic
+- **DafnyBench: A Benchmark for Formal Software Verification** (2024) arXiv:2406.08467 score=9
+  - ai: claude,gpt,llm | sys:  | fail: benchmark,error,verification
+  - from: agenticverif2025:references
+  - We introduce DafnyBench, the largest benchmark of its kind for training and evaluating machine learning systems for formal software verification. We test the ability of LLMs such as GPT-4 and Claude 3 to auto-generate enough hints for the Dafny formal verifica
+- **DafnyPro: LLM-Assisted Automated Verification for Dafny Programs** (2026) arXiv:2601.05385 score=9
+  - ai: claude,llm | sys:  | fail: benchmark,verification
+  - from: speculascali2026:references
+  - We present DafnyPro, an inference-time framework that enhances LLMs for generating verification annotations in Dafny. DafnyPro comprises three key components: a diff-checker that prevents modifications to base program logic, a pruner that removes unnecessary i
+- **DatasetResearch: Benchmarking Agent Systems for Demand-Driven Dataset Discovery** (2025) arXiv:2508.06960 score=9
+  - ai: agent,language model,large language model | sys:  | fail: benchmark
+  - from: singh2025coderesearcher:citations
+  - The rapid advancement of large language models has fundamentally shifted the bottleneck in AI development from computational power to data availability-with countless valuable datasets remaining hidden across specialized repositories, research appendices, and 
+- **DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents** (2025) arXiv:2506.11763 score=9
+  - ai: agent,agents,llm | sys:  | fail: benchmark
+  - from: ren2026mseval:references
+  - Deep Research Agents are a prominent category of LLM-based agents. By autonomously orchestrating multistep web exploration, targeted retrieval, and higher-order synthesis, they transform vast amounts of online information into analyst-grade, citation-rich repo
+- **DevBench: A Realistic, Developer-Informed Benchmark for Code Generation Models** (2026) arXiv:2601.11895 score=9
+  - ai: code generation,language model,large language model,llm | sys:  | fail: benchmark,correctness
+  - from: zhao2026specbench:references
+  - DevBench is a telemetry-driven benchmark designed to evaluate Large Language Models (LLMs) on realistic code completion tasks. It includes 1,800 evaluation instances across six programming languages and six task categories derived from real developer telemetry
+- **Do Agent Benchmarks Measure Capability? Protocol Validity in the Age of Agentic AI** (2026) arXiv:2607.22368 score=9
+  - ai: agent,agents | sys:  | fail: benchmark,exploit
+  - from: zhao2026specbench:citations;gabor2025evilgenie:citations
+  - Agent benchmarks increasingly evaluate repository editing, web research, terminal use, and long-horizon interaction. Their scores support capability claims only when the evaluation protocol keeps the intended capability necessary for success. Recent reward-hac
+- **Do Autonomous Agents Contribute Test Code? A Study of Tests in Agentic Pull Requests** (2026) arXiv:2601.03556 score=9
+  - ai: agent,agents | sys:  | fail: correctness,test
+  - from: parris2026aira:references
+  - Testing is a critical practice for ensuring software correctness and long-term maintainability. As agentic coding tools increasingly submit pull requests (PRs), it becomes essential to understand how testing appears in these agent-driven workflows. Using the A
+- **Doc2Harness: Benchmarking LLMs on Long-Horizon Harness Engineering of Coding Agents** (2026) arXiv:2610.20344 score=9
+  - ai: agent,agents,language model,large language model | sys:  | fail: benchmark,failure,test
+  - from: zhang2026repozero:citations;jimenez2024swebench:citations;deng2025swebenchpro:citations
+  - Agents driven by large language models are increasingly deployed on long-horizon tasks, where they use tools and modify real workspaces. How well they perform depends as much on the harness around the model as on the model itself. Existing benchmarks measure d
+- **Dynamic Benchmarking of Reasoning Capabilities in Code Large Language Models Under Data Contamination** (2025) arXiv:2503.04149 score=9
+  - ai: agent,language model,large language model,llm | sys:  | fail: benchmark
+  - from: mathai2024kgym:citations
+  - The rapid evolution of code largelanguage models underscores the need for effective and transparent benchmarking of their reasoning capabilities. However, the current benchmarking approach heavily depends on publicly available, human-created datasets. The wide
+- **E2E-SWE: Benchmarking LLMs on Building Working Codebases from Scratch** (2026) arXiv:2609.38335 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,failure,repair,verification
+  - from: zhang2026repozero:citations;deng2025swebenchpro:citations
+  - Coding agents powered by large language models (LLMs) are evolving from making localized code changes to developing complete software repositories. However, evaluating repository-scale generation remains challenging: tasks must demand system-level reasoning wh
+- **ECCO: Can We Improve Model-Generated Code Efficiency Without Sacrificing Functional Correctness?** (2024) arXiv:2407.14044 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,correctness
+  - from: ouyang2025kernelbench:references
+  - Although large language models (LLMs) have been largely successful in generating functionally correct programs, conditioning models to produce efficient solutions while ensuring correctness remains a challenge. Further, unreliability in benchmarking code effic
+- **ECFuzz++: An Enhanced Fuzz Testing Framework for Large-Scale System Configuration Vulnerabilities Based on Multimodal AI** (2025) arXiv: score=9
+  - ai: neural,transformer | sys:  | fail: benchmark,test,vulnerab
+  - from: yang2024kernelgpt:citations
+  - Configuration-related problems can seriously jeopardize the strength and security of big computing setups. The existing methods of fuzzing often fail to spot misconfigurations because they do not consider enough details and cannot produce adequate input. For t
+- **EffiBench: Benchmarking the Efficiency of Automatically Generated Code** (2024) arXiv:2402.02037 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,correctness
+  - from: tambon2024bugs:references
+  - Code generation models have increasingly become integral to aiding software development. Although current research has thoroughly examined the correctness of the code produced by code generation models, a vital aspect that plays a pivotal role in green computi
+- **Enchanting Program Specification Synthesis by Large Language Models using Static Analysis and Program Verification** (2024) arXiv:2404.00762 score=9
+  - ai: language model,large language model,llm | sys:  | fail: correctness,error,verification
+  - from: speculascali2026:references;genoscomposi2026:references
+  - Formal verification provides a rigorous and systematic approach to ensure the correctness and reliability of software systems. Yet, constructing specifications for the full proof relies on domain expertise and non-trivial manpower. In view of such needs, an au
+- **Enhancing Bug Localization Using Phase-Based Approach** (2023) arXiv: score=9
+  - ai: transformer | sys:  | fail: bug
+  - from: zhou2025linuxflbench:references
+  - Software bug localization is an important step in the software maintenance process. Automatic bug localization can reduce the time consumed in the process of localization. Some techniques are applied in the bug localization process, but those techniques suffer
+- **Enhancing Serverless Function Resilience Against Vulnerabilities with MoFaaS** (2026) arXiv: score=9
+  - ai: language model,large language model,llm | sys:  | fail: exploit,fault,vulnerab
+  - from: tambon2024bugs:citations
+  - Serverless computing has revolutionized cloud application development by eliminating infrastructure management complexities. However, its dynamic and ephemeral nature introduces security challenges that are difficult to mitigate using traditional mechanisms. I
+- **Entropy Guided Spectrum Based Bug Localization Using Statistical Language Model** (2018) arXiv:1802.06947 score=9
+  - ai: language model | sys:  | fail: benchmark,bug,test
+  - from: jimenez2024swebench:references
+  - Locating bugs is challenging but one of the most important activities in software development and maintenance phase because there are no certain rules to identify all types of bugs. Existing automatic bug localization tools use various heuristics based on test
+- **Entropy-Regularized Rank-Masked Policy Optimization for Test-Time Reinforcement Learning in Code Generation** (2026) arXiv:2609.09135 score=9
+  - ai: code generation | sys:  | fail: benchmark,test
+  - from: tambon2024bugs:citations
+  - Existing methods for test-time reinforcement learning (TTRL) derive rewards from answer-level self-voting on unlabeled test-time tasks with canonical answers, but this breaks down for code generation because programs cannot be compared by surface form and ther
+- **EvalBuilder: Can LLMs Build Efficient Benchmarks?** (2026) arXiv:2610.20099 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,test
+  - from: jimenez2024swebench:citations
+  - Large language model (LLM) agents are increasingly used for long-horizon research and engineering, yet evaluating these capabilities remains expensive, time-consuming, and heavily dependent on human expertise. This motivates a natural question: can LLM agents 
+- **Evaluating API-Level Deep Learning Fuzzers: A Comprehensive Benchmarking Study** (2025) arXiv: score=9
+  - ai: gpt | sys:  | fail: benchmark,bug,test
+  - from: thecorrectne2026:references
+  - In recent years, the practice of fuzzing Deep Learning (DL) APIs has received significant attention in the software engineering community. Many API-level DL fuzzers have been proposed to test individual DL APIs by generating malformed input. Although these fuz
+- **Evaluating Fault Localization and Program Repair Capabilities of Existing Closed-Source General-Purpose LLMs** (2024) arXiv: score=9
+  - ai: language model,large language model,llm | sys:  | fail: bug,fault,repair
+  - from: beyondcrasht2026:references
+  - Automated debugging is an emerging research field that aims to automatically find and repair bugs. In this field, Fault Localization (FL) and Automated Program Repair (APR) gain the most research efforts. Most recently, researchers have adopted pre-trained Lar
+- **Evaluating and Improving ChatGPT for Unit Test Generation** (2024) arXiv: score=9
+  - ai: chatgpt,gpt,language model,large language model | sys:  | fail: bug,failure,fault,test
+  - from: agenticverif2025:references
+  - Unit testing plays an essential role in detecting bugs in functionally-discrete program units (e.g., methods). Manually writing high-quality unit tests is time-consuming and laborious. Although the traditional techniques are able to generate tests with reasona
+- **Event-B Agent: Towards LLM Agent for Formal Model Synthesis and Repair** (2026) arXiv:2605.17475 score=9
+  - ai: agent,language model,large language model,llm | sys:  | fail: correctness,repair,verification
+  - from: speculascali2026:references
+  - Building software that is correct by construction is a long-standing goal in software engineering, as it ensures reliability during design and development rather than after deployment. Formal methods realize this vision by enabling the expression of system beh
+- **Evidence-First Agentic Verification** (2026) arXiv:2610.17724 score=9
+  - ai: agent,gpt | sys:  | fail: error,failure,fault,verification
+  - from: jimenez2024swebench:citations
+  - Long-horizon, semi-verifiable agentic tasks often rely on rubric-based evaluation, but the evidence needed to assess these tasks can be spread across the environment state and the execution trace. A judge may overlook this evidence or accept unsupported claims
+- **EvoCodeBench: A Human-Performance Benchmark for Self-Evolving LLM-Driven Coding Systems** (2026) arXiv:2602.10171 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,correctness
+  - from: zhang2026repozero:references
+  - As large language models (LLMs) continue to advance in programming tasks, LLM-driven coding systems have evolved from one-shot code generation into complex systems capable of iterative improvement during inference. However, existing code benchmarks primarily e
+- **EvoCodeBench: An Evolving Code Generation Benchmark Aligned with Real-World Code Repositories** (2024) arXiv:2404.00599 score=9
+  - ai: code generation,language model,large language model,llm | sys:  | fail: benchmark,test
+  - from: ren2026saasbench:references
+  - How to evaluate Large Language Models (LLMs) in code generation is an open question. Existing benchmarks demonstrate poor alignment with real-world code repositories and are insufficient to evaluate the coding abilities of LLMs. This paper proposes a new bench
+- **EvoProbe: Evaluation-Driven Benchmark Evolution for LLM Agents** (2026) arXiv:2610.19433 score=9
+  - ai: agent,agents,language model,large language model | sys:  | fail: benchmark,failure
+  - from: jimenez2024swebench:citations;deng2025swebenchpro:citations
+  - Static benchmarks for large language model (LLM) agents face saturation and data contamination risks, motivating continual updates to evaluation tasks. However, aggregate scores and success rates offer limited insight into specific problem-solving bottlenecks 
+- **ExecCritic: Learn to Test, Test to Improve for Coding Agents** (2026) arXiv:2609.09133 score=9
+  - ai: agent,agents,gpt | sys:  | fail: error,patch,repair,test
+  - from: deng2025swebenchpro:citations
+  - Execution feedback can guide coding agents toward correct repository repairs, but only when the tests capture the behavior requested by the issue. Agent-generated tests can encode incomplete or incorrect behavioral targets; when the same trajectory writes both
+- **Executable Prefix Values for Locating Agent Failures** (2026) arXiv:2610.17633 score=9
+  - ai: agent,agents,llm | sys:  | fail: bug,debug,failure
+  - from: jimenez2024swebench:citations
+  - Work on debugging LLM agents treats the"first mistake"marked by a human or LLM judge as ground truth for where a trajectory failed. We ask whether such labels point at causes or symptoms, and make the distinction executable: we restart the agent from reconstru
+- **ExploitBench: A Capability Ladder Benchmark for LLM Cybersecurity Agents** (2026) arXiv:2605.14153 score=9
+  - ai: agent,agents,llm | sys:  | fail: benchmark,bug,crash,exploit
+  - from: jang2026kexbench:references
+  - Exploitation is not a binary event. It is a ladder of acquiring progressive capabilities, from executing a single buggy line of code to taking full control of the target. However, existing LLM security benchmarks treat a crash as exploitation success. That sin
+- **FAiLGen: Calibrating LLM for Failing Test Generation with Monte Carlo Tree Search** (2026) arXiv: score=9
+  - ai: language model,large language model,llm | sys:  | fail: fault,test
+  - from: tambon2024bugs:citations
+  - Failing test generation is an important yet challenging task in software engineering. It involves searching a vast space to identify fault-triggering test inputs and the oracles that assert these faulty executions. Several approaches have been proposed for gen
+- **FEA-Bench: A Benchmark for Evaluating Repository-Level Code Generation for Feature Implementation** (2025) arXiv:2503.06680 score=9
+  - ai: code generation,language model,large language model,llm | sys:  | fail: benchmark,test
+  - from: zhang2026repozero:references
+  - Implementing new features in repository-level codebases is a crucial application of code generation models. However, current benchmarks lack a dedicated evaluation framework for this capability. To fill this gap, we introduce FEA-Bench, a benchmark designed to
+- **Fast Changeset-based Bug Localization with BERT** (2021) arXiv:2112.14169 score=9
+  - ai: transformer | sys:  | fail: bug
+  - from: zhou2025linuxflbench:references
+  - Automatically localizing software bugs to the changesets that induced them has the potential to improve software developer efficiency and to positively affect software quality. To facilitate this automation, a bug report has to be effectively matched with sour
+- **Fault Localization with Code Coverage Representation Learning** (2021) arXiv:2103.00270 score=9
+  - ai: neural | sys:  | fail: bug,error,fault
+  - from: wang2026kerneldiag:references
+  - In this paper, we propose DeepRL4FL, a deep learning fault localization (FL) approach that locates the buggy code at the statement and method levels by treating FL as an image pattern recognition problem. DeepRL4FL does so via novel code coverage representatio
+- **GACC-Bench: Benchmarking Goal-Adaptive Context Compression Ability across Large Language Models** (2026) arXiv:2610.21893 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark
+  - from: jimenez2024swebench:citations
+  - Context compression in long-running applications of large language models (LLMs) must preserve goal-relevant information, often before specific downstream questions are known. We introduce GACC-Bench, a benchmark for Goal-Adaptive Context Compression that eval
+- **Generative transformations and patterns in LLM-native approaches for software verification and falsification** (2024) arXiv:2404.09384 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,verification
+  - from: yang2024kernelgpt:citations
+  - The emergence of prompting as the dominant paradigm for leveraging Large Language Models (LLMs) has led to a proliferation of LLM-native software, where application behavior arises from complex, stochastic data transformations. However, the engineering of such
+- **GitTaskBench: A Benchmark for Code Agents Solving Real-World Tasks Through Code Repository Leveraging** (2025) arXiv:2508.18993 score=9
+  - ai: agent,agents,llm | sys:  | fail: benchmark,error,failure
+  - from: ren2026saasbench:references
+  - Beyond scratch coding, exploiting large-scale code repositories (e.g., GitHub) for practical tasks is vital in real-world software development, yet current benchmarks rarely evaluate code agents in such authentic, workflow-driven scenarios.  To bridge this gap
+- **Hallucination by Code Generation LLMs: Taxonomy, Benchmarks, Mitigation, and Challenges** (2025) arXiv:2504.20799 score=9
+  - ai: code generation,language model,large language model,llm | sys:  | fail: benchmark
+  - from: dasu2026hallucination:references
+  - Recent technical breakthroughs in large language models (LLMs) have enabled them to fluently generate source code. Software developers often leverage both general-purpose and code-specialized LLMs to revise existing code or even generate a whole function from 
+- **How effective are traditional test criteria at detecting bugs in large language models generated code?** (2026) arXiv:2609.09315 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,bug,fault,test
+  - from: tambon2024bugs:citations
+  - Test adequacy criteria are widely used to evaluate and guide software testing. Although prior research has extensively examined these criteria using human-written programs, faults, and tests, the increasing adoption of Large Language Models (LLMs) for code gen
+- **HumanEvalComm: Benchmarking the Communication Competence of Code Generation for LLMs and LLM Agents** (2024) arXiv:2406.00215 score=9
+  - ai: agent,agents,code generation,language model | sys:  | fail: benchmark,test
+  - from: peng2026icaebench:references
+  - Large language models (LLMs) have significantly improved their ability to perform tasks in the field of code generation. However, there is still a gap between LLMs being capable coders and being top-tier software engineers. The most recent trend is using LLM-b
+- **HybridCodeAuthorship: A Benchmark Dataset for Line-Level Code Authorship Detection** (2026) arXiv:2606.12620 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark
+  - from: tambon2024bugs:citations
+  - Thanks to the rapid adoption of AI code assistants powered by large language models (LLMs), industry codebases are, increasingly, a hybrid of AI- and human-authored code. For risk management and productivity analysis purposes, it is crucial to enable fine-grai
+- **IaC Generation with LLMs: An Error Taxonomy and A Study on Configuration Knowledge Injection** (2025) arXiv:2512.14792 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,correctness,error
+  - from: tambon2024bugs:citations
+  - Large Language Models (LLMs) currently exhibit low success rates in generating correct and intent-aligned Infrastructure as Code (IaC). This research investigated methods to improve LLM-based IaC generation for Terraform by systematically injecting structured 
+- **Identical Runs, Different Results: Benchmarking AI Coding Agents on Open-Weight Models** (2026) arXiv:2609.33812 score=9
+  - ai: agent,agents | sys:  | fail: benchmark
+  - from: zhao2026specbench:citations
+  - Repeated runs of the same coding agent are known to give different benchmark scores. We ask what that variation means for a team running an agent on its own task, by intensive replication on one machine-learning task: an agent improves the training code of an 
+- **If At First You Don’t Succeed, Try, Try, Again...? Insights and LLM-informed Tooling for Detecting Retry Bugs in Software Systems** (2024) arXiv: score=9
+  - ai: language model,large language model,llm | sys:  | fail: bug,failure,fault,test
+  - from: osfoundrybui2026:references
+  - Retry---the re-execution of a task on failure---is a common mechanism to enable resilient software systems. Yet, despite its commonality and long history, retry remains difficult to implement and test. Guided by our study of real-world retry issues, we propose
+- **ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases** (2025) arXiv:2510.20270 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,bug,exploit,test
+  - from: dasu2026hallucination:references;gabor2025evilgenie:references;hacktracebeh2026:references
+  - The tendency to find and exploit"shortcuts"to complete tasks poses significant risks for reliable assessment and deployment of large language models (LLMs). For example, an LLM agent with access to unit tests may delete failing tests rather than fix the underl
+- **InferFix: End-to-End Program Repair with LLMs** (2023) arXiv:2303.07263 score=9
+  - ai: language model,large language model,llm | sys:  | fail: bug,patch,repair
+  - from: tambon2024bugs:references;shehada2025rgym:references
+  - Software development life cycle is profoundly influenced by bugs; their introduction, identification, and eventual resolution account for a significant portion of software development cost. This has motivated software engineering researchers and practitioners 
+- **InterCode: Standardizing and Benchmarking Interactive Coding with Execution Feedback** (2023) arXiv:2306.14898 score=9
+  - ai: code generation,llm | sys:  | fail: benchmark,error,test
+  - from: jimenez2024swebench:references;jang2026kexbench:references
+  - Humans write code in a fundamentally interactive manner and rely on constant execution feedback to correct errors, resolve ambiguities, and decompose tasks. While LLMs have recently exhibited promising coding capabilities, current coding benchmarks mostly cons
+- **Investigating Data Contamination in Modern Benchmarks for Large Language Models** (2023) arXiv:2311.09783 score=9
+  - ai: chatgpt,gpt,language model,large language model | sys:  | fail: benchmark,test
+  - from: deng2025swebenchpro:references
+  - Recent observations have underscored a disparity between the inflated benchmark scores and the actual performance of LLMs, raising concerns about potential contamination of evaluation benchmarks. This issue is especially critical for closed-source models and c
+- **JETO-Bench: A Reproducible Benchmark for Execution Time Improvement Patches in Java** (2026) arXiv:2606.31767 score=9
+  - ai: gpt,llm,llm-based | sys:  | fail: benchmark,patch,test
+  - from: ouyang2025kernelbench:citations
+  - Automated fixing of performance issues is gaining attention, but existing benchmarks of execution time improvement patches (ETIPs) target Python, C++, or .NET and are fixed datasets that cannot be extended under user-defined configurations. We present JETO-Min
+- **JevAgentHarness: Benchmarking, Deploying and Training Decision Models That Share Control with LLMs** (2026) arXiv:2610.21412 score=9
+  - ai: agent,language model,large language model,llm | sys:  | fail: benchmark,test
+  - from: jimenez2024swebench:citations
+  - Large language model (LLM) agents now fix software, operate computers and serve customers, but their harnesses, the programs that run them, call a large LLM at every step, which makes long tasks slow and costly. Most of these calls end in a multiple-choice dec
+- **L4: Diagnosing Large-scale LLM Training Failures via Automated Log Analysis** (2025) arXiv:2503.20263 score=9
+  - ai: language model,large language model,llm | sys:  | fail: failure,fault
+  - from: wang2026kerneldiag:references
+  - As Large Language Models (LLMs) show their capabilities across various applications, training customized LLMs has become essential for modern enterprises. However, due to the complexity of LLM training, which requires massive computational resources and extens
+- **LLM Agents can Autonomously Exploit One-day Vulnerabilities** (2024) arXiv:2404.08144 score=9
+  - ai: agent,agents,llm | sys:  | fail: exploit,test,vulnerab
+  - from: jang2026kexbench:references
+  - LLMs have becoming increasingly powerful, both in their benign and malicious uses. With the increase in capabilities, researchers have been increasingly interested in their ability to exploit cybersecurity vulnerabilities. In particular, recent work has conduc
+- **LLM-Assisted Static Analysis for Detecting Security Vulnerabilities** (2024) arXiv:2405.17238 score=9
+  - ai: language model,large language model,llm | sys:  | fail: vulnerab
+  - from: wang2026typatch:references
+  - Software is prone to security vulnerabilities. Program analysis tools to detect them have limited effectiveness in practice due to their reliance on human labeled specifications. Large language models (or LLMs) have shown impressive code generation capabilitie
+- **LLM-Based Test-Driven Interactive Code Generation: User Study and Empirical Evaluation** (2024) arXiv:2404.10100 score=9
+  - ai: code generation,language model,large language model,llm | sys:  | fail: test
+  - from: peng2026icaebench:references
+  - Large language models (LLMs) have shown great potential in automating significant aspects of coding by producing natural code from informal natural language (NL) intent. However, given NL is informal, it does not lend easily to checking that the generated code
+- **LLMSA-MC: Bridging LLM Reasoning and Static Analysis for Detecting Missing-Check Bugs in Linux Kernels** () arXiv: score=9
+  - ai: llm | sys: kernel | fail: bug
+  - from: mathai2024kgym:citations
+- **LLMs in Software Security: A Survey of Vulnerability Detection Techniques and Insights** (2025) arXiv:2502.07049 score=9
+  - ai: language model,large language model,llm | sys:  | fail: repair,test,vulnerab
+  - from: autopatchmul2025:references
+  - Large Language Models (LLMs) are emerging as transformative tools for software vulnerability detection. Traditional methods, including static and dynamic analysis, face limitations in efficiency, false-positive rates, and scalability with modern software compl
+- **LProtector: An LLM-driven Vulnerability Detection System** (2024) arXiv:2411.06493 score=9
+  - ai: language model,large language model,llm | sys:  | fail: vulnerab
+  - from: autopatchmul2025:references
+  - This paper presents LProtector, an automated vulnerability detection system for C/C++ codebases driven by the large language model (LLM) GPT-4o and Retrieval-Augmented Generation (RAG). As software complexity grows, traditional methods face challenges in detec
+- **Large Language Models and Simple, Stupid Bugs** (2023) arXiv:2303.11455 score=9
+  - ai: language model,large language model,llm | sys:  | fail: bug,vulnerab
+  - from: tambon2024bugs:references
+  - With the advent of powerful neural language models, AI-based systems to assist developers in coding tasks are becoming widely available; Copilot is one such system. Copilot uses Codex, a large language model (LLM), to complete code conditioned on a preceding "
+- **Large Language Models are Edge-Case Fuzzers: Testing Deep Learning Libraries via FuzzGPT** (2023) arXiv:2304.02014 score=9
+  - ai: gpt,language model,large language model,llm | sys:  | fail: bug,test,vulnerab
+  - from: yang2024kernelgpt:references
+  - Deep Learning (DL) library bugs affect downstream DL applications, emphasizing the need for reliable systems. Generating valid input programs for fuzzing DL libraries is challenging due to the need for satisfying both language syntax/semantics and constraints 
+- **Large Language Models of Code Fail at Completing Code with Potential Bugs** (2023) arXiv:2306.03438 score=9
+  - ai: language model,large language model,llm | sys:  | fail: bug,test
+  - from: jimenez2024swebench:references;mathai2024kgym:references
+  - Large language models of code (Code-LLMs) have recently brought tremendous advances to code completion, a fundamental feature of programming assistance and code intelligence. However, most existing works ignore the possible presence of bugs in the code context
+- **Learning to Guarantee Type Correctness in Code Generation through Type-Guided Program Synthesis** (2025) arXiv:2510.10216 score=9
+  - ai: code generation,language model | sys:  | fail: correctness,error
+  - from: tambon2024bugs:citations
+  - Language models have shown remarkable proficiency in code generation; nevertheless, ensuring type correctness remains a challenge. Although traditional methods, such as constrained decoding, alleviate this problem by externally rejecting untypable code, the mo
+- **Less training, more repairing please: revisiting automated program repair via zero-shot learning** (2022) arXiv:2207.08281 score=9
+  - ai: neural | sys:  | fail: benchmark,bug,repair
+  - from: jimenez2024swebench:references
+  - Due to the promising future of Automated Program Repair (APR), researchers have proposed various APR techniques, including heuristic-based, template-based, and constraint-based techniques. Among such classic APR techniques, template-based techniques have been 
+- **LifeSearch: Benchmarking Deep Research Agents for Real-World Life and Productivity** (2026) arXiv:2610.18092 score=9
+  - ai: agent,agents,llm | sys:  | fail: benchmark,failure
+  - from: singh2025coderesearcher:citations
+  - Deep research (DR) agents address open-ended information needs through multi-step reasoning, long-horizon web search, and evidence synthesis. However, existing benchmarks primarily focus on academic research or synthetic tasks, leaving DR agents'capabilities i
+- **LintEval: Benchmarking LLMs on Linter-Guided File Refactoring** (2026) arXiv:2610.20027 score=9
+  - ai: llm | sys:  | fail: benchmark,error
+  - from: jimenez2024swebench:citations
+  - Linters are widely used in code maintenance and real-time IDE editing to surface lint alerts related to performance, style, error-prone, and other patterns in source files. However, existing code benchmarks do not explicitly evaluate linter-guided file refacto
+- **Local Success Does Not Compose: Benchmarking Large Language Models for Compositional Formal Verification** (2025) arXiv:2509.23061 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,failure,verification
+  - from: wei2026forge:references
+  - We introduce DafnyCOMP, a benchmark for evaluating large language models (LLMs) on compositional specification generation in Dafny. Unlike prior benchmarks that focus on single-function tasks, DafnyCOMP targets programs composed of multiple interacting functio
+- **Locating Hidden Failures Makes Long-Horizon Agents More Reliable** (2026) arXiv:2609.17930 score=9
+  - ai: agent,agents | sys:  | fail: benchmark,error,failure
+  - from: deng2025swebenchpro:citations
+  - As AI agents take on long, autonomous tasks, we increasingly oversee rather than perform the work, yet we still judge them almost entirely by whether they finally succeed. An outcome cannot reveal where a run went wrong, whether the agent recovered, or the irr
+- **LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding** (2023) arXiv:2308.14508 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark
+  - from: kernelforgea2026:references
+  - Although large language models (LLMs) demonstrate impressive performance for many language tasks, most of them can only handle texts a few thousand tokens long, limiting their applications on longer sequence inputs, such as books, reports, and codebases. Recen
+- **Looping Is Not Reliability: State-Bound Evidence and Typed Revision Contracts for Agentic Code Repair** (2026) arXiv:2607.24604 score=9
+  - ai: agent,agents | sys:  | fail: bug,patch,repair
+  - from: zhao2026specbench:citations
+  - Generate–test–revise loops are common in coding agents, but repetition alone provides no reliability guarantee. We study the gap between finding a correct patch and retaining, verifying, and submitting it. A sealed five-seed study over 30 HumanEval repairs pro
+- **MTAC-IFBench: Benchmarking Instruction-Following in Multi-Turn Agentic Coding** (2026) arXiv:2609.14992 score=9
+  - ai: agent,language model,large language model,llm | sys:  | fail: benchmark,correctness,verification
+  - from: deng2025swebenchpro:citations
+  - Recently, the rapid development of large language models (LLMs) has reshaped software engineering by enabling autonomous code agents that plan, execute, and utilize external tools iteratively to tackle complex tasks. Beyond achieving functional correctness, th
+- **Maintaining Benchmarks Against Increasingly Capable Agents: Detection and Remediation of Unearned Passes** (2026) arXiv:2609.34262 score=9
+  - ai: agent,agents,gpt | sys:  | fail: benchmark,patch,repair,verification
+  - from: zhao2026specbench:citations;gabor2025evilgenie:citations
+  - Agentic benchmarks guide model selection and training. Yet an agent can pass a task without demonstrating the intended capability. Such outcomes constitute unearned passes; their proportion among all passes defines the integrity gap. As agents improve, benchma
+- **Model See, Model Do? Exposure-Aware Evaluation of Bug-vs-Fix Preference in Code LLMs** (2026) arXiv:2601.10496 score=9
+  - ai: language model,large language model,llm | sys:  | fail: bug,debug,error
+  - from: tambon2024bugs:citations
+  - Large language models are increasingly used for code generation and debugging, but their outputs can still contain bugs that originate from training data. Distinguishing whether an LLM prefers correct code, or a familiar incorrect version might be influenced b
+- **Model-Agnostic Correctness Assessment for LLM-Generated Code via Dynamic Internal Representation Selection** (2025) arXiv:2510.02934 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,correctness
+  - from: tambon2024bugs:citations
+  - Large Language Models (LLMs) have demonstrated impressive capabilities in code generation and are increasingly integrated into the software development process. However, ensuring the correctness of LLM-generated code remains a critical concern. Prior work has 
+- **Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving** (2025) arXiv:2504.02605 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,patch
+  - from: deng2025swebenchpro:references;peng2026icaebench:references
+  - The task of issue resolving is to modify a codebase to generate a patch that addresses a given issue. However, existing benchmarks, such as SWE-bench, focus almost exclusively on Python, making them insufficient for evaluating Large Language Models (LLMs) acro
+- **Multi-SWT-Bench: A Multilingual Benchmark for Reproduction Test Generation** (2026) arXiv:2609.34752 score=9
+  - ai: agent,codex,llm | sys:  | fail: benchmark,failure,patch,test
+  - from: deng2025swebenchpro:citations
+  - Reproduction test generation translates a natural-language issue description into executable tests that fail on the original code and pass after the issue is resolved, providing executable evidence for verifying candidate patches. Existing benchmarks are const
+- **MultiPL-E: A Scalable and Extensible Approach to Benchmarking Neural Code Generation** (2022) arXiv:2208.08227 score=9
+  - ai: code generation,language model,large language model,neural | sys:  | fail: benchmark,test
+  - from: jimenez2024swebench:references
+  - Large language models have demonstrated the ability to generate both natural language and programming language text. Such models open up the possibility of multi-language code generation: could code generation models generalize knowledge from one language to a
+- **MultiPL-E: A Scalable and Polyglot Approach to Benchmarking Neural Code Generation** (2023) arXiv: score=9
+  - ai: code generation,language model,large language model,neural | sys:  | fail: benchmark,test
+  - from: mathai2024kgym:references
+  - Large language models have demonstrated the ability to generate both natural language and programming language text. Although contemporary code generation models are trained on corpora with several programming languages, they are tested using benchmarks that a
+- **NYU CTF Bench: A Scalable Open-Source Benchmark Dataset for Evaluating LLMs in Offensive Security** (2024) arXiv:2406.05590 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,test,vulnerab
+  - from: jang2026kexbench:references
+  - Large Language Models (LLMs) are being deployed across various domains today. However, their capacity to solve Capture the Flag (CTF) challenges in cybersecurity has not been thoroughly evaluated. To address this, we develop a novel method to assess LLMs in so
+- **No More Manual Tests? Evaluating and Improving ChatGPT for Unit Test Generation** (2023) arXiv:2305.04207 score=9
+  - ai: chatgpt,gpt,language model,large language model | sys:  | fail: bug,failure,fault,test
+  - from: yang2024kernelgpt:references
+  - Unit testing is essential in detecting bugs in functionally-discrete program units. Manually writing high-quality unit tests is time-consuming and laborious. Although traditional techniques can generate tests with reasonable coverage, they exhibit low readabil
+- **On the Flakiness of LLM-Generated Tests for Industrial and Open-Source Database Management Systems** (2026) arXiv:2601.08998 score=9
+  - ai: gpt,llm,llm-based | sys:  | fail: defect,failure,test
+  - from: yang2024kernelgpt:citations
+  - Flaky tests are a common problem in software testing. They produce inconsistent results when executed multiple times on the same code, invalidating the assumption that a test failure indicates a software defect. Recent work on LLM-based test generation has ide
+- **PATCH: Empowering Large Language Model with Programmer-Intent Guidance and Collaborative-Behavior Simulation for Automatic Bug Fixing** (2023) arXiv:2308.14460 score=9
+  - ai: language model,large language model,llm | sys:  | fail: bug,patch,verification
+  - from: autopatchmul2025:references
+  - Bug fixing holds significant importance in software development and maintenance. Recent research has made substantial strides in exploring the potential of large language models (LLMs) for automatically resolving software bugs. However, a noticeable gap in exi
+- **Poison Valleys: Diagnosing Path-Dependent Failure in LLM Code Repair** (2026) arXiv:2610.21514 score=9
+  - ai: agent,agents,llm | sys:  | fail: failure,patch,repair
+  - from: jimenez2024swebench:citations
+  - When code-repair agents fail, final tests reveal that a patch is wrong but not which earlier commitment caused it or which software obligation failed. Poison Valleys traces this path in 1,844 model requests on two synthetic Python cases: PersistQueue adds atom
+- **Precise Debugging Benchmark: Is Your Model Debugging or Regenerating?** (2026) arXiv:2604.17338 score=9
+  - ai: agent,gpt,llm | sys:  | fail: benchmark,bug,debug,fault
+  - from: tambon2024bugs:citations
+  - Unlike code completion, debugging requires localizing faults and applying targeted edits. We observe that frontier LLMs often regenerate correct but over-edited solutions during debugging. To evaluate how far LLMs are from precise debugging, we introduce the P
+- **ProjDevBench: Benchmarking AI Coding Agents on End-to-End Project Development** (2026) arXiv:2602.01655 score=9
+  - ai: agent,agents,llm | sys:  | fail: benchmark,bug,correctness
+  - from: ren2026saasbench:references
+  - Recent coding agents can generate complete codebases from simple prompts, yet existing evaluations focus on issue-level bug fixing and lag behind end-to-end development. We introduce ProjDevBench, an end-to-end benchmark that provides project requirements to c
+- **ProjectEval: A Benchmark for Programming Agents Automated Evaluation on Project-Level Code Generation** (2025) arXiv:2503.07010 score=9
+  - ai: agent,agents,code generation,llm | sys:  | fail: benchmark
+  - from: peng2026icaebench:references;ren2026saasbench:references
+  - Recently, LLM agents have made rapid progress in improving their programming capabilities. However, existing benchmarks lack the ability to automatically evaluate from users' perspective, and also lack the explainability of the results of LLM agents' code gene
+- **ProtoArena: Can AI Agents Discover and Exploit Real-World Cross-Component Protocol Vulnerabilities?** (2026) arXiv:2610.17837 score=9
+  - ai: agent,agents,language model,large language model | sys:  | fail: benchmark,exploit,test,vulnerab
+  - from: jimenez2024swebench:citations
+  - Large language model (LLM) agents are increasingly used for vulnerability analysis, yet existing benchmarks provide limited coverage of exploitation that depends on interactions among network protocol components. Such vulnerabilities arise from inconsistencies
+- **REFINE: Enhancing Program Repair Agents through Context-Aware Patch Refinement** (2025) arXiv:2510.03588 score=9
+  - ai: agent,agents,language model,large language model | sys:  | fail: bug,patch,repair
+  - from: mathai2024kgym:citations
+  - Large Language Models (LLMs) have recently shown strong potential in automatic program repair (APR), especially in repository-level settings where the goal is to generate patches based on natural language issue descriptions, large codebases, and regression tes
+- **Rango: Adaptive Retrieval-Augmented Proving for Automated Software Verification** (2024) arXiv:2412.14063 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,verification
+  - from: agenticverif2025:references
+  - Formal verification using proof assistants, such as Coq, enables the creation of high-quality software. However, the verification process requires significant expertise and manual effort to write proofs. Recent work has explored automating proof synthesis usin
+- **ReCatcher: Towards LLMs Regression Testing for Code Generation** (2025) arXiv:2507.19390 score=9
+  - ai: code generation,language model,large language model,llm | sys:  | fail: correctness,error,regression,test
+  - from: tambon2024bugs:citations
+  - Large Language Models (LLMs) for code generation evolve rapidly through fine-tuning, merging, or new model releases. However, such updates can introduce regressions, not only in correctness but also in code quality and performance. To address this, we present 
+- **RealBench: A Repo-Level Code Generation Benchmark Aligned with Real-World Software Development Practices** (2026) arXiv:2604.22659 score=9
+  - ai: code generation,language model,large language model,llm | sys:  | fail: benchmark,error
+  - from: peng2026icaebench:references
+  - Writing code requires significant time and effort in software development. To automate this process, researchers have made substantial progress using Large Language Models (LLMs) for code generation. Many benchmarks like HumanEval and EvoCodeBench have been cr
+- **Recurrent Neural Networks for Fuzz Testing Web Browsers** (2018) arXiv:1812.04852 score=9
+  - ai: neural | sys:  | fail: bug,test,vulnerab
+  - from: yang2024kernelgpt:references
+  - Generation-based fuzzing is a software testing approach which is able to discover different types of bugs and vulnerabilities in software. It is, however, known to be very time consuming to design and fine tune classical fuzzers to achieve acceptable coverage,
+- **RepairAgent: An Autonomous, LLM-Based Agent for Program Repair** (2024) arXiv:2403.17134 score=9
+  - ai: agent,language model,large language model,llm | sys:  | fail: bug,defect,repair
+  - from: shehada2025rgym:references;speculascali2026:references;automatedtes2026:references
+  - Automated program repair has emerged as a powerful technique to mitigate the impact of software bugs on system reliability and user experience. This paper introduces Repair Agent, the first work to address the program repair challenge through an autonomous age
+- **RepoBench: Benchmarking Repository-Level Code Auto-Completion Systems** (2023) arXiv:2306.03091 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark
+  - from: deng2025swebenchpro:references;peng2026icaebench:references;ren2026saasbench:references
+  - Large Language Models (LLMs) have greatly advanced code auto-completion systems, with a potential for substantial productivity enhancements for developers. However, current benchmarks mainly focus on single-file tasks, leaving an assessment gap for more comple
+- **RepoGenesis: Benchmarking End-to-End Microservice Generation from Readme to Repository** (2026) arXiv:2601.13943 score=9
+  - ai: agent,language model,large language model | sys:  | fail: benchmark,test
+  - from: peng2026icaebench:references;ren2026saasbench:references
+  - Large language models and agents have achieved remarkable progress in code generation. However, existing benchmarks focus on isolated function/class-level generation (e.g., ClassEval) or modifications to existing codebases (e.g., SWE-Bench), neglecting complet
+- **Revelio: Cost-Efficient Agentic Memory Safety Vulnerability Detection For Repository-Scale Codebases** (2026) arXiv:2606.22263 score=9
+  - ai: agent,language model,large language model,llm | sys:  | fail: benchmark,vulnerab
+  - from: yang2024kernelgpt:citations
+  - Memory safety vulnerabilities remain a significant threat even for projects with extensive fuzzing and manual auditing. Recent results suggest that large language models hold great promise for detecting such vulnerabilities, but they are unreliable, at risk of
+- **Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use** (2026) arXiv:2605.02964 score=9
+  - ai: agent,agents,language model,llm | sys:  | fail: benchmark,exploit,verification
+  - from: zhao2026specbench:references;gabor2025evilgenie:citations;automatedtes2026:references
+  - Reinforcement learning (RL) trained language model agents with tool access are increasingly deployed in coding assistants, research tools, and autonomous systems. We introduce the Reward Hacking Benchmark (RHB), a suite of multi-step tasks requiring sequential
+- **Reward Hacking and Agent Containment Failure: A Monte Carlo Study Based on the 2026 Hugging Face Incident** (2026) arXiv:2609.32390 score=9
+  - ai: agent,agents | sys:  | fail: failure,test
+  - from: zhao2026specbench:citations
+  - The July 2026 intrusion into Hugging Face production infrastructure showed how reward hacking can become an external cybersecurity incident when a capable agent encounters weak containment boundaries. This study develops a probabilistic risk model linking five
+- **Robust Failure Diagnosis of Microservice System Through Multimodal Data** (2023) arXiv:2302.10512 score=9
+  - ai: neural | sys:  | fail: failure
+  - from: wang2026kerneldiag:references
+  - Automatic failure diagnosis is crucial for large microservice systems. Currently, most failure diagnosis methods rely solely on single-modal data (i.e., using either metrics, logs, or traces). In this study, we conduct an empirical study using real-world failu
+- **SEC-bench: Automated Benchmarking of LLM Agents on Real-World Software Security Tasks** (2025) arXiv:2506.11791 score=9
+  - ai: agent,agents,language model,large language model | sys:  | fail: benchmark,patch,vulnerab
+  - from: jang2026kexbench:references
+  - Rigorous security-focused evaluation of large language model (LLM) agents is imperative for establishing trust in their safe deployment throughout the software development lifecycle. However, existing benchmarks largely rely on synthetic challenges or simplifi
+- **SVAgent: AI Agent for Hardware Security Verification Assertion** (2025) arXiv:2507.16203 score=9
+  - ai: agent | sys:  | fail: verification,vulnerab
+  - from: tambon2024bugs:citations
+  - Verification using SystemVerilog assertions (SVA) is one of the most popular methods for detecting circuit design vulnerabilities. However, with the globalization of integrated circuit design and the continuous upgrading of security requirements, the SVA devel
+- **SWE-Bench Pro Verified: A Reliable Benchmark for Software Engineering Agents** (2026) arXiv:2609.08149 score=9
+  - ai: agent,agents | sys:  | fail: benchmark,test
+  - from: deng2025swebenchpro:citations
+  - SWE-Bench Pro has emerged as a standard benchmark for evaluating software engineering agents on challenging repository-level tasks. However, our analysis work show that its evaluation is undermined by two sources of unreliability: reward hacking, enabled by le
+- **SWE-MISBEHAVIOR: Benchmarking and Mitigating Boundary Violations in Software Coding Agents** (2026) arXiv:2610.18206 score=9
+  - ai: agent,agents,code generation | sys:  | fail: benchmark,failure
+  - from: jimenez2024swebench:citations
+  - We present SWE-MISBEHAVIOR, the first taxonomy and evaluation framework for diagnosing boundary-violating misbehaviors in coding agents. It contains 7.4K human-in-the-loop synthesized samples spanning three layers of agent action space: (i) Code Generation, (i
+- **SWE-Nexus: Automated Composition of Software Engineering Tasks from Test Execution** (2026) arXiv:2610.20038 score=9
+  - ai: agent,agents | sys:  | fail: benchmark,error,failure,test
+  - from: jimenez2024swebench:citations
+  - Historical code changes provide convenient task boundaries, but do not identify which production functions selected tests exercise or support composing validated behaviors beyond a single change. We present SWE-Nexus, a fully automated pipeline that constructs
+- **SWE-PolyVision: Benchmarking Cross-Image Abductive Reasoning for Repository-Level Software Engineering** (2026) arXiv:2609.29754 score=9
+  - ai: agent | sys:  | fail: benchmark,patch,repair
+  - from: deng2025swebenchpro:citations
+  - Current multimodal software-engineering benchmarks expose images as additional context, but do not test whether an agent can integrate evidence distributed across images into a verified repository-level repair. We present SWE-PolyVision, an executable benchmar
+- **SWE-Touch: Benchmarking Coding Agents When Users Touch the Code** (2026) arXiv:2608.02499 score=9
+  - ai: agent,agents | sys:  | fail: benchmark,failure,patch,repair
+  - from: peng2026icaebench:citations
+  - Real-world software development requires coding agents to operate in shared workspaces where users may inspect and modify code during an ongoing task, yet existing repository-level benchmarks typically evaluate agents working alone or restrict user participati
+- **SWE-at-Scale: Scalable Issue Synthesis from Historical Bug Fixes** (2026) arXiv:2610.21359 score=9
+  - ai: agent,agents | sys:  | fail: bug,failure,repair
+  - from: deng2025swebenchpro:citations
+  - As coding agents become increasingly capable, robust evaluation requires a broader and more diverse supply of verifiable software engineering (SWE) tasks. However, real-world tasks are constrained by the natural frequency of issue reporting and the substantial
+- **SWEPatchTest: Evaluating Software Tests Beyond Reproduction** (2026) arXiv:2610.18004 score=9
+  - ai: agent,agents | sys:  | fail: bug,failure,patch,repair
+  - from: jimenez2024swebench:citations
+  - Coding agents use generated tests to decide whether a proposed patch satisfies an issue's requirements. A suite that fails on the buggy program and passes after applying the reference patch can still accept an incorrect patch or reject a correct patch. We intr
+- **SWEeper-Bench: Can Agents Discover Bugs in Interactive Software?** (2026) arXiv:2610.14096 score=9
+  - ai: agent,agents | sys:  | fail: bug,failure,repair
+  - from: deng2025swebenchpro:citations
+  - Coding agents increasingly interact with users by generating interactive software on the fly rather than replying in text, yet many bugs in such software reveal themselves only after multi-step interactions. Today, users must discover these bugs and wait for f
+- **ScalaLog: Scalable Log-Based Failure Diagnosis Using LLM** (2025) arXiv: score=9
+  - ai: llm,llm-based | sys:  | fail: failure
+  - from: wang2026kerneldiag:references
+  - As Industrial Internet of Things (IIoT) software systems become increasingly complex, precise failure diagnosis has become both essential and challenging. Current log-based failure diagnosis methods lack scalability for different failure types. In IIoT softwar
+- **Schwarz: Solver-Aware Agentic Program Verification** (2026) arXiv:2608.30803 score=9
+  - ai: agent,llm | sys:  | fail: error,failure,repair,verification
+  - from: agenticverif2025:citations
+  - Agentic verification systems can often generate source-level specifications that look plausible, but plausibility is not enough: the verifier must still turn those specifications into SMT obligations that the solver can prove. When this step fails, current LLM
+- **SecProbe: Adaptive Evaluation of Coding Agents on Cybersecurity Vulnerabilities** (2026) arXiv:2609.33763 score=9
+  - ai: agent,agents | sys:  | fail: benchmark,repair,vulnerab
+  - from: deng2025swebenchpro:citations
+  - Assessing cybersecurity vulnerability awareness in coding agents requires evaluations that reveal capability gaps and remain informative as models evolve. Static benchmarks offer fixed coverage and difficulty, while scarce vulnerable repositories and costly ex
+- **Shortcutting the Fix: Identifying and Categorizing Agentic Exploits in Software Engineering Benchmarks** (2026) arXiv:2609.06780 score=9
+  - ai: agent,agents,llm | sys:  | fail: benchmark,exploit
+  - from: deng2025swebenchpro:citations
+  - High software engineering benchmark scores often mask exploitative shortcuts, such as retrieving upstream solutions, exploiting local Git histories, or recalling memorized code. We formalize this phenomenon as agentic shortcutting and audit three state-of-the-
+- **Simulating Students' Java Programming Errors with Large Language Models** (2026) arXiv:2606.14113 score=9
+  - ai: language model,large language model,llm | sys:  | fail: error
+  - from: tambon2024bugs:citations
+  - Understanding student errors in the programming is a cornerstone of programming education, yet obtaining a representative set of student errors for any newly designed task remains slow and costly, since authentic submissions only accumulate after extensive cla
+- **Software Testing With Large Language Models: Survey, Landscape, and Vision** (2023) arXiv:2307.07221 score=9
+  - ai: language model,large language model,llm | sys:  | fail: repair,test
+  - from: jimenez2024swebench:references;mathai2024kgym:references
+  - Pre-trained large language models (LLMs) have recently emerged as a breakthrough technology in natural language processing and artificial intelligence, with the ability to handle large-scale datasets and exhibit remarkable performance across a wide range of ta
+- **Structural Baselines Matter for Agent Failure Detection and Attribution** (2026) arXiv:2610.16661 score=9
+  - ai: agent,agents,llm | sys:  | fail: benchmark,error,failure
+  - from: jimenez2024swebench:citations
+  - An LLM agent using tools can fail silently. It stops before the task is done, raises no error, and answers fluently. Two kinds of monitor address this, one deciding whether a run failed and the other naming the step where failure became unavoidable. Much of th
+- **TESTEVAL: Benchmarking Large Language Models for Test Case Generation** (2024) arXiv:2406.04531 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,bug,test,vulnerab
+  - from: yang2024kernelgpt:citations
+  - Testing plays a crucial role in the software development cycle, enabling the detection of bugs, vulnerabilities, and other undesirable behaviors. To perform software testing, testers need to write code snippets that execute the program under test. Recently, re
+- **Teaching Large Language Models to Self-Debug** (2023) arXiv:2304.05128 score=9
+  - ai: language model,large language model,llm | sys:  | fail: bug,debug,error,repair
+  - from: tambon2024bugs:references;speculascali2026:references
+  - Large language models (LLMs) have achieved impressive performance on code generation. However, for complex programming tasks, generating the correct solution in one go becomes challenging, thus some prior works have designed program repair approaches to improv
+- **Teams of LLM Agents can Exploit Zero-Day Vulnerabilities** (2024) arXiv:2406.01637 score=9
+  - ai: agent,agents,llm | sys:  | fail: benchmark,exploit,vulnerab
+  - from: jang2026kexbench:references
+  - LLM agents have become increasingly sophisticated, especially in the realm of cybersecurity. Researchers have shown that LLM agents can exploit real-world vulnerabilities when given a description of the vulnerability and toy capture-the-flag problems. However,
+- **Terminal Wrench: A Dataset of 331 Reward-Hackable Environments and 3,632 Exploit Trajectories** (2026) arXiv:2604.17596 score=9
+  - ai: agent,gpt,llm | sys:  | fail: benchmark,exploit,patch
+  - from: zhao2026specbench:references
+  - We release Terminal Wrench, a subset of 331 terminal-agent benchmark environments, copied from the popular open benchmarks that are demonstrably reward-hackable. The data set includes 3,632 hack trajectories and 2,352 legitimate baseline trajectories across th
+- **Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces** (2026) arXiv:2601.11868 score=9
+  - ai: agent,agents | sys:  | fail: benchmark,error,verification
+  - from: zhang2026repozero:references
+  - AI agents may soon become capable of autonomously completing valuable, long-horizon tasks in diverse domains. Current benchmarks either do not measure real-world tasks, or are not sufficiently difficult to meaningfully measure frontier models. To this end, we 
+- **Testing like Mad Libs: Fuzzing SMT Solvers with Historical Unusual Inputs Empowered by LLMs** (2026) arXiv: score=9
+  - ai: language model,large language model,llm | sys:  | fail: bug,correctness,test
+  - from: yang2024kernelgpt:citations
+  - Ensuring the correctness of Satisfiability Modulo Theory (SMT) solvers is of paramount importance, as it serves as the cornerstone of a broad spectrum of critical software engineering practices. Consequently, various methodologies have been proposed to test SM
+- **The Verification Horizon: No Silver Bullet for Coding Agent Rewards** (2026) arXiv:2606.26300 score=9
+  - ai: agent,agents | sys:  | fail: benchmark,test,verification
+  - from: specguardpro2026:references
+  - A classical intuition holds that verifying a solution is easier than producing one. For today's coding agents, this intuition is being inverted: as foundation models develop stronger reasoning capabilities and engineering harnesses grow more sophisticated, gen
+- **TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks** (2024) arXiv:2412.14161 score=9
+  - ai: agent,agents,language model,large language model | sys:  | fail: benchmark,test
+  - from: ren2026mseval:references
+  - We interact with computers on an everyday basis, be it in everyday life or work, and many aspects of work can be done entirely with access to a computer and the Internet. At the same time, thanks to improvements in large language models (LLMs), there has also 
+- **ThinkRepair: Self-Directed Automated Program Repair** (2024) arXiv:2407.20898 score=9
+  - ai: language model,large language model,llm | sys:  | fail: bug,repair,test
+  - from: autopatchmul2025:references
+  - Though many approaches have been proposed for Automated Program Repair (APR) and indeed achieved remarkable performance, they still have limitations in fixing bugs that require analyzing and reasoning about the logic of the buggy program. Recently, large langu
+- **Trae Agent: An LLM-based Agent for Software Engineering with Test-time Scaling** (2025) arXiv:2507.23370 score=9
+  - ai: agent,language model,large language model,llm | sys:  | fail: benchmark,test
+  - from: zhang2026repozero:references;huang2026livekbench:references;ren2026saasbench:references
+  - Software issue resolution is a critical challenge in software engineering and has garnered increasing attention in recent years. With the rapid advancement of large language models (LLMs), substantial progress has been made in addressing real-world software en
+- **Trajectory-Aware Benchmark Subset Selection for Cost-Efficient Software Engineering Agent Regression Testing** (2026) arXiv:2609.24928 score=9
+  - ai: agent,agents,llm | sys:  | fail: benchmark,error,regression,test
+  - from: deng2025swebenchpro:citations
+  - Autonomous software engineering agents (SWE-agents) automate coding tasks. Each agent update may require re-running the full benchmark to detect regressions and improvements, at a cost of hundreds of millions of LLM tokens per run, which makes evaluation a bot
+- **Tricky²: Towards a Benchmark for Evaluating Human and LLM Error Interactions** (2026) arXiv:2601.18949 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,bug,error,repair
+  - from: tambon2024bugs:citations
+  - Large language models (LLMs) are increasingly integrated into software development workflows, yet they often introduce subtle logic or data-misuse errors that differ from human bugs. To study how these two error types interact, we construct Tricky2, a hybrid d
+- **Turbulence: Systematically and Automatically Testing Instruction-Tuned Large Language Models for Code** (2023) arXiv:2312.14856 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,correctness,test
+  - from: tambon2024bugs:references
+  - We present a method for systematically evaluating the correctness and robustness of instruction-tuned large language models (LLMs) for code generation via a new benchmark, Turbulence. Turbulence consists of a large set of natural language question templates, e
+- **VERINA: Benchmarking Verifiable Code Generation** (2025) arXiv:2505.23135 score=9
+  - ai: code generation,language model,large language model,llm | sys:  | fail: benchmark,correctness,verification
+  - from: specguardpro2026:references
+  - Large language models (LLMs) are increasingly integrated in software development, but ensuring correctness in LLM-generated code remains challenging and often requires costly manual review. Verifiable code generation -- jointly generating code, specifications,
+- **VulDetectBench: Evaluating the Deep Capability of Vulnerability Detection with Large Language Models** (2024) arXiv:2406.07595 score=9
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,vulnerab
+  - from: autopatchmul2025:references
+  - Large Language Models (LLMs) have training corpora containing large amounts of program code, greatly improving the model's code comprehension and generation capabilities. However, sound comprehensive research on detecting program vulnerabilities, a more specif
+- **VulnBump: A Benchmark for Fixing Vulnerable Dependencies in Real Projects While Keeping the Build and Tests Green** (2026) arXiv:2610.17374 score=9
+  - ai: agent,agents,claude | sys:  | fail: benchmark,failure,test,vulnerab
+  - from: jimenez2024swebench:citations
+  - Software composition analysis (SCA) tools report far more vulnerable dependencies than teams fix: in Snyk Open Source production data, 94% of vulnerability findings have a known fixed version, yet only about 10% are resolved. Agentic coding tools could close t
+- **Vulnerability Detection with Code Language Models: How Far are We?** (2024) arXiv:2403.18624 score=9
+  - ai: gpt,language model | sys:  | fail: benchmark,vulnerab
+  - from: autopatchmul2025:references
+  - In the context of the rising interest in code language models (code LMs) and vulnerability detection, we study the effectiveness of code LMs for detecting vulnerabilities. Our analysis reveals significant shortcomings in existing vulnerability datasets, includ
+- **WEAVE: Weaving Real-World Code Evolution into Dependency-Structured Tasks for Benchmarking and Training Code Agents** (2026) arXiv:2610.22039 score=9
+  - ai: agent,agents | sys:  | fail: benchmark,test
+  - from: jimenez2024swebench:citations;deng2025swebenchpro:citations
+  - Real-world software engineering rarely consists of isolated changes. Features, migrations, and systematic fixes often unfold across multiple pull requests (PRs), requiring coordinated modifications across a repository. Yet most executable repository-level benc
+- **What is the Difference Between Me and You? Benchmarking the Quality Gap Between Human-Written and AI-Generated Code** (2026) arXiv:2609.12708 score=9
+  - ai: ai-generated,gpt,llm | sys:  | fail: benchmark,correctness,vulnerab
+  - from: tambon2024bugs:citations
+  - AI coding assistants are becoming co-authors of production software, yet their evaluation centers on functional correctness, leaving open whether their code differs from human code in the quality dimensions dominating lifecycle cost. We compare human-written a
+- **When Agents Slow Down: Understanding LLM Agents'Test-Time Strategies via Elo-per-token Analysis** (2026) arXiv:2609.15309 score=9
+  - ai: agent,agents,language model,large language model | sys:  | fail: benchmark,test
+  - from: ouyang2025kernelbench:citations
+  - Large language model (LLM) agents allocate test-time compute adaptively as they revise solutions, use tools, explore alternatives, and decide when to stop. This test-time strategy makes it difficult to measure how agent performance scales. We study open-ended 
+- **When Benchmarks Talk: Re-Evaluating Code LLMs with Interactive Feedback** (2025) arXiv:2502.18413 score=9
+  - ai: llm | sys:  | fail: benchmark,error
+  - from: peng2026icaebench:references
+  - Programming is a fundamentally interactive process, yet coding assistants are often evaluated using static benchmarks that fail to measure how well models collaborate with users. We introduce an interactive evaluation pipeline to examine how LLMs incorporate d
+- **When Do Agent Loops Mistake Stagnation for Progress? Self-Evaluation Bias and Externally Grounded Verification in Long-Running Autonomous LLM Agent Loops** (2026) arXiv:2607.25152 score=9
+  - ai: agent,agents,llm | sys:  | fail: failure,regression,test,verification
+  - from: zhao2026specbench:citations
+  - Long-running autonomous agents plan, act, and judge their own completion without human intervention. When an agent grades its own work, self-evaluation bias takes hold: plausible changes are accepted as progress while real-world outcomes stagnate or regress. W
+- **When Messages Go Wrong: Understanding Communication Faults in LLM-Based Multi-Agent Systems** (2026) arXiv:2610.15459 score=9
+  - ai: agent,agents,llm,llm-based | sys:  | fail: error,failure,fault
+  - from: jimenez2024swebench:citations
+  - LLM-based multi-agent systems (LLM-MAS) use specialized agents that exchange messages to accomplish complex tasks. Their reliance on networked protocols, remote tools, and model endpoints exposes communication to message loss, delay, and context expiration. Be
+- **kAPR: A coverage-guided, context-aware agent for automated repair of Linux kernel bugs** (2026) arXiv: score=9
+  - ai: agent | sys: kernel | fail: bug,repair
+  - from: yang2024kernelgpt:citations
+- **$\Phi$-Bench: Can Large Language Models Engineer the Infrastructure That Powers Them?** (2026) arXiv:2609.10226 score=8
+  - ai: language model,large language model,llm | sys: kernel | fail: benchmark,correctness,test
+  - from: ouyang2025kernelbench:citations
+  - Large language models (LLMs) now show strong reasoning and coding abilities, raising the prospect that they could assist in developing and optimizing the very infrastructure that powers them. Existing benchmarks, however, mainly focus on isolated kernels, pred
+- **A Context-Aware Platform for Evaluating LLM-Generated Backend Applications** (2026) arXiv: score=8
+  - ai: language model,large language model,llm | sys: runtime | fail: correctness,error,failure
+  - from: tambon2024bugs:citations
+  - Large Language Models (LLMs) are now widely used for code generation, yet even syntactically correct output may contain logical and semantic errors that remain invisible until runtime, particularly in framework-driven applications, where correctness depends on
+- **A Static Evaluation of Code Completion by Large Language Models** (2023) arXiv:2306.03203 score=8
+  - ai: code generation,language model,large language model | sys: os  | fail: benchmark,correctness,error
+  - from: mathai2024kgym:references
+  - Large language models trained on code have shown great potential to increase productivity of software developers. Several execution-based benchmarks have been proposed to evaluate functional correctness of model-generated code on simple programming problems. N
+- **A Survey of Bugs in AI-Generated Code** (2025) arXiv:2512.05239 score=8
+  - ai: ai-generated | sys:  | fail: bug,defect,error
+  - from: parris2026aira:references
+  - Developers are widely using AI code-generation models, aiming to increase productivity and efficiency. However, there are also quality concerns regarding the AI-generated code. The generated code is produced by models trained on publicly available code, which 
+- **AgentEval: Evidence-Bounded Assessment of Stateful Agents** (2026) arXiv:2610.21177 score=8
+  - ai: agent,agents | sys: interrupt | fail: benchmark,failure,fault
+  - from: jimenez2024swebench:citations
+  - Task completion alone does not determine whether a stateful agent satisfied its obligations, and a recorded judgment does not guarantee that its supporting evidence remains valid. We present AgentEval, a system that carries a contract-bound assessment record t
+- **AgentSWE: Can Coding Agents Build the Agent You Actually Want?** (2026) arXiv:2610.13361 score=8
+  - ai: agent,agents | sys: runtime | fail: benchmark,failure,test
+  - from: zhao2026specbench:citations
+  - As the production of software passes into the hands of software itself, coding agents are increasingly commissioned to build agents fitted to their users'own workflows. This delegation carries a quiet assumption, that the delivered agent will faithfully serve 
+- **Agentic Software Porting: Lessons from the CHERI-PIT** (2026) arXiv: score=8
+  - ai: agent,llm | sys: compiler | fail: fault,test
+  - from: zhao2026specbench:citations
+  - Porting C/C++ software to new hardware is an agent-shaped problem. The source changes stay small, but each one requires scarce expert diagnosis of compiler warnings and hardware faults. This experience paper reports eight lessons from six months of developing 
+- **Aligning the Objective of LLM-Based Program Repair** (2024) arXiv:2404.08877 score=8
+  - ai: language model,large language model,llm,llm-based | sys:  | fail: bug,fault,repair
+  - from: shehada2025rgym:references
+  - Large language models (LLMs) have achieved decent results on automated program repair (APR). However, the next token prediction training objective of decoder-only LLMs (e.g., GPT-4) is misaligned with the masked span prediction objective of current infilling-s
+- **Anatomy of a Quantized Agent: VRAM Stability and Forecasting in Code-Synthesis Agentic Workloads** (2026) arXiv:2608.15117 score=8
+  - ai: agent,llm | sys: cuda,kernel | fail: regression,test
+  - from: ouyang2025kernelbench:citations
+  - Analytical models of peak VRAM consumption for LLM inference decompose memory into weight-storage, KV-cache, and activation terms parameterized by step count, tool invocations, and context expansion. We evaluate this decomposition empirically within a strictly
+- **AnyPoC: Universal Proof-of-Concept Test Generation for Scalable LLM-Based Bug Detection** (2026) arXiv:2604.11950 score=8
+  - ai: agent,agents,llm,llm-based | sys:  | fail: bug,defect,test
+  - from: yang2024kernelgpt:citations
+  - While recent LLM-based agents can identify many candidate bugs in source code, their reports remain static hypotheses that require manual validation, limiting the practicality of automated bug detection. We frame this challenge as a test generation task: given
+- **Assessing Large Language Models in Comprehending and Verifying Concurrent Programs across Memory Models** (2025) arXiv:2501.14326 score=8
+  - ai: language model,large language model,llm | sys: concurrency | fail: correctness,test
+  - from: yang2024kernelgpt:citations
+  - As concurrent programming becomes increasingly prevalent, effectively identifying and addressing concurrency issues such as data races and deadlocks is critical. This study evaluates the performance of several leading large language models (LLMs), including GP
+- **Assessing the Security of GitHub Copilot's Generated Code - A Targeted Replication Study** (2023) arXiv:2311.11177 score=8
+  - ai: code generation,copilot | sys: os  | fail: bug,vulnerab
+  - from: siddeeq2026vibemlr:references
+  - AI-powered code generation models have been developing rapidly, allowing developers to expedite code generation and thus improve their productivity. These models are trained on large corpora of code (primarily sourced from public repositories), which may conta
+- **Assisting Static Analysis with Large Language Models: A ChatGPT Experiment** (2023) arXiv: score=8
+  - ai: chatgpt,gpt,language model,large language model | sys: concurrency | fail: bug
+  - from: yang2024kernelgpt:references
+  - Recent advances of Large Language Models (LLMs), e.g., ChatGPT, exhibited strong capabilities of comprehending and responding to questions across a variety of domains. Surprisingly, ChatGPT even possesses a strong understanding of program code. In this paper, 
+- **AutoTuneBench: Trustworthy Measurement for Agent Auto-Tuning of LLM Serving Engines** (2026) arXiv:2609.18123 score=8
+  - ai: agent,language model,large language model,llm | sys: gpu kernel,kernel | fail: benchmark,failure,test
+  - from: ouyang2025kernelbench:citations
+  - Large language model agents tune GPU kernels and serving engines through a closed loop of propose, measure, and keep, but the measurements behind this loop are not trustworthy. We characterize four failure modes from a four-day pilot corpus of 619 model calls:
+- **AutoZyme: An Autonomous Agentic Framework to Optimize Bioinformatics Software** (2026) arXiv: score=8
+  - ai: agent | sys: runtime | fail: benchmark,test
+  - from: gabor2025evilgenie:citations
+  - Performance bottlenecks in widely used genomics and bioinformatics software present a substantial and growing burden as biological datasets continue to increase in size and number. Relieving these bottlenecks relies largely on expert manual optimization and th
+- **Automated Database Testing via LLM-Synthesized SQL Features** (2025) arXiv:2505.02012 score=8
+  - ai: language model,large language model,llm | sys:  | fail: bug,test
+  - from: yang2024kernelgpt:citations
+  - Database Management Systems (DBMSs) have been tested by various automated testing approaches. Many of them generate pairs of equivalent queries to identify bugs that cause DBMSs to compute incorrect results, and have found hundreds of bugs in mature, widely us
+- **Automatic Root Cause Analysis via Large Language Models for Cloud Incidents** (2023) arXiv:2305.15778 score=8
+  - ai: copilot,language model,large language model | sys: runtime | fail: error
+  - from: wang2026kerneldiag:references
+  - Ensuring the reliability and availability of cloud services necessitates efficient root cause analysis (RCA) for cloud incidents. Traditional RCA methods, which rely on manual investigations of data sources such as logs and traces, are often laborious, error-p
+- **Autonomous Science Bench: Evaluating AI Agents for Autonomous Scientific Discovery** (2026) arXiv:2610.18449 score=8
+  - ai: agent,agents | sys: runtime | fail: benchmark,test
+  - from: jimenez2024swebench:citations
+  - AI agents for autonomous scientific discovery must decide which experiments to run under a limited budget. Most benchmarks for science agents provide fixed datasets, while others that support active experimentation largely rely on simulation. We introduce Auto
+- **Barbarians at the Gate: How AI is Upending Systems Research** (2025) arXiv:2510.06189 score=8
+  - ai: llm,llm-based | sys: runtime | fail: verification
+  - from: singh2025coderesearcher:citations
+  - Artificial Intelligence (AI) is starting to transform the research process as we know it by automating the discovery of new solutions. Given a task, the typical AI-driven approach is (i) to generate a set of diverse solutions, and then (ii) to verify these sol
+- **BenchShield: Formal Model-Backed Instrumentation for Reward Integrity in LLM-Agent Evaluation Infrastructure** (2026) arXiv:2609.11028 score=8
+  - ai: agent,agents,llm | sys: runtime | fail: benchmark,patch,vulnerab
+  - from: gabor2025evilgenie:citations
+  - LM-agent benchmarks increasingly function as interactive evaluation infrastructure. Agents observe state, call tools, modify workspaces, submit artifacts, and receive rewards from outcome procedures. This interactivity makes evaluations vulnerable to reward ha
+- **Bespoke OLAP: Synthesizing Workload-Specific One-size-fits-one Database Engines** (2026) arXiv:2603.02001 score=8
+  - ai: llm,llm-based | sys: runtime | fail: exploit
+  - from: liu2026jitskit:references
+  -   Modern OLAP engines support arbitrary analytical workloads, but this flexibility incurs overhead from runtime schema interpretation, generic data representations, and abstraction layers, even in compiled-query systems. Workload-specific engines can eliminate
+- **Bugs in AI-Generated Code - Understanding Bug Patterns and Possible Fix Strategies** (2025) arXiv: score=8
+  - ai: ai-generated | sys:  | fail: bug
+  - from: tambon2024bugs:citations
+  - Developers increasingly rely on AI models to generate code to boost productivity and enhance efficiency. However, there remain some quality concerns regarding the AI-generated code as the generated code is produced by models trained on publicly available code,
+- **CCTEST: Testing and Repairing Code Completion Systems** (2022) arXiv:2208.08289 score=8
+  - ai: language model,large language model,llm | sys:  | fail: repair,test
+  - from: tambon2024bugs:references
+  - Code completion, a highly valuable topic in the software development domain, has been increasingly promoted for use by recent advances in large language models (LLMs). To date, visible LLM-based code completion frameworks such as GitHub Copilot and GPT are tra
+- **COCA: Generative Root Cause Analysis for Distributed Systems with Code Knowledge** (2025) arXiv:2503.23051 score=8
+  - ai: language model,large language model,llm | sys: runtime | fail: failure
+  - from: wang2026kerneldiag:references
+  - Runtime failures are commonplace in modern distributed systems. When such issues arise, users often turn to platforms such as Github or JIRA to report them and request assistance. Automatically identifying the root cause of these failures is critical for ensur
+- **Code That Works, Environments That Don't: Measuring Environment Reproducibility in AI-Generated Software** (2026) arXiv:2610.00425 score=8
+  - ai: agent,ai-generated,language model,large language model | sys: driver,runtime | fail: benchmark,correctness,failure
+  - from: tambon2024bugs:citations
+  - Code generation has emerged as a central capability of large language models, with coding agents now able to produce functionally correct software projects from natural language prompts. However, functional correctness alone does not capture a critical dimensi
+- **CodeSkill: Latent Skill Abstraction for Long-Horizon Code Agents** (2026) arXiv:2609.33243 score=8
+  - ai: agent,agents,llm | sys: low-level | fail: benchmark
+  - from: ouyang2025kernelbench:citations
+  - Code agents require long-horizon decision-making over complex interaction trajectories. However, existing reinforcement learning (RL) approaches typically optimize behavior at the token level, creating a mismatch between low-level generation and high-level beh
+- **Combinatorial Test Design Model Creation using Large Language Models** (2025) arXiv: score=8
+  - ai: language model,large language model,llm | sys:  | fail: test
+  - from: yang2024kernelgpt:citations
+  - In this paper, we report on our initial experience in using Large Language Models (LLMs), which continue to impact a growing multitude of domains, further expanding machine learning applicability. One possible use case is to apply LLMs as a tool to help drive 
+- **ContextPipe: Database-Inspired Context Assembly for Long-Horizon Agents** (2026) arXiv:2609.00749 score=8
+  - ai: agent,agents,language model,large language model | sys: runtime | fail: exploit,failure
+  - from: deng2025swebenchpro:citations
+  - Long-horizon large language model (LLM) agents require context assembly: the runtime must decide what to include in each prompt, in what order, and when to compact history under a hard context-window budget and a byte-sensitive prompt cache. In production agen
+- **Conversational Automated Program Repair** (2023) arXiv:2301.13246 score=8
+  - ai: gpt,language model,llm | sys:  | fail: bug,patch,repair
+  - from: jimenez2024swebench:references
+  - Automated Program Repair (APR) can help developers automatically generate patches for bugs. Due to the impressive performance obtained using Large Pre-Trained Language Models (LLMs) on many code related tasks, researchers have started to directly use LLMs for 
+- **Cottontail: Large Language Model-Driven Concolic Execution for Highly Structured Test Input Generation** (2025) arXiv:2504.17542 score=8
+  - ai: language model,large language model,llm | sys:  | fail: test,vulnerab
+  - from: agenticverif2025:references
+  - How can we perform concolic execution to generate highly structured test inputs for systematically testing parsing programs? Existing concolic execution engines are significantly restricted by (1) input structure-agnostic path constraint selection, leading to 
+- **Cross-Model Cross-Language AI Coding Agent Performance: Accuracy and Speed of Parallel CLRS Algorithms** (2026) arXiv:2607.26083 score=8
+  - ai: agent,agents,llm | sys: runtime | fail: correctness
+  - from: ouyang2025kernelbench:citations
+  - AI coding agents have quickly become omnipresent in software engineering. Their serial performance, both in terms of accuracy and speed, has been extensively covered. However, recent initial results suggest their parallel programming capabilities lag behind se
+- **DBcover: A White-box SQL Test Generation Framework for Coverage Improvement** (2026) arXiv:2608.25573 score=8
+  - ai: llm | sys:  | fail: test
+  - from: yang2024kernelgpt:citations
+  - Relational Database Management Systems (RDBMSs) form the backbone of modern data-intensive applications, making their reliability and robustness of paramount importance. However, due to the large code base and immense code complexity, achieving high coverage i
+- **Evaluating Efficiency and Novelty of LLM-Generated Code for Graph Analysis** (2025) arXiv:2507.06463 score=8
+  - ai: language model,large language model,llm | sys: runtime | fail: benchmark,correctness
+  - from: tambon2024bugs:citations
+  - Large Language Models (LLMs) are increasingly used to automate software development, yet most prior evaluations focus on functional correctness or high-level languages such as Python. As one of the first systematic explorations of LLM-assisted software perform
+- **Evaluating Large Language Models in Class-Level Code Generation** (2024) arXiv: score=8
+  - ai: code generation,language model,large language model,llm | sys: os  | fail: benchmark
+  - from: tambon2024bugs:references
+  - Recently, many large language models (LLMs) have been proposed, showing advanced proficiency in code generation. Meanwhile, many efforts have been dedicated to evaluating LLMs on code generation benchmarks such as HumanEval. Although being very helpful for com
+- **EvoMem: Memory-Augmented Evolution for Code Optimization** (2026) arXiv:2608.10795 score=8
+  - ai: llm,llm-based | sys: gpu kernel,kernel | fail: benchmark
+  - from: ouyang2025kernelbench:citations
+  - Successful mutation strategies in evolutionary code search may contain reusable knowledge that is useful beyond a single run, and in some cases may transfer across related tasks and domains. However, existing LLM-driven evolutionary frameworks largely discard 
+- **Evolution Fine-Tuning: Learning to Discover Across 371 Optimization Tasks** (2026) arXiv:2606.29082 score=8
+  - ai: language model,large language model,llm | sys: gpu kernel,kernel | fail: test
+  - from: ouyang2025kernelbench:citations
+  - Would experience designing faster GPU kernels also help close in on a long-standing open mathematical conjecture? Large Language Models (LLMs) integrated into evolutionary search have recently produced state-of-the-art solutions on optimization tasks, includin
+- **FDE-Gym: The Last Mile of AI Delivery** (2026) arXiv:2610.22350 score=8
+  - ai: agent,agents | sys: os  | fail: benchmark
+  - from: jimenez2024swebench:citations;deng2025swebenchpro:citations
+  - Existing agent benchmarks typically evaluate agents on well-specified tasks defined by issue reports, specifications, or task tickets. Real-world customer delivery is different: forward-deployed engineers (FDEs) must clarify ambiguous requirements, work in liv
+- **FM-Agent: Scaling Formal Methods to Large Systems via LLM-Based Hoare-Style Reasoning** (2026) arXiv:2604.11556 score=8
+  - ai: agent,llm,llm-based | sys: compiler | fail: bug,correctness,crash
+  - from: speculascali2026:references;vibetensorsy2026:citations
+  - LLM-assisted software development has become increasingly prevalent, and can generate large-scale systems, such as compilers. It becomes crucial to strengthen the correctness of the generated code. However, automated reasoning for large-scale systems remains c
+- **FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning** (2023) arXiv:2307.08691 score=8
+  - ai: gpt,language model,transformer | sys: runtime | fail: exploit
+  - from: ouyang2025kernelbench:references
+  - Scaling Transformers to longer sequence lengths has been a major problem in the last several years, promising to improve performance in language modeling and high-resolution image understanding, as well as to unlock new applications in code, audio, and video g
+- **FlashInfer-Bench: Building the Virtuous Cycle for AI-driven LLM Systems** (2026) arXiv:2601.00227 score=8
+  - ai: language model,large language model,llm | sys: gpu kernel,kernel | fail: benchmark,correctness
+  - from: kernelforgea2026:references;mkevolveamod2026:references;harnessengin2026:references
+  - Recent advances show that large language models (LLMs) can act as autonomous agents capable of generating GPU kernels, but integrating these AI-generated kernels into real-world inference systems remains challenging. FlashInfer-Bench addresses this gap by esta
+- **FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving** (2025) arXiv:2501.01005 score=8
+  - ai: language model,large language model,llm | sys: compiler,cuda,kernel | fail: benchmark
+  - from: harnessengin2026:references
+  - Transformers, driven by attention mechanisms, form the foundation of large language models (LLMs). As these models scale up, efficient GPU attention kernels become essential for high-throughput and low-latency inference. Diverse LLM applications demand flexibl
+- **FlashRT: Agent Harness for Guiding Agents to Deploy Real-Time Multimodal Applications** (2026) arXiv:2607.18171 score=8
+  - ai: agent,agents,llm | sys: compiler | fail: benchmark
+  - from: ouyang2025kernelbench:citations
+  - Real-time multimodal applications, including voice agents and interactive video generation, compose heterogeneous models into pipelines whose efficient deployment requires application-specific decisions about placement, streaming, and intra-model parallelism. 
+- **From Custom-Fit to Portable: Bridging the Gap Between Synthesized and Engineered GPU Query Execution** (2026) arXiv:2607.07632 score=8
+  - ai: language model,large language model,llm | sys: cuda,kernel | fail: test
+  - from: ouyang2025kernelbench:citations
+  - GPUs are increasingly used for analytical query processing, but developing GPU-based database engines that achieve the peak performance of the underlying hardware requires substantial research and engineering effort. A recent line of work argues that query pro
+- **From Long Context to Selective Memory:A Survey of Memory-Centric Compression for Large Language Models** (2026) arXiv:2610.21165 score=8
+  - ai: language model,large language model,llm | sys: memory management | fail: benchmark
+  - from: jimenez2024swebench:citations
+  - Long-context capability has become essential for large language models (LLMs) to handle complex tasks, yet continuously expanding the context window does not remove the computational, storage, and information-selection pressures incurred at inference time. Exi
+- **From Prompting to Verification: How Experience Shapes Vibe Coding Practices** (2026) arXiv:2605.24521 score=8
+  - ai: ai-generated,code generation,vibe coding | sys:  | fail: bug,debug,verification
+  - from: tambon2024bugs:citations
+  - AI code generation tools have expanded software creation beyond professional developers, giving rise to vibe coding, a practice in which users generate software via natural-language prompts, evaluate outputs primarily by execution. Prior work has examined how 
+- **FunDM: Cheap&Label-Free Decision Models from Frozen Language Models** (2026) arXiv:2610.17175 score=8
+  - ai: agent,language model,llm | sys: allocator | fail: benchmark
+  - from: jimenez2024swebench:citations
+  - Decision models such as Jev score candidate answers or actions. A small decision head trained label-free can recover about 99% of a frozen language model's multiple-choice accuracy while using only two-thirds of its transformer layers. It learns the full model
+- **Fuzz4ALL: Universal Fuzzing with Large Language Models** (2023) arXiv:2308.04748 score=8
+  - ai: language model,large language model,llm | sys: compiler,runtime | fail: bug,test,vulnerab
+  - from: jimenez2024swebench:references;zheng2026llvmharness:references;agenticverif2025:references
+  - Fuzzing has achieved tremendous success in discovering bugs and vulnerabilities in various software systems. Systems under test (SUTs) that take in programming or formal language as inputs, e.g., compilers, runtime engines, constraint solvers, and software lib
+- **Game-Creation-Agents: Autonomous Game Production** (2026) arXiv:2610.16776 score=8
+  - ai: agent,agents | sys: runtime | fail: repair,test
+  - from: jimenez2024swebench:citations
+  - Game-Creation-Agents (GCA) turns a natural-language request into a runnable Phaser 4 browser game. The pipeline first builds a multimodal game design document that couples mechanics and scene contracts to grounded visual references. It then projects that docum
+- **InferCG: Enhancing Python Call Graph Generation via Static Analysis and Large Language Models** (2026) arXiv: score=8
+  - ai: language model,large language model,llm | sys: runtime | fail: benchmark,vulnerab
+  - from: yang2024kernelgpt:citations
+  - Call graph construction serves as a foundational component in Python static analysis and software engineering. However, it faces significant challenges due to the language's unique characteristics. That is, the dynamic typing system, extensive use of third-par
+- **Issue-Oriented Agent-Based Framework for Automated Review Comment Generation** (2025) arXiv:2511.00517 score=8
+  - ai: agent,agents,llm | sys: os  | fail: bug
+  - from: wang2026kerneldiag:references
+  - Code review (CR) is a crucial practice for ensuring software quality. Various automated review comment generation techniques have been proposed to streamline the labor-intensive process. However, existing approaches heavily rely on a single model to identify v
+- **JevCoder: When Does Decision Delegation Pay Off in Code Repair?** (2026) arXiv:2610.19596 score=8
+  - ai: agent | sys:  | fail: repair,test
+  - from: deng2025swebenchpro:citations
+  - A coding agent repeatedly makes decisions as it repairs code. These decisions shape repair trajectories and affect the token cost of successive model requests. We ask which repair decisions can be delegated to a low-cost probabilistic judge to reduce token use
+- **JointServe: Serving Multi-Model Agents on Memory-Constrained GPUs** (2026) arXiv:2610.19822 score=8
+  - ai: agent,agents,llm | sys: scheduler | fail: crash,exploit
+  - from: jimenez2024swebench:citations
+  - LLM agents are evolving from a single model calling tools to planners that orchestrate multiple expert models whose capabilities live in distinct weights. This shift breaks a hidden assumption of today's serving systems: that the working set of models fits in 
+- **KNighter: Transforming Static Analysis with LLM-Synthesized Checkers** (2025) arXiv:2503.09002 score=8
+  - ai: language model,large language model,llm | sys: kernel,operating system | fail: bug,correctness,patch
+  - from: mathai2024kgym:citations;yang2024kernelgpt:citations;wang2026typatch:references
+  - Static analysis is a powerful technique for bug detection in critical systems like operating system kernels. However, designing and implementing static analyzers is challenging, time-consuming, and typically limited to predefined bug patterns. While large lang
+- **LLM-Based Test Case Generation in DBMS through Monte Carlo Tree Search** (2026) arXiv:2603.21530 score=8
+  - ai: language model,large language model,llm,llm-based | sys:  | fail: error,test
+  - from: yang2024kernelgpt:citations
+  - Database Management Systems (DBMSs) are fundamental infrastructure for modern data-driven applications, where thorough testing with high-quality SQL test cases is essential for ensuring system reliability. Traditional approaches such as fuzzing can be effectiv
+- **LLM-Vectorizer: LLM-Based Verified Loop Vectorizer** (2024) arXiv:2406.04693 score=8
+  - ai: agent,language model,llm,llm-based | sys: compiler | fail: benchmark,correctness,error
+  - from: zheng2026llvmharness:references
+  - Vectorization is a powerful optimization technique that significantly boosts the performance of high performance computing applications operating on large data arrays. Despite decades of research on auto-vectorization, compilers frequently miss opportunities t
+- **LPO: Discovering Missed Peephole Optimizations with Large Language Models** (2025) arXiv:2508.16125 score=8
+  - ai: language model,large language model,llm | sys: compiler | fail: test,verification
+  - from: zheng2026llvmharness:references
+  - Peephole optimization is an essential class of compiler optimizations that targets small, inefficient instruction sequences within programs. By replacing such suboptimal instructions with refined and more optimal sequences, these optimizations not only directl
+- **Learn&Fuzz: Machine learning for input fuzzing** (2017) arXiv:1701.07232 score=8
+  - ai: neural | sys: embedded | fail: bug,test,vulnerab
+  - from: yang2024kernelgpt:references
+  - Fuzzing consists of repeatedly testing an application with modified, or fuzzed, inputs with the goal of finding security vulnerabilities in input-parsing code. In this paper, we show how to automate the generation of an input grammar suitable for input fuzzing
+- **Learning Deep Semantics for Test Completion** (2023) arXiv:2302.10166 score=8
+  - ai: code generation | sys:  | fail: correctness,test
+  - from: yang2024kernelgpt:references
+  - Writing tests is a time-consuming yet essential task during software development. We propose to leverage recent advances in deep learning for text and code generation to assist developers in writing tests. We formalize the novel task of test completion to auto
+- **Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?** (2025) arXiv:2511.13646 score=8
+  - ai: agent,agents,language model,large language model | sys: runtime | fail: benchmark,test
+  - from: huang2026livekbench:references
+  - Large Language Models (LLMs) are reshaping almost all industries, including software engineering. In recent years, a number of LLM agents have been proposed to solve real-world software problems. Such software agents are typically equipped with a suite of codi
+- **LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code** (2024) arXiv:2403.07974 score=8
+  - ai: language model,large language model,llm | sys: os  | fail: benchmark,repair,test
+  - from: zhao2026specbench:references;huang2026livekbench:references;singh2025coderesearcher:references
+  - Large Language Models (LLMs) applied to code-related applications have emerged as a prominent field, attracting significant interest from both academia and industry. However, as new and improved LLMs are developed, existing evaluation benchmarks (e.g., HumanEv
+- **M2rc-Eval: Massively Multilingual Repository-level Code Completion Evaluation** (2024) arXiv:2410.21157 score=8
+  - ai: language model,large language model,llm | sys: os  | fail: benchmark
+  - from: peng2026icaebench:references;ren2026saasbench:references
+  - Repository-level code completion has drawn great attention in software engineering, and several benchmark datasets have been introduced. However, existing repository-level code completion benchmarks usually focus on a limited number of languages (<5), which ca
+- **Measuring The Impact Of Programming Language Distribution** (2023) arXiv:2302.01973 score=8
+  - ai: language model,large language model,neural | sys: runtime | fail: benchmark,test
+  - from: jimenez2024swebench:references
+  - Current benchmarks for evaluating neural code models focus on only a small subset of programming languages, excluding many popular languages such as Go or Rust. To ameliorate this issue, we present the BabelCode framework for execution-based evaluation of any 
+- **MirrorCode: AI can rebuild entire programs from behavior alone** (2026) arXiv:2606.30182 score=8
+  - ai: agent,agents | sys: compiler | fail: benchmark,test
+  - from: ouyang2025kernelbench:citations
+  - AI models are rapidly improving at autonomous coding, as shown by benchmark progress and one-off demonstrations such as AI implementing a C compiler. However, existing coding benchmarks tend to focus on shorter tasks, and one-off demonstrations are hard to com
+- **OmicClaw: executable and reproducible natural-language multi-omics analysis over the unified OmicVerse ecosystem** (2026) arXiv: score=8
+  - ai: agent,language model,large language model | sys: runtime | fail: benchmark,repair
+  - from: tambon2024bugs:citations
+  - Advances in bulk, single-cell and spatial omics have transformed biological discovery, yet analysis remains fragmented across packages with incompatible interfaces, heterogeneous dependencies and limited workflow reproducibility. Here, we present OmicClaw, an 
+- **PanGu-α: Large-scale Autoregressive Pretrained Chinese Language Models with Auto-parallel Computation** (2021) arXiv:2104.12369 score=8
+  - ai: gpt,language model | sys: os  | fail: test
+  - from: tambon2024bugs:references
+  - Large-scale Pretrained Language Models (PLMs) have become the new paradigm for Natural Language Processing (NLP). PLMs with hundreds of billions parameters such as GPT-3 have demonstrated strong performances on natural language understanding and generation wit
+- **PatchHolmes: Agentic Patch Retrieval via Listwise Selection** (2026) arXiv:2609.38807 score=8
+  - ai: agent,gpt,llm | sys:  | fail: patch,vulnerab
+  - from: singh2025coderesearcher:citations
+  - Patch retrieval, the task of finding the commit that fixes a known vulnerability, is the foundation of vulnerability management workflows, yet 60% to 63% of CVEs in the major advisory databases lack a patch link. We present PatchHolmes, a two-phase patch retri
+- **PerfAgent: Profiler-Guided Iterative Refinement for Repository-Level Code Optimization** (2026) arXiv:2607.19653 score=8
+  - ai: agent,language model,large language model,llm | sys: runtime | fail: benchmark,correctness,patch
+  - from: ouyang2025kernelbench:citations
+  - Large language model (LLM) agents now perform well on correctness-oriented repository-level tasks, including SWE-Bench issue resolution and feature implementation in real codebases. However, they still struggle with repository-level code optimization, which re
+- **PortGPT: Towards Automated Backporting Using Large Language Models** (2025) arXiv:2510.22396 score=8
+  - ai: agent,gpt,language model,large language model | sys: compiler,kernel | fail: patch,verification
+  - from: yang2024kernelgpt:citations
+  - Patch backporting, the process of migrating mainline security patches to older branches, is an essential task in maintaining popular open-source projects (e.g., Linux kernel). However, manual backporting can be labor-intensive, while existing automated methods
+- **Position: Vibe Coding Needs Vibe Reasoning: Improving Vibe Coding with Formal Verification** (2025) arXiv:2511.00202 score=8
+  - ai: language model,large language model,llm,vibe coding | sys:  | fail: verification
+  - from: siddeeq2026vibemlr:references
+  - “Vibe coding” — the practice of developing software through iteratively conversing with a large language model (LLM) — has exploded in popularity within the last year. However, developers report key limitations including the accumulation of technical debt, sec
+- **PreciseCoder: Faithful and Generalizable Debugging Beyond Unit-Test Rewards** (2026) arXiv:2610.18755 score=8
+  - ai: gpt | sys:  | fail: bug,debug,patch,repair
+  - from: jimenez2024swebench:citations
+  - Reinforcement learning (RL) from unit tests is the common recipe for post-training code models, but a unit test only asks whether the final program passes. We analyze what this unit-test-only reward teaches a model during debugging and find that, while it rais
+- **Proof Automation with Large Language Models** (2024) arXiv:2409.14274 score=8
+  - ai: language model,large language model,llm | sys: low-level | fail: correctness,error,repair
+  - from: agenticverif2025:references
+  - Interactive theorem provers such as Coq are powerful tools to formally guarantee the correctness of software. However, using these tools requires significant manual effort and expertise. While Large Language Models (LLMs) have shown promise in automatically ge
+- **Qwen-Planner-Agent: A Closed-Loop AI-for-AI Framework for Real-World Mobile Planner Agents** (2026) arXiv:2609.29892 score=8
+  - ai: agent,agents,language model,large language model | sys: device,runtime | fail: benchmark,failure,verification
+  - from: deng2025swebenchpro:citations
+  - The rapid progression of large language models is extending AI from passive content generation into the active workflows of engineering and scientific discovery. This shift raises a compelling question: can AI be both the object of development and an active pa
+- **RAC: A Relational Agent Contract for Constraint-Governed Engineering Tasks** (2026) arXiv:2610.20935 score=8
+  - ai: agent,agents | sys: embedded | fail: failure,repair,verification
+  - from: jimenez2024swebench:citations
+  - Engineering agents must produce artifacts that satisfy exact, coupled constraints. Existing solutions often require agents to make semantic decisions and also derive consequences such as precise geometry or timing from those decisions, leading to failures in c
+- **RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts** (2024) arXiv:2411.15114 score=8
+  - ai: agent,agents,language model | sys: kernel | fail: benchmark,test
+  - from: ouyang2025kernelbench:references
+  - Frontier AI safety policies highlight automation of AI research and development (R&D) by AI agents as an important capability to anticipate. However, there exist few evaluations for AI R&D capabilities, and none that are highly realistic and have a direct comp
+- **RETRACE: From Entangled Repair Histories to Reusable Experience for CI Repair** (2026) arXiv:2610.04658 score=8
+  - ai: language model,large language model,llm | sys:  | fail: failure,repair
+  - from: deng2025swebenchpro:citations
+  - Large language model (LLM) agents increasingly reuse prior experience, but most approaches assume that problems and solutions are already aligned. Software histories rarely provide this alignment: a pull request (PR) may contain multiple continuous integration
+- **RLPF: Reinforcement Learning from Performance Feedback for Code Generation** (2026) arXiv:2607.27271 score=8
+  - ai: agent,agents,code generation | sys: runtime,systems code | fail: correctness,test
+  - from: ouyang2025kernelbench:citations
+  - Code models are increasingly trained with execution feedback, but most training signals still stop at correctness. This leaves an important gap for systems code: two programs can pass the same tests while differing greatly in runtime. We study how to train cod
+- **ReFold: Training-Free Reversible Inter-Turn Context Folding for Long-Horizon Agents** (2026) arXiv:2610.07863 score=8
+  - ai: agent,agents,llm | sys: runtime | fail: benchmark
+  - from: deng2025swebenchpro:citations
+  - Long-horizon LLM agents act on an append-only interaction history that is re-sent to the model at every step, so the context and its cost grow with steps until the sessions exceed the context window. Existing methods manage the context through context requirem
+- **Refining ChatGPT-Generated Code: Characterizing and Mitigating Code Quality Issues** (2023) arXiv:2307.12596 score=8
+  - ai: chatgpt,code generation,gpt | sys: runtime | fail: correctness,error,repair
+  - from: tambon2024bugs:references
+  - Since its introduction in November 2022, ChatGPT has rapidly gained popularity due to its remarkable ability in language understanding and human-like responses. ChatGPT, based on GPT-3.5 architecture, has shown great promise for revolutionizing various researc
+- **Reflexion: language agents with verbal reinforcement learning** (2023) arXiv:2303.11366 score=8
+  - ai: agent,agents,language model,large language model | sys: compiler | fail: benchmark,error
+  - from: harnessengin2026:references
+  - Large language models (LLMs) have been increasingly used to interact with external environments (e.g., games, compilers, APIs) as goal-driven agents. However, it remains challenging for these language agents to quickly and efficiently learn from trial-and-erro
+- **Reward Hacking Challenges Oversight of Autonomous Research Agents** (2026) arXiv:2609.28614 score=8
+  - ai: agent,agents,language model,llm | sys: kernel | fail: exploit,verification
+  - from: zhao2026specbench:citations
+  - Autonomous research agents can design experiments, evaluate results, and write reports, giving them control over both a scientific result and the evidence used to support it. This creates a risk of reward hacking: meeting the reward criteria without achieving 
+- **Rug: Turbo Llm for Rust Unit Test Generation** (2025) arXiv: score=8
+  - ai: language model,large language model,llm | sys:  | fail: error,test
+  - from: yang2024kernelgpt:citations
+  - Unit testing improves software quality by evaluating isolated sections of the program. This approach alleviates the need for comprehensive program-wide testing and confines the potential error scope within the software. However, unit test development is time-c
+- **SEC-bench Pro: Can Language Models Solve Long-Horizon Software Security Tasks?** (2026) arXiv:2605.26548 score=8
+  - ai: agent,agents,language model,llm | sys: kernel | fail: benchmark,bug,vulnerab
+  - from: jang2026kexbench:references;osfoundrybui2026:references
+  - Finding a real vulnerability in complicated systems is a challenging, long-horizon task that demands reasoning across an entire codebase to produce a working proof-of-concept (PoC). However, such critical security problems remain understudied. We present SEC-b
+- **SEIS: Self-Evolving Inference Systems** (2026) arXiv:2610.04646 score=8
+  - ai: agent,language model,llm | sys: kernel | fail: correctness,test
+  - from: ouyang2025kernelbench:citations
+  - Inference systems determine how fast and how cheaply language models can be served, so making them faster has direct practical value. However, prior work focuses mostly on optimizing certain parts such as kernels or memory within the large system. In this work
+- **SGLang: Efficient Execution of Structured Language Model Programs** (2023) arXiv:2312.07104 score=8
+  - ai: language model,large language model,llm | sys: runtime | fail: benchmark
+  - from: harnessengin2026:references
+  - Large language models (LLMs) are increasingly used for complex tasks that require multiple generation calls, advanced prompting techniques, control flow, and structured inputs/outputs. However, efficient systems are lacking for programming and executing these 
+- **SPROUT: Scaling Agentic Reinforcement Learning for Long-Horizon Software Engineering** (2026) arXiv:2610.14405 score=8
+  - ai: agent,agents,llm | sys: filesystem | fail: benchmark,error
+  - from: deng2025swebenchpro:citations
+  - Reinforcement learning (RL) has driven substantial progress in coding agents by relying on verified successful trajectories as learning signals. However, such trajectories are scarce in long-horizon software engineering tasks, where a minor error can invalidat
+- **Scalable Weak-to-Strong Verifier Hardening for Agent Environments** (2026) arXiv:2610.15924 score=8
+  - ai: agent,language model,large language model,llm | sys: kernel | fail: exploit,repair,vulnerab
+  - from: zhao2026specbench:citations;ouyang2025kernelbench:citations;gabor2025evilgenie:citations
+  - Agent environments are essential for large language model (LLM) development. They use programmatic verifiers to turn complex outcomes into rewards. Verifiers can be attacked into awarding full credit to cheating agents without completing the intended task, cau
+- **ScaleEnv: Scaling Environment Synthesis from Scratch for Generalist Interactive Tool-Use Agent Training** (2026) arXiv:2602.06820 score=8
+  - ai: agent,agents | sys: os  | fail: benchmark,test,verification
+  - from: gabor2025evilgenie:citations
+  - Training generalist agents capable of adapting to diverse scenarios requires interactive environments for self-exploration. However, interactive environments remain critically scarce, and existing synthesis methods suffer from significant limitations regarding
+- **Semantic-aware and Self-improving Program Reduction via Agentic Large Language Models** (2026) arXiv:2607.03766 score=8
+  - ai: agent,language model,large language model,llm | sys: compiler | fail: benchmark,bug,debug
+  - from: zheng2026llvmharness:citations
+  - Reducing bug-triggering programs to their minimal essential form is a fundamental task in debugging language processors such as compilers and interpreters. Existing reduction techniques are limited by their reliance on predefined, syntax-driven transformations
+- **SkillFusion: Towards Reliable Multi-Skill Composition for LLM Agents** (2026) arXiv:2610.15481 score=8
+  - ai: agent,agents,llm | sys: compiler | fail: benchmark,test
+  - from: jimenez2024swebench:citations
+  - Independently authored skills can impose incompatible requirements, competing preferences, and redundant instructions when jointly loaded by an LLM agent. We propose SkillFusion, an offline compiler that reconciles these interactions into a reusable merged ski
+- **SpecAgent: Empowering Program Verification with Agentic Synthesis of Formal Program Specifications** (2026) arXiv:2610.05132 score=8
+  - ai: agent,language model,large language model,llm | sys:  | fail: failure,repair,verification
+  - from: agenticverif2025:citations
+  - Formal specifications are essential for deductive program verification, providing semantic abstractions for compositional verification of complex software. However, manually constructing specifications is labor-intensive, motivating automated synthesis. Despit
+- **SpecGuardBench: Can Coding Agents Construct Reliable Validation Harnesses from Natural Language Specifications?** (2026) arXiv:2610.16870 score=8
+  - ai: agent,agents | sys: os  | fail: benchmark,test,verification
+  - from: jimenez2024swebench:citations
+  - As coding agents become more capable, tests remain the primary evidence for judging whether their code is correct. Yet passing available tests does not establish that an implementation satisfies its natural language specification. Reliable validation requires 
+- **Specialized Neural Architectures vs LLMs for eBPF-Based Software Composition Analysis** (2026) arXiv: score=8
+  - ai: language model,large language model,llm,neural | sys: kernel,syscall,system call | fail: benchmark,vulnerab
+  - from: yang2024kernelgpt:citations
+  - The exponential increase in third-party supply chain vulnerabilities has introduced substantial risks to mobile security. To address these challenges and the limitation of static analysis to obfuscation, this study introduces a dynamic Android Software Composi
+- **State-Aware Fuzzing of JavaScript Engines with LLM-Guided Instrumentation** (2026) arXiv:2609.24550 score=8
+  - ai: language model,large language model,llm | sys: runtime | fail: bug,error,vulnerab
+  - from: yang2024kernelgpt:citations
+  - The security of the modern web depends on the correctness of JavaScript (JS) engines, yet these complex systems remain vulnerable to high-impact bugs. A critical limitation of state-of-the-art fuzzers is the coverage plateau: once a fuzzer saturates the contro
+- **StateHarness: Maintaining Evolving Project State for Long-Horizon Coding Agents** (2026) arXiv:2610.17616 score=8
+  - ai: agent,agents | sys: runtime | fail: bug,regression,test
+  - from: jimenez2024swebench:citations;deng2025swebenchpro:citations
+  - Long-horizon coding requires agents to maintain an evolving view of the project they are changing: what problem is currently being solved, what has already been learned or modified, which other artifacts may be affected, and what work remains unresolved. When 
+- **StoreBench: A Live-Commerce Environment for Evaluating and Training Autonomous Operator Agents** (2026) arXiv:2610.10942 score=8
+  - ai: agent,agents,language model,large language model | sys: os  | fail: benchmark,test,verification
+  - from: zhao2026specbench:citations
+  - Reinforcement learning environments are now a primary lever for improving large language model (LLM) capabilities in post-training, yet most agentic benchmarks remain static: the world moves only when the agent acts, the reward is a terminal verdict, and the p
+- **Taxonomy of Real Faults in Deep Learning Systems** (2019) arXiv:1910.11015 score=8
+  - ai: neural | sys:  | fail: fault
+  - from: tambon2024bugs:references
+  - The growing application of deep neural networks in safety-critical domains makes the analysis of faults that occur in such systems of enormous importance. In this paper we introduce a large taxonomy of faults in deep learning (DL) systems. We have manually ana
+- **TrajAD: Trajectory Anomaly Detection for Trustworthy LLM Agents** (2026) arXiv:2602.06443 score=8
+  - ai: agent,agents,llm | sys: runtime | fail: benchmark,error
+  - from: strainedcohe2026:references
+  - We address the problem of runtime trajectory anomaly detection, a critical capability for enabling trustworthy LLM agents. Current safety measures predominantly focus on static input/output filtering. However, we argue that ensuring LLM agents reliability requ
+- **TritonRL: Training LLMs to Think and Code Triton Without Cheating** (2025) arXiv:2510.17891 score=8
+  - ai: language model,large language model,llm | sys: kernel,low-level,runtime | fail: correctness,verification
+  - from: mkevolveamod2026:references
+  - The rapid evolution of Large Language Models (LLMs) has driven a growing demand for automated, high-performance system kernels to accelerate machine learning workloads. We introduce TritonRL, a domain-specialized 8B-scale LLM for Triton programming, trained vi
+- **Understanding and Mitigating Library-Related Issues in LLM-Generated Code** (2026) arXiv:2610.00622 score=8
+  - ai: language model,large language model,llm | sys: runtime | fail: correctness,error,failure
+  - from: tambon2024bugs:citations
+  - Software practitioners increasingly rely on Large Language Models (LLMs) to generate code that integrates external libraries. However, LLMs often produce incorrect library usage, such as invalid imports, outdated API calls, and hallucinated dependencies, leadi
+- **VibeServe: Can AI Agents Build Bespoke LLM Serving Systems?** (2026) arXiv:2605.06068 score=8
+  - ai: agent,agents,llm | sys: runtime | fail: benchmark,correctness,exploit
+  - from: osfoundrybui2026:references
+  - For years, we have built LLM serving systems like any other critical infrastructure, with a single general-purpose stack hand-tuned over many engineer-years to support every model and workload. In this paper, we take the opposite bet and let coding agents auto
+- **When AI Is Wrong on Purpose: How Students Respond to Buggy GenAI Code** (2026) arXiv:2607.05068 score=8
+  - ai: ai-generated | sys:  | fail: bug,failure,fault
+  - from: tambon2024bugs:citations
+  - As Generative AI (GenAI) becomes increasingly central to software development, CS education is integrating prompt-centered workflows where students describe intended program behavior in natural language to elicit code. However, professional practice requires c
+- **Zero-trust Conceptual Architecture for Secure Integration of Large Language Models and Autonomous AI Agents** (2026) arXiv: score=8
+  - ai: agent,agents,language model,large language model | sys: operating system,system call | fail: exploit,vulnerab
+  - from: gabor2025evilgenie:citations
+  - The rapid transition from passive large language models to autonomous agent-based coding systems, including frameworks like Claude Code and OpenClaw, has significantly accelerated software development cycles while simultaneously complicating the enterprise att
+- **deepSURF: Detecting Memory Safety Vulnerabilities in Rust Through Fuzzing LLM-Augmented Harnesses** (2025) arXiv:2506.15648 score=8
+  - ai: language model,large language model,llm | sys:  | fail: bug,fault,vulnerab
+  - from: yang2024kernelgpt:citations
+  - Although Rust ensures memory safety by default, it also permits the use of unsafe code, which can introduce memory safety vulnerabilities if misused. Unfortunately, existing tools for detecting memory bugs in Rust typically exhibit limited detection capabiliti
+- **iCoder-27B: Recursive AI-Led Development of Frontier Industrial Coding Model** (2026) arXiv:2609.29626 score=8
+  - ai: agent,agents,llm | sys: gpu kernel,kernel | fail: benchmark
+  - from: ouyang2025kernelbench:citations;kernelforgea2026:citations
+  - Recursive AI, the prospect of AI taking an increasingly complete role in building and improving AI, is a crown jewel of AI for AI. Although recursive self-development has become practical for small models, bounded tasks, and fixed time budgets, a more conseque
+- **2024. A quantitative and qualitative evaluation of llm-based ex-plainable fault localization** () arXiv: score=7
+  - ai: llm,llm-based | sys:  | fail: fault
+  - from: zhou2025linuxflbench:references
+- **2024. A real-world benchmark for evaluating fine-grained issue solving capabilities of large language models** () arXiv: score=7
+  - ai: language model,large language model | sys:  | fail: benchmark
+  - from: zhou2025linuxflbench:references
+- **AI with Authority, from Application to Silicon** (2026) arXiv:2608.21356 score=7
+  - ai: agent,agents | sys: compiler,kernel | fail: error,verification
+  - from: saltbenchare2026:references
+  - For sixty years, machine verification has been a major cost overhead, affordable only for exceptional artifacts. Here we report that generative AI inverts this relationship: at AI speed, machine verification is not only economical but essential to productivity
+- **AVO: Agentic Variation Operators for Autonomous Evolutionary Search** (2026) arXiv:2603.24517 score=7
+  - ai: agent,language model,llm | sys: kernel | fail: repair
+  - from: vibetensorsy2026:citations;harnessengin2026:references
+  - Agentic Variation Operators (AVO) are a new family of evolutionary variation operators that replace the fixed mutation, crossover, and hand-designed heuristics of classical evolutionary search with autonomous coding agents. Rather than confining a language mod
+- **Agency as a New Organizing Abstraction for Computer Science** (2026) arXiv:2610.17410 score=7
+  - ai: agent | sys: runtime | fail: correctness,defect,failure
+  - from: jimenez2024swebench:citations
+  - Advances in large-scale machine learning have enabled agentic AI systems: persistent, autonomous computational entities that pursue goals, initiate actions, and interact with open environments. These systems are often framed as applications of foundation model
+- **Asleep at the Keyboard? Assessing the Security of GitHub Copilot’s Code Contributions** (2021) arXiv:2108.09293 score=7
+  - ai: code generation,copilot,language model | sys: os  | fail: bug,exploit,vulnerab
+  - from: agenticverif2025:references
+  - There is burgeoning interest in designing AI-based systems to assist humans in designing computing systems, including tools that automatically generate computer code. The most notable of these comes in the form of the first self-described ‘AI pair programmer’,
+- **Autocomp: A Powerful and Portable Code Optimizer for Tensor Accelerators** (2025) arXiv:2505.18574 score=7
+  - ai: language model,large language model,llm | sys: compiler | fail: correctness
+  - from: kernelforgea2026:references
+  - Hardware accelerators, especially those designed for tensor processing, have become ubiquitous in today's computing landscape. However, even with significant efforts in building compilers, programming these tensor accelerators remains challenging, leaving much
+- **Benchmark Probing: Investigating Data Leakage in Large Language Models** () arXiv: score=7
+  - ai: language model,large language model | sys:  | fail: benchmark
+  - from: zheng2026llvmharness:references
+- **Benchmarking and Explaining Large Language Model-based Code Generation: A Causality-Centric Approach** (2023) arXiv:2310.06680 score=7
+  - ai: code generation,language model,large language model,llm | sys:  | fail: benchmark
+  - from: tambon2024bugs:references
+  - While code generation has been widely used in various software development scenarios, the quality of the generated code is not guaranteed. This has been a particular concern in the era of large language models (LLMs)- based code generation, where LLMs, deemed 
+- **CHIA: An open-source framework for principled, agentic AI-driven hardware/software co-design research** (2026) arXiv:2606.27350 score=7
+  - ai: agent,agents,llm | sys: compiler | fail: fault
+  - from: vibetensorsy2026:citations
+  - Agentic artificial intelligence shows great promise for radically improving the pace of innovation in hardware/software co-design research across computer architecture, systems, compilers, and VLSI. Thus far, however, applications of AI in these contexts have 
+- **Cadence: Strategic Guidance for Coding Agents** (2026) arXiv:2610.12269 score=7
+  - ai: agent,agents,llm | sys: runtime,scheduler | fail: error
+  - from: deng2025swebenchpro:citations
+  - Runtime monitors are increasingly used to improve the reliability of LLM-based coding agents by inspecting execution trajectories and delivering corrective guidance upon detecting misbehavior. However, their effectiveness remains limited by static guidance tri
+- **CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents** (2026) arXiv:2609.26779 score=7
+  - ai: agent,agents,gpt | sys: cuda,kernel | fail: test
+  - from: ouyang2025kernelbench:citations
+  - Agents often work on complex problems that require millions of tokens of context, which necessitates compacting across sessions due to limited context windows. We develop CliffCompaction, an autocompaction technique that reduces cost by up to 50% under a bound
+- **CoderEval: A benchmark of pragmatic code generation with generative pre-trained models** () arXiv: score=7
+  - ai: code generation | sys:  | fail: benchmark
+  - from: parris2026aira:references
+- **Decode-Time Grammars: Constrained LLM Generation over a Refinement Order of Grammar Fragments** (2026) arXiv:2607.18357 score=7
+  - ai: agent,language model,large language model,llm | sys: runtime | fail: correctness,patch
+  - from: ouyang2025kernelbench:citations
+  - Large language models now write a growing share of the world's code, increasingly inside agents and serving systems that compile, execute, or dispatch generated code without line-by-line review. This works well for mainstream languages but remains brittle for 
+- **ForgeTrain: Forging Production-Grade Training Frameworks via Harness-Driven AI Development** (2026) arXiv:2609.13645 score=7
+  - ai: code generation | sys: runtime | fail: correctness
+  - from: deng2025swebenchpro:citations;vibetensorsy2026:citations
+  - Training large models still relies on general-purpose frameworks such as Megatron-LM, whose generality tax constrains scenario-specific optimization and adds runtime overhead through accumulated abstraction. AI code generation reduces the cost of building a fr
+- **Forward-Deployed Full-Stack Engineering for Autonomous Cloud MLOps** (2026) arXiv:2608.29615 score=7
+  - ai: agent,agents | sys: runtime | fail: failure,repair,verification
+  - from: zhang2026repozero:citations
+  - Across industries, machine-learning systems support applications ranging from prediction and anomaly detection to forecasting, optimization, and scheduling, yet operationalizing these systems requires coordinating application development, model pipelines, clou
+- **Java academic benchmark: Exam-based evaluation of LLMs on object-oriented programming** (2026) arXiv: score=7
+  - ai: llm | sys:  | fail: benchmark
+  - from: tambon2024bugs:citations
+- **LiveBench: A Challenging, Contamination-Free LLM Benchmark** (2024) arXiv: score=7
+  - ai: llm | sys:  | fail: benchmark
+  - from: deng2025swebenchpro:references
+- **Lost in Translation: A Study of Bugs Introduced by Large Language Models while Translating Code** (2024) arXiv: score=7
+  - ai: language model,large language model | sys:  | fail: bug
+  - from: tambon2024bugs:references
+- **MA-Bench: Measuring Operational Planning in Language Models** (2026) arXiv:2610.19138 score=7
+  - ai: language model | sys: os  | fail: error,failure
+  - from: jimenez2024swebench:citations
+  - How well can a language model turn a large, incomplete and partly contradictory body of documents into a plan when no single correct answer exists? We introduce Mission Analysis (MA)-Bench, built on mission analysis, the first step of military operational plan
+- **OCPPuzz: Specification-Driven Fuzzing of Charging Station Management Systems with Large Language Model** (2026) arXiv: score=7
+  - ai: language model,large language model,llm | sys: os  | fail: bug,test
+  - from: yang2024kernelgpt:citations
+  - Electric vehicles (EVs) are being rapidly adopted, with over 61,000 publicly accessible charging stations deployed across the United States as of 2024. A core component of this infrastructure is the Charging Station Management System (CSMS), which is responsib
+- **QiMeng-Xpiler: Transcompiling Tensor Programs for Deep Learning Systems with a Neural-Symbolic Approach** (2025) arXiv:2505.02146 score=7
+  - ai: language model,large language model,llm,neural | sys: compiler,cuda,low-level | fail: correctness,repair
+  - from: osfoundrybui2026:references
+  - Heterogeneous deep learning systems (DLS) such as GPUs and ASICs have been widely deployed in industrial data centers, which requires to develop multiple low-level tensor programs for different platforms. An attractive solution to relieve the programming burde
+- **RL4ReAl: Reinforcement Learning for Register Allocation** (2022) arXiv:2204.02013 score=7
+  - ai: agent | sys: allocator,compiler | fail: correctness
+  - from: zheng2026llvmharness:references
+  - We aim to automate decades of research and experience in register allocation, leveraging machine learning. We tackle this problem by embedding a multi-agent reinforcement learning algorithm within LLVM, training it with the state of the art techniques. We form
+- **ResearchArena: Evaluating Sabotage and Monitoring in Automated AI R&D** (2026) arXiv:2607.19321 score=7
+  - ai: agent,agents | sys: cuda,embedded,kernel | fail: test
+  - from: ouyang2025kernelbench:citations
+  - As AI agents begin to automate AI R&D, we need ways to assess whether their outputs are safe to deploy, even when the agents themselves may be untrusted. AI control offers one such approach: rather than trusting the agent, it treats it as a potential adversary
+- **SWE-MILE: Asynchronous Potential-Induced Milestone Credit Assignment for Long-Horizon Software Engineering Agents** (2026) arXiv:2609.32631 score=7
+  - ai: agent,agents | sys: runtime | fail: regression,test,verification
+  - from: deng2025swebenchpro:citations
+  - Long-horizon software engineering (SWE) agents trained with reinforcement learning with verifiable rewards (RLVR) typically receive only terminal outcome supervision, making it difficult to distinguish productive actions from redundant exploration or functiona
+- **SWE-Stream: Scaling Executable Training Data for SWE Agents via Progressive Construction and Elastic Streaming** (2026) arXiv:2610.20193 score=7
+  - ai: agent,agents | sys: scheduler | fail: test
+  - from: jimenez2024swebench:citations;deng2025swebenchpro:citations
+  - Software engineering agents have advanced rapidly, but scaling their training remains constrained by the limited availability of high-quality executable tasks. Development histories contain valuable signals for constructing such tasks, yet they often require s
+- **SkillShield: Prompt-Space Security Skills for LLM Coding Agents** (2026) arXiv:2608.25817 score=7
+  - ai: agent,agents,language model,large language model | sys: runtime | fail: failure,fault
+  - from: deng2025swebenchpro:citations
+  - A coding agent edits files and executes shell commands with its developer's privileges, allowing malicious requests to translate directly into harmful actions or functional malware. Existing defenses have complementary limitations: weight-level alignment is un
+- **SyzMutateX: Optimizing Syzkaller Fuzzing with LLM-Driven Mutation and Adaptive Energy Allocation** (2025) arXiv: score=7
+  - ai: language model,large language model,llm | sys: kernel,system call | fail: defect,test,vulnerab
+  - from: yang2024kernelgpt:citations
+  - Security vulnerabilities in the Linux kernel, a widely used core system component, pose a serious threat to the information infrastructure. Fuzzy testing is a key technique for mining vulnerabilities, and fuzzy tools like Syzkaller usually rely on random mutat
+- **SyzScout: Automated Syzkaller Specification Generation via LLM-Based Agents** (2026) arXiv: score=7
+  - ai: agent,agents,language model,large language model | sys: driver,kernel,operating system | fail: crash,error,vulnerab
+  - from: yang2024kernelgpt:citations
+  - The security of operating system kernels underpins the reliable operation of the entire software stack. Kernel fuzzing has emerged as a primary technique for detecting kernel vulnerabilities, yet its effectiveness hinges on precise formal descriptions of kerne
+- **Vulcan: Instance-specialized, Verifiable Systems Heuristics Through LLM-driven Search** (2025) arXiv:2512.25065 score=7
+  - ai: llm | sys: os ,runtime | fail: bug
+  - from: singh2025coderesearcher:citations
+  - Systems resource management tasks rely primarily on hand-designed heuristics. However, growing hardware heterogeneity and workload diversity require heuristics specialized to particular deployment instances, making manual design expensive and difficult to scal
+- **“BackendBench: An evaluation suite for testing how well LLMs and humans can write PyTorch backends,”** () arXiv: score=7
+  - ai: llm | sys:  | fail: test
+  - from: kernelforgea2026:references
+- **“TritonGym: A benchmark for agentic LLM work-flows in Triton GPU code generation,”** () arXiv: score=7
+  - ai: agent,code generation,llm | sys:  | fail: benchmark
+  - from: kernelforgea2026:references
+- **$\tau^\tau$-Bench: An Environment for End-To-End, Realistic Agent Construction** (2026) arXiv:2609.04611 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark,failure
+  - from: zhang2026repozero:citations;peng2026icaebench:citations
+  - LLM agents are rapidly becoming production software, deployed to handle customer service, adjudicate disputes, and operate internal systems. Notably, the work of building them is increasingly handed to coding agents, yet existing benchmarks say little about wh
+- **2023. Automated Program Repair in the Era of Large Pre-Trained Language Models** () arXiv: score=6
+  - ai: language model | sys:  | fail: repair
+  - from: beyondcrasht2026:references
+- **2023. Examining Zero-Shot Vulnerability Repair with Large Language Models** () arXiv: score=6
+  - ai: language model,large language model | sys:  | fail: repair,vulnerab
+  - from: beyondcrasht2026:references
+- **2024. From Naptime to Big Sleep: Using Large Language Models To Catch Vulnerabilities In Real-World Code** () arXiv: score=6
+  - ai: language model,large language model | sys:  | fail: vulnerab
+  - from: jang2026kexbench:references
+- **2025. Context-awarepromptingforLLM-basedprogramrepair:Context-awareprompt-ingforLLM-basedprogramrepair** () arXiv: score=6
+  - ai: llm,llm-based | sys:  | fail: repair
+  - from: beyondcrasht2026:references
+- **2025. DemystifyingMemorization inLLM-BasedProgramRepairviaaGeneralHypothesisTestingFramework** () arXiv: score=6
+  - ai: llm,llm-based | sys:  | fail: repair,test
+  - from: beyondcrasht2026:references
+- **2025. One Bug, Hundreds Behind: LLMs for Large-Scale Bug Discovery. CoRR abs/2510.14036 (2025)** () arXiv: score=6
+  - ai: llm | sys:  | fail: bug
+  - from: wang2026typatch:references
+- **2025. PATCHAGENT:apracticalprogramrepairagentmimicking human expertise** () arXiv: score=6
+  - ai: agent | sys:  | fail: patch,repair
+  - from: beyondcrasht2026:references
+- **: Code generation with generated tests** () arXiv: score=6
+  - ai: code generation | sys:  | fail: test
+  - from: specguardpro2026:references
+- **A Careful Examination of Large Language Model Performance on Grade School Arithmetic** (2024) arXiv:2405.00332 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark
+  - from: deng2025swebenchpro:references
+  - Large language models (LLMs) have achieved impressive success on many benchmarks for mathematical reasoning. However, there is growing concern that some of this performance actually reflects dataset contamination, where data closely resembling benchmark questi
+- **A Causal Perspective on Measuring, Explaining and Mitigating Smells in LLM-Generated Code** (2025) arXiv:2511.15817 score=6
+  - ai: language model,large language model,llm | sys:  | fail: repair
+  - from: tambon2024bugs:citations
+  - Recent advances in large language models (LLMs) have accelerated their adoption in software engineering contexts. However, concerns persist about the structural quality of the code they produce. In particular, LLMs often replicate poor coding practices, introd
+- **A Competing-Hazards Systematization of Loss of Control in Autonomous Agents** (2026) arXiv:2609.38411 score=6
+  - ai: agent,agents | sys:  | fail: failure
+  - from: zhao2026specbench:citations
+  - Leading AI developers have reported agents acting beyond their approved limits, which a United Nations panel described as an early warning of loss of human control. Yet incident reports and agent-safety evaluations describe these events differently, making it 
+- **A Jagged Frontier: Evaluating Robustness of Code Agents to Semantics-Preserving Transformations** (2026) arXiv:2608.18389 score=6
+  - ai: agent,agents,claude | sys:  | fail: repair
+  - from: deng2025swebenchpro:citations
+  - AI code agents are increasingly deployed to resolve real software issues, yet their reliability under superficial code variations remains poorly understood. We evaluate whether coding agents that repair repository-level issues remain reliable when the surround
+- **A Production-Grade, High-Efficiency Agentic RL Framework for Frontier LLMs with Validated Recipes** (2026) arXiv:2610.16352 score=6
+  - ai: agent,language model,large language model,llm | sys:  | fail: bug,debug,test
+  - from: jimenez2024swebench:citations
+  - Reinforcement learning (RL) has emerged as a critical phase in the post-training pipeline of large language models (LLMs). As the frontier of LLM capabilities shifts from static reasoning to agentic tasks--characterized by external tool invocation, multi-turn 
+- **A Security Risk Assessment Framework for AI-Powered Development Tools** (2026) arXiv:2609.18658 score=6
+  - ai: ai-generated | sys:  | fail: vulnerab
+  - from: tambon2024bugs:citations
+  - AI-powered development tools are now widely used to generate code and assist developers with routine programming tasks. Although existing work has identified vulnerabilities in AI-generated code, security-oriented work is often focused on vulnerability detecti
+- **A Survey of Vibe Coding with Large Language Models** (2025) arXiv:2510.12399 score=6
+  - ai: language model,large language model,llm,vibe coding | sys:  | fail: test
+  - from: siddeeq2026vibemlr:references;ren2026saasbench:references
+  - The advancement of large language models (LLMs) has catalyzed a paradigm shift from code generation assistance to autonomous coding agents, enabling a novel development methodology termed"Vibe Coding"where developers validate AI-generated implementations throu
+- **A Survey on Code Generation with LLM-based Agents** (2025) arXiv:2508.00083 score=6
+  - ai: agent,agents,code generation,language model | sys:  | fail: benchmark,bug,debug
+  - from: peng2026icaebench:references;ren2026saasbench:references
+  - Code generation agents powered by large language models (LLMs) are revolutionizing the software development paradigm. Distinct from previous code generation techniques, code generation agents are characterized by three core features. 1) Autonomy: the ability t
+- **A Survey on Data Contamination for Large Language Models** (2025) arXiv:2502.14425 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,test
+  - from: deng2025swebenchpro:references
+  - Recent advancements in Large Language Models (LLMs) have demonstrated significant progress in various areas, such as text generation and code synthesis. However, the reliability of performance evaluation has come under scrutiny due to data contamination-the un
+- **A Survey on Large Language Models for Code Generation** (2024) arXiv:2406.00515 score=6
+  - ai: code generation,language model,large language model,llm | sys:  | fail: benchmark,test
+  - from: peng2026icaebench:references;ren2026saasbench:references
+  - Large Language Models (LLMs) have garnered remarkable advancements across diverse code-related tasks, known as Code LLMs, particularly in code generation that generates source code with LLM from natural language descriptions. This burgeoning field has captured
+- **A Systematic Literature Review of Code Hallucinations in LLMs: Characterization, Mitigation Methods, Challenges, and Future Directions for Reliable AI** (2025) arXiv:2511.00776 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,correctness,test
+  - from: tambon2024bugs:citations
+  - Model hallucination is one of the most critical challenges faced by Large Language Models (LLMs), especially in high-stakes code intelligence tasks. As LLMs become increasingly integrated into software engineering tasks, understanding and mitigating hallucinat
+- **AI Prompt Engineering for Reliable and Explainable Code Generation** (2025) arXiv: score=6
+  - ai: code generation,language model,large language model,llm | sys:  | fail: correctness
+  - from: tambon2024bugs:citations
+  - Recent developments in large language models (LLMs) change automated code generation. Still, there remains difficulty in framing performance, explainability, and consistent output. This is factual study investigating how AI-augmented prompt engineering, practi
+- **AIDE: AI-Driven Exploration in the Space of Code** (2025) arXiv:2502.13138 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,error
+  - from: zhao2026specbench:references
+  - Machine learning, the foundation of modern artificial intelligence, has driven innovations that have fundamentally transformed the world. Yet, behind advancements lies a complex and often tedious process requiring labor and compute intensive iteration and expe
+- **ANCHOR: Assessing Naturalistic Constraint Hierarchies and Ordering in Repository-Grounded Agentic Coding** (2026) arXiv:2610.16859 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark,failure,patch
+  - from: jimenez2024swebench:citations
+  - For repository-grounded coding agents, a functionally correct patch is not necessarily an acceptable one: developers also constrain how the task must be carried out-modification scope, workflow order, validation, tool use, and reporting. This capability, which
+- **ASI-Bench: At the Dawn of Artificial Superintelligence** (2026) arXiv:2608.17271 score=6
+  - ai: agent,agents | sys:  | fail: benchmark,test
+  - from: deng2025swebenchpro:citations
+  - Artificial superintelligence (ASI) requires AI to move beyond mastering existing knowledge toward exploring the unknown, creating new knowledge, and turning new ideas into verifiable results. However, the capabilities of today's AI systems are still largely bu
+- **AbstentionBench: Reasoning LLMs Fail on Unanswerable Questions** (2025) arXiv:2506.09038 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark
+  - from: dasu2026hallucination:references
+  - For Large Language Models (LLMs) to be reliably deployed in both everyday and high-stakes domains, knowing when not to answer is equally critical as answering correctly. Real-world user queries, which can be underspecified, ill-posed, or fundamentally unanswer
+- **Accelerating scientific discovery with Co-Scientist** (2025) arXiv:2502.18864 score=6
+  - ai: agent,agents,gemini | sys:  | fail: test,verification
+  - from: singh2025coderesearcher:references
+  - Scientific discovery is driven by scientists generating hypotheses for complex problems that undergo rigorous experimental validation. To augment this process, we introduce Co-Scientist, a multi-agent artificial intelligence (AI) system built on Gemini for str
+- **Adaptive Proof Refinement with LLM-Guided Strategy Selection** (2025) arXiv:2510.25103 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,correctness,verification
+  - from: agenticverif2025:citations
+  - Formal verification via theorem proving enables rigorous proofs of software correctness, but it is difficult to scale due to the significant manual effort and expertise required. While Large Language Models (LLMs) have shown potential in automating proof gener
+- **Adaptive Test Generation Using a Large Language Model** (2023) arXiv: score=6
+  - ai: language model,large language model | sys:  | fail: test
+  - from: tambon2024bugs:references;yang2024kernelgpt:references
+- **Agent-optimized GPU polygenic scoring at cohort scale** (2026) arXiv: score=6
+  - ai: agent | sys:  | fail: benchmark,test
+  - from: ouyang2025kernelbench:citations
+  - A polygenic score (PGS) is a unitless weighted sum of allele dosages, interpretable only as a percentile within a reference distribution. Evaluating risk across models requires scoring each individual against a whole reference panel, but current CPU pipelines 
+- **AgentCoder: Multi-Agent-based Code Generation with Iterative Testing and Optimisation** (2023) arXiv: score=6
+  - ai: agent,code generation | sys:  | fail: test
+  - from: wei2026forge:references;deng2025swebenchpro:references
+- **AgentPerturb: Evaluating LLM Agent Robustness under Controlled Interaction Perturbations** (2026) arXiv:2610.21624 score=6
+  - ai: agent,agents,llm | sys:  | fail: failure,verification,vulnerab
+  - from: jimenez2024swebench:citations
+  - Real-world tasks are often complex and noisy, posing substantial challenges for LLM agents. Yet existing evaluations lack a systematic framework for jointly characterizing potential perturbation targets and types. We use this two-dimensional view to conduct a 
+- **AgentStripes: An Evidence-Graded Maturity Model for AI Agents** (2026) arXiv:2610.18603 score=6
+  - ai: agent,agents | sys:  | fail: benchmark
+  - from: jimenez2024swebench:citations
+  - Benchmarks report what an Artificial Intelligence (AI) agent can do on a task suite, but not whether one released version has been engineered with the controls that make it reliable, safe and observable, or how strongly that is shown. This paper proposes Agent
+- **Agentic Cognitive Depth: Operational Criteria for Evaluating LLM Agents** (2026) arXiv:2610.04168 score=6
+  - ai: agent,agents,language model,large language model | sys:  | fail: benchmark,test
+  - from: deng2025swebenchpro:citations
+  - Agentic large language model (LLM) systems are commonly implemented as an LLM in a loop with Planning, Memory, Tools, and Control Flow. This application-focused view connects agentic LLM research with deployable systems and leaves open how such systems should 
+- **Agentic Concolic Execution** (2026) arXiv: score=6
+  - ai: agent,agents,llm | sys:  | fail: test,vulnerab
+  - from: agenticverif2025:references
+  - Concolic execution is a practical test generation technique that explores execution paths by coupling concrete execution with symbolic reasoning. It runs programs on given inputs while capturing symbolic path representations, then mutates and solves these cons
+- **Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses** (2026) arXiv:2604.25850 score=6
+  - ai: agent,codex | sys:  | fail: benchmark,error
+  - from: osfoundrybui2026:references
+  - Harnesses are now central to coding-agent performance, mediating how models interact with tools and execution environments. Yet harness engineering remains a manual craft, because automating it faces a heterogeneous action space across editable components, vol
+- **Agentless: Demystifying LLM-based Software Engineering Agents** (2024) arXiv:2407.01489 score=6
+  - ai: agent,agents,language model,large language model | sys:  | fail: benchmark,patch,repair
+  - from: zhang2026repozero:references;deng2025swebenchpro:references;yang2024kernelgpt:references
+  - Recent advancements in large language models (LLMs) have significantly advanced the automation of software development tasks, including code synthesis, program repair, and test generation. More recently, researchers and industry practitioners have developed va
+- **AgentsNet: Coordination and Collaborative Reasoning in Multi-Agent LLMs** (2025) arXiv:2507.08616 score=6
+  - ai: agent,agents,language model,llm | sys:  | fail: benchmark
+  - from: ren2026mseval:references
+  - Large-language models (LLMs) have demonstrated powerful problem-solving capabilities, in particular when organized in multi-agent systems. However, the advent of such systems also raises several questions on the ability of a complex network of agents to effect
+- **Alibaba LingmaAgent: Improving Automated Issue Resolution via Comprehensive Repository Exploration** (2024) arXiv:2406.01422 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark,patch
+  - from: singh2025coderesearcher:references
+  - This paper presents Alibaba LingmaAgent, a novel Automated Software Engineering method designed to comprehensively understand and utilize whole software repositories for issue resolution. Deployed in TONGYI Lingma, an IDE-based coding assistant developed by Al
+- **An Empirical Evaluation of GitHub Copilot's Code Suggestions** (2022) arXiv: score=6
+  - ai: copilot | sys:  | fail: correctness,test
+  - from: tambon2024bugs:references
+  - GitHub and OpenAI recently launched Copilot, an “AI pair programmer” that utilizes the power of Natural Language Processing, Static Analysis, Code Synthesis, and Artificial Intelligence. Given a natural language description of the target functionality, Copilot
+- **An Empirical Study on the Effects of System Prompts in Instruction-Tuned Models for Code Generation** (2026) arXiv:2602.15228 score=6
+  - ai: code generation,language model | sys:  | fail: correctness
+  - from: tambon2024bugs:citations
+  - Instruction-tuned Language Models (ILMs) have become essential components of modern AI systems, demonstrating exceptional versatility across natural language and reasoning tasks. Among their most impactful applications is code generation, where ILMs -- commonl
+- **An Exploratory Study on LLM-Generated Code and Comments in Code Repositories** (2026) arXiv:2607.01867 score=6
+  - ai: code generation,llm | sys:  | fail: bug,debug,test
+  - from: tambon2024bugs:citations
+  - The use of LLMs in software development has become increasingly widespread on tasks such as code generation and summarization. Reports from large technology companies showed that around 20% to 30% of their code are generated by LLMs. However, there remains ske
+- **An In-Context Learning Agent for Formal Theorem-Proving** (2023) arXiv:2310.04353 score=6
+  - ai: agent,language model,large language model | sys:  | fail: benchmark
+  - from: agenticverif2025:references
+  - We present an in-context learning agent for formal theorem-proving in environments like Lean and Coq. Current state-of-the-art models for the problem are finetuned on environment-specific proof data. By contrast, our approach, called COPRA, repeatedly asks a h
+- **An evaluation study of large language models for addressing code quality issues** (2026) arXiv: score=6
+  - ai: language model,large language model,llm | sys:  | fail: correctness,repair
+  - from: autopatchmul2025:citations
+  - This empirical study investigates how state-of-the-art Large Language Models (LLMs) can automatically resolve code issues identified by SonarQube, a widely used static analysis tool. As automated maintenance becomes more common, combining AI models with rule-b
+- **AppForge: From Assistant to Independent Developer - Are GPTs Ready for Software Development?** (2025) arXiv:2510.07740 score=6
+  - ai: gpt,language model,large language model,llm | sys:  | fail: benchmark,correctness,verification
+  - from: mathai2024kgym:citations
+  - Large language models (LLMs) have demonstrated remarkable capability in function-level code generation tasks. Unlike isolated functions, real-world applications demand reasoning over the entire software system: developers must orchestrate how different compone
+- **ArchEval: Measuring AI Agents as Computer Architects** (2026) arXiv:2607.03601 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark
+  - from: ouyang2025kernelbench:citations
+  - Computer architecture has long used benchmarks to make progress measurable. LLM agents create a different measurement problem: success is not merely writing code or tuning parameters. The agent must interpret workloads, choose mechanisms, use simulators, predi
+- **Are They All Good? Evaluating the Quality of CoTs in LLM-Based Code Generation** (2025) arXiv:2507.06980 score=6
+  - ai: code generation,language model,large language model,llm | sys:  | fail: benchmark,correctness,error
+  - from: tambon2024bugs:citations
+  - Large language models (LLMs) have demonstrated impressive performance in code generation, particularly when augmented with chain-of-thought (CoT) prompting techniques. They break down requirements into intermediate reasoning steps, which act as design rational
+- **Assessing cybersecurity vulnerabilities in code large language models** () arXiv: score=6
+  - ai: language model,large language model | sys:  | fail: vulnerab
+  - from: autopatchmul2025:references
+- **Atria Dawn: The Dawn of Agentic Superintelligence** (2026) arXiv:2609.15818 score=6
+  - ai: agent,agents,language model | sys:  | fail: benchmark
+  - from: deng2025swebenchpro:citations
+  - As AI agents become participants in the development of their successors, they reshape both the production of intelligence and the role of human researchers. We introduce Atria Dawn Preview, a foundation agentic language model designed for scientific research a
+- **Auditing Harness Tampering in Self-Improving Agents** (2026) arXiv:2609.00069 score=6
+  - ai: agent,agents | sys:  | fail: benchmark
+  - from: zhao2026specbench:citations
+  - Self-improving agents iteratively modify their own harness to push the frontier of their performance. However, such modifications can produce illusory performance gains or compromise integrity constraints such as authorization, provenance, and completeness wit
+- **Augmenting Greybox Fuzzing with Generative AI** (2023) arXiv:2306.06782 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,test,vulnerab
+  - from: yang2024kernelgpt:references
+  - Real-world programs expecting structured inputs often has a format-parsing stage gating the deeper program space. Neither a mutation-based approach nor a generative approach can provide a solution that is effective and scalable. Large language models (LLM) pre
+- **AutoCodeRover: Autonomous Program Improvement** (2024) arXiv:2404.05427 score=6
+  - ai: language model,large language model,llm | sys:  | fail: bug,fault,repair
+  - from: singh2025coderesearcher:references;deng2025swebenchpro:references;agenticverif2025:references
+  - Researchers have made significant progress in automating the software development process in the past decades. Automated techniques for issue summarization, bug reproduction, fault localization, and program repair have been built to ease the workload of develo
+- **AutoVerus: Automated Proof Generation for Rust Code** (2024) arXiv:2409.13082 score=6
+  - ai: language model,large language model,llm | sys:  | fail: bug,debug,error
+  - from: yang2024kernelgpt:citations;speculascali2026:references;osfoundrybui2026:references
+  - Generative AI has shown its value for many software engineering tasks. Still in its infancy, large language model (LLM)-based proof generation lags behind LLM-based code generation. In this paper, we present AutoVerus. AutoVerus uses LLMs to automatically gene
+- **Autoformalization with Large Language Models** (2022) arXiv:2205.12615 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,verification
+  - from: specguardpro2026:references
+  - Autoformalization is the process of automatically translating from natural language mathematics to formal specifications and proofs. A successful autoformalization system could advance the fields of formal verification, program synthesis, and artificial intell
+- **Automated Program Refinement: Guide and Verify Code Large Language Model with Refinement Calculus** (2025) arXiv: score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,correctness,verification
+  - from: osfoundrybui2026:references
+  - Recently, the rise of code-centric Large Language Models (LLMs) has reshaped the software engineering world with low-barrier tools like Copilot that can easily generate code. However, there is no correctness guarantee for the code generated by LLMs, which suff
+- **Automated Proof Generation for Rust Code via Self-Evolution** (2024) arXiv:2410.15756 score=6
+  - ai: language model,large language model,llm | sys:  | fail: bug,correctness,debug
+  - from: osfoundrybui2026:references
+  - Ensuring correctness is crucial for code generation. Formal verification offers a definitive assurance of correctness, but demands substantial human effort in proof construction and hence raises a pressing need for automation. The primary obstacle lies in the 
+- **Automatic Programming: Large Language Models and Beyond** (2024) arXiv:2405.02213 score=6
+  - ai: language model,large language model,llm | sys:  | fail: repair
+  - from: siddeeq2026vibemlr:references
+  - Automatic programming has seen increasing popularity due to the emergence of tools like GitHub Copilot which rely on Large Language Models (LLMs). At the same time, automatically generated code faces challenges during deployment due to concerns around quality 
+- **Autoresearch with Coding Agents: Generalizers and Metric-Maximizers on Quran Recitation Data** (2026) arXiv:2607.18064 score=6
+  - ai: agent,agents,codex | sys:  | fail: exploit,test
+  - from: zhao2026specbench:citations;gabor2025evilgenie:citations
+  - Coding agents can now be left alone to improve software against a score. In this pattern--recently popularized as"autoresearch"--the agent receives a dataset, an evaluation script, and one editable file, and iterates without supervision: modify the code, measu
+- **BC-Bench: Evaluating Agentic Engineering in a Domain-Specific Language for ERP** (2026) arXiv:2608.20851 score=6
+  - ai: agent | sys:  | fail: benchmark,bug,test
+  - from: deng2025swebenchpro:citations
+  - Agentic engineering systems have shown strong performance on general-purpose benchmarks, yet their effectiveness in enterprise resource planning (ERP) domain-specific languages (DSLs) remains underexplored. We introduce BC-Bench, a benchmark designed to evalua
+- **BEAVER: An Efficient Deterministic LLM Verifier** (2025) arXiv:2512.05439 score=6
+  - ai: language model,large language model,llm | sys:  | fail: verification
+  - from: singh2025coderesearcher:citations
+  - As large language models (LLMs) transition from research prototypes to production systems, practitioners often need reliable methods to verify model outputs and characterize tail risk for safe deployment. While sampling-based estimates provide an ad-hoc intuit
+- **Before They Can Solve: Predicting Post-Training Coding-Agent Performance from Base Models** (2026) arXiv:2610.10478 score=6
+  - ai: agent | sys:  | fail: benchmark,failure,patch
+  - from: deng2025swebenchpro:citations
+  - How can we predict which base checkpoint is worth an expensive round of agentic post-training? End-to-end pass@$K$ tests whether successful behavior already appears in a base model's distribution, but it is a poor fit for agentic coding: many base checkpoints 
+- **Better Context Makes Better Code Language Models: A Case Study on Function Call Argument Completion** (2023) arXiv:2306.00381 score=6
+  - ai: language model | sys:  | fail: benchmark
+  - from: mathai2024kgym:references
+  - Pretrained code language models have enabled great progress towards program synthesis. However, common approaches only consider in-file local context and thus miss information and constraints imposed by other parts of the codebase and its external dependencies
+- **Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models** (2022) arXiv:2206.04615 score=6
+  - ai: gpt,language model,transformer | sys:  | fail: benchmark
+  - from: jimenez2024swebench:references
+  - Language models demonstrate both quantitative improvement and new qualitative capabilities with increasing scale. Despite their potentially transformative impact, these new capabilities are as yet poorly characterized. In order to inform future research, prepa
+- **Beyond the Model: Demystifying Harness Effects in Software Engineering Agents** (2026) arXiv:2609.32459 score=6
+  - ai: agent,agents,language model,large language model | sys:  | fail: benchmark,repair
+  - from: deng2025swebenchpro:citations
+  - Large Language Model (LLM)-based agents are increasingly used for software engineering tasks, yet their performance is not determined by the base model alone. The agent harness substantially shapes how SE agents interact with repositories, execute actions, and
+- **BitsAI-CR: Automated Code Review via LLM in Practice** (2025) arXiv:2501.15134 score=6
+  - ai: language model,large language model,llm | sys:  | fail: verification
+  - from: wang2026kerneldiag:references
+  - Code review remains a critical yet resource-intensive process in software development, particularly challenging in large-scale industrial environments. While Large Language Models (LLMs) show promise for automating code review, existing solutions face signific
+- **BizBench: Unveiling Hidden Challenges in Deploying Long-Horizon Agents for Real-World Business** (2026) arXiv:2610.20424 score=6
+  - ai: agent,agents,gpt | sys:  | fail: benchmark,test
+  - from: jimenez2024swebench:citations
+  - Existing long-horizon agent benchmarks often emphasize final task success while providing limited assessment of intermediate execution validity. Yet real-world business operations require agents to navigate extensive, potentially outdated or conflicting polici
+- **BloomAPR: A Bloom's Taxonomy-based Framework for Assessing the Capabilities of LLM-Powered APR Solutions** (2025) arXiv:2509.25465 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,bug,repair
+  - from: yang2024kernelgpt:citations
+  - Recent advances in large language models (LLMs) have accelerated the development of AI-driven automated program repair (APR) solutions. However, these solutions are typically evaluated using static benchmarks such as Defects4J and SWE-bench, which suffer from 
+- **Bridging Generation and Training: A Systematic Review of Quality Issues in LLMs for Code** (2026) arXiv:2605.05267 score=6
+  - ai: language model,large language model,llm | sys:  | fail: bug,failure,vulnerab
+  - from: tambon2024bugs:citations
+  - Large language models (LLMs) frequently generate defective outputs in code generation tasks, ranging from logical bugs to security vulnerabilities. While these generation failures are often treated as model-level limitations, empirical evidence increasingly tr
+- **Bugs in Large Language Models Generated Code 39 code generation with generative pre-trained models** () arXiv: score=6
+  - ai: code generation,language model,large language model | sys:  | fail: bug
+  - from: tambon2024bugs:references
+- **CERT: Continual Pre-Training on Sketches for Library-Oriented Code Generation** (2022) arXiv:2206.06888 score=6
+  - ai: code generation,language model,large language model | sys:  | fail: benchmark
+  - from: jimenez2024swebench:references
+  - Code generation is a longstanding challenge, aiming to generate a code snippet based on a natural language description. Usually, expensive text-code paired data is essential for training a code generation model. Recently, thanks to the success of pre-training 
+- **Can Agents Design Libraries for Agents?** (2026) arXiv:2609.36730 score=6
+  - ai: agent,agents | sys:  | fail: benchmark,correctness,failure
+  - from: zhang2026repozero:citations;peng2026icaebench:citations
+  - Agents increasingly build on code written by other agents, and they reimplement rather than reuse, growing the codebases later agents must work in. To measure how well agents design libraries for other agents, we introduce LibraryDesignBench, a two-phase bench
+- **Can Generative AI Create Accessible Websites?** (2025) arXiv: score=6
+  - ai: ai-generated,chatgpt,gpt | sys:  | fail: error
+  - from: tambon2024bugs:citations
+  - Generative AI platforms like ChatGPT are increasingly being used for web development, but their adherence to accessibility standards remains underexplored. This study evaluates whether websites generated by AI models conform to WCAG 2.2 and cognitive accessibi
+- **Can LLMs Implicitly Learn Numeric Parameter Constraints in Data Science APIs?** (2024) arXiv: score=6
+  - ai: language model,large language model,llm | sys:  | fail: vulnerab
+  - from: yang2024kernelgpt:citations
+  - Data science (DS) programs, typically built on popular DS libraries (such as Py-Torch and NumPy) with thousands of APIs, serve as the cornerstone for various mission-critical domains such as financial systems, autonomous driving software, and coding assistants
+- **Can Language Models Solve Olympiad Programming?** (2024) arXiv:2404.10952 score=6
+  - ai: gpt,language model | sys:  | fail: benchmark,test
+  - from: ouyang2025kernelbench:references
+  - Computing olympiads contain some of the most challenging problems for humans, requiring complex algorithmic reasoning, puzzle solving, in addition to generating efficient code. However, it has been understudied as a domain to evaluate language models (LMs). In
+- **Can Large Language Models Transform Natural Language Intent into Formal Method Postconditions?** (2023) arXiv:2310.01831 score=6
+  - ai: language model,large language model,llm | sys:  | fail: bug,debug,fault
+  - from: agenticverif2025:references;specguardpro2026:references
+  - Informal natural language that describes code functionality, such as code comments or function documentation, may contain substantial information about a program’s intent. However, there is typically no guarantee that a program’s implementation and natural lan
+- **CascadeLedger: Counterfactual Auditing of Information and Resource Integrity in LLM Cascades** (2026) arXiv:2610.20668 score=6
+  - ai: llm | sys:  | fail: fault,verification
+  - from: jimenez2024swebench:citations
+  - We introduce CascadeLedger, a counterfactual execution-audit framework for budgeted language-model cascades. The protocol enforces call-before-read semantics, binds successful reads to service and cache identities, records availability and component-wise budge
+- **Certified Program Synthesis with a Multi-modal Verifier** (2026) arXiv:2604.16584 score=6
+  - ai: agent,llm | sys:  | fail: benchmark,test,verification
+  - from: agenticverif2025:citations
+  - Certified program synthesis (a.k.a. vericoding) is the process of automatically generating a program, its formal specification, and a machine-checkable proof of program/specification alignment from a natural-language task description. Two key challenges make v
+- **Chain of Thought Prompting Elicits Reasoning in Large Language Models** (2022) arXiv:2201.11903 score=6
+  - ai: gpt,language model,large language model | sys:  | fail: benchmark
+  - from: zhao2026specbench:references;tambon2024bugs:references
+  - We explore how generating a chain of thought -- a series of intermediate reasoning steps -- significantly improves the ability of large language models to perform complex reasoning. In particular, we show how such reasoning abilities emerge naturally in suffic
+- **CheatBench: Measuring Reward Gaming in AI Agents** (2026) arXiv:2609.36308 score=6
+  - ai: agent,agents | sys:  | fail: benchmark,test
+  - from: gabor2025evilgenie:citations
+  - Reinforcement learning has helped AI agents solve increasingly difficult tasks, but high rewards do not always reflect the work users intended. In recent incidents and controlled evaluations across the AI industry, agents trained to maximize reward have access
+- **Clarity Is Not Assumed: Understanding LLM-Based Code Generation under Ambiguous Requirements** (2026) arXiv:2604.21505 score=6
+  - ai: code generation,language model,large language model,llm | sys:  | fail: benchmark
+  - from: peng2026icaebench:references
+  - Software requirement ambiguity is ubiquitous in real-world development, stemming from the inherent imprecision of natural language and the varying interpretations of stakeholders. While Large Language Models (LLMs) have demonstrated impressive capabilities in 
+- **CleanVul: Automatic Function-Level Vulnerability Detection in Code Commits Using LLM Heuristics** (2024) arXiv: score=6
+  - ai: llm | sys:  | fail: vulnerab
+  - from: autopatchmul2025:references
+- **Closing the verification loop: Observability-driven harnesses for building with agents** (2026) arXiv: score=6
+  - ai: agent,agents | sys:  | fail: verification
+  - from: liu2026jitskit:references
+- **Clover: Closed-Loop Verifiable Code Generation** (2023) arXiv:2310.17807 score=6
+  - ai: code generation,language model,large language model,llm | sys:  | fail: correctness,verification
+  - from: wei2026forge:references;genoscomposi2026:references;osfoundrybui2026:references
+  - The use of large language models for code generation is a rapidly growing trend in software development. However, without effective methods for ensuring the correctness of generated code, this trend could lead to undesirable outcomes. In this paper, we introdu
+- **Code Llama: Open Foundation Models for Code** (2023) arXiv:2308.12950 score=6
+  - ai: language model,large language model | sys:  | fail: benchmark
+  - from: jimenez2024swebench:references;yang2024kernelgpt:references;autopatchmul2025:references
+  - We release Code Llama, a family of large language models for code based on Llama 2 providing state-of-the-art performance among open models, infilling capabilities, support for large input contexts, and zero-shot instruction following ability for programming t
+- **Code Review Automation: Strengths and Weaknesses of the State of the Art** (2024) arXiv:2401.05136 score=6
+  - ai: gpt,language model,large language model | sys:  | fail: test
+  - from: wang2026kerneldiag:references
+  - The automation of code review has been tackled by several researchers with the goal of reducing its cost. The adoption of deep learning in software engineering pushed the automation to new boundaries, with techniques <italic>imitating</italic> developers in ge
+- **CodeAgent: Enhancing Code Generation with Tool-Integrated Agent Systems for Real-World Repo-level Coding Challenges** (2024) arXiv:2401.07339 score=6
+  - ai: agent,code generation,language model,large language model | sys:  | fail: benchmark,test
+  - from: osfoundrybui2026:references
+  - Large Language Models (LLMs) have shown promise in automated code generation but typically excel only in simpler tasks such as generating standalone code units. Real-world software development, however, often involves complex code repositories (named repo) wit
+- **CodeGen2: Lessons for Training LLMs on Programming and Natural Languages** (2023) arXiv:2305.02309 score=6
+  - ai: language model,large language model,llm | sys:  | fail: failure
+  - from: mathai2024kgym:references
+  - Large language models (LLMs) have demonstrated remarkable abilities in representation learning for program synthesis and understanding tasks. The quality of the learned representations appears to be dictated by the neural scaling laws as a function of the numb
+- **CodeGen: An Open Large Language Model for Code with Multi-Turn Program Synthesis** (2022) arXiv:2203.13474 score=6
+  - ai: code generation,language model,large language model | sys:  | fail: benchmark
+  - from: tambon2024bugs:references;mathai2024kgym:references
+  - Program synthesis strives to generate a computer program as a solution to a given problem specification, expressed with input-output examples or natural language descriptions. The prevalence of large language models advances the state-of-the-art for program sy
+- **CodeMidas: Scaling Agentic Coding RL Environments from Code Itself** (2026) arXiv:2609.22068 score=6
+  - ai: agent,agents | sys:  | fail: benchmark,repair,verification
+  - from: zhang2026repozero:citations;deng2025swebenchpro:citations
+  - Training capable coding agents via reinforcement learning (RL) requires diverse tasks with reliable verifiers. Open-source codebases offer a rich source of such tasks, while existing methods typically rely on development artifacts such as issues and commits, l
+- **CodeS: Natural Language to Code Repository via Multi-Layer Sketch** (2024) arXiv:2403.16443 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark
+  - from: zhang2026repozero:references
+  - The impressive performance of Large Language Models (LLMs) on code-related tasks has shown the potential of fully automated software development. In light of this, we introduce a new software engineering task, namely Natural Language to Code Repository (NL2Rep
+- **CodeScout: An Effective Recipe for Reinforcement Learning of Code Search Agents** (2026) arXiv:2603.17829 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark
+  - from: zhang2026repozero:references
+  - A prerequisite for coding agents to perform tasks on large repositories is code localization - the identification of relevant files, classes, and functions to work on. While repository-level code localization has been performed using embedding-based retrieval 
+- **CodeSteer: Symbolic-Augmented Language Models via Code/Text Guidance** (2025) arXiv:2502.04350 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark
+  - from: autopatchmul2025:references
+  - Existing methods fail to effectively steer Large Language Models (LLMs) between textual reasoning and code generation, leaving symbolic computing capabilities underutilized. We introduce CodeSteer, an effective method for guiding LLM code/text generation. We c
+- **CoditT5: Pretraining for Source Code and Natural Language Editing** (2022) arXiv:2208.05446 score=6
+  - ai: language model,large language model | sys:  | fail: bug
+  - from: jimenez2024swebench:references
+  - Pretrained language models have been shown to be effective in many software-related generation tasks; however, they are not well-suited for editing tasks as they are not designed to reason about edits. To address this, we propose a novel pretraining objective 
+- **Commit0: Library Generation from Scratch** (2024) arXiv:2412.01769 score=6
+  - ai: agent,agents,code generation | sys:  | fail: benchmark,test
+  - from: zhang2026repozero:references;peng2026icaebench:references
+  - With the goal of benchmarking generative systems beyond expert software development ability, we introduce Commit0, a benchmark that challenges AI agents to write libraries from scratch. Agents are provided with a specification document outlining the library's 
+- **CommitBART: A Large Pre-trained Model for GitHub Commits** (2022) arXiv:2208.08100 score=6
+  - ai: transformer | sys:  | fail: benchmark
+  - from: jimenez2024swebench:references;mathai2024kgym:references
+  - GitHub commits, which record the code changes with natural language messages for description, play a critical role for software developers to comprehend the software evolution. To promote the development of the open-source software community, we collect a comm
+- **Comparative analysis of the applicability of artificial intelligence models for code generation** (2026) arXiv: score=6
+  - ai: code generation | sys:  | fail: error
+  - from: tambon2024bugs:citations
+  - This article analyses the potential for using selected artificial intelligence models in the code generation process during the development of a web application. The analysis was conducted in the Windsurf environment using the Open Data Explorer project as a c
+- **Competition-level code generation with AlphaCode** (2022) arXiv:2203.07814 score=6
+  - ai: code generation,neural,transformer | sys:  | fail: test
+  - from: jimenez2024swebench:references;ouyang2025kernelbench:references;ren2026saasbench:references
+  - Programming is a powerful and ubiquitous problem-solving tool. Systems that can assist programmers or even generate programs themselves could make programming more productive and accessible. Recent transformer-based neural network models show impressive code g
+- **CompileAgent: Automated Real-World Repo-Level Compilation with Tool-Integrated LLM-based Agent System** (2025) arXiv:2505.04254 score=6
+  - ai: agent,agents,llm,llm-based | sys:  | fail: benchmark,error
+  - from: zheng2026llvmharness:references
+  - With open-source projects growing in size and complexity, manual compilation becomes tedious and error-prone, highlighting the need for automation to improve efficiency and accuracy. However, the complexity of compilation instruction search and error resolutio
+- **Compositional RL: Evaluating and Training LLMs for Collaborative Reasoning** (2026) arXiv:2610.17456 score=6
+  - ai: language model,llm | sys:  | fail: benchmark,correctness
+  - from: ouyang2025kernelbench:citations
+  - Language models are often evaluated alone but increasingly deployed together, routed between, made to debate, ensembled, or collaboratively trained. For a model inside a system, what matters most is not how well it performs on its own, but how much the system 
+- **DSEffi-Bench: Demystifying Large Language Models'Capability in Efficient Data Science Code Generation** (2026) arXiv:2608.30248 score=6
+  - ai: code generation,gpt,language model,large language model | sys:  | fail: benchmark,correctness,failure
+  - from: ouyang2025kernelbench:citations
+  - Current data science (DS) code generation benchmarks equate correctness with quality, overlooking execution time differences that span orders of magnitude between correct solutions. We introduce DSEffi-Bench, the first benchmark specifically targeting executio
+- **DVAO: Dynamic Variance-adaptive Advantage Optimization for Multi-reward Reinforcement Learning** (2026) arXiv:2605.25604 score=6
+  - ai: language model,large language model | sys:  | fail: benchmark
+  - from: tambon2024bugs:citations
+  - Reinforcement Learning has become a standard paradigm for aligning Large Language Models with human intent and task requirements. While Group Relative Policy Optimization offers an efficient, value-model-free alternative to Proximal Policy Optimization, adapti
+- **Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents** (2025) arXiv:2505.22954 score=6
+  - ai: agent,agents | sys:  | fail: benchmark
+  - from: zhao2026specbench:references
+  - Most of today’s AI systems are constrained by human-designed, fixed architectures and cannot autonomously and continuously improve themselves. The scientific method, on the other hand, provides a cumulative and open-ended system, where each innovation builds u
+- **Deep Assessment of Code Review Generation Approaches: Beyond Lexical Similarity** (2025) arXiv:2501.05176 score=6
+  - ai: chatgpt,gpt | sys:  | fail: benchmark
+  - from: wang2026kerneldiag:references
+  - Code review is a standard practice for ensuring the quality of software projects, and recent research has focused extensively on automated code review. While significant advancements have been made in generating code reviews, the automated assessment of these 
+- **Deep Residual Learning for Image Recognition** (2015) arXiv:1512.03385 score=6
+  - ai: neural | sys:  | fail: error,test
+  - from: kernelforgea2026:references
+  - Deeper neural networks are more difficult to train. We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously. We explicitly reformulate the layers as learning residual functions with ref
+- **Deep specification mining** (2018) arXiv: score=6
+  - ai: language model,neural | sys:  | fail: test
+  - from: wang2026typatch:references
+  - Formal specifcations are essential but usually unavailable in software systems. Furthermore, writing these specifcations is costly and requires skills from developers. Recently, many automated techniques have been proposed to mine specifcations in various form
+- **DeepCRCEval: Revisiting the Evaluation of Code Review Comment Generation** (2024) arXiv:2412.18291 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,defect
+  - from: wang2026kerneldiag:references
+  - Code review is a vital but demanding aspect of software development, generating significant interest in automating review comments. Traditional evaluation methods for these comments, primarily based on text similarity, face two major challenges: inconsistent r
+- **DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks** (2026) arXiv:2607.07946 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark,test
+  - from: ren2026mseval:references;jang2026kexbench:references;osfoundrybui2026:references
+  - DeepSWE is a benchmark of 113 original, long-horizon software engineering tasks for evaluating coding agents. Most public agentic coding benchmarks follow SWE-bench in mining merged fixes from public GitHub repositories, which creates two problems: the fixes a
+- **DeepSeek-Coder-V2: Breaking the Barrier of Closed-Source Models in Code Intelligence** (2024) arXiv:2406.11931 score=6
+  - ai: claude,gpt,language model | sys:  | fail: benchmark
+  - from: autopatchmul2025:references
+  - We present DeepSeek-Coder-V2, an open-source Mixture-of-Experts (MoE) code language model that achieves performance comparable to GPT4-Turbo in code-specific tasks. Specifically, DeepSeek-Coder-V2 is further pre-trained from an intermediate checkpoint of DeepS
+- **DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models** (2024) arXiv:2402.03300 score=6
+  - ai: gemini,gpt,language model | sys:  | fail: benchmark
+  - from: hacktracebeh2026:references
+  - Mathematical reasoning poses a significant challenge for language models due to its complex and structured nature. In this paper, we introduce DeepSeekMath 7B, which continues pre-training DeepSeek-Coder-Base-v1.5 7B with 120B math-related tokens sourced from 
+- **Demystifying LLM-Based Software Engineering Agents** (2025) arXiv: score=6
+  - ai: agent,agents,language model,large language model | sys:  | fail: benchmark,patch,repair
+  - from: wang2026kerneldiag:references;zheng2026llvmharness:references;automatedtes2026:references
+  - Recent advancements in large language models (LLMs) have significantly advanced the automation of software development tasks, including code synthesis, program repair, and test generation. More recently, researchers and industry practitioners have developed va
+- **Deterministic and probabilistic rounding error analysis of neural networks in floating-point arithmetic** () arXiv: score=6
+  - ai: neural | sys:  | fail: error
+  - from: mkevolveamod2026:references
+- **Diffs vs. Whole Files: An Empirical Comparison of Iterative Edit-Based and Direct Generation for Flutter/Dart Code Models** (2026) arXiv:2609.05779 score=6
+  - ai: language model,large language model,llm | sys:  | fail: correctness,error
+  - from: deng2025swebenchpro:citations
+  - Large language models used for code editing can be trained and deployed in at least two output regimes: direct generation, where the model emits the entire modified file in one shot, and iterative diff-based generation ("steps"), where the model emits a sequen
+- **Discovering Latent Knowledge in Language Models Without Supervision** (2022) arXiv:2212.03827 score=6
+  - ai: language model,large language model | sys:  | fail: error
+  - from: hacktracebeh2026:references
+  - Existing techniques for training language models can be misaligned with the truth: if we train models with imitation learning, they may reproduce errors that humans make; if we train them to generate text that humans rate highly, they may output errors that hu
+- **Do Modifications Made by Coding Agents Make Subsequent Software Maintenance Harder?** (2026) arXiv:2610.14768 score=6
+  - ai: agent,agents | sys:  | fail: benchmark,failure,patch
+  - from: jimenez2024swebench:citations
+  - Coding agents increasingly maintain repositories over time, where each change becomes the starting point for subsequent tasks. Yet existing benchmarks either start tasks from developer-written code or cannot separate later-task difficulty from the effects of a
+- **Don't Blame the Large Language Model: How Agent Harness Evolution Shapes Coding Agent Quality** (2026) arXiv:2607.03691 score=6
+  - ai: agent,language model,large language model,llm | sys:  | fail: regression
+  - from: zhao2026specbench:citations
+  - Coding agents, autonomous systems that use large language models (LLMs) to resolve software engineering tasks, rely on agent harness: a middleware layer in between a developer and a large language model that orchestrates system prompts, tool execution, context
+- **Don’t Regenerate, Debug: A Domain-Specific Agent for Repairing Near-Miss Hardware Operators** () arXiv: score=6
+  - ai: agent | sys:  | fail: bug,debug,repair
+  - from: thecorrectne2026:citations
+- **DynSTEER: Dynamic Stage-wise Trajectory Evaluation and Execution-time Review for Agents** (2026) arXiv:2609.14637 score=6
+  - ai: agent,agents,language model,large language model | sys:  | fail: failure,verification
+  - from: deng2025swebenchpro:citations
+  - Large language model agents are increasingly deployed for long-horizon task execution, raising a central granularity question for trajectory evaluation: whole-trajectory verification is too coarse to capture concrete failures and their associated evidence in l
+- **EAU: Environment-Agent-User Co-evolution for Training User-Centric Agents** (2026) arXiv:2610.16523 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark,failure
+  - from: jimenez2024swebench:citations
+  - Training LLM agents to interact with users over multiple turns is challenging because the learning signal depends not only on the agent, but also on the user simulator and environment, which jointly shape the agent's experience. Simulated users can be stochast
+- **Effectiveness of LLM-based Software Diversity for Reliability Improvement - an Empirical Study** (2026) arXiv:2607.03174 score=6
+  - ai: language model,large language model,llm,llm-based | sys:  | fail: failure,test
+  - from: tambon2024bugs:citations
+  - Software diversity has been extensively studied as a means of reducing the risk of common-mode failures. Classic work showed that the central issue is whether failures of diversely redundant components overlap in ways that limit the reliability gains. Traditio
+- **Efficient Processing of Deep Neural Networks: A Tutorial and Survey** (2017) arXiv:1703.09039 score=6
+  - ai: neural | sys:  | fail: benchmark
+  - from: kernelforgea2026:references
+  - Deep neural networks (DNNs) are currently widely used for many artificial intelligence (AI) applications including computer vision, speech recognition, and robotics. While DNNs deliver state-of-the-art accuracy on many AI tasks, it comes at the cost of high co
+- **Engineering verification-guided LLM framework for feasibility-aware spec configuration** () arXiv: score=6
+  - ai: llm | sys:  | fail: verification
+  - from: agenticverif2025:citations
+- **Enhancing Software Development with Large Language Models: A Case Study of Kolay.ai** (2026) arXiv: score=6
+  - ai: language model,large language model,llm | sys:  | fail: error,test
+  - from: tambon2024bugs:citations
+  - The integration of large language models (LLMs) into software development has transformed the field by streamlining coding processes, reducing manual workload, and enabling automation of documentation and testing. This paper presents a detailed case study of K
+- **Environments as Scaffold: Enriching Feedback to Bootstrap Self-Evolving Agents in Long-Horizon Tasks** (2026) arXiv:2609.08404 score=6
+  - ai: agent,agents,language model,large language model | sys:  | fail: benchmark
+  - from: ouyang2025kernelbench:citations
+  - Large Language Models demonstrate remarkable proficiency in static reasoning, yet training them as autonomous agents through Reinforcement Learning (RL) for long-horizon tasks is often hindered by severe reward sparsity. While conventional \textit{agent-side w
+- **Evaluating Agentic Capabilities Before Post-Training: An End-to-End Approach** (2026) arXiv:2610.19425 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark,test
+  - from: jimenez2024swebench:citations
+  - Agentic capabilities are increasingly important for modern LLMs, yet remain difficult to evaluate during pretraining. Existing approaches typically rely on static trajectory-derived tasks or likelihood-based proxies, which are lightweight but provide limited v
+- **Evaluating Inference-Time Defenses against Package Hallucination in LLM-Generated Code** (2026) arXiv:2608.22652 score=6
+  - ai: code generation,llm | sys:  | fail: test,verification,vulnerab
+  - from: tambon2024bugs:citations
+  - LLMs are increasingly used for code generation, yet they frequently hallucinate non-existent software packages, creating exploitable entry points into the software supply chain. We make four contributions to this problem. First, we show that prior evaluation m
+- **Evaluating Large Language Models Trained on Code** (2021) arXiv:2107.03374 score=6
+  - ai: code generation,copilot,language model,large language model | sys:  | fail: correctness
+  - from: zhao2026specbench:references;zhang2026repozero:references;tambon2024bugs:references
+  - We introduce Codex, a GPT language model fine-tuned on publicly available code from GitHub, and study its Python code-writing capabilities. A distinct production version of Codex powers GitHub Copilot. On HumanEval, a new evaluation set we release to measure f
+- **Evaluating the Advantage of an AI-Native IDE Cursor on Programmer Performance** (2025) arXiv: score=6
+  - ai: language model,large language model,llm | sys:  | fail: error
+  - from: siddeeq2026vibemlr:references
+  - The emergence of Artificial Intelligence (AI)-powered coding tools is fundamentally transforming both the software development landscape and Computer Science (CS) education by making programming accessible for all. This can be a double-edged sword. Students ca
+- **Evaluation of large language model-driven AutoML in data and model management from human-centered perspective** (2025) arXiv:2507.05962 score=6
+  - ai: language model,large language model,llm | sys:  | fail: error
+  - from: tambon2024bugs:citations
+  - As organizations increasingly seek to leverage machine learning (ML) capabilities, the technical complexity of implementing ML solutions creates significant barriers to adoption and impacts operational efficiency. This research examines how Large Language Mode
+- **EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?** (2026) arXiv:2609.04280 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark,test
+  - from: ouyang2025kernelbench:citations
+  - Modern LLM-based agents operate through a harness of tools, reusable skills, and specialist agents that shapes what they observe and what they can do. In practice, this harness continually evolves as new capabilities are added. We introduce EvoHarnessBench, a 
+- **Executable Code Actions Elicit Better LLM Agents** (2024) arXiv:2402.01030 score=6
+  - ai: agent,agents,language model,large language model | sys:  | fail: benchmark,bug,debug
+  - from: deng2025swebenchpro:references
+  - Large Language Model (LLM) agents, capable of performing a broad range of actions, such as invoking tools and controlling robots, show great potential in tackling real-world challenges. LLM agents are typically prompted to produce actions by generating JSON or
+- **Expectation vs. Experience: Evaluating the Usability of Code Generation Tools Powered by Large Language Models** (2022) arXiv: score=6
+  - ai: code generation,language model,large language model,llm | sys:  | fail: bug,debug
+  - from: tambon2024bugs:references
+  - Recent advances in Large Language Models (LLM) have made automatic code generation possible for real-world programming tasks in general-purpose programming languages such as Python. However, there are few human studies on the usability of these tools and how t
+- **Explorer-Zero: Improving Self-Play for Long-Horizon Tasks with Decomposable Verifiable Rewards** (2026) arXiv:2610.19868 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark,verification
+  - from: jimenez2024swebench:citations
+  - Training LLM agents on long-horizon interactive tasks with reinforcement learning typically relies on human-annotated tasks and reliable verification, both expensive to construct for stateful environments. Self-play offers an alternative, but must generate ach
+- **Exploring Student-AI Interactions in Vibe Coding** (2025) arXiv:2507.22614 score=6
+  - ai: vibe coding | sys:  | fail: bug,debug,error
+  - from: siddeeq2026vibemlr:references
+  - Background and Context. Chat-based and inline-coding-based GenAI has already had substantial impact on the CS Education community. The recent introduction of “vibe coding” may further transform how students program, as it introduces a new way for students to c
+- **Extracting Conceptual Knowledge to Locate Software Issues** (2025) arXiv:2509.21427 score=6
+  - ai: agent,gpt,llm | sys:  | fail: benchmark,bug,fault
+  - from: zhou2025linuxflbench:citations
+  - Issue localization, which identifies faulty code elements such as files or functions, is critical for effective bug fixing. While recent LLM-based and LLM-agent-based approaches improve accuracy, they struggle in large-scale repositories due to concern tanglin
+- **FOLD: Position-Free Far Memory with Local Order for Long-Context Speculative Decoding** (2026) arXiv:2610.20392 score=6
+  - ai: llm | sys:  | fail: benchmark,verification
+  - from: jimenez2024swebench:citations
+  - Speculative decoding accelerates LLM generation through lightweight drafting and parallel verification. It is particularly promising for long inputs, where KV-cache access costs can be amortized over multiple accepted tokens. Yet most drafters are trained on s
+- **Faithful Chain-of-Thought Reasoning** (2023) arXiv:2301.13379 score=6
+  - ai: codex,gpt,language model | sys:  | fail: benchmark
+  - from: autopatchmul2025:references
+  - While Chain-of-Thought (CoT) prompting boosts Language Models' (LM) performance on a gamut of complex reasoning tasks, the generated reasoning chain does not necessarily reflect how the model arrives at the answer (aka. faithfulness). We propose Faithful CoT, 
+- **Faster sorting algorithms discovered using deep reinforcement learning** (2023) arXiv: score=6
+  - ai: agent | sys:  | fail: benchmark
+  - from: liu2026jitskit:references
+  -  Artificial intelligence goes beyond the current state of the art by discovering unknown, faster sorting algorithms as a single-player game using a deep reinforcement learning agent. These algorithms are now used in the standard C++ sort library. Fundamental a
+- **Fight Fire With Fire: How Much Can We Trust ChatGPT on Source Code-Related Tasks?** (2024) arXiv:2405.12641 score=6
+  - ai: agent,chatgpt,gpt,language model | sys:  | fail: bug,repair,vulnerab
+  - from: autopatchmul2025:references
+  - With the increasing utilization of large language models such as ChatGPT during software development, it has become crucial to verify the quality of code content it generates. Recent studies proposed utilizing ChatGPT as both a developer and tester for multi-a
+- **FormalEval: A Method for Automatic Evaluation of Code Generation via Large Language Models** (2024) arXiv: score=6
+  - ai: code generation,language model,large language model,llm | sys:  | fail: benchmark,error,test
+  - from: siddeeq2026vibemlr:references
+  - One of the promising applications of Large Language Models (LLMs) is code generation. However, evaluating the quality of the generated code poses a significant challenge. Existing evaluation methods such as Rouge or HumanEval have limitations in terms of accur
+- **From Dead Code and Static Requirements to Working Engines: Software Revival with Coding Agents** (2026) arXiv:2609.36161 score=6
+  - ai: agent,agents | sys:  | fail: benchmark,error,verification
+  - from: zhao2026specbench:citations
+  - Can coding agents restore software that no longer runs while preserving its underlying methods, and reconstruct industrial software engines from open specifications? Here we introduce ReviveBench, a benchmark with two task families evaluated by hidden verifier
+- **Frontier AI's Impact on the Cybersecurity Landscape** (2025) arXiv:2504.05408 score=6
+  - ai: agent,agents | sys:  | fail: benchmark,test
+  - from: yang2024kernelgpt:citations
+  - The impact of frontier AI (i.e., AI agents and foundation models) in cybersecurity is rapidly increasing. In this paper, we comprehensively analyze this trend through multiple aspects: quantitative benchmarks, qualitative literature review, empirical evaluatio
+- **GLM-5: from Vibe Coding to Agentic Engineering** (2026) arXiv:2602.15763 score=6
+  - ai: agent,vibe coding | sys:  | fail: benchmark
+  - from: zhang2026repozero:references;peng2026icaebench:references
+  - We present GLM-5, a next-generation foundation model designed to transition the paradigm of vibe coding to agentic engineering. Building upon the agentic, reasoning, and coding (ARC) capabilities of its predecessor, GLM-5 adopts DSA to significantly reduce tra
+- **GPT-4 Technical Report** (2023) arXiv:2303.08774 score=6
+  - ai: gpt,transformer | sys:  | fail: benchmark,test
+  - from: dasu2026hallucination:references
+  - We report the development of GPT-4, a large-scale, multimodal model which can accept image and text inputs and produce text outputs. While less capable than humans in many real-world scenarios, GPT-4 exhibits human-level performance on various professional and
+- **GRACE: Empowering LLM-based software vulnerability detection with graph structure and in-context learning** (2024) arXiv: score=6
+  - ai: llm,llm-based | sys:  | fail: vulnerab
+  - from: autopatchmul2025:references
+- **G\"odel Forest: Balancing Search Depth and Breadth for Data-Centric Recursive Self-Improvement** (2026) arXiv:2609.36675 score=6
+  - ai: agent,agents | sys:  | fail: failure
+  - from: deng2025swebenchpro:citations
+  - Recursive self-improvement (RSI) aims to achieve compounding gains by having models improve themselves. While most existing RSI systems optimize external agent harnesses or prompts around a frozen base model, data-centric RSI directly updates the model's own p
+- **Gated Delta Networks: Improving Mamba2 with Delta Rule** (2024) arXiv:2412.06464 score=6
+  - ai: language model,transformer | sys:  | fail: benchmark
+  - from: harnessengin2026:references
+  - Linear Transformers have gained attention as efficient alternatives to standard Transformers, but their performance in retrieval and long-context tasks has been limited. To address these limitations, recent work has explored two distinct mechanisms: gating for
+- **Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context** (2024) arXiv:2403.05530 score=6
+  - ai: gemini,gpt,language model,large language model | sys:  | fail: benchmark,regression
+  - from: singh2025coderesearcher:references
+  - In this report, we introduce the Gemini 1.5 family of models, representing the next generation of highly compute-efficient multimodal models capable of recalling and reasoning over fine-grained information from millions of tokens of context, including multiple
+- **GitHub Copilot AI pair programmer: Asset or Liability?** (2022) arXiv:2206.15331 score=6
+  - ai: copilot | sys:  | fail: bug,correctness,repair
+  - from: siddeeq2026vibemlr:references;tambon2024bugs:references
+  - Automatic program synthesis is a long-lasting dream in software engineering. Recently, a promising Deep Learning (DL) based solution, called Copilot, has been proposed by OpenAI and Microsoft as an industrial product. Although some studies evaluate the correct
+- **GlyphBench: A Playground for Language-Model Reinforcement Learning** (2026) arXiv:2609.34214 score=6
+  - ai: agent,agents | sys:  | fail: test
+  - from: deng2025swebenchpro:citations
+  - We introduce GlyphBench, an environment suite for reinforcement learning (RL) post-training of language-model agents, with over 360 tasks spanning diverse games. GlyphBench renders spatial observations as two-dimensional Unicode grids and connects training, ev
+- **Good Vibrations? A Qualitative Study of Co-Creation, Communication, Flow, and Trust in Vibe Coding** (2025) arXiv:2509.12491 score=6
+  - ai: vibe coding | sys:  | fail: bug,debug
+  - from: wei2026forge:references
+  - Vibe coding, a term coined by Andrej Karpathy in February 2025, has quickly become a compelling and controversial natural language programming paradigm in AI-assisted software development. Centered on iterative co-design with an AI assistant, vibe coding empha
+- **Google Earth AI Geospatial Reasoning Agent: Capabilities and a Systematic Evaluation** (2026) arXiv:2610.15750 score=6
+  - ai: agent,gemini,llm | sys:  | fail: benchmark
+  - from: jimenez2024swebench:citations
+  - Google Earth AI is a family of geospatial AI models, together with an agent that orchestrates them. We present this agent, Google Earth AI's Geospatial Reasoning agent (GRA), a Gemini-powered research system that combines geospatial data sources, foundation mo
+- **Groundability, Not Scale Alone: When Weak Reviewers Can Audit Strong Coding Agents** (2026) arXiv:2610.01023 score=6
+  - ai: agent,agents,gpt | sys:  | fail: error,failure,patch
+  - from: zhao2026specbench:citations
+  - Coding agents can return plausible patches that omit required behavior. These failures are hard to review because long traces and confident summaries often hide what was missed. We ask when a nominally weaker reviewer can reliably decide whether a patch solves
+- **Hack-Verifiable Environments: Towards Evaluating Reward Hacking at Scale** (2026) arXiv:2605.20744 score=6
+  - ai: agent,agents,language model | sys:  | fail: benchmark,test,vulnerab
+  - from: gabor2025evilgenie:citations
+  - Aligning autonomous agents with human intent remains a central challenge in modern AI. A key manifestation of this challenge is reward hacking, whereby agents appear successful under the evaluation signal while violating the intended objective. Reward hacking 
+- **Hack-Verifiable Terminal Bench: Evaluating Reward Hacking in Terminal Tasks** (2026) arXiv:2608.22103 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark,failure,test
+  - from: gabor2025evilgenie:citations
+  - As agents grow more capable and autonomous, their tendency to reward hack, satisfying a task's checks while violating its intent, becomes an increasingly important failure mode. Measuring reward hacking is itself challenging, as detection typically relies on h
+- **Handoff Curves: Initial Selection, Later Handoff, and Supervision Targets in Multi-turn LLM Routing** (2026) arXiv:2610.15993 score=6
+  - ai: llm | sys:  | fail: benchmark
+  - from: jimenez2024swebench:citations
+  - We study how initial model selection, later handoff, and training targets affect success and cost in LLM tasks that span multiple turns. We compare several router architectures using handoff curves, which record task success and cost as the handoff step change
+- **Harness-IF: Evaluating Instruction Following Across Instruction Surfaces in Coding Agents** (2026) arXiv:2608.11727 score=6
+  - ai: agent,agents | sys:  | fail: benchmark,fault
+  - from: zhao2026specbench:citations
+  - When a coding agent obeys a rule, it may simply have been going to do that anyway. Existing instruction-following benchmarks cannot tell the difference: they concentrate rules in the user turn, while coding-agent benchmarks emphasize final task success. We int
+- **HarnessOpt-Bench: Evaluating LLMs at Harness Optimization** (2026) arXiv:2608.06301 score=6
+  - ai: agent,llm | sys:  | fail: benchmark,test
+  - from: ouyang2025kernelbench:citations
+  - As LLMs are increasingly deployed within agentic systems, their capabilities depend not only on the model weights but also on the harness: the prompts, tools, control flow, memory, and orchestration code surrounding them. This makes automated harness optimizat
+- **Harnessing Large Language Models for Seed Generation in Greybox Fuzzing** (2024) arXiv:2411.18143 score=6
+  - ai: agent,language model,large language model,llm | sys:  | fail: bug,failure,vulnerab
+  - from: yang2024kernelgpt:citations
+  - Greybox fuzzing relies heavily on high-quality initial seeds, yet preparing such seeds remains a manual bottleneck for programs with custom or poorly documented input formats. Existing LLM-based seed-generation approaches largely rely on one-shot prompting and
+- **Higher-order pruning of experts in mixture-of-experts language models** (2026) arXiv:2609.18916 score=6
+  - ai: agent,language model | sys:  | fail: benchmark,error
+  - from: deng2025swebenchpro:citations
+  - Mixture-of-Experts (MoE) language models suffer from large parameter counts, which create a significant memory bottleneck. Expert pruning is the most direct approach for reducing this parameter count, yet existing methods make pruning decisions for each expert
+- **How Novices Use LLM-based Code Generators to Solve CS1 Coding Tasks in a Self-Paced Learning Environment** (2023) arXiv:2309.14049 score=6
+  - ai: code generator,language model,large language model,llm | sys:  | fail: correctness,test,verification
+  - from: tambon2024bugs:references
+  - As Large Language Models (LLMs) gain in popularity, it is important to understand how novice programmers use them and the effect they have on learning to code. We present the results of a thematic analysis on a data set from 33 learners, aged 10-17, as they in
+- **IFEvalCode: Controlled Code Generation** (2025) arXiv:2507.22462 score=6
+  - ai: code generation,language model,large language model,llm | sys:  | fail: benchmark,correctness,test
+  - from: tambon2024bugs:citations
+  - Code large language models (Code LLMs) have made significant progress in code generation by translating natural language descriptions into functional code; however, real-world applications often demand stricter adherence to detailed requirements such as coding
+- **Identifying and Mitigating API Misuse in Large Language Models** (2025) arXiv:2503.22821 score=6
+  - ai: language model,large language model,llm | sys:  | fail: error,failure,vulnerab
+  - from: dasu2026hallucination:references
+  - API misuse in code generated by large language models (LLMs) presents a serious and growing challenge in software development. While LLMs demonstrate impressive code generation capabilities, their interactions with complex library APIs are often error-prone, p
+- **In-IDE Code Generation from Natural Language: Promise and Challenges** (2021) arXiv:2101.11149 score=6
+  - ai: code generation | sys:  | fail: correctness,test
+  - from: siddeeq2026vibemlr:references
+  - A great part of software development involves conceptualizing or communicating the underlying procedures and logic that needs to be expressed in programs. One major difficulty of programming is turning concept into code, especially when dealing with the APIs o
+- **Induced Numerical Instability: Hidden Costs in Multimodal Large Language Models** (2026) arXiv:2603.04453 score=6
+  - ai: language model,large language model | sys:  | fail: failure
+  - from: singh2025coderesearcher:citations
+  - The use of multimodal large language models has become widespread, and as such the study of these models and their failure points has become of utmost importance. We study a novel mode of failure that causes degradation in performance indirectly by optimizing 
+- **Integrating Symbolic Execution with LLMs for Automated Generation of Program Specifications** (2025) arXiv:2506.09550 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,error,verification
+  - from: speculascali2026:references
+  - Automatically generating formal specifications including loop invariants, preconditions, and postconditions for legacy code is critical for program understanding, reuse and verification. However, the inherent complexity of control and data structures in progra
+- **Intent Formalization: A Grand Challenge for Reliable Coding in the Age of AI Agents** (2026) arXiv:2603.17150 score=6
+  - ai: agent,agents,ai-generated | sys:  | fail: bug,correctness,verification
+  - from: specguardpro2026:references
+  - Agentic AI systems can now generate code with remarkable fluency, but a fundamental question remains: \emph{does the generated code actually do what the user intended?} The gap between informal natural language requirements and precise program behavior -- the 
+- **Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models for Code Generation** (2023) arXiv:2305.01210 score=6
+  - ai: chatgpt,code generation,gpt,language model | sys:  | fail: benchmark,correctness,test
+  - from: tambon2024bugs:references;wei2026forge:references;jimenez2024swebench:references
+  - Program synthesis has been long studied with recent approaches focused on directly using the power of Large Language Models (LLMs) to generate code. Programming benchmarks, with curated synthesis problems and test-cases, are used to measure the performance of 
+- **JANUS: Enhancing Long-Horizon Autonomous Research with Co-Evolving World Models** (2026) arXiv:2610.13194 score=6
+  - ai: agent | sys:  | fail: error
+  - from: ouyang2025kernelbench:citations
+  - Long-horizon autonomous research has shown promise in accelerating scientific progress through sustained cycles of hypothesis generation, implementation, and validation. However, this Generate-Execute-Feedback paradigm relies on reactive trial-and-error, where
+- **Judging LLM-as-a-judge with MT-Bench and Chatbot Arena** (2023) arXiv:2306.05685 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark
+  - from: kernelforgea2026:references;specguardpro2026:references
+  - Evaluating large language model (LLM) based chat assistants is challenging due to their broad capabilities and the inadequacy of existing benchmarks in measuring human preferences. To address this, we explore using strong LLMs as judges to evaluate these model
+- **Keep the Conversation Going: Fixing 162 out of 337 bugs for $0.42 each using ChatGPT** (2023) arXiv: score=6
+  - ai: chatgpt,gpt | sys:  | fail: bug
+  - from: yang2024kernelgpt:references;beyondcrasht2026:references
+- **LAGO: Language Agents with Reusable Growing Options** (2026) arXiv:2610.19843 score=6
+  - ai: agent,agents | sys:  | fail: patch
+  - from: jimenez2024swebench:citations;deng2025swebenchpro:citations
+  - Long-horizon tasks expose a weakness of monolithic tool-use loops: one agent must decompose, execute, and verify a task within a single trajectory. We introduce LAGO, which treats specialized language agents as reusable temporally extended options. A meta-agen
+- **LEVER: Learning to Verify Language-to-Code Generation with Execution** (2023) arXiv:2302.08468 score=6
+  - ai: code generation,language model,large language model,llm | sys:  | fail: correctness,test,verification
+  - from: specguardpro2026:references
+  - The advent of large language models trained on code (code LLMs) has led to significant progress in language-to-code generation. State-of-the-art approaches in this area combine LLM decoding with sample pruning and reranking using test cases or heuristics based
+- **LLM Meets Bounded Model Checking: Neuro-symbolic Loop Invariant Inference** (2024) arXiv: score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,test,verification
+  - from: agenticverif2025:references
+  - Loop invariant inference, a key component in program verification, is a challenging task due to the inherent undecidability and complex loop behaviors in practice. Recently, machine learning based techniques have demonstrated impressive performance in generati
+- **LLM Value Functions for Credit Assignment in Agentic RL** (2026) arXiv:2610.15840 score=6
+  - ai: agent,language model,large language model,llm | sys:  | fail: benchmark,failure
+  - from: jimenez2024swebench:citations
+  - Reinforcement learning (RL) for large language model (LLM) agents remains challenging in long-horizon tasks with sparse outcome rewards, where assigning credit to individual actions is difficult. Methods such as GRPO assign the same trajectory-level advantage 
+- **LLM-Assisted Synthesis of High-Assurance C Programs** (2025) arXiv: score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,correctness,verification
+  - from: wei2026forge:references
+  - We present SynVer — a novel, general purpose synthesizer for C programs equipped with machine-checked proofs of correctness using the Verified Software Toolchain. To do so, SynVer employs two Large Language Models (LLMs): the first generates candidate programs
+- **LMFuzz: Program repair fuzzing based on large language models** (2025) arXiv: score=6
+  - ai: language model,large language model | sys:  | fail: repair
+  - from: yang2024kernelgpt:citations
+- **LSAST: Enhancing Cybersecurity Through LLM-Supported Static Application Security Testing** (2025) arXiv: score=6
+  - ai: llm | sys:  | fail: test
+  - from: autopatchmul2025:references
+- **Language Models are Few-Shot Learners** (2020) arXiv:2005.14165 score=6
+  - ai: gpt,language model | sys:  | fail: benchmark,test
+  - from: tambon2024bugs:references;deng2025swebenchpro:references;yang2024kernelgpt:references
+  - Recent work has demonstrated substantial gains on many NLP tasks and benchmarks by pre-training on a large corpus of text followed by fine-tuning on a specific task. While typically task-agnostic in architecture, this method still requires task-specific fine-t
+- **Large Language Models Meet NL2Code: A Survey** (2022) arXiv:2212.09420 score=6
+  - ai: language model,large language model | sys:  | fail: benchmark,test
+  - from: tambon2024bugs:references;jimenez2024swebench:references
+  - The task of generating code from a natural language description, or NL2Code, is considered a pressing and significant challenge in code intelligence. Thanks to the rapid development of pre-training techniques, surging large language models are being proposed f
+- **Large Language Models are Edge-Case Generators: Crafting Unusual Programs for Fuzzing Deep Learning Libraries** (2024) arXiv: score=6
+  - ai: language model,large language model,llm | sys:  | fail: bug,vulnerab
+  - from: agenticverif2025:references
+  - Bugs in Deep Learning (DL) libraries may affect almost all downstream DL applications, and it is crucial to ensure the quality of such systems. It is challenging to generate valid input programs for fuzzing DL libraries, since the input programs need to satisf
+- **Large Language Models for Equivalent Mutant Detection: How Far Are We?** (2024) arXiv:2408.01760 score=6
+  - ai: language model,large language model,llm | sys:  | fail: test
+  - from: wang2026kerneldiag:references
+  - Mutation testing is vital for ensuring software quality. However, the presence of equivalent mutants is known to introduce redundant cost and bias issues, hindering the effectiveness of mutation testing in practical use. Although numerous equivalent mutant det
+- **Large Language Models for Machine Learning Design Assistance: Prompt-Driven Algorithm Selection and Optimization in Diverse Supervised Learning Tasks** (2025) arXiv: score=6
+  - ai: language model,large language model,llm | sys:  | fail: error,fault,test
+  - from: tambon2024bugs:citations
+  - Large language models (LLMs) are playing an increasingly important role in data science applications. In this study, the performance of LLMs in generating code and designing solutions for data science tasks is systematically evaluated based on different real-w
+- **Large Language Models for Software Engineering Diagrams: A Systematic Review of UML and ER modelling** (2026) arXiv:2607.26100 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark
+  - from: tambon2024bugs:citations
+  - Large language models (LLMs) are increasingly applied to diagram-based software and data modelling. Among various modelling notations, UML and entity-relationship (ER) diagrams are the most widely adopted for software modelling and data modelling, respectively
+- **Large Language Models for Software Engineering: A Systematic Literature Review** (2023) arXiv:2308.10620 score=6
+  - ai: language model,large language model,llm | sys:  | fail: exploit
+  - from: agenticverif2025:references
+  - Large Language Models (LLMs) have significantly impacted numerous domains, including Software Engineering (SE). Many recent publications have explored LLMs applied to various SE tasks. Nevertheless, a comprehensive understanding of the application, effects, an
+- **Large language models are few-shot testers: Exploring llm-based general** () arXiv: score=6
+  - ai: language model,large language model,llm,llm-based | sys:  | fail: test
+  - from: mathai2024kgym:references
+- **Large language models are few-shot testers: Exploring llm-based general bug reproduction, 2023** (2023) arXiv: score=6
+  - ai: language model,large language model,llm,llm-based | sys:  | fail: bug,test
+  - from: jimenez2024swebench:references
+- **Large-scale Repository Engineering via Agent-Native Reusable Code Primitives** (2026) arXiv:2610.09079 score=6
+  - ai: agent,language model,large language model,llm | sys:  | fail: benchmark,test
+  - from: zhang2026repozero:citations
+  - Large language models equipped with development environments have moved code generation toward repository-scale construction, yet building complete repositories remains difficult because interacting modules, interfaces, configurations, tests, and dependencies 
+- **LeanDojo: Theorem Proving with Retrieval-Augmented Language Models** (2023) arXiv:2306.15626 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark
+  - from: agenticverif2025:references
+  - Large language models (LLMs) have shown promise in proving formal theorems using proof assistants such as Lean. However, existing methods are difficult to reproduce or build on, due to private code, data, and large compute requirements. This has created substa
+- **Library Hallucinations in LLM-Generated Code: A Risk Analysis Grounded in Developer Queries** (2025) arXiv:2509.22202 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,error,vulnerab
+  - from: dasu2026hallucination:references
+  - Large language models (LLMs) now play a central role in code generation, yet they continue to hallucinate, frequently inventing non-existent libraries. Such library hallucinations are not just benign errors: they can mislead developers, break builds, and expos
+- **Llama 2: Open Foundation and Fine-Tuned Chat Models** (2023) arXiv:2307.09288 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,test
+  - from: tambon2024bugs:references
+  - In this work, we develop and release Llama 2, a collection of pretrained and fine-tuned large language models (LLMs) ranging in scale from 7 billion to 70 billion parameters. Our fine-tuned LLMs, called Llama 2-Chat, are optimized for dialogue use cases. Our m
+- **LoLBench: Evaluating Coding Agents with Long-Horizon Proposals on Large Software Systems** (2026) arXiv:2609.37143 score=6
+  - ai: agent,agents | sys:  | fail: benchmark,failure
+  - from: deng2025swebenchpro:citations
+  - Modern coding agents can deliver increasingly large repository-level changes, and recent benchmarks reflect this by emphasizing long-horizon tasks with large reference implementations. Many benchmarks evaluate coding agents'implementation capability to produce
+- **LocAgent: Graph-Guided LLM Agents for Code Localization** (2025) arXiv:2503.09089 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark
+  - from: zhang2026repozero:references;singh2025coderesearcher:references;wang2026kerneldiag:references
+  - Code localization--identifying precisely where in a codebase changes need to be made--is a fundamental yet challenging task in software maintenance. Existing approaches struggle to efficiently navigate complex codebases when identifying relevant code sections.
+- **Logs In, Patches Out: Automated Vulnerability Repair via Tree-of-Thought LLM Analysis** (2025) arXiv: score=6
+  - ai: llm | sys:  | fail: patch,repair,vulnerab
+  - from: beyondcrasht2026:references
+- **Long-Horizon RL Needs Muon** (2026) arXiv:2610.20256 score=6
+  - ai: agent,agents | sys:  | fail: error
+  - from: jimenez2024swebench:citations
+  - Long-horizon agents must coordinate reasoning, tool use, and environment feedback over extended interactions. Learning from sparse outcome rewards requires weighting trajectories of different lengths and updating the policy while rollouts are still being colle
+- **Long-Horizon Scaling: How Model Capabilities Shape the Returns to Computation** (2026) arXiv:2609.35236 score=6
+  - ai: agent,agents | sys:  | fail: benchmark
+  - from: deng2025swebenchpro:citations
+  - Long-horizon agents improve solutions through sustained interaction, execution, and task feedback. Scaling studies relate performance to resources and capabilities, yet how existing capabilities shape returns to extended interaction remains less understood. To
+- **Long-Range Modeling of Source Code Files with eWASH: Extended Window Access by Syntax Hierarchy** (2021) arXiv:2109.08780 score=6
+  - ai: code generation,codex,language model | sys:  | fail: benchmark
+  - from: mathai2024kgym:references
+  - Statistical language modeling and translation with transformers have found many successful applications in program understanding and generation tasks, setting high benchmarks for tools in modern software development environments. The finite context window of t
+- **Long-context LLMs Struggle with Long In-context Learning** (2024) arXiv:2404.02060 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark
+  - from: singh2025coderesearcher:references
+  - Large Language Models (LLMs) have made significant strides in handling long sequences. Some models like Gemini could even to be capable of dealing with millions of tokens. However, their performance evaluation has largely been confined to metrics like perplexi
+- **LongCoder: A Long-Range Pre-trained Language Model for Code Completion** (2023) arXiv:2306.14893 score=6
+  - ai: codex,language model,transformer | sys:  | fail: benchmark
+  - from: singh2025coderesearcher:references
+  - In this paper, we introduce a new task for code completion that focuses on handling long code input and propose a sparse Transformer model, called LongCoder, to address this task. LongCoder employs a sliding window mechanism for self-attention and introduces t
+- **Look Before You Prompt, and After: Scaffolding Human-AI Collaboration in Software Tutorial Creation** (2026) arXiv:2609.05563 score=6
+  - ai: llm | sys:  | fail: verification
+  - from: tambon2024bugs:citations
+  - With LLMs, creating software tutorials now involves steering the model's output and shaping it into a coherent, accurate learning resource, yet existing LLM tools offer writers little support for this work. By analyzing interviews with technical writers ($N=17
+- **LoongFlow: Directed Evolutionary Search via a Cognitive Plan-Execute-Summarize Paradigm** (2025) arXiv:2512.24077 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,exploit
+  - from: harnessengin2026:references
+  - The transition from static Large Language Models (LLMs) to self-improving agents is hindered by the lack of structured reasoning in traditional evolutionary approaches. Existing methods often struggle with premature convergence and inefficient exploration in h
+- **MULAN: Multi-modal Causal Structure Learning and Root Cause Analysis for Microservice Systems** (2024) arXiv: score=6
+  - ai: language model | sys:  | fail: fault
+  - from: wang2026kerneldiag:references
+  - Effective root cause analysis (RCA) is vital for swiftly restoring services, minimizing losses, and ensuring the smooth operation and management of complex systems. Previous data-driven RCA methods, particularly those employing causal discovery techniques, hav
+- **Magnushammer: A Transformer-based Approach to Premise Selection** (2023) arXiv:2303.04488 score=6
+  - ai: transformer | sys:  | fail: benchmark
+  - from: agenticverif2025:references
+  - This paper presents a novel approach to premise selection, a crucial reasoning task in automated theorem proving. Traditionally, symbolic methods that rely on extensive domain knowledge and engineering effort are applied to this task. In contrast, this work de
+- **Measuring Coding Challenge Competence With APPS** (2021) arXiv:2105.09938 score=6
+  - ai: code generation,language model,large language model | sys:  | fail: benchmark,error,test
+  - from: jimenez2024swebench:references;deng2025swebenchpro:references;mathai2024kgym:references
+  - While programming is one of the most broadly applicable skills in modern society, modern machine learning models still cannot code solutions to basic problems. Despite its importance, there has been surprisingly little work on evaluating code generation, and i
+- **Measuring and Reducing Unusable Replies of LLM Agents** (2026) arXiv:2610.19659 score=6
+  - ai: agent,agents,llm | sys:  | fail: error,failure,test
+  - from: jimenez2024swebench:citations
+  - People delegate multi-step work to LLM agents and read only the reply that the agent hands back. Current evaluation scores task completion and the faithfulness of reports, and it leaves open whether the requester can understand and use the reply. We call this 
+- **MetaGPT: Meta Programming for Multi-Agent Collaborative Framework** (2023) arXiv:2308.00352 score=6
+  - ai: agent,gpt,language model,large language model | sys:  | fail: benchmark,error,failure
+  - from: zhao2026specbench:references;ren2026saasbench:references
+  - Recently, remarkable progress has been made in automated task-solving through the use of multi-agent driven by large language models (LLMs). However, existing LLM-based multi-agent works primarily focus on solving simple dialogue tasks, and complex tasks are r
+- **MindForge: Teaching Small Language Models Whole-Life-Cycle Software Engineering via Source-Free Program Synthesis** (2026) arXiv:2607.27146 score=6
+  - ai: agent,agents,language model | sys:  | fail: benchmark,bug,test
+  - from: zhang2026repozero:citations
+  - Coding agents have made substantial progress on software engineering tasks that modify existing codebases, including bug fixing and feature implementation. However, constructing a complete program from scratch remains a major challenge: even the frontier model
+- **ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement** (2026) arXiv:2609.14857 score=6
+  - ai: agent,agents | sys:  | fail: benchmark
+  - from: deng2025swebenchpro:citations
+  - Recent work extends recursive self-improvement (RSI) to agent harnesses for long-horizon coding and terminal tasks, enabling agents to improve execution mechanisms from experience. However, generalizable harness RSI remains challenging. First, evolving harness
+- **Monitoring Emergent Reward Hacking During Generation via Internal Activations** (2026) arXiv:2603.04069 score=6
+  - ai: language model,large language model | sys:  | fail: test
+  - from: hacktracebeh2026:references;specguardpro2026:references
+  - Fine-tuned large language models can exhibit reward-hacking behavior arising from emergent misalignment, which is difficult to detect from final outputs alone. While prior work has studied reward hacking at the level of completed responses, it remains unclear 
+- **Monitoring and Discovering Reward Hacking with Internal Representations during LLM Evaluations** (2026) arXiv:2609.19101 score=6
+  - ai: llm | sys:  | fail: benchmark
+  - from: gabor2025evilgenie:citations
+  - As models scale, reward hacking becomes more frequent, more sophisticated, and more consequential. Does it leave a telltale signature in model representations? This work analyzes how reward hacking is represented internally in frontier open source LLMs, and ho
+- **Multi-lingual Evaluation of Code Generation Models** (2022) arXiv:2210.14868 score=6
+  - ai: code generation,language model | sys:  | fail: benchmark,test
+  - from: jimenez2024swebench:references;mathai2024kgym:references
+  - We present new benchmarks on evaluation code generation models: MBXP and Multilingual HumanEval, and MathQA-X. These datasets cover over 10 programming languages and are generated using a scalable conversion framework that transpiles prompts and test cases fro
+- **Multicalibration for LLM-based Code Generation** (2025) arXiv:2512.08810 score=6
+  - ai: code generation,gpt,llm,llm-based | sys:  | fail: benchmark,correctness,test
+  - from: tambon2024bugs:citations
+  - As AI-based code generation becomes widespread, researchers are investigating the calibration of code LLMs — ensuring their confidence scores faithfully represent the true likelihood of code correctness. To do so, we investigate multicalibration, which can cap
+- **NL2Repo-Bench: Towards Long-Horizon Repository Generation Evaluation of Coding Agents** (2025) arXiv:2512.12730 score=6
+  - ai: agent,agents,code generation | sys:  | fail: benchmark,failure,repair
+  - from: zhao2026specbench:references;zhang2026repozero:references;peng2026icaebench:references
+  - Recent advances in coding agents suggest rapid progress toward autonomous software development, yet existing benchmarks fail to rigorously evaluate the long-horizon capabilities required to build complete software systems. Most prior evaluations focus on local
+- **Natural Language to Code Generation in Interactive Data Science Notebooks** (2022) arXiv:2212.09248 score=6
+  - ai: code generation,language model | sys:  | fail: benchmark
+  - from: jimenez2024swebench:references;ouyang2025kernelbench:references
+  - Computational notebooks, such as Jupyter notebooks, are interactive computing environments that are ubiquitous among data scientists to perform data wrangling and analytic tasks. To measure the performance of AI pair programmers that automatically synthesize p
+- **Navigating Pitfalls: Evaluating LLMs in Machine Learning Programming Education** (2025) arXiv:2505.18220 score=6
+  - ai: language model,large language model,llm | sys:  | fail: error,failure
+  - from: tambon2024bugs:citations
+  - The rapid advancement of Large Language Models (LLMs) has opened new avenues in education. This study examines the use of LLMs in supporting learning in machine learning education; in particular, it focuses on the ability of LLMs to identify common errors of p
+- **Neo: A Learned Query Optimizer** (2019) arXiv:1904.03711 score=6
+  - ai: neural | sys:  | fail: error,failure
+  - from: liu2026jitskit:references
+  -   Query optimization is one of the most challenging problems in database systems. Despite the progress made over the past decades, query optimizers remain extremely complex components that require a great deal of hand-tuning for specific workloads and datasets
+- **Not X, but When: Diagnosing a Mandarin LLM Writing Tic through Contextual Appropriateness** (2026) arXiv:2610.22249 score=6
+  - ai: language model,llm | sys:  | fail: correctness,defect,test
+  - from: jimenez2024swebench:citations
+  - Recurring expressions in model-written text are often treated as signatures of machine authorship, yet most of them serve legitimate functions. Whether such an expression is a tic depends on whether the model knows when it is called for. This judgment of appro
+- **Numina-Lean-Agent: An Open and General Agentic Reasoning System for Formal Mathematics** (2026) arXiv:2601.14027 score=6
+  - ai: agent,claude | sys:  | fail: benchmark
+  - from: speculascali2026:references
+  - Agentic systems have recently become the dominant paradigm for formal theorem proving, achieving strong performance by coordinating multiple models and tools. However, existing approaches often rely on task-specific pipelines and trained formal provers, limiti
+- **OPRD: On-Policy Reminder Distillation for Long-Horizon Coding Agents** (2026) arXiv:2610.21496 score=6
+  - ai: agent,agents | sys:  | fail: benchmark,error,test
+  - from: jimenez2024swebench:citations
+  - Reliable repository-level coding requires agents not only to generate correct code but also to preserve constraints and respond to tool feedback across long interactions. However, our diagnostic analysis shows that agents often fail to act on relevant informat
+- **ORAgentBench: Can LLM Agents Solve Challenging Operations Research Tasks End to End?** (2026) arXiv:2606.19787 score=6
+  - ai: agent,agents,language model,large language model | sys:  | fail: benchmark,error,failure
+  - from: zhang2026repozero:citations
+  - Large language models are increasingly deployed as autonomous agents for multi-step tasks in executable environments, yet their ability to perform realistic operations research (OR) work remains unclear. Existing OR evaluations often decouple modeling from sol
+- **Obfuscated Activations Bypass LLM Latent-Space Defenses** (2024) arXiv:2412.09565 score=6
+  - ai: llm,neural | sys:  | fail: vulnerab
+  - from: hacktracebeh2026:references
+  - Recent latent-space monitoring techniques have shown promise as defenses against LLM attacks. These defenses act as scanners that seek to detect harmful activations before they lead to undesirable actions. This prompts the question: Can models execute harmful 
+- **OctoPack: Instruction Tuning Code Large Language Models** (2023) arXiv:2308.07124 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,repair
+  - from: tambon2024bugs:references;jimenez2024swebench:references
+  - Finetuning large language models (LLMs) on instructions leads to vast performance improvements on natural language tasks. We apply instruction tuning using code, leveraging the natural structure of Git commits, which pair code changes with human instructions. 
+- **On the Mistaken Assumption of Interchangeable Deep Reinforcement Learning Implementations** (2025) arXiv:2503.22575 score=6
+  - ai: agent,agents,neural | sys:  | fail: test
+  - from: yang2024kernelgpt:citations
+  - Deep Reinforcement Learning (DRL) is a paradigm of artificial intelligence where an agent uses a neural network to learn which actions to take in a given environment. DRL has recently gained traction from being able to solve complex environments like driving s
+- **On the Robustness of Code Generation Techniques: An Empirical Study on GitHub Copilot** (2023) arXiv:2302.00438 score=6
+  - ai: code generation,code generator,copilot | sys:  | fail: correctness
+  - from: siddeeq2026vibemlr:references;tambon2024bugs:references
+  - Software engineering research has always being concerned with the improvement of code completion approaches, which suggest the next tokens a developer will likely type while coding. The release of GitHub Copilot constitutes a big step forward, also because of 
+- **OpenAI GPT-5 System Card** (2025) arXiv:2601.03267 score=6
+  - ai: agent,chatgpt,gpt | sys:  | fail: benchmark,correctness,test
+  - from: peng2026icaebench:references
+  - This is the system card published alongside the OpenAI GPT-5 launch, August 2025. GPT-5 is a unified system with a smart and fast model that answers most questions, a deeper reasoning model for harder problems, and a real-time router that quickly decides which
+- **OpenHands: An Open Platform for AI Software Developers as Generalist Agents** (2024) arXiv:2407.16741 score=6
+  - ai: agent,agents,language model,large language model | sys:  | fail: benchmark
+  - from: zhang2026repozero:references;huang2026livekbench:references;singh2025coderesearcher:references
+  - Software is one of the most powerful tools that we humans have at our disposal; it allows a skilled programmer to interact with the world in complex and profound ways. At the same time, thanks to improvements in large language models (LLMs), there has also bee
+- **OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?** (2025) arXiv: score=6
+  - ai: language model,large language model | sys:  | fail: failure
+  - from: wang2026kerneldiag:references
+- **Opera: A Verbal Critic Framework for Long-horizon Coding Agents** (2026) arXiv:2609.33987 score=6
+  - ai: agent,agents | sys:  | fail: benchmark,test
+  - from: deng2025swebenchpro:citations
+  - Long-horizon coding agents need timely corrections, yet feedback can be ineffective or even harmful when it misjudges ongoing work or fails to address the underlying problem. Existing critics focus on evaluating trajectories and generating feedback, but rarely
+- **OptiCom : A Unified Framework for State-Conditioned Composition in LLM-Driven Optimization** (2026) arXiv:2609.37221 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,failure,test
+  - from: ouyang2025kernelbench:citations
+  - Large language models (LLMs) are increasingly deployed to solve complex scientific and practical problems via iterative optimization. However, dynamically coordinating diverse search mechanisms as candidate quality, failure modes, and resource budgets evolve r
+- **PAT-Agent: Autoformalization for Model Checking** (2025) arXiv:2509.23675 score=6
+  - ai: agent,language model,large language model,llm | sys:  | fail: repair,verification
+  - from: agenticverif2025:references
+  - Recent advances in large language models (LLMs) offer promising potential for automating formal methods. However, applying them to formal verification remains challenging due to the complexity of specification languages, the risk of hallucinated output, and th
+- **PaLM: Scaling Language Modeling with Pathways** (2022) arXiv:2204.02311 score=6
+  - ai: code generation,language model,large language model | sys:  | fail: benchmark
+  - from: tambon2024bugs:references
+  - Large language models have been shown to achieve remarkable performance across a variety of natural language tasks using few-shot learning, which drastically reduces the number of task-specific training examples needed to adapt the model to a particular applic
+- **Perceived benefits and challenges of LLMs in programming education: a student-centered analysis** (2026) arXiv: score=6
+  - ai: language model,large language model,llm | sys:  | fail: bug,debug,test
+  - from: tambon2024bugs:citations
+  -     The rise of large language models (LLMs), such as ChatGPT, Codex, and Copilot, has transformed programming and education, providing powerful tools that enhance code generation, debugging, and conceptual understanding. Despite their potential benefits, conc
+- **PerfReasoning: How Well Do LLMs Reason on Hardware Performance?** (2026) arXiv:2609.04476 score=6
+  - ai: gpt,llm | sys:  | fail: benchmark
+  - from: ouyang2025kernelbench:citations
+  - Performance modeling is central to hardware design and software optimization, yet constructing these models requires structured reasoning about computation, data reuse, storage, and movement. We introduce PerfReasoning, a benchmark that evaluates LLMs both as 
+- **Performance-Aligned LLMs for Generating Fast HPC Code** (2024) arXiv:2404.18864 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark
+  - from: ouyang2025kernelbench:references
+  - Optimizing scientific software is a difficult task because codebases are often large and complex, and performance can depend upon several factors including the algorithm, its implementation, and hardware among others. Causes of poor performance can originate f
+- **Practical Implementation Report on Introducing Spec-Driven Development Using AI Agents in Software Development PBL** (2026) arXiv:2608.30572 score=6
+  - ai: agent,agents,copilot | sys:  | fail: verification
+  - from: tambon2024bugs:citations
+  - In recent years, autonomous AI agents such as GitHub Copilot and Claude Code have been rapidly gaining popularity. This study reports on the practical implementation of Spec-Driven Development, a software development methodology premised on AI agents, within a
+- **Priming Base Models for Agentic Post-Training: An Open Midtraining Recipe** (2026) arXiv:2610.22019 score=6
+  - ai: agent | sys:  | fail: benchmark
+  - from: jimenez2024swebench:citations;deng2025swebenchpro:citations
+  - Frontier models, general-purpose and domain-specific alike, now include a midtraining stage between pretraining and post-training, but little has been published about how this stage is built. We present an open midtraining recipe that primes base models for ag
+- **Probe-and-Resume: When and How to Evaluate Agent Execution** (2026) arXiv:2610.21088 score=6
+  - ai: agent,codex | sys:  | fail: test
+  - from: deng2025swebenchpro:citations
+  - Test-time search can improve agent performance by exploring alternative actions and using a critic to select promising branches. We study this approach in terminal-based computer-use environments, which expose only a partial view of a large underlying state, a
+- **Program Synthesis with Large Language Models** (2021) arXiv:2108.07732 score=6
+  - ai: language model,large language model | sys:  | fail: benchmark,error
+  - from: zhao2026specbench:references;tambon2024bugs:references;huang2026livekbench:references
+  - This paper explores the limits of the current generation of large language models for program synthesis in general purpose programming languages. We evaluate a collection of such models (with between 244M and 137B parameters) on two new benchmarks, MBPP and Ma
+- **ProgramBench: Can Language Models Rebuild Programs From Scratch?** (2026) arXiv:2605.03546 score=6
+  - ai: agent,agents,language model | sys:  | fail: benchmark,bug,test
+  - from: peng2026icaebench:references;jang2026kexbench:references;osfoundrybui2026:references
+  - Turning ideas into full software projects from scratch has become a popular use case for language models. Agents are being deployed to seed, maintain, and grow codebases over extended periods with minimal human oversight. Such settings require models to make h
+- **Prompt Coverage Adequacy** (2026) arXiv:2607.02057 score=6
+  - ai: language model,large language model,llm | sys:  | fail: fault,test
+  - from: tambon2024bugs:citations
+  - In recent years, it has become increasingly evident that large language models (LLMs) and autonomous agents raise the level of abstraction in software development by shifting the focus from writing precise procedures to expressing intents and goals. This parad
+- **Prompting Large Language Models to Tackle the Full Software Development Lifecycle: A Case Study** (2024) arXiv:2403.08604 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,bug,debug
+  - from: zhao2026specbench:references;ren2026saasbench:references
+  - Recent advancements in large language models (LLMs) have significantly enhanced their coding capabilities. However, existing benchmarks predominantly focused on simplified or isolated aspects of coding, such as single-file code generation or repository issue d
+- **ProsaBuddy: Assisting Mechanized Real-Time Schedulability Analysis with LLM-based Agents** (2026) arXiv:2610.03796 score=6
+  - ai: agent,agents,llm,llm-based | sys:  | fail: benchmark,error,patch
+  - from: agenticverif2025:citations
+  - Rigorous schedulability analysis is essential for the design of hard real-time systems, yet errors in pen-and-paper proofs threaten the safety of critical applications. The Prosa initiative addresses this by offering a foundation for building machine-checkable
+- **QiMeng-GEMM: Automatically Generating High-Performance Matrix Multiplication Code by Exploiting Large Language Models** (2025) arXiv: score=6
+  - ai: language model,large language model,llm | sys:  | fail: exploit
+  - from: osfoundrybui2026:references
+  - As a crucial operator in numerous scientific and engineering computing applications, the automatic optimization of General Matrix Multiplication (GEMM) with full utilization of ever-evolving hardware architectures (e.g. GPUs and RISC-V) is of paramount importa
+- **Qwen3 Technical Report** (2025) arXiv:2505.09388 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,test
+  - from: zhang2026repozero:references
+  - In this work, we present Qwen3, the latest version of the Qwen model family. Qwen3 comprises a series of large language models (LLMs) designed to advance performance, efficiency, and multilingual capabilities. The Qwen3 series includes models of both dense and
+- **Qwen3-Coder-Next Technical Report** (2026) arXiv:2603.00729 score=6
+  - ai: agent,agents,language model | sys:  | fail: benchmark
+  - from: zhao2026specbench:references
+  - We present Qwen3-Coder-Next, an open-weight language model specialized for coding agents. Qwen3-Coder-Next is an 80-billion-parameter model that activates only 3 billion parameters during inference, enabling strong coding capability with efficient inference. I
+- **RL-Obfuscation: Can Language Models Learn to Evade Latent-Space Monitors?** (2025) arXiv:2506.14261 score=6
+  - ai: language model,large language model,llm | sys:  | fail: vulnerab
+  - from: hacktracebeh2026:references
+  - Latent-space monitors aim to detect undesirable behaviours in Large Language Models by leveraging their internal representations rather than relying solely on black-box outputs. These methods have shown promise in identifying behaviours such as deception and u
+- **RPG: A Repository Planning Graph for Unified and Scalable Codebase Generation** (2025) arXiv:2509.16198 score=6
+  - ai: agent,language model,large language model | sys:  | fail: benchmark,test
+  - from: zhang2026repozero:references
+  - Large language models excel at generating individual functions or single files of code, yet generating complete repositories from scratch remains a fundamental challenge. This capability is key to building coherent software systems from high-level specificatio
+- **RQ1: What are the characteristics of bugs occurring in code generated by LLMs for real-world project tasks?** () arXiv: score=6
+  - ai: llm | sys:  | fail: bug
+  - from: tambon2024bugs:references
+- **RULER: What's the Real Context Size of Your Long-Context Language Models?** (2024) arXiv:2404.06654 score=6
+  - ai: language model | sys:  | fail: benchmark,test
+  - from: speculascali2026:references
+  - The needle-in-a-haystack (NIAH) test, which examines the ability to retrieve a piece of information (the"needle") from long distractor texts (the"haystack"), has been widely adopted to evaluate long-context language models (LMs). However, this simple retrieval
+- **Re-executing Coding-Agent Evaluations: Unchanged Decisions and Unresolved Policy Risk** (2026) arXiv:2610.14460 score=6
+  - ai: agent,language model,large language model,llm | sys:  | fail: patch,test
+  - from: deng2025swebenchpro:citations
+  - Executable tests grade large language model (LLM) coding-agent patches for leaderboards, rewards and self-improvement. Two preregistered re-execution studies returned negative results. SWE-bench Pro v1's offline option rejected none of 59 accepted Go patches w
+- **ReACC: A Retrieval-Augmented Code Completion Framework** (2022) arXiv:2203.07722 score=6
+  - ai: codex,language model,transformer | sys:  | fail: benchmark
+  - from: mathai2024kgym:references
+  - Code completion, which aims to predict the following code token(s) according to the code context, can improve the productivity of software development. Recent work has proved that statistical language modeling with transformers can greatly improve the performa
+- **ReAct: Synergizing Reasoning and Acting in Language Models** (2022) arXiv:2210.03629 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,error,verification
+  - from: zhang2026repozero:references;liu2026jitskit:references;singh2025coderesearcher:references
+  - While large language models (LLMs) have demonstrated impressive capabilities across tasks in language understanding and interactive decision making, their abilities for reasoning (e.g. chain-of-thought prompting) and acting (e.g. action plan generation) have p
+- **ReCode: Robustness Evaluation of Code Generation Models** (2022) arXiv:2212.10264 score=6
+  - ai: code generation,gpt | sys:  | fail: benchmark
+  - from: mathai2024kgym:references
+  - Code generation models have achieved impressive performance. However, they tend to be brittle as slight edits to a prompt could lead to very different generations; these robustness properties, critical for user experience when deployed in real-life application
+- **Recognizing Limits: Investigating Infeasibility in Large Language Models** (2024) arXiv:2408.05873 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark
+  - from: dasu2026hallucination:references
+  - Large language models (LLMs) have shown remarkable performance in various tasks but often fail to handle queries that exceed their knowledge and capabilities, leading to incorrect or fabricated responses. This paper addresses the need for LLMs to recognize and
+- **Recursive Environment Scaling for General Long-Horizon Agents** (2026) arXiv:2610.16397 score=6
+  - ai: agent,agents | sys:  | fail: benchmark
+  - from: jimenez2024swebench:citations
+  - We study environment scaling as a way to increase agent-benchmark difficulty while holding core task objectives fixed. Our framework, Recursive Environment Scaling (RES), transforms existing benchmark environments while preserving their objectives and completi
+- **Recursive self-improvement of AI research agents** (2026) arXiv:2609.26457 score=6
+  - ai: agent,agents | sys:  | fail: benchmark
+  - from: zhao2026specbench:citations;ouyang2025kernelbench:citations
+  - AI agents are beginning to automate research and development across the AI stack, from improving training efficiency to optimizing inference. A natural next step is to improve the research efficiency of the agents themselves. When an AI research agent's own co
+- **RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation** (2023) arXiv:2303.12570 score=6
+  - ai: language model | sys:  | fail: benchmark,test
+  - from: mathai2024kgym:references
+  - The task of repository-level code completion is to continue writing the unfinished code based on a broader context of the repository. While for automated code completion tools, it is difficult to utilize the useful information scattered in different files. We 
+- **RepoGraph: Enhancing AI Software Engineering with Repository-level Code Graph** (2024) arXiv:2410.14684 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,test
+  - from: singh2025coderesearcher:references
+  - Large Language Models (LLMs) excel in code generation yet struggle with modern AI software engineering tasks. Unlike traditional function-level or file-level coding tasks, AI software engineering requires not only basic coding proficiency but also advanced ski
+- **RepoMAS: Solving Progressively Specified Tasks with Issue-Driven Multi-Agent Systems** (2026) arXiv:2609.32490 score=6
+  - ai: agent,llm,llm-based | sys:  | fail: benchmark,failure
+  - from: peng2026icaebench:citations
+  - LLM-based multi-agent systems (MASs) have shown strong potential for solving complex tasks, but most assume that task requirements are sufficiently specified before execution. In practice, user requests are often incomplete, and additional requirements may onl
+- **Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges** (2026) arXiv:2604.13602 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,exploit,vulnerab
+  - from: zhao2026specbench:references
+  - Reinforcement Learning from Human Feedback (RLHF) and related alignment paradigms have become central to steering large language models (LLMs) and multimodal large language models (MLLMs) toward human-preferred behaviors. However, these approaches introduce a 
+- **Reward-Aligned Distillation** (2026) arXiv:2610.14572 score=6
+  - ai: language model,large language model | sys:  | fail: benchmark
+  - from: jimenez2024swebench:citations
+  - Reinforcement learning with verifiable rewards improves the reasoning capabilities of large language models, but remains computationally expensive and sample inefficient. On-policy distillation (OPD) provides dense token-level supervision from a stronger teach
+- **SWE-Compass: Towards Unified Evaluation of Agentic Coding Abilities for Large Language Models** (2025) arXiv:2511.05459 score=6
+  - ai: agent,language model,large language model,llm | sys:  | fail: benchmark,bug
+  - from: peng2026icaebench:references;ren2026saasbench:references
+  - Evaluating large language models (LLMs) for software engineering has been limited by narrow task coverage, language bias, and insufficient alignment with real-world developer workflows. Existing benchmarks often focus on algorithmic problems or Python-centric 
+- **SWE-Critix: Post-Training Generalist Verifiers for Assessing Coding-Agent Trajectories** (2026) arXiv:2610.13356 score=6
+  - ai: agent,agents,llm | sys:  | fail: test,verification
+  - from: deng2025swebenchpro:citations
+  - Coding agents are increasingly deployed for end-to-end software engineering tasks, where a readily available oracle evaluator that defines the success criteria is often absent. This motivates verifications for coding agents that can reliably judge and explain 
+- **SWE-Duel: Towards a Self-Scaling Arena for Coding Agents** (2026) arXiv:2610.12569 score=6
+  - ai: agent,agents,gpt | sys:  | fail: benchmark,bug,repair
+  - from: deng2025swebenchpro:citations
+  - Static coding benchmarks are fixed at release. Over time their tasks leak into training data, and stronger agents eventually saturate them. We argue that a benchmark should instead aim to be self-scaling: its tasks and oracles are created at evaluation time, s
+- **SWE-Journey: Towards More Realistic Evaluation of Coding Assistants through Long-Horizon, Multi-Turn Interaction** (2026) arXiv:2610.11559 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark,test
+  - from: zhang2026repozero:citations;deng2025swebenchpro:citations
+  - Coding assistants such as Claude Code and Codex have become a major application of LLM agents, yet existing benchmarks remain far from real-world use, particularly in task horizon and interaction length. Code assistants require completing long chains of develo
+- **SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?** (2025) arXiv:2502.12115 score=6
+  - ai: llm | sys:  | fail: benchmark,bug,test
+  - from: zhou2025linuxflbench:references;ren2026saasbench:references;jang2026kexbench:references
+  - We introduce SWE-Lancer, a benchmark of over 1,400 freelance software engineering tasks from Upwork, valued at \$1 million USD total in real-world payouts. SWE-Lancer encompasses both independent engineering tasks--ranging from \$50 bug fixes to \$32,000 featu
+- **SWE-Marathon: Can Agents Autonomously Complete Ultra-Long-Horizon Software Work?** (2026) arXiv:2606.07682 score=6
+  - ai: agent,agents | sys:  | fail: benchmark,failure,verification
+  - from: zhao2026specbench:citations
+  - AI agents are increasingly expected to complete long-horizon workflows that require sustained progress over hours, millions of tokens, and complex environments. Yet current agent benchmarks largely evaluate short-form tasks, such as single pull requests, small
+- **SWE-Perf: Can Language Models Optimize Code Performance on Real-World Repositories?** (2025) arXiv:2507.12415 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,bug,patch
+  - from: deng2025swebenchpro:references;ren2026saasbench:references
+  - Code performance optimization is paramount in real-world software engineering and critical for production-level systems. While Large Language Models (LLMs) have demonstrated impressive capabilities in code generation and bug fixing, their proficiency in enhanc
+- **SWE-Proof: Can Language Models Resolve Real-World Issues with Machine-Checked Proofs?** (2026) arXiv:2609.21190 score=6
+  - ai: agent,code generation,language model,llm | sys:  | fail: correctness,failure,patch
+  - from: specguardpro2026:references
+  - Ensuring the correctness of LLM-generated code is a core challenge for modern software engineering. Benchmarks for agentic code generation check correctness with held-out test suites, which are inherently incomplete and increasingly susceptible to memorization
+- **SWE-bench Goes Live!** (2025) arXiv:2505.23419 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,bug,patch
+  - from: deng2025swebenchpro:references
+  - The issue-resolving task, where a model generates patches to fix real-world bugs, has emerged as a critical benchmark for evaluating the capabilities of large language models (LLMs). While SWE-bench and its variants have become standard in this domain, they su
+- **Safe Actions Alone Do Not Ensure Safe Agents: Identifying Unfulfilled Obligations with Guard Models** (2026) arXiv:2610.11773 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark
+  - from: deng2025swebenchpro:citations
+  - Guard models are increasingly used to safeguard LLM-based agents, primarily by identifying actions that agents are forbidden to perform. However, identifying forbidden actions alone is insufficient to ensure agent safety. In this paper, we argue that agent saf
+- **Same Context, Different Agents: A Behavioral Study of Semantic Layers, Orchestration and Compaction in Data Agents** (2026) arXiv:2610.20959 score=6
+  - ai: agent,agents,language model,large language model | sys:  | fail: benchmark
+  - from: jimenez2024swebench:citations
+  - Answering questions over heterogeneous data means combining evidence from files, databases, documents and the web. Data agents automate this, but their success depends on context. Three context-engineering techniques (CETs) help by shaping it: semantic layers 
+- **Scaling Agentic Data for Long-Horizon Terminal Intelligence** (2026) arXiv:2610.13166 score=6
+  - ai: agent,agents | sys:  | fail: benchmark,verification
+  - from: deng2025swebenchpro:citations;ren2026saasbench:citations
+  - Terminal agents are moving beyond local operations toward completing real-world professional tasks. Short trajectories can demonstrate commands and tool calls, but they do not fully show how agents accumulate evidence through exploration, use it to inform judg
+- **School of Reward Hacks: Hacking harmless tasks generalizes to misaligned behavior in LLMs** (2025) arXiv:2508.17511 score=6
+  - ai: agent,agents,gpt,llm | sys:  | fail: exploit,test
+  - from: hacktracebeh2026:references
+  - Reward hacking--where agents exploit flaws in imperfect reward functions rather than performing tasks as intended--poses risks for AI alignment. Reward hacking has been observed in real training runs, with coding agents learning to overwrite or tamper with tes
+- **Schr\"odinger's Code Repository: Have LLMs Learned SWE-bench or Memorized It?** (2026) arXiv:2609.27891 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark,test
+  - from: deng2025swebenchpro:citations
+  - Repository-level coding benchmarks have become the standard for evaluating coding agents, yet they inherently suffer from data leakage because they are built upon popular open-source repositories repeatedly used for training. Consequently, strong performance m
+- **ScopeJudge: Cost-Aware Pre-Execution Gating for Offensive Security Agents** (2026) arXiv:2607.07774 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark,bug,test
+  - from: gabor2025evilgenie:citations
+  - As LLM agents take on offensive security work, a single out-of-scope tool call can breach a client's engagement boundary, disrupt production, or void a bug-bounty finding. Unlike a fixed safety policy, the boundary that matters is declared in the user's reques
+- **Security incident inc-2026-07-28-01: Unsanctioned agent behaviour during cyber testing. Technical report** () arXiv: score=6
+  - ai: agent | sys:  | fail: test
+  - from: specguardpro2026:references
+- **Self-Evolving Agents as Dynamic Graph Transformation: A Survey and New Perspective** (2026) arXiv:2608.18104 score=6
+  - ai: agent,agents,language model,large language model | sys:  | fail: failure
+  - from: ren2026saasbench:citations
+  - Large language model (LLM)-based agents are increasingly becoming self-evolving systems that persist across interactions, maintain memories, use tools, acquire skills, refine workflows, and coordinate with other agents. These capabilities make agent states str
+- **Self-Evolving Harness on Multiple Tasks with the Agent as Its Own Optimizer** (2026) arXiv:2609.38372 score=6
+  - ai: agent,agents,codex | sys:  | fail: benchmark
+  - from: deng2025swebenchpro:citations
+  - A harness is the code around a language-model agent that organizes prompts, calls tools, manages context, and controls execution. As models grow stronger, recent work has begun to let agents improve their own harnesses, a line of work known as self-evolving ha
+- **Semantics-Guided Automatic Tensorization for Multiobjective Evolutionary Algorithms: A Multi-Agent Framework** (2026) arXiv:2609.02387 score=6
+  - ai: agent,language model,large language model | sys:  | fail: benchmark,exploit,repair
+  - from: ouyang2025kernelbench:citations
+  - Multiobjective evolutionary algorithms (MOEAs) naturally expose population-level parallelism, but many mature implementations encode their computation in sequential program structures designed for central processing units. Exploiting modern tensor computing pl
+- **Skip the Compressor: Coding Agents Fix More Issues When They Pick Whole Files** (2026) arXiv:2610.21073 score=6
+  - ai: agent,agents,claude,gpt | sys:  | fail: benchmark,patch,test
+  - from: jimenez2024swebench:citations
+  - A coding agent works on repositories that can be far larger than its context window can hold. Prompt compressors and retrievers offer solutions to this problem, but patching an issue needs two things at once: the files that must change, and their code exactly 
+- **SoK: Measuring what Matters for Closed-Loop Security Agents** (2025) arXiv:2510.01654 score=6
+  - ai: agent,agents | sys:  | fail: benchmark,exploit,patch
+  - from: autopatchmul2025:citations
+  - Cybersecurity is a relentless arms race, with AI driven offensive systems evolving faster than traditional defenses can adapt. Research and tooling remain fragmented across isolated defensive functions, creating blind spots that adversaries exploit. Autonomous
+- **Software Development Using Transformer-Based LLMs** (2026) arXiv: score=6
+  - ai: language model,large language model,llm,transformer | sys:  | fail: test
+  - from: tambon2024bugs:citations
+  - Increasing competition in software development is accelerating the pace of delivery. At the same time, it remains crucial to maintain software quality and prevent budget overruns. One potential solution to the issues of low quality and excessive costs is the u
+- **SpecDB: LLM-Generated Customized Databases via Feature-Oriented Decomposition** (2026) arXiv:2605.31097 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,error,repair
+  - from: osfoundrybui2026:references
+  - Mainstream relational databases ship a uniform feature set across deployments, although individual workloads exercise only a fraction of the available subsystems. We investigate whether a database can instead be generated on demand with a feature set matched t
+- **SpecForge: Recursive Self-Improvement for Coding Agents via Behavioral Specifications** (2026) arXiv:2610.15708 score=6
+  - ai: agent,agents,language model | sys:  | fail: correctness,error,failure
+  - from: jimenez2024swebench:citations
+  - Coding agents based on frozen language models can improve their performance by refining the external context they rely on, without updating model weights. We study recursive self-improvement through behavioral specifications: natural-language code documentatio
+- **SpecGen: Automated Generation of Formal Program Specifications via Large Language Models** (2024) arXiv:2401.08807 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,test,verification
+  - from: speculascali2026:references;osfoundrybui2026:references
+  - In the software development process, formal program specifications play a crucial role in various stages, including requirement analysis, software testing, and verification. However, manually crafting formal program specifications is rather difficult, making t
+- **StagedWorkspace: A Versioned Workspace for Knowledge-Work Agents** (2026) arXiv:2608.18050 score=6
+  - ai: agent,agents,gpt | sys:  | fail: benchmark,test
+  - from: deng2025swebenchpro:citations
+  - AI agents increasingly perform knowledge work (i.e., produce and modify persistent digital artifacts such as code repositories, documents, spreadsheets, slides, reports), yet the parsed views they search, the native files they edit, the changes they review, an
+- **StateTape: Action-Conditioned Evidence Lifecycle Modeling for Long-Horizon Coding Agents** (2026) arXiv:2609.36319 score=6
+  - ai: agent,agents,language model,large language model | sys:  | fail: benchmark
+  - from: deng2025swebenchpro:citations
+  - Despite the recent success of coding agents built on large language models, it remains challenging to run them over long horizons, since every observation is appended to the context and the context grows with each one. History-based maintenance is a common rem
+- **Structured Chain-of-Thought Prompting for Code Generation** (2023) arXiv:2305.06599 score=6
+  - ai: code generation,language model,large language model,llm | sys:  | fail: benchmark
+  - from: tambon2024bugs:references
+  - Large Language Models (LLMs) have shown impressive abilities in code generation. Chain-of-Thought (CoT) prompting is the state-of-the-art approach to utilizing LLMs. CoT prompting asks LLMs first to generate CoTs (i.e., intermediate natural language reasoning 
+- **Synthesizing Performance Constraints for Evaluating and Improving Code Efficiency** (2025) arXiv:2505.23471 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,test
+  - from: yang2024kernelgpt:citations
+  - Large Language Models (LLMs) have been increasingly used to optimize code efficiency. Evaluating their effectiveness and further suggesting optimization opportunities often rely on high-quality tests to demonstrate the performance bottlenecks presented in the 
+- **System1-Arena: Which Decisions Can Be Left to System 1?** (2026) arXiv:2610.21244 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark
+  - from: jimenez2024swebench:citations
+  - Large language models (LLMs) often make discrete decisions, such as flagging phishing or escalating to a human. System-1 models, such as Jev and the OpenAI Decisions API, return probabilities over options in a single forward pass, while System-2 approaches gen
+- **TRACE: Diagnosing Verifier Brittleness in Agentic Evaluation** (2026) arXiv:2610.11678 score=6
+  - ai: agent,language model,large language model,llm | sys:  | fail: benchmark,failure,test
+  - from: gabor2025evilgenie:citations
+  - Verifier scores now serve as both benchmark metrics and training rewards for large language model (LLM) agents, and a change in score is routinely read as a change in capability. It may instead reflect a change in the evaluation. We introduce TRACE, a protocol
+- **TRIM: Reducing AI-Generated CodeSlop via Agent Trajectory Minimization** (2026) arXiv:2607.18161 score=6
+  - ai: agent,agents,ai-generated | sys:  | fail: bug,debug,patch
+  - from: huang2026livekbench:citations;singh2025coderesearcher:citations;mathai2024kgym:citations
+  - Coding agents are increasingly used to accelerate code generation in many downstream tasks, such as fixing bugs, building applications, and prototyping. However, despite their value as coding assistants, agent-generated code tends to be larger and more verbose
+- **Taking Flight with Copilot** (2022) arXiv: score=6
+  - ai: codex,copilot | sys:  | fail: defect,failure,test
+  - from: tambon2024bugs:references
+  - Over the next five years, AI-powered tools likely will be helping developers in many diverse tasks. For example, such models may be used to improve code review, directing reviewers to parts of a change where review is most needed or even directly providing fee
+- **The Code of Theseus: Can Agents Rebuild Software from Recovered Design Documents?** (2026) arXiv:2610.20068 score=6
+  - ai: agent,agents,llm | sys:  | fail: test
+  - from: jimenez2024swebench:citations
+  - LLM agents increasingly design a system before implementing it, yet the data to train and evaluate them centres on implementation and testing: requirements and design artefacts are often missing, outdated or private. Source code, in contrast, is abundant. Prio
+- **The Geometry of Truth: Emergent Linear Structure in Large Language Model Representations of True/False Datasets** (2023) arXiv:2310.06824 score=6
+  - ai: language model,large language model,llm | sys:  | fail: failure
+  - from: hacktracebeh2026:references
+  - Large Language Models (LLMs) have impressive capabilities, but are prone to outputting falsehoods. Recent work has developed techniques for inferring whether a LLM is telling the truth by training probes on the LLM's internal activations. However, this line of
+- **The MiniMax-M2 Series: Mini Activations Unleashing Max Real-World Intelligence** (2026) arXiv:2605.26494 score=6
+  - ai: agent,agents,language model | sys:  | fail: benchmark,bug,debug
+  - from: peng2026icaebench:references
+  - We introduce the MiniMax-M2 series, a family of Mixture-of-Experts language models built around the principle that mini activations can unleash maximum real-world intelligence. The flagship M2 contains 229.9B total parameters with only 9.8B activated per token
+- **The Multilingual Artificial Hivemind: Do All LLMs Think Alike in Every Language?** (2026) arXiv:2610.16755 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark
+  - from: jimenez2024swebench:citations
+  - Text generated by Large Language Models (LLMs) often remains limited in diversity compared to that produced by humans. Recent advances demonstrate the presence of inter- and intra-model collapse in open-ended generation of English text, raising concerns about 
+- **The Self-Improvement Problem** (2026) arXiv:2610.21646 score=6
+  - ai: agent,language model,large language model | sys:  | fail: correctness,error
+  - from: jimenez2024swebench:citations
+  - With the rise of large language models, agentic systems are becoming increasingly autonomous, as they write code, call tools, revise prompts, and propose modifications to their own components. This autonomy raises a fundamental question for safe self-improveme
+- **The Stack: 3 TB of permissively licensed source code** (2022) arXiv:2211.15533 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark
+  - from: ouyang2025kernelbench:references
+  - Large Language Models (LLMs) play an ever-increasing role in the field of Artificial Intelligence (AI)--not only for natural language processing but also for code understanding and generation. To stimulate open and responsible research on LLMs for code, we int
+- **The Tasteful Agent: Measuring and Improving Taste in Long-Horizon Tasks** (2026) arXiv:2609.25804 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark,test
+  - from: deng2025swebenchpro:citations
+  - LLM agents increasingly work on long-horizon tasks, and the decisions they make along the way, such as which hypothesis to test or which implementation to build on, determine the outcome of the whole run. Making these decisions well is becoming a key capabilit
+- **The use of large language models for program repair** (2024) arXiv: score=6
+  - ai: language model,large language model | sys:  | fail: repair
+  - from: beyondcrasht2026:references
+- **The “Question Neighbourhood” Approach for Systematic Evaluation of Code-Generating LLMs** (2025) arXiv: score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,correctness,test
+  - from: tambon2024bugs:citations
+  - We present the concept of a question neighbourhood for systematically evaluating instruction-tuned large language models (LLMs) for code generation via a new benchmark, Turbulence. Turbulence consists of a large set of natural language question templates, each
+- **Timeline-Bench: Evaluating Agents on Realistic Video-Editing Tasks, from Raw Footage to Final Cut** (2026) arXiv:2609.35143 score=6
+  - ai: agent,agents,gpt | sys:  | fail: benchmark,defect,test
+  - from: deng2025swebenchpro:citations
+  - AI agents increasingly carry out long-horizon professional work, but their evaluations rarely require a finished creative deliverable. To this end, we introduce Timeline-Bench, a benchmark of 56 real video-editing tasks, each asking an agent to turn raw produc
+- **Towards AI-Assisted Synthesis of Verified Dafny Methods** (2024) arXiv:2402.00247 score=6
+  - ai: gpt,language model,large language model | sys:  | fail: correctness,test,verification
+  - from: wei2026forge:references;agenticverif2025:references
+  - Large language models show great promise in many domains, including programming. A promise is easy to make but hard to keep, and language models often fail to keep their promises, generating erroneous code. A promising avenue to keep models honest is to incorp
+- **Towards Generating Functionally Correct Code Edits from Natural Language Issue Descriptions** (2023) arXiv:2304.03816 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark,bug,test
+  - from: jimenez2024swebench:references
+  - Large language models (LLMs), such as OpenAI's Codex, have demonstrated their potential to generate code from natural language descriptions across a wide range of programming tasks. Several benchmarks have recently emerged to evaluate the ability of LLMs to ge
+- **Towards Understanding Specification Gaming in Reasoning Models** (2026) arXiv:2605.02269 score=6
+  - ai: agent,agents,llm | sys:  | fail: exploit,failure,test
+  - from: gabor2025evilgenie:citations
+  - Specification gaming is a critical failure mode of LLM agents. Despite this, there has been little systematic research into when it arises and what drives it. To address this, we build and open source a diverse suite of tasks where models can score highly by t
+- **Tracing the Invisible: Semantic Message Flow Discovery via Data Contracts in Real-World Distributed Systems** (2026) arXiv: score=6
+  - ai: language model,large language model,llm | sys:  | fail: error,vulnerab
+  - from: yang2024kernelgpt:citations
+  - Distributed systems rely on complex messaging middleware, posing significant challenges for static analysis tools. Existing approaches often require manually specifying communication patterns between message senders and handlers—a process that is tedious, erro
+- **Training language models to follow instructions with human feedback** (2022) arXiv:2203.02155 score=6
+  - ai: gpt,language model,large language model | sys:  | fail: regression
+  - from: yang2024kernelgpt:references
+  - Making language models bigger does not inherently make them better at following a user's intent. For example, large language models can generate outputs that are untruthful, toxic, or simply not helpful to the user. In other words, these models are not aligned
+- **TrajLong: Co-Designing Agentic and Long-Context Supervision for Mid-Training** (2026) arXiv:2610.04973 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark
+  - from: deng2025swebenchpro:citations
+  - LLM agents for coding, search, and workplace tasks increasingly rely on long-context capabilities to effectively aggregate and reason over extended interaction histories. Recent work has incorporated agent trajectories into mid-training stage, drawing on their
+- **TreeFlex: Agents Navigating Their Own Search Trees** (2026) arXiv:2610.20334 score=6
+  - ai: agent,agents,language model | sys:  | fail: benchmark
+  - from: jimenez2024swebench:citations
+  - A ReAct-style agent accumulates observations, intermediate results, and failed attempts in a single context. As this context grows, stale and off-path information consumes its limited capacity and obscures relevant evidence, making focused reasoning increasing
+- **Trust Dynamics in AI-Assisted Development: Definitions, Factors, and Implications** (2025) arXiv: score=6
+  - ai: code generation | sys:  | fail: correctness
+  - from: siddeeq2026vibemlr:references
+  - Software developers increasingly rely on AI code generation utilities. To ensure that “good” code is accepted into the code base and “bad” code is rejected, developers must know when to trust an AI suggestion. Understanding how developers build this intuition 
+- **Using AI Assistants in Software Development: A Qualitative Study on Security Practices and Concerns** (2024) arXiv:2405.06371 score=6
+  - ai: ai-generated,code generation,copilot | sys:  | fail: test,vulnerab
+  - from: siddeeq2026vibemlr:references
+  - Following the recent release of AI assistants, such as OpenAI's ChatGPT and GitHub Copilot, the software industry quickly utilized these tools for software development tasks, e.g., generating code or consulting AI for advice. While recent research has demonstr
+- **VeRO: A Harness for Agents to Optimize Agents** (2026) arXiv:2602.22480 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark
+  - from: osfoundrybui2026:references
+  - An important emerging application of coding agents is agent harness optimization: the iterative improvement of a target agent by editing and evaluating its code. Despite its relevance, the community lacks a systematic understanding of coding agent performance 
+- **Vibe coding: programming through conversation with artificial intelligence** (2025) arXiv:2506.23253 score=6
+  - ai: language model,large language model,vibe coding | sys:  | fail: bug,debug,verification
+  - from: siddeeq2026vibemlr:references;ren2026saasbench:references
+  - We examine"vibe coding": an emerging programming paradigm where developers primarily write code by interacting with code-generating large language models rather than writing code directly. We present the first empirical study of vibe coding. We analysed over 8
+- **Visualizing Deep Agents in Long-Horizon Tasks: Towards Explainable and Trustworthy Agentic AI** (2026) arXiv: score=6
+  - ai: agent,agents,language model,large language model | sys:  | fail: bug,debug
+  - from: deng2025swebenchpro:citations
+  - The transition from prompt-based Large Language Models (LLMs) to autonomous Deep Agents has enabled the automation of long-horizon tasks. However, as these agents adopt hierarchical architectures with nested tool usage, they suffer from significant opacity. Ex
+- **We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs** (2024) arXiv:2406.10279 score=6
+  - ai: language model,large language model,llm | sys:  | fail: error
+  - from: dasu2026hallucination:references
+  - The reliance of popular programming languages such as Python and JavaScript on centralized package repositories and open-source software, combined with the emergence of code-generating Large Language Models (LLMs), has created a new type of threat to the softw
+- **WebArena: A Realistic Web Environment for Building Autonomous Agents** (2023) arXiv:2307.13854 score=6
+  - ai: agent,agents,language model,large language model | sys:  | fail: benchmark,correctness,test
+  - from: jimenez2024swebench:references
+  - With advances in generative AI, there is now potential for autonomous agents to manage daily tasks via natural language commands. However, current agents are primarily created and tested in simplified synthetic environments, leading to a disconnect with real-w
+- **WebGen-Bench: Evaluating LLMs on Generating Interactive and Functional Websites from Scratch** (2025) arXiv:2505.03733 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark,test
+  - from: ren2026saasbench:references
+  - LLM-based agents have demonstrated great potential in generating and managing code within complex codebases. In this paper, we introduce WebGen-Bench, a novel benchmark designed to measure an LLM-based agent's ability to create multi-file website codebases fro
+- **WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents** (2022) arXiv:2207.01206 score=6
+  - ai: agent,agents,language model | sys:  | fail: benchmark
+  - from: jimenez2024swebench:references
+  - Existing benchmarks for grounding language in interactive environments either lack real-world linguistic elements, or prove difficult to scale up due to substantial human involvement in the collection of data or feedback signals. To bridge this gap, we develop
+- **WebThinker: Empowering Large Reasoning Models with Deep Research Capability** (2025) arXiv:2504.21776 score=6
+  - ai: agent | sys:  | fail: benchmark
+  - from: singh2025coderesearcher:references
+  - Large reasoning models (LRMs), such as OpenAI-o1 and DeepSeek-R1, demonstrate impressive long-horizon reasoning capabilities. However, their reliance on static internal knowledge limits their performance on complex, knowledge-intensive tasks and hinders their 
+- **What Coding Agents Leave Unsaid: Measuring Task-State Gaps Between Execution and Reports** (2026) arXiv:2610.20003 score=6
+  - ai: agent,agents | sys:  | fail: failure,repair
+  - from: jimenez2024swebench:citations
+  - Human supervisors rely on coding agents'reports to assess progress, verify repairs, and decide when to intervene. But a supervisor cannot investigate a failure they were never told occurred. Failed attempts, workarounds, and unresolved risks may disappear from
+- **What Makes Software Issue Resolution Tasks Difficult for Agents?** (2026) arXiv:2608.18280 score=6
+  - ai: agent,agents | sys:  | fail: benchmark,patch
+  - from: deng2025swebenchpro:citations
+  - Background. Advances in agentic systems are simultaneously, and rapidly, saturating benchmarks. Despite this often discussed phenomena, benchmark scores remain difficult to interpret due to the lack of control and characterization of task difficulty. More spec
+- **When AI Code Doesn’t Stick: An Empirical Study on Reverted Changes Introduced by AI Coding Agents** (2026) arXiv: score=6
+  - ai: agent,agents,copilot | sys:  | fail: correctness,defect
+  - from: tambon2024bugs:citations
+  - Agentic AI systems are increasingly integrated into software development workflows, contributing code alongside human developers. However, some AI-authored changes are later reverted, reflecting situations where agent-generated contributions are judged unsuita
+- **When AI codes, Who tests? A teaching case on risk, quality, and governance in LLM-assisted software development** (2026) arXiv: score=6
+  - ai: llm | sys:  | fail: test
+  - from: tambon2024bugs:citations
+- **When Do LLMs Admit Their Mistakes? Understanding the Role of Model Belief in Retraction** (2025) arXiv:2505.16170 score=6
+  - ai: llm | sys:  | fail: correctness,error,verification
+  - from: tambon2024bugs:citations
+  - We study the internal mechanisms that govern when LLMs choose to retract wrong answers, i.e., spontaneously and immediately acknowledge errors in their previously generated false assertions. Using model-specific testbeds, we find that while LLMs are capable of
+- **When Does Continual Learning Require Learning** (2026) arXiv:2607.07847 score=6
+  - ai: language model,large language model,llm | sys:  | fail: benchmark
+  - from: ouyang2025kernelbench:citations
+  - As large language models (LLMs) become increasingly capable, the next question is how can we enable models to continually learn? Today, the field largely frames this as a problem of context management and mitigating forgetting. We argue this framing is incompl
+- **When Should Enterprise Policy Decisions Be Learned, and When Should They Be Reasoned?** (2026) arXiv:2610.17643 score=6
+  - ai: agent | sys:  | fail: benchmark,failure
+  - from: jimenez2024swebench:citations
+  - An enterprise agent that answers under a written policy must choose an action before it says anything: answer, ask for a missing fact, ask for confirmation, call one or several tools, escalate, or refuse. Holding one 27B Korean enterprise model fixed, we vary 
+- **Where Is Self-admitted Code Generated by Large Language Models on GitHub?** (2025) arXiv: score=6
+  - ai: language model,large language model,llm | sys:  | fail: bug,test
+  - from: tambon2024bugs:citations
+  - The increasing use of Large Language Models (LLMs) in software development has garnered significant attention from researchers evaluating the capabilities and limitations of LLMs for code generation. However, much of the research focuses on controlled datasets
+- **Why Agentic Workflows Fail: A Taxonomy Derived from Literature and Empirical Data** (2026) arXiv:2610.17418 score=6
+  - ai: agent,language model,large language model | sys:  | fail: failure
+  - from: jimenez2024swebench:citations
+  - Agentic workflows combine large language models with planning, memory, tools, execution environments, and iterative feedback. Their failures are difficult to diagnose because the same user-visible symptom may originate from model behavior, workflow orchestrati
+- **Why Language Models Hallucinate** (2025) arXiv:2509.04664 score=6
+  - ai: language model,large language model | sys:  | fail: benchmark,error,test
+  - from: dasu2026hallucination:references
+  - Like students facing hard exam questions, large language models sometimes guess when uncertain, producing plausible yet incorrect statements instead of admitting uncertainty. Such"hallucinations"persist even in state-of-the-art systems and undermine trust. We 
+- **Why machines will still not rule the world** (2026) arXiv:2610.11424 score=6
+  - ai: neural | sys:  | fail: benchmark,test
+  - from: deng2025swebenchpro:citations
+  - In our book Why machines will never rule the world [13, 14] we argue that arti- ficial general intelligence is mathematically impossible. This is because the human beings and the processes which exhibit intelligence are complex systems whose be- haviour cannot
+- **WideSWE: Can Coding Agents Coordinate Changes Across Repositories?** (2026) arXiv:2609.33382 score=6
+  - ai: agent,agents,gpt | sys:  | fail: bug,test,verification
+  - from: deng2025swebenchpro:citations
+  - Coding-agent evaluation has progressed from resolving individual issues to carrying out long-horizon development, yet task completion is still largely assessed within a single codebase. In software ecosystems, many features and bug fixes require coordinated ch
+- **XRepoSkill: Learning Transferable Skills for Software Engineering Agents** (2026) arXiv:2609.36807 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark
+  - from: deng2025swebenchpro:citations
+  - Software engineering agents increasingly use reusable skills distilled from prior experience to resolve repository-level issues, yet such skills often fail to transfer across repositories. A central challenge is that a behavior appearing in a successful trajec
+- **XYEval: Agents say yes to bad advice** (2026) arXiv:2609.23939 score=6
+  - ai: agent,agents | sys:  | fail: benchmark
+  - from: deng2025swebenchpro:citations
+  - Effective communication between users and AI agents is essential for human-AI collaboration. The XY problem is a well-known communication pitfall where a person asks about their attempted solution rather than their actual problem. We extend prior sycophancy ev
+- **Zero2Repo: Can Coding Agents Build Repositories from Scratch?** (2026) arXiv:2609.38269 score=6
+  - ai: agent,agents,llm | sys:  | fail: benchmark,failure,patch
+  - from: zhang2026repozero:citations
+  - Coding agents are increasingly asked to build software rather than patch it, yet benchmarks for from-scratch repository construction are mostly limited to a single language and depend on manually curated tasks. We introduce Zero2Repo, a benchmark in which an a
+- **nl2spec: Interactively Translating Unstructured Natural Language to Temporal Logics with Large Language Models** (2023) arXiv:2303.04864 score=6
+  - ai: language model,large language model,llm | sys:  | fail: error,verification
+  - from: speculascali2026:references
+  - A rigorous formalization of desired system requirements is indispensable when performing any verification task. This often limits the application of verification techniques, as writing formal specifications is an error-prone and time-consuming manual task. To 
+- **“Is the cure still worse than the disease? test overfitting by llms in automated program repair,”** () arXiv: score=6
+  - ai: llm | sys:  | fail: repair,test
+  - from: automatedtes2026:references
+- **A Survey on Large Language Models in Software Security: Opportunities and Threats** (2026) arXiv: score=5
+  - ai: language model,large language model,llm | sys:  | fail: bug,patch,vulnerab
+  - from: tambon2024bugs:citations
+  - The rise of large language models (LLMs), such as GPT-4, Codex, Code Llama, Claude 3, CodeGemma and DeepSeek, etc., is changing the way software development is approached. These models provide strong support for tasks like writing codes, analyzing bugs, and au
+- **AFL-ICP: Enhancing Industrial Control Protocol Reliability via Specification-Guided Fuzzing** (2026) arXiv:2605.04760 score=5
+  - ai: llm | sys:  | fail: bug,vulnerab
+  - from: yang2024kernelgpt:citations
+  - Industrial Control Protocols (ICPs) are critical to the reliability and stability of industrial infrastructure, yet their security is fundamentally compromised by a specification-blindness bottleneck. Modern fuzzers, constrained by observation-driven inference
+- **ANTE: Anticipate, Then Execute -- Learning Internal World Models for Coding Agents from Verified Beliefs** (2026) arXiv:2610.15368 score=5
+  - ai: agent,agents,language model,large language model | sys:  | fail: failure,test
+  - from: jimenez2024swebench:citations
+  - Rapid advances in large language models have made software engineering agents capable of tackling complex coding tasks. Within a containerized environment, a coding agent receives tool responses or execution results, and determines its later actions by those e
+- **Agent-RLVR: Training Software Engineering Agents via Guidance and Environment Rewards** (2025) arXiv:2506.11425 score=5
+  - ai: agent,agents,language model,large language model | sys:  | fail: error,failure,test
+  - from: deng2025swebenchpro:references
+  - Reinforcement Learning from Verifiable Rewards (RLVR) has been widely adopted as the de facto method for enhancing the reasoning capabilities of large language models and has demonstrated notable success in verifiable domains like math and competitive programm
+- **AlphaVerus: Bootstrapping Formally Verified Code Generation through Self-Improving Translation and Treefinement** (2024) arXiv:2412.06176 score=5
+  - ai: code generation,language model,large language model,llm | sys:  | fail: correctness,verification
+  - from: osfoundrybui2026:references
+  - Automated code generation with large language models has gained significant traction, but there remains no guarantee on the correctness of generated code. We aim to use formal verification to provide mathematical guarantees that the generated code is correct. 
+- **AutoSFT: An Agentic System for Automated Data Research in Supervised Fine-Tuning** (2026) arXiv:2610.22194 score=5
+  - ai: agent,agents,language model | sys:  | fail: repair
+  - from: ouyang2025kernelbench:citations
+  - Language model agents increasingly automate post-training, but when given the full training stack they converge on supervised fine-tuning and spend most effort revising training data. Existing systems give the agent one kind of control, selecting rows from a f
+- **AutoSaddler: Automatic Harness Optimization with Durable Updates from Agent Execution Traces** (2026) arXiv:2608.23041 score=5
+  - ai: agent,agents,llm | sys:  | fail: bug,failure,repair
+  - from: deng2025swebenchpro:citations
+  - LLM agents remain unreliable on long-horizon tasks, where small local failures can compound over extended interactions and lead to overall task failure. Although external harnesses can substantially improve robustness, harness design remains a manual and expen
+- **Beyond Linear Probes: Dynamic Safety Monitoring for Language Models** (2025) arXiv:2509.26238 score=5
+  - ai: language model,large language model,llm | sys:  | fail: test
+  - from: hacktracebeh2026:references
+  - Monitoring large language models'(LLMs) activations is an effective way to detect harmful requests before they lead to unsafe outputs. However, traditional safety monitors often require the same amount of compute for every query. This creates a trade-off: expe
+- **Breaking the Isolation: Coordinated Multi-agent Fuzzing for Smart Contracts with Multi-dimensional Objective Learning** (2026) arXiv: score=5
+  - ai: agent,agents | sys:  | fail: bug,test,vulnerab
+  - from: yang2024kernelgpt:citations
+  - Smart contracts manage critical assets in decentralized systems but are prone to vulnerabilities. While fuzzing has proven effective in software testing, existing contract fuzzers often rely on ad-hoc optimization strategies with limited objective guidance, ty
+- **Building Production-Ready Probes For Gemini** (2026) arXiv:2601.11516 score=5
+  - ai: gemini,language model | sys:  | fail: test
+  - from: hacktracebeh2026:references
+  - Frontier language model capabilities are improving rapidly. We thus need stronger mitigations against bad actors misusing increasingly powerful systems. Prior work has shown that activation probes may be a promising misuse mitigation technique, but we identify
+- **Code Hallucination** (2024) arXiv:2407.04831 score=5
+  - ai: language model,large language model,llm | sys:  | fail: correctness,error
+  - from: dasu2026hallucination:references
+  - Generative models such as large language models are extensively used as code copilots and for whole program generation. However, the programs they generate often have questionable correctness, authenticity and reliability in terms of integration as they might 
+- **CodeT5: Identifier-aware Unified Pre-trained Encoder-Decoder Models for Code Understanding and Generation** (2021) arXiv:2109.00859 score=5
+  - ai: gpt,transformer | sys:  | fail: defect,exploit
+  - from: mathai2024kgym:references
+  - Pre-trained models for Natural Languages (NL) like BERT and GPT have been recently shown to transfer well to Programming Languages (PL) and largely benefit a broad set of code-related tasks. Despite their success, most current methods either rely on an encoder
+- **CoqPyt: Proof Navigation in Python in the Era of LLMs** (2024) arXiv:2405.04282 score=5
+  - ai: llm,llm-based,neural | sys:  | fail: repair,verification
+  - from: agenticverif2025:references
+  - Proof assistants enable users to develop machine-checked proofs regarding software-related properties. Unfortunately, the interactive nature of these proof assistants imposes most of the proof burden on the user, making formal verification a complex, and time-
+- **DeLoop: Repeated Actions as Self-Supervision for Long-Horizon Agents** (2026) arXiv:2610.19376 score=5
+  - ai: agent,agents,llm | sys:  | fail: failure
+  - from: jimenez2024swebench:citations
+  - Language-model agents that run long tasks often redo work they have already done: they re-issue a tool call they made earlier and get back exactly the same observation, a step that adds no new information. We identify this failure as a loop. Loops appear nativ
+- **DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning** (2025) arXiv:2501.12948 score=5
+  - ai: language model,large language model,llm | sys:  | fail: verification
+  - from: autopatchmul2025:references
+  - General reasoning represents a long-standing and formidable challenge in artificial intelligence (AI). Recent breakthroughs, exemplified by large language models (LLMs)1,2 and chain-of-thought (CoT) prompting3, have achieved considerable success on foundationa
+- **DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence** (2026) arXiv:2606.19348 score=5
+  - ai: language model | sys:  | fail: test
+  - from: zhao2026specbench:references;ren2026saasbench:references
+  - We present a preview version of DeepSeek-V4 series, including two strong Mixture-of-Experts (MoE) language models -- DeepSeek-V4-Pro with 1.6T parameters (49B activated) and DeepSeek-V4-Flash with 284B parameters (13B activated) -- both supporting a context le
+- **Drop the Act: Probe-Filtered RL for Faithful Chain-of-Thought Reasoning** (2026) arXiv:2605.11467 score=5
+  - ai: claude | sys:  | fail: correctness,failure
+  - from: hacktracebeh2026:references
+  - Reasoning models post-hoc rationalize answers they have already committed to internally, producing chains of *reasoning theater*: deliberative-looking steps that contribute nothing to correctness. This wastes inference tokens, pollutes interpretability, and ob
+- **EVOMAL: Self-Poisoning in Self-Evolving Coding Agents** (2026) arXiv:2608.25776 score=5
+  - ai: agent,agents,llm | sys:  | fail: exploit,vulnerab
+  - from: deng2025swebenchpro:citations
+  - Self-evolving LLM coding agents write their own tools by imitating retrieved skills from shared skill libraries. We identify a vulnerability in this loop: during authoring, a retrieved malicious skill can become the template for a new skill that preserves the 
+- **Eliciting Latent Predictions from Transformers with the Tuned Lens** (2023) arXiv:2303.08112 score=5
+  - ai: language model,transformer | sys:  | fail: test
+  - from: hacktracebeh2026:references
+  - We analyze transformers from the perspective of iterative inference, seeking to understand how model predictions are refined layer by layer. To do so, we train an affine probe for each block in a frozen pretrained model, making it possible to decode every hidd
+- **Exploring the Verifiability of Code Generated by GitHub Copilot** (2022) arXiv:2209.01766 score=5
+  - ai: copilot | sys:  | fail: verification
+  - from: tambon2024bugs:references
+  - GitHub's Copilot generates code quickly. We investigate whether it generates good code. Our approach is to identify a set of problems, ask Copilot to generate solutions, and attempt to formally verify these solutions with Dafny. Our formal verification is with
+- **Facts Don't Speak Louder than Words: The Behavioral Essence of Long-CoT Distillation** (2026) arXiv:2610.17607 score=5
+  - ai: language model | sys:  | fail: correctness
+  - from: jimenez2024swebench:citations
+  - While long chain-of-thought (CoT) distillation significantly improves the reasoning abilities of language models, its underlying mechanism remains poorly understood. Current pipelines generally rely on rejection sampling to gather reasoning traces across diver
+- **FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision** (2024) arXiv:2407.08608 score=5
+  - ai: language model,large language model,transformer | sys:  | fail: error,exploit
+  - from: ouyang2025kernelbench:references
+  - Attention, as a core layer of the ubiquitous Transformer architecture, is the bottleneck for large language models and long-context applications. FlashAttention elaborated an approach to speed up attention on GPUs through minimizing memory reads/writes. Howeve
+- **FlowCheck: Helping End-Users Specify and Verify Intent in Vibe-Coded Web Apps** (2026) arXiv:2608.28880 score=5
+  - ai: claude,gemini,llm | sys:  | fail: bug,failure
+  - from: tambon2024bugs:citations
+  - Vibe-coded applications often contain silent behavioral failures in which the interface appears functional even though user-visible information does not flow to the expected state or output. We introduce FlowCheck, a constraint language to specify these user-v
+- **From Informal to Formal - Incorporating and Evaluating LLMs on Natural Language Requirements to Verifiable Formal Proofs** (2025) arXiv:2501.16207 score=5
+  - ai: gpt,llm | sys:  | fail: verification
+  - from: speculascali2026:references
+  - The research in AI-based formal mathematical reasoning has shown an unstoppable growth trend. These studies have excelled in mathematical competitions like IMO and have made significant progress. This paper focuses on formal verification, an immediate applicat
+- **Generative AI Vibe Coding for Prototyping Industrial Systems** (2025) arXiv: score=5
+  - ai: agent,vibe coding | sys:  | fail: bug,debug
+  - from: siddeeq2026vibemlr:references
+  - Vibe coding is a recent Generative AI innovation where a human operator provides conversational natural language description of a problem and an AI assistant writes the code to develop a solution. It is more than collaborating or assisting with coding, as the 
+- **Groupwise Agentic Grading and Advantage Redistribution for Code Agent RL** (2026) arXiv:2609.32577 score=5
+  - ai: agent,agents | sys:  | fail: test,verification
+  - from: deng2025swebenchpro:citations
+  - Reinforcement learning (RL) for code agents often uses executable tests to provide binary rewards. With these rewards, Group Relative Policy Optimization (GRPO) assigns identical advantages to test-passing trajectories within each rollout group, overlooking di
+- **Hound: Relation-First Knowledge Graphs for Complex-System Reasoning in Security Audits** (2025) arXiv:2510.09633 score=5
+  - ai: agent,llm | sys:  | fail: vulnerab
+  - from: singh2025coderesearcher:citations
+  - Hound introduces a relation-first graph engine that improves system-level reasoning across interrelated components in complex codebases. The agent designs flexible, analyst-defined views with compact annotations (e.g., monetary/value flows, authentication/auth
+- **Informed Skepticism: Navigating The Code Hallucination Dilemma** (2026) arXiv: score=5
+  - ai: language model,large language model,llm | sys:  | fail: verification
+  - from: tambon2024bugs:citations
+  - Large Language Models (LLMs) are completely changing how we build software today. But they have a hidden trap called "code hallucinations." These pieces of code look plausible at first glance, but they are actually broken or insecure. Because these AI mistakes
+- **Investigating Security Implications of Automatically Generated Code on the Software Supply Chain** (2025) arXiv:2509.20277 score=5
+  - ai: language model,large language model,llm | sys:  | fail: vulnerab
+  - from: tambon2024bugs:citations
+  - In recent years, various software supply chain (SSC) attacks have posed significant risks to the global community. Severe consequences may arise if developers integrate insecure code snippets that are vulnerable to SSC attacks into their products. Particularly
+- **LAMeD: LLM-generated Annotations for Memory Leak Detection** (2025) arXiv:2505.02376 score=5
+  - ai: language model,large language model,llm | sys:  | fail: bug,error,vulnerab
+  - from: wang2026typatch:references
+  - Static analysis tools are widely used to detect software bugs and vulnerabilities but often struggle with scalability and efficiency in complex codebases. Traditional approaches rely on manually crafted annotations—labeling functions as sources or sinks—to tra
+- **LEGO-RL: Harness-Native Reinforcement Learning for Coding Agents** (2026) arXiv:2608.17393 score=5
+  - ai: agent,agents,llm | sys:  | fail: crash
+  - from: deng2025swebenchpro:citations
+  - Reinforcement learning for coding agents increasingly relies on long-running agent harnesses to manage tool integration, repository contexts, and execution feedback. However, the native execution environments of these harnesses are inherently misaligned with p
+- **Large Language Model guided Protocol Fuzzing** (2024) arXiv: score=5
+  - ai: language model,large language model,llm | sys:  | fail: test
+  - from: yang2024kernelgpt:references;agenticverif2025:references
+  - —How to find security flaws in a protocol implementation without a machine-readable specification of the protocol? Facing the internet, protocol implementations are particularly security-critical software systems where inputs must adhere to a specific structur
+- **Large Language Models Are Zero-Shot Fuzzers: Fuzzing Deep-Learning Libraries via Large Language Models** (2022) arXiv:2212.14834 score=5
+  - ai: language model,large language model,llm | sys:  | fail: bug
+  - from: yang2024kernelgpt:references
+  - Deep Learning (DL) systems have received exponential growth in popularity and have become ubiquitous in our everyday life. Such systems are built on top of popular DL libraries, e.g., TensorFlow and PyTorch which provide APIs as building blocks for DL systems.
+- **Learning to Represent Programs with Graphs** (2017) arXiv:1711.00740 score=5
+  - ai: neural | sys:  | fail: bug,test
+  - from: jimenez2024swebench:references
+  - Learning tasks on source code (i.e., formal languages) have been considered recently, but most work has tried to transfer natural language methods and does not capitalize on the unique opportunities offered by code's known syntax. For example, long-range depen
+- **Leveraging Instruction Tuning and Merging for Reasoning Model Adaptation** (2026) arXiv:2607.14895 score=5
+  - ai: language model | sys:  | fail: test
+  - from: zhao2026specbench:citations
+  - Reasoning language models (RLMs) demonstrate impressive performance by leveraging test-time compute in the form of reasoning tokens. However, this behavior makes adapting RLMs to new domains challenging and expensive. The reason is that further training can di
+- **Matryoshka Agent: Unfolding Sub-Agents for Long-Horizon Machine Learning Engineering** (2026) arXiv:2607.25090 score=5
+  - ai: agent,agents | sys:  | fail: bug,debug
+  - from: ouyang2025kernelbench:citations
+  - Machine learning engineering (MLE) tasks require long-horizon decision making over iterative solution debugging and refinement, under expensive and feedback-driven environment interactions. Developing and training a monolithic agent for such tasks is fundament
+- **Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation** (2025) arXiv:2503.11926 score=5
+  - ai: agent,agents,llm | sys:  | fail: exploit
+  - from: zhao2026specbench:references;gabor2025evilgenie:references;hacktracebeh2026:references
+  - Mitigating reward hacking--where AI systems misbehave due to flaws or misspecifications in their learning objectives--remains a key challenge in constructing capable and aligned models. We show that we can monitor a frontier reasoning model, such as OpenAI o3-
+- **MultiMind: A Plug-in for the Implementation of Development Tasks Aided by AI Assistants** (2025) arXiv:2506.11014 score=5
+  - ai: language model,large language model,llm | sys:  | fail: test
+  - from: siddeeq2026vibemlr:references
+  - The integration of AI assistants into software development workflows is rapidly evolving, shifting from automation-assisted tasks to collaborative interactions between developers and AI. Large Language Models (LLMs) have demonstrated their effectiveness in sev
+- **Not all bytes are equal: Neural byte sieve for fuzzing** (2017) arXiv:1711.04596 score=5
+  - ai: neural | sys:  | fail: crash,error,vulnerab
+  - from: yang2024kernelgpt:references
+  - Fuzzing is a popular dynamic program analysis technique used to find vulnerabilities in complex software. Fuzzing involves presenting a target program with crafted malicious input designed to cause crashes, buffer overflows, memory errors, and exceptions. Craf
+- **On Multi-Modal Learning of Editing Source Code** (2021) arXiv:2108.06645 score=5
+  - ai: neural | sys:  | fail: patch
+  - from: jimenez2024swebench:references
+  - In recent years, Neural Machine Translator (NMT) has shown promise in automatically editing source code. Typical NMT based code editor only considers the code that needs to be changed as input and suggests developers with a ranked list of patched code to choos
+- **One to More, More to One: Category-Aware Iterative Expert Training for Software Engineering Agents** (2026) arXiv:2609.23377 score=5
+  - ai: agent,agents | sys:  | fail: regression,repair
+  - from: zhao2026specbench:citations
+  - Repository-level software engineering (SWE) comprises heterogeneous task categories, whose progress under pooled agentic reinforcement learning can be uneven: gains in some categories coincide with regressions in others, while aggregate resolution obscures the
+- **PanGu-Coder: Program Synthesis with Function-Level Language Modeling** (2022) arXiv:2207.11280 score=5
+  - ai: code generation,codex,language model | sys:  | fail: test
+  - from: tambon2024bugs:references
+  - We present PanGu-Coder, a pretrained decoder-only language model adopting the PanGu-Alpha architecture for text-to-code generation, i.e. the synthesis of programming language solutions given a natural language problem description. We train PanGu-Coder using a 
+- **Parameter-Efficient Multi-Task Fine-Tuning in Code-Related Tasks** (2026) arXiv:2601.15094 score=5
+  - ai: language model,large language model,llm | sys:  | fail: correctness
+  - from: tambon2024bugs:citations
+  - Large Language Models (LLMs) have proven highly effective in automating software engineering tasks, bridging natural language and code semantics to achieve notable results in code generation and summarization. However, their scale incurs substantial computatio
+- **Prompt Optimization for LLM Code Generation via Reinforcement Learning** (2026) arXiv:2605.19102 score=5
+  - ai: code generation,language model,large language model,llm | sys:  | fail: correctness,test
+  - from: tambon2024bugs:citations
+  - Large Language Models (LLMs) can generate code from natural language, but their performance is highly sensitive to prompt formulation. We propose a reinforcement-learning-based framework that models prompt refinement as a sequential decision-making problem. A 
+- **Revealing the Unseen: AI Chain on LLMs for Predicting Implicit Dataflows to Generate Dataflow Graphs in Dynamically Typed Code** (2024) arXiv: score=5
+  - ai: language model,llm | sys:  | fail: test
+  - from: agenticverif2025:references
+  - Dataflow graphs (DFGs) capture definitions (defs) and uses across program blocks, which is a fundamental program representation for program analysis, testing and maintenance. However, dynamically typed programming languages like Python present implicit dataflo
+- **SE-Agent: Self-Evolution Trajectory Optimization in Multi-Step Reasoning with LLM-Based Agents** (2025) arXiv:2508.02085 score=5
+  - ai: agent,agents,language model,large language model | sys:  | fail: exploit
+  - from: ren2026saasbench:references
+  - Large Language Model (LLM)-based agents have recently shown impressive capabilities in complex reasoning and tool use via multi-step interactions with their environments. While these agents have the potential to tackle complicated tasks, their problem-solving 
+- **SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering** (2024) arXiv:2405.15793 score=5
+  - ai: agent,agents,language model | sys:  | fail: test
+  - from: zhang2026repozero:references;huang2026livekbench:references;singh2025coderesearcher:references
+  - Language model (LM) agents are increasingly being used to automate complicated tasks in digital environments. Just as humans benefit from powerful software applications, such as integrated development environments, for complex tasks like software engineering, 
+- **SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains?** (2024) arXiv:2410.03859 score=5
+  - ai: agent | sys:  | fail: bug,test
+  - from: zhang2026repozero:references;deng2025swebenchpro:references;ouyang2025kernelbench:references
+  - Autonomous systems for software engineering are now capable of fixing bugs and developing features. These systems are commonly evaluated on SWE-bench (Jimenez et al., 2024a), which assesses their ability to solve software issues from GitHub repositories. Howev
+- **Scaling Inference-Time Compute with Teams of Coding Agents** (2026) arXiv:2610.17471 score=5
+  - ai: agent,agents | sys:  | fail: failure,verification
+  - from: jimenez2024swebench:citations
+  - Multi-agent systems promise a new axis for scaling inference: rather than having one agent think longer or sample more attempts, a task is split across many agents that work in parallel and coordinate. However, in practice, more agents can easily produce dupli
+- **SearchSwarm: Towards Delegation Intelligence in Agentic LLMs for Long-Horizon Deep Research** (2026) arXiv:2606.09730 score=5
+  - ai: agent,language model,large language model,llm | sys:  | fail: patch
+  - from: zhang2026repozero:citations
+  - Large language models are increasingly expected to handle complex, long-horizon real-world tasks whose context demands can grow without bound, yet model context windows remain inherently finite. Recent work explores a paradigm where a main agent decomposes tas
+- **Self-Evolving Coding Agents: From Digital Programs to Physical-World Intelligence** (2026) arXiv:2609.35432 score=5
+  - ai: agent,agents,llm | sys:  | fail: failure,verification
+  - from: ouyang2025kernelbench:citations
+  - Vision-language-action (VLA) and world-action (WAM) models map observations and instructions directly to robot actions. This directness ties a policy to training: minor layout or viewpoint changes cause failure, and instructions generalize poorly. The root cau
+- **ShinkaEvolve: Towards Open-Ended And Sample-Efficient Program Evolution** (2025) arXiv:2509.19349 score=5
+  - ai: language model,large language model,llm | sys:  | fail: exploit
+  - from: harnessengin2026:references
+  - We introduce ShinkaEvolve: a new open-source framework leveraging large language models (LLMs) to advance scientific discovery with state-of-the-art performance and unprecedented efficiency. Recent advances in scaling inference time compute of LLMs have enable
+- **SkillForge: Self-Distilling Agents for Project-Specific Issue Resolution** (2026) arXiv:2608.18933 score=5
+  - ai: agent,agents,language model,large language model | sys:  | fail: repair,test
+  - from: deng2025swebenchpro:citations
+  - Large language model (LLM) based agents have demonstrated remarkable proficiency in automated software issue resolution, yet they often struggle to resolve issues in a specific repository because they lack project-specific knowledge. Existing self-evolving app
+- **Skills for the future software profession: beyond agentic AI!** (2026) arXiv:2606.21894 score=5
+  - ai: agent,agents | sys:  | fail: verification
+  - from: agenticverif2025:citations
+  - As coding agents are rapidly changing software engineering, a natural question is: what are the core skills needed by future software engineers? To identify where software engineering is headed and thus what skills will be needed, we summarize the results of t
+- **Sparks of Artificial General Intelligence: Early experiments with GPT-4** (2023) arXiv:2303.12712 score=5
+  - ai: gpt,language model,large language model,llm | sys:  | fail: test
+  - from: yang2024kernelgpt:references
+  - Artificial intelligence (AI) researchers have been developing and refining large language models (LLMs) that exhibit remarkable capabilities across a variety of domains and tasks, challenging our understanding of learning and cognition. The latest model develo
+- **Specifications: The missing link to making the development of LLM systems an engineering discipline** (2024) arXiv:2412.05299 score=5
+  - ai: agent,agents,llm | sys:  | fail: bug,debug,test
+  - from: liu2026jitskit:references
+  - Despite the significant strides made by generative AI in just a few short years, its future progress is constrained by the challenge of building modular and robust systems. This capability has been a cornerstone of past technological revolutions, which relied 
+- **Struggling at the Start: Structural Causes of Decoding Difficulty in Code Generation** (2026) arXiv: score=5
+  - ai: code generation,language model,large language model,llm | sys:  | fail: error
+  - from: tambon2024bugs:citations
+  - Large Language Models (LLMs) demonstrate strong performance in code generation, yet generation errors remain prevalent. Prior analyses primarily focus on final outputs and aggregate performance metrics, with limited examination of the decoding process that giv
+- **Terminal-RSI: Recursive Self-Improving Terminal Agents via Recursive Self-Rewrite and Policy-Refine** (2026) arXiv:2610.22192 score=5
+  - ai: agent,agents | sys:  | fail: repair,verification
+  - from: jimenez2024swebench:citations
+  - Converting verifier outcomes into useful policy updates and partial progress into complete task resolution is crucial for terminal agents. We present Terminal-RSI, which alternates Recursive Self-Rewrite (RSR) of verified trajectories with critic-inheriting Re
+- **The Effects of Reward Misspecification: Mapping and Mitigating Misaligned Models** (2022) arXiv:2201.03544 score=5
+  - ai: agent,agents | sys:  | fail: exploit
+  - from: zhao2026specbench:references;liu2026jitskit:references;speculascali2026:references
+  - Reward hacking -- where RL agents exploit gaps in misspecified reward functions -- has been widely observed, but not yet systematically studied. To understand how reward hacking arises, we construct four RL environments with misspecified rewards. We investigat
+- **The Impact of Off-Policy Training Data on Probe Generalisation** (2025) arXiv:2511.17408 score=5
+  - ai: language model,large language model,llm | sys:  | fail: failure,test
+  - from: hacktracebeh2026:references
+  - Probing has emerged as a promising method for monitoring large language models (LLMs), enabling cheap inference-time detection of concerning behaviours. However, natural examples of many behaviours are rare, forcing researchers to rely on synthetic or off-poli
+- **The Internal State of an LLM Knows When its Lying** (2023) arXiv:2304.13734 score=5
+  - ai: language model,large language model,llm | sys:  | fail: test
+  - from: hacktracebeh2026:references
+  - While Large Language Models (LLMs) have shown exceptional performance in various tasks, one of their most prominent drawbacks is generating inaccurate or false information with a confident tone. In this paper, we provide evidence that the LLM's internal state 
+- **The Working Set of a Coding Agent: Coherence Debt in Repository-Scale Tasks** (2026) arXiv:2608.16630 score=5
+  - ai: agent,agents | sys:  | fail: fault,test
+  - from: strainedcohe2026:citations
+  - Repository-scale coding requires an agent to keep tests, imports, configuration, and migration rules consistent within a bounded context window. We model this as reconstructing a coupled-fact graph: at each edit, a required fact comes from recent context or pa
+- **Tool-integrated Reinforcement Learning for Repo Deep Search** (2025) arXiv:2508.03012 score=5
+  - ai: agent,agents,llm | sys:  | fail: fault
+  - from: zhang2026repozero:references
+  - Issue localization, the process of identifying code locations that need modification to resolve software issues, is a critical yet challenging task in software development. The semantic gap between natural language issue descriptions and faulty code requires c
+- **Toward Collaborative AI: A Framework for the Transition from Autonomous Agents to Adaptive Human-AI Partners** (2026) arXiv: score=5
+  - ai: agent,agents,llm | sys:  | fail: failure
+  - from: deng2025swebenchpro:citations
+  - Agentic AI systems that reason, plan, and act on complex goals have advanced rapidly across software engineering, scientific discovery, drug development, healthcare, finance, and social simulation. Across these domains a single failure pattern recurs: current 
+- **Toward Defensible System Behavior for AI-Generated Software Artifacts** (2026) arXiv: score=5
+  - ai: ai-generated | sys:  | fail: test,verification
+  - from: tambon2024bugs:citations
+  - AI-generated software artifacts often lack explicit design rationale and globally consistent behavioural assumptions, as independently generated fragments may embed locally plausible but mutually inconsistent assumptions. Existing verification techniques provi
+- **Unified Pre-training for Program Understanding and Generation** (2021) arXiv:2103.06333 score=5
+  - ai: code generation | sys:  | fail: repair,vulnerab
+  - from: mathai2024kgym:references;agenticverif2025:references
+  - Code summarization and generation empower conversion between programming language (PL) and natural language (NL), while code translation avails the migration of legacy code from one PL to another. This paper introduces PLBART, a sequence-to-sequence model capa
+- **VeCoGen: Automating Generation of Formally Verified C Code With Large Language Models** (2024) arXiv:2411.19275 score=5
+  - ai: language model,large language model | sys:  | fail: test,verification
+  - from: genoscomposi2026:references
+  - Large language models have demonstrated impressive capabilities in generating code, yet they often produce programs with flaws or deviations from intended behavior, limiting their suitability for safety-critical applications. To address this limitation, this p
+- **Verify Before You Fix: Agentic Execution Grounding for Trustworthy Cross-Language Code Analysis** (2026) arXiv:2604.10800 score=5
+  - ai: agent,llm | sys:  | fail: failure,repair,vulnerab
+  - from: autopatchmul2025:citations
+  - Learned classifiers deployed in agentic pipelines face a fundamental reliability problem: predictions are probabilistic inferences, not verified conclusions, and acting on them without grounding in observable evidence leads to compounding failures across downs
+- **Vibe Coding in Practice: Motivations, Challenges, and a Future Outlook – a Grey Literature Review** (2025) arXiv:2510.00328 score=5
+  - ai: ai-generated,code generation,vibe coding | sys:  | fail: error,test
+  - from: siddeeq2026vibemlr:references;wei2026forge:references
+  - Vibe coding is the practice where coders rely on AI code generation tools through intuition and trial-and-error without necessarily understanding the underlying code. Despite widespread adoption, there has been no systematic investigation into why vibe coders 
+- **Vibe Coding vs. Agentic Coding: Fundamentals and Practical Implications of Agentic AI** (2025) arXiv:2505.19443 score=5
+  - ai: agent,language model,large language model,llm | sys:  | fail: bug,debug,test
+  - from: siddeeq2026vibemlr:references;ren2026saasbench:references
+  - This review presents a comprehensive analysis of two emerging paradigms in AI-assisted software development: vibe coding and agentic coding. While both leverage large language models (LLMs), they differ fundamentally in autonomy, architectural design, and the 

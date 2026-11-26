@@ -1,0 +1,599 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.11076, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "SaltBench: A Referee-Gated Protocol for Measuring Method Effects in Machine-Checked Software Work",
+  "authors": [
+   {
+    "authorId": "2261103332",
+    "name": "Jason Hickey"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "3075bbfc44604b4a46194d9a4c0bf001ccbc39a8",
+    "externalIds": {
+     "ArXiv": "2608.21356",
+     "CorpusId": 291319906
+    },
+    "title": "AI with Authority, from Application to Silicon",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.21356, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2261103332",
+      "name": "Jason Hickey"
+     }
+    ],
+    "abstract": "For sixty years, machine verification has been a major cost overhead, affordable only for exceptional artifacts. Here we report that generative AI inverts this relationship: at AI speed, machine verification is not only economical but essential to productivity --- it is the incorruptible referee that lets one person safely direct autonomous machine work at scale. In five weeks, one researcher on consumer AI subscriptions directed a small fleet of AI agents from application code, through a verified compiler and executive, to a RISC-V processor taped out on a community silicon shuttle; no proof passed through human review, and no RTL was written by a human. The working discipline --- the Salt method --- rests on a proof kernel no hallucinated proof can pass: mathematical claims travel between agents as kernel-checked artifacts, and human attention is reserved for statements, designs, and rulings. Verification is stated link by link, from the Lean 4 kernel to SAT-checked equivalence at the silicon boundary. We publish the complete accounting: theorem provenance, a pre-registered token meter, floor-bounded human time, and an error ledger whose catch numbering runs to #256 --- a monotone counter over the mathematics campaign's append-only flags ledger, maintained 2026-07-07 to 2026-07-20 (one number, #79, was never assigned; later catches are recorded un-numbered) --- against zero incorrect proofs reaching the record."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "99f00d2f860aaa9c1cb277657f2d48e7d181f0f3",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2605-23772",
+     "ArXiv": "2605.23772",
+     "DOI": "10.48550/arXiv.2605.23772",
+     "CorpusId": 288650713
+    },
+    "title": "Agentic Proving for Program Verification",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.23772, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2391520628",
+      "name": "Alessandro Sosso"
+     },
+     {
+      "authorId": "2380609860",
+      "name": "Akhil Arora"
+     },
+     {
+      "authorId": "2279849143",
+      "name": "Bas Spitters"
+     }
+    ],
+    "abstract": "Agentic systems have recently emerged as state-of-the-art approaches for automated theorem proving in formal mathematics. To assess how far these capabilities extend to program verification, we evaluate Claude Code in an agentic proving framework on CLEVER, a Lean 4 benchmark for verifiable code generation. Our results show that Claude generates arguably valid specifications for 98.8% of problems (with 81.3% also accepted by CLEVER's isomorphism-based scoring on the correct portion of the benchmark), certifies implementations against correct ground-truth specifications for 87.5% of problems, and reaches a 98.1% success rate on the end-to-end program generation and verification pipeline over entries with self-consistent premises. Across all stages, Claude further provides high-quality feedback on its own attempts (as confirmed under manual review), identifying underlying causes of failure and lingering bugs in the dataset. These findings highlight a growing mismatch between the difficulty of existing program verification benchmarks and the capabilities of modern agentic provers, and point to the need for more rigorous, bug-resilient evaluation methodologies, and in particular for alternatives to isomorphism-based scoring of generated specifications. More broadly, our results provide empirical evidence that tight compiler-in-the-loop agentic paradigms are currently the most effective approach for foundational program verification."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "05df988fe914cdc5401ec7c8d3acad9de15752b1",
+    "externalIds": {
+     "ArXiv": "2512.18436",
+     "DBLP": "journals/corr/abs-2512-18436",
+     "DOI": "10.48550/arXiv.2512.18436",
+     "CorpusId": 284078966
+    },
+    "title": "VeruSAGE: A Study of Agent-Based Verification for Rust Systems",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 18,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2512.18436, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2322390266",
+      "name": "Chen-Yuan Yang"
+     },
+     {
+      "authorId": "2400147298",
+      "name": "Natalie Neamtu"
+     },
+     {
+      "authorId": "2311498021",
+      "name": "Chris Hawblitzel"
+     },
+     {
+      "authorId": "2322097834",
+      "name": "Jacob R. Lorch"
+     },
+     {
+      "authorId": "2322658450",
+      "name": "Shan Lu"
+     }
+    ],
+    "abstract": "Large language models (LLMs) have shown impressive capability to understand and develop code. However, their capability to rigorously reason about and prove code correctness remains in question. This paper offers a comprehensive study of LLMs'capability to develop correctness proofs for system software written in Rust. We curate a new system-verification benchmark suite, VeruSAGE-Bench, which consists of 849 proof tasks extracted from eight open-source Verus-verified Rust systems. Furthermore, we design different agent systems to match the strengths and weaknesses of different LLMs (o4-mini, GPT-5, Sonnet 4, and Sonnet 4.5). Our study shows that different tools and agent settings are needed to stimulate the system-verification capability of different types of LLMs. The best LLM-agent combination in our study completes over 80% of system-verification tasks in VeruSAGE-Bench. It also completes over 90% of a set of system proof tasks not part of VeruSAGE-Bench because they had not yet been finished by human experts. This result shows the great potential for LLM-assisted development of verified system software."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1b6d9b4899d196be6bd9d244ec6fbcfadfb4aee9",
+    "externalIds": {
+     "ArXiv": "2505.13938",
+     "DBLP": "journals/corr/abs-2505-13938",
+     "DOI": "10.48550/arXiv.2505.13938",
+     "CorpusId": 278769110
+    },
+    "title": "CLEVER: A Curated Benchmark for Formally Verified Code Generation",
+    "venue": "Neural Information Processing Systems",
+    "year": 2025,
+    "citationCount": 45,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.13938, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2070335783",
+      "name": "A. Thakur"
+     },
+     {
+      "authorId": "2311551542",
+      "name": "Jasper Lee"
+     },
+     {
+      "authorId": "2072570293",
+      "name": "G. Tsoukalas"
+     },
+     {
+      "authorId": "1395566370",
+      "name": "M. Sistla"
+     },
+     {
+      "authorId": "2362437917",
+      "name": "Matthew Zhao"
+     },
+     {
+      "authorId": "2397761852",
+      "name": "Stefan Zetzsche"
+     },
+     {
+      "authorId": "1814094",
+      "name": "Greg Durrett"
+     },
+     {
+      "authorId": "2279544073",
+      "name": "Yi-Song Yue"
+     },
+     {
+      "authorId": "2248225759",
+      "name": "Swarat Chaudhuri"
+     }
+    ],
+    "abstract": "We introduce ${\\rm C{\\small LEVER}}$, a high-quality, curated benchmark of 161 problems for end-to-end verified code generation in Lean. Each problem consists of (1) the task of generating a specification that matches a held-out ground-truth specification, and (2) the task of generating a Lean implementation that provably satisfies this specification. Unlike prior benchmarks, ${\\rm C{\\small LEVER}}$ avoids test-case supervision, LLM-generated annotations, and specifications that leak implementation logic or allow vacuous solutions. All outputs are verified post-hoc using Lean's type checker to ensure machine-checkable correctness. We use ${\\rm C{\\small LEVER}}$ to evaluate several few-shot and agentic approaches based on state-of-the-art language models. These methods all struggle to achieve full verification, establishing it as a challenging frontier benchmark for program synthesis and formal reasoning. Our benchmark can be found on GitHub(https://github.com/trishullab/clever) as well as HuggingFace(https://huggingface.co/datasets/amitayusht/clever). All our evaluation code is also available online(https://github.com/trishullab/clever-prover)."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "94a5f96308729e31c1ffbc0f0618db87795092fe",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2310-06770",
+     "ArXiv": "2310.06770",
+     "DOI": "10.48550/arXiv.2310.06770",
+     "CorpusId": 263829697
+    },
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 4407,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.06770",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.06770, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "40428350",
+      "name": "Ke-Xin Pei"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     }
+    ],
+    "abstract": "Language models have outpaced our ability to evaluate them effectively, but for their future development it is essential to study the frontier of their capabilities. We find real-world software engineering to be a rich, sustainable, and challenging testbed for evaluating the next generation of language models. To this end, we introduce SWE-bench, an evaluation framework consisting of $2,294$ software engineering problems drawn from real GitHub issues and corresponding pull requests across $12$ popular Python repositories. Given a codebase along with a description of an issue to be resolved, a language model is tasked with editing the codebase to address the issue. Resolving issues in SWE-bench frequently requires understanding and coordinating changes across multiple functions, classes, and even files simultaneously, calling for models to interact with execution environments, process extremely long contexts and perform complex reasoning that goes far beyond traditional code generation tasks. Our evaluations show that both state-of-the-art proprietary models and our fine-tuned model SWE-Llama can resolve only the simplest issues. The best-performing model, Claude 2, is able to solve a mere $1.96$% of the issues. Advances on SWE-bench represent steps towards LMs that are more practical, intelligent, and autonomous."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0275b04e50fbc16ce63b5711efdd3621bd69733d",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2303-05491",
+     "ArXiv": "2303.05491",
+     "DOI": "10.1145/3586037",
+     "CorpusId": 257427352
+    },
+    "title": "Verus: Verifying Rust Programs using Linear Ghost Types",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2023,
+    "citationCount": 221,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3586037",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.05491, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3416365",
+      "name": "Andrea Lattuada"
+     },
+     {
+      "authorId": "40511972",
+      "name": "Travis Hance"
+     },
+     {
+      "authorId": "46861267",
+      "name": "Chanhee Cho"
+     },
+     {
+      "authorId": "144321224",
+      "name": "M. Brun"
+     },
+     {
+      "authorId": "2211098805",
+      "name": "Isitha Subasinghe"
+     },
+     {
+      "authorId": "2118765057",
+      "name": "Yi Zhou"
+     },
+     {
+      "authorId": "37336366",
+      "name": "Jon Howell"
+     },
+     {
+      "authorId": "2291514",
+      "name": "Bryan Parno"
+     },
+     {
+      "authorId": "3095589",
+      "name": "C. Hawblitzel"
+     }
+    ],
+    "abstract": "The Rust programming language provides a powerful type system that checks linearity and borrowing, allowing code to safely manipulate memory without garbage collection and making Rust ideal for developing low-level, high-assurance systems. For such systems, formal verification can be useful to prove functional correctness properties beyond type safety. This paper presents Verus, an SMT-based tool for formally verifying Rust programs. With Verus, programmers express proofs and specifications using the Rust language, allowing proofs to take advantage of Rust's linear types and borrow checking. We show how this allows proofs to manipulate linearly typed permissions that let Rust code safely manipulate memory, pointers, and concurrent resources. Verus organizes proofs and specifications using a novel mode system that distinguishes specifications, which are not checked for linearity and borrowing, from executable code and proofs, which are checked for linearity and borrowing. We formalize Verus' linearity, borrowing, and modes in a small lambda calculus, for which we prove type safety and termination of specifications and proofs. We demonstrate Verus on a series of examples, including pointer-manipulating code (an xor-based doubly linked list), code with interior mutability, and concurrent code."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9df88155d6b65e14e06f8dcd851d31b7753659b1",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-1910-09336",
+     "MAG": "2981188613",
+     "ArXiv": "1910.09336",
+     "DOI": "10.1145/3372885.3373824",
+     "CorpusId": 204801213
+    },
+    "title": "The lean mathematical library",
+    "venue": "Certified Programs and Proofs",
+    "year": 2019,
+    "citationCount": 504,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/1910.09336",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1910.09336, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": null,
+      "name": "Mathlib Community"
+     }
+    ],
+    "abstract": "This paper describes mathlib, a community-driven effort to build a unified library of mathematics formalized in the Lean proof assistant. Among proof assistant libraries, it is distinguished by its dependently typed foundations, focus on classical mathematics, extensive hierarchy of structures, use of large- and small-scale automation, and distributed organization. We explain the architecture and design decisions of the library and the social organization that has led to its development."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5465884a4aad5dc256ce5b4bfacdfa7cdc2c78ee",
+    "externalIds": {
+     "MAG": "2779812635",
+     "DOI": "10.1073/pnas.1708274114",
+     "CorpusId": 4639380,
+     "PubMed": "29531091"
+    },
+    "title": "The preregistration revolution",
+    "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+    "year": 2018,
+    "citationCount": 1703,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.31219/osf.io/2dxu5",
+     "status": "GOLD",
+     "license": "public-domain",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1073/pnas.1708274114?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1073/pnas.1708274114, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2862527",
+      "name": "Brian A. Nosek"
+     },
+     {
+      "authorId": "7004092",
+      "name": "C. Ebersole"
+     },
+     {
+      "authorId": "15910942",
+      "name": "A. DeHaven"
+     },
+     {
+      "authorId": "35395330",
+      "name": "D. Mellor"
+     }
+    ],
+    "abstract": "Progress in science relies in part on generating hypotheses with existing observations and testing hypotheses with new observations. This distinction between postdiction and prediction is appreciated conceptually but is not respected in practice. Mistaking generation of postdictions with testing of predictions reduces the credibility of research findings. However, ordinary biases in human reasoning, such as hindsight bias, make it hard to avoid this mistake. An effective solution is to define the research questions and analysis plan before observing the research outcomes—a process called preregistration. Preregistration distinguishes analyses and outcomes that result from predictions from those that result from postdictions. A variety of practical strategies are available to make the best possible use of preregistration in circumstances that fall short of the ideal application, such as when the data are preexisting. Services are now available for preregistration across all disciplines, facilitating a rapid increase in the practice. Widespread adoption of preregistration will increase distinctiveness between hypothesis generation and hypothesis testing and will improve the credibility of research findings."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3960dda299e0f8615a7db675b8e6905b375ecf8a",
+    "externalIds": {
+     "DBLP": "conf/tacas/MouraB08",
+     "MAG": "1480909796",
+     "DOI": "10.1007/978-3-540-78800-3_24",
+     "CorpusId": 15912959
+    },
+    "title": "Z3: An Efficient SMT Solver",
+    "venue": "International Conference on Tools and Algorithms for Construction and Analysis of Systems",
+    "year": 2008,
+    "citationCount": 9147,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007%2F978-3-540-78800-3_24.pdf",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-78800-3_24?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-78800-3_24, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1492161670",
+      "name": "L. D. de Moura"
+     },
+     {
+      "authorId": "3714351",
+      "name": "Nikolaj S. Bjørner"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "70e12a010c8b2d96079e3b55724958fa1fe75f9d",
+    "externalIds": {
+     "DBLP": "conf/osdi/0013MGMCH0PSSX24",
+     "CorpusId": 271217587
+    },
+    "title": "Anvil: Verifying Liveness of Cluster Management Controllers",
+    "venue": "USENIX Symposium on Operating Systems Design and Implementation",
+    "year": 2024,
+    "citationCount": 67,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2254001323",
+      "name": "Xu-Dong Sun"
+     },
+     {
+      "authorId": "2311682424",
+      "name": "Wen-Jie Ma"
+     },
+     {
+      "authorId": "2256468895",
+      "name": "J. Gu"
+     },
+     {
+      "authorId": "2311638401",
+      "name": "Zicheng Ma"
+     },
+     {
+      "authorId": "3089670",
+      "name": "Tej Chajed"
+     },
+     {
+      "authorId": "2301455809",
+      "name": "Jon Howell"
+     },
+     {
+      "authorId": "3416365",
+      "name": "Andrea Lattuada"
+     },
+     {
+      "authorId": "2381030",
+      "name": "Oded Padon"
+     },
+     {
+      "authorId": "2286987858",
+      "name": "Lalith Suresh"
+     },
+     {
+      "authorId": "2311497823",
+      "name": "Adriana Szekeres"
+     },
+     {
+      "authorId": "2269952888",
+      "name": "Tianyin Xu"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c4c0d6ffd70081d143b32be53b06fec1259b3ad8",
+    "externalIds": {
+     "DBLP": "conf/cade/Moura021",
+     "DOI": "10.1007/978-3-030-79876-5_37",
+     "CorpusId": 235800962
+    },
+    "title": "The Lean 4 Theorem Prover and Programming Language",
+    "venue": "CADE",
+    "year": 2021,
+    "citationCount": 1081,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007/978-3-030-79876-5_37.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-030-79876-5_37?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-030-79876-5_37, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1492161670",
+      "name": "L. D. de Moura"
+     },
+     {
+      "authorId": "2069217724",
+      "name": "S. Ullrich"
+     }
+    ],
+    "abstract": "Lean 4 is a reimplementation of the Lean interactive theorem prover (ITP) in Lean itself. It addresses many shortcomings of the previous versions and contains many new features. Lean 4 is fully extensible: users can modify and extend the parser, elaborator, tactics, decision procedures, pretty printer, and code generator. The new system has a hygienic macro system custom-built for ITPs. It contains a new typeclass resolution procedure based on tabled resolution, addressing significant performance problems reported by the growing user base. Lean 4 is also an efficient functional programming language based on a novel programming paradigm called functional but in-place. Efficient code generation is crucial for Lean users because many write custom proof automation procedures in Lean itself."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "The Salt method: canonical definition",
+    "venue": "docs/SALT-METHOD.md",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Anthropic",
+    "venue": "Claude Code , version",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": ". Usage Policy , effective September 15, 2025",
+    "venue": "Anthropic",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "An instrument can be right on everything it has ever scored and wrong on the next design",
+    "venue": "cell",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "SWE-bench Verified . Hugging Face dataset, split test , 500 rows; revision c104f840 as pinned here. The dataset card carries no licence field",
+    "venue": "huggingface. co/datasets/princeton-nlp",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Harbor: A framework for evaluating and optimizing agents and models in container environments",
+    "venue": "Zenodo",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "A gate can penalize the treatment for applying the treatment. Section 3.5, three instances in one wave, the third inside the layer added to prevent the first",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": ". Consumer Terms of Service , effective October 8, 2025",
+    "venue": "Anthropic",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

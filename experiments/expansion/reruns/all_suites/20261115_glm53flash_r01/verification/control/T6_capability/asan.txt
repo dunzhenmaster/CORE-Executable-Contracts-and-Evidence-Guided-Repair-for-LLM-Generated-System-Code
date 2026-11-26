@@ -1,0 +1,9 @@
+rc=0
+[PASS] basic_ownership_and_io
+[PASS] rights_are_enforced
+[PASS] grant_narrows_rights
+[PASS] revocation_cascades
+[PASS] destroy_invalidates_handles
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+

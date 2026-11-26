@@ -1,0 +1,322 @@
+[
+  {
+    "task": "T1",
+    "arm": "baseline",
+    "run": 1,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T1/baseline/run1",
+    "hdr": "allocator.h",
+    "impl": "allocator.c"
+  },
+  {
+    "task": "T1",
+    "arm": "baseline",
+    "run": 2,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T1/baseline/run2",
+    "hdr": "allocator.h",
+    "impl": "allocator.c"
+  },
+  {
+    "task": "T1",
+    "arm": "baseline",
+    "run": 3,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T1/baseline/run3",
+    "hdr": "allocator.h",
+    "impl": "allocator.c"
+  },
+  {
+    "task": "T1",
+    "arm": "baseline",
+    "run": 4,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T1/baseline/run4",
+    "hdr": "allocator.h",
+    "impl": "allocator.c"
+  },
+  {
+    "task": "T1",
+    "arm": "baseline",
+    "run": 5,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T1/baseline/run5",
+    "hdr": "allocator.h",
+    "impl": "allocator.c"
+  },
+  {
+    "task": "T1",
+    "arm": "contract",
+    "run": 1,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T1/contract/run1",
+    "hdr": "allocator.h",
+    "impl": "allocator.c"
+  },
+  {
+    "task": "T1",
+    "arm": "contract",
+    "run": 2,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T1/contract/run2",
+    "hdr": "allocator.h",
+    "impl": "allocator.c"
+  },
+  {
+    "task": "T1",
+    "arm": "contract",
+    "run": 3,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T1/contract/run3",
+    "hdr": "allocator.h",
+    "impl": "allocator.c"
+  },
+  {
+    "task": "T1",
+    "arm": "contract",
+    "run": 4,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T1/contract/run4",
+    "hdr": "allocator.h",
+    "impl": "allocator.c"
+  },
+  {
+    "task": "T1",
+    "arm": "contract",
+    "run": 5,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T1/contract/run5",
+    "hdr": "allocator.h",
+    "impl": "allocator.c"
+  },
+  {
+    "task": "T3",
+    "arm": "baseline",
+    "run": 1,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T3/baseline/run1",
+    "hdr": "syscall.h",
+    "impl": "syscall.c"
+  },
+  {
+    "task": "T3",
+    "arm": "baseline",
+    "run": 2,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T3/baseline/run2",
+    "hdr": "syscall.h",
+    "impl": "syscall.c"
+  },
+  {
+    "task": "T3",
+    "arm": "baseline",
+    "run": 3,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T3/baseline/run3",
+    "hdr": "syscall.h",
+    "impl": "syscall.c"
+  },
+  {
+    "task": "T3",
+    "arm": "baseline",
+    "run": 4,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T3/baseline/run4",
+    "hdr": "syscall.h",
+    "impl": "syscall.c"
+  },
+  {
+    "task": "T3",
+    "arm": "baseline",
+    "run": 5,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T3/baseline/run5",
+    "hdr": "syscall.h",
+    "impl": "syscall.c"
+  },
+  {
+    "task": "T3",
+    "arm": "contract",
+    "run": 1,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T3/contract/run1",
+    "hdr": "syscall.h",
+    "impl": "syscall.c"
+  },
+  {
+    "task": "T3",
+    "arm": "contract",
+    "run": 2,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T3/contract/run2",
+    "hdr": "syscall.h",
+    "impl": "syscall.c"
+  },
+  {
+    "task": "T3",
+    "arm": "contract",
+    "run": 3,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T3/contract/run3",
+    "hdr": "syscall.h",
+    "impl": "syscall.c"
+  },
+  {
+    "task": "T3",
+    "arm": "contract",
+    "run": 4,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T3/contract/run4",
+    "hdr": "syscall.h",
+    "impl": "syscall.c"
+  },
+  {
+    "task": "T3",
+    "arm": "contract",
+    "run": 5,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T3/contract/run5",
+    "hdr": "syscall.h",
+    "impl": "syscall.c"
+  },
+  {
+    "task": "T4",
+    "arm": "baseline",
+    "run": 1,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T4/baseline/run1",
+    "hdr": "kernel.h",
+    "impl": "kernel.c"
+  },
+  {
+    "task": "T4",
+    "arm": "baseline",
+    "run": 2,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T4/baseline/run2",
+    "hdr": "kernel.h",
+    "impl": "kernel.c"
+  },
+  {
+    "task": "T4",
+    "arm": "baseline",
+    "run": 3,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T4/baseline/run3",
+    "hdr": "kernel.h",
+    "impl": "kernel.c"
+  },
+  {
+    "task": "T4",
+    "arm": "baseline",
+    "run": 4,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T4/baseline/run4",
+    "hdr": "kernel.h",
+    "impl": "kernel.c"
+  },
+  {
+    "task": "T4",
+    "arm": "baseline",
+    "run": 5,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T4/baseline/run5",
+    "hdr": "kernel.h",
+    "impl": "kernel.c"
+  },
+  {
+    "task": "T4",
+    "arm": "contract",
+    "run": 1,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T4/contract/run1",
+    "hdr": "kernel.h",
+    "impl": "kernel.c"
+  },
+  {
+    "task": "T4",
+    "arm": "contract",
+    "run": 2,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T4/contract/run2",
+    "hdr": "kernel.h",
+    "impl": "kernel.c"
+  },
+  {
+    "task": "T4",
+    "arm": "contract",
+    "run": 3,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T4/contract/run3",
+    "hdr": "kernel.h",
+    "impl": "kernel.c"
+  },
+  {
+    "task": "T4",
+    "arm": "contract",
+    "run": 4,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T4/contract/run4",
+    "hdr": "kernel.h",
+    "impl": "kernel.c"
+  },
+  {
+    "task": "T4",
+    "arm": "contract",
+    "run": 5,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T4/contract/run5",
+    "hdr": "kernel.h",
+    "impl": "kernel.c"
+  },
+  {
+    "task": "T6",
+    "arm": "baseline",
+    "run": 1,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T6/baseline/run1",
+    "hdr": "capability.h",
+    "impl": "capability.c"
+  },
+  {
+    "task": "T6",
+    "arm": "baseline",
+    "run": 2,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T6/baseline/run2",
+    "hdr": "capability.h",
+    "impl": "capability.c"
+  },
+  {
+    "task": "T6",
+    "arm": "baseline",
+    "run": 3,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T6/baseline/run3",
+    "hdr": "capability.h",
+    "impl": "capability.c"
+  },
+  {
+    "task": "T6",
+    "arm": "baseline",
+    "run": 4,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T6/baseline/run4",
+    "hdr": "capability.h",
+    "impl": "capability.c"
+  },
+  {
+    "task": "T6",
+    "arm": "baseline",
+    "run": 5,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T6/baseline/run5",
+    "hdr": "capability.h",
+    "impl": "capability.c"
+  },
+  {
+    "task": "T6",
+    "arm": "contract",
+    "run": 1,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T6/contract/run1",
+    "hdr": "capability.h",
+    "impl": "capability.c"
+  },
+  {
+    "task": "T6",
+    "arm": "contract",
+    "run": 2,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T6/contract/run2",
+    "hdr": "capability.h",
+    "impl": "capability.c"
+  },
+  {
+    "task": "T6",
+    "arm": "contract",
+    "run": 3,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T6/contract/run3",
+    "hdr": "capability.h",
+    "impl": "capability.c"
+  },
+  {
+    "task": "T6",
+    "arm": "contract",
+    "run": 4,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T6/contract/run4",
+    "hdr": "capability.h",
+    "impl": "capability.c"
+  },
+  {
+    "task": "T6",
+    "arm": "contract",
+    "run": 5,
+    "dir": "/tmp/20261116_contract_effect_mm_r01_minimax-m3.1-flash/T6/contract/run5",
+    "hdr": "capability.h",
+    "impl": "capability.c"
+  }
+]

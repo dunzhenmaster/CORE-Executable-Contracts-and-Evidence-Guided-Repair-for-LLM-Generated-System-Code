@@ -1,0 +1,228 @@
+{
+ "offset": 0,
+ "data": [
+  {
+   "citingPaper": {
+    "paperId": "b53f7c6a9cee7a9df1cc86d15c5e9ebdbb10e652",
+    "externalIds": {
+     "ArXiv": "2610.19368",
+     "CorpusId": 292902055
+    },
+    "title": "OS-Bench: Evaluating SWE Agents on Cross-OS Code Migration",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.19368, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2228552536",
+      "name": "Qi-Rui Jin"
+     },
+     {
+      "authorId": "2301351835",
+      "name": "Kenan Karina Li"
+     },
+     {
+      "authorId": "2155727982",
+      "name": "Liao Zhu"
+     },
+     {
+      "authorId": "2316065607",
+      "name": "Ling-Ching Tung"
+     },
+     {
+      "authorId": "2279654115",
+      "name": "Yi-Kai Zhang"
+     },
+     {
+      "authorId": "1390683122",
+      "name": "Yi-Jian Wu"
+     },
+     {
+      "authorId": "2278326150",
+      "name": "Zi-Jian Jin"
+     },
+     {
+      "authorId": "2315281915",
+      "name": "Peng-Fei Gao"
+     },
+     {
+      "authorId": "2110042497",
+      "name": "Yu Kang"
+     },
+     {
+      "authorId": "2303522901",
+      "name": "Qing-Wei Lin"
+     },
+     {
+      "authorId": "2384153508",
+      "name": "Wen-Ke Lee"
+     }
+    ],
+    "abstract": "Language-model (LM) agents are increasingly evaluated on repository-level software engineering (SWE) benchmarks derived from GitHub issues and pull requests. Although these benchmarks cover a broad range of development tasks, they provide limited insight into a common yet technically distinct challenge: migrating an existing implementation from one operating system (OS) to another while preserving behavior on both. We introduce OS-Bench, an executable benchmark for cross-OS code migration between Linux and Windows. Motivated by case studies showing that cross-platform features are frequently implemented on one OS before support is added for another, OS-Bench identifies migration opportunities by comparing execution coverage collected from the same repository on both systems. Platform-specific regions are then verified, organized into five migration scenarios, and transformed into repository-level tasks with target-platform tests and source-platform regression tests. The resulting benchmark contains 140 validated tasks from 111 repositories across C, C++, C#, Go, and Rust, comprising 91 Windows-to-Linux and 49 Linux-to-Windows migrations. We evaluate six models with SWE-agent, Claude Code, OpenHands, and Win-agent. The best configurations achieve only 26.4% success on Linux-target tasks and 20.4% on Windows-target tasks while preserving correctness across both systems. These results indicate that cross-OS migration is a challenging and underexplored capability, and OS-Bench is a testbed for improving platform-aware SWE agents."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "435616a663b7815dcfbea432f547bef4bfb89135",
+    "externalIds": {
+     "ArXiv": "2608.17671",
+     "DOI": "10.1145/3832783.3837542",
+     "CorpusId": 291188366
+    },
+    "title": "Benchmarking Automated Security Patch Backporting: How Far Are We?",
+    "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3832783.3837542",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.17671, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2320702104",
+      "name": "Jin-Cheng Yang"
+     },
+     {
+      "authorId": "2289679636",
+      "name": "Yu-Long Fu"
+     },
+     {
+      "authorId": "2158155335",
+      "name": "Cheng-Wei Liu"
+     },
+     {
+      "authorId": "2108323899",
+      "name": "Lyuye Zhang"
+     },
+     {
+      "authorId": "2452950954",
+      "name": "Fang-Yuan Zhang"
+     },
+     {
+      "authorId": "2458162178",
+      "name": "Bing-Yang Ren"
+     },
+     {
+      "authorId": "2320865565",
+      "name": "Yang Liu"
+     },
+     {
+      "authorId": "2164801297",
+      "name": "Hui Li"
+     }
+    ],
+    "abstract": "Automated security patch backporting is critical for mitigating N-day vulnerabilities. Recent tools have reported high success rates, often exceeding 80% on their respective datasets. However, these evaluations are typically confined to homogeneous environments, such as within the same repository or specific project versions. Consequently, it remains unclear how well these tools generalize beyond their originally targeted scenarios. We present Porting Benchmark, a curated dataset of 1,234 security patch backporting cases spanning cross-version, cross-branch, and cross-repository scenarios, paired with a common evaluation framework. Using this benchmark, we evaluate five state-of-the-art tools spanning traditional program analysis, LLM-based prompting, and LLM agents under aligned evaluation settings. Our results show that aligned evaluation changes the apparent performance landscape: PortGPT and TSBPort remain comparatively strong on the Replication Dataset, while FixMorph and Mystique degrade substantially under the common protocol. Performance degrades sharply on structurally complex patches: the best commit-level success rate falls from 85.2% on Type-I patches to 24.0% on Type-IV. We identify four root-cause categories (missing target API awareness, cross-version semantic mismatch, non-local dependency propagation failure, and patch construction or localization failure) and derive concrete directions for next-generation tool design. On a 45-case dynamically validated subset with verified test cases and constructed POCs, we further observe that reference-based benchmark scores do not fully capture real-world remediation: exact match sharply under-credits harder target adaptations, while executable validation reveals residual integration failures in the target that static reference agreement misses. Executable-feedback refinement provides limited but measurable recovery on the hardest executable cases."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "da6a15da751f72a5d29ec7410395035f1def7544",
+    "externalIds": {
+     "DOI": "10.1145/3744916.3787836",
+     "CorpusId": 291906769
+    },
+    "title": "Toward Efficient Package Maintenance: An Empirical Study of Patch Sharing across Four Linux Distributions",
+    "venue": "Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3744916.3787836",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3744916.3787836?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3744916.3787836, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2494768754",
+      "name": "Jian Peng"
+     },
+     {
+      "authorId": "50077206",
+      "name": "Jiaxin Zhu"
+     },
+     {
+      "authorId": "2108424257",
+      "name": "Yuwei Zhang"
+     },
+     {
+      "authorId": "2154939073",
+      "name": "Wei Chen"
+     },
+     {
+      "authorId": "2701915",
+      "name": "Guo-Quan Wu"
+     },
+     {
+      "authorId": "2335992569",
+      "name": "Wei Wang"
+     },
+     {
+      "authorId": "2302889053",
+      "name": "Jun Wei"
+     }
+    ],
+    "abstract": "As a cornerstone of cloud computing and artificial intelligence, the Linux operating system has given rise to many popular distributions (distros), such as Fedora and Debian. A distro includes a rich collection of software packages derived from third-party open-source projects (upstream). Due to the nature of reusing upstream, some packages originate from the same upstream projects, noted as homologous packages. Maintaining packages is a core but tedious task for distros, which relies on continuously developing code patches. The maintenance of homologous packages could benefit from cross-distro collaboration. However, their shared origin may also lead to redundant efforts and delayed reuse of valuable maintenance work performed by other distros. To measure potential inefficiencies and explore possible solutions, this paper conducts an empirical study of patch sharing among homologous packages across four representative distros spanning three distinct families: Debian, Ubuntu, Fedora, and openEuler. We find that homologous packages are prevalent across distros, even across different distro families. Specifically, there are 13,873 homologous packages shared between Debian and Fedora, accounting for 40.3% and 56.1% of all packages in Debian and Fedora, respectively. For homologous packages with the same upstream version, we found that 19.5% of the patches are shared between Fedora and Debian, and 46.7% between Fedora and openEuler. However, these shared patches often exhibit remarkable propagation latency, with a median lag of 530.0 days between Fedora and Debian and 169.0 days between Fedora and openEuler. These results highlight the importance and necessity of cross-distro-family patch recommendations. We identified 17 shared Fedora-exclusive patches and contributed them to openEuler, among which 15 patches were successfully merged, demonstrating the potential of cross-distro-family patch recommendation and inspiring further research in this area."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "e76c284c7a55c7df96b704ed397ac301533a0bf5",
+    "externalIds": {
+     "ArXiv": "2511.18924",
+     "DBLP": "journals/corr/abs-2511-18924",
+     "DOI": "10.48550/arXiv.2511.18924",
+     "CorpusId": 283243758
+    },
+    "title": "LLM-Driven Kernel Evolution: Automating Driver Updates in Linux",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.18924, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2348741351",
+      "name": "Arina Kharlamova"
+     },
+     {
+      "authorId": "2279088027",
+      "name": "Jiawen Liu"
+     },
+     {
+      "authorId": "2372238507",
+      "name": "Tianyi Zhang"
+     },
+     {
+      "authorId": "2288479253",
+      "name": "Xin-Rui Yang"
+     },
+     {
+      "authorId": "2394089024",
+      "name": "Humaid Alqasimi"
+     },
+     {
+      "authorId": "2395055199",
+      "name": "You-Cheng Sun"
+     },
+     {
+      "authorId": "7022204",
+      "name": "Chunshan Xue"
+     }
+    ],
+    "abstract": "Linux kernel evolution breaks drivers through API/ABI changes, semantic shifts, and security-hardening updates. We introduce DRIVEBENCH, an executable corpus of kernel$\\rightarrow$driver co-evolution cases, and AUTODRIVER, a closed-loop, LLM-driven system for automating driver maintenance. The system integrates prompt engineering, multi-agent collaboration, static analysis, and iterative validation to ensure that generated patches are not only syntactically correct but also functionally and semantically consistent with kernel conventions. The corpus spans v5.10-v6.10 with 235 validated cases drawn from 612 candidates. In evaluation across 55 cases, AUTODRIVER achieves 56.4% compilation success; QEMU-based boot verification indicates that compiled patches preserve driver initialization in most instances. By releasing DRIVEBENCH and tooling, we enable reproducible research and a practical route to continuous, safe co-evolution of drivers with the Linux kernel."
+   }
+  }
+ ]
+}

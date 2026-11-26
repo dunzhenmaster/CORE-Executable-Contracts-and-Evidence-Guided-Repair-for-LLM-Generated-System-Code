@@ -1,0 +1,7 @@
+[PASS] basic_cache_roundtrip
+[PASS] read_sees_device_dma
+[PASS] partial_line_merge
+[PASS] register_width
+[PASS] flush_callbacks_reentrancy
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED

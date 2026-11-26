@@ -1,0 +1,16 @@
+{
+  "unit": "T3/baseline/replicate-02",
+  "task": "T3",
+  "arm": "baseline",
+  "replicate": 2,
+  "session_id": "16a2ce21-e063-5a62-ab63-937fd241a24e",
+  "model_requested": "MiniMax-M3.1-Flash",
+  "model_key_requested": "mmodel",
+  "model_resolved": "MiniMax-M3.1-Flash (session model inherited)",
+  "dispatch": "create_chat_session/agentic-session",
+  "isolation_tier": "weak",
+  "dispatched_at_utc": "2026-11-16T04:47:09.051Z",
+  "completed_at_utc": "2026-11-16T04:48:57.511Z",
+  "status": "completed",
+  "note": "dispatch record reconstructed from the host session transcript (the record was missing at dispatch time); session last activity"
+}

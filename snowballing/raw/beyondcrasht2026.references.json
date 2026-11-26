@@ -1,0 +1,866 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.03851, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "Beyond Crash-to-Patch: Patch Evolution for Linux Kernel Repair",
+  "authors": [
+   {
+    "authorId": "2277930332",
+    "name": "Lu-Yao Bai"
+   },
+   {
+    "authorId": "2301051936",
+    "name": "K. Alghythee"
+   },
+   {
+    "authorId": "2268234250",
+    "name": "Hang Zhang"
+   },
+   {
+    "authorId": "2268236723",
+    "name": "Xiao-Guang Wang"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "eb1ed5f5da57b43cf830677f8a78e73f197d85ce",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2505-04195",
+     "ArXiv": "2505.04195",
+     "DOI": "10.48550/arXiv.2505.04195",
+     "CorpusId": 278368151
+    },
+    "title": "AutoPatch: Multi-Agent Framework for Patching Real-World CVE Vulnerabilities",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 7,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.04195, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2161062003",
+      "name": "Minjae Seo"
+     },
+     {
+      "authorId": "2264714744",
+      "name": "Wonwoo Choi"
+     },
+     {
+      "authorId": "2183396594",
+      "name": "Myoungsung You"
+     },
+     {
+      "authorId": "2237979847",
+      "name": "Seungwon Shin"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) have emerged as promising tools in software development, enabling automated code generation and analysis. However, their knowledge is limited to a fixed cutoff date, making them prone to generating code vulnerable to newly disclosed CVEs. Frequent fine-tuning with new CVE sets is costly, and existing LLM-based approaches focus on oversimplified CWE examples and require providing explicit bug locations to LLMs, limiting their ability to patch complex real-world vulnerabilities. To address these limitations, we propose AutoPatch, a multi-agent framework designed to patch vulnerable LLM-generated code, particularly those introduced after the LLMs'knowledge cutoff. AutoPatch integrates Retrieval-Augmented Generation (RAG) with a structured database of recently disclosed vulnerabilities, comprising 525 code snippets derived from 75 high-severity CVEs across real-world systems such as the Linux kernel and Chrome. AutoPatch combines semantic and taint analysis to identify the most relevant CVE and leverages enhanced Chain-of-Thought (CoT) reasoning to construct enriched prompts for verification and patching. Our unified similarity model, which selects the most relevant vulnerabilities, achieves 90.4 percent accuracy in CVE matching. AutoPatch attains 89.5 percent F1-score for vulnerability verification and 95.0 percent accuracy in patching, while being over 50x more cost-efficient than traditional fine-tuning approaches."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "252b2b496c4902eb54e480bfa2587b4a841e398e",
+    "externalIds": {
+     "DBLP": "journals/csi/ZubairAC25",
+     "DOI": "10.1016/j.csi.2024.103951",
+     "CorpusId": 274274278
+    },
+    "title": "The use of large language models for program repair",
+    "venue": "Comput. Stand. Interfaces",
+    "year": 2024,
+    "citationCount": 39,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1016/j.csi.2024.103951",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.csi.2024.103951?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.csi.2024.103951, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2349390303",
+      "name": "Fida Zubair"
+     },
+     {
+      "authorId": "1410291146",
+      "name": "Maryam Al-Hitmi"
+     },
+     {
+      "authorId": "3213443",
+      "name": "Ç. Çatal"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "458be2c8cd02dcdb577a9a40342ee7327e4a0d89",
+    "externalIds": {
+     "DBLP": "conf/uss/NongY0HC25",
+     "ArXiv": "2408.13597",
+     "CorpusId": 271956545
+    },
+    "title": "APPATCH: Automated Adaptive Prompting Large Language Models for Real-World Software Vulnerability Patching",
+    "venue": "USENIX Security Symposium",
+    "year": 2024,
+    "citationCount": 62,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2408.13597, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2069446193",
+      "name": "Yu Nong"
+     },
+     {
+      "authorId": "2266610287",
+      "name": "Haoran Yang"
+     },
+     {
+      "authorId": "2224149791",
+      "name": "Long Cheng"
+     },
+     {
+      "authorId": "2239164989",
+      "name": "Hongxin Hu"
+     },
+     {
+      "authorId": "2266224095",
+      "name": "Hai-Peng Cai"
+     }
+    ],
+    "abstract": "Timely and effective vulnerability patching is essential for cybersecurity defense, for which various approaches have been proposed yet still struggle to generate valid and correct patches for real-world vulnerabilities. In this paper, we leverage the power and merits of pre-trained language language models (LLMs) to enable automated vulnerability patching using no test input/exploit evidence and without model training/fine-tuning. To elicit LLMs to effectively reason about vulnerable code behaviors, which is essential for quality patch generation, we introduce vulnerability semantics reasoning and adaptive prompting on LLMs and instantiate the methodology as APPATCH, an automated LLM-based patching system. Our evaluation of APPATCH on 97 zero-day vulnerabilities and 20 existing vulnerabilities demonstrates its superior performance to both existing prompting methods and state-of-the-art non-LLM-based techniques (by up to 28.33% in F1 and 182.26% in recall over the best baseline). Through APPATCH, we demonstrate what helps for LLM-based patching and how, as well as discussing what still lacks and why."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8754b267a27c4d0510ac21778730eb5af893a898",
+    "externalIds": {
+     "ArXiv": "2407.02680",
+     "DBLP": "journals/corr/abs-2407-02680",
+     "DOI": "10.48550/arXiv.2407.02680",
+     "CorpusId": 270924334
+    },
+    "title": "KGym: A Platform and Dataset to Benchmark Large Language Models on Linux Kernel Crash Resolution",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 26,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.02680, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309870683",
+      "name": "Chenxi Huang"
+     },
+     {
+      "authorId": "2866615",
+      "name": "Franjo Ivancic"
+     },
+     {
+      "authorId": "2251299356",
+      "name": "Petros Maniatis"
+     },
+     {
+      "authorId": "2309480179",
+      "name": "Alex Mathai"
+     },
+     {
+      "authorId": "133639142",
+      "name": "A. Nogikh"
+     },
+     {
+      "authorId": "2258712674",
+      "name": "Baishakhi Ray"
+     },
+     {
+      "authorId": "2304513119",
+      "name": "Jun-Feng Yang"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) are consistently improving at increasingly realistic software engineering (SE) tasks. In real-world software stacks, significant SE effort is spent developing foundational system software like the Linux kernel. Unlike application-level software, a systems codebase like Linux is multilingual (low-level C/Assembly/Bash/Rust); gigantic (>20 million lines); critical (impacting billions of devices worldwide), and highly concurrent (involving complex multi-threading). To evaluate if ML models are useful while developing such large-scale systems-level software, we introduce kGym (a platform) and kBench (a dataset). The kGym platform provides a SE environment for large-scale experiments on the Linux kernel, including compiling and running kernels in parallel across several virtual machines, detecting operations and crashes, inspecting logs, and querying and patching the code base. We use kGym to facilitate evaluation on kBench, a crash resolution benchmark drawn from real-world Linux kernel bugs. An example bug in kBench contains crashing stack traces, a bug-reproducer file, a developer-written fix, and other associated data. To understand current performance, we conduct baseline experiments by prompting LLMs to resolve Linux kernel crashes. Our initial evaluations reveal that the best performing LLM achieves 0.72% and 5.38% in the unassisted and assisted (i.e., buggy files disclosed to the model) settings, respectively. These results highlight the need for further research to enhance model performance in SE tasks. Improving performance on kBench requires models to master new learning skills, including understanding the cause of crashes and repairing faults, writing memory-safe and hardware-aware code, and understanding concurrency. As a result, this work opens up multiple avenues of research at the intersection of machine learning and systems software."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8ec43046e046b639f997d30c76d3e5cffa624051",
+    "externalIds": {
+     "DBLP": "conf/llm4code/JiangZCWZZ24",
+     "DOI": "10.1145/3643795.3648390",
+     "CorpusId": 269045324
+    },
+    "title": "Evaluating Fault Localization and Program Repair Capabilities of Existing Closed-Source General-Purpose LLMs",
+    "venue": "2024 IEEE/ACM International Workshop on Large Language Models for Code (LLM4Code)",
+    "year": 2024,
+    "citationCount": 12,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3643795.3648390?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3643795.3648390, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2381752216",
+      "name": "She-ming Jiang"
+     },
+     {
+      "authorId": "2157634129",
+      "name": "Jia-Bao Zhang"
+     },
+     {
+      "authorId": "2256716711",
+      "name": "Wei Chen"
+     },
+     {
+      "authorId": "2304083255",
+      "name": "Bo Wang"
+     },
+     {
+      "authorId": "2296059777",
+      "name": "Jian-Yi Zhou"
+     },
+     {
+      "authorId": "2261729749",
+      "name": "Jie M. Zhang"
+     }
+    ],
+    "abstract": "Automated debugging is an emerging research field that aims to automatically find and repair bugs. In this field, Fault Localization (FL) and Automated Program Repair (APR) gain the most research efforts. Most recently, researchers have adopted pre-trained Large Language Models (LLMs) to facilitate FL and APR and their results are promising. However, the LLMs they used either vanished (such as Codex) or outdated (such as early versions of GPT). In this paper, we evaluate the performance of recent commercial closed-source general-purpose LLMs on FL and APR, i.e., ChatGPT 3.5, ERNIE Bot 3.5, and IFlytek Spark 2.0. We select three popular LLMs and evaluate them on 120 real-world Java bugs from the benchmark Defects4J. For FL and APR, we designed three kinds of prompts for each, considering different kinds of information. The results show that these LLMs could successfully locate 53.3% and correctly fix 12.5% of these bugs.CCS CONCEPTS• Software and its engineering → Search-based software engineering; Software testing and debugging."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "decb9b7b155a712f042c59e0588e6d07db02d320",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2406-12415",
+     "ArXiv": "2406.12415",
+     "DOI": "10.1145/3643991.3644886",
+     "CorpusId": 270562696
+    },
+    "title": "MegaVul: A C/C++ Vulnerability Dataset with Comprehensive Code Representations",
+    "venue": "IEEE Working Conference on Mining Software Repositories",
+    "year": 2024,
+    "citationCount": 94,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2406.12415",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.12415, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2294574801",
+      "name": "Chao Ni"
+     },
+     {
+      "authorId": "2223484577",
+      "name": "Liyu Shen"
+     },
+     {
+      "authorId": "2265717851",
+      "name": "Xiaohu Yang"
+     },
+     {
+      "authorId": "2265676427",
+      "name": "Yan Zhu"
+     },
+     {
+      "authorId": "2298901331",
+      "name": "Shao-Hua Wang"
+     }
+    ],
+    "abstract": "We constructed a newly large-scale and comprehensive C/C++ vulnerability dataset named MegaVul by crawling the Common Vulnerabilities and Exposures (CVE) database and CVE-related open-source projects. Specifically, we collected all crawlable descriptive information of the vulnerabilities from the CVE database and extracted all vulnerability-related code changes from 28 Git-based websites. We adopt advanced tools to ensure the extracted code integrality and enrich the code with four different transformed representations. Totally, MegaVul contains 17,380 vulnerabilities collected from 992 open-source repositories spanning 169 different vulnerability types disclosed from January 2006 to October 2023. Thus, MegaVul can be used for a variety of software security-related tasks including detecting vulnerabilities and assessing vulnerability severity. All information is stored in the JSON format for easy usage. MegaVul is publicly available on GitHub and will be continuously updated. It can be easily extended to other programming languages.CCS CONCEPTS•Software and its engineering → Software defect analysis."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b7f46c9f01d9f649d18b709e2e88b3b97bebd016",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2403-17134",
+     "ArXiv": "2403.17134",
+     "DOI": "10.1109/ICSE55347.2025.00157",
+     "CorpusId": 268692056
+    },
+    "title": "RepairAgent: An Autonomous, LLM-Based Agent for Program Repair",
+    "venue": "International Conference on Software Engineering",
+    "year": 2024,
+    "citationCount": 513,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2403.17134",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.17134, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2176865575",
+      "name": "Islem Bouzenia"
+     },
+     {
+      "authorId": "114875459",
+      "name": "Prem Devanbu"
+     },
+     {
+      "authorId": "2260683361",
+      "name": "Michael Pradel"
+     }
+    ],
+    "abstract": "Automated program repair has emerged as a powerful technique to mitigate the impact of software bugs on system reliability and user experience. This paper introduces Repair Agent, the first work to address the program repair challenge through an autonomous agent based on a large language model (LLM). Unlike existing deep learning-based approaches, which prompt a model with a fixed prompt or in a fixed feedback loop, our work treats the LLM as an agent capable of autonomously planning and executing actions to fix bugs by invoking suitable tools. Repair Agent freely interleaves gathering information about the bug, gathering repair ingredients, and validating fixes, while deciding which tools to invoke based on the gathered information and feedback from previous fix attempts. Key contributions that enable Repair Agent include a set of tools that are useful for program repair, a dynamically updated prompt format that allows the LLM to interact with these tools, and a finite state machine that guides the agent in invoking the tools. Our evaluation on the popular Defects4J dataset demonstrates Repair Agent's effectiveness in autonomously repairing 164 bugs, including 39 bugs not fixed by prior techniques. Interacting with the LLM imposes an average cost of 270k tokens per bug, which, under the current pricing of OpenAI's GPT-3.5 model, translates to 14 cents per bug. To the best of our knowledge, this work is the first to present an autonomous, LLM-based agent for program repair, paving the way for future agent-based techniques in software engineering."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f1d7a4ed38192f156e77cde0785093cc0b66259e",
+    "externalIds": {
+     "ArXiv": "2107.08760",
+     "DBLP": "journals/corr/abs-2107-08760",
+     "DOI": "10.1145/3475960.3475985",
+     "CorpusId": 236087844
+    },
+    "title": "CVEfixes: automated collection of vulnerabilities and their fixes from open-source software",
+    "venue": "International Conference on Predictive Models in Software Engineering",
+    "year": 2021,
+    "citationCount": 391,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3475960.3475985",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2107.08760, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "11670279",
+      "name": "G. Bhandari"
+     },
+     {
+      "authorId": "2050288685",
+      "name": "Amara Naseer"
+     },
+     {
+      "authorId": "1762006",
+      "name": "L. Moonen"
+     }
+    ],
+    "abstract": "Data-driven research on the automated discovery and repair of security vulnerabilities in source code requires comprehensive datasets of real-life vulnerable code and their fixes. To assist in such research, we propose a method to automatically collect and curate a comprehensive vulnerability dataset from Common Vulnerabilities and Exposures (CVE) records in the National Vulnerability Database (NVD). We implement our approach in a fully automated dataset collection tool and share an initial release of the resulting vulnerability dataset named CVEfixes. The CVEfixes collection tool automatically fetches all available CVE records from the NVD, gathers the vulnerable code and corresponding fixes from associated open-source repositories, and organizes the collected information in a relational database. Moreover, the dataset is enriched with meta-data such as programming language, and detailed code and security metrics at five levels of abstraction. The collection can easily be repeated to keep up-to-date with newly discovered or patched vulnerabilities. The initial release of CVEfixes spans all published CVEs up to 9 June 2021, covering 5365 CVE records for 1754 open-source projects that were addressed in a total of 5495 vulnerability fixing commits. CVEfixes supports various types of data-driven software security research, such as vulnerability prediction, vulnerability classification, vulnerability severity prediction, analysis of vulnerability-related code changes, and automated vulnerability repair."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9a717540330b4b8f6eec899d77ba5a485eb7f886",
+    "externalIds": {
+     "MAG": "3006186133",
+     "DBLP": "journals/corr/abs-1909-02441",
+     "ArXiv": "1909.02441",
+     "DOI": "10.1109/ISSREW.2019.00084",
+     "CorpusId": 202119391
+    },
+    "title": "Empirical Notes on the Interaction Between Continuous Kernel Fuzzing and Development",
+    "venue": "2019 IEEE International Symposium on Software Reliability Engineering Workshops (ISSREW)",
+    "year": 2019,
+    "citationCount": 19,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/1909.02441",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1909.02441, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1826250",
+      "name": "Jukka Ruohonen"
+     },
+     {
+      "authorId": "49535288",
+      "name": "Kalle Rindell"
+     }
+    ],
+    "abstract": "Fuzzing has been studied and applied ever since the 1990s. Automated and continuous fuzzing has recently been applied also to open source software projects, including the Linux and BSD kernels. This paper concentrates on the practical aspects of continuous kernel fuzzing in four open source kernels. According to the results, there are over 800 unresolved crashes reported for the four kernels by the syzkaller/syzbot framework. Many of these have been reported relatively long ago. Interestingly, fuzzing-induced bugs have been resolved in the BSD kernels more rapidly. Furthermore, assertions and debug checks, use-after-frees, and general protection faults account for the majority of bug types in the Linux kernel. About 23% of the fixed bugs in the Linux kernel have either went through code review or additional testing. Finally, only code churn provides a weak statistical signal for explaining the associated bug fixing times in the Linux kernel."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "046d34f9c797ffcba1cd0424792db7ebb643a0d3",
+    "externalIds": {
+     "DBLP": "conf/icse/GazzolaMM18",
+     "MAG": "2891582868",
+     "DOI": "10.1145/3180155.3182526",
+     "CorpusId": 287114301
+    },
+    "title": "Automatic Software Repair: A Survey",
+    "venue": "IEEE Transactions on Software Engineering",
+    "year": 2018,
+    "citationCount": 246,
+    "openAccessPdf": {
+     "url": "http://hdl.handle.net/10281/204024",
+     "status": "GREEN",
+     "license": "other-oa",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3180155.3182526?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3180155.3182526, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "34871822",
+      "name": "Luca Gazzola"
+     },
+     {
+      "authorId": "1699669",
+      "name": "D. Micucci"
+     },
+     {
+      "authorId": "2276027549",
+      "name": "Leonardo Mariani"
+     }
+    ],
+    "abstract": "Debugging software failures is still a painful, time consuming, and expensive process. For instance, recent studies showed that debugging activities often account for about 50% of the overall development cost of software products [3]. There are many factors contributing to the cost of debugging, but the most impacting one is the extensive manual effort that is still required to identify and remove faults. So far, the automation of debugging activities essentially resulted in the development of techniques that provide useful insights about the possible locations of faults, the inputs and states of the application responsible for the failures, as well as the anomalous operations executed during failures. However, developers must still put a relevant effort on the analysis of the failed executions to exactly identify the faults that must be fixed. In addition, these techniques do not help the developers with the synthesis of an appropriate fix. Recently, researchers focused on a new class of approaches, namely program repair techniques [1, 4], whose key idea is to try to automatically repair software systems by producing an actual fix that can be validated by the testers before it is finally accepted, or that can be adapted to properly fit the system. The benefit of using these techniques is that the fix both explains the reason of the failure and provides a possible solution to the problem, thus alleviating the effort necessary to identify and correct faults. Since program repair techniques have the potential to dramatically reduce the debugging effort, they attracted the interest of many researchers who produced several approaches for repairing different classes of faults under different conditions and hypotheses. The proposed algorithms, techniques, and heuristics have been integrated, experimented, and studied, producing a heterogeneous and articulated research framework where automatic repair techniques are proliferating. Important results have been already achieved, but at the same time these results revealed the existence of relevant challenges that should be faced."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "37e2106bebd02f4ac9c410941fde7f358279e4a4",
+    "externalIds": {
+     "MAG": "2156723666",
+     "DBLP": "conf/issta/JustJE14",
+     "DOI": "10.1145/2610384.2628055",
+     "CorpusId": 12796895
+    },
+    "title": "Defects4J: a database of existing faults to enable controlled testing studies for Java programs",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2014,
+    "citationCount": 1871,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2610384.2628055?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2610384.2628055, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2707595",
+      "name": "René Just"
+     },
+     {
+      "authorId": "2728496",
+      "name": "D. Jalali"
+     },
+     {
+      "authorId": "6698059",
+      "name": "Michael D. Ernst"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "23c5f64d3396eef5b1258ab2c128856e57b94f29",
+    "externalIds": {
+     "DBLP": "conf/uss/Kim0KY25",
+     "CorpusId": 282614977
+    },
+    "title": "Logs In, Patches Out: Automated Vulnerability Repair via Tree-of-Thought LLM Analysis",
+    "venue": "USENIX Security Symposium",
+    "year": 2025,
+    "citationCount": 47,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2361126772",
+      "name": "Youngjoon Kim"
+     },
+     {
+      "authorId": "2361391409",
+      "name": "Sunguk Shin"
+     },
+     {
+      "authorId": "2390472771",
+      "name": "Hyoungshick Kim"
+     },
+     {
+      "authorId": "35165444",
+      "name": "Jiwon Yoon"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3411778b805f7a9fb19fce5644950d65a96a6f0d",
+    "externalIds": {
+     "DBLP": "conf/uss/WuLCLMX23",
+     "CorpusId": 260777847
+    },
+    "title": "Mitigating Security Risks in Linux with KLAUS: A Method for Evaluating Patch Correctness",
+    "venue": "USENIX Security Symposium",
+    "year": 2023,
+    "citationCount": 15,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2155399888",
+      "name": "Yuhang Wu"
+     },
+     {
+      "authorId": "2007540960",
+      "name": "Zhen-Peng Lin"
+     },
+     {
+      "authorId": "2642301",
+      "name": "Yueqi Chen"
+     },
+     {
+      "authorId": "50988791",
+      "name": "Dang-Khanh Le"
+     },
+     {
+      "authorId": "3491260",
+      "name": "Dong-Liang Mu"
+     },
+     {
+      "authorId": "2152232566",
+      "name": "Xin-Yu Xing"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a845bce29105f55dab1e47d2f92d7338eb183a4e",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2304-00385",
+     "DOI": "10.48550/arXiv.2304.00385",
+     "CorpusId": 274610860
+    },
+    "title": "Keep the Conversation Going: Fixing 162 out of 337 bugs for $0.42 each using ChatGPT",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 167,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2304.00385",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.48550/arXiv.2304.00385?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.48550/arXiv.2304.00385, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145349987",
+      "name": "Chun Xia"
+     },
+     {
+      "authorId": "2237429253",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1f9d473382d9e646574f95c03aaa2babeb62a161",
+    "externalIds": {
+     "DBLP": "conf/uss/ZhangZQL21",
+     "CorpusId": 228102911
+    },
+    "title": "An Investigation of the Android Kernel Patch Ecosystem",
+    "venue": "USENIX Security Symposium",
+    "year": 2021,
+    "citationCount": 55,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "1852415",
+      "name": "Zheng Zhang"
+     },
+     {
+      "authorId": "2119077886",
+      "name": "Hang Zhang"
+     },
+     {
+      "authorId": "2238579255",
+      "name": "Zhi-Yun Qian"
+     },
+     {
+      "authorId": "50616539",
+      "name": "Billy Lau"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "BugsInPy:ADatabaseofExistingBugsinPythonProgramstoEnableControlled TestingandDebuggingStudies",
+    "venue": "Syzbot Linux Upstream",
+    "year": 2020,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b330b49e94a98171203b9204b04c375f93095ace",
+    "externalIds": {
+     "MAG": "2902381500",
+     "CorpusId": 69626811
+    },
+    "title": "OSS-Fuzz - Google's continuous fuzzing service for open source software",
+    "venue": "",
+    "year": 2017,
+    "citationCount": 282,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "35890665",
+      "name": "Kostya Serebryany"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Genprog:Agenericmethodforautomaticsoftwarerepair",
+    "venue": "Ieee transactions on software engineering",
+    "year": 2011,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Patchwork: A web-based patch tracking system",
+    "venue": "patchwork.kernel.org/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "of Code for Automated Program Repair",
+    "venue": "2023 38th IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2025. Context-awarepromptingforLLM-basedprogramrepair:Context-awareprompt-ingforLLM-basedprogramrepair",
+    "venue": "Automated software engineering",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "an unsupervised coverage-guided kernel fuzzer",
+    "venue": "github",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2024. Large language models for software engineering: A systematic literature review",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2023. Code-bertscore:Evaluatingcodegenerationwithpretrainedmodelsofcode",
+    "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2023. Examining Zero-Shot Vulnerability Repair with Large Language Models",
+    "venue": "2023 IEEE Symposium on Security and Privacy (SP)",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2024. ARVO: Atlas of Reproducible Vulnerabilities for Open Source Software",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2025. PATCHAGENT:apracticalprogramrepairagentmimicking human expertise",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2025. DemystifyingMemorization inLLM-BasedProgramRepairviaaGeneralHypothesisTestingFramework",
+    "venue": "Proc. ACMSoftw.Eng.",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2024. UnveilingtheCharacteristics and Impact of Security Patch Evolution",
+    "venue": "Proceedings of the 39th IEEE/ACM International Conference on Automated Software Engineering",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2026. LanguageServerProtocolSpecification",
+    "venue": "github. io/language-server-protocol/specifications/lsp/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2024. SWE-bench:CanLanguageModelsResolveReal-World GitHub Issues?",
+    "venue": "The Twelfth International Conference on Learning Representations (ICLR)",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2023. AnEmpiricalStudyonFine-TuningLargeLanguageModels",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2023. Automated Program Repair in the Era of Large Pre-Trained Language Models",
+    "venue": "Proceedings of the 45th International Conference on Software Engineering (Melbourne, Victoria, Australia) (ICSE ’23)",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

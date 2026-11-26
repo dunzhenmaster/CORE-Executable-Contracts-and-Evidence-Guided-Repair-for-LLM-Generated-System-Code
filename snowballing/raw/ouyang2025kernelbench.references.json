@@ -1,0 +1,2238 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.10517, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "KernelBench: Can LLMs Write Efficient GPU Kernels?",
+  "authors": [
+   {
+    "authorId": "2345816364",
+    "name": "Anne Ouyang"
+   },
+   {
+    "authorId": "2345859822",
+    "name": "Simon Guo"
+   },
+   {
+    "authorId": "2259924225",
+    "name": "Simran Arora"
+   },
+   {
+    "authorId": "2324917699",
+    "name": "Alex L. Zhang"
+   },
+   {
+    "authorId": "2345878831",
+    "name": "William Hu"
+   },
+   {
+    "authorId": "2313917068",
+    "name": "Christopher Ré"
+   },
+   {
+    "authorId": "1861312",
+    "name": "Azalia Mirhoseini"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "5dbd9f9fd231863dda17d9e3caff2edb99a113e2",
+    "externalIds": {
+     "ArXiv": "2411.15114",
+     "DBLP": "journals/corr/abs-2411-15114",
+     "DOI": "10.48550/arXiv.2411.15114",
+     "CorpusId": 274192262
+    },
+    "title": "RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 191,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2411.15114, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2331855692",
+      "name": "Hjalmar Wijk"
+     },
+     {
+      "authorId": "2228084357",
+      "name": "T. Lin"
+     },
+     {
+      "authorId": "2331857910",
+      "name": "Joel Becker"
+     },
+     {
+      "authorId": "2331855846",
+      "name": "Sami Jawhar"
+     },
+     {
+      "authorId": "1380182284",
+      "name": "Neev Parikh"
+     },
+     {
+      "authorId": "2331855786",
+      "name": "Thomas Broadley"
+     },
+     {
+      "authorId": "2164095723",
+      "name": "Lawrence Chan"
+     },
+     {
+      "authorId": "2332345490",
+      "name": "Michael Chen"
+     },
+     {
+      "authorId": null,
+      "name": "Joshua Clymer"
+     },
+     {
+      "authorId": "2331855463",
+      "name": "Jai Dhyani"
+     },
+     {
+      "authorId": "2331855896",
+      "name": "Elena Ericheva"
+     },
+     {
+      "authorId": "2331855858",
+      "name": "Katharyn Garcia"
+     },
+     {
+      "authorId": "2227287541",
+      "name": "Brian Goodrich"
+     },
+     {
+      "authorId": "2331855456",
+      "name": "Nikola Jurkovic"
+     },
+     {
+      "authorId": "1800253074",
+      "name": "Megan Kinniment"
+     },
+     {
+      "authorId": "2331855819",
+      "name": "Aron Lajko"
+     },
+     {
+      "authorId": "2164093876",
+      "name": "Seraphina Nix"
+     },
+     {
+      "authorId": "2275156833",
+      "name": "L. Sato"
+     },
+     {
+      "authorId": "2331855884",
+      "name": "William Saunders"
+     },
+     {
+      "authorId": "2331855792",
+      "name": "M. Taran"
+     },
+     {
+      "authorId": "2331856000",
+      "name": "Ben West"
+     },
+     {
+      "authorId": "2331855799",
+      "name": "Elizabeth Barnes"
+     }
+    ],
+    "abstract": "Frontier AI safety policies highlight automation of AI research and development (R&D) by AI agents as an important capability to anticipate. However, there exist few evaluations for AI R&D capabilities, and none that are highly realistic and have a direct comparison to human performance. We introduce RE-Bench (Research Engineering Benchmark, v1), which consists of 7 challenging, open-ended ML research engineering environments and data from 71 8-hour attempts by 61 distinct human experts. We confirm that our experts make progress in the environments given 8 hours, with 82% of expert attempts achieving a non-zero score and 24% matching or exceeding our strong reference solutions. We compare humans to several public frontier models through best-of-k with varying time budgets and agent designs, and find that the best AI agents achieve a score 4x higher than human experts when both are given a total time budget of 2 hours per environment. However, humans currently display better returns to increasing time budgets, narrowly exceeding the top AI agent scores given an 8-hour budget, and achieving 2x the score of the top AI agent when both are given 32 total hours (across different attempts). Qualitatively, we find that modern AI agents possess significant expertise in many ML topics -- e.g. an agent wrote a faster custom Triton kernel than any of our human experts' -- and can generate and test solutions over ten times faster than humans, at much lower cost. We open-source the evaluation environments, human expert data, analysis code and agent trajectories to facilitate future research."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "99a9609622151d6474052249470174e0f740bde1",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2410-20399",
+     "ArXiv": "2410.20399",
+     "DOI": "10.48550/arXiv.2410.20399",
+     "CorpusId": 273654069
+    },
+    "title": "ThunderKittens: Simple, Fast, and Adorable AI Kernels",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 53,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.20399, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2259914006",
+      "name": "B. Spector"
+     },
+     {
+      "authorId": "2259924225",
+      "name": "Simran Arora"
+     },
+     {
+      "authorId": "2266238076",
+      "name": "Aaryan Singhal"
+     },
+     {
+      "authorId": "2259931128",
+      "name": "Daniel Y. Fu"
+     },
+     {
+      "authorId": "2313917068",
+      "name": "Christopher Ré"
+     }
+    ],
+    "abstract": "The challenge of mapping AI architectures to GPU hardware is creating a critical bottleneck in AI progress. Despite substantial efforts, hand-written custom kernels fail to meet their theoretical performance thresholds, even on well-established operations like linear attention. The diverse hardware capabilities of GPUs might suggest that we need a wide variety of techniques to achieve high performance. However, our work explores whether a small number of key abstractions can drastically simplify the process. We present ThunderKittens (TK), a framework for writing performant AI kernels while remaining easy to use and maintain. Our abstractions map to the three levels of the GPU hierarchy: (1) at the warp-level, we provide 16x16 matrix tiles as basic data structures and PyTorch-like parallel compute operations over tiles, (2) at the thread-block level, we provide a template for overlapping asynchronous operations across parallel warps, and (3) at the grid-level, we provide support to help hide the block launch and tear-down, and memory costs. We show the value of TK by providing kernels that match or outperform prior kernels for a range of AI operations. We match CuBLAS and FlashAttention-3 on GEMM and attention inference performance and outperform the strongest baselines by $10-40\\%$ on attention backwards, $8\\times$ on state space models, and $14\\times$ on linear attention."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "86542398bab5a9b999b1e7f50f78d00e0f943af1",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2410-20527",
+     "ArXiv": "2410.20527",
+     "DOI": "10.48550/arXiv.2410.20527",
+     "CorpusId": 273654296
+    },
+    "title": "CodeRosetta: Pushing the Boundaries of Unsupervised Code Translation for Parallel Programming",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 37,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.20527, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2156790884",
+      "name": "Ali TehraniJamsaz"
+     },
+     {
+      "authorId": "2227729635",
+      "name": "Arijit Bhattacharjee"
+     },
+     {
+      "authorId": "2180538661",
+      "name": "Le Chen"
+     },
+     {
+      "authorId": "2256997701",
+      "name": "Nesreen K. Ahmed"
+     },
+     {
+      "authorId": "2303406300",
+      "name": "Amir Yazdanbakhsh"
+     },
+     {
+      "authorId": "2266204425",
+      "name": "Ali Jannesari"
+     }
+    ],
+    "abstract": "Recent advancements in Large Language Models (LLMs) have renewed interest in automatic programming language translation. Encoder-decoder transformer models, in particular, have shown promise in translating between different programming languages. However, translating between a language and its high-performance computing (HPC) extensions remains underexplored due to challenges such as complex parallel semantics. In this paper, we introduce CodeRosetta, an encoder-decoder transformer model designed specifically for translating between programming languages and their HPC extensions. CodeRosetta is evaluated on C++ to CUDA and Fortran to C++ translation tasks. It uses a customized learning framework with tailored pretraining and training objectives to effectively capture both code semantics and parallel structural nuances, enabling bidirectional translation. Our results show that CodeRosetta outperforms state-of-the-art baselines in C++ to CUDA translation by 2.9 BLEU and 1.72 CodeBLEU points while improving compilation accuracy by 6.05%. Compared to general closed-source LLMs, our method improves C++ to CUDA translation by 22.08 BLEU and 14.39 CodeBLEU, with 2.75% higher compilation accuracy. Finally, CodeRosetta exhibits proficiency in Fortran to parallel C++ translation, marking it, to our knowledge, as the first encoder-decoder model for this complex task, improving CodeBLEU by at least 4.63 points compared to closed-source and open-code LLMs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1d59c7a29723aa56271ff0252b79fb378655cf21",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2410-03859",
+     "ArXiv": "2410.03859",
+     "DOI": "10.48550/arXiv.2410.03859",
+     "CorpusId": 273185542
+    },
+    "title": "SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains?",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 247,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.03859, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2324917699",
+      "name": "Alex L. Zhang"
+     },
+     {
+      "authorId": "71565033",
+      "name": "Kilian Adriano Lieret"
+     },
+     {
+      "authorId": "2324834644",
+      "name": "Joyce Yang"
+     },
+     {
+      "authorId": "2324822916",
+      "name": "Xindi Wu"
+     },
+     {
+      "authorId": "147751058",
+      "name": "O. Press"
+     },
+     {
+      "authorId": "2037383772",
+      "name": "Niklas Muennighoff"
+     },
+     {
+      "authorId": "2282478",
+      "name": "Gabriel Synnaeve"
+     },
+     {
+      "authorId": "2324781453",
+      "name": "Karthik R. Narasimhan"
+     },
+     {
+      "authorId": "2324835970",
+      "name": "Diyi Yang"
+     },
+     {
+      "authorId": "2324830843",
+      "name": "Sida Wang"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     }
+    ],
+    "abstract": "Autonomous systems for software engineering are now capable of fixing bugs and developing features. These systems are commonly evaluated on SWE-bench (Jimenez et al., 2024a), which assesses their ability to solve software issues from GitHub repositories. However, SWE-bench uses only Python repositories, with problem statements presented predominantly as text and lacking visual elements such as images. This limited coverage motivates our inquiry into how existing systems might perform on unrepresented software engineering domains (e.g., front-end, game development, DevOps), which use different programming languages and paradigms. Therefore, we propose SWE-bench Multimodal (SWE-bench M), to evaluate systems on their ability to fix bugs in visual, user-facing JavaScript software. SWE-bench M features 617 task instances collected from 17 JavaScript libraries used for web interface design, diagramming, data visualization, syntax highlighting, and interactive mapping. Each SWE-bench M task instance contains at least one image in its problem statement or unit tests. Our analysis finds that top-performing SWE-bench systems struggle with SWE-bench M, revealing limitations in visual problem-solving and cross-language generalization. Lastly, we show that SWE-agent's flexible language-agnostic features enable it to substantially outperform alternatives on SWE-bench M, resolving 12% of task instances compared to 6% for the next best system."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f66b6049946a10080d1f2a7ee6a40e5cca3ee6a0",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2407-21787",
+     "ArXiv": "2407.21787",
+     "DOI": "10.48550/arXiv.2407.21787",
+     "CorpusId": 271571035
+    },
+    "title": "Large Language Monkeys: Scaling Inference Compute with Repeated Sampling",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 1075,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.21787, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2283198901",
+      "name": "Bradley Brown"
+     },
+     {
+      "authorId": "50875781",
+      "name": "Jordan Juravsky"
+     },
+     {
+      "authorId": "2283134957",
+      "name": "Ryan Ehrlich"
+     },
+     {
+      "authorId": "2313919316",
+      "name": "Ronald Clark"
+     },
+     {
+      "authorId": "2151097303",
+      "name": "Quoc V. Le"
+     },
+     {
+      "authorId": "2313917068",
+      "name": "Christopher Ré"
+     },
+     {
+      "authorId": "1861312",
+      "name": "Azalia Mirhoseini"
+     }
+    ],
+    "abstract": "Scaling the amount of compute used to train language models has dramatically improved their capabilities. However, when it comes to inference, we often limit models to making only one attempt at a problem. Here, we explore inference compute as another axis for scaling, using the simple technique of repeatedly sampling candidate solutions from a model. Across multiple tasks and models, we observe that coverage -- the fraction of problems that are solved by any generated sample -- scales with the number of samples over four orders of magnitude. Interestingly, the relationship between coverage and the number of samples is often log-linear and can be modelled with an exponentiated power law, suggesting the existence of inference-time scaling laws. In domains like coding and formal proofs, where answers can be automatically verified, these increases in coverage directly translate into improved performance. When we apply repeated sampling to SWE-bench Lite, the fraction of issues solved with DeepSeek-Coder-V2-Instruct increases from 15.9% with one sample to 56% with 250 samples, outperforming the single-sample state-of-the-art of 43%. In domains without automatic verifiers, we find that common methods for picking from a sample collection (majority voting and reward models) plateau beyond several hundred samples and fail to fully scale with the sample budget."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "eb0db181546bd8493246d8f767b63d57ca4e686f",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2407-14044",
+     "ACL": "2024.emnlp-main.859",
+     "ArXiv": "2407.14044",
+     "DOI": "10.48550/arXiv.2407.14044",
+     "CorpusId": 271310399
+    },
+    "title": "ECCO: Can We Improve Model-Generated Code Efficiency Without Sacrificing Functional Correctness?",
+    "venue": "Conference on Empirical Methods in Natural Language Processing",
+    "year": 2024,
+    "citationCount": 42,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.14044, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2312209858",
+      "name": "Siddhant Waghjale"
+     },
+     {
+      "authorId": "2125381655",
+      "name": "Vishruth Veerendranath"
+     },
+     {
+      "authorId": "1390877035",
+      "name": "Zhi-Ruo Wang"
+     },
+     {
+      "authorId": "2264120940",
+      "name": "Daniel Fried"
+     }
+    ],
+    "abstract": "Although large language models (LLMs) have been largely successful in generating functionally correct programs, conditioning models to produce efficient solutions while ensuring correctness remains a challenge. Further, unreliability in benchmarking code efficiency is a hurdle across varying hardware specifications for popular interpreted languages such as Python. In this paper, we present ECCO, a reproducible benchmark for evaluating program efficiency via two paradigms: natural language (NL) based code generation and history-based code editing. On ECCO, we adapt and thoroughly investigate the three most promising existing LLM-based approaches: in-context learning, iterative refinement with execution or NL feedback, and fine-tuning conditioned on execution and editing history. While most methods degrade functional correctness and moderately increase program efficiency, we find that adding execution information often helps maintain functional correctness, and NL feedback enhances more on efficiency. We release our benchmark to support future work on LLM-based generation of efficient code."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5d1ca53a0b41f4f5c960cd9997556d7180d6b88d",
+    "externalIds": {
+     "ArXiv": "2407.08608",
+     "DBLP": "journals/corr/abs-2407-08608",
+     "DOI": "10.48550/arXiv.2407.08608",
+     "CorpusId": 271098045
+    },
+    "title": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 752,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.08608, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2275225725",
+      "name": "J. Shah"
+     },
+     {
+      "authorId": "3206527",
+      "name": "Ganesh Bikshandi"
+     },
+     {
+      "authorId": "2364038157",
+      "name": "Ying Zhang"
+     },
+     {
+      "authorId": "49150146",
+      "name": "Vijay Thakkar"
+     },
+     {
+      "authorId": "2381994933",
+      "name": "P. Ramani"
+     },
+     {
+      "authorId": "2363574323",
+      "name": "Tri Dao"
+     }
+    ],
+    "abstract": "Attention, as a core layer of the ubiquitous Transformer architecture, is the bottleneck for large language models and long-context applications. FlashAttention elaborated an approach to speed up attention on GPUs through minimizing memory reads/writes. However, it has yet to take advantage of new capabilities present in recent hardware, with FlashAttention-2 achieving only 35% utilization on the H100 GPU. We develop three main techniques to speed up attention on Hopper GPUs: exploiting asynchrony of the Tensor Cores and TMA to (1) overlap overall computation and data movement via warp-specialization and (2) interleave block-wise matmul and softmax operations, and (3) block quantization and incoherent processing that leverages hardware support for FP8 low-precision. We demonstrate that our method, FlashAttention-3, achieves speedup on H100 GPUs by 1.5-2.0$\\times$ with FP16 reaching up to 740 TFLOPs/s (75% utilization), and with FP8 reaching close to 1.2 PFLOPs/s. We validate that FP8 FlashAttention-3 achieves 2.6$\\times$ lower numerical error than a baseline FP8 attention."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ca9f5b3bf0f54ad97513e6175b30497873670fed",
+    "externalIds": {
+     "ArXiv": "2405.21060",
+     "DBLP": "conf/icml/DaoG24",
+     "CorpusId": 270199762
+    },
+    "title": "Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality",
+    "venue": "International Conference on Machine Learning",
+    "year": 2024,
+    "citationCount": 2092,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.21060, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2269146652",
+      "name": "Tri Dao"
+     },
+     {
+      "authorId": "2269161650",
+      "name": "Albert Gu"
+     }
+    ],
+    "abstract": "While Transformers have been the main architecture behind deep learning's success in language modeling, state-space models (SSMs) such as Mamba have recently been shown to match or outperform Transformers at small to medium scale. We show that these families of models are actually quite closely related, and develop a rich framework of theoretical connections between SSMs and variants of attention, connected through various decompositions of a well-studied class of structured semiseparable matrices. Our state space duality (SSD) framework allows us to design a new architecture (Mamba-2) whose core layer is an a refinement of Mamba's selective SSM that is 2-8X faster, while continuing to be competitive with Transformers on language modeling."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1c3c531fc0fbe79f97f367ed3648de8467caeeaa",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2405-15793",
+     "ArXiv": "2405.15793",
+     "DOI": "10.48550/arXiv.2405.15793",
+     "CorpusId": 270063685
+    },
+    "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 2195,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.15793, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "71565033",
+      "name": "Kilian Adriano Lieret"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     }
+    ],
+    "abstract": "Language model (LM) agents are increasingly being used to automate complicated tasks in digital environments. Just as humans benefit from powerful software applications, such as integrated development environments, for complex tasks like software engineering, we posit that LM agents represent a new category of end users with their own needs and abilities, and would benefit from specially-built interfaces to the software they use. We investigate how interface design affects the performance of language model agents. As a result of this exploration, we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent's custom agent-computer interface (ACI) significantly enhances an agent's ability to create and edit code files, navigate entire repositories, and execute tests and other programs. We evaluate SWE-agent on SWE-bench and HumanEvalFix, achieving state-of-the-art performance on both with a pass@1 rate of 12.5% and 87.7%, respectively, far exceeding the previous state-of-the-art achieved with non-interactive LMs. Finally, we provide insight on how the design of the ACI can impact agents' behavior and performance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9f51dfa0d48b28175255f7700effdc2f4a037223",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2404-18864",
+     "ArXiv": "2404.18864",
+     "DOI": "10.1109/TPDS.2026.3675550",
+     "CorpusId": 269449297
+    },
+    "title": "Performance-Aligned LLMs for Generating Fast HPC Code",
+    "venue": "IEEE Transactions on Parallel and Distributed Systems",
+    "year": 2024,
+    "citationCount": 29,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.18864, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2267254054",
+      "name": "Daniel Nichols"
+     },
+     {
+      "authorId": "2298905799",
+      "name": "Pranav Polasam"
+     },
+     {
+      "authorId": "39737358",
+      "name": "Harshitha Menon"
+     },
+     {
+      "authorId": "36210022",
+      "name": "A. Marathe"
+     },
+     {
+      "authorId": "2195816891",
+      "name": "T. Gamblin"
+     },
+     {
+      "authorId": "1823585",
+      "name": "A. Bhatele"
+     }
+    ],
+    "abstract": "Optimizing scientific software is a difficult task because codebases are often large and complex, and performance can depend upon several factors including the algorithm, its implementation, and hardware among others. Causes of poor performance can originate from disparate sources and be difficult to diagnose. Recent years have seen a multitude of work that use large language models (LLMs) to assist in software development tasks. However, these tools are trained to model the distribution of code as text, and are not specifically designed to understand performance aspects of code. In this work, we introduce a reinforcement learning based methodology to align the outputs of code LLMs with performance. This allows us to build upon the current code modeling capabilities of LLMs and extend them to generate better performing code. We demonstrate that our fine-tuned model improves the expected speedup of generated code over base models for a set of benchmark tasks from 0.9 to 1.6 for serial code and 1.9 to 4.5 for OpenMP parallel code."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e6e15de9e3aa88c2690e2d3ec71b8a75a8002d55",
+    "externalIds": {
+     "ArXiv": "2404.10952",
+     "DBLP": "journals/corr/abs-2404-10952",
+     "DOI": "10.48550/arXiv.2404.10952",
+     "CorpusId": 269187896
+    },
+    "title": "Can Language Models Solve Olympiad Programming?",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 88,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.10952, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2312003525",
+      "name": "Quan Shi"
+     },
+     {
+      "authorId": "2312099488",
+      "name": "M. Tang"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     }
+    ],
+    "abstract": "Computing olympiads contain some of the most challenging problems for humans, requiring complex algorithmic reasoning, puzzle solving, in addition to generating efficient code. However, it has been understudied as a domain to evaluate language models (LMs). In this paper, we introduce the USACO benchmark with 307 problems from the USA Computing Olympiad, along with high-quality unit tests, reference code, and official analyses for each problem. These resources enable us to construct and test a range of LM inference methods for competitive programming for the first time. We find GPT-4 only achieves a 8.7% pass@1 accuracy with zero-shot chain-of-thought prompting, and our best inference method improves it to 20.2% using a combination of self-reflection and retrieval over episodic knowledge. However, this is far from solving the benchmark. To better understand the remaining challenges, we design a novel human-in-the-loop study and surprisingly find that a small number of targeted hints enable GPT-4 to solve 13 out of 15 problems previously unsolvable by any model and method. Our benchmark, baseline methods, quantitative results, and qualitative analysis serve as an initial step toward LMs with grounded, creative, and algorithmic reasoning."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1759d78e00b811b2b4b35b49e22f7ec11694f5ad",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2402-18668",
+     "ArXiv": "2402.18668",
+     "DOI": "10.48550/arXiv.2402.18668",
+     "CorpusId": 268063190
+    },
+    "title": "Simple linear attention language models balance the recall-throughput tradeoff",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 235,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2402.18668, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2259924225",
+      "name": "Simran Arora"
+     },
+     {
+      "authorId": "69498617",
+      "name": "Sabri Eyuboglu"
+     },
+     {
+      "authorId": "2124860797",
+      "name": "Michael Zhang"
+     },
+     {
+      "authorId": "2173528923",
+      "name": "Aman Timalsina"
+     },
+     {
+      "authorId": "2288254732",
+      "name": "Silas Alberti"
+     },
+     {
+      "authorId": "2288262047",
+      "name": "Dylan Zinsley"
+     },
+     {
+      "authorId": "2273115742",
+      "name": "James Zou"
+     },
+     {
+      "authorId": "2272400719",
+      "name": "Atri Rudra"
+     },
+     {
+      "authorId": "2259934664",
+      "name": "Christopher Ré"
+     }
+    ],
+    "abstract": "Recent work has shown that attention-based language models excel at recall, the ability to ground generations in tokens previously seen in context. However, the efficiency of attention-based models is bottle-necked during inference by the KV-cache's aggressive memory consumption. In this work, we explore whether we can improve language model efficiency (e.g. by reducing memory consumption) without compromising on recall. By applying experiments and theory to a broad set of architectures, we identify a key tradeoff between a model's state size and recall ability. We show that efficient alternatives to attention (e.g. H3, Mamba, RWKV) maintain a fixed-size recurrent state, but struggle at recall. We propose BASED a simple architecture combining linear and sliding window attention. By varying BASED window size and linear attention feature dimension, we can dial the state size and traverse the pareto frontier of the recall-memory tradeoff curve, recovering the full quality of attention on one end and the small state size of attention-alternatives on the other. We train language models up to 1.3b parameters and show that BASED matches the strongest sub-quadratic models (e.g. Mamba) in perplexity and outperforms them on real-world recall-intensive tasks by 6.22 accuracy points. Implementations of linear attention are often less efficient than optimized standard attention implementations. To make BASED competitive, we develop IO-aware algorithms that enable 24x higher throughput on language generation than FlashAttention-2, when generating 1024 tokens using 1.3b parameter models. Code for this work is provided at: https://github.com/HazyResearch/based."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c78f70c011de0024f110f67e911953e8ef086a4b",
+    "externalIds": {
+     "DBLP": "conf/euromlsys/GrubisicSSLMC24",
+     "ArXiv": "2402.18734",
+     "DOI": "10.1145/3642970.3655831",
+     "CorpusId": 268063721
+    },
+    "title": "Priority Sampling of Large Language Models for Compilers",
+    "venue": "EuroMLSys@EuroSys",
+    "year": 2024,
+    "citationCount": 17,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2402.18734",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2402.18734, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1478309472",
+      "name": "Dejan Grubisic"
+     },
+     {
+      "authorId": "2239199758",
+      "name": "Volker Seeker"
+     },
+     {
+      "authorId": "2282478",
+      "name": "Gabriel Synnaeve"
+     },
+     {
+      "authorId": "2476647",
+      "name": "Hugh Leather"
+     },
+     {
+      "authorId": "2238950778",
+      "name": "J. Mellor-Crummey"
+     },
+     {
+      "authorId": "2059804383",
+      "name": "Chris Cummins"
+     }
+    ],
+    "abstract": "Large Language Models show great potential in generating and optimizing code. Widely used sampling methods such as Nucleus Sampling increase the diversity of generation but often produce repeated samples for low temperatures and incoherent samples for high temperatures. We present Priority Sampling, a simple and deterministic sampling technique that produces unique samples ordered by the model's confidence. Additionally, Priority Sampling supports a controllable and structured exploration process using regular-expression-based generation. Priority Sampling outperforms Nucleus Sampling for any number of samples, boosting the performance of the original model from 2.87% to 5% improvement over -Oz. Moreover, it outperforms the autotuner used to generate training labels of the original model in just 30 samples."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ae5f701d93a609a79f540e0e3ddd50f80b8093cf",
+    "externalIds": {
+     "DBLP": "conf/lcpc/ValeroLaraHLGTBV23",
+     "ArXiv": "2309.07103",
+     "DOI": "10.48550/arXiv.2309.07103",
+     "CorpusId": 261705926
+    },
+    "title": "Comparing Llama-2 and GPT-3 LLMs for HPC kernels generation",
+    "venue": "International Workshop on Languages and Compilers for Parallel Computing",
+    "year": 2023,
+    "citationCount": 48,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2309.07103",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2309.07103, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1398969746",
+      "name": "Pedro Valero-Lara"
+     },
+     {
+      "authorId": "2239201206",
+      "name": "Alexis Huante"
+     },
+     {
+      "authorId": "1405496071",
+      "name": "Mustafa Al-Lail"
+     },
+     {
+      "authorId": "2239200243",
+      "name": "William F. Godoy"
+     },
+     {
+      "authorId": "34465837",
+      "name": "K. Teranishi"
+     },
+     {
+      "authorId": "69372472",
+      "name": "Prasanna Balaprakash"
+     },
+     {
+      "authorId": "2239200809",
+      "name": "Jeffrey S. Vetter"
+     }
+    ],
+    "abstract": "We evaluate the use of the open-source Llama-2 model for generating well-known, high-performance computing kernels (e.g., AXPY, GEMV, GEMM) on different parallel programming models and languages (e.g., C++: OpenMP, OpenMP Offload, OpenACC, CUDA, HIP; Fortran: OpenMP, OpenMP Offload, OpenACC; Python: numpy, Numba, pyCUDA, cuPy; and Julia: Threads, CUDA.jl, AMDGPU.jl). We built upon our previous work that is based on the OpenAI Codex, which is a descendant of GPT-3, to generate similar kernels with simple prompts via GitHub Copilot. Our goal is to compare the accuracy of Llama-2 and our original GPT-3 baseline by using a similar metric. Llama-2 has a simplified model that shows competitive or even superior accuracy. We also report on the differences between these foundational large language models as generative AI continues to redefine human-computer interactions. Overall, Copilot generates codes that are more reliable but less optimized, whereas codes generated by Llama-2 are less reliable but more optimized when correct."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "823ca4778e1027f2f0b356df051d762dcecaaba0",
+    "externalIds": {
+     "ArXiv": "2307.08691",
+     "DBLP": "journals/corr/abs-2307-08691",
+     "DOI": "10.48550/arXiv.2307.08691",
+     "CorpusId": 259936734
+    },
+    "title": "FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 3489,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2307.08691",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2307.08691, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "24593911",
+      "name": "Tri Dao"
+     }
+    ],
+    "abstract": "Scaling Transformers to longer sequence lengths has been a major problem in the last several years, promising to improve performance in language modeling and high-resolution image understanding, as well as to unlock new applications in code, audio, and video generation. The attention layer is the main bottleneck in scaling to longer sequences, as its runtime and memory increase quadratically in the sequence length. FlashAttention exploits the asymmetric GPU memory hierarchy to bring significant memory saving (linear instead of quadratic) and runtime speedup (2-4$\\times$ compared to optimized baselines), with no approximation. However, FlashAttention is still not nearly as fast as optimized matrix-multiply (GEMM) operations, reaching only 25-40\\% of the theoretical maximum FLOPs/s. We observe that the inefficiency is due to suboptimal work partitioning between different thread blocks and warps on the GPU, causing either low-occupancy or unnecessary shared memory reads/writes. We propose FlashAttention-2, with better work partitioning to address these issues. In particular, we (1) tweak the algorithm to reduce the number of non-matmul FLOPs (2) parallelize the attention computation, even for a single head, across different thread blocks to increase occupancy, and (3) within each thread block, distribute the work between warps to reduce communication through shared memory. These yield around 2$\\times$ speedup compared to FlashAttention, reaching 50-73\\% of the theoretical maximum FLOPs/s on A100 and getting close to the efficiency of GEMM operations. We empirically validate that when used end-to-end to train GPT-style models, FlashAttention-2 reaches training speed of up to 225 TFLOPs/s per A100 GPU (72\\% model FLOPs utilization)."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "026b3396a63ed5772329708b7580d633bb86bec9",
+    "externalIds": {
+     "DBLP": "conf/emnlp/PengAAAABCCCDDG23",
+     "ArXiv": "2305.13048",
+     "DOI": "10.18653/v1/2023.findings-emnlp.936",
+     "CorpusId": 258832459
+    },
+    "title": "RWKV: Reinventing RNNs for the Transformer Era",
+    "venue": "Conference on Empirical Methods in Natural Language Processing",
+    "year": 2023,
+    "citationCount": 1261,
+    "openAccessPdf": {
+     "url": "https://aclanthology.org/2023.findings-emnlp.936.pdf",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2305.13048, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145560079",
+      "name": "Bo Peng"
+     },
+     {
+      "authorId": "79046907",
+      "name": "Eric Alcaide"
+     },
+     {
+      "authorId": "2373392201",
+      "name": "Quentin Anthony"
+     },
+     {
+      "authorId": "2044198106",
+      "name": "Alon Albalak"
+     },
+     {
+      "authorId": "88727011",
+      "name": "Samuel Arcadinho"
+     },
+     {
+      "authorId": "103476203",
+      "name": "Stella Biderman"
+     },
+     {
+      "authorId": "47709883",
+      "name": "Huanqi Cao"
+     },
+     {
+      "authorId": "2193630544",
+      "name": "Xin Cheng"
+     },
+     {
+      "authorId": "2218291950",
+      "name": "Michael Chung"
+     },
+     {
+      "authorId": "2425906",
+      "name": "Matteo Grella"
+     },
+     {
+      "authorId": "101433524",
+      "name": "GV KranthiKiran"
+     },
+     {
+      "authorId": "46214809",
+      "name": "Xingjian Du"
+     },
+     {
+      "authorId": null,
+      "name": "Xuzheng He"
+     },
+     {
+      "authorId": "9397636",
+      "name": "Haowen Hou"
+     },
+     {
+      "authorId": "1724788",
+      "name": "Przemyslaw Kazienko"
+     },
+     {
+      "authorId": "2905929",
+      "name": "Jan Kocoń"
+     },
+     {
+      "authorId": "35171548",
+      "name": "Jiaming Kong"
+     },
+     {
+      "authorId": "2208962106",
+      "name": "Bartlomiej Koptyra"
+     },
+     {
+      "authorId": "1598440603",
+      "name": "Hayden Lau"
+     },
+     {
+      "authorId": "2209207087",
+      "name": "Krishna Sri Ipsit Mantri"
+     },
+     {
+      "authorId": "2218334866",
+      "name": "Ferdinand Mom"
+     },
+     {
+      "authorId": "2186861874",
+      "name": "Atsushi Saito"
+     },
+     {
+      "authorId": "47274259",
+      "name": "Xiangru Tang"
+     },
+     {
+      "authorId": "2461908052",
+      "name": "Bo-Lun Wang"
+     },
+     {
+      "authorId": "1388112865",
+      "name": "J. S. Wind"
+     },
+     {
+      "authorId": "2218377273",
+      "name": "Stansilaw Wozniak"
+     },
+     {
+      "authorId": "2319635802",
+      "name": "Rui-Chong Zhang"
+     },
+     {
+      "authorId": "2144400204",
+      "name": "Zhenyuan Zhang"
+     },
+     {
+      "authorId": "2110483969",
+      "name": "Qihang Zhao"
+     },
+     {
+      "authorId": "1994721202",
+      "name": "P. Zhou"
+     },
+     {
+      "authorId": "144549416",
+      "name": "Jian Zhu"
+     },
+     {
+      "authorId": "144649570",
+      "name": "Rui Zhu"
+     }
+    ],
+    "abstract": "Transformers have revolutionized almost all natural language processing (NLP) tasks but suffer from memory and computational complexity that scales quadratically with sequence length. In contrast, recurrent neural networks (RNNs) exhibit linear scaling in memory and computational requirements but struggle to match the same performance as Transformers due to limitations in parallelization and scalability. We propose a novel model architecture, Receptance Weighted Key Value (RWKV), that combines the efficient parallelizable training of transformers with the efficient inference of RNNs. Our approach leverages a linear attention mechanism and allows us to formulate the model as either a Transformer or an RNN, thus parallelizing computations during training and maintains constant computational and memory complexity during inference. We scale our models as large as 14 billion parameters, by far the largest dense RNN ever trained, and find RWKV performs on par with similarly sized Transformers, suggesting future work can leverage this architecture to create more efficient models. This work presents a significant step towards reconciling trade-offs between computational efficiency and model performance in sequence processing tasks."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7c25adf2ddb35df05a61c697da97efb8583d77df",
+    "externalIds": {
+     "ArXiv": "2304.01433",
+     "DBLP": "conf/isca/JouppiK0MNNPSST23",
+     "DOI": "10.1145/3579371.3589350",
+     "CorpusId": 257921908
+    },
+    "title": "TPU v4: An Optically Reconfigurable Supercomputer for Machine Learning with Hardware Support for Embeddings",
+    "venue": "International Symposium on Computer Architecture",
+    "year": 2023,
+    "citationCount": 770,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3579371.3589350",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2304.01433, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2360527413",
+      "name": "Norman P. Jouppi"
+     },
+     {
+      "authorId": "1753079661",
+      "name": "George Kurian"
+     },
+     {
+      "authorId": "2153701529",
+      "name": "Sheng Li"
+     },
+     {
+      "authorId": "49735130",
+      "name": "Peter C. Ma"
+     },
+     {
+      "authorId": "1395811464",
+      "name": "R. Nagarajan"
+     },
+     {
+      "authorId": "2144577",
+      "name": "Lifeng Nai"
+     },
+     {
+      "authorId": "2056800684",
+      "name": "Nishant Patil"
+     },
+     {
+      "authorId": "1929462",
+      "name": "Suvinay Subramanian"
+     },
+     {
+      "authorId": "1394189636",
+      "name": "Andy Swing"
+     },
+     {
+      "authorId": "1762455",
+      "name": "Brian Towles"
+     },
+     {
+      "authorId": "39660914",
+      "name": "Cliff Young"
+     },
+     {
+      "authorId": "50177639",
+      "name": "Xiaoping Zhou"
+     },
+     {
+      "authorId": "2109465503",
+      "name": "Zongwei Zhou"
+     },
+     {
+      "authorId": "2052996328",
+      "name": "David A. Patterson"
+     }
+    ],
+    "abstract": "In response to innovations in machine learning (ML) models, production workloads changed radically and rapidly. TPU v4 is the fifth Google domain specific architecture (DSA) and its third supercomputer for such ML models. Optical circuit switches (OCSes) dynamically reconfigure its interconnect topology to improve scale, availability, utilization, modularity, deployment, security, power, and performance; users can pick a twisted 3D torus topology if desired. Much cheaper, lower power, and faster than Infiniband, OCSes and underlying optical components are <5% of system cost and <3% of system power. Each TPU v4 includes SparseCores, dataflow processors that accelerate models that rely on embeddings by 5x--7x yet use only 5% of die area and power. Deployed since 2020, TPU v4 outperforms TPU v3 by 2.1x and improves performance/Watt by 2.7x. The TPU v4 supercomputer is 4x larger at 4096 chips and thus nearly 10x faster overall, which along with OCS flexibility and availability allows a large language model to train at an average of ~60% of peak FLOPS/second. For similar sized systems, it is ~4.3x--4.5x faster than the Graphcore IPU Bow and is 1.2x--1.7x faster and uses 1.3x--1.9x less power than the Nvidia A100. TPU v4s inside the energy-optimized warehouse scale computers of Google Cloud use ~2--6x less energy and produce ~20x less CO2e than contemporary DSAs in typical on-premise data centers."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "815c6ca281536d18ec0eb408b6e46e72a0826163",
+    "externalIds": {
+     "ACL": "2023.acl-long.9",
+     "DBLP": "journals/corr/abs-2212-09248",
+     "ArXiv": "2212.09248",
+     "DOI": "10.48550/arXiv.2212.09248",
+     "CorpusId": 254854112
+    },
+    "title": "Natural Language to Code Generation in Interactive Data Science Notebooks",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2022,
+    "citationCount": 127,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2212.09248",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2212.09248, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "38253388",
+      "name": "Pengcheng Yin"
+     },
+     {
+      "authorId": "2108635077",
+      "name": "Wen-Ding Li"
+     },
+     {
+      "authorId": "8867471",
+      "name": "Ke-Fan Xiao"
+     },
+     {
+      "authorId": "2113655040",
+      "name": "A. Rao"
+     },
+     {
+      "authorId": "38356166",
+      "name": "Yeming Wen"
+     },
+     {
+      "authorId": "2362367",
+      "name": "Kensen Shi"
+     },
+     {
+      "authorId": "113828976",
+      "name": "Joshua Howland"
+     },
+     {
+      "authorId": "2184744789",
+      "name": "Paige Bailey"
+     },
+     {
+      "authorId": "1754926",
+      "name": "Michele Catasta"
+     },
+     {
+      "authorId": "47407464",
+      "name": "H. Michalewski"
+     },
+     {
+      "authorId": "2636739",
+      "name": "Oleksandr Polozov"
+     },
+     {
+      "authorId": "152549864",
+      "name": "Charles Sutton"
+     }
+    ],
+    "abstract": "Computational notebooks, such as Jupyter notebooks, are interactive computing environments that are ubiquitous among data scientists to perform data wrangling and analytic tasks. To measure the performance of AI pair programmers that automatically synthesize programs for those tasks given natural language (NL) intents from users, we build ARCADE, a benchmark of 1078 code generation problems using the pandas data analysis framework in data science notebooks. ARCADE features multiple rounds of NL-to-code problems from the same notebook. It requires a model to understand rich multi-modal contexts, such as existing notebook cells and their execution states as well as previous turns of interaction. To establish a strong baseline on this challenging task, we develop PaChiNCo, a 62B code language model (LM) for Python computational notebooks, which significantly outperforms public code LMs. Finally, we explore few-shot prompting strategies to elicit better code with step-by-step decomposition and NL explanation, showing the potential to improve the diversity and explainability of model predictions. Arcade is publicly available at https://github.com/google-research/arcade-nl2code/."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f3a6115e5fb2237df938976e005468f0b18da797",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2211-15533",
+     "ArXiv": "2211.15533",
+     "DOI": "10.48550/arXiv.2211.15533",
+     "CorpusId": 254044610
+    },
+    "title": "The Stack: 3 TB of permissively licensed source code",
+    "venue": "Trans. Mach. Learn. Res.",
+    "year": 2022,
+    "citationCount": 519,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2211.15533",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2211.15533, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2192609008",
+      "name": "Denis Kocetkov"
+     },
+     {
+      "authorId": "2116277958",
+      "name": "Raymond Li"
+     },
+     {
+      "authorId": "2190281230",
+      "name": "Loubna Ben Allal"
+     },
+     {
+      "authorId": "2208883878",
+      "name": "Jia Li"
+     },
+     {
+      "authorId": "35966970",
+      "name": "Chenghao Mou"
+     },
+     {
+      "authorId": "2262249",
+      "name": "Yacine Jernite"
+     },
+     {
+      "authorId": "49501003",
+      "name": "Margaret Mitchell"
+     },
+     {
+      "authorId": "2005399190",
+      "name": "Carlos Muñoz Ferrandis"
+     },
+     {
+      "authorId": "2192608539",
+      "name": "Sean Hughes"
+     },
+     {
+      "authorId": "145662441",
+      "name": "Thomas Wolf"
+     },
+     {
+      "authorId": "3335364",
+      "name": "D. Bahdanau"
+     },
+     {
+      "authorId": "51128119",
+      "name": "Leandro von Werra"
+     },
+     {
+      "authorId": "153559313",
+      "name": "Harm de Vries"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) play an ever-increasing role in the field of Artificial Intelligence (AI)--not only for natural language processing but also for code understanding and generation. To stimulate open and responsible research on LLMs for code, we introduce The Stack, a 3.1 TB dataset consisting of permissively licensed source code in 30 programming languages. We describe how we collect the full dataset, construct a permissively licensed subset, present a data governance plan, discuss limitations, and show promising results on text2code benchmarks by training 350M-parameter decoders on different Python subsets. We find that (1) near-deduplicating the data significantly boosts performance across all experiments, and (2) it is possible to match previously reported HumanEval and MBPP performance using only permissively licensed data. We make the dataset available at https://hf.co/BigCode, provide a tool called\"Am I in The Stack\"(https://hf.co/spaces/bigcode/in-the-stack) for developers to search The Stack for copies of their code, and provide a process for code to be removed from the dataset by following the instructions at https://www.bigcode-project.org/docs/about/the-stack/."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8a4fc5f00cd4aca61e148e46a2125c3a406719f1",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2211-11501",
+     "ArXiv": "2211.11501",
+     "DOI": "10.48550/arXiv.2211.11501",
+     "CorpusId": 253734939
+    },
+    "title": "DS-1000: A Natural and Reliable Benchmark for Data Science Code Generation",
+    "venue": "International Conference on Machine Learning",
+    "year": 2022,
+    "citationCount": 647,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2211.11501",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2211.11501, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2191638875",
+      "name": "Yuhang Lai"
+     },
+     {
+      "authorId": "2279871391",
+      "name": "Cheng-Xi Li"
+     },
+     {
+      "authorId": null,
+      "name": "Yi-Ming Wang"
+     },
+     {
+      "authorId": "2146331419",
+      "name": "Tianyi Zhang"
+     },
+     {
+      "authorId": "51011000",
+      "name": "Ruiqi Zhong"
+     },
+     {
+      "authorId": "1982950",
+      "name": "Luke Zettlemoyer"
+     },
+     {
+      "authorId": "3156075",
+      "name": "S. Yih"
+     },
+     {
+      "authorId": "47070750",
+      "name": "Daniel Fried"
+     },
+     {
+      "authorId": "2128046669",
+      "name": "Si-yi Wang"
+     },
+     {
+      "authorId": "48881008",
+      "name": "Tao Yu"
+     }
+    ],
+    "abstract": "We introduce DS-1000, a code generation benchmark with a thousand data science problems spanning seven Python libraries, such as NumPy and Pandas. Compared to prior works, DS-1000 incorporates three core features. First, our problems reflect diverse, realistic, and practical use cases since we collected them from StackOverflow. Second, our automatic evaluation is highly specific (reliable) -- across all Codex-002-predicted solutions that our evaluation accept, only 1.8% of them are incorrect; we achieve this with multi-criteria metrics, checking both functional correctness by running test cases and surface-form constraints by restricting API usages or keywords. Finally, we proactively defend against memorization by slightly modifying our problems to be different from the original StackOverflow source; consequently, models cannot answer them correctly by memorizing the solutions from pre-training. The current best public system (Codex-002) achieves 43.3% accuracy, leaving ample room for improvement. We release our benchmark at https://ds1000-code-gen.github.io."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "87c5b281fa43e6f27191b20a8dd694eda1126336",
+    "externalIds": {
+     "ArXiv": "2205.14135",
+     "DBLP": "journals/corr/abs-2205-14135",
+     "DOI": "10.52202/068431-1189",
+     "CorpusId": 249151871
+    },
+    "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "venue": "Neural Information Processing Systems",
+    "year": 2022,
+    "citationCount": 5607,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2205.14135",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2205.14135, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "24593911",
+      "name": "Tri Dao"
+     },
+     {
+      "authorId": "49577833",
+      "name": "Daniel Y. Fu"
+     },
+     {
+      "authorId": "2490652",
+      "name": "Stefano Ermon"
+     },
+     {
+      "authorId": "1755572",
+      "name": "A. Rudra"
+     },
+     {
+      "authorId": "2061444681",
+      "name": "Christopher Ré"
+     }
+    ],
+    "abstract": "Transformers are slow and memory-hungry on long sequences, since the time and memory complexity of self-attention are quadratic in sequence length. Approximate attention methods have attempted to address this problem by trading off model quality to reduce the compute complexity, but often do not achieve wall-clock speedup. We argue that a missing principle is making attention algorithms IO-aware -- accounting for reads and writes between levels of GPU memory. We propose FlashAttention, an IO-aware exact attention algorithm that uses tiling to reduce the number of memory reads/writes between GPU high bandwidth memory (HBM) and GPU on-chip SRAM. We analyze the IO complexity of FlashAttention, showing that it requires fewer HBM accesses than standard attention, and is optimal for a range of SRAM sizes. We also extend FlashAttention to block-sparse attention, yielding an approximate attention algorithm that is faster than any existing approximate attention method. FlashAttention trains Transformers faster than existing baselines: 15% end-to-end wall-clock speedup on BERT-large (seq. length 512) compared to the MLPerf 1.1 training speed record, 3$\\times$ speedup on GPT-2 (seq. length 1K), and 2.4$\\times$ speedup on long-range arena (seq. length 1K-4K). FlashAttention and block-sparse FlashAttention enable longer context in Transformers, yielding higher quality models (0.7 better perplexity on GPT-2 and 6.4 points of lift on long-document classification) and entirely new capabilities: the first Transformers to achieve better-than-chance performance on the Path-X challenge (seq. length 16K, 61.4% accuracy) and Path-256 (seq. length 64K, 63.1% accuracy)."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5cbe278b65a81602a864184bbca37de91448a5f5",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2203-07814",
+     "ArXiv": "2203.07814",
+     "DOI": "10.1126/science.abq1158",
+     "CorpusId": 246527904,
+     "PubMed": "36480631"
+    },
+    "title": "Competition-level code generation with AlphaCode",
+    "venue": "Science",
+    "year": 2022,
+    "citationCount": 2629,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2203.07814",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2203.07814, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "47002813",
+      "name": "Yujia Li"
+     },
+     {
+      "authorId": "2114950020",
+      "name": "David Choi"
+     },
+     {
+      "authorId": "8270717",
+      "name": "Junyoung Chung"
+     },
+     {
+      "authorId": "1684887",
+      "name": "Nate Kushman"
+     },
+     {
+      "authorId": "4337102",
+      "name": "J. Schrittwieser"
+     },
+     {
+      "authorId": "37212795",
+      "name": "R. Leblond"
+     },
+     {
+      "authorId": null,
+      "name": "Tom Eccles"
+     },
+     {
+      "authorId": "2058168486",
+      "name": "James Keeling"
+     },
+     {
+      "authorId": "49423009",
+      "name": "Felix Gimeno"
+     },
+     {
+      "authorId": null,
+      "name": "Agustin Dal Lago"
+     },
+     {
+      "authorId": "2067208983",
+      "name": "T. Hubert"
+     },
+     {
+      "authorId": "2070068655",
+      "name": "Peter Choy"
+     },
+     {
+      "authorId": null,
+      "name": "Cyprien de Masson d'Autume"
+     },
+     {
+      "authorId": "2256699276",
+      "name": "Igor Babuschkin"
+     },
+     {
+      "authorId": "1425082935",
+      "name": "Xin-Yun Chen"
+     },
+     {
+      "authorId": "2421691",
+      "name": "Po-Sen Huang"
+     },
+     {
+      "authorId": "1851564",
+      "name": "Johannes Welbl"
+     },
+     {
+      "authorId": "2071666",
+      "name": "Sven Gowal"
+     },
+     {
+      "authorId": "2300353084",
+      "name": "Alexey Cherepanov"
+     },
+     {
+      "authorId": "2065370007",
+      "name": "James Molloy"
+     },
+     {
+      "authorId": "3187297",
+      "name": "D. Mankowitz"
+     },
+     {
+      "authorId": null,
+      "name": "Esme Sutherland Robson"
+     },
+     {
+      "authorId": "143967473",
+      "name": "Pushmeet Kohli"
+     },
+     {
+      "authorId": "1737568",
+      "name": "N. de Freitas"
+     },
+     {
+      "authorId": "2645384",
+      "name": "K. Kavukcuoglu"
+     },
+     {
+      "authorId": "1689108",
+      "name": "O. Vinyals"
+     }
+    ],
+    "abstract": "Programming is a powerful and ubiquitous problem-solving tool. Systems that can assist programmers or even generate programs themselves could make programming more productive and accessible. Recent transformer-based neural network models show impressive code generation abilities yet still perform poorly on more complex tasks requiring problem-solving skills, such as competitive programming problems. Here, we introduce AlphaCode, a system for code generation that achieved an average ranking in the top 54.3% in simulated evaluations on recent programming competitions on the Codeforces platform. AlphaCode solves problems by generating millions of diverse programs using specially trained transformer-based networks and then filtering and clustering those programs to a maximum of just 10 submissions. This result marks the first time an artificial intelligence system has performed competitively in programming competitions. Description Machine learning systems can program too Computer programming competitions are popular tests among programmers that require critical thinking informed by experience and creating solutions to unforeseen problems, both of which are key aspects of human intelligence but challenging to mimic by machine learning models. Using self-supervised learning and an encoder-decoder transformer architecture, Li et al. developed AlphaCode, a deep-learning model that can achieve approximately human-level performance on the Codeforces platform, which regularly hosts these competitions and attracts numerous participants worldwide (see the Perspective by Kolter). The development of such coding platforms could have a huge impact on programmers’ productivity. It may even change the culture of programming by shifting human work to formulating problems, with machine learning being the main one responsible for generating and executing codes. —YS Modern machine learning systems can achieve average human-level performance in popular competitive programming contests."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4ac782a4d5db8ef988d2e6f4a24dda0db027c4d5",
+    "externalIds": {
+     "DBLP": "conf/hotchips/Knowles21",
+     "DOI": "10.1109/HCS52781.2021.9567075",
+     "CorpusId": 239041029
+    },
+    "title": "Graphcore",
+    "venue": "IEEE Hot Chips Symposium",
+    "year": 2021,
+    "citationCount": 118,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/HCS52781.2021.9567075?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/HCS52781.2021.9567075, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "153765887",
+      "name": "S. Knowles"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "acbdbf49f9bc3f151b93d9ca9a06009f4f6eb269",
+    "externalIds": {
+     "ArXiv": "2107.03374",
+     "DBLP": "journals/corr/abs-2107-03374",
+     "CorpusId": 235755472
+    },
+    "title": "Evaluating Large Language Models Trained on Code",
+    "venue": "arXiv.org",
+    "year": 2021,
+    "citationCount": 12206,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2107.03374, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2108828435",
+      "name": "Mark Chen"
+     },
+     {
+      "authorId": "2065005836",
+      "name": "Jerry Tworek"
+     },
+     {
+      "authorId": "35450887",
+      "name": "Heewoo Jun"
+     },
+     {
+      "authorId": "153930486",
+      "name": "Qiming Yuan"
+     },
+     {
+      "authorId": "1463773776",
+      "name": "Henrique Pondé de Oliveira Pinto"
+     },
+     {
+      "authorId": "2053807409",
+      "name": "J. Kaplan"
+     },
+     {
+      "authorId": "144632352",
+      "name": "Harrison Edwards"
+     },
+     {
+      "authorId": "2311887305",
+      "name": "Yuri Burda"
+     },
+     {
+      "authorId": "2117706920",
+      "name": "Nicholas Joseph"
+     },
+     {
+      "authorId": "2065151121",
+      "name": "Greg Brockman"
+     },
+     {
+      "authorId": "2064770039",
+      "name": "Alex Ray"
+     },
+     {
+      "authorId": "41158993",
+      "name": "Raul Puri"
+     },
+     {
+      "authorId": "2064404342",
+      "name": "G. Krueger"
+     },
+     {
+      "authorId": "2136008481",
+      "name": "Michael Petrov"
+     },
+     {
+      "authorId": "2103414",
+      "name": "H. Khlaaf"
+     },
+     {
+      "authorId": "144864359",
+      "name": "G. Sastry"
+     },
+     {
+      "authorId": "2051714782",
+      "name": "Pamela Mishkin"
+     },
+     {
+      "authorId": "1466431052",
+      "name": "Brooke Chan"
+     },
+     {
+      "authorId": "145565184",
+      "name": "Scott Gray"
+     },
+     {
+      "authorId": "39849748",
+      "name": "Nick Ryder"
+     },
+     {
+      "authorId": "2068123790",
+      "name": "Mikhail Pavlov"
+     },
+     {
+      "authorId": "146162186",
+      "name": "Alethea Power"
+     },
+     {
+      "authorId": "40527594",
+      "name": "Lukasz Kaiser"
+     },
+     {
+      "authorId": "2275251620",
+      "name": "Mo Bavarian"
+     },
+     {
+      "authorId": "2059411355",
+      "name": "Clemens Winter"
+     },
+     {
+      "authorId": "2275252092",
+      "name": "P. Tillet"
+     },
+     {
+      "authorId": "9927844",
+      "name": "F. Such"
+     },
+     {
+      "authorId": "80876468",
+      "name": "D. Cummings"
+     },
+     {
+      "authorId": "3407285",
+      "name": "Matthias Plappert"
+     },
+     {
+      "authorId": "2117714459",
+      "name": "Fotios Chantzis"
+     },
+     {
+      "authorId": "2057742918",
+      "name": "Elizabeth Barnes"
+     },
+     {
+      "authorId": "1404060687",
+      "name": "A. Herbert-Voss"
+     },
+     {
+      "authorId": "39121861",
+      "name": "W. H. Guss"
+     },
+     {
+      "authorId": "38967461",
+      "name": "Alex Nichol"
+     },
+     {
+      "authorId": "34800652",
+      "name": "A. Paino"
+     },
+     {
+      "authorId": "145950540",
+      "name": "N. Tezak"
+     },
+     {
+      "authorId": "2275750817",
+      "name": "Jie Tang"
+     },
+     {
+      "authorId": "2256699302",
+      "name": "Igor Babuschkin"
+     },
+     {
+      "authorId": "2054519183",
+      "name": "S. Balaji"
+     },
+     {
+      "authorId": "150298413",
+      "name": "Shantanu Jain"
+     },
+     {
+      "authorId": "2331855884",
+      "name": "William Saunders"
+     },
+     {
+      "authorId": "144239765",
+      "name": "Christopher Hesse"
+     },
+     {
+      "authorId": "153480842",
+      "name": "A. Carr"
+     },
+     {
+      "authorId": "2990741",
+      "name": "Jan Leike"
+     },
+     {
+      "authorId": "3381809",
+      "name": "Joshua Achiam"
+     },
+     {
+      "authorId": "40055795",
+      "name": "Vedant Misra"
+     },
+     {
+      "authorId": "1404556973",
+      "name": "Evan Morikawa"
+     },
+     {
+      "authorId": "38909097",
+      "name": "A. Radford"
+     },
+     {
+      "authorId": "3555117",
+      "name": "M. Knight"
+     },
+     {
+      "authorId": "35167962",
+      "name": "Miles Brundage"
+     },
+     {
+      "authorId": "2117715631",
+      "name": "M. Murati"
+     },
+     {
+      "authorId": "2059169400",
+      "name": "Katie Mayer"
+     },
+     {
+      "authorId": "2930640",
+      "name": "Peter Welinder"
+     },
+     {
+      "authorId": "39593364",
+      "name": "Bob McGrew"
+     },
+     {
+      "authorId": "2698777",
+      "name": "D. Amodei"
+     },
+     {
+      "authorId": "52238703",
+      "name": "Sam McCandlish"
+     },
+     {
+      "authorId": "1701686",
+      "name": "I. Sutskever"
+     },
+     {
+      "authorId": "2563432",
+      "name": "W. Zaremba"
+     }
+    ],
+    "abstract": "We introduce Codex, a GPT language model fine-tuned on publicly available code from GitHub, and study its Python code-writing capabilities. A distinct production version of Codex powers GitHub Copilot. On HumanEval, a new evaluation set we release to measure functional correctness for synthesizing programs from docstrings, our model solves 28.8% of the problems, while GPT-3 solves 0% and GPT-J solves 11.4%. Furthermore, we find that repeated sampling from the model is a surprisingly effective strategy for producing working solutions to difficult prompts. Using this method, we solve 70.2% of our problems with 100 samples per problem. Careful investigation of our model reveals its limitations, including difficulty with docstrings describing long chains of operations and with binding operations to variables. Finally, we discuss the potential broader impacts of deploying powerful code generation technologies, covering safety, security, and economics."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7e5709d81558d3ef4265de29ea75931afeb1f2dd",
+    "externalIds": {
+     "ArXiv": "2009.06732",
+     "DBLP": "journals/csur/TayDBM23",
+     "MAG": "3085139254",
+     "DOI": "10.1145/3530811",
+     "CorpusId": 221702858
+    },
+    "title": "Efficient Transformers: A Survey",
+    "venue": "ACM Computing Surveys",
+    "year": 2020,
+    "citationCount": 1713,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3530811",
+     "status": "HYBRID",
+     "license": "CCBYND",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2009.06732, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "144447820",
+      "name": "Yi Tay"
+     },
+     {
+      "authorId": "3226635",
+      "name": "Mostafa Dehghani"
+     },
+     {
+      "authorId": "11774695",
+      "name": "Dara Bahri"
+     },
+     {
+      "authorId": "1680617",
+      "name": "Donald Metzler"
+     }
+    ],
+    "abstract": "Transformer model architectures have garnered immense interest lately due to their effectiveness across a range of domains like language, vision, and reinforcement learning. In the field of natural language processing for example, Transformers have become an indispensable staple in the modern deep learning stack. Recently, a dizzying number of “X-former” models have been proposed—Reformer, Linformer, Performer, Longformer, to name a few—which improve upon the original Transformer architecture, many of which make improvements around computational and memory efficiency. With the aim of helping the avid researcher navigate this flurry, this article characterizes a large and thoughtful selection of recent efficiency-flavored “X-former” models, providing an organized and comprehensive overview of existing work and models across multiple domains."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "661d142c23cb2a3207d5f1ba2ac7ff61f2d4fb2f",
+    "externalIds": {
+     "MAG": "2954698171",
+     "DBLP": "conf/pldi/TilletKC19",
+     "DOI": "10.1145/3315508.3329973",
+     "CorpusId": 184488182
+    },
+    "title": "Triton: an intermediate language and compiler for tiled neural network computations",
+    "venue": "MAPL@PLDI",
+    "year": 2019,
+    "citationCount": 1004,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3315508.3329973?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3315508.3329973, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2365256215",
+      "name": "Philippe Tillet"
+     },
+     {
+      "authorId": "2105859614",
+      "name": "Hsiang-Tsung Kung"
+     },
+     {
+      "authorId": "2042941",
+      "name": "David D. Cox"
+     }
+    ],
+    "abstract": "The validation and deployment of novel research ideas in the field of Deep Learning is often limited by the availability of efficient compute kernels for certain basic primitives. In particular, operations that cannot leverage existing vendor libraries (e.g., cuBLAS, cuDNN) are at risk of facing poor device utilization unless custom implementations are written by experts – usually at the expense of portability. For this reason, the development of new programming abstractions for specifying custom Deep Learning workloads at a minimal performance cost has become crucial. We present Triton, a language and compiler centered around the concept of tile, i.e., statically shaped multi-dimensional sub-arrays. Our approach revolves around (1) a C-based language and an LLVM-based intermediate representation (IR) for expressing tensor programs in terms of operations on parametric tile variables and (2) a set of novel tile-level optimization passes for compiling these programs into efficient GPU code. We demonstrate how Triton can be used to build portable implementations of matrix multiplication and convolution kernels on par with hand-tuned vendor libraries (cuBLAS / cuDNN), or for efficiently implementing recent research ideas such as shift convolutions."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "204e3073870fae3d05bcbc2f6a8e263d9b72e776",
+    "externalIds": {
+     "MAG": "2626778328",
+     "DBLP": "journals/corr/VaswaniSPUJGKP17",
+     "ArXiv": "1706.03762",
+     "CorpusId": 13756489
+    },
+    "title": "Attention is All you Need",
+    "venue": "Neural Information Processing Systems",
+    "year": 2017,
+    "citationCount": 197352,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1706.03762, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "40348417",
+      "name": "Ashish Vaswani"
+     },
+     {
+      "authorId": "1846258",
+      "name": "Noam Shazeer"
+     },
+     {
+      "authorId": "3877127",
+      "name": "N. Parmar"
+     },
+     {
+      "authorId": "39328010",
+      "name": "J. Uszkoreit"
+     },
+     {
+      "authorId": "145024664",
+      "name": "Llion Jones"
+     },
+     {
+      "authorId": "19177000",
+      "name": "Aidan N. Gomez"
+     },
+     {
+      "authorId": "40527594",
+      "name": "Lukasz Kaiser"
+     },
+     {
+      "authorId": "3443442",
+      "name": "I. Polosukhin"
+     }
+    ],
+    "abstract": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles by over 2 BLEU. On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature. We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "51642f6702ed1fe24450d1271302b8bf54c3257a",
+    "externalIds": {
+     "DBLP": "conf/icml/Wen0FLXTZHDL0ZC22",
+     "CorpusId": 250360888
+    },
+    "title": "BabelTower: Learning to Auto-parallelized Program Translation",
+    "venue": "International Conference on Machine Learning",
+    "year": 2022,
+    "citationCount": 34,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "1742399798",
+      "name": "Yuanbo Wen"
+     },
+     {
+      "authorId": "145461472",
+      "name": "Qi Guo"
+     },
+     {
+      "authorId": "2113771627",
+      "name": "Qiang Fu"
+     },
+     {
+      "authorId": "2108795381",
+      "name": "Xia-Qing Li"
+     },
+     {
+      "authorId": "2142437913",
+      "name": "Jianxing Xu"
+     },
+     {
+      "authorId": "2175459091",
+      "name": "Yanlin Tang"
+     },
+     {
+      "authorId": "46317288",
+      "name": "Yongwei Zhao"
+     },
+     {
+      "authorId": "2110048577",
+      "name": "Xin Hu"
+     },
+     {
+      "authorId": "1678776",
+      "name": "Zi-Dong Du"
+     },
+     {
+      "authorId": "3353457",
+      "name": "Ling Li"
+     },
+     {
+      "authorId": "2144446650",
+      "name": "Chao Wang"
+     },
+     {
+      "authorId": "8453780",
+      "name": "Xue-Hai Zhou"
+     },
+     {
+      "authorId": "7377735",
+      "name": "Yun-Ji Chen"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Cerebras wafer-scale engine wse architecture",
+    "venue": "cerebras",
+    "year": 2021,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Apple ml compute framework (mlx)",
+    "venue": "developer",
+    "year": 2020,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a18345585ac56d70b3bd94d8cdec89e2901acda8",
+    "externalIds": {
+     "DOI": "10.1007/978-1-4842-5896-5_4",
+     "CorpusId": 240903059
+    },
+    "title": "Cache",
+    "venue": "Webpack for Beginners",
+    "year": 2020,
+    "citationCount": 50,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-1-4842-5896-5_4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-1-4842-5896-5_4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2063061184",
+      "name": "Mohamed Bouzid"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Nvidia A100 tensor core GPU architecture",
+    "venue": "NVIDIA",
+    "year": 2020,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Pytorch: An imperative style",
+    "venue": "",
+    "year": 2019,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Cuda templates for linear algebra subroutines",
+    "venue": "/",
+    "year": 2017,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "cudnn: Gpu-accelerated library for deep neural networks",
+    "venue": "NVIDIA",
+    "year": 2014,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "26efae4cbb1d1f624af7eb6383f86d61704553c1",
+    "externalIds": {
+     "DOI": "10.1007/978-0-387-39940-9_657",
+     "CorpusId": 34301250
+    },
+    "title": "Memory Hierarchy",
+    "venue": "Encyclopedia of Database Systems",
+    "year": 2009,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-0-387-39940-9_657?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-0-387-39940-9_657, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2572880",
+      "name": "Donald J. Hatfield"
+     },
+     {
+      "authorId": "145774121",
+      "name": "Jeanette Gerald"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ab7790485f26ce65f9d83dd700c43e49058bdd2b",
+    "externalIds": {
+     "MAG": "2318848039",
+     "DOI": "10.2307/2268810",
+     "CorpusId": 73712
+    },
+    "title": "On Computable Numbers, with an Application to the Entscheidungsproblem.",
+    "venue": "",
+    "year": 1937,
+    "citationCount": 8516,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/2268810?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/2268810, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2060113000",
+      "name": "A. Church"
+     },
+     {
+      "authorId": "2079681794",
+      "name": "A. Turing"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Performance We compare the wall-clock execution time of Model against ModelNew using repeated trials to account for timing variations",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Fla: A triton-based library for hardware-efficient implementations of linear attention mechanism",
+    "venue": "github",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "unchanged. You may replace multiple operators with custom implementations (cid:44) → , consider",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Memory Bandwidth",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "of GPUs across different models and levels",
+    "venue": "2",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "You have complete freedom to choose the set of operators you want to (cid:44) → replace",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "make the decision to replace some operators with custom CUDA kernels and (cid:44) → leave others",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Self-Improving Foundation Models",
+    "venue": "ICLR",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": ": Simple, fast, and adorable",
+    "venue": "Thunderkittens",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Shared Memory: Shared memory is a memory space that can be accessed by (cid:44) → all threads in a thread block",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "FlexAttention: The flexibility of PyTorch with the performance of FlashAttention",
+    "venue": "pytorch.org/blog/ flexattention/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

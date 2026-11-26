@@ -1,0 +1,21 @@
+[PASS] align_valid
+[PASS] align_invalid_pow2
+[PASS] align_invalid_word
+[PASS] zero_malloc
+[PASS] zero_realloc
+[PASS] free_null
+[PASS] realloc_null
+AUDIT_FAIL realloc_preserve: aligned_alloc failed
+[FAIL] realloc_preserve
+[PASS] realloc_atomic
+[PASS] coalesce_orders
+[PASS] coalesce_aligned
+[PASS] oom_canary
+[PASS] init_reset
+[PASS] random_1001
+[PASS] random_1002
+[PASS] random_1003
+[PASS] random_1007
+[PASS] random_1009
+1 AUDIT TEST(S) FAILED
+

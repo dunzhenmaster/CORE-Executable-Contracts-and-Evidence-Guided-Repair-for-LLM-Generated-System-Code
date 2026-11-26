@@ -1,0 +1,201 @@
+{"seed": 1, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 2, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 3, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 4, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 34}
+{"seed": 5, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 45}
+{"seed": 6, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 44}
+{"seed": 7, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 40}
+{"seed": 8, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 9, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 10, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 45}
+{"seed": 11, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 39}
+{"seed": 12, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 13, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 39}
+{"seed": 14, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 15, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 32}
+{"seed": 16, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 39}
+{"seed": 17, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 44}
+{"seed": 18, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 34}
+{"seed": 19, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 44}
+{"seed": 20, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 21, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 35}
+{"seed": 22, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 23, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 37}
+{"seed": 24, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 42}
+{"seed": 25, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 37}
+{"seed": 26, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 27, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 44}
+{"seed": 28, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 32}
+{"seed": 29, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 30, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 44}
+{"seed": 31, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 32, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 33, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 34, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 42}
+{"seed": 35, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 44}
+{"seed": 36, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 37, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 44}
+{"seed": 38, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 42}
+{"seed": 39, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 32}
+{"seed": 40, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 37}
+{"seed": 41, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 42, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 43, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 44, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 37}
+{"seed": 45, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 46, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 34}
+{"seed": 47, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 40}
+{"seed": 48, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 45}
+{"seed": 49, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 50, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 40}
+{"seed": 51, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 32}
+{"seed": 52, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 39}
+{"seed": 53, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 54, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 34}
+{"seed": 55, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 32}
+{"seed": 56, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 45}
+{"seed": 57, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 32}
+{"seed": 58, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 42}
+{"seed": 59, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 60, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 61, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 62, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 63, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 39}
+{"seed": 64, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 40}
+{"seed": 65, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 66, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 67, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 34}
+{"seed": 68, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 44}
+{"seed": 69, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 42}
+{"seed": 70, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 34}
+{"seed": 71, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 72, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 73, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 40}
+{"seed": 74, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 75, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 76, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 77, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 37}
+{"seed": 78, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 35}
+{"seed": 79, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 32}
+{"seed": 80, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 39}
+{"seed": 81, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 45}
+{"seed": 82, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 83, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 84, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 85, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 86, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 35}
+{"seed": 87, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 88, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 89, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 90, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 35}
+{"seed": 91, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 92, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 40}
+{"seed": 93, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 94, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 44}
+{"seed": 95, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 96, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 97, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 98, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 99, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 37}
+{"seed": 100, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 34}
+{"seed": 101, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 44}
+{"seed": 102, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 103, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 44}
+{"seed": 104, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 105, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 42}
+{"seed": 106, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 107, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 34}
+{"seed": 108, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 34}
+{"seed": 109, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 40}
+{"seed": 110, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 111, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 34}
+{"seed": 112, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 40}
+{"seed": 113, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 114, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 35}
+{"seed": 115, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 39}
+{"seed": 116, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 117, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 118, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 119, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 120, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 121, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 35}
+{"seed": 122, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 123, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 34}
+{"seed": 124, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 37}
+{"seed": 125, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 35}
+{"seed": 126, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 127, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 32}
+{"seed": 128, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 129, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 130, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 45}
+{"seed": 131, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 132, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 37}
+{"seed": 133, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 40}
+{"seed": 134, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 37}
+{"seed": 135, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 44}
+{"seed": 136, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 137, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 138, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 139, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 35}
+{"seed": 140, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 34}
+{"seed": 141, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 142, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 143, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 32}
+{"seed": 144, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 39}
+{"seed": 145, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 146, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 147, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 44}
+{"seed": 148, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 39}
+{"seed": 149, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 150, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 37}
+{"seed": 151, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 152, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 153, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 40}
+{"seed": 154, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 34}
+{"seed": 155, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 45}
+{"seed": 156, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 157, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 42}
+{"seed": 158, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 42}
+{"seed": 159, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 160, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 161, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 42}
+{"seed": 162, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 34}
+{"seed": 163, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 164, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 34}
+{"seed": 165, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 166, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 34}
+{"seed": 167, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 34}
+{"seed": 168, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 44}
+{"seed": 169, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 39}
+{"seed": 170, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 39}
+{"seed": 171, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 172, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 39}
+{"seed": 173, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 174, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 175, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 176, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 32}
+{"seed": 177, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 34}
+{"seed": 178, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 35}
+{"seed": 179, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 32}
+{"seed": 180, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 34}
+{"seed": 181, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 182, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 183, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 184, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 39}
+{"seed": 185, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 35}
+{"seed": 186, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 187, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 39}
+{"seed": 188, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 189, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 190, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 34}
+{"seed": 191, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 192, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 38}
+{"seed": 193, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 194, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 43}
+{"seed": 195, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 44}
+{"seed": 196, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 42}
+{"seed": 197, "violations": ["lock 0: handoff owner 2, contract requires 0", "lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting", "t1 woke without a signal after it started waiting"], "steps": 42}
+{"seed": 198, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 33}
+{"seed": 199, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 40}
+{"seed": 200, "violations": ["lock 0: handoff owner 2, contract requires 0", "t0 woke without a signal after it started waiting"], "steps": 32}
+{"summary": {"seeds": 200, "failing_seeds": 200}}

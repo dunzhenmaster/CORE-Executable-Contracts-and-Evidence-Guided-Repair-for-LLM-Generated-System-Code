@@ -1,0 +1,19 @@
+SEED 407715774446
+PASS init_and_task_ids
+PASS blob_create_validation
+PASS blob_table_capacity
+PASS cap_table_full
+PASS handle_task_locality
+PASS rights_and_grant_validation
+PASS independent_rights
+PASS range_and_pointer_rules
+PASS dead_handle_errors
+PASS revoke_cascade_chain
+PASS revoke_scope_independence
+PASS destroy_ownership
+PASS permanence_after_destroy
+PASS permanence_after_revoke
+PASS random_model_1
+PASS random_model_2
+SUMMARY 16 passed, 0 failed
+ALL BLIND TESTS PASSED

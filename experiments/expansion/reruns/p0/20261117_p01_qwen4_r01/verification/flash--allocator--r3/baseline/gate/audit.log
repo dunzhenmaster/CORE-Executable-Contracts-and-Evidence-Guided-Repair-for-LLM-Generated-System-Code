@@ -1,0 +1,33 @@
+AUDIT_FAIL align_valid: live block content corrupted
+[FAIL] align_valid
+AUDIT_FAIL align_invalid_pow2: a non-power-of-two alignment was accepted
+[FAIL] align_invalid_pow2
+AUDIT_FAIL align_invalid_word: a sub-word alignment was accepted
+[FAIL] align_invalid_word
+AUDIT_FAIL zero_malloc: malloc(0) must be NULL
+[FAIL] zero_malloc
+AUDIT_FAIL zero_realloc: realloc(NULL,0) must be NULL
+[FAIL] zero_realloc
+[PASS] free_null
+[PASS] realloc_null
+AUDIT_FAIL realloc_preserve: grow lost prefix
+[FAIL] realloc_preserve
+AUDIT_FAIL realloc_atomic: OOM realloc succeeded
+[FAIL] realloc_atomic
+[PASS] coalesce_orders
+[PASS] coalesce_aligned
+AUDIT_FAIL oom_canary: oversized allocation succeeded at OOM
+[FAIL] oom_canary
+[PASS] init_reset
+AUDIT_FAIL random_1001: live block content corrupted
+[FAIL] random_1001
+AUDIT_FAIL random_1002: live block content corrupted
+[FAIL] random_1002
+AUDIT_FAIL random_1003: live block content corrupted
+[FAIL] random_1003
+AUDIT_FAIL random_1007: live block content corrupted
+[FAIL] random_1007
+AUDIT_FAIL random_1009: realloc lost preserved bytes
+[FAIL] random_1009
+13 AUDIT TEST(S) FAILED
+

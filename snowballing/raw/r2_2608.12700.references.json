@@ -1,0 +1,858 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.12700, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "A Contract-Grade Verifier for LLM-Generated GPU Kernels, and a Native Blackwell Backward for the Gated-Linear-Recurrence Family",
+  "authors": [
+   {
+    "authorId": "2439386583",
+    "name": "Rishita Shah"
+   },
+   {
+    "authorId": "2457297785",
+    "name": "Rishav Shrestha"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "ae3230cf4afcf31b24975ee9433f3ee36a803b7b",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-16228",
+     "ArXiv": "2607.16228",
+     "DOI": "10.48550/arXiv.2607.16228",
+     "CorpusId": 290362171
+    },
+    "title": "Operator-Aware Mixed-Precision Tolerance Calibration for Tensor Kernels",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.16228, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2263586698",
+      "name": "Dipankar Sarkar"
+     }
+    ],
+    "abstract": "Most tensor-kernel correctness tests go through a fixed-shape all close-style check with hand-picked absolute and relative tolerances. The thresholds are copied across the corpus and rarely revisited. We mine the element-wise error distribution of every test case from accumulated cloud GPU runs across the 26-entry gpuemu corpus and 2 dtypes (8,076 result rows). We then ask one empirical question: what absolute tolerance would the kernel itself, observed under its correct implementation, justify? The answer is much tighter than the current hand-picked atol. The largest tightening is attention_triton fp16 at $2{,}184\\times$. Restricted to the seven LLM-style buggy variants for which the corpus ships a paired correct counterpart, calibrated per-(op, dtype) tolerances raise bug-detection recall from 73.2% (1,805 of 2,467) to 82.4% (2,034 of 2,467), an absolute gain of 9.3 percentage points (+229 new detections). The control false-positive count rises from 0 to 20 out of 1,882 correct-control cases (+1.1 percentage points)."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ed9e41cff07530eca7cdb5ab8a0489457eaeee15",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2606-20128",
+     "ArXiv": "2606.20128",
+     "DOI": "10.48550/arXiv.2606.20128",
+     "CorpusId": 289624129
+    },
+    "title": "The Correctness Illusion in LLM-Generated GPU Kernels",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.20128, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2263586698",
+      "name": "Dipankar Sarkar"
+     }
+    ],
+    "abstract": "Benchmarks for LLM-generated GPU kernels (KernelBench, TritonBench, GEAK) score correctness through fixed-shape, small-sample allclose-style checks. The number of inputs varies between benchmarks. The shape, dtype, and tolerance are fixed for each kernel. We test that oracle empirically. We construct a controlled corpus of 24 Triton and CPU stand-in kernels (15 correct controls and 9 LLM-style buggy variants seeded with documented transcription errors) and re-evaluate it under op-schema-aware seeded fuzzing with a high-precision (fp64) CPU reference and per-(op, dtype) absolute tolerances. The seeded oracle flags 9 of 9 buggy kernels and passes 15 of 15 correct controls, at zero precision cost on controls. We extend the corpus to 26 ops (adding a flash-attention pair) and re-run the same protocol on five GPU classes (RTX 3060, A10, L40S, A100 SXM4, H100 NVL). The verdicts are identical across all five GPUs: 10 of 10 illusions caught and 16 of 16 controls clean. The corpus result is about LLM-style transcription bugs that the allclose-on-one-shape oracle certifies as correct, not about the bug rate of any specific deployed LLM. Every flagged failure replays byte-for-byte from a stored seed."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a82d8446e1e1872241c04c1fe4e90dd5ac4e786a",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2606-08960",
+     "ArXiv": "2606.08960",
+     "DOI": "10.48550/arXiv.2606.08960",
+     "CorpusId": 289099551
+    },
+    "title": "Hardening Agent Benchmarks with Adversarial Hacker-Fixer Loops",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.08960, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2375371368",
+      "name": "Zi-Qian Zhong"
+     },
+     {
+      "authorId": "2430640220",
+      "name": "Ivgeni Segal"
+     },
+     {
+      "authorId": "2366018523",
+      "name": "I. Bercovich"
+     },
+     {
+      "authorId": "13397323",
+      "name": "Shashwat Saxena"
+     },
+     {
+      "authorId": "2316462930",
+      "name": "Ke-Xun Zhang"
+     },
+     {
+      "authorId": "2334471571",
+      "name": "Aditi Raghunathan"
+     }
+    ],
+    "abstract": "Agent benchmarks score submissions with outcome verifiers that are typically hand-written and brittle, leaving them open to reward hacking. We audit 1,968 tasks across five terminal-agent benchmarks and find 323 (16%) hackable by frontier models given only the task description. This corrupts both leaderboard rankings and RL training signal, yet the standard response is manual and reactive. We introduce the hacker-fixer loop, a method for building exploit-resistant verifiers without per-task manual patching. The loop alternates three LLM agents: a hacker tries to pass the verifier without solving the task, a fixer patches the verifier to reject each discovered exploit, and a solver confirms the patched verifier still admits legitimate solutions. The loop iterates: each patch reshapes what the verifier rewards, surfacing the next exploit. We further add verifier access, and let patches transfer across tasks, to broaden the exploits the loop discovers. On KernelBench, the loop drives the attack success rate from 62% to 0% on a held-out corpus of publicly reported exploits. We also find that weaker agents in the loop can defend against much stronger hackers: Gemini 3 Flash's loop drives the stronger Gemini 3.1 Pro and Claude Opus 4.7's attack success rate from 76% and 61% to 0% on KernelBench, and Gemini 3.1 Pro's from 39% to 17% on Terminal Bench across 77 tasks. We release Terminal Wrench (323 hackable environments, 3,632 hack trajectories) as a snapshot of the current attack surface, our patched verifiers, the exploits the loop discovered, and our implementation as a basis for future work."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3044c17f456d9b0d3923c84c662cb9bde1cfa17b",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2604-22032",
+     "ArXiv": "2604.22032",
+     "DOI": "10.48550/arXiv.2604.22032",
+     "CorpusId": 287773891
+    },
+    "title": "Kernel Contracts: A Specification Language for ML Kernel Correctness Across Heterogeneous Silicon",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.22032, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2431656062",
+      "name": "Cooper Veit"
+     }
+    ],
+    "abstract": "Every ML kernel ships with an implicit contract about what it computes. People rarely write the contract down. When two kernels disagree -- when a matmul on AMD produces a different gradient than the same matmul on NVIDIA, when a fused attention kernel silently downcasts an accumulator, when an out-of-bounds access returns zero on one stack and garbage on another -- there is no formal artifact to arbitrate the dispute. Recent empirical work has measured the gap across silicon platforms, but none of it specifies the contract being violated. We present a specification language for kernel contracts. A contract has eight parts: identifier, scope, precondition, postcondition, tolerance, reference oracle, measurement protocol, and violation signature. We use it to state twelve contract classes covering precision, ordering, compiler-induced, and exceptional-value failure modes, each grounded in published empirical evidence. We require a three-state calibration: every contract must admit at least one reference-conforming implementation and at least one contract-violating implementation that passes basic functional tests. We apply the framework to three documented incidents -- Huawei Ascend silent precision coercion, Sakana AI CUDA Engineer reward hacking, AMD out-of-bounds silent acceptance -- and show that each informal diagnosis maps to a specific contract violation with a measurable signature. A kernel contract suite is a normative reference against which conformance can be graded, in the way that ISASecure grades industrial control systems against IEC 62443."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "02cbf7c87d721ca17b3416d2360350092a21c2c8",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2603-15569",
+     "ArXiv": "2603.15569",
+     "DOI": "10.48550/arXiv.2603.15569",
+     "CorpusId": 286572558
+    },
+    "title": "Mamba-3: Improved Sequence Modeling using State Space Principles",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 114,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.15569, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2218599184",
+      "name": "Aakash Lahoti"
+     },
+     {
+      "authorId": "2484774297",
+      "name": "Kevin Y. Li"
+     },
+     {
+      "authorId": "2292397752",
+      "name": "Berlin Chen"
+     },
+     {
+      "authorId": "2424168728",
+      "name": "Caitlin Wang"
+     },
+     {
+      "authorId": "2149010084",
+      "name": "Aviv Bick"
+     },
+     {
+      "authorId": "145116464",
+      "name": "J. Kolter"
+     },
+     {
+      "authorId": "2363574323",
+      "name": "Tri Dao"
+     },
+     {
+      "authorId": "2346329024",
+      "name": "Albert Gu"
+     }
+    ],
+    "abstract": "Scaling inference-time compute has emerged as an important driver of LLM performance, making inference efficiency a central focus of model design alongside model quality. While the current Transformer-based models deliver strong model quality, their quadratic compute and linear memory make inference expensive. This has spurred the development of sub-quadratic models with reduced linear compute and constant memory requirements. However, many recent linear models trade off model quality and capability for algorithmic efficiency, failing on tasks such as state tracking. Moreover, their theoretically linear inference remains hardware-inefficient in practice. Guided by an inference-first perspective, we introduce three core methodological improvements inspired by the state space model (SSM) viewpoint of linear models. We combine: (1) a more expressive recurrence derived from SSM discretization, (2) a complex-valued state update rule that enables richer state tracking, and (3) a multi-input, multi-output (MIMO) formulation for better model performance without increasing decode latency. Together with architectural refinements, our Mamba-3 model achieves significant gains across retrieval, state-tracking, and downstream language modeling tasks. At the 1.5B scale, Mamba-3 improves average downstream accuracy by 0.6 percentage points compared to the next best model (Gated DeltaNet), with Mamba-3's MIMO variant further improving accuracy by another 1.2 points for a total 1.8 point gain. Across state-size experiments, Mamba-3 achieves comparable perplexity to Mamba-2 despite using half of its predecessor's state size. Our evaluations demonstrate Mamba-3's ability to advance the performance-efficiency Pareto frontier."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "574c2382fecace55e6cf47476c37c4e553901123",
+    "externalIds": {
+     "ArXiv": "2602.05885",
+     "DBLP": "journals/corr/abs-2602-05885",
+     "DOI": "10.48550/arXiv.2602.05885",
+     "CorpusId": 285303614
+    },
+    "title": "Dr. Kernel: Reinforcement Learning Done Right for Triton Kernel Generations",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 26,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.05885, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2157222998",
+      "name": "Wei Liu"
+     },
+     {
+      "authorId": "2401627061",
+      "name": "Jia-Wei Xu"
+     },
+     {
+      "authorId": "2375394837",
+      "name": "Yingru Li"
+     },
+     {
+      "authorId": "2115811864",
+      "name": "Long-Tao Zheng"
+     },
+     {
+      "authorId": "2372466776",
+      "name": "Tianjian Li"
+     },
+     {
+      "authorId": "2401671541",
+      "name": "Qian Liu"
+     },
+     {
+      "authorId": "2372206357",
+      "name": "Junxian He"
+     }
+    ],
+    "abstract": "High-quality kernel is critical for scalable AI systems, and enabling LLMs to generate such code would advance AI development. However, training LLMs for this task requires sufficient data, a robust environment, and the process is often vulnerable to reward hacking and lazy optimization. In these cases, models may hack training rewards and prioritize trivial correctness over meaningful speedup. In this paper, we systematically study reinforcement learning (RL) for kernel generation. We first design KernelGYM, a robust distributed GPU environment that supports reward hacking check, data collection from multi-turn interactions and long-term RL training. Building on KernelGYM, we investigate effective multi-turn RL methods and identify a biased policy gradient issue caused by self-inclusion in GRPO. To solve this, we propose Turn-level Reinforce-Leave-One-Out (TRLOO) to provide unbiased advantage estimation for multi-turn RL. To alleviate lazy optimization, we incorporate mismatch correction for training stability and introduce Profiling-based Rewards (PR) and Profiling-based Rejection Sampling (PRS) to overcome the issue. The trained model, Dr Kernel-14B, reaches performance competitive with Claude-4.5-Sonnet in Kernelbench. Finally, we study sequential test-time scaling for Dr Kernel-14B. On the KernelBench Level-2 subset, 31.6% of the generated kernels achieve at least a 1.2x speedup over the Torch reference, surpassing Claude-4.5-Sonnet (26.7%) and GPT-5 (28.6%). When selecting the best candidate across all turns, this 1.2x speedup rate further increases to 47.8%. All resources, including environment, training code, models, and dataset, are included in https://www.github.com/hkust-nlp/KernelGYM."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "19f467da35b2b69478ac3a4cb884030e044bfdf0",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2509-14279",
+     "ArXiv": "2509.14279",
+     "DOI": "10.48550/arXiv.2509.14279",
+     "CorpusId": 281394455
+    },
+    "title": "Towards Robust Agentic CUDA Kernel Benchmarking, Verification, and Optimization",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 72,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.14279, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2265496110",
+      "name": "Robert Lange"
+     },
+     {
+      "authorId": "2326487319",
+      "name": "Qi Sun"
+     },
+     {
+      "authorId": "2259165465",
+      "name": "A. Prasad"
+     },
+     {
+      "authorId": "2210859817",
+      "name": "Maxence Faldor"
+     },
+     {
+      "authorId": "2326422916",
+      "name": "Yu-Jin Tang"
+     },
+     {
+      "authorId": "2292260083",
+      "name": "David Ha"
+     }
+    ],
+    "abstract": "Recent advances in large language models (LLMs) demonstrate their effectiveness in scaling test-time compute for software engineering tasks. However, these approaches often focus on high-level solutions, with limited attention to optimizing low-level CUDA kernel implementations. Additionally, existing kernel generation benchmarks suffer from exploitable loopholes and insufficient diversity in testing conditions, hindering true generalization assessment. To address these limitations, we introduce robust-kbench, a new benchmark for rigorous evaluation of kernel performance and correctness across varied scenarios. Furthermore, we present a comprehensive agentic framework that automates CUDA kernel discovery, verification, and optimization. This pipeline enables frontier LLMs to translate torch code to CUDA kernels and iteratively improve their runtime within our robust evaluation setting. Our sequential workflow first translates PyTorch code into equivalent CUDA kernels. It then optimizes their runtime using a novel evolutionary meta-generation procedure tailored to the CUDA ecosystem, guided by LLM-based verifiers for correctness and efficient filtering. Evaluated on robust-kbench, our approach produces CUDA kernels outperforming torch implementations for practical applications, including forward and backward passes. It can fuse operations and deploy various runtime optimization strategies. The verifier workflow accurately classifies incorrect kernels, enhancing hardware verification efficiency."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d1414ef32139735bc5bf7bc17b727b344a7abbae",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2507-14111",
+     "ArXiv": "2507.14111",
+     "DOI": "10.48550/arXiv.2507.14111",
+     "CorpusId": 280048846
+    },
+    "title": "CUDA-L1: Improving CUDA Optimization via Contrastive Reinforcement Learning",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 69,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.14111, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "48570150",
+      "name": "Xiaoya Li"
+     },
+     {
+      "authorId": "2109329406",
+      "name": "Xiaofei Sun"
+     },
+     {
+      "authorId": "2372244284",
+      "name": "Albert Wang"
+     },
+     {
+      "authorId": "49298465",
+      "name": "Jiwei Li"
+     },
+     {
+      "authorId": "2133926899",
+      "name": "Chris Shum"
+     }
+    ],
+    "abstract": "The exponential growth in demand for GPU computing resources has created an urgent need for automated CUDA optimization strategies. While recent advances in LLMs show promise for code generation, current SOTA models achieve low success rates in improving CUDA speed. In this paper, we introduce CUDA-L1, an automated reinforcement learning framework for CUDA optimization that employs a novel contrastive RL algorithm. CUDA-L1 achieves significant performance improvements on the CUDA optimization task: trained on A100, it delivers an average speedup of x3.12 with a median speedup of x1.42 against default baselines over across all 250 CUDA kernels of KernelBench, with peak speedups reaching x120. In addition to the default baseline provided by KernelBench, CUDA-L1 demonstrates x2.77 over Torch Compile, x2.88 over Torch Compile with reduce overhead, x2.81 over CUDA Graph implementations, and x7.72 over cuDNN libraries. Furthermore, the model also demonstrates portability across different GPU architectures. Beyond these benchmark results, CUDA-L1 demonstrates several properties: it 1) discovers a variety of CUDA optimization techniques and learns to combine them strategically to achieve optimal performance; 2) uncovers fundamental principles of CUDA optimization, such as the multiplicative nature of optimizations; 3) identifies non-obvious performance bottlenecks and rejects seemingly beneficial optimizations that actually harm performance. The capabilities demonstrate that, RL can transform an initially poor-performing LLM into an effective CUDA optimizer through speedup-based reward signals alone, without human expertise or domain knowledge. This paradigm opens possibilities for automated optimization of CUDA operations, and holds promise to substantially promote GPU efficiency and alleviate the rising pressure on GPU computing resources."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ef7226f8c60b9ae0e71a41b8393733c39db407d1",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2502-14752",
+     "ArXiv": "2502.14752",
+     "DOI": "10.48550/arXiv.2502.14752",
+     "CorpusId": 276482305
+    },
+    "title": "TritonBench: Benchmarking Large Language Model Capabilities for Generating Triton Operators",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2025,
+    "citationCount": 95,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.14752, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2346328232",
+      "name": "Jianling Li"
+     },
+     {
+      "authorId": "2109154767",
+      "name": "Sha Li"
+     },
+     {
+      "authorId": "2346502876",
+      "name": "Zhenye Gao"
+     },
+     {
+      "authorId": "2326109929",
+      "name": "Qi Shi"
+     },
+     {
+      "authorId": "2346445183",
+      "name": "Yuxuan Li"
+     },
+     {
+      "authorId": "2343748278",
+      "name": "Zefan Wang"
+     },
+     {
+      "authorId": "2346350812",
+      "name": "Jia-Cheng Huang"
+     },
+     {
+      "authorId": null,
+      "name": "WangHaojie WangHaojie"
+     },
+     {
+      "authorId": "2460237701",
+      "name": "Jianrong Wang"
+     },
+     {
+      "authorId": "2284728053",
+      "name": "Xu Han"
+     },
+     {
+      "authorId": "2301534001",
+      "name": "Zhiyuan Liu"
+     },
+     {
+      "authorId": "2273551430",
+      "name": "Maosong Sun"
+     }
+    ],
+    "abstract": "Triton, a high-level Python-like language designed for building efficient GPU kernels, is widely adopted in deep learning frameworks due to its portability, flexibility, and accessibility. However, programming and parallel optimization still require considerable trial and error from Triton developers. Despite advances in large language models (LLMs) for conventional code generation, these models struggle to generate accurate, performance-optimized Triton code, as they lack awareness of its specifications and the complexities of GPU programming. More critically, there is an urgent need for systematic evaluations tailored to Triton. In this work, we introduce TritonBench, the first comprehensive benchmark for Triton operator generation. TritonBench features two evaluation channels: a curated set of 184 real-world operators from GitHub and a collection of operators aligned with PyTorch interfaces. Unlike conventional code benchmarks prioritizing functional correctness, TritonBench also profiles efficiency performance on widely deployed GPUs aligned with industry applications. Our study reveals that current state-of-the-art code LLMs struggle to generate efficient Triton operators, highlighting a significant gap in high-performance code generation. TritonBench will be available at https://github.com/thunlp/TritonBench."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ffea1f0412dfa8149535dbfc3ca0e94e629afad7",
+    "externalIds": {
+     "DBLP": "conf/icml/Ouyang0AZHRM25",
+     "ArXiv": "2502.10517",
+     "DOI": "10.48550/arXiv.2502.10517",
+     "CorpusId": 276408165
+    },
+    "title": "KernelBench: Can LLMs Write Efficient GPU Kernels?",
+    "venue": "International Conference on Machine Learning",
+    "year": 2025,
+    "citationCount": 276,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.10517, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2345816364",
+      "name": "Anne Ouyang"
+     },
+     {
+      "authorId": "2345859822",
+      "name": "Simon Guo"
+     },
+     {
+      "authorId": "2259924225",
+      "name": "Simran Arora"
+     },
+     {
+      "authorId": "2324917699",
+      "name": "Alex L. Zhang"
+     },
+     {
+      "authorId": "2345878831",
+      "name": "William Hu"
+     },
+     {
+      "authorId": "2313917068",
+      "name": "Christopher Ré"
+     },
+     {
+      "authorId": "1861312",
+      "name": "Azalia Mirhoseini"
+     }
+    ],
+    "abstract": "Efficient GPU kernels are crucial for building performant machine learning architectures, but writing them is a time-consuming challenge that requires significant expertise; therefore, we explore using language models (LMs) to automate kernel generation. We introduce KernelBench, an open-source framework for evaluating LMs' ability to write fast and correct kernels on a suite of 250 carefully selected PyTorch ML workloads. KernelBench represents a real-world engineering environment and making progress on the introduced benchmark directly translates to faster practical kernels. We introduce a new evaluation metric fast_p, which measures the percentage of generated kernels that are functionally correct and offer a speedup greater than an adjustable threshold p over baseline. Our experiments across various state-of-the-art models and test-time methods show that frontier reasoning models perform the best out of the box but still fall short overall, matching the PyTorch baseline in less than 20% of the cases. While we show that results can improve by leveraging execution and profiling feedback during iterative refinement, KernelBench remains a challenging benchmark, with its difficulty increasing as we raise speedup threshold p."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "968ea1c7f681592ce6b0830eac0b7fda8db71792",
+    "externalIds": {
+     "DBLP": "conf/iclr/YangKH25",
+     "ArXiv": "2412.06464",
+     "DOI": "10.48550/arXiv.2412.06464",
+     "CorpusId": 274598177
+    },
+    "title": "Gated Delta Networks: Improving Mamba2 with Delta Rule",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 595,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2412.06464, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2327294933",
+      "name": "Song-Lin Yang"
+     },
+     {
+      "authorId": "2248128248",
+      "name": "Jan Kautz"
+     },
+     {
+      "authorId": "31374559",
+      "name": "Ali Hatamizadeh"
+     }
+    ],
+    "abstract": "Linear Transformers have gained attention as efficient alternatives to standard Transformers, but their performance in retrieval and long-context tasks has been limited. To address these limitations, recent work has explored two distinct mechanisms: gating for adaptive memory control and the delta update rule for precise memory modifications. We observe that these mechanisms are complementary: gating enables rapid memory erasure while the delta rule facilitates targeted updates. Building on this insight, we introduce the gated delta rule and develop a parallel training algorithm optimized for modern hardware. Our proposed architecture, Gated DeltaNet, consistently surpasses existing models like Mamba2 and DeltaNet across multiple benchmarks, including language modeling, common-sense reasoning, in-context retrieval, length extrapolation, and long-context understanding. We further enhance performance by developing hybrid architectures that combine Gated DeltaNet layers with sliding window attention or Mamba2 layers, achieving both improved training efficiency and superior task performance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7afaabb73bec969c0937be46b9f0f757e07c8534",
+    "externalIds": {
+     "DBLP": "conf/nips/YangWZSK24",
+     "ArXiv": "2406.06484",
+     "DOI": "10.48550/arXiv.2406.06484",
+     "CorpusId": 270371554
+    },
+    "title": "Parallelizing Linear Transformers with the Delta Rule over Sequence Length",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 439,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.06484, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "50591392",
+      "name": "Songlin Yang"
+     },
+     {
+      "authorId": "2257409822",
+      "name": "Bai-Lin Wang"
+     },
+     {
+      "authorId": "49890808",
+      "name": "Yu Zhang"
+     },
+     {
+      "authorId": "2273540596",
+      "name": "Yikang Shen"
+     },
+     {
+      "authorId": "2261394948",
+      "name": "Yoon Kim"
+     }
+    ],
+    "abstract": "Transformers with linear attention (i.e., linear transformers) and state-space models have recently been suggested as a viable linear-time alternative to transformers with softmax attention. However, these models still underperform transformers especially on tasks that require in-context retrieval. While more expressive variants of linear transformers which replace the additive update in linear transformers with the delta rule (DeltaNet) have been found to be more effective at associative recall, existing algorithms for training such models do not parallelize over sequence length and are thus inefficient to train on modern hardware. This work describes a hardware-efficient algorithm for training linear transformers with the delta rule, which exploits a memory-efficient representation for computing products of Householder matrices. This algorithm allows us to scale up DeltaNet to standard language modeling settings. We train a 1.3B model for 100B tokens and find that it outperforms recent linear-time baselines such as Mamba and GLA in terms of perplexity and zero-shot performance on downstream tasks. We also experiment with two hybrid models which combine DeltaNet layers with (1) sliding-window attention layers every other layer or (2) two global attention layers, and find that these hybrids outperform strong transformer baselines."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ca9f5b3bf0f54ad97513e6175b30497873670fed",
+    "externalIds": {
+     "ArXiv": "2405.21060",
+     "DBLP": "conf/icml/DaoG24",
+     "CorpusId": 270199762
+    },
+    "title": "Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality",
+    "venue": "International Conference on Machine Learning",
+    "year": 2024,
+    "citationCount": 2093,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.21060, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2269146652",
+      "name": "Tri Dao"
+     },
+     {
+      "authorId": "2269161650",
+      "name": "Albert Gu"
+     }
+    ],
+    "abstract": "While Transformers have been the main architecture behind deep learning's success in language modeling, state-space models (SSMs) such as Mamba have recently been shown to match or outperform Transformers at small to medium scale. We show that these families of models are actually quite closely related, and develop a rich framework of theoretical connections between SSMs and variants of attention, connected through various decompositions of a well-studied class of structured semiseparable matrices. Our state space duality (SSD) framework allows us to design a new architecture (Mamba-2) whose core layer is an a refinement of Mamba's selective SSM that is 2-8X faster, while continuing to be competitive with Transformers on language modeling."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "35b142ea69598e6241f0011312128031df55895c",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2402-03300",
+     "ArXiv": "2402.03300",
+     "DOI": "10.48550/arXiv.2402.03300",
+     "CorpusId": 267412607
+    },
+    "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 10173,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2402.03300, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "144485528",
+      "name": "Zhihong Shao"
+     },
+     {
+      "authorId": "144202874",
+      "name": "Peiyi Wang"
+     },
+     {
+      "authorId": "2152203384",
+      "name": "Qi-Hao Zhu"
+     },
+     {
+      "authorId": "2274917091",
+      "name": "Runxin Xu"
+     },
+     {
+      "authorId": "2258088582",
+      "name": "Jun-Mei Song"
+     },
+     {
+      "authorId": "2325509757",
+      "name": "Xiao Bi"
+     },
+     {
+      "authorId": "2281020111",
+      "name": "Hao-Wei Zhang"
+     },
+     {
+      "authorId": "1680884",
+      "name": "Ming-Chuan Zhang"
+     },
+     {
+      "authorId": "2504330431",
+      "name": "Y.-K. Li"
+     },
+     {
+      "authorId": "49176273",
+      "name": "Yu Wu"
+     },
+     {
+      "authorId": "2278834796",
+      "name": "Daya Guo"
+     }
+    ],
+    "abstract": "Mathematical reasoning poses a significant challenge for language models due to its complex and structured nature. In this paper, we introduce DeepSeekMath 7B, which continues pre-training DeepSeek-Coder-Base-v1.5 7B with 120B math-related tokens sourced from Common Crawl, together with natural language and code data. DeepSeekMath 7B has achieved an impressive score of 51.7% on the competition-level MATH benchmark without relying on external toolkits and voting techniques, approaching the performance level of Gemini-Ultra and GPT-4. Self-consistency over 64 samples from DeepSeekMath 7B achieves 60.9% on MATH. The mathematical reasoning capability of DeepSeekMath is attributed to two key factors: First, we harness the significant potential of publicly available web data through a meticulously engineered data selection pipeline. Second, we introduce Group Relative Policy Optimization (GRPO), a variant of Proximal Policy Optimization (PPO), that enhances mathematical reasoning abilities while concurrently optimizing the memory usage of PPO."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "62b18cc55dcc7ffe52c28e1086aee893b7bc4334",
+    "externalIds": {
+     "ArXiv": "2312.06635",
+     "DBLP": "journals/corr/abs-2312-06635",
+     "DOI": "10.48550/arXiv.2312.06635",
+     "CorpusId": 266162792
+    },
+    "title": "Gated Linear Attention Transformers with Hardware-Efficient Training",
+    "venue": "International Conference on Machine Learning",
+    "year": 2023,
+    "citationCount": 596,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2312.06635, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "50591392",
+      "name": "Songlin Yang"
+     },
+     {
+      "authorId": "2257409822",
+      "name": "Bai-Lin Wang"
+     },
+     {
+      "authorId": "2273540596",
+      "name": "Yikang Shen"
+     },
+     {
+      "authorId": "1819152",
+      "name": "Rameswar Panda"
+     },
+     {
+      "authorId": "2261394948",
+      "name": "Yoon Kim"
+     }
+    ],
+    "abstract": "Transformers with linear attention allow for efficient parallel training but can simultaneously be formulated as an RNN with 2D (matrix-valued) hidden states, thus enjoying linear-time inference complexity. However, linear attention generally underperforms ordinary softmax attention. Moreover, current implementations of linear attention lack I/O-awareness and are thus slower than highly optimized implementations of softmax attention. This work describes a hardware-efficient algorithm for linear attention that trades off memory movement against parallelizability. The resulting implementation, dubbed FLASHLINEARATTENTION, is faster than FLASHATTENTION-2 (Dao, 2023) as a standalone layer even on short sequence lengths (e.g., 1K). We then generalize this algorithm to a more expressive variant of linear attention with data-dependent gates. When used as a replacement for the standard attention layer in Transformers, the resulting gated linear attention (GLA) Transformer is found to perform competitively against the LLaMA-architecture Transformer (Touvron et al., 2023) as well recent linear-time-inference baselines such as RetNet (Sun et al., 2023a) and Mamba (Gu&Dao, 2023) on moderate-scale language modeling experiments. GLA Transformer is especially effective at length generalization, enabling a model trained on 2K to generalize to sequences longer than 20K without significant perplexity degradations. For training speed, the GLA Transformer has higher throughput than a similarly-sized Mamba model."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7bbc7595196a0606a07506c4fb1473e5e87f6082",
+    "externalIds": {
+     "ArXiv": "2312.00752",
+     "DBLP": "journals/corr/abs-2312-00752",
+     "CorpusId": 265551773
+    },
+    "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 9681,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2312.00752, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2269161650",
+      "name": "Albert Gu"
+     },
+     {
+      "authorId": "2269146652",
+      "name": "Tri Dao"
+     }
+    ],
+    "abstract": "Foundation models, now powering most of the exciting applications in deep learning, are almost universally based on the Transformer architecture and its core attention module. Many subquadratic-time architectures such as linear attention, gated convolution and recurrent models, and structured state space models (SSMs) have been developed to address Transformers' computational inefficiency on long sequences, but they have not performed as well as attention on important modalities such as language. We identify that a key weakness of such models is their inability to perform content-based reasoning, and make several improvements. First, simply letting the SSM parameters be functions of the input addresses their weakness with discrete modalities, allowing the model to selectively propagate or forget information along the sequence length dimension depending on the current token. Second, even though this change prevents the use of efficient convolutions, we design a hardware-aware parallel algorithm in recurrent mode. We integrate these selective SSMs into a simplified end-to-end neural network architecture without attention or even MLP blocks (Mamba). Mamba enjoys fast inference (5$\\times$ higher throughput than Transformers) and linear scaling in sequence length, and its performance improves on real data up to million-length sequences. As a general sequence model backbone, Mamba achieves state-of-the-art performance across several modalities such as language, audio, and genomics. On language modeling, our Mamba-3B model outperforms Transformers of the same size and matches Transformers twice its size, both in pretraining and downstream evaluation."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f4b5dfa199eecc0a60b82886b53472531fe6dfa9",
+    "externalIds": {
+     "MAG": "3027572331",
+     "PubMedCentral": "7248071",
+     "DOI": "10.1038/s41597-020-0495-6",
+     "CorpusId": 218865062,
+     "PubMed": "32451379"
+    },
+    "title": "PTB-XL, a large publicly available electrocardiography dataset",
+    "venue": "Scientific Data",
+    "year": 2020,
+    "citationCount": 1747,
+    "openAccessPdf": {
+     "url": "https://www.nature.com/articles/s41597-020-0495-6.pdf",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC7248071, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "82010145",
+      "name": "Patrick Wagner"
+     },
+     {
+      "authorId": "1481095347",
+      "name": "Nils Strodthoff"
+     },
+     {
+      "authorId": "3349533",
+      "name": "R. Bousseljot"
+     },
+     {
+      "authorId": "2858655",
+      "name": "D. Kreiseler"
+     },
+     {
+      "authorId": "5205608",
+      "name": "F. Lunze"
+     },
+     {
+      "authorId": "1699054",
+      "name": "W. Samek"
+     },
+     {
+      "authorId": "2897324",
+      "name": "T. Schaeffter"
+     }
+    ],
+    "abstract": "Electrocardiography (ECG) is a key non-invasive diagnostic tool for cardiovascular diseases which is increasingly supported by algorithms based on machine learning. Major obstacles for the development of automatic ECG interpretation algorithms are both the lack of public datasets and well-defined benchmarking procedures to allow comparison s of different algorithms. To address these issues, we put forward PTB-XL, the to-date largest freely accessible clinical 12-lead ECG-waveform dataset comprising 21837 records from 18885 patients of 10 seconds length. The ECG-waveform data was annotated by up to two cardiologists as a multi-label dataset, where diagnostic labels were further aggregated into super and subclasses. The dataset covers a broad range of diagnostic classes including, in particular, a large fraction of healthy records. The combination with additional metadata on demographics, additional diagnostic statements, diagnosis likelihoods, manually annotated signal properties as well as suggested folds for splitting training and test sets turns the dataset into a rich resource for the development and the evaluation of automatic ECG interpretation algorithms. Measurement(s) electrocardiography • cardiovascular system Technology Type(s) 12 lead electrocardiography Factor Type(s) presence of co-occurring diseases Sample Characteristic - Organism Homo sapiens Measurement(s) electrocardiography • cardiovascular system Technology Type(s) 12 lead electrocardiography Factor Type(s) presence of co-occurring diseases Sample Characteristic - Organism Homo sapiens Machine-accessible metadata file describing the reported data: https://doi.org/10.6084/m9.figshare.12098055"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "FLA: A triton-based library for hardware-efficient implementations of linear attention mechanism",
+    "venue": "github",
+    "year": 2024,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Kernel contracts: A taxonomy of correctness classes for gpu kernels",
+    "venue": "arXiv preprint",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "state-spaces/mamba contributors. Issue #904: Mamba-3 SISO backward is 38.7 × slower on GB200/B200. https://github.com/state-spaces/mamba/issues/904 , 2026",
+    "venue": "Open; companion Triton PR",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8b4ba5d993a941846dcfaa3722111e2e81c3f85d",
+    "externalIds": {
+     "CorpusId": 269034066
+    },
+    "title": "THE AI",
+    "venue": "",
+    "year": null,
+    "citationCount": 25,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Issue #904: Mamba3 backward pass (mamba3_siso_bwd_kernel_dqkv) 38.7x slower on GB200 (SM100) due to ptxas C7907 eliminating autotuner configs",
+    "venue": "github",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

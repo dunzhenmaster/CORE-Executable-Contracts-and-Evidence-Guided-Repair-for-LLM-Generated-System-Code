@@ -1,0 +1,8 @@
+[PASS] basic_load
+[PASS] overlap_detection
+[FAIL] ranges_and_overflow: wrong error for a bad range
+[FAIL] malformed_header: truncated table accepted
+[PASS] entry_validation
+[PASS] atomic_on_error
+[PASS] error_precedence
+2 HIDDEN TEST(S) FAILED

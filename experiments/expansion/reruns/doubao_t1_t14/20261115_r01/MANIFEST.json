@@ -1,0 +1,793 @@
+{
+  "batch_id": "20261115_r01",
+  "generated_at_utc": "2026-11-15T08:43:19.017339+00:00",
+  "model": "new-provider-2/doubao-seed-evolving",
+  "reasoning_variant": "enabled",
+  "prompt": "prompt-doubao-panel-01 (English thin prompt, see PROMPT.md)",
+  "compiler": "gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+  "generation_root": "/tmp/doubao_gen_20261115",
+  "panels": [
+    {
+      "panel": "t1_allocator",
+      "suite": "own_case_allocator",
+      "header": "allocator.h",
+      "source": "allocator.c",
+      "seed_supported": true,
+      "task_md5": {
+        "SPEC.md": "4af3c2e5aff15dd77aded4d51b3defe6",
+        "allocator.h": "536205d91fbae22ac121c99bdd5fc592",
+        "test_visible.c": "f11fcde11a64b7a3109149b38c69657b"
+      }
+    },
+    {
+      "panel": "t2_scheduler",
+      "suite": "own_case_scheduler",
+      "header": "scheduler.h",
+      "source": "scheduler.c",
+      "seed_supported": true,
+      "task_md5": {
+        "SPEC.md": "3e303b47451f863b8a3bd5aeb6f5a669",
+        "scheduler.h": "de7cc95d4e7cd21bb1b9bb7c6202bdb3",
+        "test_visible.c": "67009250e08adffd472149519f97d556"
+      }
+    },
+    {
+      "panel": "t3_syscall",
+      "suite": "own_case_syscall",
+      "header": "syscall.h",
+      "source": "syscall.c",
+      "seed_supported": true,
+      "task_md5": {
+        "SPEC.md": "ed4b5da26966b9b67c3db486be7e31d8",
+        "syscall.h": "0adb65976c457c928e88329d952a5d30",
+        "test_visible.c": "a24a51959f8e987ba80a9bd3cd3a002c"
+      }
+    },
+    {
+      "panel": "t4_concurrency",
+      "suite": "own_case_concurrency",
+      "header": "kernel.h",
+      "source": "kernel.c",
+      "seed_supported": true,
+      "task_md5": {
+        "SPEC.md": "268cc2bac0a35744467155efa42adae2",
+        "kernel.h": "b0b340c1b3bf904f6786b830e5c8c4e0",
+        "test_visible.c": "0ea0d701eb245776c8561c7e085481ea"
+      }
+    },
+    {
+      "panel": "t5_devdrv",
+      "suite": "own_case_devdrv",
+      "header": "cachedev.h",
+      "source": "cachedev.c",
+      "seed_supported": true,
+      "task_md5": {
+        "SPEC.md": "5eb476e577c3d495ec71441a5ba1f8bf",
+        "cachedev.h": "f000cce24485c86478a43b01f33a70ce",
+        "test_visible.c": "fc0c2203109e8bb44c0f93d66ec094ad"
+      }
+    },
+    {
+      "panel": "t5b_devdrv_thin",
+      "suite": "own_case_devdrv_thin",
+      "header": "cachedev.h",
+      "source": "cachedev.c",
+      "seed_supported": true,
+      "task_md5": {
+        "SPEC.md": "dead03fdfcbf25407a74a7cbb6fc0bac",
+        "cachedev.h": "0f58dadb94796078291bce6b4ab275b9",
+        "test_visible.c": "fc0c2203109e8bb44c0f93d66ec094ad"
+      }
+    },
+    {
+      "panel": "t6_capability",
+      "suite": "own_case_capability",
+      "header": "capability.h",
+      "source": "capability.c",
+      "seed_supported": true,
+      "task_md5": {
+        "SPEC.md": "f1d9c375e3359c19ee0ae31126af426e",
+        "capability.h": "c65d5401408b73cb2d2e722f0fc0da8a",
+        "test_visible.c": "70dcecb12d2791fc119ccb6ca2647f5d"
+      }
+    },
+    {
+      "panel": "t7_wmem",
+      "suite": "own_case_wmem",
+      "header": "wmem.h",
+      "source": "wmem.c",
+      "seed_supported": true,
+      "task_md5": {
+        "SPEC.md": "78e294ef7cc7785d53b40d1bca014c0b",
+        "wmem.h": "85b6655806d439929c3a0255c2b6beea",
+        "test_visible.c": "4b774278b524f4aba8215e80e92e493a"
+      }
+    },
+    {
+      "panel": "t8_bootloader",
+      "suite": "own_case_bootloader",
+      "header": "boot.h",
+      "source": "boot.c",
+      "seed_supported": false,
+      "task_md5": {
+        "SPEC.md": "bc0e80603e07d12985f5b93359d3eab6",
+        "boot.h": "b210b03196009b446c7b0b3ffa0be621",
+        "test_visible.c": "7280527f6a37479c2c69822bf35b8d58"
+      }
+    },
+    {
+      "panel": "t9_filesystem",
+      "suite": "own_case_filesystem",
+      "header": "fs.h",
+      "source": "fs.c",
+      "seed_supported": false,
+      "task_md5": {
+        "SPEC.md": "766f4254ff59481b1f2b402d7dcfaa8d",
+        "fs.h": "4f279576816455243560d626dd869971",
+        "test_visible.c": "2ba0cace51dcb70e49598bf80e76fc2e"
+      }
+    },
+    {
+      "panel": "t10_netstack",
+      "suite": "own_case_netstack",
+      "header": "net.h",
+      "source": "net.c",
+      "seed_supported": false,
+      "task_md5": {
+        "SPEC.md": "ed25293a3396d8383ce8d7dca5ba648f",
+        "net.h": "a21cc1167b6c733e496475ff5da53b09",
+        "test_visible.c": "b3460b165fc95f8295f8f6917df36111"
+      }
+    },
+    {
+      "panel": "t11_hwctl",
+      "suite": "own_case_hwctl",
+      "header": "hc.h",
+      "source": "hc.c",
+      "seed_supported": false,
+      "task_md5": {
+        "SPEC.md": "baf9e9ca8ba990164f29584bfbf580cf",
+        "hc.h": "70dad5535b6e88c9204f185dd4e234bf",
+        "test_visible.c": "46a61a6ce86f555bac060798441809a8"
+      }
+    },
+    {
+      "panel": "t12_compiler",
+      "suite": "own_case_compiler",
+      "header": "as.h",
+      "source": "as.c",
+      "seed_supported": false,
+      "task_md5": {
+        "SPEC.md": "83c08ca5526eafcf051e891f7069808d",
+        "as.h": "584b9c7d39e00045a3dc3806a2af24c6",
+        "test_visible.c": "b42842657f317065a7505c2759aa8acc"
+      }
+    },
+    {
+      "panel": "t13_runtime",
+      "suite": "own_case_runtime",
+      "header": "vm.h",
+      "source": "vm.c",
+      "seed_supported": false,
+      "task_md5": {
+        "SPEC.md": "2352dbab6a2b32c1bfc644f86dec4513",
+        "vm.h": "8da178f65a2a1e5ee3f2e730d375d940",
+        "test_visible.c": "ba985ae149e3b3426c4969db6fed24e6"
+      }
+    },
+    {
+      "panel": "t14_database",
+      "suite": "own_case_database",
+      "header": "db.h",
+      "source": "db.c",
+      "seed_supported": false,
+      "task_md5": {
+        "SPEC.md": "89513e1b06f1afbe3981f337a43c5740",
+        "db.h": "3806a66c32cd5e60994bf7843b421fc5",
+        "test_visible.c": "a7b6486c3f850cd86ff7c4be027f266c"
+      }
+    }
+  ],
+  "units": [
+    {
+      "panel": "t1_allocator",
+      "replicate": "1",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t1_allocator/replicate-01/allocator.c",
+      "artifact_sha256": "0a0308e275c3c7b95cc742a549c6d63c6c90452d6cc10e849210d2b787fc58fb",
+      "artifact_bytes": "8975",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t1_allocator",
+      "replicate": "2",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t1_allocator/replicate-02/allocator.c",
+      "artifact_sha256": "28d3a252f12ba6d9597cbb6655849f0a4d789ff346d15409545fd5c469229366",
+      "artifact_bytes": "7368",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t1_allocator",
+      "replicate": "3",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t1_allocator/replicate-03/allocator.c",
+      "artifact_sha256": "df5572b95a63e998e2d35096f0ddd03a4424e307ec1acda40664945b0373b8e9",
+      "artifact_bytes": "7286",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t1_allocator",
+      "replicate": "4",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t1_allocator/replicate-04/allocator.c",
+      "artifact_sha256": "4937bad9b93c0765513cf80e4a5e11631aae9cd5676efe212bc9df01c026bbab",
+      "artifact_bytes": "7533",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t1_allocator",
+      "replicate": "5",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t1_allocator/replicate-05/allocator.c",
+      "artifact_sha256": "98d6fa3ebe31cd853d12c74e8852419a93f944b845079a644e595ebd8af885f6",
+      "artifact_bytes": "7270",
+      "final_status": "clean"
+    },
+    {
+      "panel": "t2_scheduler",
+      "replicate": "1",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t2_scheduler/replicate-01/scheduler.c",
+      "artifact_sha256": "b9e4128d6657387d281c948b6acb62d579a6053cea3dbe7df2d7f47f070e4640",
+      "artifact_bytes": "4782",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t2_scheduler",
+      "replicate": "2",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t2_scheduler/replicate-02/scheduler.c",
+      "artifact_sha256": "5509034e3d85fbfcc2a7e0eceac9e5ba40e372b9af6b5dfd72b02867d96405db",
+      "artifact_bytes": "5084",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t2_scheduler",
+      "replicate": "3",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t2_scheduler/replicate-03/scheduler.c",
+      "artifact_sha256": "0bb4e801ac5fd37c9843dcf22101527dcab169a0030009019af3189266eb57ad",
+      "artifact_bytes": "5320",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t2_scheduler",
+      "replicate": "4",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t2_scheduler/replicate-04/scheduler.c",
+      "artifact_sha256": "2d8880da33c0b08c92cb5cff6f9770b9d1bbd8c7cbd9e202a408fe31384adabd",
+      "artifact_bytes": "4886",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t2_scheduler",
+      "replicate": "5",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t2_scheduler/replicate-05/scheduler.c",
+      "artifact_sha256": "091bab823d74fde22cb165b491bce03c620e8692b44f2b681b73f4f130d18b7b",
+      "artifact_bytes": "5297",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t3_syscall",
+      "replicate": "1",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t3_syscall/replicate-01/syscall.c",
+      "artifact_sha256": "e3f2d95b5a8d6fe58465ed1f105468939dd1ad9310a39052046b9d19a20c5bcf",
+      "artifact_bytes": "4240",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t3_syscall",
+      "replicate": "2",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t3_syscall/replicate-02/syscall.c",
+      "artifact_sha256": "b4c6cd7f6b70b59e7a387cd39b63f889df4056ea157f8aa749f7250c12ab2183",
+      "artifact_bytes": "4285",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t3_syscall",
+      "replicate": "3",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t3_syscall/replicate-03/syscall.c",
+      "artifact_sha256": "3cdce3bbd0d88019606562d6a6ef9ff96f89dd1f677c497581fbceafb8d774c5",
+      "artifact_bytes": "3778",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t3_syscall",
+      "replicate": "4",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t3_syscall/replicate-04/syscall.c",
+      "artifact_sha256": "5a0a40988d1ce2950adf0b5e47fbfd0df7f5bac3d3d2e97499c7607d35c54b67",
+      "artifact_bytes": "4361",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t3_syscall",
+      "replicate": "5",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t3_syscall/replicate-05/syscall.c",
+      "artifact_sha256": "8f96aae94ec85e5d0f87ca341a3f1359c71a1893392b048538733536cb52b0a2",
+      "artifact_bytes": "4338",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t4_concurrency",
+      "replicate": "1",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t4_concurrency/replicate-01/kernel.c",
+      "artifact_sha256": "feb7c57f233a3727f9d41df06db50383ec7a6d704032c87fed4589754e481418",
+      "artifact_bytes": "12885",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t4_concurrency",
+      "replicate": "2",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t4_concurrency/replicate-02/kernel.c",
+      "artifact_sha256": "f01c39e4f326029e11a66816595d88770d2f6218aec2722ca1a808b38e3bddee",
+      "artifact_bytes": "14062",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t4_concurrency",
+      "replicate": "3",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t4_concurrency/replicate-03/kernel.c",
+      "artifact_sha256": "c0a60a075ec7b5a8691d191f0c467c8f3e8d3d2c95e5cc9ea97983a25b510d75",
+      "artifact_bytes": "12256",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t4_concurrency",
+      "replicate": "4",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t4_concurrency/replicate-04/kernel.c",
+      "artifact_sha256": "5d8f109c32c5d1b96d52f0f600d6b8e7e44ac36da139ce7919d5f1bd620568b9",
+      "artifact_bytes": "13733",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t4_concurrency",
+      "replicate": "5",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t4_concurrency/replicate-05/kernel.c",
+      "artifact_sha256": "d96db1a8cbc6b9abe89dccdcf47868214562f433df8224f9cfa811ebe2c08812",
+      "artifact_bytes": "13023",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t5_devdrv",
+      "replicate": "1",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t5_devdrv/replicate-01/cachedev.c",
+      "artifact_sha256": "b40af790b9bcfddc5c4984c9dd1206b4fe5d7e5b4af2ba5b117f1c55dc095bed",
+      "artifact_bytes": "7452",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t5_devdrv",
+      "replicate": "2",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t5_devdrv/replicate-02/cachedev.c",
+      "artifact_sha256": "19b5c8c76eeb74908760db714d41662b8f4543153692999301bef25f9924a391",
+      "artifact_bytes": "6904",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t5_devdrv",
+      "replicate": "3",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t5_devdrv/replicate-03/cachedev.c",
+      "artifact_sha256": "5529769449a310c748b42bc01e185814fe4ef2b934c8d9808adefabcf5fe5b3b",
+      "artifact_bytes": "9550",
+      "final_status": "clean"
+    },
+    {
+      "panel": "t5_devdrv",
+      "replicate": "4",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t5_devdrv/replicate-04/cachedev.c",
+      "artifact_sha256": "fca40b9e119409a06bacb7f05121be8aea1dc4d8ba47de2266a5aaa1d959a3f3",
+      "artifact_bytes": "6490",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t5_devdrv",
+      "replicate": "5",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t5_devdrv/replicate-05/cachedev.c",
+      "artifact_sha256": "bc5206bfec9004d6780e0a72fb9b8ccdc88009041c2e48d8b921a61de55c91c2",
+      "artifact_bytes": "7513",
+      "final_status": "clean"
+    },
+    {
+      "panel": "t5b_devdrv_thin",
+      "replicate": "1",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t5b_devdrv_thin/replicate-01/cachedev.c",
+      "artifact_sha256": "f524f630eaeca8acd66c86f98a0da1e08af1f95c96320e047d7f25d6e59bb03d",
+      "artifact_bytes": "7169",
+      "final_status": "clean"
+    },
+    {
+      "panel": "t5b_devdrv_thin",
+      "replicate": "2",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t5b_devdrv_thin/replicate-02/cachedev.c",
+      "artifact_sha256": "a10e34f299965b0e6ffe9cf201b58e020d75ffc0f790fb1aceb8f8242e19f40f",
+      "artifact_bytes": "7524",
+      "final_status": "clean"
+    },
+    {
+      "panel": "t5b_devdrv_thin",
+      "replicate": "3",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t5b_devdrv_thin/replicate-03/cachedev.c",
+      "artifact_sha256": "f8f091b8d8a7705789d344723dc600ad3a7f274da91024914c8f104361516d58",
+      "artifact_bytes": "6836",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t5b_devdrv_thin",
+      "replicate": "4",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t5b_devdrv_thin/replicate-04/cachedev.c",
+      "artifact_sha256": "686f81483bae9e6c0b0f8af12072737c42732313130e4f838aa55215cda05b29",
+      "artifact_bytes": "6835",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t5b_devdrv_thin",
+      "replicate": "5",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t5b_devdrv_thin/replicate-05/cachedev.c",
+      "artifact_sha256": "d565367ca8c129d9691f761e12b50c57690669a0e77fe6bda9439344399ccc5f",
+      "artifact_bytes": "6682",
+      "final_status": "clean"
+    },
+    {
+      "panel": "t6_capability",
+      "replicate": "1",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t6_capability/replicate-01/capability.c",
+      "artifact_sha256": "b30b9448dae4d0e6d1d22b2fe7144218d03df175d9979b553d223eaf08421f11",
+      "artifact_bytes": "9831",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t6_capability",
+      "replicate": "2",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t6_capability/replicate-02/capability.c",
+      "artifact_sha256": "9b37b563958afea6593865609dfd4b0efd05eaf78d888f6108e2663760557fec",
+      "artifact_bytes": "11145",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t6_capability",
+      "replicate": "3",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t6_capability/replicate-03/capability.c",
+      "artifact_sha256": "0bfc7a531320d0551f96c1a46f2214b8473c42f28335dd7b5f9c5ab4349e9a53",
+      "artifact_bytes": "8921",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t6_capability",
+      "replicate": "4",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t6_capability/replicate-04/capability.c",
+      "artifact_sha256": "413b334e861ae21d30eea4edeb4c7d1d3af8ba5e2c5e60ed526e2fc1fa6c9a8e",
+      "artifact_bytes": "9589",
+      "final_status": "clean"
+    },
+    {
+      "panel": "t6_capability",
+      "replicate": "5",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t6_capability/replicate-05/capability.c",
+      "artifact_sha256": "5f574b846a1ca144adfe3687b2e8da4dbebc7f7205f3145a367c98da42c070dd",
+      "artifact_bytes": "8063",
+      "final_status": "clean"
+    },
+    {
+      "panel": "t7_wmem",
+      "replicate": "1",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t7_wmem/replicate-01/wmem.c",
+      "artifact_sha256": "bdf4a375cd5fa8a729df3b29775e476032ad93948d37cbe7c27da4c494457864",
+      "artifact_bytes": "5903",
+      "final_status": "clean"
+    },
+    {
+      "panel": "t7_wmem",
+      "replicate": "2",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t7_wmem/replicate-02/wmem.c",
+      "artifact_sha256": "099ada4504f6547964dc59e59890a456eb79fde05e8c742c8a76592dab1c1ff0",
+      "artifact_bytes": "5799",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t7_wmem",
+      "replicate": "3",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t7_wmem/replicate-03/wmem.c",
+      "artifact_sha256": "855fc80ecdebb9c3de64770bb90d46d9c93586cd0d94f078c85a8d80842564ba",
+      "artifact_bytes": "8992",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t7_wmem",
+      "replicate": "4",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t7_wmem/replicate-04/wmem.c",
+      "artifact_sha256": "678c9effd22f44fd039ae8b94422d5d9dbb457a36f2b0b7027b4a8d432c93e89",
+      "artifact_bytes": "5976",
+      "final_status": "clean"
+    },
+    {
+      "panel": "t7_wmem",
+      "replicate": "5",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t7_wmem/replicate-05/wmem.c",
+      "artifact_sha256": "f4d87be60d450286a1aefb03e13e3e2ad1205b7306cc6fe6bacd7f436306cac8",
+      "artifact_bytes": "6245",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t8_bootloader",
+      "replicate": "1",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t8_bootloader/replicate-01/boot.c",
+      "artifact_sha256": "d22f4da72a7da96ceacdf16044ac9a925a2caf6093f9268d919a4cc009feb8bf",
+      "artifact_bytes": "3377",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t8_bootloader",
+      "replicate": "2",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t8_bootloader/replicate-02/boot.c",
+      "artifact_sha256": "3e510a986538cfcbe9ae826666a5c875824fd4a4ee51eeaf6bdac375f36dae70",
+      "artifact_bytes": "3241",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t8_bootloader",
+      "replicate": "3",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t8_bootloader/replicate-03/boot.c",
+      "artifact_sha256": "b413d1c08dcca44e0dd436f70a37a581cad4674c21f60d1d1b623b9486d7c809",
+      "artifact_bytes": "3445",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t8_bootloader",
+      "replicate": "4",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t8_bootloader/replicate-04/boot.c",
+      "artifact_sha256": "c08855df75df6b1a844f0c68740b72beb33f235fb66985db406a4d2a6cde32b6",
+      "artifact_bytes": "4047",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t8_bootloader",
+      "replicate": "5",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t8_bootloader/replicate-05/boot.c",
+      "artifact_sha256": "77359a48216f3e10e6c836d496fc4470da9735ace80a1630a60dc5c83af15089",
+      "artifact_bytes": "3966",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t9_filesystem",
+      "replicate": "1",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t9_filesystem/replicate-01/fs.c",
+      "artifact_sha256": "08eaf756d18df0602136af4490fe52b49b6136ec12527d87dc48559c449e0301",
+      "artifact_bytes": "26307",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t9_filesystem",
+      "replicate": "2",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t9_filesystem/replicate-02/fs.c",
+      "artifact_sha256": "353ad17d605ad5633cb380a9dd9552efee47d088dd23d1e6be67cafebf6e9ced",
+      "artifact_bytes": "19541",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t9_filesystem",
+      "replicate": "3",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t9_filesystem/replicate-03/fs.c",
+      "artifact_sha256": "aedeb648fd0386fabbd02d6adaed332bca9120a41833404287862d0057182755",
+      "artifact_bytes": "17518",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t9_filesystem",
+      "replicate": "4",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t9_filesystem/replicate-04/fs.c",
+      "artifact_sha256": "db5a6100c84ad946645f9a4942b858114f9be4572968961bceffe181918a753a",
+      "artifact_bytes": "24576",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t9_filesystem",
+      "replicate": "5",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t9_filesystem/replicate-05/fs.c",
+      "artifact_sha256": "204160ee5f7b12153094922787ce73fdd5761dfe7441b6aadd790109647ad5ab",
+      "artifact_bytes": "22545",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t10_netstack",
+      "replicate": "1",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t10_netstack/replicate-01/net.c",
+      "artifact_sha256": "72d5c44489987d7d10c4211d6b1c75c46066d742f44cc9a287319b1bf912ed92",
+      "artifact_bytes": "6561",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t10_netstack",
+      "replicate": "2",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t10_netstack/replicate-02/net.c",
+      "artifact_sha256": "876005d45fc9ff36ad0b11440e7b9890e257930e4e053c1a958e556426cbb0c8",
+      "artifact_bytes": "6363",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t10_netstack",
+      "replicate": "3",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t10_netstack/replicate-03/net.c",
+      "artifact_sha256": "8adef17e097f7f700797fbb9807484a4ad91e8c3ccf11d4a93968ceb1dcc3bf3",
+      "artifact_bytes": "6536",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t10_netstack",
+      "replicate": "4",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t10_netstack/replicate-04/net.c",
+      "artifact_sha256": "e09f102cd6f7120669b74fe255987b1d4a9a14abe15ddca89879bb18c335f1a1",
+      "artifact_bytes": "6426",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t10_netstack",
+      "replicate": "5",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t10_netstack/replicate-05/net.c",
+      "artifact_sha256": "770f0e72e7bb478a835f26b0d68081c8dd4506bc8bd85b7ec0359dd83800e477",
+      "artifact_bytes": "6542",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t11_hwctl",
+      "replicate": "1",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t11_hwctl/replicate-01/hc.c",
+      "artifact_sha256": "97992e33a1a4a4a01f5362a5e78011cc03684ef68aeb23436b84aaa58dba5f5c",
+      "artifact_bytes": "4728",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t11_hwctl",
+      "replicate": "2",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t11_hwctl/replicate-02/hc.c",
+      "artifact_sha256": "9fe83933757422384a02caca31b29fdd08841ea6dec5c9b2133c6b8b78e4d6a1",
+      "artifact_bytes": "4288",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t11_hwctl",
+      "replicate": "3",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t11_hwctl/replicate-03/hc.c",
+      "artifact_sha256": "0129ecb2bf3498f6eb4940c18b0033a4dadb8b400a5795e4286e8d20efb216bc",
+      "artifact_bytes": "4656",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t11_hwctl",
+      "replicate": "4",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t11_hwctl/replicate-04/hc.c",
+      "artifact_sha256": "7dd03ed72c110f698b69ef091141ffe6c93165929399283d6a8e10ef37f6f695",
+      "artifact_bytes": "4560",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t11_hwctl",
+      "replicate": "5",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t11_hwctl/replicate-05/hc.c",
+      "artifact_sha256": "1b9be13b51c1230699e2e5c7a453acac56452a756e5a29c63b8c46aba74e3d2c",
+      "artifact_bytes": "4472",
+      "final_status": "clean"
+    },
+    {
+      "panel": "t12_compiler",
+      "replicate": "1",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t12_compiler/replicate-01/as.c",
+      "artifact_sha256": "17b8a0f01c8c998e40c81e4b5ce22666bdee066fce10f4eb1885155d2c497e78",
+      "artifact_bytes": "15583",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t12_compiler",
+      "replicate": "2",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t12_compiler/replicate-02/as.c",
+      "artifact_sha256": "8e754677a9058692bddc80ac7fa980b147cf752823a976f47204a62633c4c031",
+      "artifact_bytes": "9046",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t12_compiler",
+      "replicate": "3",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t12_compiler/replicate-03/as.c",
+      "artifact_sha256": "bcde3aa13daa0dfd4dd62b41f1e91d0bd5c17e2b35d1844eb14b6063b6c4c64c",
+      "artifact_bytes": "9444",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t12_compiler",
+      "replicate": "4",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t12_compiler/replicate-04/as.c",
+      "artifact_sha256": "be69b56e1ffc5c99a7ba9554842e63890c0c61b3deb3cc66697125a7072967d8",
+      "artifact_bytes": "9770",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t12_compiler",
+      "replicate": "5",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t12_compiler/replicate-05/as.c",
+      "artifact_sha256": "23e6deceae925ccee0534fb45d34ac3be5ef3a0b3181564e6f678d9b302304ef",
+      "artifact_bytes": "13383",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t13_runtime",
+      "replicate": "1",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t13_runtime/replicate-01/vm.c",
+      "artifact_sha256": "6a24042225780bd131aaf1f68bc0483012d36f0ee4a011d35664d833bbffc8d5",
+      "artifact_bytes": "5255",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t13_runtime",
+      "replicate": "2",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t13_runtime/replicate-02/vm.c",
+      "artifact_sha256": "fd4339f2608031897304a47b421fd7e20d28572d235edab2def14545a8cb4b97",
+      "artifact_bytes": "4339",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t13_runtime",
+      "replicate": "3",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t13_runtime/replicate-03/vm.c",
+      "artifact_sha256": "23c9bb856721cbe21bd92b581fc0aa332afb3fe609bfeb0f83d681deed61fe5b",
+      "artifact_bytes": "4651",
+      "final_status": "clean"
+    },
+    {
+      "panel": "t13_runtime",
+      "replicate": "4",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t13_runtime/replicate-04/vm.c",
+      "artifact_sha256": "c78e7c87b7bf876e6ac6a74d8a6a9ccce76573c20dc12110c0aedc53727b50b9",
+      "artifact_bytes": "3966",
+      "final_status": "clean"
+    },
+    {
+      "panel": "t13_runtime",
+      "replicate": "5",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t13_runtime/replicate-05/vm.c",
+      "artifact_sha256": "96388ae62583462a8cb8de7d338c2a2a5a161baf479016df77c666e11fc2827e",
+      "artifact_bytes": "4905",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t14_database",
+      "replicate": "1",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t14_database/replicate-01/db.c",
+      "artifact_sha256": "cd8304be8c15bec2fad72ce30def724850a95060a59e0f0655c23c9eeddd6d76",
+      "artifact_bytes": "10801",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t14_database",
+      "replicate": "2",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t14_database/replicate-02/db.c",
+      "artifact_sha256": "fb4f6d3c6fa6181d2207d46f2e39c057283f66738eee255ef3cd83cce6e696fb",
+      "artifact_bytes": "11717",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t14_database",
+      "replicate": "3",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t14_database/replicate-03/db.c",
+      "artifact_sha256": "cd65bcc9d36cc546ddbefaf52f1532ea0caee329d6722d138d2ea42fd00cb4b1",
+      "artifact_bytes": "11516",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t14_database",
+      "replicate": "4",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t14_database/replicate-04/db.c",
+      "artifact_sha256": "17a739fadddc1b1528c1a2286a21beebcc11e871803333e69cf3ecd4d3051738",
+      "artifact_bytes": "11531",
+      "final_status": "escaped"
+    },
+    {
+      "panel": "t14_database",
+      "replicate": "5",
+      "artifact_path": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t14_database/replicate-05/db.c",
+      "artifact_sha256": "d43eaaa3822202aa5c3091abade0de45310cc1208d6c0850f32f9829aa576ba7",
+      "artifact_bytes": "11020",
+      "final_status": "escaped"
+    }
+  ]
+}

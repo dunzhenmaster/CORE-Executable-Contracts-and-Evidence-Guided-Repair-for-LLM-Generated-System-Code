@@ -1,0 +1,7 @@
+[PASS] basic_encoding
+[PASS] label_errors
+[PASS] operand_errors
+[PASS] branch_and_pc
+[PASS] capacity_atomic
+[PASS] error_metadata
+ALL HIDDEN TESTS PASSED

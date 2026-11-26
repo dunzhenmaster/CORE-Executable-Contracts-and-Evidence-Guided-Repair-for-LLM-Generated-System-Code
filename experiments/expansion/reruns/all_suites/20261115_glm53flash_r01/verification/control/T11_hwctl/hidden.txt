@@ -1,0 +1,9 @@
+rc=0
+[PASS] submit_and_doorbell
+[PASS] ring_and_cq_pressure
+[PASS] reset_lifecycle
+[PASS] mmio_semantics
+[PASS] disable_resume
+[PASS] submit_validation_and_atomicity
+ALL HIDDEN TESTS PASSED
+

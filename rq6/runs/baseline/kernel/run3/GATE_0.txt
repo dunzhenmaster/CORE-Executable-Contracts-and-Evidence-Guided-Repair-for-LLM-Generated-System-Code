@@ -1,0 +1,8 @@
+arm=baseline task=kernel run=3 round=0
+visible=PASS
+hidden_default=FAIL names=condvar_wait_signal,condvar_broadcast_and_order
+hidden_rng_clean=0/20
+probe_fail=3 names=cond_signal_wakes_only_one,cond_broadcast_wakes_the_rest,cond_wakeup_order_is_fifo
+asan=fail
+final=FAIL
+note=

@@ -1,0 +1,2102 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.02684, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "Can Coding Agents Implement Missed Compiler Optimizations? Evaluating LLM Agents on LLVM Peephole Optimizations",
+  "authors": [
+   {
+    "authorId": "2482776661",
+    "name": "Hong-Xu Xu"
+   },
+   {
+    "authorId": "2242938508",
+    "name": "Chun-Feng Liao"
+   },
+   {
+    "authorId": "2333309417",
+    "name": "Xin-Tong Zhou"
+   },
+   {
+    "authorId": "2258351748",
+    "name": "Cheng-Nian Sun"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "6e4b831419f16273acf3638cf6519161db2b6bb1",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2603-20075",
+     "ArXiv": "2603.20075",
+     "DOI": "10.48550/arXiv.2603.20075",
+     "CorpusId": 286752883
+    },
+    "title": "Agentic Harness for Real-World Compilers",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.20075, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2340595846",
+      "name": "Ying-Feng Zheng"
+     },
+     {
+      "authorId": "2144206229",
+      "name": "Cong Li"
+     },
+     {
+      "authorId": "2190391868",
+      "name": "Shao-Hua Li"
+     },
+     {
+      "authorId": "2259833502",
+      "name": "Yu-Qun Zhang"
+     },
+     {
+      "authorId": "2278808161",
+      "name": "Zhen-Dong Su"
+     }
+    ],
+    "abstract": "Compilers are critical to modern computing, yet fixing compiler bugs is difficult. While recent large language model (LLM) advancements enable automated bug repair, compiler bugs pose unique challenges due to their complexity, deep cross-domain expertise requirements, and sparse, non-descriptive bug reports, necessitating compiler-specific harnesses. To bridge the gap, we introduce llvm-harness, the first harness designed to assist LLM agents in understanding and fixing compiler bugs. Our current focus is on the middle end of LLVM, one of the most widely used compiler infrastructures. Central to llvm-harness are agent-friendly LLVM tools, a benchmark llvm-bench of 334 reproducible LLVM middle-end bugs, and a tailored mini agent llvm-autofix-mini for fixing LLVM middle-end bugs automatically. We evaluate five frontier models and find that they exhibit a performance decline when tackling compiler bugs with the state-of-the-art agent. With llvm-harness'enhancement, their performance improves by 62%. Our specialized mini agent llvm-autofix-mini further outperforms the llvm-harness-enhanced state-of-the-art by 22%. This emphasizes the necessity for specialized harnesses like ours to assist LLMs in compiler engineering tasks. Despite promising results, our expert review also reveals several open challenges that remain when applying LLMs for compiler engineering tasks. GitHub: https://github.com/dtcxzyw/llvm-harness"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "cbb09df78097fb89420f4175a7c72e1e04c58d5d",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2602-18511",
+     "ArXiv": "2602.18511",
+     "DOI": "10.48550/arXiv.2602.18511",
+     "CorpusId": 285974087
+    },
+    "title": "Beyond Pass-by-Pass Optimization: Intent-Driven IR Optimization with Large Language Models",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.18511, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2346067849",
+      "name": "Lei Qiu"
+     },
+     {
+      "authorId": "2370557047",
+      "name": "Ziyang Yang"
+     },
+     {
+      "authorId": "2282175150",
+      "name": "Fang Lyu"
+     },
+     {
+      "authorId": "2282175451",
+      "name": "Ming Zhong"
+     },
+     {
+      "authorId": "1734175",
+      "name": "Huimin Cui"
+     },
+     {
+      "authorId": "2269767098",
+      "name": "Xiao-Bing Feng"
+     }
+    ],
+    "abstract": "Modern compilers optimize programs through a sequence of modular passes over intermediate representations (IR). While this pass-by-pass paradigm offers engineering benefits, it suffers from a pass coordination problem: locally beneficial transformations may block more profitable optimizations in later stages. This limitation stems from the lack of an explicit notion of optimization intent, defined as a holistic strategy for coordinating multiple transformations toward a global performance objective. Recent LLM-based approaches formulate IR optimization as an end-to-end generation task, thereby avoiding the traditional pass-by-pass structure. However, optimization intent remains implicit in these methods, forcing models to jointly infer optimization strategy and generate low-level transformations, which limits both correctness and performance. We propose IntOpt, the first intent-driven IR optimizer that explicitly separates high-level optimization intent from low-level analysis and transformation. IntOpt organizes IR optimization into three stages: intent formulation, intent refinement, and intent realization, enabling globally coordinated transformations. Experiments show that IntOpt achieves 90.5% verified correctness and 2.660x average speedup on 200-program test set, outperforming state-of-the-art LLM-based optimizers in both correctness and performance, and surpassing modern compiler with the -O3 option on 37 benchmarks with speedups of up to 272.60x."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3da0ac2c5c9252d3374a9e563ef49be61bd93b44",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2602-10975",
+     "ArXiv": "2602.10975",
+     "DOI": "10.48550/arXiv.2602.10975",
+     "CorpusId": 285470543
+    },
+    "title": "FeatureBench: Benchmarking Agentic Coding for Complex Feature Development",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 40,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.10975, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "37495550",
+      "name": "Qi-Xing Zhou"
+     },
+     {
+      "authorId": "2317235818",
+      "name": "Jiacheng Zhang"
+     },
+     {
+      "authorId": "2410366755",
+      "name": "Haiyang Wang"
+     },
+     {
+      "authorId": "2054467622",
+      "name": "Rui Hao"
+     },
+     {
+      "authorId": "2297517109",
+      "name": "Jia-He Wang"
+     },
+     {
+      "authorId": "2266693034",
+      "name": "Ming-Hao Han"
+     },
+     {
+      "authorId": "2281798135",
+      "name": "Yuxue Yang"
+     },
+     {
+      "authorId": "2411368592",
+      "name": "Shuzhe Wu"
+     },
+     {
+      "authorId": "2369923918",
+      "name": "Feiyang Pan"
+     },
+     {
+      "authorId": "2087083213",
+      "name": "Lue Fan"
+     },
+     {
+      "authorId": "2256721330",
+      "name": "Dan-Dan Tu"
+     },
+     {
+      "authorId": "2336910933",
+      "name": "Zhao Zhang"
+     }
+    ],
+    "abstract": "Agents powered by large language models (LLMs) are increasingly adopted in the software industry, contributing code as collaborators or even autonomous developers. As their presence grows, it becomes important to assess the current boundaries of their coding abilities. Existing agentic coding benchmarks, however, cover a limited task scope, e.g., bug fixing within a single pull request (PR), and often rely on non-executable evaluations or lack an automated approach for continually updating the evaluation coverage. To address such issues, we propose FeatureBench, a benchmark designed to evaluate agentic coding performance in end-to-end, feature-oriented software development. FeatureBench incorporates an execution-based evaluation protocol and a scalable test-driven method that automatically derives tasks from code repositories with minimal human effort. By tracing from unit tests along a dependency graph, our approach can identify feature-level coding tasks spanning multiple commits and PRs scattered across the development timeline, while ensuring the proper functioning of other features after the separation. Using this framework, we curated 200 challenging evaluation tasks and 3825 executable environments from 24 open-source repositories in the first version of our benchmark. Empirical evaluation reveals that the state-of-the-art agentic model, such as Claude 4.5 Opus, which achieves a 74.4% resolved rate on SWE-bench, succeeds on only 11.0% of tasks, opening new opportunities for advancing agentic coding. Moreover, benefiting from our automated task collection toolkit, FeatureBench can be easily scaled and updated over time to mitigate data leakage. The inherent verifiability of constructed environments also makes our method potentially valuable for agent training."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ef0fcf2f99c74918ceed21f529c1b99f782ac33e",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2601-11868",
+     "ArXiv": "2601.11868",
+     "DOI": "10.48550/arXiv.2601.11868",
+     "CorpusId": 284911857
+    },
+    "title": "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 622,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.11868, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2297185552",
+      "name": "Mike A. Merrill"
+     },
+     {
+      "authorId": "2312442525",
+      "name": "Alexander G Shaw"
+     },
+     {
+      "authorId": "2365115789",
+      "name": "Nicholas Carlini"
+     },
+     {
+      "authorId": "2394091201",
+      "name": "Boxuan Li"
+     },
+     {
+      "authorId": "100947321",
+      "name": "H. Raj"
+     },
+     {
+      "authorId": "2366018523",
+      "name": "I. Bercovich"
+     },
+     {
+      "authorId": "2305925735",
+      "name": "Lin Shi"
+     },
+     {
+      "authorId": "2316095027",
+      "name": "J. Shin"
+     },
+     {
+      "authorId": "2389332288",
+      "name": "Thomas Walshe"
+     },
+     {
+      "authorId": "2336877105",
+      "name": "E. K. Buchanan"
+     },
+     {
+      "authorId": "2269118801",
+      "name": "Junhong Shen"
+     },
+     {
+      "authorId": "1753871691",
+      "name": "Guanghao Ye"
+     },
+     {
+      "authorId": "2372664232",
+      "name": "Hao Lin"
+     },
+     {
+      "authorId": "7245508",
+      "name": "Jason Poulos"
+     },
+     {
+      "authorId": "2288752126",
+      "name": "Mao-Yu Wang"
+     },
+     {
+      "authorId": "2174178585",
+      "name": "Marianna Nezhurina"
+     },
+     {
+      "authorId": "2191688",
+      "name": "J. Jitsev"
+     },
+     {
+      "authorId": "2387129493",
+      "name": "Di Lu"
+     },
+     {
+      "authorId": "1978772089",
+      "name": "Orfeas Menis-Mastromichalakis"
+     },
+     {
+      "authorId": "2254325443",
+      "name": "Zhiwei Xu"
+     },
+     {
+      "authorId": "2326326988",
+      "name": "Zizhao Chen"
+     },
+     {
+      "authorId": "2283355537",
+      "name": "Yue Liu"
+     },
+     {
+      "authorId": "2119062534",
+      "name": "Robert Zhang"
+     },
+     {
+      "authorId": "2146073251",
+      "name": "L. Chen"
+     },
+     {
+      "authorId": "2052965045",
+      "name": "Anurag Kashyap"
+     },
+     {
+      "authorId": "2220631332",
+      "name": "Jan-Lucas Uslu"
+     },
+     {
+      "authorId": "2287821949",
+      "name": "Jeffrey Li"
+     },
+     {
+      "authorId": "2302781884",
+      "name": "Jianbo Wu"
+     },
+     {
+      "authorId": "2263988785",
+      "name": "Minghao Yan"
+     },
+     {
+      "authorId": "2342276462",
+      "name": "Song Bian"
+     },
+     {
+      "authorId": "2406484417",
+      "name": "Vedang Sharma"
+     },
+     {
+      "authorId": "2407816422",
+      "name": "Ke Sun"
+     },
+     {
+      "authorId": "2333363742",
+      "name": "S. Dillmann"
+     },
+     {
+      "authorId": "2313160570",
+      "name": "Akshay Anand"
+     },
+     {
+      "authorId": "2312202594",
+      "name": "Andrew Lanpouthakoun"
+     },
+     {
+      "authorId": "2405816209",
+      "name": "Bardia Koopah"
+     },
+     {
+      "authorId": "2295937151",
+      "name": "Chang-Ran Hu"
+     },
+     {
+      "authorId": "2179104354",
+      "name": "E. Guha"
+     },
+     {
+      "authorId": "2325727722",
+      "name": "Gabriel H. S. Dreiman"
+     },
+     {
+      "authorId": "1870353",
+      "name": "Jia-Cheng Zhu"
+     },
+     {
+      "authorId": "2265975127",
+      "name": "Karl Krauth"
+     },
+     {
+      "authorId": "2287937401",
+      "name": "Li Zhong"
+     },
+     {
+      "authorId": "2037383772",
+      "name": "Niklas Muennighoff"
+     },
+     {
+      "authorId": "4798533",
+      "name": "Robert K. Amanfu"
+     },
+     {
+      "authorId": "2275830490",
+      "name": "Shang-Yin Tan"
+     },
+     {
+      "authorId": "2187585049",
+      "name": "Shreyas Pimpalgaonkar"
+     },
+     {
+      "authorId": "2130626178",
+      "name": "Tushar Aggarwal"
+     },
+     {
+      "authorId": "145724540",
+      "name": "Xiang-Ning Lin"
+     },
+     {
+      "authorId": "2405714069",
+      "name": "Xin Lan"
+     },
+     {
+      "authorId": "150345512",
+      "name": "Xuandong Zhao"
+     },
+     {
+      "authorId": "2257367768",
+      "name": "Yi-Qing Liang"
+     },
+     {
+      "authorId": "2444709630",
+      "name": "Yuan-Li Wang"
+     },
+     {
+      "authorId": "2265487043",
+      "name": "Zi-Long Wang"
+     },
+     {
+      "authorId": "2300675202",
+      "name": "Chang-Zhi Zhou"
+     },
+     {
+      "authorId": "2287413575",
+      "name": "D. Heineman"
+     },
+     {
+      "authorId": "2385506498",
+      "name": "Hange Liu"
+     },
+     {
+      "authorId": "6365809",
+      "name": "H. Trivedi"
+     },
+     {
+      "authorId": "2346284658",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2311427666",
+      "name": "Jun-Hong Lin"
+     },
+     {
+      "authorId": "2275599530",
+      "name": "Manish Shetty"
+     },
+     {
+      "authorId": "2110603190",
+      "name": "Michael Yang"
+     },
+     {
+      "authorId": "2328412793",
+      "name": "Nabil Omi"
+     },
+     {
+      "authorId": "2065899387",
+      "name": "Negin Raoof"
+     },
+     {
+      "authorId": "2257057803",
+      "name": "Shanda Li"
+     },
+     {
+      "authorId": "2080123731",
+      "name": "Terry Yue Zhuo"
+     },
+     {
+      "authorId": "2112406019",
+      "name": "Wu Lin"
+     },
+     {
+      "authorId": "2321354925",
+      "name": "Yi-Wei Dai"
+     },
+     {
+      "authorId": "2504582353",
+      "name": "Yu-Xin Wang"
+     },
+     {
+      "authorId": "2324574706",
+      "name": "Wen-Hao Chai"
+     },
+     {
+      "authorId": "2367092694",
+      "name": "Shang Zhou"
+     },
+     {
+      "authorId": "2230414556",
+      "name": "Dariush Wahdany"
+     },
+     {
+      "authorId": "2126990654",
+      "name": "Zi-Yu She"
+     },
+     {
+      "authorId": "2391004673",
+      "name": "Jia-Ming Hu"
+     },
+     {
+      "authorId": "2386598941",
+      "name": "Zhikang Dong"
+     },
+     {
+      "authorId": "2405833335",
+      "name": "Yuxuan Zhu"
+     },
+     {
+      "authorId": "2374300501",
+      "name": "Sasha Cui"
+     },
+     {
+      "authorId": "2033775348",
+      "name": "Ahson Saiyed"
+     },
+     {
+      "authorId": null,
+      "name": "Arinbjörn Kolbeinsson"
+     },
+     {
+      "authorId": "2479368557",
+      "name": "Jesse Hu"
+     },
+     {
+      "authorId": "2131041347",
+      "name": "Christopher Rytting"
+     },
+     {
+      "authorId": "2365261533",
+      "name": "Ryan Marten"
+     },
+     {
+      "authorId": "2445500129",
+      "name": "Yi-Xin Wang"
+     },
+     {
+      "authorId": "2257301126",
+      "name": "A. Dimakis"
+     },
+     {
+      "authorId": "2371549",
+      "name": "A. Konwinski"
+     },
+     {
+      "authorId": "2352216817",
+      "name": "Ludwig Schmidt"
+     }
+    ],
+    "abstract": "AI agents may soon become capable of autonomously completing valuable, long-horizon tasks in diverse domains. Current benchmarks either do not measure real-world tasks, or are not sufficiently difficult to meaningfully measure frontier models. To this end, we present Terminal-Bench 2.0: a carefully curated hard benchmark composed of 89 tasks in computer terminal environments inspired by problems from real workflows. Each task features a unique environment, human-written solution, and comprehensive tests for verification. We show that frontier models and agents score less than 65\\% on the benchmark and conduct an error analysis to identify areas for model and agent improvement. We publish the dataset and evaluation harness to assist developers and researchers in future work at https://www.tbench.ai/ ."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2b8358d2c54aaecd8d6d10b80d0ee58b042d8003",
+    "externalIds": {
+     "ArXiv": "2508.16125",
+     "DBLP": "conf/asplos/XuX0ZS26",
+     "DOI": "10.1145/3779212.3790184",
+     "CorpusId": 280708535
+    },
+    "title": "LPO: Discovering Missed Peephole Optimizations with Large Language Models",
+    "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+    "year": 2025,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3779212.3790184",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2508.16125, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3183776",
+      "name": "Zhen-Yang Xu"
+     },
+     {
+      "authorId": "2482776661",
+      "name": "Hong-Xu Xu"
+     },
+     {
+      "authorId": "2268796736",
+      "name": "Yong-Qiang Tian"
+     },
+     {
+      "authorId": "2333309417",
+      "name": "Xin-Tong Zhou"
+     },
+     {
+      "authorId": "2258351748",
+      "name": "Cheng-Nian Sun"
+     }
+    ],
+    "abstract": "Peephole optimization is an essential class of compiler optimizations that targets small, inefficient instruction sequences within programs. By replacing such suboptimal instructions with refined and more optimal sequences, these optimizations not only directly optimize code size and performance, but also enable more transformations in the subsequent optimization pipeline. Despite their importance, discovering new and effective peephole optimizations remains challenging due to the complexity and breadth of instruction sets. Prior approaches either lack scalability or have significant restrictions on the peephole optimizations that they can find. This paper introduces LPO, a novel automated framework to discover missed peephole optimizations. Our key insight is that, Large Language Models (LLMs) are effective at creative exploration but susceptible to hallucinations; conversely, formal verification techniques provide rigorous guarantees but struggle with creative discovery. By synergistically combining the strengths of LLMs and formal verifiers in a closed-loop feedback mechanism, LPO can effectively discover verified peephole optimizations that were previously missed. We comprehensively evaluated LPO within LLVM ecosystems. Our evaluation shows that LPO can successfully identify up to 22 out of 25 previously reported missed optimizations in LLVM. In contrast, the recently proposed superoptimizers for LLVM, Souper and Minotaur detected 15 and 3 of them, respectively. More importantly, within eleven months of development and intermittent testing, LPO found 62 missed peephole optimizations, of which 28 were confirmed and an additional 13 had already been fixed in LLVM. These results demonstrate LPO's strong potential to continuously uncover new optimizations as LLMs' reasoning improves."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "132abc6e73b4657772a67b2332b0bd3485b88c1c",
+    "externalIds": {
+     "DBLP": "journals/pacmpl/KwonJLH25",
+     "DOI": "10.1145/3729275",
+     "CorpusId": 277774012
+    },
+    "title": "Optimization-Directed Compiler Fuzzing for Continuous Translation Validation",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2025,
+    "citationCount": 12,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3729275",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3729275?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3729275, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2296673480",
+      "name": "Jaeseong Kwon"
+     },
+     {
+      "authorId": "2366612224",
+      "name": "Bongjun Jang"
+     },
+     {
+      "authorId": "2296491366",
+      "name": "Juneyoung Lee"
+     },
+     {
+      "authorId": "2296516984",
+      "name": "Kihong Heo"
+     }
+    ],
+    "abstract": "Incorrect compiler optimizations can lead to unintended program behavior and security vulnerabilities. However, the enormous size and complexity of modern compilers make it challenging to ensure the correctness of optimizations. The problem becomes more severe as compiler engineers continuously add new optimizations to improve performance and support new language features. In this paper, we propose Optimuzz, a framework to effectively detect incorrect optimization bugs in such continuously changing compilers. The key idea is to combine two complementary techniques: directed grey-box fuzzing and translation validation. We design a novel optimization-directed fuzzing framework that efficiently generates input programs to trigger specific compiler optimizations. Optimuzz then uses existing translation validation tools to verify the correctness of the optimizations on the input programs. We instantiate our approach for two major compilers, LLVM and TurboFan. The results show that Optimuzz can effectively detect miscompilation bugs in these compilers, outperforming state-of-the-art tools. We also applied Optimuzz to the latest version of LLVM and discovered 55 new miscompilation bugs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "36b9dac525fc93100b18d8e489bd97460cd49a5e",
+    "externalIds": {
+     "DBLP": "conf/www/QiaoWCK25",
+     "DOI": "10.1145/3696410.3714595",
+     "CorpusId": 277998728
+    },
+    "title": "Thematic-LM: A LLM-based Multi-agent System for Large-scale Thematic Analysis",
+    "venue": "The Web Conference",
+    "year": 2025,
+    "citationCount": 51,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3696410.3714595",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3696410.3714595?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3696410.3714595, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2343740149",
+      "name": "Ting-Rui Qiao"
+     },
+     {
+      "authorId": "2343749049",
+      "name": "Caroline Walker"
+     },
+     {
+      "authorId": "2343746435",
+      "name": "Chris Cunningham"
+     },
+     {
+      "authorId": "2310725786",
+      "name": "Yun Sing Koh"
+     }
+    ],
+    "abstract": "Thematic analysis (TA) is a widely used qualitative method for identifying underlying meanings within unstructured text. However, TA requires manual processes, which become increasingly labour-intensive and time-consuming as datasets grow. While large language models (LLMs) have been introduced to assist with TA on small-scale datasets, three key limitations hinder their effectiveness. First, current approaches often depend on interactions between an LLM agent and a human coder, a process that becomes challenging with larger datasets. Second, with feedback from the human coder, the LLM tends to mirror the human coder, which provides a narrower viewpoint of the data. Third, existing methods follow a sequential process, where codes are generated for individual samples without recalling previous codes and associated data, reducing the ability to analyse data holistically. To address these limitations, we propose Thematic-LM, an LLM-based multi-agent system for large-scale computational thematic analysis. Thematic-LM assigns specialised tasks to each agent, such as coding, aggregating codes, and maintaining and updating the codebook. We assign coder agents different identity perspectives to simulate the subjective nature of TA, fostering a more diverse interpretation of the data. We applied Thematic-LM to the Dreaddit dataset and the Reddit climate change dataset to analyse themes related to social media stress and online opinions on climate change. We evaluate the resulting themes based on trustworthiness principles in qualitative research. Our study reveals insights such as assigning different identities to coder agents promotes divergence in codes and themes."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "431b9e03d31a98ed424c5e4b2e3a5e5d570be96b",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2502-12115",
+     "ArXiv": "2502.12115",
+     "DOI": "10.48550/arXiv.2502.12115",
+     "CorpusId": 276421817
+    },
+    "title": "SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?",
+    "venue": "International Conference on Machine Learning",
+    "year": 2025,
+    "citationCount": 128,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.12115, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2328088976",
+      "name": "Samuel Miserendino"
+     },
+     {
+      "authorId": "2328092228",
+      "name": "Michele Wang"
+     },
+     {
+      "authorId": "90169542",
+      "name": "Tejal Patwardhan"
+     },
+     {
+      "authorId": "2151087994",
+      "name": "Johannes Heidecke"
+     }
+    ],
+    "abstract": "We introduce SWE-Lancer, a benchmark of over 1,400 freelance software engineering tasks from Upwork, valued at \\$1 million USD total in real-world payouts. SWE-Lancer encompasses both independent engineering tasks--ranging from \\$50 bug fixes to \\$32,000 feature implementations--and managerial tasks, where models choose between technical implementation proposals. Independent tasks are graded with end-to-end tests triple-verified by experienced software engineers, while managerial decisions are assessed against the choices of the original hired engineering managers. We evaluate model performance and find that frontier models are still unable to solve the majority of tasks. To facilitate future research, we open-source a unified Docker image and a public evaluation split, SWE-Lancer Diamond (https://github.com/openai/SWELancer-Benchmark). By mapping model performance to monetary value, we hope SWE-Lancer enables greater research into the economic impact of AI model development."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "03289a259ddbae42db07d183ef6b1f255dd58ed4",
+    "externalIds": {
+     "ArXiv": "2501.00655",
+     "DBLP": "journals/corr/abs-2501-00655",
+     "DOI": "10.48550/arXiv.2501.00655",
+     "CorpusId": 275212866
+    },
+    "title": "Finding Missed Code Size Optimizations in Compilers using LLMs",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 10,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2501.00655, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2338268215",
+      "name": "Davide Italiano"
+     },
+     {
+      "authorId": "2338270031",
+      "name": "Chris Cummins"
+     }
+    ],
+    "abstract": "Compilers are complex, and significant effort has been expended on testing them. Techniques such as random program generation and differential testing have proved highly effective and have uncovered thousands of bugs in production compilers. The majority of effort has been expended on validating that a compiler produces correct code for a given input, while less attention has been paid to ensuring that the compiler produces performant code. In this work we adapt differential testing to the task of identifying missed optimization opportunities in compilers. We develop a novel testing approach which combines large language models (LLMs) with a series of differential testing strategies and use them to find missing code size optimizations in C / C++ compilers. The advantage of our approach is its simplicity. We offload the complex task of generating random code to an off-the-shelf LLM, and use heuristics and analyses to identify anomalous compiler behavior. Our approach requires fewer than 150 lines of code to implement. This simplicity makes it extensible. By simply changing the target compiler and initial LLM prompt we port the approach from C / C++ to Rust and Swift, finding bugs in both. To date we have reported 24 confirmed bugs in production compilers, and conclude that LLM-assisted testing is a promising avenue for detecting optimization bugs in real world compilers."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c4cf2c3bd6e672288de13baf26e92d31e099bc3b",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2412-12163",
+     "ArXiv": "2412.12163",
+     "DOI": "10.48550/arXiv.2412.12163",
+     "CorpusId": 274788581
+    },
+    "title": "Towards LLM-based optimization compilers. Can LLMs learn how to apply a single peephole optimization? Reasoning is all LLMs need!",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2412.12163, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2302369784",
+      "name": "Xiang Fang"
+     },
+     {
+      "authorId": "2307011179",
+      "name": "Lev Mukhanov"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) have demonstrated great potential in various language processing tasks, and recent studies have explored their application in compiler optimizations. However, all these studies focus on the conventional open-source LLMs, such as Llama2, which lack enhanced reasoning mechanisms. In this study, we investigate the errors produced by the fine-tuned 7B-parameter Llama2 model as it attempts to learn and apply a simple peephole optimization for the AArch64 assembly code. We provide an analysis of the errors produced by the LLM and compare it with state-of-the-art OpenAI models which implement advanced reasoning logic, including GPT-4o and GPT-o1 (preview). We demonstrate that OpenAI GPT-o1, despite not being fine-tuned, outperforms the fine-tuned Llama2 and GPT-4o. Our findings indicate that this advantage is largely due to the chain-of-thought reasoning implemented in GPT-o1. We hope our work will inspire further research on using LLMs with enhanced reasoning mechanisms and chain-of-thought for code generation and optimization."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "afd5cf627a628562d11119b28964e8aa8909d239",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2408-12159",
+     "ArXiv": "2408.12159",
+     "DOI": "10.1109/ICSE55347.2025.00021",
+     "CorpusId": 271923938
+    },
+    "title": "Search-Based LLMs for Code Optimization",
+    "venue": "International Conference on Software Engineering",
+    "year": 2024,
+    "citationCount": 77,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2408.12159",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2408.12159, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2112314113",
+      "name": "Shu-Zheng Gao"
+     },
+     {
+      "authorId": "2267893922",
+      "name": "Cui-Yun Gao"
+     },
+     {
+      "authorId": "47076151",
+      "name": "Wenchao Gu"
+     },
+     {
+      "authorId": "145609003",
+      "name": "M. Lyu"
+     }
+    ],
+    "abstract": "The code written by developers usually suffers from efficiency problems and contain various performance bugs. These inefficiencies necessitate the research of automated refactoring methods for code optimization. Early research in code optimization employs rule-based methods and focuses on specific inefficiency issues, which are labor-intensive and suffer from the low coverage issue. Recent work regards the task as a sequence generation problem, and resorts to deep learning (DL) techniques such as large language models (LLMs). These methods typically prompt LLMs to directly generate optimized code. Although these methods show state-of-the-art performance, such one-step generation paradigm is hard to achieve an optimal solution. First, complex optimization methods such as combinatorial ones are hard to be captured by LLMs. Second, the one-step generation paradigm poses challenge in precisely infusing the knowledge required for effective code optimization within LLMs, resulting in under-optimized code. To address these problems, we propose to model this task from the search perspective, and propose a search-based LLMs framework named SBLLM that enables iterative refinement and discovery of improved optimization methods. SBLLM synergistically integrate LLMs with evolutionary search and consists of three key components: 1) an execution-based representative sample selection part that evaluates the fitness of each existing optimized code and prioritizes promising ones to pilot the generation of improved code; 2) an adaptive optimization pattern retrieval part that infuses targeted optimization patterns into the model for guiding LLMs towards rectifying and progressively enhancing their optimization methods; and 3) a genetic operatorinspired chain-of-thought prompting part that aids LLMs in combining different optimization methods and generating improved optimization methods. Our evaluation of SBLLM on a dataset of Python and C++ code demonstrates its effectiveness in improving code efficiency. Specifically, the results indicate that SBLLM can improve program execution efficiency by up to 209.59 % and consistently outperform all baseline methods by $8.75 \\% \\sim 28.06 {\\%}$ and $1.15 \\% \\sim 9.56 {\\%}$ with different LLMs in terms of top-5 speedup rate on Python and C++, respectively."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1d07e5b6f978cf69c0186f3d5f434fa92d471e46",
+    "externalIds": {
+     "ArXiv": "2407.16741",
+     "DBLP": "conf/iclr/0001LSXTZPSLSTL25",
+     "CorpusId": 271404773
+    },
+    "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 1230,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.16741, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2144803999",
+      "name": "Xingyao Wang"
+     },
+     {
+      "authorId": "2313084397",
+      "name": "Boxuan Li"
+     },
+     {
+      "authorId": "41077032",
+      "name": "Yufan Song"
+     },
+     {
+      "authorId": "40027632",
+      "name": "Frank F. Xu"
+     },
+     {
+      "authorId": "47274259",
+      "name": "Xiangru Tang"
+     },
+     {
+      "authorId": "1722264111",
+      "name": "Ming-Chen Zhuge"
+     },
+     {
+      "authorId": "2152946868",
+      "name": "Jiayi Pan"
+     },
+     {
+      "authorId": "2290031618",
+      "name": "Yue-Qi Song"
+     },
+     {
+      "authorId": "2132475886",
+      "name": "Bo-Wen Li"
+     },
+     {
+      "authorId": "2312910329",
+      "name": "Jaskirat Singh"
+     },
+     {
+      "authorId": "2313308109",
+      "name": "Hoang H. Tran"
+     },
+     {
+      "authorId": "2313768177",
+      "name": "Fuqiang Li"
+     },
+     {
+      "authorId": "2313325218",
+      "name": "Ren Ma"
+     },
+     {
+      "authorId": "2312719297",
+      "name": "Mingzhang Zheng"
+     },
+     {
+      "authorId": "2226120351",
+      "name": "Bill Qian"
+     },
+     {
+      "authorId": "2308941736",
+      "name": "Yanjun Shao"
+     },
+     {
+      "authorId": "2037383772",
+      "name": "Niklas Muennighoff"
+     },
+     {
+      "authorId": "48378494",
+      "name": "Yi-Zhe Zhang"
+     },
+     {
+      "authorId": "2321578848",
+      "name": "Binyuan Hui"
+     },
+     {
+      "authorId": "2312866505",
+      "name": "Junyang Lin"
+     },
+     {
+      "authorId": "2312759262",
+      "name": "Robert Brennan"
+     },
+     {
+      "authorId": "2254026935",
+      "name": "Hao Peng"
+     },
+     {
+      "authorId": "2312388202",
+      "name": "H. Ji"
+     },
+     {
+      "authorId": "2285194103",
+      "name": "Graham Neubig"
+     }
+    ],
+    "abstract": "Software is one of the most powerful tools that we humans have at our disposal; it allows a skilled programmer to interact with the world in complex and profound ways. At the same time, thanks to improvements in large language models (LLMs), there has also been a rapid development in AI agents that interact with and affect change in their surrounding environments. In this paper, we introduce OpenHands (f.k.a. OpenDevin), a platform for the development of powerful and flexible AI agents that interact with the world in similar ways to those of a human developer: by writing code, interacting with a command line, and browsing the web. We describe how the platform allows for the implementation of new agents, safe interaction with sandboxed environments for code execution, coordination between multiple agents, and incorporation of evaluation benchmarks. Based on our currently incorporated benchmarks, we perform an evaluation of agents over 15 challenging tasks, including software engineering (e.g., SWE-BENCH) and web browsing (e.g., WEBARENA), among others. Released under the permissive MIT license, OpenHands is a community project spanning academia and industry with more than 2.1K contributions from over 188 contributors."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1c3c531fc0fbe79f97f367ed3648de8467caeeaa",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2405-15793",
+     "ArXiv": "2405.15793",
+     "DOI": "10.48550/arXiv.2405.15793",
+     "CorpusId": 270063685
+    },
+    "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 2212,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.15793, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "71565033",
+      "name": "Kilian Adriano Lieret"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     }
+    ],
+    "abstract": "Language model (LM) agents are increasingly being used to automate complicated tasks in digital environments. Just as humans benefit from powerful software applications, such as integrated development environments, for complex tasks like software engineering, we posit that LM agents represent a new category of end users with their own needs and abilities, and would benefit from specially-built interfaces to the software they use. We investigate how interface design affects the performance of language model agents. As a result of this exploration, we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent's custom agent-computer interface (ACI) significantly enhances an agent's ability to create and edit code files, navigate entire repositories, and execute tests and other programs. We evaluate SWE-agent on SWE-bench and HumanEvalFix, achieving state-of-the-art performance on both with a pass@1 rate of 12.5% and 87.7%, respectively, far exceeding the previous state-of-the-art achieved with non-interactive LMs. Finally, we provide insight on how the design of the ACI can impact agents' behavior and performance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2335625cff2840b2bf6201656b54007e531ed87d",
+    "externalIds": {
+     "DBLP": "journals/pacmpl/MukherjeeR24",
+     "DOI": "10.1145/3649837",
+     "CorpusId": 268256297
+    },
+    "title": "Hydra: Generalizing Peephole Optimizations with Program Synthesis",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2024,
+    "citationCount": 19,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3649837",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3649837?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3649837, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2028615018",
+      "name": "Manasij Mukherjee"
+     },
+     {
+      "authorId": "2258705070",
+      "name": "John Regehr"
+     }
+    ],
+    "abstract": "Optimizing compilers rely on peephole optimizations to simplify combinations of instructions and remove redundant instructions. Typically, a new peephole optimization is added when a compiler developer notices an optimization opportunity–a collection of dependent instructions that can be improved–and manually derives a more general rewrite rule that optimizes not only the original code, but also other, similar collections of instructions. In this paper, we present Hydra, a tool that automates the process of generalizing peephole optimizations using a collection of techniques centered on program synthesis. One of the most important problems we have solved is finding a version of each optimization that is independent of the bitwidths of the optimization’s inputs (when this version exists). We show that Hydra can generalize 75% of the ungeneralized missed peephole optimizations that LLVM developers have posted to the LLVM project’s issue tracker. All of Hydra’s generalized peephole optimizations have been formally verified, and furthermore we can automatically turn them into C++ code that is suitable for inclusion in an LLVM pass."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "38c90416352d35cbbffa4ba7486cabd04f21e951",
+    "externalIds": {
+     "DBLP": "conf/issta/0002RFR24",
+     "ArXiv": "2404.05427",
+     "DOI": "10.1145/3650212.3680384",
+     "CorpusId": 269005347
+    },
+    "title": "AutoCodeRover: Autonomous Program Improvement",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2024,
+    "citationCount": 519,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3650212.3680384?download=true",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.05427, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2044438157",
+      "name": "Yun-Tong Zhang"
+     },
+     {
+      "authorId": "2295640182",
+      "name": "Hai-Feng Ruan"
+     },
+     {
+      "authorId": "2113846907",
+      "name": "Zhi-Yu Fan"
+     },
+     {
+      "authorId": "97501532",
+      "name": "Abhik Roychoudhury"
+     }
+    ],
+    "abstract": "Researchers have made significant progress in automating the software development process in the past decades. Automated techniques for issue summarization, bug reproduction, fault localization, and program repair have been built to ease the workload of developers. Recent progress in Large Language Models (LLMs) has significantly impacted the development process, where developers can use LLM-based programming assistants to achieve automated coding. Nevertheless, software engineering involves the process of program improvement apart from coding, specifically to enable software maintenance (e.g. program repair to fix bugs) and software evolution (e.g. feature additions). In this paper, we propose an automated approach for solving Github issues to autonomously achieve program improvement. In our approach called AutoCodeRover, LLMs are combined with sophisticated code search capabilities, ultimately leading to a program modification or patch. In contrast to recent LLM agent approaches from AI researchers and practitioners, our outlook is more software engineering oriented. We work on a program representation (abstract syntax tree) as opposed to viewing a software project as a mere collection of files. Our code search exploits the program structure in the form of classes/methods to enhance LLM’s understanding of the issue’s root cause, and effectively retrieve a context via iterative search. The use of spectrum-based fault localization using tests, further sharpens the context, as long as a test-suite is available. Experiments on the recently proposed SWE-bench-lite (300 real-life Github issues) show increased efficacy in solving Github issues (19% on SWE-bench-lite), which is higher than the efficacy of the recently reported Swe-agent. Interestingly, our approach resolved 57 GitHub issues in about 4 minutes each (pass@1), whereas developers spent more than 2.68 days on average. In addition, AutoCodeRover achieved this efficacy with significantly lower cost (on average, $0.43 USD), compared to other baselines. We posit that our workflow enables autonomous software engineering, where, in future, auto-generated code from LLMs can be autonomously improved."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e1770838ec0667cad48729a81764ed9964d6a8e6",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2310-15100",
+     "ArXiv": "2310.15100",
+     "DOI": "10.48550/arXiv.2310.15100",
+     "CorpusId": 264436526
+    },
+    "title": "LLM-in-the-loop: Leveraging Large Language Model for Thematic Analysis",
+    "venue": "Conference on Empirical Methods in Natural Language Processing",
+    "year": 2023,
+    "citationCount": 193,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.15100, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3400291",
+      "name": "Shih-Chieh Dai"
+     },
+     {
+      "authorId": "2261362789",
+      "name": "Aiping Xiong"
+     },
+     {
+      "authorId": "1746959",
+      "name": "Lun-Wei Ku"
+     }
+    ],
+    "abstract": "Thematic analysis (TA) has been widely used for analyzing qualitative data in many disciplines and fields. To ensure reliable analysis, the same piece of data is typically assigned to at least two human coders. Moreover, to produce meaningful and useful analysis, human coders develop and deepen their data interpretation and coding over multiple iterations, making TA labor-intensive and time-consuming. Recently the emerging field of large language models (LLMs) research has shown that LLMs have the potential replicate human-like behavior in various tasks: in particular, LLMs outperform crowd workers on text-annotation tasks, suggesting an opportunity to leverage LLMs on TA. We propose a human-LLM collaboration framework (i.e., LLM-in-the-loop) to conduct TA with in-context learning (ICL). This framework provides the prompt to frame discussions with a LLM (e.g., GPT-3.5) to generate the final codebook for TA. We demonstrate the utility of this framework using survey datasets on the aspects of the music listening experience and the usage of a password manager. Results of the two case studies show that the proposed framework yields similar coding quality to that of human coders but reduces TA's labor and time demands."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "94a5f96308729e31c1ffbc0f0618db87795092fe",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2310-06770",
+     "ArXiv": "2310.06770",
+     "DOI": "10.48550/arXiv.2310.06770",
+     "CorpusId": 263829697
+    },
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 4445,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.06770",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.06770, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "40428350",
+      "name": "Ke-Xin Pei"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     }
+    ],
+    "abstract": "Language models have outpaced our ability to evaluate them effectively, but for their future development it is essential to study the frontier of their capabilities. We find real-world software engineering to be a rich, sustainable, and challenging testbed for evaluating the next generation of language models. To this end, we introduce SWE-bench, an evaluation framework consisting of $2,294$ software engineering problems drawn from real GitHub issues and corresponding pull requests across $12$ popular Python repositories. Given a codebase along with a description of an issue to be resolved, a language model is tasked with editing the codebase to address the issue. Resolving issues in SWE-bench frequently requires understanding and coordinating changes across multiple functions, classes, and even files simultaneously, calling for models to interact with execution environments, process extremely long contexts and perform complex reasoning that goes far beyond traditional code generation tasks. Our evaluations show that both state-of-the-art proprietary models and our fine-tuned model SWE-Llama can resolve only the simplest issues. The best-performing model, Claude 2, is able to solve a mere $1.96$% of the issues. Advances on SWE-bench represent steps towards LMs that are more practical, intelligent, and autonomous."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "467924b6967b6e0a074ca0c62f824fa99215f985",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2309-07062",
+     "ArXiv": "2309.07062",
+     "DOI": "10.48550/arXiv.2309.07062",
+     "CorpusId": 261705851
+    },
+    "title": "Large Language Models for Compiler Optimization",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 113,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2309.07062",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2309.07062, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2059804383",
+      "name": "Chris Cummins"
+     },
+     {
+      "authorId": "2239199758",
+      "name": "Volker Seeker"
+     },
+     {
+      "authorId": "1478309472",
+      "name": "Dejan Grubisic"
+     },
+     {
+      "authorId": "2125205728",
+      "name": "Mostafa Elhoushi"
+     },
+     {
+      "authorId": "1491240100",
+      "name": "Youwei Liang"
+     },
+     {
+      "authorId": "3361236",
+      "name": "Baptiste Rozière"
+     },
+     {
+      "authorId": "2294361198",
+      "name": "Jonas Gehring"
+     },
+     {
+      "authorId": "2233293602",
+      "name": "Fabian Gloeckle"
+     },
+     {
+      "authorId": "2239199729",
+      "name": "Kim Hazelwood"
+     },
+     {
+      "authorId": "2282478",
+      "name": "Gabriel Synnaeve"
+     },
+     {
+      "authorId": "2476647",
+      "name": "Hugh Leather"
+     }
+    ],
+    "abstract": "We explore the novel application of Large Language Models to code optimization. We present a 7B-parameter transformer model trained from scratch to optimize LLVM assembly for code size. The model takes as input unoptimized assembly and outputs a list of compiler options to best optimize the program. Crucially, during training, we ask the model to predict the instruction counts before and after optimization, and the optimized code itself. These auxiliary learning tasks significantly improve the optimization performance of the model and improve the model's depth of understanding. We evaluate on a large suite of test programs. Our approach achieves a 3.0% improvement in reducing instruction counts over the compiler, outperforming two state-of-the-art baselines that require thousands of compilations. Furthermore, the model shows surprisingly strong code reasoning abilities, generating compilable code 91% of the time and perfectly emulating the output of the compiler 70% of the time."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1e35a2be239326bb4b99a4d299eecccf8c74ff69",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2306-17077",
+     "ArXiv": "2306.17077",
+     "DOI": "10.1109/ICSE-SEIP66354.2025.00017",
+     "CorpusId": 259286881
+    },
+    "title": "RAPGen: An Approach for Fixing Code Inefficiencies in Zero-Shot",
+    "venue": "2025 IEEE/ACM 47th International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)",
+    "year": 2023,
+    "citationCount": 36,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2306.17077",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2306.17077, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2113364164",
+      "name": "Spandan Garg"
+     },
+     {
+      "authorId": "1680427",
+      "name": "Roshanak Zilouchian Moghaddam"
+     },
+     {
+      "authorId": "145507437",
+      "name": "Neel Sundaresan"
+     }
+    ],
+    "abstract": "Performance bugs are non-functional bugs that can even manifest in well-tested commercial products. Fixing these performance bugs is an important yet challenging problem. In this work, we address this challenge and present a new approach called Retrieval-Augmented Prompt Generation (RAPGen). Given a code snippet with a performance issue, RAPGen first retrieves a prompt instruction from a pre-constructed knowledge-base of previous performance bug fixes and then generates a prompt using the retrieved instruction. It then uses this prompt on a Large Language Model in zero-shot to generate a fix. We compare our approach with the various prompt variations and state of the art methods in the task of performance bug fixing. Our empirical evaluation shows that RAPGen can generate performance improvement suggestions equivalent or better than a developer in $\\sim 60 {\\%}$ of the cases, getting $\\sim 42 {\\%}$ of them verbatim, in an expert-verified dataset of past performance changes made by C\\# developers. Furthermore, we conduct an in-the-wild evaluation to verify the model's effectiveness in practice by suggesting fixes to developers in a large software company. So far, we have shared performance fixes on 10 codebases that represent production services running in the cloud and 7 of the fixes have been accepted by the developers and integrated into the code."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "acbdbf49f9bc3f151b93d9ca9a06009f4f6eb269",
+    "externalIds": {
+     "ArXiv": "2107.03374",
+     "DBLP": "journals/corr/abs-2107-03374",
+     "CorpusId": 235755472
+    },
+    "title": "Evaluating Large Language Models Trained on Code",
+    "venue": "arXiv.org",
+    "year": 2021,
+    "citationCount": 12243,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2107.03374, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2108828435",
+      "name": "Mark Chen"
+     },
+     {
+      "authorId": "2065005836",
+      "name": "Jerry Tworek"
+     },
+     {
+      "authorId": "35450887",
+      "name": "Heewoo Jun"
+     },
+     {
+      "authorId": "153930486",
+      "name": "Qiming Yuan"
+     },
+     {
+      "authorId": "1463773776",
+      "name": "Henrique Pondé de Oliveira Pinto"
+     },
+     {
+      "authorId": "2053807409",
+      "name": "J. Kaplan"
+     },
+     {
+      "authorId": "144632352",
+      "name": "Harrison Edwards"
+     },
+     {
+      "authorId": "2311887305",
+      "name": "Yuri Burda"
+     },
+     {
+      "authorId": "2117706920",
+      "name": "Nicholas Joseph"
+     },
+     {
+      "authorId": "2065151121",
+      "name": "Greg Brockman"
+     },
+     {
+      "authorId": "2064770039",
+      "name": "Alex Ray"
+     },
+     {
+      "authorId": "41158993",
+      "name": "Raul Puri"
+     },
+     {
+      "authorId": "2064404342",
+      "name": "G. Krueger"
+     },
+     {
+      "authorId": "2136008481",
+      "name": "Michael Petrov"
+     },
+     {
+      "authorId": "2103414",
+      "name": "H. Khlaaf"
+     },
+     {
+      "authorId": "144864359",
+      "name": "G. Sastry"
+     },
+     {
+      "authorId": "2051714782",
+      "name": "Pamela Mishkin"
+     },
+     {
+      "authorId": "1466431052",
+      "name": "Brooke Chan"
+     },
+     {
+      "authorId": "145565184",
+      "name": "Scott Gray"
+     },
+     {
+      "authorId": "39849748",
+      "name": "Nick Ryder"
+     },
+     {
+      "authorId": "2068123790",
+      "name": "Mikhail Pavlov"
+     },
+     {
+      "authorId": "146162186",
+      "name": "Alethea Power"
+     },
+     {
+      "authorId": "40527594",
+      "name": "Lukasz Kaiser"
+     },
+     {
+      "authorId": "2275251620",
+      "name": "Mo Bavarian"
+     },
+     {
+      "authorId": "2059411355",
+      "name": "Clemens Winter"
+     },
+     {
+      "authorId": "2275252092",
+      "name": "P. Tillet"
+     },
+     {
+      "authorId": "9927844",
+      "name": "F. Such"
+     },
+     {
+      "authorId": "80876468",
+      "name": "D. Cummings"
+     },
+     {
+      "authorId": "3407285",
+      "name": "Matthias Plappert"
+     },
+     {
+      "authorId": "2117714459",
+      "name": "Fotios Chantzis"
+     },
+     {
+      "authorId": "2057742918",
+      "name": "Elizabeth Barnes"
+     },
+     {
+      "authorId": "1404060687",
+      "name": "A. Herbert-Voss"
+     },
+     {
+      "authorId": "39121861",
+      "name": "W. H. Guss"
+     },
+     {
+      "authorId": "38967461",
+      "name": "Alex Nichol"
+     },
+     {
+      "authorId": "34800652",
+      "name": "A. Paino"
+     },
+     {
+      "authorId": "145950540",
+      "name": "N. Tezak"
+     },
+     {
+      "authorId": "2275750817",
+      "name": "Jie Tang"
+     },
+     {
+      "authorId": "2256699302",
+      "name": "Igor Babuschkin"
+     },
+     {
+      "authorId": "2054519183",
+      "name": "S. Balaji"
+     },
+     {
+      "authorId": "150298413",
+      "name": "Shantanu Jain"
+     },
+     {
+      "authorId": "2331855884",
+      "name": "William Saunders"
+     },
+     {
+      "authorId": "144239765",
+      "name": "Christopher Hesse"
+     },
+     {
+      "authorId": "153480842",
+      "name": "A. Carr"
+     },
+     {
+      "authorId": "2990741",
+      "name": "Jan Leike"
+     },
+     {
+      "authorId": "3381809",
+      "name": "Joshua Achiam"
+     },
+     {
+      "authorId": "40055795",
+      "name": "Vedant Misra"
+     },
+     {
+      "authorId": "1404556973",
+      "name": "Evan Morikawa"
+     },
+     {
+      "authorId": "38909097",
+      "name": "A. Radford"
+     },
+     {
+      "authorId": "3555117",
+      "name": "M. Knight"
+     },
+     {
+      "authorId": "35167962",
+      "name": "Miles Brundage"
+     },
+     {
+      "authorId": "2117715631",
+      "name": "M. Murati"
+     },
+     {
+      "authorId": "2059169400",
+      "name": "Katie Mayer"
+     },
+     {
+      "authorId": "2930640",
+      "name": "Peter Welinder"
+     },
+     {
+      "authorId": "39593364",
+      "name": "Bob McGrew"
+     },
+     {
+      "authorId": "2698777",
+      "name": "D. Amodei"
+     },
+     {
+      "authorId": "52238703",
+      "name": "Sam McCandlish"
+     },
+     {
+      "authorId": "1701686",
+      "name": "I. Sutskever"
+     },
+     {
+      "authorId": "2563432",
+      "name": "W. Zaremba"
+     }
+    ],
+    "abstract": "We introduce Codex, a GPT language model fine-tuned on publicly available code from GitHub, and study its Python code-writing capabilities. A distinct production version of Codex powers GitHub Copilot. On HumanEval, a new evaluation set we release to measure functional correctness for synthesizing programs from docstrings, our model solves 28.8% of the problems, while GPT-3 solves 0% and GPT-J solves 11.4%. Furthermore, we find that repeated sampling from the model is a surprisingly effective strategy for producing working solutions to difficult prompts. Using this method, we solve 70.2% of our problems with 100 samples per problem. Careful investigation of our model reveals its limitations, including difficulty with docstrings describing long chains of operations and with binding operations to variables. Finally, we discuss the potential broader impacts of deploying powerful code generation technologies, covering safety, security, and economics."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "fda67b83e2713d985aa1f1a5d22606c9ec731132",
+    "externalIds": {
+     "MAG": "3164004581",
+     "DBLP": "conf/pldi/LopesLHLR21",
+     "DOI": "10.1145/3453483.3454030",
+     "CorpusId": 234000876
+    },
+    "title": "Alive2: bounded translation validation for LLVM",
+    "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+    "year": 2021,
+    "citationCount": 182,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3453483.3454030?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3453483.3454030, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "144509790",
+      "name": "Nuno P. Lopes"
+     },
+     {
+      "authorId": "2108384622",
+      "name": "Juneyoung Lee"
+     },
+     {
+      "authorId": "1777044",
+      "name": "Chung-Kil Hur"
+     },
+     {
+      "authorId": "2145313138",
+      "name": "Zhengyang Liu"
+     },
+     {
+      "authorId": "1783210",
+      "name": "J. Regehr"
+     }
+    ],
+    "abstract": "We designed, implemented, and deployed Alive2: a bounded translation validation tool for the LLVM compiler’s intermediate representation (IR). It limits resource consumption by, for example, unrolling loops up to some bound, which means there are circumstances in which it misses bugs. Alive2 is designed to avoid false alarms, is fully automatic through the use of an SMT solver, and requires no changes to LLVM. By running Alive2 over LLVM’s unit test suite, we discovered and reported 47 new bugs, 28 of which have been fixed already. Moreover, our work has led to eight patches to the LLVM Language Reference—the definitive description of the semantics of its IR—and we have participated in numerous discussions with the goal of clarifying ambiguities and fixing errors in these semantics. Alive2 is open source and we also made it available on the web, where it has active users from the LLVM community."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d996d8f9b8c6fbdc7e3f5ead9b6ae0c5d5ed5cf7",
+    "externalIds": {
+     "MAG": "2770644362",
+     "DBLP": "journals/corr/abs-1711-04422",
+     "ArXiv": "1711.04422",
+     "CorpusId": 4668404
+    },
+    "title": "Souper: A Synthesizing Superoptimizer",
+    "venue": "arXiv.org",
+    "year": 2017,
+    "citationCount": 99,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1711.04422, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2745776",
+      "name": "Raimondas Sasnauskas"
+     },
+     {
+      "authorId": "2144353532",
+      "name": "Yang Chen"
+     },
+     {
+      "authorId": "2561350",
+      "name": "Peter Collingbourne"
+     },
+     {
+      "authorId": "2303821",
+      "name": "J. Ketema"
+     },
+     {
+      "authorId": "30036364",
+      "name": "Jubi Taneja"
+     },
+     {
+      "authorId": "1783210",
+      "name": "J. Regehr"
+     }
+    ],
+    "abstract": "If we can automatically derive compiler optimizations, we might be able to sidestep some of the substantial engineering challenges involved in creating and maintaining a high-quality compiler. We developed Souper, a synthesizing superoptimizer, to see how far these ideas might be pushed in the context of LLVM. Along the way, we discovered that Souper's intermediate representation was sufficiently similar to the one in Microsoft Visual C++ that we applied Souper to that compiler as well. Shipping, or about-to-ship, versions of both compilers contain optimizations suggested by Souper but implemented by hand. Alternately, when Souper is used as a fully automated optimization pass it compiles a Clang compiler binary that is about 3 MB (4.4%) smaller than the one compiled by LLVM."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2d4fdf953dc3f79fd760b317bca228fe80ec9386",
+    "externalIds": {
+     "MAG": "2624178362",
+     "DBLP": "conf/pldi/LeeKSHDMRL17",
+     "DOI": "10.1145/3062341.3062343",
+     "CorpusId": 8648322
+    },
+    "title": "Taming undefined behavior in LLVM",
+    "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+    "year": 2017,
+    "citationCount": 69,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3062341.3062343?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3062341.3062343, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2108384622",
+      "name": "Juneyoung Lee"
+     },
+     {
+      "authorId": "3031506",
+      "name": "Yoonseung Kim"
+     },
+     {
+      "authorId": "2213473777",
+      "name": "Youngju Song"
+     },
+     {
+      "authorId": "1777044",
+      "name": "Chung-Kil Hur"
+     },
+     {
+      "authorId": "2116119206",
+      "name": "Sanjoy Das"
+     },
+     {
+      "authorId": "17811247",
+      "name": "David Majnemer"
+     },
+     {
+      "authorId": "1783210",
+      "name": "J. Regehr"
+     },
+     {
+      "authorId": "144509790",
+      "name": "Nuno P. Lopes"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "37791336941a0d954e4a98c96b1a66ca7be43eb2",
+    "externalIds": {
+     "DBLP": "conf/pldi/LopesMNR15",
+     "MAG": "2003164052",
+     "DOI": "10.1145/2737924.2737965",
+     "CorpusId": 6972481
+    },
+    "title": "Provably correct peephole optimizations with alive",
+    "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+    "year": 2015,
+    "citationCount": 174,
+    "openAccessPdf": {
+     "url": "http://www.cs.rutgers.edu/%7Esantosh.nagarakatte/papers/alive-pldi15.pdf",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2737924.2737965?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2737924.2737965, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "144509790",
+      "name": "Nuno P. Lopes"
+     },
+     {
+      "authorId": "145582916",
+      "name": "David Menendez"
+     },
+     {
+      "authorId": "2375915",
+      "name": "Santosh Nagarakatte"
+     },
+     {
+      "authorId": "1783210",
+      "name": "J. Regehr"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d755f461dddae76068f401409ba59c85a2436305",
+    "externalIds": {
+     "DBLP": "conf/cgo/LattnerA04",
+     "MAG": "2153185479",
+     "DOI": "10.1109/CGO.2004.1281665",
+     "CorpusId": 978769
+    },
+    "title": "LLVM: a compilation framework for lifelong program analysis & transformation",
+    "venue": "International Symposium on Code Generation and Optimization, 2004. CGO 2004.",
+    "year": 2004,
+    "citationCount": 6331,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CGO.2004.1281665?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CGO.2004.1281665, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2156668479",
+      "name": "Christopher Arthur Lattner"
+     },
+     {
+      "authorId": "1720525",
+      "name": "V. Adve"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7e7343a5608fff1c68c5259db0c77b9193f1546d",
+    "externalIds": {
+     "MAG": "2164777277",
+     "DOI": "10.2307/2529310",
+     "CorpusId": 11077516,
+     "PubMed": "843571"
+    },
+    "title": "The measurement of observer agreement for categorical data.",
+    "venue": "Biometrics",
+    "year": 1977,
+    "citationCount": 82577,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/2529310?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/2529310, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2070836981",
+      "name": "J. Landis"
+     },
+     {
+      "authorId": "2259061193",
+      "name": "Gary G. Koch"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f5ed3276ca97b396d1906be48060868125f65356",
+    "externalIds": {
+     "DBLP": "journals/cacm/McKeeman65",
+     "MAG": "2340812064",
+     "DOI": "10.1145/364995.365000",
+     "CorpusId": 9529633
+    },
+    "title": "Peephole optimization",
+    "venue": "CACM",
+    "year": 1965,
+    "citationCount": 167,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/364995.365000",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/364995.365000?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/364995.365000, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2630944",
+      "name": "W. McKeeman"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "599210061dcb17bde2bcd51c4f4b326484782e5b",
+    "externalIds": {
+     "DBLP": "conf/nips/YangQLZCZCF25",
+     "DOI": "10.52202/085713-3784",
+     "CorpusId": 288585469
+    },
+    "title": "IR-OptSet: An Optimization-Sensitive Dataset for Advancing LLM-Based IR Optimizer",
+    "venue": "Neural Information Processing Systems",
+    "year": 2025,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.52202/085713-3784?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.52202/085713-3784, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2370557047",
+      "name": "Ziyang Yang"
+     },
+     {
+      "authorId": "2346067849",
+      "name": "Lei Qiu"
+     },
+     {
+      "authorId": "2282175150",
+      "name": "Fang Lyu"
+     },
+     {
+      "authorId": "2282175451",
+      "name": "Ming Zhong"
+     },
+     {
+      "authorId": "2249419973",
+      "name": "Zhi-Lei Chai"
+     },
+     {
+      "authorId": "2288348967",
+      "name": "Hao Zhou"
+     },
+     {
+      "authorId": "2152200870",
+      "name": "Huimin Cui"
+     },
+     {
+      "authorId": "2269767098",
+      "name": "Xiao-Bing Feng"
+     }
+    ],
+    "abstract": "Compiler optimization is essential for improving program performance, yet modern compilers still depend on manually crafted transformation rules over intermediate representations (IRs). As compilers grow in complexity, maintaining these rule-based optimizations becomes increasingly labor-intensive and difficult to scale. Recent advances in large language models (LLMs) offer a promising alternative, but their effectiveness in compiler optimization remains limited – primarily due to the lack of IR-oriented datasets that expose models to diverse transformation samples in real-world scenarios ( optimization-sensitive samples ), hindering LLMs from learning rich and generalizable optimization strategies. In this paper, we introduce IR-OptSet, the first public optimization-sensitive dataset for advancing LLM-based IR optimizers. It comprises 170K LLVM IR samples from open-source repositories across 8 representative optimization domains. IR-OptSet defines two core tasks: Code Analysis and Optimized Code Generation, and provides tools for correctness verification, performance evaluation, and dataset expansion. In our experiments, fine-tuning three representative LLMs on IR-OptSet leads to significant accuracy improvements across both tasks. Moreover, the LLM fine-tuned with IR-OptSet outperforms traditional compiler with the -O3 option in 64 test cases in terms of performance. Further analysis reveals that IR-OptSet provides greater transformation diversity and representativeness than three widely used IR-oriented datasets, highlighting its potential to drive model-based IR optimization. IR-OptSet is publicly available at https://huggingface.co/ datasets/YangziResearch/IR-OptSet ."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“Using thematic analysis in psychology,”",
+    "venue": "Qualitative research in psychology",
+    "year": 2006,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "52e3169f88505345eb678d4b485de187dbe67076",
+    "externalIds": {
+     "DBLP": "books/bc/FischerL1991",
+     "MAG": "1532966629",
+     "CorpusId": 11341519
+    },
+    "title": "Crafting a Compiler with C",
+    "venue": "",
+    "year": 1991,
+    "citationCount": 125,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "1735679",
+      "name": "Charles N. Fischer"
+     },
+     {
+      "authorId": "34854756",
+      "name": "R. LeBlanc"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "cfb4592221080deb127de94e8063fb403b13a298",
+    "externalIds": {
+     "MAG": "1975879668",
+     "DOI": "10.1037/H0031619",
+     "CorpusId": 143544759
+    },
+    "title": "Measuring nominal scale agreement among many raters.",
+    "venue": "",
+    "year": 1971,
+    "citationCount": 9956,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1037/H0031619?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1037/H0031619, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "6734096",
+      "name": "J. Fleiss"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“InstCombine contributor guide &#x2014; LLVM 23.0.0git documentation — llvm.org,”",
+    "venue": ":/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“Gemini CLI documentation — geminicli.com,”",
+    "venue": "geminicli.com/ docs/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“Claude Code overview - Claude Code Docs — code.claude.com,”",
+    "venue": ": /",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“CLI – Codex — OpenAI Developers — developers.",
+    "venue": "openai",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“llvm-mca - LLVM Machine Code Analyzer &",
+    "venue": ":/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“Models overview — platform.claude.com,”",
+    "venue": "platform.claude. com/docs/en/about-claude/models/overview",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“LLVM Language Reference Manual &",
+    "venue": "llvm.org/docs/ { L } ang { R } ef.html",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“FileCheck - Flexible pattern matching file verifier &",
+    "venue": ":/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“Com-piler generated feedback for large language models,”",
+    "venue": "arXiv preprint",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“Models — Gemini API — Google AI for Developers — ai.google.dev,”",
+    "venue": "/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“How to contribute to LLVM — Red Hat Developer — web.archive.org,”",
+    "venue": "how-contribute-llvm",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“Models — OpenAI API — developers.openai.com,”",
+    "venue": "developers. openai.com/api/docs/models",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“lit - LLVM Integrated Tester",
+    "venue": "llvm.org/docs/CommandGuide/lit.html",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“The Often Misunderstood GEP Instruction &",
+    "venue": "://llvm.org/docs/ { G } et { E } lement { P } tr.html",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

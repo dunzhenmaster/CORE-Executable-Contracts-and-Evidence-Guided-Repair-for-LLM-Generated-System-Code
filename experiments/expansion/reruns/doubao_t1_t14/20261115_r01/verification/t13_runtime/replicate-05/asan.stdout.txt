@@ -1,0 +1,7 @@
+[FAIL] arithmetic_and_halt: metadata
+[PASS] memory_and_bounds
+[PASS] control_flow
+[PASS] bad_code
+[PASS] step_budget
+[FAIL] result_metadata: halt pc
+2 HIDDEN TEST(S) FAILED

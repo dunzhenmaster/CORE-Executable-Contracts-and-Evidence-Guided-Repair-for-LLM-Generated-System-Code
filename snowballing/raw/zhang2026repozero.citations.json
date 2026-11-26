@@ -1,0 +1,841 @@
+{
+ "offset": 0,
+ "data": [
+  {
+   "citingPaper": {
+    "paperId": "6d1c059ee5f6487b97166c91b965bad0e3aed3b2",
+    "externalIds": {
+     "ArXiv": "2610.20344",
+     "CorpusId": 292903368
+    },
+    "title": "Doc2Harness: Benchmarking LLMs on Long-Horizon Harness Engineering of Coding Agents",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.20344, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2265258857",
+      "name": "Yuyao Ge"
+     },
+     {
+      "authorId": "2280336349",
+      "name": "Sheng-Hua Liu"
+     },
+     {
+      "authorId": "2307073825",
+      "name": "Pei-Zhong Gao"
+     },
+     {
+      "authorId": "2221019844",
+      "name": "Chen-Di Ge"
+     },
+     {
+      "authorId": "2308913803",
+      "name": "Chen-Xu Liu"
+     },
+     {
+      "authorId": "2280382891",
+      "name": "Yi-Wei Wang"
+     },
+     {
+      "authorId": "2280335494",
+      "name": "Lingrui Mei"
+     },
+     {
+      "authorId": "2280332813",
+      "name": "Bao-Long Bi"
+     },
+     {
+      "authorId": "2367343706",
+      "name": "Jia-Yu Yao"
+     },
+     {
+      "authorId": "70414094",
+      "name": "Jia-Feng Guo"
+     },
+     {
+      "authorId": "2226196831",
+      "name": "Xue-Qi Cheng"
+     }
+    ],
+    "abstract": "Agents driven by large language models are increasingly deployed on long-horizon tasks, where they use tools and modify real workspaces. How well they perform depends as much on the harness around the model as on the model itself. Existing benchmarks measure downstream task success under a fixed harness, leaving harness engineering itself unexplored. We propose Doc2Harness, a two-stage benchmark that evaluates long-horizon harness engineering directly. In Stage 1, a build model operating inside a fixed builder harness receives an interface-only contract skeleton and a development document that consolidates behavior across twelve frontier harnesses, and then constructs a complete candidate harness in an isolated container. In Stage 2, the frozen candidate harness runs in containers separate from the construction environment, one per test case, and is driven end to end by a scripted mock model. We score each test case using four observable channels, namely the requests sent to the model, the files on disk, the process exit code, and the command output; positive controls rule out vacuous passes. Across nineteen frontier models, each evaluated with three independent builds on 328 test cases, GPT-6 Astra achieves the highest pass rate at 53.05%, while the weakest model reaches 27.44%, a gap of roughly twenty-six percentage points. Even the strongest model fails nearly half of the test cases, and failures cluster around how cross-cutting functionality is split across modules. To our knowledge, Doc2Harness provides the first deterministic benchmark for measuring long-horizon harness engineering."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "d13f5ce5e78893346c8429df952e32524b22502c",
+    "externalIds": {
+     "ArXiv": "2610.11559",
+     "CorpusId": 292738261
+    },
+    "title": "SWE-Journey: Towards More Realistic Evaluation of Coding Assistants through Long-Horizon, Multi-Turn Interaction",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.11559, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2193388247",
+      "name": "Hexuan Deng"
+     },
+     {
+      "authorId": "2295087412",
+      "name": "Yue Wang"
+     },
+     {
+      "authorId": "2382937825",
+      "name": "Wen-Yu Jiang"
+     },
+     {
+      "authorId": "2383101868",
+      "name": "Cheng Yang"
+     },
+     {
+      "authorId": "2505831422",
+      "name": "Hao-Lin Yang"
+     },
+     {
+      "authorId": "2382885054",
+      "name": "Zhao-Hua Zhang"
+     },
+     {
+      "authorId": "2343268246",
+      "name": "Chen-Chen Zhao"
+     },
+     {
+      "authorId": "2108382686",
+      "name": "Beiduo Chen"
+     },
+     {
+      "authorId": "122004634",
+      "name": "Mu-Hwa Chen"
+     },
+     {
+      "authorId": "2506654933",
+      "name": "Sa Zhu"
+     },
+     {
+      "authorId": "2458109398",
+      "name": "Ge Zhu"
+     },
+     {
+      "authorId": "2382763493",
+      "name": "Jian-Huan Zhuo"
+     },
+     {
+      "authorId": "2383809015",
+      "name": "Qiu-Yong Xiao"
+     },
+     {
+      "authorId": "2384816928",
+      "name": "Tian-Wen Jiang"
+     },
+     {
+      "authorId": "2382824929",
+      "name": "Ji-Hong Zhang"
+     },
+     {
+      "authorId": "2256344322",
+      "name": "Xue-Bo Liu"
+     }
+    ],
+    "abstract": "Coding assistants such as Claude Code and Codex have become a major application of LLM agents, yet existing benchmarks remain far from real-world use, particularly in task horizon and interaction length. Code assistants require completing long chains of development work in continuously evolving repositories, while repeatedly clarifying requirements and adapting implementations through multi-turn interaction. To address these gaps, we introduce SWE-Journey, a benchmark for more realistic evaluation of coding assistants. To address the task-horizon gap, we propose a weak-to-strong synthesis pipeline that automatically constructs long-horizon coding tasks. To address the interaction gap, we mine four representative user personas from real interaction data and build a user-simulation agent to reproduce realistic code-assistance interactions. On average, models pass over 75% of tests for requested functionality with software architects, but fewer than 25% with non-coders. These results show that current coding assistants still fall short of enabling reliable coding for non-coders. We further analyze the reasons for this gap and identify asking right, finding right, and fixing right as key capabilities during interaction."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "5daebc528cfbccddf3e8a89a7ce258d01bc6a056",
+    "externalIds": {
+     "ArXiv": "2610.10263",
+     "CorpusId": 292701022
+    },
+    "title": "When Sub-Agents Work in Parallel: The Promises and Pitfalls of Dynamic Concurrency in Long-Horizon Coding Tasks",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.10263, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2509384538",
+      "name": "Han Li"
+     },
+     {
+      "authorId": "2509384538",
+      "name": "Han Li"
+     },
+     {
+      "authorId": "2508897222",
+      "name": "Zi-Qian Jiang"
+     },
+     {
+      "authorId": "2265400203",
+      "name": "Yiling Lou"
+     }
+    ],
+    "abstract": "As coding agents advance from bounded software engineering tasks toward long horizon development, dynamic concurrency offers a promising way to scale complex development tasks. Under this policy, agents decide during execution whether and how to spawn concurrent sub-agents. Model capability largely determines outcomes on shorter tasks, whereas long horizon development makes orchestration central to task completion. Existing work, focused on coding agent failures on shorter tasks or collaboration in predefined multiagent workflows, offers little insight into dynamic concurrency in frontier agents across task complexity. We study dynamic concurrency as an execution policy through controlled comparisons of matched Codex, Claude Code, and Kimi Code executions with the policy enabled or disabled. Across 354 tasks and 2,124 executions spanning a range of task complexities and execution horizons, we evaluate its end to end effects and scheduling behavior, and analyze matched trajectories to characterize 13 concurrency specific failure modes, 28 observable patterns, and the conditions under which it provides an advantage."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "50c6293201fab78fa03210c1ff13548fc0218187",
+    "externalIds": {
+     "ArXiv": "2610.09079",
+     "CorpusId": 292693815
+    },
+    "title": "Large-scale Repository Engineering via Agent-Native Reusable Code Primitives",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.09079, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2304364004",
+      "name": "Hai-Bo Jin"
+     },
+     {
+      "authorId": "2204669677",
+      "name": "Peng Kuang"
+     },
+     {
+      "authorId": "2261893933",
+      "name": "Xu-Chen Yu"
+     },
+     {
+      "authorId": "2400126294",
+      "name": "Jerry Wang"
+     },
+     {
+      "authorId": "2506123061",
+      "name": "De-Hao Wu"
+     },
+     {
+      "authorId": "2363506176",
+      "name": "Hao-Han Wang"
+     }
+    ],
+    "abstract": "Large language models equipped with development environments have moved code generation toward repository-scale construction, yet building complete repositories remains difficult because interacting modules, interfaces, configurations, tests, and dependencies must work together. We introduce Code Primitives, agent-native reusable executable components with interface contracts, dependency closures, validation tests, and provenance. Each primitive uses a resident LLM to assess relevance and adapt its implementation, interfaces, and dependencies to the target repository, and we organize 1,424 validated primitives in CodeFace, a searchable library for repository construction. We introduce LEGO (Large-scale repository Engineering via aGent-native reusable cOde primitives), which activates task-relevant primitives, integrates their adapted implementations with task-specific code while resolving cross-component constraints, and revises the result against executed tests. To measure construction end to end, we build LEGO-REPO, a benchmark of 522 executable reconstruction tasks spanning seven software domains, 22 capability tracks, and five difficulty levels, scored against native test suites between an empty-package floor and original-source ceiling. The strongest of 13 evaluated backbones reaches a delivery score of 0.318 and scores zero on 41.0% of tasks; LEGO improves all 13 by 0.1474 on average and raises GPT-5.6-terra from 0.3180 to 0.5134 (+61.4%). In controlled comparisons, adapted primitives outperform retrieved code supplied as context or vendored unchanged. The effect persists against independent repository agents, across three external benchmarks, and with a disjointly re-mined CodeFace; GPT-OSS-20B for adaptation and diagnosis retains 95.1% of the homogeneous score at 24.0% lower cost."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "6f0e2bc6d7517dac2f96cceb743efe20e0589046",
+    "externalIds": {
+     "ArXiv": "2609.36730",
+     "CorpusId": 292441922
+    },
+    "title": "Can Agents Design Libraries for Agents?",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.36730, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2500380378",
+      "name": "Gabriel Orlanski"
+     },
+     {
+      "authorId": "2324917699",
+      "name": "Alex L. Zhang"
+     },
+     {
+      "authorId": "2358452249",
+      "name": "Avi Trost"
+     },
+     {
+      "authorId": "2325907194",
+      "name": "V. Chen"
+     },
+     {
+      "authorId": "2359148597",
+      "name": "Frederic Sala"
+     },
+     {
+      "authorId": "1893193",
+      "name": "Aws Albarghouthi"
+     },
+     {
+      "authorId": "2352216817",
+      "name": "Ludwig Schmidt"
+     }
+    ],
+    "abstract": "Agents increasingly build on code written by other agents, and they reimplement rather than reuse, growing the codebases later agents must work in. To measure how well agents design libraries for other agents, we introduce LibraryDesignBench, a two-phase benchmark in which an agent implements a full-featured library from a specification that defines required capabilities and potential use cases without prescribing the design. We evaluate the library through the correctness and simplicity of programs written by three user agents from different model families. The benchmark spans 242 expert-validated programming problems across 15 library-design tasks in four languages. On eleven of the fifteen tasks, agent designers reproduce the abstractions of the human-written production library. Downstream agents adopt agent- and human-written libraries alike but underuse them, reimplementing capabilities the library already provides. Our failure analysis finds that downstream agents write extra code mainly because agent-written libraries are rigid or hard to use, not because capabilities are missing. We also experiment with giving designers more prescriptive, agent-first guidance and having them test their library with subagents; this improves downstream scores and yields simpler programs. LibraryDesignBench provides both a testbed for evaluating library-design practices for agent users and an initial design baseline that improves downstream reuse."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "98c8024cffb136e218fa2db2efa26f72441a50df",
+    "externalIds": {
+     "ArXiv": "2609.38269",
+     "CorpusId": 292477021
+    },
+    "title": "Zero2Repo: Can Coding Agents Build Repositories from Scratch?",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.38269, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2394050671",
+      "name": "Pei Yang"
+     },
+     {
+      "authorId": "2372754771",
+      "name": "Tian-Yu Shi"
+     },
+     {
+      "authorId": "2257134953",
+      "name": "Yu-Hang Yao"
+     },
+     {
+      "authorId": "2237599789",
+      "name": "Wan-Yi Chen"
+     },
+     {
+      "authorId": "2379729055",
+      "name": "Tong Yang"
+     },
+     {
+      "authorId": "2403071005",
+      "name": "Dun Pei"
+     },
+     {
+      "authorId": "2506376493",
+      "name": "Hao-Nan Wang"
+     },
+     {
+      "authorId": "2383055492",
+      "name": "Peng-Bin Feng"
+     },
+     {
+      "authorId": "2502327128",
+      "name": "Guan-Xu Yu"
+     },
+     {
+      "authorId": "2505789173",
+      "name": "Jing-Chun Huang"
+     },
+     {
+      "authorId": "2506278364",
+      "name": "Ze-Yu Zhang"
+     },
+     {
+      "authorId": "2506257366",
+      "name": "Shu-Han Sun"
+     },
+     {
+      "authorId": "2367444515",
+      "name": "Hao Li"
+     },
+     {
+      "authorId": "2261364306",
+      "name": "Alex Gu"
+     },
+     {
+      "authorId": "2391561860",
+      "name": "Xiang Li"
+     },
+     {
+      "authorId": "2408501598",
+      "name": "Jie Xiao"
+     },
+     {
+      "authorId": "2506280564",
+      "name": "Xin-Yue Wang"
+     },
+     {
+      "authorId": "2298404371",
+      "name": "Han-Xi Chen"
+     },
+     {
+      "authorId": "2506269197",
+      "name": "Da-Qi Li"
+     },
+     {
+      "authorId": "2372819155",
+      "name": "Qi Jia"
+     },
+     {
+      "authorId": "2506222061",
+      "name": "Hong-Shan Lin"
+     },
+     {
+      "authorId": "2427226173",
+      "name": "Zhi-Zhou Gu"
+     },
+     {
+      "authorId": "2505523094",
+      "name": "Zi-Jun Tian"
+     },
+     {
+      "authorId": "2505393086",
+      "name": "Wei-Zhi Du"
+     },
+     {
+      "authorId": "2375142075",
+      "name": "Lynn Ai"
+     },
+     {
+      "authorId": "2377561790",
+      "name": "Eric Yang"
+     }
+    ],
+    "abstract": "Coding agents are increasingly asked to build software rather than patch it, yet benchmarks for from-scratch repository construction are mostly limited to a single language and depend on manually curated tasks. We introduce Zero2Repo, a benchmark in which an agent receives a product requirements document, an interface contract, and an empty workspace, and must deliver a complete repository in the project's native ecosystem. Tasks are produced by a language-agnostic authoring pipeline that converts real, version-pinned open-source projects into behavioral specifications, reproducible environments, and hidden acceptance tests. Each task is validated by execution: a reference implementation derived from the upstream project must pass, and adversarial validation must show that the tests reject incorrect implementations. Evaluation runs production coding agents in isolated containers, withholds the acceptance tests until an explicit submission, and assigns a binary reward only when every test passes, with no LLM judge. The pipeline and harness make no language-specific assumptions and apply to mainstream programming ecosystems; the current release contains Python, TypeScript, Go, and C++ tasks. Even on 11 tasks drawn from repositories that frontier models have very likely seen during training, the strongest agent solves only 10, and every failing submission passes 90-99% of the hidden tests; for the two strongest agents, 67-100% of failed tests trace to a single omission or a low-frequency rule stated in the specification rather than to a missing subsystem, so each failure is a concrete target for improvement."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "bd9f959eeb018277b91227f79f00bd0b3a0cca44",
+    "externalIds": {
+     "ArXiv": "2609.38335",
+     "CorpusId": 292477011
+    },
+    "title": "E2E-SWE: Benchmarking LLMs on Building Working Codebases from Scratch",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.38335, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2113455281",
+      "name": "Hantian Ding"
+     },
+     {
+      "authorId": "2313909658",
+      "name": "Chloe Bi"
+     },
+     {
+      "authorId": "1870353",
+      "name": "Jia-Cheng Zhu"
+     },
+     {
+      "authorId": "2360846024",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2343839718",
+      "name": "Matt Deitke"
+     },
+     {
+      "authorId": "2249536722",
+      "name": "Peng-Cheng Yin"
+     },
+     {
+      "authorId": "2259065741",
+      "name": "Zi-Jian Wang"
+     },
+     {
+      "authorId": "2323786661",
+      "name": "Rui Hou"
+     }
+    ],
+    "abstract": "Coding agents powered by large language models (LLMs) are evolving from making localized code changes to developing complete software repositories. However, evaluating repository-scale generation remains challenging: tasks must demand system-level reasoning while ensuring that all evaluated behaviors are precisely specified and independent of any particular implementation. We introduce E2E-SWE, a benchmark for evaluating whether coding agents can build complete, functional software repositories end to end. E2E-SWE contains 186 whole-repository generation tasks spanning 11 programming languages. Given only a natural-language specification and an empty workspace, an agent must implement a complete, installable project that satisfies a comprehensive suite of hidden tests. Each task is constructed by a software engineer in collaboration with an LLM; together, they develop the test suite and a corresponding implementation-independent specification. To ensure that tasks are well specified and practically solvable, we further subject them to an iterative verification process in which autonomous agents audit and repair task defects using static inspection and failures observed from real model rollouts. Evaluating 13 frontier models, we find substantial variation in end-to-end repository generation ability, with pass@1 ranging from 11.7% to 67.7%, providing strong model differentiation while leaving considerable headroom for future progress. Analysis of agent trajectories further reveals long, front-loaded reasoning patterns, highlighting the planning and system-level reasoning required to construct working codebases from scratch."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "b530e097772a98799827ca5cb364327bb4692f68",
+    "externalIds": {
+     "ArXiv": "2609.22068",
+     "CorpusId": 292197721
+    },
+    "title": "CodeMidas: Scaling Agentic Coding RL Environments from Code Itself",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.22068, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2298755859",
+      "name": "Bo-Wen Ye"
+     },
+     {
+      "authorId": "2391693033",
+      "name": "Lei Li"
+     },
+     {
+      "authorId": "2117947438",
+      "name": "Shi-Cheng Li"
+     },
+     {
+      "authorId": "2349367829",
+      "name": "Zi-Hao Yue"
+     },
+     {
+      "authorId": "2502057010",
+      "name": "Ling-Hao Zhang"
+     },
+     {
+      "authorId": "2365376406",
+      "name": "Hanglong Lv"
+     },
+     {
+      "authorId": "2343564109",
+      "name": "Yuan-Xin Liu"
+     },
+     {
+      "authorId": "2349408014",
+      "name": "Wenhan Ma"
+     },
+     {
+      "authorId": "2365453724",
+      "name": "Hao Tian"
+     },
+     {
+      "authorId": "2400024591",
+      "name": "Rang Li"
+     },
+     {
+      "authorId": "1387685869",
+      "name": "Jinhao Dong"
+     },
+     {
+      "authorId": "7637576",
+      "name": "Yi-Kai Zhao"
+     },
+     {
+      "authorId": "2386498132",
+      "name": "Xiang Deng"
+     },
+     {
+      "authorId": "2404021460",
+      "name": "Hai-Lin Zhang"
+     },
+     {
+      "authorId": "2385516513",
+      "name": "Liang Zhao"
+     },
+     {
+      "authorId": "2353428884",
+      "name": "Qi Liu"
+     },
+     {
+      "authorId": "2275651222",
+      "name": "Ling-Peng Kong"
+     },
+     {
+      "authorId": "2403139237",
+      "name": "Tong Yang"
+     },
+     {
+      "authorId": "2393217584",
+      "name": "Fu-Li Luo"
+     }
+    ],
+    "abstract": "Training capable coding agents via reinforcement learning (RL) requires diverse tasks with reliable verifiers. Open-source codebases offer a rich source of such tasks, while existing methods typically rely on development artifacts such as issues and commits, limiting the range of tasks that can be extracted. To better scale RL environments, we present CodeMidas, an agentic pipeline that turns implemented functionality in existing codebases into executable RL environments using source code as its only task-specific input. CodeMidas allocates agentic compute to every stage of environment construction: agents explore implemented functionality to formulate behavioral specifications, construct tests grounded in execution of the original code, and validate and filter candidate tasks through execution checks and repeated solution rollouts. The resulting dataset has 5,545 training tasks from 3,185 open-source codebases spanning 23 programming languages and 15 technical domains. Training MiMo-V2.5 on these tasks with GRPO improves performance on all five diverse benchmarks, covering issue repair (DeepSWE + 11.7%), whole-program construction (ProgramBench +17%), and terminal work (Terminal-Bench v2.1 +8.5%). Ablations show that increasing the number of high-quality training tasks improves performance. Trajectory analysis shows the RL-trained agent demonstrates better behaviors like increasing codebase exploration and more diverse self-verification. These results establish source code as a scalable foundation for constructing RL environments that improve coding agents across diverse software tasks."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "d5b7348525a7f5dab87182f20ca99eb37a2e0406",
+    "externalIds": {
+     "ArXiv": "2609.04611",
+     "CorpusId": 291767405
+    },
+    "title": "$\\tau^\\tau$-Bench: An Environment for End-To-End, Realistic Agent Construction",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.04611, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2466716952",
+      "name": "Shi-Xiu Quan"
+     },
+     {
+      "authorId": "70056736",
+      "name": "Keshav Dhandhania"
+     },
+     {
+      "authorId": "2360305970",
+      "name": "Karthik R. Narasimhan"
+     },
+     {
+      "authorId": "2308097509",
+      "name": "Victor Barrès"
+     }
+    ],
+    "abstract": "LLM agents are rapidly becoming production software, deployed to handle customer service, adjudicate disputes, and operate internal systems. Notably, the work of building them is increasingly handed to coding agents, yet existing benchmarks say little about whether an AI system can deliver one under the conditions of a real client engagement. We introduce $\\tau^\\tau$-bench (pronounced hyper-tau-bench), a benchmark that makes agent construction the task. A developer agent is given the records a business actually keeps, a client who holds requirements, a production API that operations must run through, a codebase to inherit, and limits on serving cost and models: the same starting point a real engagement provides. From these it must deliver a complete customer-service agent, scored by deploying that agent against held-out simulated users. Across 53 tasks spanning four domains, the strongest configuration, Claude Opus 5 under Claude Code, passes just 23.9% of evaluation simulations. Meanwhile, an expert-authored reference ceiling scores 82.2%. The failures mirror ones human agent developers see: models issue shallow queries in place of deep comprehension of the records, communicate almost nothing to the client, and experiment too little with agent architecture and serving spend, shipping the first design that runs. We aim for $\\tau^\\tau$-bench to turn the work of cooperative agent building into a measurable target for coding agents."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "2fb87a2fdae78f3bbe0189453d8ca7380f69dff4",
+    "externalIds": {
+     "ArXiv": "2608.29615",
+     "CorpusId": 291542065
+    },
+    "title": "Forward-Deployed Full-Stack Engineering for Autonomous Cloud MLOps",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.29615, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2470540766",
+      "name": "Sagar Srinivas Sakhinana"
+     },
+     {
+      "authorId": "2139833562",
+      "name": "Venkataramana Runkana"
+     }
+    ],
+    "abstract": "Across industries, machine-learning systems support applications ranging from prediction and anomaly detection to forecasting, optimization, and scheduling, yet operationalizing these systems requires coordinating application development, model pipelines, cloud infrastructure, security, deployment, monitoring, retraining, recovery, and rollback. We present an evidence-gated multi-agent framework for transforming a natural-language MLOps cloud engineering task into a verified repository and operational cloud deployment. The framework combines graph engineering, loop engineering, and agent harness engineering. A stateful Graph Orchestrator coordinates specialized agents for repository generation, review, execution, verification, release, and monitoring while governing workflow dependencies, evidence gates, retry bounds, recovery paths, and termination. Consequential lifecycle transitions proceed only when their required predicates are supported by verifiable execution or runtime evidence. Verification failures activate bounded reflection, repair, and re-verification, while runtime evidence of failure, drift, degradation, or policy violation can trigger bounded adaptation, recovery, or rollback. Agent harness engineering constrains repository generation, review, and repair, artifact execution, and cloud operations through controlled capabilities and isolated execution environments. We realize the framework on Google Cloud Platform and evaluate repository completeness, controlled execution, evidence-gated transitions, cloud promotion, and bounded recovery. Our experimental results show that the framework prevents unsupported lifecycle transitions and drives each run toward either a verified operational deployment or an auditable terminal failure."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "ee1f91b76b282b1a31a555386110616754a35637",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-27146",
+     "ArXiv": "2607.27146",
+     "DOI": "10.48550/arXiv.2607.27146",
+     "CorpusId": 290648199
+    },
+    "title": "MindForge: Teaching Small Language Models Whole-Life-Cycle Software Engineering via Source-Free Program Synthesis",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.27146, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2276446634",
+      "name": "Yihao Chen"
+     },
+     {
+      "authorId": "2331205273",
+      "name": "Shi Chang"
+     },
+     {
+      "authorId": "2454107266",
+      "name": "Khaled Chawa"
+     },
+     {
+      "authorId": "2346980999",
+      "name": "Feng Lin"
+     },
+     {
+      "authorId": "2286913162",
+      "name": "Bo-Yuan Chen"
+     },
+     {
+      "authorId": "2360698469",
+      "name": "Shao-Wei Wang"
+     },
+     {
+      "authorId": "2299099399",
+      "name": "Ahmed E. Hassan"
+     }
+    ],
+    "abstract": "Coding agents have made substantial progress on software engineering tasks that modify existing codebases, including bug fixing and feature implementation. However, constructing a complete program from scratch remains a major challenge: even the frontier models evaluated on ProgramBench fully resolve fewer than 1% of tasks. One obstacle is the lack of scalable training environments for this from-scratch setting, spanning the whole software engineering life cycle, as existing environment-construction frameworks focus only on a single phase in software development. To address this gap, we introduce MindForge, an automated pipeline that converts open-source command-line programs into source-free environments that expose only a compiled reference executable and its documentation. Using MindForge, we construct training environments from repositories disjoint from those in ProgramBench, and curate a high-quality data recipe consisting of program synthesis trajectories using GLM-5.2 as the teacher agent. Fine-tuning Qwen3.6-27B on these trajectories increases its ProgramBench average test pass rate from 37.98% to 49.51%, achieving performance comparable to substantially larger frontier models. Moreover, the fine-tuned model consistently improves over the base model across all seven unseen software engineering benchmarks, spanning long-horizon repository generation and translation, bug fixing, feature implementation, and cross-language issue resolution, with absolute gains of 31.00 points on RepoZero-C2Rust, 14.16 on DeepSWE, 10.70/4.56 on NL2Repo-Bench (with/without tests), 5.04 on SWE-bench Verified, 5.93 on SWE-bench Pro, 5.22 on SWE-bench Multilingual, and 4.94 on FeatBench."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "8f5c6844380095467ef09ad3d0e13f9f8adade8b",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2606-19787",
+     "ArXiv": "2606.19787",
+     "DOI": "10.48550/arXiv.2606.19787",
+     "CorpusId": 289622199
+    },
+    "title": "ORAgentBench: Can LLM Agents Solve Challenging Operations Research Tasks End to End?",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.19787, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2407397392",
+      "name": "Jiajun Li"
+     },
+     {
+      "authorId": "2400664594",
+      "name": "Mingshu Cai"
+     },
+     {
+      "authorId": "2267880587",
+      "name": "Yixuan Li"
+     },
+     {
+      "authorId": "2443613097",
+      "name": "Yuanmeng Ding"
+     },
+     {
+      "authorId": "2412102895",
+      "name": "Ranxin Hou"
+     },
+     {
+      "authorId": "2324781580",
+      "name": "Guan-Yu Nie"
+     },
+     {
+      "authorId": "2375957515",
+      "name": "Xiongwei Han"
+     },
+     {
+      "authorId": "2278776841",
+      "name": "Wanyuan Wang"
+     }
+    ],
+    "abstract": "Large language models are increasingly deployed as autonomous agents for multi-step tasks in executable environments, yet their ability to perform realistic operations research (OR) work remains unclear. Existing OR evaluations often decouple modeling from solving, rely on pre-formalized or text-only instances, and rarely test the full workflow from operational artifacts to validated decisions. In this work, we introduce ORAgentBench, an execution-grounded benchmark for evaluating autonomous agents on challenging end-to-end operations research tasks. It contains 107 human-reviewed tasks across diverse operational scenarios, each packaged in an isolated environment with a natural-language brief, multi-file data, configuration artifacts, and a required submission schema. Agents must write and run solution code, and their submissions are evaluated by hidden validators for schema validity, hard-constraint feasibility, and normalized objective quality. Experiments with fourteen frontier agent-model configurations show that current agents remain far from reliable OR practice. The best agent passes only 35.51% of all tasks and 20.59% of hard tasks, and many feasible submissions still fall below the required quality threshold. Failure analysis further shows that errors are dominated by strategic weaknesses, including missed operational rules, brittle formulations, weak feasible-solution construction, and insufficient solution improvement. OR-specific procedural skills increase hard-task feasibility, but do not reliably improve solution quality or pass rate. These results suggest that progress in OR agents requires moving beyond plausible optimization code toward dependable, high-quality operational decision-making."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "25bb43f9e14b7d157a84736ee63352c6227766e0",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2606-09730",
+     "ArXiv": "2606.09730",
+     "DOI": "10.48550/arXiv.2606.09730",
+     "CorpusId": 289097488
+    },
+    "title": "SearchSwarm: Towards Delegation Intelligence in Agentic LLMs for Long-Horizon Deep Research",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.09730, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2441460769",
+      "name": "Pu Ning"
+     },
+     {
+      "authorId": "2371085458",
+      "name": "Quan Chen"
+     },
+     {
+      "authorId": "2066202412",
+      "name": "Kun Tao"
+     },
+     {
+      "authorId": "2109887979",
+      "name": "Xin-Yu Tang"
+     },
+     {
+      "authorId": "2270079782",
+      "name": "Tianshu Wang"
+     },
+     {
+      "authorId": "2304659747",
+      "name": "Qian Cao"
+     },
+     {
+      "authorId": "2365417759",
+      "name": "Xinyu Kong"
+     },
+     {
+      "authorId": "2279157505",
+      "name": "Zu-Jie Wen"
+     },
+     {
+      "authorId": "2294600199",
+      "name": "Zhiqiang Zhang"
+     },
+     {
+      "authorId": "2279870653",
+      "name": "Jun Zhou"
+     }
+    ],
+    "abstract": "Large language models are increasingly expected to handle complex, long-horizon real-world tasks whose context demands can grow without bound, yet model context windows remain inherently finite. Recent work explores a paradigm where a main agent decomposes tasks and dispatches subtasks to subagents, which execute and return only summarized results, conserving the main agent's context budget. However, performing this well requires delegation intelligence: the ability to decompose complex tasks, determine when and what to delegate, and integrate returned results into the ongoing workflow. Training data for this capability is scarce in naturally occurring text, and to our knowledge, how to synthesize such data and train models to acquire this capability remains largely unexplored in the open-source community. To bridge this gap, we present a preliminary exploration targeting deep research, a representative long-horizon agent task. Specifically, we design a harness that guides the model toward high-quality task decomposition and delegation, while constraining subagents to return results properly to support the main agent's workflow. The harness-guided trajectories naturally encode correct delegation decisions, which we use as supervised fine-tuning data to internalize delegation intelligence into model weights. Our resulting model, SearchSwarm-30B-A3B, achieves 68.1 on BrowseComp and 73.3 on BrowseComp-ZH, the best results among all models of comparable scale. We will release our harness, model weights, and training data to facilitate future research."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "6efa900d0d94af3c6d6e8dad74c1cfbe017d6f68",
+    "externalIds": {
+     "ArXiv": "2605.21405",
+     "DBLP": "journals/corr/abs-2605-21405",
+     "DOI": "10.48550/arXiv.2605.21405",
+     "CorpusId": 288651808
+    },
+    "title": "Stdlib or Third-Party? Empirical Performance and Correctness of LLM-Assisted Zero-Dependency Python Libraries",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.21405, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2372480461",
+      "name": "Peng Ding"
+     },
+     {
+      "authorId": "2374962565",
+      "name": "Rick L. Stevens"
+     }
+    ],
+    "abstract": "Third-party Python libraries introduce dependency-management overhead, supply-chain risk, and deployment friction. We study when eliminating a dependency preserves enough correctness and performance to justify the gains in footprint, deployability, and trust surface. Our testbed is zerodep, 44 single-file, stdlib-only Python modules spanning 12 categories, each benchmarked against its reference library. Three performance regimes emerge. Stdlib-only implementations achieve parity (within 2x) in the majority of cases; many outperform their references by 5x-115x where architectural overhead dominates; and a clear cliff appears for C-extension-backed computation (image processing, binary serialization, low-level crypto), confirmed by PyPy JIT and profiling experiments. Beyond speed, stdlib modules reduce installed footprint by orders of magnitude (median 31 KB vs. 700 KB), import 2.2x faster, and eliminate 88 transitive dependencies maintained by 128 distinct PyPI accounts. Analysis of the LLM-assisted development process across all 44 modules shows that specification completeness, not model capability, is a strong predictor of generation success, and that contract-linked review reduces review volume by 5x while eliminating compatibility regressions. Together, these results turn dependency elimination from an anecdotal coding style into an evidence-based engineering tradeoff."
+   }
+  }
+ ]
+}

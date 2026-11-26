@@ -1,0 +1,16 @@
+{
+  "unit": "T4/baseline/replicate-02",
+  "task": "T4",
+  "arm": "baseline",
+  "replicate": 2,
+  "session_id": "b6043f58-8859-5301-ac73-b95d59c2c4b0",
+  "model_requested": "MiniMax-M3.1-Flash",
+  "model_key_requested": "mmodel",
+  "model_resolved": "MiniMax-M3.1-Flash (session model inherited)",
+  "dispatch": "create_chat_session/agentic-session",
+  "isolation_tier": "weak",
+  "dispatched_at_utc": "2026-11-16T04:53:48.225640+00:00",
+  "completed_at_utc": "2026-11-16T05:01:24.394742+00:00",
+  "status": "completed",
+  "note": "self-report VISIBLE TESTS PASSED"
+}

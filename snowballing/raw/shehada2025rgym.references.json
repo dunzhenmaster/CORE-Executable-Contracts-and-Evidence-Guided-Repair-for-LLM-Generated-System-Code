@@ -1,0 +1,792 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.15757, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "Rethinking Kernel Program Repair: Benchmarking and Enhancing LLMs with RGym",
+  "authors": [
+   {
+    "authorId": "2393207944",
+    "name": "Kareem Shehada"
+   },
+   {
+    "authorId": "2382921024",
+    "name": "Yifan Wu"
+   },
+   {
+    "authorId": "2396441299",
+    "name": "Wyatt D. Feng"
+   },
+   {
+    "authorId": "2393205310",
+    "name": "Adithya Iyer"
+   },
+   {
+    "authorId": "2393205254",
+    "name": "Gryphon Kumfert"
+   },
+   {
+    "authorId": "2363554104",
+    "name": "Yangruibo Ding"
+   },
+   {
+    "authorId": "2238579255",
+    "name": "Zhi-Yun Qian"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "458be2c8cd02dcdb577a9a40342ee7327e4a0d89",
+    "externalIds": {
+     "DBLP": "conf/uss/NongY0HC25",
+     "ArXiv": "2408.13597",
+     "CorpusId": 271956545
+    },
+    "title": "APPATCH: Automated Adaptive Prompting Large Language Models for Real-World Software Vulnerability Patching",
+    "venue": "USENIX Security Symposium",
+    "year": 2024,
+    "citationCount": 62,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2408.13597, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2069446193",
+      "name": "Yu Nong"
+     },
+     {
+      "authorId": "2266610287",
+      "name": "Haoran Yang"
+     },
+     {
+      "authorId": "2224149791",
+      "name": "Long Cheng"
+     },
+     {
+      "authorId": "2239164989",
+      "name": "Hongxin Hu"
+     },
+     {
+      "authorId": "2266224095",
+      "name": "Hai-Peng Cai"
+     }
+    ],
+    "abstract": "Timely and effective vulnerability patching is essential for cybersecurity defense, for which various approaches have been proposed yet still struggle to generate valid and correct patches for real-world vulnerabilities. In this paper, we leverage the power and merits of pre-trained language language models (LLMs) to enable automated vulnerability patching using no test input/exploit evidence and without model training/fine-tuning. To elicit LLMs to effectively reason about vulnerable code behaviors, which is essential for quality patch generation, we introduce vulnerability semantics reasoning and adaptive prompting on LLMs and instantiate the methodology as APPATCH, an automated LLM-based patching system. Our evaluation of APPATCH on 97 zero-day vulnerabilities and 20 existing vulnerabilities demonstrates its superior performance to both existing prompting methods and state-of-the-art non-LLM-based techniques (by up to 28.33% in F1 and 182.26% in recall over the best baseline). Through APPATCH, we demonstrate what helps for LLM-based patching and how, as well as discussing what still lacks and why."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1d07e5b6f978cf69c0186f3d5f434fa92d471e46",
+    "externalIds": {
+     "ArXiv": "2407.16741",
+     "DBLP": "conf/iclr/0001LSXTZPSLSTL25",
+     "CorpusId": 271404773
+    },
+    "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 1221,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.16741, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2144803999",
+      "name": "Xingyao Wang"
+     },
+     {
+      "authorId": "2313084397",
+      "name": "Boxuan Li"
+     },
+     {
+      "authorId": "41077032",
+      "name": "Yufan Song"
+     },
+     {
+      "authorId": "40027632",
+      "name": "Frank F. Xu"
+     },
+     {
+      "authorId": "47274259",
+      "name": "Xiangru Tang"
+     },
+     {
+      "authorId": "1722264111",
+      "name": "Ming-Chen Zhuge"
+     },
+     {
+      "authorId": "2152946868",
+      "name": "Jiayi Pan"
+     },
+     {
+      "authorId": "2290031618",
+      "name": "Yue-Qi Song"
+     },
+     {
+      "authorId": "2132475886",
+      "name": "Bo-Wen Li"
+     },
+     {
+      "authorId": "2312910329",
+      "name": "Jaskirat Singh"
+     },
+     {
+      "authorId": "2313308109",
+      "name": "Hoang H. Tran"
+     },
+     {
+      "authorId": "2313768177",
+      "name": "Fuqiang Li"
+     },
+     {
+      "authorId": "2313325218",
+      "name": "Ren Ma"
+     },
+     {
+      "authorId": "2312719297",
+      "name": "Mingzhang Zheng"
+     },
+     {
+      "authorId": "2226120351",
+      "name": "Bill Qian"
+     },
+     {
+      "authorId": "2308941736",
+      "name": "Yanjun Shao"
+     },
+     {
+      "authorId": "2037383772",
+      "name": "Niklas Muennighoff"
+     },
+     {
+      "authorId": "48378494",
+      "name": "Yi-Zhe Zhang"
+     },
+     {
+      "authorId": "2321578848",
+      "name": "Binyuan Hui"
+     },
+     {
+      "authorId": "2312866505",
+      "name": "Junyang Lin"
+     },
+     {
+      "authorId": "2312759262",
+      "name": "Robert Brennan"
+     },
+     {
+      "authorId": "2254026935",
+      "name": "Hao Peng"
+     },
+     {
+      "authorId": "2312388202",
+      "name": "H. Ji"
+     },
+     {
+      "authorId": "2285194103",
+      "name": "Graham Neubig"
+     }
+    ],
+    "abstract": "Software is one of the most powerful tools that we humans have at our disposal; it allows a skilled programmer to interact with the world in complex and profound ways. At the same time, thanks to improvements in large language models (LLMs), there has also been a rapid development in AI agents that interact with and affect change in their surrounding environments. In this paper, we introduce OpenHands (f.k.a. OpenDevin), a platform for the development of powerful and flexible AI agents that interact with the world in similar ways to those of a human developer: by writing code, interacting with a command line, and browsing the web. We describe how the platform allows for the implementation of new agents, safe interaction with sandboxed environments for code execution, coordination between multiple agents, and incorporation of evaluation benchmarks. Based on our currently incorporated benchmarks, we perform an evaluation of agents over 15 challenging tasks, including software engineering (e.g., SWE-BENCH) and web browsing (e.g., WEBARENA), among others. Released under the permissive MIT license, OpenHands is a community project spanning academia and industry with more than 2.1K contributions from over 188 contributors."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8754b267a27c4d0510ac21778730eb5af893a898",
+    "externalIds": {
+     "ArXiv": "2407.02680",
+     "DBLP": "journals/corr/abs-2407-02680",
+     "DOI": "10.48550/arXiv.2407.02680",
+     "CorpusId": 270924334
+    },
+    "title": "KGym: A Platform and Dataset to Benchmark Large Language Models on Linux Kernel Crash Resolution",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 26,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.02680, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309870683",
+      "name": "Chenxi Huang"
+     },
+     {
+      "authorId": "2866615",
+      "name": "Franjo Ivancic"
+     },
+     {
+      "authorId": "2251299356",
+      "name": "Petros Maniatis"
+     },
+     {
+      "authorId": "2309480179",
+      "name": "Alex Mathai"
+     },
+     {
+      "authorId": "133639142",
+      "name": "A. Nogikh"
+     },
+     {
+      "authorId": "2258712674",
+      "name": "Baishakhi Ray"
+     },
+     {
+      "authorId": "2304513119",
+      "name": "Jun-Feng Yang"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) are consistently improving at increasingly realistic software engineering (SE) tasks. In real-world software stacks, significant SE effort is spent developing foundational system software like the Linux kernel. Unlike application-level software, a systems codebase like Linux is multilingual (low-level C/Assembly/Bash/Rust); gigantic (>20 million lines); critical (impacting billions of devices worldwide), and highly concurrent (involving complex multi-threading). To evaluate if ML models are useful while developing such large-scale systems-level software, we introduce kGym (a platform) and kBench (a dataset). The kGym platform provides a SE environment for large-scale experiments on the Linux kernel, including compiling and running kernels in parallel across several virtual machines, detecting operations and crashes, inspecting logs, and querying and patching the code base. We use kGym to facilitate evaluation on kBench, a crash resolution benchmark drawn from real-world Linux kernel bugs. An example bug in kBench contains crashing stack traces, a bug-reproducer file, a developer-written fix, and other associated data. To understand current performance, we conduct baseline experiments by prompting LLMs to resolve Linux kernel crashes. Our initial evaluations reveal that the best performing LLM achieves 0.72% and 5.38% in the unassisted and assisted (i.e., buggy files disclosed to the model) settings, respectively. These results highlight the need for further research to enhance model performance in SE tasks. Improving performance on kBench requires models to master new learning skills, including understanding the cause of crashes and repairing faults, writing memory-safe and hardware-aware code, and understanding concurrency. As a result, this work opens up multiple avenues of research at the intersection of machine learning and systems software."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2d98f35bec781c8e3424987b85d20551be9a4302",
+    "externalIds": {
+     "ArXiv": "2405.15690",
+     "DBLP": "conf/aiware/KulsumZXd24",
+     "DOI": "10.1145/3664646.3664770",
+     "CorpusId": 270045297
+    },
+    "title": "A Case Study of LLM for Automated Vulnerability Repair: Assessing Impact of Reasoning and Patch Validation Feedback",
+    "venue": "AIware",
+    "year": 2024,
+    "citationCount": 78,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2405.15690",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.15690, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2271124939",
+      "name": "Ummay Kulsum"
+     },
+     {
+      "authorId": "2303300731",
+      "name": "Hao-Tian Zhu"
+     },
+     {
+      "authorId": "2303410034",
+      "name": "Bo-Wen Xu"
+     },
+     {
+      "authorId": "2293313638",
+      "name": "Marcelo d'Amorim"
+     }
+    ],
+    "abstract": "Recent work in automated program repair (APR) proposes the use of reasoning and patch validation feedback to reduce the semantic gap between the LLMs and the code under analysis. The idea has been shown to perform well for general APR, but its effectiveness in other particular contexts remains underexplored. In this work, we assess the impact of reasoning and patch validation feedback to LLMs in the context of vulnerability repair, an important and challenging task in security. To support the evaluation, we present VRpilot, an LLM-based vulnerability repair technique based on reasoning and patch validation feedback. VRpilot (1) uses a chain-of-thought prompt to reason about a vulnerability prior to generating patch candidates and (2) iteratively refines prompts according to the output of external tools (e.g., compiler, code sanitizers, test suite, etc.) on previously generated patches. To evaluate performance, we compare VRpilot against the state-of-the-art vulnerability repair techniques for C and Java using public datasets from the literature. Our results show that VRpilot generates, on average, 14% and 7.6% more correct patches than the baseline techniques on C and Java, respectively. We show, through an ablation study, that reasoning and patch validation feedback are critical. We report several lessons from this study and potential directions for advancing LLM-empowered vulnerability repair."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1c3c531fc0fbe79f97f367ed3648de8467caeeaa",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2405-15793",
+     "ArXiv": "2405.15793",
+     "DOI": "10.48550/arXiv.2405.15793",
+     "CorpusId": 270063685
+    },
+    "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 2195,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.15793, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "71565033",
+      "name": "Kilian Adriano Lieret"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     }
+    ],
+    "abstract": "Language model (LM) agents are increasingly being used to automate complicated tasks in digital environments. Just as humans benefit from powerful software applications, such as integrated development environments, for complex tasks like software engineering, we posit that LM agents represent a new category of end users with their own needs and abilities, and would benefit from specially-built interfaces to the software they use. We investigate how interface design affects the performance of language model agents. As a result of this exploration, we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent's custom agent-computer interface (ACI) significantly enhances an agent's ability to create and edit code files, navigate entire repositories, and execute tests and other programs. We evaluate SWE-agent on SWE-bench and HumanEvalFix, achieving state-of-the-art performance on both with a pass@1 rate of 12.5% and 87.7%, respectively, far exceeding the previous state-of-the-art achieved with non-interactive LMs. Finally, we provide insight on how the design of the ACI can impact agents' behavior and performance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "09ab6af7fd0715606cf0c33b91c6c443edf74c6d",
+    "externalIds": {
+     "ArXiv": "2404.08877",
+     "DBLP": "conf/icse/XuFTH25",
+     "DOI": "10.1109/ICSE55347.2025.00169",
+     "CorpusId": 269148552
+    },
+    "title": "Aligning the Objective of LLM-Based Program Repair",
+    "venue": "International Conference on Software Engineering",
+    "year": 2024,
+    "citationCount": 40,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2404.08877",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.08877, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2186630124",
+      "name": "Junjielong Xu"
+     },
+     {
+      "authorId": "2296726489",
+      "name": "Ying Fu"
+     },
+     {
+      "authorId": "2273752110",
+      "name": "Shin Hwei Tan"
+     },
+     {
+      "authorId": "2265706586",
+      "name": "Pinjia He"
+     }
+    ],
+    "abstract": "Large language models (LLMs) have achieved decent results on automated program repair (APR). However, the next token prediction training objective of decoder-only LLMs (e.g., GPT-4) is misaligned with the masked span prediction objective of current infilling-style methods, which impedes LLMs from fully leveraging pre-trained knowledge for program repair. In addition, while some LLMs can locate and repair bugs in certain functions using the related artifacts (e.g., test cases), existing methods still depend on statement-level fault localization methods to provide a list of buggy hunks for repair. This restriction hinders LLMs from exploring potential patches beyond the given locations. In this paper, we investigate a new approach to adapt LLMs to program repair. Our core insight is that LLM's APR capability can be greatly improved by simply aligning the output to their training objective and allowing them to refine the whole program without first identifying faulty statements. Based on this insight, we designed D4C, a straightforward prompting framework for APR. D4C can repair 180 bugs correctly in Defects4J, with each patch being sampled only 10 times. This surpasses the SOTA APR methods with perfect fault localization by 10 % and reduces the patch sampling number by 90 %. Our findings reveal that (1) objective alignment is crucial for fully exploiting LLM's pre-trained capability, and (2) replacing the traditional localize-buggy-hunks-then-repair workflow with direct debugging is more effective for LLM-based APR methods. Thus, we believe this paper introduces a new mindset for harnessing LLMs in APR."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b7f46c9f01d9f649d18b709e2e88b3b97bebd016",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2403-17134",
+     "ArXiv": "2403.17134",
+     "DOI": "10.1109/ICSE55347.2025.00157",
+     "CorpusId": 268692056
+    },
+    "title": "RepairAgent: An Autonomous, LLM-Based Agent for Program Repair",
+    "venue": "International Conference on Software Engineering",
+    "year": 2024,
+    "citationCount": 513,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2403.17134",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.17134, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2176865575",
+      "name": "Islem Bouzenia"
+     },
+     {
+      "authorId": "114875459",
+      "name": "Prem Devanbu"
+     },
+     {
+      "authorId": "2260683361",
+      "name": "Michael Pradel"
+     }
+    ],
+    "abstract": "Automated program repair has emerged as a powerful technique to mitigate the impact of software bugs on system reliability and user experience. This paper introduces Repair Agent, the first work to address the program repair challenge through an autonomous agent based on a large language model (LLM). Unlike existing deep learning-based approaches, which prompt a model with a fixed prompt or in a fixed feedback loop, our work treats the LLM as an agent capable of autonomously planning and executing actions to fix bugs by invoking suitable tools. Repair Agent freely interleaves gathering information about the bug, gathering repair ingredients, and validating fixes, while deciding which tools to invoke based on the gathered information and feedback from previous fix attempts. Key contributions that enable Repair Agent include a set of tools that are useful for program repair, a dynamically updated prompt format that allows the LLM to interact with these tools, and a finite state machine that guides the agent in invoking the tools. Our evaluation on the popular Defects4J dataset demonstrates Repair Agent's effectiveness in autonomously repairing 164 bugs, including 39 bugs not fixed by prior techniques. Interacting with the LLM imposes an average cost of 270k tokens per bug, which, under the current pricing of OpenAI's GPT-3.5 model, translates to 14 cents per bug. To the best of our knowledge, this work is the first to present an autonomous, LLM-based agent for program repair, paving the way for future agent-based techniques in software engineering."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "94a5f96308729e31c1ffbc0f0618db87795092fe",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2310-06770",
+     "ArXiv": "2310.06770",
+     "DOI": "10.48550/arXiv.2310.06770",
+     "CorpusId": 263829697
+    },
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 4407,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.06770",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.06770, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "40428350",
+      "name": "Ke-Xin Pei"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     }
+    ],
+    "abstract": "Language models have outpaced our ability to evaluate them effectively, but for their future development it is essential to study the frontier of their capabilities. We find real-world software engineering to be a rich, sustainable, and challenging testbed for evaluating the next generation of language models. To this end, we introduce SWE-bench, an evaluation framework consisting of $2,294$ software engineering problems drawn from real GitHub issues and corresponding pull requests across $12$ popular Python repositories. Given a codebase along with a description of an issue to be resolved, a language model is tasked with editing the codebase to address the issue. Resolving issues in SWE-bench frequently requires understanding and coordinating changes across multiple functions, classes, and even files simultaneously, calling for models to interact with execution environments, process extremely long contexts and perform complex reasoning that goes far beyond traditional code generation tasks. Our evaluations show that both state-of-the-art proprietary models and our fine-tuned model SWE-Llama can resolve only the simplest issues. The best-performing model, Claude 2, is able to solve a mere $1.96$% of the issues. Advances on SWE-bench represent steps towards LMs that are more practical, intelligent, and autonomous."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "bb607525252a3d0088b8f88804ed727bd3505b99",
+    "externalIds": {
+     "ArXiv": "2304.00385",
+     "DBLP": "conf/issta/Xia024",
+     "DOI": "10.1145/3650212.3680323",
+     "CorpusId": 257913714
+    },
+    "title": "Automated Program Repair via Conversation: Fixing 162 out of 337 Bugs for $0.42 Each using ChatGPT",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2023,
+    "citationCount": 414,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3650212.3680323",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2304.00385, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145349987",
+      "name": "Chun Xia"
+     },
+     {
+      "authorId": "2145398332",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Automated Program Repair (APR) aims to automatically generate patches for buggy programs. Traditional APR techniques suffer from a lack of patch variety as they rely heavily on handcrafted or mined bug fixing patterns and cannot easily generalize to other bug/fix types. To address this limitation, recent APR work has been focused on leveraging modern Large Language Models (LLMs) to directly generate patches for APR. Such LLM-based APR tools work by first constructing an input prompt built using the original buggy code and then querying the LLM to either fill-in (cloze-style APR) the correct code at the bug location or to produce a completely new code snippet as the patch. While the LLM-based APR tools are able to achieve state-of-the-art results, they still follow the classic Generate and Validate (GV) repair paradigm of first generating lots of patches by sampling from the same initial prompt and then validating each one afterwards. This not only leads to many repeated patches that are incorrect, but also misses the crucial and yet previously ignored information in test failures as well as in plausible patches. To address these aforementioned limitations, we propose ChatRepair, the first fully automated conversation-driven APR approach that interleaves patch generation with instant feedback to perform APR in a conversational style. ChatRepair first feeds the LLM with relevant test failure information to start with, and then learns from both failures and successes of earlier patching attempts of the same bug for more powerful APR. For earlier patches that failed to pass all tests, we combine the incorrect patches with their corresponding relevant test failure information to construct a new prompt for the LLM to generate the next patch. In this way, we can avoid making the same mistakes. For earlier patches that passed all the tests (i.e., plausible patches), we further ask the LLM to generate alternative variations of the original plausible patches. In this way, we can further build on and learn from earlier successes to generate more plausible patches to increase the chance of having correct patches. While our approach is general, we implement ChatRepair using state-of-the-art dialogue-based LLM – ChatGPT. Our evaluation on the widely studied Defects4j dataset shows that ChatRepair is able to achieve the new state-of-the-art in repair performance, achieving 114 and 48 correct fixes on Defects4j 1.2 and 2.0 respectively. By calculating the cost of accessing ChatGPT, we can fix 162 out of 337 bugs for $0.42 each!"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "34d24b2d9f116f8f652c112d4ac924afcf11bd0d",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2303-07263",
+     "ArXiv": "2303.07263",
+     "DOI": "10.1145/3611643.3613892",
+     "CorpusId": 257495997
+    },
+    "title": "InferFix: End-to-End Program Repair with LLMs",
+    "venue": "ESEC/SIGSOFT FSE",
+    "year": 2023,
+    "citationCount": 359,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3611643.3613892",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.07263, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2072904201",
+      "name": "Ma Jin"
+     },
+     {
+      "authorId": "2294563551",
+      "name": "Syed Shahriar"
+     },
+     {
+      "authorId": "40626221",
+      "name": "Michele Tufano"
+     },
+     {
+      "authorId": "2159544304",
+      "name": "Xin Shi"
+     },
+     {
+      "authorId": "2115338656",
+      "name": "Shuai Lu"
+     },
+     {
+      "authorId": "145507437",
+      "name": "Neel Sundaresan"
+     },
+     {
+      "authorId": "2462546620",
+      "name": "A. Svyatkovskiy"
+     }
+    ],
+    "abstract": "Software development life cycle is profoundly influenced by bugs; their introduction, identification, and eventual resolution account for a significant portion of software development cost. This has motivated software engineering researchers and practitioners to propose different approaches for automating the identification and repair of software defects. Large Language Models (LLMs) have been adapted to the program repair task through few-shot demonstration learning and instruction prompting, treating this as an infilling task. However, these models have only focused on learning general bug-fixing patterns for uncategorized bugs mined from public repositories. In this paper, we propose : a transformer-based program repair framework paired with a state-of-the-art static analyzer to fix critical security and performance bugs. combines a Retriever – transformer encoder model pretrained via contrastive learning objective, which aims at searching for semantically equivalent bugs and corresponding fixes; and a Generator – an LLM (12 billion parameter Codex Cushman model) finetuned on supervised bug-fix data with prompts augmented via adding bug type annotations and semantically similar fixes retrieved from an external non-parametric memory. To train and evaluate our approach, we curated , a novel, metadata-rich dataset of bugs extracted by executing the Infer static analyzer on the change histories of thousands of Java and C# repositories. Our evaluation demonstrates that outperforms strong LLM baselines, with a top-1 accuracy of 65.6% for generating fixes in C# and 76.8% in Java. We discuss the deployment of alongside Infer at Microsoft which offers an end-to-end solution for detection, classification, and localization of bugs, as well as fixing and validation of candidate patches, integrated in the continuous integration (CI) pipeline to automate the software development workflow."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "87282a3d3807604027d94555d8d2585b2f0f1724",
+    "externalIds": {
+     "MAG": "3090676906",
+     "DBLP": "conf/icse/Wen0C20",
+     "DOI": "10.1145/3377816.3381743",
+     "CorpusId": 221784727
+    },
+    "title": "Boosting Automated Program Repair with Bug-Inducing Commits",
+    "venue": "2020 IEEE/ACM 42nd International Conference on Software Engineering: New Ideas and Emerging Results (ICSE-NIER)",
+    "year": 2020,
+    "citationCount": 13,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3377816.3381743?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3377816.3381743, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "38784613",
+      "name": "Ming Wen"
+     },
+     {
+      "authorId": "39584070",
+      "name": "Yepang Liu"
+     },
+     {
+      "authorId": "143608708",
+      "name": "Shing-Chi Cheung"
+     }
+    ],
+    "abstract": "The search space explosion problem is a long-standing challenge for search-based automated program repair (APR). The operation space, which defines how to select appropriate mutation operators, and the ingredient space, which defines how to select appropriate code elements as fixing ingredients, are two major factors that determine the search space. Conventional approaches mainly devise fixing strategies via learning from frequent fixing patterns based on substantial patches collected from open-source projects. In this paper, we propose a new direction for search-based APR, that is to repair a bug via learning from how the bug was introduced instead of learning from how other bugs are frequently fixed. Our empirical study reveals that substantial mutation operators and fixing ingredients required to fix a bug can be inferred from the commit that introduced the bug. Based on the findings of our empirical study, we devised a preliminary fixing strategy based on bug-inducing commits, which is able to repair 8 new bugs that cannot be repaired by the state-of-the-art techniques. Such results demonstrate that our proposed new idea for searched-based APR is promising.CCS CONCEPTS• Software and its engineering → Error handling and recovery; Software testing and debugging."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "35095da33d4571f684472a742e9cdbb16c948b0f",
+    "externalIds": {
+     "DOI": "10.1142/9789811203909_0022",
+     "CorpusId": 208945385
+    },
+    "title": "Google",
+    "venue": "AI & Quantum Computing for Finance & Insurance",
+    "year": 2019,
+    "citationCount": 9739,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1142/9789811203909_0022?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1142/9789811203909_0022, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6a4e83b8030fae3c7132b6c4826c8109b87404cd",
+    "externalIds": {
+     "DOI": "10.14361/9783839446683-014",
+     "CorpusId": 14343873
+    },
+    "title": "Resolution",
+    "venue": "Artistic Transfer",
+    "year": 2018,
+    "citationCount": 134,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.14361/9783839446683-014?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.14361/9783839446683-014, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2462721809",
+      "name": "R. Schmitt"
+     }
+    ],
+    "abstract": "WHEREAS, the City of Spring Hill, Tennessee recognizes that place branding can assist in making cities more desirable by creating a unified message across all levels of public and private interactions ; and WHEREAS, the City of Spring Hill, Tennessee desires to establish a brand identity and process to better market the city for tourism and economic development; and WHEREAS, the hotel motel tax has been designated for the sole purpose of tourism development; and WHEREAS, the expected cost of the project should not exceed $50,000.00; and NOW THEREFORE, BE IT RESOLVED, that the City of Spring Hill, Board of Mayor and Aldermen establishes a budget of $50,000.00 from the hotel/motel tax for place branding, to be included in 2018-2019 Fiscal Year Budget Amendment and directs the Economic Development Commission to begin the RFQ process."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "28c9f6015272f5bf13dee83d6cb1ce837a5f070f",
+    "externalIds": {
+     "DBLP": "conf/uss/Zhang0CZLLZQL24",
+     "CorpusId": 271325614
+    },
+    "title": "SymBisect: Accurate Bisection for Fuzzer-Exposed Vulnerabilities",
+    "venue": "USENIX Security Symposium",
+    "year": 2024,
+    "citationCount": 10,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2148906814",
+      "name": "Zheng Zhang"
+     },
+     {
+      "authorId": "2114157748",
+      "name": "Yu Hao"
+     },
+     {
+      "authorId": "2108921127",
+      "name": "Weiteng Chen"
+     },
+     {
+      "authorId": "2153558850",
+      "name": "Xiaochen Zou"
+     },
+     {
+      "authorId": "2283351344",
+      "name": "Xing-Yu Li"
+     },
+     {
+      "authorId": "2410083270",
+      "name": "Hao-Nan Li"
+     },
+     {
+      "authorId": "2008047412",
+      "name": "Yi-Zhuo Zhai"
+     },
+     {
+      "authorId": "2238579255",
+      "name": "Zhi-Yun Qian"
+     },
+     {
+      "authorId": "50616539",
+      "name": "Billy Lau"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "74aa2ceeb0e0772ee6c1ea736944eb5bb89d2a91",
+    "externalIds": {
+     "DBLP": "conf/uss/ChenZLQ20",
+     "MAG": "3049058030",
+     "CorpusId": 209515033
+    },
+    "title": "KOOBE: Towards Facilitating Exploit Generation of Kernel Out-Of-Bounds Write Vulnerabilities",
+    "venue": "USENIX Security Symposium",
+    "year": 2020,
+    "citationCount": 84,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2108921127",
+      "name": "Weiteng Chen"
+     },
+     {
+      "authorId": "1839516",
+      "name": "Xiaocheng Zou"
+     },
+     {
+      "authorId": "2108309652",
+      "name": "Guoren Li"
+     },
+     {
+      "authorId": "1794927",
+      "name": "Zhi-Yun Qian"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Compute engine: All pricing",
+    "venue": ":/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "The Linux Kernel development community. Kernel Address Sanitizer (KASAN)",
+    "venue": "Linux Kernel documentation (version 6.17.0-rc4)",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "SymBisect Source Code",
+    "venue": ":/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "far can we go with practical function-level program",
+    "venue": "How",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

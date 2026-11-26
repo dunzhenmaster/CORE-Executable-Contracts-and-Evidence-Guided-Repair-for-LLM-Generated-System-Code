@@ -1,0 +1,1796 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.18924, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "LLM-Driven Kernel Evolution: Automating Driver Updates in Linux",
+  "authors": [
+   {
+    "authorId": "2348741351",
+    "name": "Arina Kharlamova"
+   },
+   {
+    "authorId": "2279088027",
+    "name": "Jiawen Liu"
+   },
+   {
+    "authorId": "2372238507",
+    "name": "Tianyi Zhang"
+   },
+   {
+    "authorId": "2288479253",
+    "name": "Xin-Rui Yang"
+   },
+   {
+    "authorId": "2394089024",
+    "name": "Humaid Alqasimi"
+   },
+   {
+    "authorId": "2395055199",
+    "name": "You-Cheng Sun"
+   },
+   {
+    "authorId": "7022204",
+    "name": "Chunshan Xue"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "114d36118ab5ce4b06c63fd95cd79d86aef40f85",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2509-20317",
+     "ArXiv": "2509.20317",
+     "DOI": "10.48550/arXiv.2509.20317",
+     "CorpusId": 281505425
+    },
+    "title": "SIM-CoT: Supervised Implicit Chain-of-Thought",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 66,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.20317, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2281913882",
+      "name": "Xilin Wei"
+     },
+     {
+      "authorId": "2257094943",
+      "name": "Xiaoran Liu"
+     },
+     {
+      "authorId": "12862495",
+      "name": "Yuhang Zang"
+     },
+     {
+      "authorId": "2118187561",
+      "name": "Xiao-Wen Dong"
+     },
+     {
+      "authorId": "50206929",
+      "name": "Yu-Hang Cao"
+     },
+     {
+      "authorId": "2267494294",
+      "name": "Jiaqi Wang"
+     },
+     {
+      "authorId": "2287910839",
+      "name": "Xi-Peng Qiu"
+     },
+     {
+      "authorId": "2237734015",
+      "name": "Da-Hua Lin"
+     }
+    ],
+    "abstract": "Implicit Chain-of-Thought (CoT) methods offer a token-efficient alternative to explicit CoT reasoning in Large Language Models (LLMs), but a persistent performance gap has limited their adoption. We identify a core latent instability issue when scaling the computational budget of implicit CoT: as the number of reasoning tokens increases, training often becomes unstable and collapses. Our analysis shows that this instability arises from latent representations becoming homogeneous and losing semantic diversity, caused by insufficient step-level supervision in current implicit CoT methods. To address this, we propose SIM-CoT, a plug-and-play training module that introduces step-level supervision to stabilize and enrich the latent reasoning space. SIM-CoT employs an auxiliary decoder during training to align each implicit token with its corresponding explicit reasoning step, ensuring latent states capture distinct and meaningful information. The auxiliary decoder is removed at inference, preserving the efficiency of implicit CoT with no added overhead. It also provides interpretability by projecting each latent token onto an explicit reasoning vocabulary, enabling per-step visualization and diagnosis. SIM-CoT significantly improves both in-domain accuracy and out-of-domain stability of implicit CoT methods, boosting Coconut by +8.2\\% on GPT-2 and CODI by +3.0\\% on LLaMA-3.1 8B. It further surpasses the explicit CoT baseline on GPT-2 by 2.1\\% with 2.3$\\times$ greater token efficiency, while closing the performance gap on larger models like LLaMA-3.1 8B. Code: https://github.com/InternLM/SIM-CoT"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "abbc227f26ab09bd8b804156a1aa394a029f2d91",
+    "externalIds": {
+     "DBLP": "conf/vissoft/HansenDKH25",
+     "DOI": "10.1109/VISSOFT67405.2025.00023",
+     "CorpusId": 281709756
+    },
+    "title": "Visualization of the Linux Kernel With ExplorViz",
+    "venue": "IEEE Working Conference on Software Visualization",
+    "year": 2025,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/VISSOFT67405.2025.00023?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/VISSOFT67405.2025.00023, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "12015193",
+      "name": "Malte Hansen"
+     },
+     {
+      "authorId": "2316125915",
+      "name": "Lukas Damerau"
+     },
+     {
+      "authorId": "2478822698",
+      "name": "Daniel König"
+     },
+     {
+      "authorId": "2259005453",
+      "name": "Wilhelm Hasselbring"
+     }
+    ],
+    "abstract": "The Linux kernel is one of the largest and longest-maintained open-source projects in existence. With tens of thousands of source code files, understanding the program’s internal structure and behavior is a great challenge. In this paper, we present an approach to visualize the Linux kernel using our software visualization tool ExplorViz. We analyze commits from the Linux Git repository using srcML and our custom backend service for static analysis. We visualize the folder structure and included source code files using the city metaphor. Users can visually compare the structure of different commits to gain insight into the kernel’s software evolution.In addition to the visualization of the structure of the Linux kernel, ExplorViz processes traces that provide runtime information about the kernel’s behavior. Therefore, we employ the function tracer ftrace and convert the gathered traces to the OpenTelemetry format. The accumulated traces are displayed as arcs between communicating files.When combined with the numerous configuration options of ExplorViz for customizing its visualization, our approach offers new and versatile perspectives on the Linux kernel.Video URL: https://youtu.be/cBouE5eQOjE"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "16dfb6f7e66f47f63a1e203d4c2e99adaca31f62",
+    "externalIds": {
+     "DBLP": "conf/acl/ZhouHHWWWPL26",
+     "ArXiv": "2505.19489",
+     "DOI": "10.18653/v1/2026.acl-long.862",
+     "CorpusId": 278905823
+    },
+    "title": "Taming System Complexity: Demystifying Software Engineering Agents in Diagnosing Linux Kernel Faults",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2025,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "https://aclanthology.org/2026.acl-long.862.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.19489, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2296659524",
+      "name": "Zhen-Hao Zhou"
+     },
+     {
+      "authorId": "2298400388",
+      "name": "Zhuo-Cheng Huang"
+     },
+     {
+      "authorId": "2510267152",
+      "name": "Yi-Ke He"
+     },
+     {
+      "authorId": "2348700362",
+      "name": "Chong Wang"
+     },
+     {
+      "authorId": "2363490068",
+      "name": "Jia-Jun Wang"
+     },
+     {
+      "authorId": "1390683122",
+      "name": "Yi-Jian Wu"
+     },
+     {
+      "authorId": "2326640942",
+      "name": "Xin Peng"
+     },
+     {
+      "authorId": "2265400203",
+      "name": "Yiling Lou"
+     }
+    ],
+    "abstract": "The Linux kernel is a critical system, serving as the foundation for numerous systems. Bugs in the Linux kernel can cause serious consequences, affecting billions of users. Fault localization (FL), which aims at identifying the buggy code elements in software, plays an essential role in software quality assurance. While recent LLM agents have achieved promising accuracy in FL on recent benchmarks like SWE-bench, it remains unclear how well these methods perform in the Linux kernel, where FL is much more challenging due to the large-scale code base, limited observability, and diverse impact factors. In this paper, we introduce LinuxFLBench, a FL benchmark constructed from real-world Linux kernel bugs. We conduct an empirical study to assess the performance of state-of-the-art LLM agents on the Linux kernel. Our initial results reveal that existing agents struggle with this task, achieving a best top-1 accuracy of only 41.6% at file level. To address this challenge, we propose LinuxFL$^+$, an enhancement framework designed to improve FL effectiveness of LLM agents for the Linux kernel. LinuxFL$^+$ substantially improves the FL accuracy of all studied agents (e.g., 7.2% - 11.2% accuracy increase) with minimal costs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "707c7d18160c0b9e0d8aa449287368c10e86ed00",
+    "externalIds": {
+     "DBLP": "conf/ease/BorgesPKA25",
+     "ArXiv": "2505.07487",
+     "DOI": "10.1145/3756681.3757004",
+     "CorpusId": 278501451
+    },
+    "title": "Linux Kernel Configurations at Scale: A Dataset for Performance and Evolution Analysis",
+    "venue": "International Conference on Evaluation & Assessment in Software Engineering",
+    "year": 2025,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3756681.3757004",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.07487, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2491628445",
+      "name": "Heraldo Borges"
+     },
+     {
+      "authorId": "2497263495",
+      "name": "Juliana Alves Pereira"
+     },
+     {
+      "authorId": null,
+      "name": "Djamel Eddine Khelladi"
+     },
+     {
+      "authorId": "2273976931",
+      "name": "Mathieu Acher"
+     }
+    ],
+    "abstract": "Configuring the Linux kernel to meet specific requirements, such as binary size, is highly challenging due to its immense complexity—with over 15,000 interdependent options evolving rapidly between versions. Although several studies have explored sampling strategies and machine learning methods to understand and predict the impact of configuration options, a comprehensive and large-scale dataset that encompasses multiple kernel versions, along with detailed quantitative measurements, remains lacking in the literature. To bridge this gap, we introduce TuxKConfig , an accessible collection of kernel configurations that spans multiple kernel releases (including versions from 4.13 to 5.8). This dataset, gathered through automated tools and builds, comprises more than 240,000 kernel configurations systematically labeled with compilation outcomes and binary sizes. By providing detailed records of configuration evolution and the intricate interplay among kernel options, our dataset supports innovative research in feature subset selection, machine learning-based prediction models, and transfer learning between kernel versions. Throughout the paper, we describe how the dataset has been made easily accessible via OpenML and demonstrate how it can be used with just a few lines of Python code to assess AI-based techniques (e.g., supervised machine learning). We expect this dataset to enhance reproducibility and drive new insights into configuration-space analysis at a scale that presents a unique opportunity and inherent challenges, advancing our understanding of the Linux kernel’s configurability and evolution."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0f7c6c09d43fb410d2b028dfdf7afdcbdbad5738",
+    "externalIds": {
+     "ArXiv": "2504.20412",
+     "CorpusId": 278171102
+    },
+    "title": "kAgent: An execution-guided crash resolution agent for the Linux kernel",
+    "venue": "",
+    "year": 2025,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.20412, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309480179",
+      "name": "Alex Mathai"
+     },
+     {
+      "authorId": "2309870683",
+      "name": "Chenxi Huang"
+     },
+     {
+      "authorId": "2358192546",
+      "name": "Suwei Ma"
+     },
+     {
+      "authorId": "2355784424",
+      "name": "Jihwan Kim"
+     },
+     {
+      "authorId": "2199322862",
+      "name": "Hailie Mitchell"
+     },
+     {
+      "authorId": "133639142",
+      "name": "A. Nogikh"
+     },
+     {
+      "authorId": "2251299356",
+      "name": "Petros Maniatis"
+     },
+     {
+      "authorId": "2438616363",
+      "name": "Franjo Ivanvci'c"
+     },
+     {
+      "authorId": "2304513119",
+      "name": "Jun-Feng Yang"
+     },
+     {
+      "authorId": "2258712674",
+      "name": "Baishakhi Ray"
+     }
+    ],
+    "abstract": "Fuzzing frameworks like syzkaller have uncovered thousands of Linux kernel crashes, many of which are critical and security-sensitive. However, the ability to rapidly repair these crashes has not kept pace, particularly given the complexity and low-level nature of kernel code. Predominantly targeting user-space applications, existing LLM-based program repair techniques are not tailored to the unique challenges posed by kernel fuzz bugs-such as the absence of natural language bug reports, lack of exhaustive test oracles, and highly specialized crash artifacts. Thus, in this work, we first identify the prevalent bottlenecks that generic agents struggle with in complex systems such as the Linux kernel. Guided by these findings, we then build kAgent, a workflow-based agent inspired by how kernel developers diagnose and fix bugs, and kGym++, the co-designed toolstack supporting kAgent's requests. kAgent inspects relevant execution logs, generates execution-grounded natural language hypotheses, synthesizes candidate patches, validates patches through crash reproduction, and iteratively refines its reasoning. We ablate these agentic system features in kAgent and quantitatively analyze their contributions to the overall performance. We also report our experience on building agents for kernel crash repair. Although derived from this work on Linux, we note that our experience applies broadly to fuzzing-discovered bugs in complex systems software. We evaluate kAgent on kBenchSyz and show that it can repair up to 54.5% of crashes without localization and 65% with correct file hints. We also show kAgent's generalization on a few wild Syzkaller bugs, and how different patch types offer varying utility to developers who debug complex system software."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1d499d9f3424f8764e09791a037ceb0a35d9cd7b",
+    "externalIds": {
+     "DBLP": "journals/tosem/KuiterSTHKS26",
+     "DOI": "10.1145/3729423",
+     "CorpusId": 277840433
+    },
+    "title": "How Configurable Is the Linux Kernel? Analyzing Two Decades of Feature-Model History",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2025,
+    "citationCount": 21,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3729423?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3729423, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "51292087",
+      "name": "Elias Kuiter"
+     },
+     {
+      "authorId": "1411474175",
+      "name": "Chico Sundermann"
+     },
+     {
+      "authorId": "1691006",
+      "name": "Thomas Thüm"
+     },
+     {
+      "authorId": "2125326223",
+      "name": "Tobias Hess"
+     },
+     {
+      "authorId": "2805826",
+      "name": "S. Krieter"
+     },
+     {
+      "authorId": "2263677285",
+      "name": "Gunter Saake"
+     }
+    ],
+    "abstract": "Today, the operating system Linux is widely used in diverse environments, as its kernel can be configured flexibly. In many configurable systems, managing such variability can be facilitated in all development phases with product-line analyses. These analyses often require knowledge about the system’s features and their dependencies, which are documented in a feature model. Despite their potential, product-line analyses are rarely applied to the Linux kernel in practice, as its feature model still challenges scalability and accuracy of analyses. Unfortunately, these challenges also severely limit our knowledge about two fundamental metrics of the kernel’s configurability, namely its number of features and configurations. We identify four key limitations in the literature related to the scalability, accuracy, and influence factors of these metrics, and, by extension, other product-line analyses: (1) Analysis results for the Linux kernel are not comparable, because relevant information is not reported; (2) there is no consensus on how to define features in Linux, which leads to flawed analysis results; (3) only few versions of the Linux kernel have ever been analyzed, none of which are recent; and (4) the kernel is perceived as complex, although we lack empirical evidence that supports this claim. In this article, we address these limitations with a comprehensive, empirical study of the Linux kernel’s configurability, which spans its feature model’s entire history from 2002 to 2024. We address the above limitations as follows: (1) We characterize parameters that are relevant when reporting analysis results; (2) we propose and evaluate a novel definition of features in Linux as a standardization effort; (3) we contribute torte, a tool that analyzes arbitrary versions of the Linux kernel’s feature model; and (4) we investigate the current and possible future configurability of the kernel on more than 3,000 feature-model versions. Based on our results, we highlight 11 major insights into the Linux kernel’s configurability and make 7 actionable recommendations for researchers and practitioners."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "859ad37d135a82fa5ae2d91dfa54aa5a0627ae13",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2504-09474",
+     "ArXiv": "2504.09474",
+     "DOI": "10.48550/arXiv.2504.09474",
+     "CorpusId": 277781612
+    },
+    "title": "MigGPT: Harnessing Large Language Models for Automated Migration of Out-of-Tree Linux Kernel Patches Across Versions",
+    "venue": "Neural Information Processing Systems",
+    "year": 2025,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.09474, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2182218538",
+      "name": "Pucheng Dang"
+     },
+     {
+      "authorId": "2110180755",
+      "name": "Di Huang"
+     },
+     {
+      "authorId": "2316828670",
+      "name": "Dong Li"
+     },
+     {
+      "authorId": "2223154653",
+      "name": "Kang Chen"
+     },
+     {
+      "authorId": "1742399798",
+      "name": "Yuanbo Wen"
+     },
+     {
+      "authorId": "2467964610",
+      "name": "Qi Guo"
+     },
+     {
+      "authorId": "2109635961",
+      "name": "Xin-Gui Hu"
+     },
+     {
+      "authorId": "2056680170",
+      "name": "Ninghui Sun"
+     }
+    ],
+    "abstract": "Out-of-tree kernel patches are essential for adapting the Linux kernel to new hardware or enabling specific functionalities. Maintaining and updating these patches across different kernel versions demands significant effort from experienced engineers. Large language models (LLMs) have shown remarkable progress across various domains, suggesting their potential for automating out-of-tree kernel patch migration. However, our findings reveal that LLMs, while promising, struggle with incomplete code context understanding and inaccurate migration point identification. In this work, we propose MigGPT, a framework that employs a novel code fingerprint structure to retain code snippet information and incorporates three meticulously designed modules to improve the migration accuracy and efficiency of out-of-tree kernel patches. Furthermore, we establish a robust benchmark using real-world out-of-tree kernel patch projects to evaluate LLM capabilities. Evaluations show that MigGPT significantly outperforms the direct application of vanilla LLMs, achieving an average completion rate of 74.07 for migration tasks."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b9da22d8da8e4be066f8542ff84e0a4396be1eb1",
+    "externalIds": {
+     "DBLP": "conf/eurosys/Liu0025",
+     "DOI": "10.1145/3689031.3696095",
+     "CorpusId": 276211355
+    },
+    "title": "Understanding the Linux Kernel, Visually",
+    "venue": "European Conference on Computer Systems",
+    "year": 2025,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3689031.3696095?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3689031.3696095, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2346422144",
+      "name": "Hanzhi Liu"
+     },
+     {
+      "authorId": "2377686",
+      "name": "Yanyan Jiang"
+     },
+     {
+      "authorId": "2312334703",
+      "name": "Chang Xu"
+     }
+    ],
+    "abstract": "Understanding the Linux kernel is challenging due to its large and complex program state. While existing kernel debugging tools provide full access to kernel states at arbitrary levels of detail, developers often spend a significant amount of time sifting through redundant information to find what is truly useful. Additionally, the textual results provided by traditional debuggers are often insufficient for expressing high-dimensional information in a readable manner. This paper presents Visualinux, the first debugging framework that can simplify the program state of the Linux kernel to a level that can be visually understood with low programming complexity and effort. Visualinux includes a domain-specific language for specifying simplifications of a kernel object graph, an SQL-like domain-specific language for customizing the simplified object graph, and a panel-based interactive debugger. Evaluation results show that Visualinux can visualize various complex kernel components and efficiently assist developers in diagnosing sophisticated kernel bugs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e72e38d9c69b4d0547a36becffb622c8276885c5",
+    "externalIds": {
+     "ArXiv": "2503.01245",
+     "DBLP": "journals/corr/abs-2503-01245",
+     "DOI": "10.48550/arXiv.2503.01245",
+     "CorpusId": 276742040
+    },
+    "title": "Large Language Models for Code Generation: A Comprehensive Survey of Challenges, Techniques, Evaluation, and Applications",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 60,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.01245, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2310328354",
+      "name": "Nam Huynh"
+     },
+     {
+      "authorId": "2310467456",
+      "name": "Beiyu Lin"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) have demonstrated their remarkable capabilities in numerous fields. This survey focuses on how LLMs empower users, regardless of their technical background, to use human languages to automatically generate executable code. We begin with understanding LLMs' limitations and challenges in automated code generation. Subsequently, we review various fine-tuning techniques designed to enhance both the performance and adaptability of LLMs in code generation tasks. We then review the existing metrics and benchmarks for evaluations to assess model performance based on fine-tuning techniques. Finally, we explore the applications of LLMs (e.g. CodeLlama, GitHub Copilot, ToolGen) in code generation tasks to illustrate their roles and functionalities. This survey provides a comprehensive overview of LLMs for code generation, helps researchers in diverse fields better understand the current state-of-the-art technologies, and offers the potential of effectively leveraging LLMs for code generation tasks."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d47f9a20cd91f0bd610e7a84124a3492e510286c",
+    "externalIds": {
+     "DBLP": "conf/sigcse/WenM0TWY25",
+     "DOI": "10.1145/3641554.3701831",
+     "CorpusId": 276473575
+    },
+    "title": "KernelVM: Teaching Linux Kernel Programming through a Browser-Based Virtual Machine",
+    "venue": "Technical Symposium on Computer Science Education",
+    "year": 2025,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3641554.3701831",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3641554.3701831?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3641554.3701831, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2307283853",
+      "name": "E. Wen"
+     },
+     {
+      "authorId": "2314335701",
+      "name": "Sean Longyu Ma"
+     },
+     {
+      "authorId": "143880483",
+      "name": "Paul Denny"
+     },
+     {
+      "authorId": "1795768",
+      "name": "E. Tempero"
+     },
+     {
+      "authorId": "2276441536",
+      "name": "Gerald Weber"
+     },
+     {
+      "authorId": "1720765396",
+      "name": "Zongcheng Yue"
+     }
+    ],
+    "abstract": "Providing students with hands-on experience in kernel programming within a real-world operating system is highly beneficial in an Operating Systems (OS) course for teaching core operating system concepts and developing practical skills. However, accessing suitable devices for such hands-on experimentation poses significant challenges. Traditional solutions involve hosting virtual machines on cloud platforms, which are expensive and do not scale well with increasing student numbers. Additionally, many students' personal devices, such as Macs or iPads, have limited support for running Linux, creating further barriers. In this paper, we introduce KernelVM, a novel cost-effective platform that offers students a Linux virtual machine with full superuser access and pre-configured kernel programming toolchains. KernelVM is accessible via any modern browser on any device. It performs all computations locally within the user's browser, thus eliminating cloud computing costs. KernelVM provides a robust learning environment by incorporating interactive virtual hardware components and an automatic evaluation system, supporting a wide range of tasks, including multi-threaded cryptographic kernel modules and Linux drivers for hardware interaction. We detail the design of KernelVM, and describe our experiences incorporating it for the first time into an OS course with 159 undergraduate students. We found that KernelVM was instrumental in improving the quality and efficiency of hands-on learning experiences, with students reporting increased satisfaction and engagement due to the immediate feedback and the ability to experiment in a risk-free environment. Our experience suggests that KernelVM not only addresses the logistical challenges of kernel programming education, but it helps foster a highly interactive and engaging learning experience."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6968bf18e1ae3d59fa254c172770533be8fbc478",
+    "externalIds": {
+     "ArXiv": "2412.16754",
+     "DBLP": "journals/corr/abs-2412-16754",
+     "DOI": "10.48550/arXiv.2412.16754",
+     "CorpusId": 274982714
+    },
+    "title": "SoK: Understanding the Attack Surface in Device Driver Isolation Frameworks",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2412.16754, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1409950603",
+      "name": "Yong-Zhe Huang"
+     },
+     {
+      "authorId": "2257213161",
+      "name": "Kai-Ming Huang"
+     },
+     {
+      "authorId": "2336875804",
+      "name": "Matthew Ennis"
+     },
+     {
+      "authorId": "120273882",
+      "name": "Vikram Narayanan"
+     },
+     {
+      "authorId": "4698435",
+      "name": "A. Burtsev"
+     },
+     {
+      "authorId": "145971553",
+      "name": "Trent Jaeger"
+     },
+     {
+      "authorId": "2257003508",
+      "name": "Gang Tan"
+     }
+    ],
+    "abstract": "Device driver isolation is a promising approach for protecting the kernel from faulty or malicious drivers, but the actual security provided by such frameworks is often not well understood. Recent research has identified Compartment Interface Vulnerabilities (CIVs) in userspace compartmentalized applications, yet their impact on driver isolation frameworks remains poorly understood. This paper provides a comprehensive survey of the design and security guarantees of existing driver isolation frameworks and systemizes existing CIV classifications, evaluating them under driver isolation. The analysis shows that different classes of CIVs are prevalent across the studied drivers under a baseline threat model, with large drivers having more than 100 instances of different CIVs and an average of 33 instances across the studied drivers. Enforcing extra security properties, such as CFI, can reduce the number of CIVs to around 28 instances on average. This study provides insights for understanding existing driver isolation security and the prevalence of CIVs in the driver isolation context, and extracts useful insights that can provide security guidance for future driver isolation systems."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "40cffbc090d909444460e915e71c32e54720b09a",
+    "externalIds": {
+     "ArXiv": "2411.02091",
+     "DBLP": "journals/corr/abs-2411-02091",
+     "DOI": "10.48550/arXiv.2411.02091",
+     "CorpusId": 273811471
+    },
+    "title": "Fast Fixes and Faulty Drivers: An Empirical Analysis of Regression Bug Fixing Times in the Linux Kernel",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2411.02091, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1826250",
+      "name": "Jukka Ruohonen"
+     },
+     {
+      "authorId": "2329096274",
+      "name": "Adam Alami"
+     }
+    ],
+    "abstract": "Regression bugs refer to situations in which something that worked previously no longer works currently. Such bugs have been pronounced in the Linux kernel. The paper focuses on regression bug tracking in the kernel by considering the time required to fix regression bugs. The dataset examined is based on the regzbot automation framework for tracking regressions in the Linux kernel. According to the results, (i) regression bug fixing times have been faster than previously reported; between 2021 and 2024, on average, it has taken less than a month to fix regression bugs. It is further evident that (ii) device drivers constitute the most prone subsystem for regression bugs, and also the fixing times vary across the kernel's subsystems. Although (iii) most commits fixing regression bugs have been reviewed, tested, or both, the kernel's code reviewing and manual testing practices do not explain the fixing times. Likewise, (iv) there is only a weak signal that code churn might contribute to explaining the fixing times statistically. Finally, (v) some subsystems exhibit strong effects for explaining the bug fixing times statistically, although overall statistical performance is modest but not atypical to the research domain. With these empirical results, the paper contributes to the efforts to better understand software regressions and their tracking in the Linux kernel."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2c87b2850ac241c626d43cd4fa7a1cb63c0c7b25",
+    "externalIds": {
+     "ArXiv": "2410.01837",
+     "DBLP": "journals/corr/abs-2410-01837",
+     "DOI": "10.48550/arXiv.2410.01837",
+     "CorpusId": 273098657
+    },
+    "title": "Code-Survey: An LLM-Driven Methodology for Analyzing Large-Scale Codebases",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.01837, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2267029413",
+      "name": "Yu-Sheng Zheng"
+     },
+     {
+      "authorId": "2266491125",
+      "name": "Yi-Wei Yang"
+     },
+     {
+      "authorId": "2345823099",
+      "name": "Haoqin Tu"
+     },
+     {
+      "authorId": "2384804494",
+      "name": "Yu-Xi Huang"
+     }
+    ],
+    "abstract": "Modern software systems like the Linux kernel are among the world's largest and most intricate codebases, continually evolving with new features and increasing complexity. Understanding these systems poses significant challenges due to their scale and the unstructured nature of development artifacts such as commits and mailing list discussions. We introduce Code-Survey, the first LLM-driven methodology designed to systematically explore and analyze large-scale codebases. The central principle behind Code-Survey is to treat LLMs as human participants, acknowledging that software development is also a social activity and thereby enabling the application of established social science techniques. By carefully designing surveys, Code-Survey transforms unstructured data, such as commits, emails, into organized, structured, and analyzable datasets. This enables quantitative analysis of complex software evolution and uncovers valuable insights related to design, implementation, maintenance, reliability, and security. To demonstrate the effectiveness of Code-Survey, we apply it to the Linux kernel's eBPF subsystem. We construct the Linux-bpf dataset, comprising over 670 features and 16,000 commits from the Linux community. Our quantitative analysis uncovers important insights into the evolution of eBPF, such as development patterns, feature interdependencies, and areas requiring attention for reliability and security. The insights have been initially validated by eBPF experts. Furthermore, Code-Survey can be directly applied to other subsystems within Linux and to other large-scale software projects. By providing a versatile tool for systematic analysis, Code-Survey facilitates a deeper understanding of complex software systems, enabling improvements across a variety of domains and supporting a wide range of empirical studies. The code and dataset is open-sourced."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8754b267a27c4d0510ac21778730eb5af893a898",
+    "externalIds": {
+     "ArXiv": "2407.02680",
+     "DBLP": "journals/corr/abs-2407-02680",
+     "DOI": "10.48550/arXiv.2407.02680",
+     "CorpusId": 270924334
+    },
+    "title": "KGym: A Platform and Dataset to Benchmark Large Language Models on Linux Kernel Crash Resolution",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 26,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.02680, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309870683",
+      "name": "Chenxi Huang"
+     },
+     {
+      "authorId": "2866615",
+      "name": "Franjo Ivancic"
+     },
+     {
+      "authorId": "2251299356",
+      "name": "Petros Maniatis"
+     },
+     {
+      "authorId": "2309480179",
+      "name": "Alex Mathai"
+     },
+     {
+      "authorId": "133639142",
+      "name": "A. Nogikh"
+     },
+     {
+      "authorId": "2258712674",
+      "name": "Baishakhi Ray"
+     },
+     {
+      "authorId": "2304513119",
+      "name": "Jun-Feng Yang"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) are consistently improving at increasingly realistic software engineering (SE) tasks. In real-world software stacks, significant SE effort is spent developing foundational system software like the Linux kernel. Unlike application-level software, a systems codebase like Linux is multilingual (low-level C/Assembly/Bash/Rust); gigantic (>20 million lines); critical (impacting billions of devices worldwide), and highly concurrent (involving complex multi-threading). To evaluate if ML models are useful while developing such large-scale systems-level software, we introduce kGym (a platform) and kBench (a dataset). The kGym platform provides a SE environment for large-scale experiments on the Linux kernel, including compiling and running kernels in parallel across several virtual machines, detecting operations and crashes, inspecting logs, and querying and patching the code base. We use kGym to facilitate evaluation on kBench, a crash resolution benchmark drawn from real-world Linux kernel bugs. An example bug in kBench contains crashing stack traces, a bug-reproducer file, a developer-written fix, and other associated data. To understand current performance, we conduct baseline experiments by prompting LLMs to resolve Linux kernel crashes. Our initial evaluations reveal that the best performing LLM achieves 0.72% and 5.38% in the unassisted and assisted (i.e., buggy files disclosed to the model) settings, respectively. These results highlight the need for further research to enhance model performance in SE tasks. Improving performance on kBench requires models to master new learning skills, including understanding the cause of crashes and repairing faults, writing memory-safe and hardware-aware code, and understanding concurrency. As a result, this work opens up multiple avenues of research at the intersection of machine learning and systems software."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3cf64bc1600c1c31a62be560aff170dcb271d995",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2406-17431",
+     "ArXiv": "2406.17431",
+     "DOI": "10.48550/arXiv.2406.17431",
+     "CorpusId": 270711078
+    },
+    "title": "A Large-scale Investigation of Semantically Incompatible APIs behind Compatibility Issues in Android Apps",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 10,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.17431, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2111780741",
+      "name": "Shi-Dong Pan"
+     },
+     {
+      "authorId": "2292037864",
+      "name": "Tianchen Guo"
+     },
+     {
+      "authorId": "2299915399",
+      "name": "Lihong Zhang"
+     },
+     {
+      "authorId": "2376315317",
+      "name": "Pei Liu"
+     },
+     {
+      "authorId": "2284985405",
+      "name": "Zhen-Chang Xing"
+     },
+     {
+      "authorId": "2290024155",
+      "name": "Xiaoyu Sun"
+     }
+    ],
+    "abstract": "Application Programming Interface (API) incompatibility is a long-standing issue in Android application development. The rapid evolution of Android APIs results in a significant number of API additions, removals, and changes between adjacent versions. Unfortunately, this high frequency of alterations may lead to compatibility issues, often without adequate notification to developers regarding these changes. Although researchers have proposed some work on detecting compatibility issues caused by changes in API signatures, they often overlook compatibility issues stemming from sophisticated semantic changes. In response to this challenge, we conducted a large-scale discovery of incompatible APIs in the Android Open Source Project (AOSP) by leveraging static analysis and pre-trained Large Language Models (LLMs) across adjacent versions. We systematically formulate the problem and propose a unified framework to detect incompatible APIs, especially for semantic changes. It's worth highlighting that our approach achieves a 0.83 F1-score in identifying semantically incompatible APIs in the Android framework. Ultimately, our approach detects 5,481 incompatible APIs spanning from version 4 to version 33. We further demonstrate its effectiveness in supplementing the state-of-the-art methods in detecting a broader spectrum of compatibility issues (+92.3%) that have been previously overlooked."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c8b18682965ff9dccc0130dab3d679f78cefa617",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2406-00515",
+     "ArXiv": "2406.00515",
+     "DOI": "10.1145/3747588",
+     "CorpusId": 270214176
+    },
+    "title": "A Survey on Large Language Models for Code Generation",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2024,
+    "citationCount": 1243,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2406.00515",
+     "status": "GREEN",
+     "license": "other-oa",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.00515, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2294682530",
+      "name": "Juyong Jiang"
+     },
+     {
+      "authorId": "2463652409",
+      "name": "Fan Wang"
+     },
+     {
+      "authorId": "2305041631",
+      "name": "Jiasi Shen"
+     },
+     {
+      "authorId": "2144275606",
+      "name": "Sungju Kim"
+     },
+     {
+      "authorId": "2356937027",
+      "name": "Sunghun Kim"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) have garnered remarkable advancements across diverse code-related tasks, known as Code LLMs, particularly in code generation that generates source code with LLM from natural language descriptions. This burgeoning field has captured significant interest from both academic researchers and industry professionals due to its practical significance in software development, e.g., GitHub Copilot. Despite the active exploration of LLMs for a variety of code tasks, either from the perspective of Natural Language Processing (NLP) or Software Engineering (SE) or both, there is a noticeable absence of a comprehensive and up-to-date literature review dedicated to LLM for code generation. In this survey, we aim to bridge this gap by providing a systematic literature review that serves as a valuable reference for researchers investigating the cutting-edge progress in LLMs for code generation. We introduce a taxonomy to categorize and discuss the recent developments in LLMs for code generation, covering aspects such as data curation, latest advances, performance evaluation, ethical implications, environmental impact, and real-world applications. In addition, we present a historical overview of the evolution of LLMs for code generation and provide a quantitative and qualitative comparative analysis of experimental results of code LLMs, sourced from their original papers to ensure a fair comparison on the HumanEval, MBPP, and BigCodeBench benchmarks, across various levels of difficulty and types of programming tasks, to highlight the progressive enhancements in LLM capabilities for code generation. We identify critical challenges and promising opportunities regarding the gap between academia and practical development. Furthermore, we have established a dedicated resource GitHub page (https://github.com/juyongjiang/CodeLLMSurvey) to continuously document and disseminate the most recent advances in the field."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "759cad6e4210229625d03ad81e791c9ee82fad7a",
+    "externalIds": {
+     "DBLP": "journals/pacmpl/LiHZQ24",
+     "DOI": "10.1145/3649828",
+     "CorpusId": 268375318
+    },
+    "title": "Enhancing Static Analysis for Practical Bug Detection: An LLM-Integrated Approach",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2024,
+    "citationCount": 266,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3649828",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3649828?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3649828, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2410083270",
+      "name": "Hao-Nan Li"
+     },
+     {
+      "authorId": "2114157748",
+      "name": "Yu Hao"
+     },
+     {
+      "authorId": "2008047412",
+      "name": "Yi-Zhuo Zhai"
+     },
+     {
+      "authorId": "2238579255",
+      "name": "Zhi-Yun Qian"
+     }
+    ],
+    "abstract": "While static analysis is instrumental in uncovering software bugs, its precision in analyzing large and intricate codebases remains challenging. The emerging prowess of Large Language Models (LLMs) offers a promising avenue to address these complexities. In this paper, we present LLift, a pioneering framework that synergizes static analysis and LLMs, with a spotlight on identifying Use Before Initialization (UBI) bugs within the Linux kernel. Drawing from our insights into variable usage conventions in Linux, we enhance path analysis using post-constraint guidance. This approach, combined with our methodically crafted procedures, empowers LLift to adeptly handle the challenges of bug-specific modeling, extensive codebases, and the unpredictable nature of LLMs. Our real-world evaluations identified four previously undiscovered UBI bugs in the mainstream Linux kernel, which the Linux community has acknowledged. This study reaffirms the potential of marrying static program analysis with LLMs, setting a compelling direction for future research in this area."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a6b624ada5db7bfc7e074eff35e246c08a940576",
+    "externalIds": {
+     "ArXiv": "2404.01226",
+     "DBLP": "journals/corr/abs-2404-01226",
+     "DOI": "10.48550/arXiv.2404.01226",
+     "CorpusId": 268819785
+    },
+    "title": "Stable Code Technical Report",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 21,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.01226, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2294363025",
+      "name": "Nikhil Pinnaparaju"
+     },
+     {
+      "authorId": "2287928456",
+      "name": "Reshinth Adithyan"
+     },
+     {
+      "authorId": "2273535247",
+      "name": "Duy Phung"
+     },
+     {
+      "authorId": "50195579",
+      "name": "J. Tow"
+     },
+     {
+      "authorId": "2287926938",
+      "name": "James Baicoianu"
+     },
+     {
+      "authorId": "2287926822",
+      "name": "Ashish Datta"
+     },
+     {
+      "authorId": "2273535109",
+      "name": "Maksym Zhuravinskyi"
+     },
+     {
+      "authorId": "2287928420",
+      "name": "Dakota Mahan"
+     },
+     {
+      "authorId": "1438952071",
+      "name": "Marco Bellagente"
+     },
+     {
+      "authorId": "2287928435",
+      "name": "Carlos Riquelme"
+     },
+     {
+      "authorId": "2287927719",
+      "name": "Nathan Cooper"
+     }
+    ],
+    "abstract": "We introduce Stable Code, the first in our new-generation of code language models series, which serves as a general-purpose base code language model targeting code completion, reasoning, math, and other software engineering-based tasks. Additionally, we introduce an instruction variant named Stable Code Instruct that allows conversing with the model in a natural chat interface for performing question-answering and instruction-based tasks. In this technical report, we detail the data and training procedure leading to both models. Their weights are available via Hugging Face for anyone to download and use at https://huggingface.co/stabilityai/stable-code-3b and https://huggingface.co/stabilityai/stable-code-instruct-3b. This report contains thorough evaluations of the models, including multilingual programming benchmarks, and the MT benchmark focusing on multi-turn dialogues. At the time of its release, Stable Code is the state-of-the-art open model under 3B parameters and even performs comparably to larger models of sizes 7 billion and 15 billion parameters on the popular Multi-PL benchmark. Stable Code Instruct also exhibits state-of-the-art performance on the MT-Bench coding tasks and on Multi-PL completion compared to other instruction tuned models. Given its appealing small size, we also provide throughput measurements on a number of edge devices. In addition, we open source several quantized checkpoints and provide their performance metrics compared to the original model."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f4dc2f001c342a2578a37422d4cfc5dabd36292b",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2402-05212",
+     "ArXiv": "2402.05212",
+     "DOI": "10.1145/3643991.3644902",
+     "CorpusId": 267547490
+    },
+    "title": "An Investigation of Patch Porting Practices of the Linux Kernel Ecosystem",
+    "venue": "IEEE Working Conference on Mining Software Repositories",
+    "year": 2024,
+    "citationCount": 18,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3643991.3644902",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2402.05212, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2283351344",
+      "name": "Xing-Yu Li"
+     },
+     {
+      "authorId": "2148906814",
+      "name": "Zheng Zhang"
+     },
+     {
+      "authorId": "2257002514",
+      "name": "Zhiyun Qian"
+     },
+     {
+      "authorId": "145971553",
+      "name": "Trent Jaeger"
+     },
+     {
+      "authorId": "2283517181",
+      "name": "Chengyu Song"
+     }
+    ],
+    "abstract": "Open-source software is increasingly reused, complicating the process of patching to repair bugs. In the case of Linux, a distinct ecosystem has formed, with Linux mainline serving as the upstream, stable or long-term-support (LTS) systems forked from mainline, and Linux distributions, such as Ubuntu and Android, as downstreams forked from stable or LTS systems for end-user use. Ideally, when a patch is committed in the Linux upstream, it should not introduce new bugs and be ported to all the applicable downstream branches in a timely fashion. However, several concerns have been expressed in prior work about the responsiveness of patch porting in this Linux ecosystem. In this paper, we mine the software repositories to investigate a range of Linux distributions in combination with Linux stable and LTS, and find diverse patch porting strategies and competence levels that help explain the phenomenon. Furthermore, we show concretely using three metrics, i.e., patch delay, patch rate, and bug inheritance ratio, that different porting strategies have different tradeoffs. We find that hinting tags(e.g., Cc stable tags and fixes tags) are significantly important to the prompt patch porting, but it is noteworthy that a substantial portion of patches remain devoid of these indicative tags. Finally, we offer recommendations based on our analysis of the general patch flow, e.g., interactions among various stakeholders in the ecosystem and automatic generation of hinting tags, as well as tailored suggestions for specific porting strategies."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f58c73dff792d6c72986fd61fc04017fe9bf38c2",
+    "externalIds": {
+     "DBLP": "conf/sigsoft/Dhaouadi23",
+     "DOI": "10.1145/3611643.3617851",
+     "CorpusId": 265509658
+    },
+    "title": "A Data Set of Extracted Rationale from Linux Kernel Commit Messages",
+    "venue": "ESEC/SIGSOFT FSE",
+    "year": 2023,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3611643.3617851?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3611643.3617851, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2000023290",
+      "name": "Mouna Dhaouadi"
+     }
+    ],
+    "abstract": "Developer’s commit messages contain information about decisions taken and their rationale. Extracting this information is challenging since we lack a detailed understanding of how developers express these concepts. Our work-in-progress targets this challenge by producing a labelled data set of commit messages for a Linux Kernel component. We report preliminary analyses which suggest that larger commit messages and more experienced developers commits tend towards having 40% of sentences containing rationale. This may indicate a guideline for developers to target."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3793e9bb830cb6961668e4c2fd33cd8d524c6308",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2311-10372",
+     "ArXiv": "2311.10372",
+     "DOI": "10.48550/arXiv.2311.10372",
+     "CorpusId": 265281389
+    },
+    "title": "A Survey of Large Language Models for Code: Evolution, Benchmarking, and Future Trends",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 135,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2311.10372, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2267902535",
+      "name": "Zi-Bin Zheng"
+     },
+     {
+      "authorId": "2267247555",
+      "name": "Kai-Wen Ning"
+     },
+     {
+      "authorId": "2239164852",
+      "name": "Yan-Lin Wang"
+     },
+     {
+      "authorId": "2267268859",
+      "name": "Jing-Wen Zhang"
+     },
+     {
+      "authorId": "2267245031",
+      "name": "De-Wu Zheng"
+     },
+     {
+      "authorId": "2187008435",
+      "name": "Ming-Xi Ye"
+     },
+     {
+      "authorId": "2254800142",
+      "name": "Jia-Chi Chen"
+     }
+    ],
+    "abstract": "General large language models (LLMs), represented by ChatGPT, have demonstrated significant potential in tasks such as code generation in software engineering. This has led to the development of specialized LLMs for software engineering, known as Code LLMs. A considerable portion of Code LLMs is derived from general LLMs through model fine-tuning. As a result, Code LLMs are often updated frequently and their performance can be influenced by the base LLMs. However, there is currently a lack of systematic investigation into Code LLMs and their performance. In this study, we conduct a comprehensive survey and analysis of the types of Code LLMs and their differences in performance compared to general LLMs. We aim to address three questions: (1) What LLMs are specifically designed for software engineering tasks, and what is the relationship between these Code LLMs? (2) Do Code LLMs really outperform general LLMs in software engineering tasks? (3) Which LLMs are more proficient in different software engineering tasks? To answer these questions, we first collect relevant literature and work from five major databases and open-source communities, resulting in 134 works for analysis. Next, we categorize the Code LLMs based on their publishers and examine their relationships with general LLMs and among themselves. Furthermore, we investigate the performance differences between general LLMs and Code LLMs in various software engineering tasks to demonstrate the impact of base models and Code LLMs. Finally, we comprehensively maintained the performance of LLMs across multiple mainstream benchmarks to identify the best-performing LLMs for each software engineering task. Our research not only assists developers of Code LLMs in choosing base models for the development of more advanced LLMs but also provides insights for practitioners to better understand key improvement directions for Code LLMs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2ec4d25b8ffb1821a664fb6e3722c236fe0c07db",
+    "externalIds": {
+     "DOI": "10.1201/9781003229100-6",
+     "CorpusId": 246789738
+    },
+    "title": "GitHub",
+    "venue": "Mastering Git",
+    "year": 2022,
+    "citationCount": 2149,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781003229100-6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781003229100-6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2491055233",
+      "name": "Sufyan bin Uzayr"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "766018448e8557e263193cc64ab7ae9882f61955",
+    "externalIds": {
+     "DBLP": "conf/issta/ShariffdeenGDTL21",
+     "DOI": "10.1145/3460319.3464821",
+     "CorpusId": 234100367
+    },
+    "title": "Automated patch backporting in Linux (experience paper)",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2021,
+    "citationCount": 57,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3460319.3464821",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3460319.3464821?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3460319.3464821, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2047820489",
+      "name": "Ridwan Shariffdeen"
+     },
+     {
+      "authorId": "2149395483",
+      "name": "Xiang Gao"
+     },
+     {
+      "authorId": "1747521",
+      "name": "Gregory J. Duck"
+     },
+     {
+      "authorId": "1747226",
+      "name": "Shin Hwei Tan"
+     },
+     {
+      "authorId": "1793096",
+      "name": "J. Lawall"
+     },
+     {
+      "authorId": "1789700",
+      "name": "Abhik Roychoudhury"
+     }
+    ],
+    "abstract": "Whenever a bug or vulnerability is detected in the Linux kernel, the kernel developers will endeavour to fix it by introducing a patch into the mainline version of the Linux kernel source tree. However, many users run older “stable” versions of Linux, meaning that the patch should also be “backported” to one or more of these older kernel versions. This process is error-prone and there is usually along delay in publishing the backported patch. Based on an empirical study, we show that around 8% of all commits submitted to Linux mainline are backported to older versions,but often more than one month elapses before the backport is available. Hence, we propose a patch backporting technique that can automatically transfer patches from the mainline version of Linux into older stable versions. Our approach first synthesizes a partial transformation rule based on a Linux mainline patch. This rule can then be generalized by analysing the alignment between the mainline and target versions. The generalized rule is then applied to the target version to produce a backported patch. We have implemented our transformation technique in a tool called FixMorph and evaluated it on 350 Linux mainline patches. FixMorph correctly backports 75.1% of them. Compared to existing techniques, FixMorph improves both the precision and recall in backporting patches. Apart from automation of software maintenance tasks, patch backporting helps in reducing the exposure to known security vulnerabilities in stable versions of the Linux kernel."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2b6bbcb06ae7f5a341e6a18e221ae25155ad9ab1",
+    "externalIds": {
+     "MAG": "3160134037",
+     "DOI": "10.9734/AJRCOS/2021/V8I330201",
+     "CorpusId": 236597782
+    },
+    "title": "A Comprehensive Study of Kernel (Issues and Concepts) in Different Operating Systems",
+    "venue": "Asian Journal of Research in Computer Science",
+    "year": 2021,
+    "citationCount": 39,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.9734/ajrcos/2021/v8i330201",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.9734/AJRCOS/2021/V8I330201?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.9734/AJRCOS/2021/V8I330201, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2121820689",
+      "name": "HayfaaSubhi Malallah"
+     },
+     {
+      "authorId": "52132700",
+      "name": "Subhi R. M. Zeebaree"
+     },
+     {
+      "authorId": "52132506",
+      "name": "R. Zebari"
+     },
+     {
+      "authorId": "100960057",
+      "name": "M. Sadeeq"
+     },
+     {
+      "authorId": "97912846",
+      "name": "Z. Ageed"
+     },
+     {
+      "authorId": "92799939",
+      "name": "I. Ibrahim"
+     },
+     {
+      "authorId": "1557273639",
+      "name": "H. Yasin"
+     },
+     {
+      "authorId": "2121820693",
+      "name": "Karwan Jameel Merceedi"
+     }
+    ],
+    "abstract": "Various operating systems (OS) with numerous functions and features have appeared over time. As a result, they know how each OS has been implemented guides users' decisions on configuring the OS on their machines. Consequently, a comparative study of different operating systems is needed to provide specifics on the same and variance in novel types of OS to address their flaws. This paper's center of attention is the visual operating system based on the OS features and their limitations and strengths by contrasting iOS, Android, Mac, Windows, and Linux operating systems. Linux, Android, and Windows 10 are more stable, more compatible, and more reliable operating systems. Linux, Android, and Windows are popular enough to become user-friendly, unlike other OSs, and make more application programs. The firewalls in Mac OS X and Windows 10 are built-in. The most popular platforms are Android and Windows, specifically the novelist versions. It is because they are low-cost, dependable, compatible, safe, and easy to use. Furthermore, modern developments in issues resulting from the advent of emerging technology and the growth of the cell phone introduced many features such as high-speed processors, massive memory, multitasking, high-resolution displays, functional telecommunication hardware, and so on."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1b8a22e06a2af70976bbf74d845b452736bb8b61",
+    "externalIds": {
+     "MAG": "2954224917",
+     "DBLP": "journals/tr/XiaoZJS20",
+     "DOI": "10.1109/TR.2019.2902171",
+     "CorpusId": 198462273
+    },
+    "title": "An Empirical Study of Regression Bug Chains in Linux",
+    "venue": "IEEE Transactions on Reliability",
+    "year": 2020,
+    "citationCount": 16,
+    "openAccessPdf": {
+     "url": "https://opus.lib.uts.edu.au/bitstream/10453/137411/4/Binder1.pdf",
+     "status": "GREEN",
+     "license": "other-oa",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TR.2019.2902171?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TR.2019.2902171, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "9389790",
+      "name": "Guanping Xiao"
+     },
+     {
+      "authorId": "145458678",
+      "name": "Zheng Zheng"
+     },
+     {
+      "authorId": "1682786",
+      "name": "Bo Jiang"
+     },
+     {
+      "authorId": "34296085",
+      "name": "Yulei Sui"
+     }
+    ],
+    "abstract": "Regression bugs are a type of bugs that cause a feature of software that worked correctly but stop working after a certain software commit. This paper presents a systematic study of <italic>regression bug chains</italic>, an important but unexplored phenomenon of regression bugs. Our paper is based on the observation that a commit <inline-formula><tex-math notation=\"LaTeX\">$c1$</tex-math></inline-formula>, which fixes a regression bug <inline-formula><tex-math notation=\"LaTeX\">$b1$</tex-math></inline-formula>, may accidentally introduce another regression bug <inline-formula><tex-math notation=\"LaTeX\">$b2$</tex-math></inline-formula>. Likewise, commit <inline-formula><tex-math notation=\"LaTeX\">$c2$</tex-math></inline-formula> repairing <inline-formula><tex-math notation=\"LaTeX\">$b2$</tex-math></inline-formula> may cause another regression bug <inline-formula><tex-math notation=\"LaTeX\">$b3$</tex-math></inline-formula>, resulting in a bug chain, i.e., <inline-formula><tex-math notation=\"LaTeX\">$b1\\rightarrow c1\\rightarrow b2\\rightarrow c2\\rightarrow b3$</tex-math></inline-formula>. We have conducted a large-scale study by collecting 1579 regression bugs and 2630 commits from 57 Linux versions (from 2.6.12 to 4.9). The relationships between regression bugs and commits are modeled as a directed bipartite network. Our major contributions and findings are fourfold: 1) a novel concept of regression bug chains and their formulation; 2) compared to an isolated regression bug, a bug on a regression bug chain is much more difficult to repair, costing 2.4× more fixing time, involving 1.3× more developers and 2.8× more comments; 3) 85.8% of bugs on the chains in Linux reside in Drivers, ACPI, Platform Specific/Hardware, and Power Management; and 4) 83% of the chains affect only a single Linux subsystem, while 68% of the chains propagate across Linux versions."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2865b07fdf40f09a1da3109f9c634386aaf848b9",
+    "externalIds": {
+     "DBLP": "journals/tse/HoangLTOL21",
+     "ArXiv": "1911.03576",
+     "MAG": "2987083812",
+     "DOI": "10.1109/TSE.2019.2952614",
+     "CorpusId": 207852453
+    },
+    "title": "PatchNet: Hierarchical Deep Learning-Based Stable Patch Identification for the Linux Kernel",
+    "venue": "IEEE Transactions on Software Engineering",
+    "year": 2019,
+    "citationCount": 42,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/1911.03576",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1911.03576, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "9719656",
+      "name": "T. Hoàng"
+     },
+     {
+      "authorId": "1793096",
+      "name": "J. Lawall"
+     },
+     {
+      "authorId": "49902369",
+      "name": "Yuan Tian"
+     },
+     {
+      "authorId": "2660470",
+      "name": "R. J. Oentaryo"
+     },
+     {
+      "authorId": "143960553",
+      "name": "D. Lo"
+     }
+    ],
+    "abstract": "Linux kernel stable versions serve the needs of users who value stability of the kernel over new features. The quality of such stable versions depends on the initiative of kernel developers and maintainers to propagate bug fixing patches to the stable versions. Thus, it is desirable to consider to what extent this process can be automated. A previous approach relies on words from commit messages and a small set of manually constructed code features. This approach, however, shows only moderate accuracy. In this paper, we investigate whether deep learning can provide a more accurate solution. We propose PatchNet, a hierarchical deep learning-based approach capable of automatically extracting features from commit messages and commit code and using them to identify stable patches. PatchNet contains a deep hierarchical structure that mirrors the hierarchical and sequential structure of commit code, making it distinctive from the existing deep learning models on source code. Experiments on 82,403 recent Linux patches confirm the superiority of PatchNet against various state-of-the-art baselines, including the one recently-adopted by Linux kernel maintainers."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4429527c05d4d6a019569a46fbab140d6e6a1a80",
+    "externalIds": {
+     "DBLP": "conf/issta/FazziniXO19",
+     "MAG": "2957919018",
+     "DOI": "10.1145/3293882.3330571",
+     "CorpusId": 195891058
+    },
+    "title": "Automated API-usage update for Android apps",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2019,
+    "citationCount": 94,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3293882.3330571",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3293882.3330571?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3293882.3330571, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "49820350",
+      "name": "M. Fazzini"
+     },
+     {
+      "authorId": "50269186",
+      "name": "Qi Xin"
+     },
+     {
+      "authorId": "8172306",
+      "name": "Alessandro Orso"
+     }
+    ],
+    "abstract": "Mobile apps rely heavily on the application programming interface (API) provided by their underlying operating system (OS). Because OS and API can change frequently, developers must quickly update their apps to ensure that the apps behave as intended with new API and OS versions. To help developers with this tedious, error prone, and time consuming task, we developed a technique that can automatically perform app updates for API changes based on examples of how other developers evolved their apps for the same changes. Given a target app to be updated and information about the changes in the API, our technique performs four main steps. First, it analyzes the target app to identify code affected by API changes. Second, it searches existing code bases for examples of updates to the new version of the API. Third, it analyzes, ranks, and transforms into generic patches the update examples found in the previous step. Finally, it applies the generated patches to the target app in order of ranking, while performing differential testing to validate the update. We implemented our technique and performed an empirical evaluation on 15 real-world apps with promising results. Overall, our technique was able to update 85% of the API changes considered and automatically validate 68% of the updates performed."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "42bf653c370305690ae0a0c5573499d868491112",
+    "externalIds": {
+     "MAG": "2750652356",
+     "DBLP": "conf/splc/El-SharkawyKS17",
+     "ArXiv": "2110.05828",
+     "DOI": "10.1145/3106195.3106208",
+     "CorpusId": 22789718
+    },
+    "title": "An Empirical Study of Configuration Mismatches in Linux",
+    "venue": "Software Product Lines Conference",
+    "year": 2017,
+    "citationCount": 26,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2110.05828",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2110.05828, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1401247601",
+      "name": "Sascha El-Sharkawy"
+     },
+     {
+      "authorId": "2380743",
+      "name": "Adam Krafczyk"
+     },
+     {
+      "authorId": "144242731",
+      "name": "Klaus Schmid"
+     }
+    ],
+    "abstract": "Ideally the variability of a product line is represented completely and correctly by its variability model. However, in practice additional variability is often represented on the level of the build system or in the code. Such a situation may lead to inconsistencies, where the actually realized variability does not fully correspond to the one described by the variability model. In this paper we focus on configuration mismatches, i.e., cases where the effective variability differs from the variability as it is represented by the variability model. While previous research has already shown that these situations still exist even today in well-analyzed product lines like Linux, so far it was unclear under what circumstances such issues occur in reality. In particular, it is open what types of configuration mismatches occur and how severe they are. Here, our contribution is to close this gap by presenting a detailed manual analysis of 80 configuration mismatches in the Linux 4.4.1 kernel and assess their criticality. We identify various categories of configuration issues and show that about two-thirds of the configuration mismatches may actually lead to kernel misconfigurations."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "738141644c72c9e87be725cc913a3a6921de6308",
+    "externalIds": {
+     "MAG": "2263477610",
+     "DBLP": "conf/i3e/HomscheidKS15",
+     "DOI": "10.1007/978-3-319-25013-7_24",
+     "CorpusId": 37360389
+    },
+    "title": "Private-Collective Innovation and Open Source Software: Longitudinal Insights from Linux Kernel Development",
+    "venue": "IFIP International Conference on e-Business, e-Services, and e-Society",
+    "year": 2015,
+    "citationCount": 11,
+    "openAccessPdf": {
+     "url": "https://inria.hal.science/hal-01448048",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-319-25013-7_24?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-319-25013-7_24, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3321236",
+      "name": "Dirk Homscheid"
+     },
+     {
+      "authorId": "1697769",
+      "name": "Jérôme Kunegis"
+     },
+     {
+      "authorId": "2025126",
+      "name": "M. Schaarschmidt"
+     }
+    ],
+    "abstract": "While in early years, software technology companies such as IBM and Novell invested time and resources in open source software (OSS) development, today even user firms (e.g., Samsung) invest in OSS development. Thus, today’s professional OSS projects receive contributions from hobbyists, universities, research centers, as well as software vendors and user firms. Theorists have referred to this kind of combined public and private investments in innovation creation as private-collective innovation. In particular, the private-collective innovation model seeks to explain why firms privately invest resources to create artifacts that share the characteristics of non-rivalry and non-excludability. The aim of this research is to investigate how different contributor groups associated with public and increasing private interests interact in an OSS development project. The results of the study show that the balance between private and collective contributors in the Linux kernel development seems to be changing to an open source project that is mostly developed jointly by private companies."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b42b3d4b403a52dae43b734116a8a6bd4c240fcb",
+    "externalIds": {
+     "MAG": "2156312482",
+     "DBLP": "conf/icsm/YamauchiYHHK14",
+     "DOI": "10.1109/ICSME.2014.63",
+     "CorpusId": 15389953
+    },
+    "title": "Clustering Commits for Understanding the Intents of Implementation",
+    "venue": "IEEE International Conference on Software Maintenance and Evolution",
+    "year": 2014,
+    "citationCount": 18,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSME.2014.63?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSME.2014.63, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1753043",
+      "name": "Kenji Yamauchi"
+     },
+     {
+      "authorId": "2109723421",
+      "name": "Jia-Chen Yang"
+     },
+     {
+      "authorId": "2875222",
+      "name": "Keisuke Hotta"
+     },
+     {
+      "authorId": "2271908",
+      "name": "Yoshiki Higo"
+     },
+     {
+      "authorId": "49220716",
+      "name": "Shinji Kusumoto"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6dabba12ff512a077edce0836290deb9fcdde2ad",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-1211-6185",
+     "MAG": "1968718792",
+     "ArXiv": "1211.6185",
+     "DOI": "10.4204/EPTCS.102.3",
+     "CorpusId": 15177270
+    },
+    "title": "Automatic Verification of Message-Based Device Drivers",
+    "venue": "International Workshop on Systems Software Verification",
+    "year": 2012,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/1211.6185",
+     "status": "GOLD",
+     "license": "CCBYNCND",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1211.6185, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2066979",
+      "name": "Sidney Amani"
+     },
+     {
+      "authorId": "2052688",
+      "name": "P. Chubb"
+     },
+     {
+      "authorId": "1734519",
+      "name": "Alastair F. Donaldson"
+     },
+     {
+      "authorId": "28869864",
+      "name": "Alexander Legg"
+     },
+     {
+      "authorId": "3150866",
+      "name": "L. Ryzhyk"
+     },
+     {
+      "authorId": "153514359",
+      "name": "Yanjin Zhu"
+     }
+    ],
+    "abstract": "We develop a practical solution to the problem of automatic verification of the interface between device drivers and the OS. Our solution relies on a combination of improved driver architecture and verification tools. It supports drivers written in C and can be implemented in any existing OS, which sets it apart from previous proposals for verification-friendly drivers. Our Linux-based evaluation shows that this methodology amplifies the power of existing verification tools in detecting driver bugs, making it possible to verify properties beyond the reach of traditional techniques."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4c9a21553fe0a661250244aa73a6c6a12eb259c0",
+    "externalIds": {
+     "DBLP": "conf/asplos/RyzhykKMRVH11",
+     "MAG": "2138346648",
+     "DOI": "10.1145/1950365.1950383",
+     "CorpusId": 8482358
+    },
+    "title": "Improved device driver reliability through hardware verification reuse",
+    "venue": "ASPLOS XVI",
+    "year": 2011,
+    "citationCount": 13,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1950365.1950383?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1950365.1950383, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3150866",
+      "name": "L. Ryzhyk"
+     },
+     {
+      "authorId": "143695249",
+      "name": "J. Keys"
+     },
+     {
+      "authorId": "2168616",
+      "name": "Balachandra Mirla"
+     },
+     {
+      "authorId": "15212862",
+      "name": "Arun Raghunath"
+     },
+     {
+      "authorId": "2145730",
+      "name": "Mona Vij"
+     },
+     {
+      "authorId": "1743811",
+      "name": "Gernot Heiser"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ae7c02a7ade1eb45674f92a114bfd0cab7f26027",
+    "externalIds": {
+     "MAG": "1547743088",
+     "DBLP": "conf/splc/LotufoSBCW10",
+     "DOI": "10.1007/978-3-642-15579-6_10",
+     "CorpusId": 8320787
+    },
+    "title": "Evolution of the Linux Kernel Variability Model",
+    "venue": "Software Product Lines Conference",
+    "year": 2010,
+    "citationCount": 187,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-642-15579-6_10?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-642-15579-6_10, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "40201960",
+      "name": "Rafael Lotufo"
+     },
+     {
+      "authorId": "3134301",
+      "name": "S. She"
+     },
+     {
+      "authorId": "39565422",
+      "name": "T. Berger"
+     },
+     {
+      "authorId": "1726889",
+      "name": "K. Czarnecki"
+     },
+     {
+      "authorId": "1723400",
+      "name": "A. Wąsowski"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f0b6e6d3da2853e3a0ea8b11ca68f5ef59ea3b93",
+    "externalIds": {
+     "MAG": "2059510240",
+     "DBLP": "journals/jss/IsraeliF10",
+     "DOI": "10.1016/j.jss.2009.09.042",
+     "CorpusId": 11286201
+    },
+    "title": "The Linux kernel as a case study in software evolution",
+    "venue": "Journal of Systems and Software",
+    "year": 2010,
+    "citationCount": 157,
+    "openAccessPdf": {
+     "url": "http://www.cs.huji.ac.il/~feit/papers/LinuxEvol10JSS.pdf",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.jss.2009.09.042?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.jss.2009.09.042, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "47981271",
+      "name": "A. Israeli"
+     },
+     {
+      "authorId": "1728942",
+      "name": "D. Feitelson"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "528ba1f73208934273df5e52d20fb883c15083d4",
+    "externalIds": {
+     "MAG": "1576624296",
+     "CorpusId": 262254758
+    },
+    "title": "Linux Kernel Development",
+    "venue": "",
+    "year": 2003,
+    "citationCount": 525,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2074258179",
+      "name": "Robert Love"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "71dd6001ac5ff99e550dc0d54339edb258ff1c08",
+    "externalIds": {
+     "DBLP": "journals/tifs/ChenZLLWFSS25",
+     "DOI": "10.1109/TIFS.2025.3611149",
+     "CorpusId": 281439861
+    },
+    "title": "PREXP: Uncovering and Exploiting Security-Sensitive Objects in the Linux Kernel",
+    "venue": "IEEE Transactions on Information Forensics and Security",
+    "year": 2025,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TIFS.2025.3611149?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TIFS.2025.3611149, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2216569045",
+      "name": "Zuxin Chen"
+     },
+     {
+      "authorId": "8499465",
+      "name": "Yao-Wen Zheng"
+     },
+     {
+      "authorId": "2181058547",
+      "name": "Hong Li"
+     },
+     {
+      "authorId": "2261249049",
+      "name": "Si-Yuan Li"
+     },
+     {
+      "authorId": "2216567716",
+      "name": "Weijie Wang"
+     },
+     {
+      "authorId": "2110992128",
+      "name": "Dongliang Fang"
+     },
+     {
+      "authorId": "2277811573",
+      "name": "Zhiqiang Shi"
+     },
+     {
+      "authorId": "2265351559",
+      "name": "Limin Sun"
+     }
+    ],
+    "abstract": "Security-Sensitive Objects (SSOs) are often critical components in the exploitation of Linux kernel memory corruption vulnerabilities. While existing research has advanced SSOs identification and classification, there remains a significant gap in systematically understanding how these objects can be effectively exploited in real-world security analysis. To address this challenge, we present PREXP, a novel approach to analyzing SSOs exploitability and automating the transformation of Proof-of-Concept (PoC) into exploitable states. Our approach encompasses three key techniques: (1) capability analysis and attribute modeling of vulnerable object (2) extraction and filtering of target SSOs and (3) automatically augmenting PoCs with SSO-specific code to create exploitation capabilities. To evaluate our approach, we tested our prototype on 30 public CVEs, successfully parsing vulnerable object in 22 cases (73.3%) and achieving accurate SSO matches in 18 (60.0%). PREXP outperformed state-of-the-art tools such as SCAVY and AlphaEXP in structure-matching, and enabled the generation of new Control Flow Hijacking Primitives (CFHPs) for 3 previously unexploited vulnerabilities, demonstrating its practical value in real-world exploit development."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ad32939fecea80f7e9051ebe777cb32af36a4f23",
+    "externalIds": {
+     "DOI": "10.14722/ndss.2025.240559",
+     "CorpusId": 277267312
+    },
+    "title": "Statically Discover Complex Cross-Entry Use-After-Free Vulnerabilities in the Linux Kernel",
+    "venue": "Proceedings 2025 Network and Distributed System Security Symposium",
+    "year": 2025,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.14722/ndss.2025.240559",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.14722/ndss.2025.240559?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.14722/ndss.2025.240559, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2324450301",
+      "name": "Hang Zhang"
+     },
+     {
+      "authorId": "2348994331",
+      "name": "Jangha Kim"
+     },
+     {
+      "authorId": "2349210112",
+      "name": "Chuhong Yuan"
+     },
+     {
+      "authorId": "2281948445",
+      "name": "Zhiyun Qian"
+     },
+     {
+      "authorId": "2323518950",
+      "name": "Taesoo Kim"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Mailing List. usb: musb: omap2430: Fix regression caused by driver core change",
+    "venue": "Linux Kernel",
+    "year": 2015,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b3fa8946f38dbaa30e6a264cebf1bc7133833f5a",
+    "externalIds": {
+     "CorpusId": 11476403
+    },
+    "title": "Variability Bugs in the Linux Kernel A Qualitative Study",
+    "venue": "",
+    "year": 2014,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2208554",
+      "name": "Iago Abal"
+     },
+     {
+      "authorId": "1709020",
+      "name": "Claus Brabrand"
+     },
+     {
+      "authorId": "1723400",
+      "name": "A. Wąsowski"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Reverse-engineering drivers",
+    "venue": "for safety and",
+    "year": 2008,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "High-confidence Selection. Among the commits labeled as co-evolution with the kernel , those with confidence scores ≥ 0 . 5 were retained, yielding 6,367 candidates for",
+    "venue": "further filtering and analysis",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Deduplication and Merge Exclusion",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Automated Linkage Construction",
+    "venue": "1",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Reproduction package for the paper “classifying linux commits”",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "feature-model history – rcr report",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

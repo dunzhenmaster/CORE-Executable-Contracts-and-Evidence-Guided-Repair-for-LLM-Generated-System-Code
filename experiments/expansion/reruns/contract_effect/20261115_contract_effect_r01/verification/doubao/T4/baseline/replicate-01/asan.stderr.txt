@@ -1,0 +1,1 @@
+/tmp/20261115_contract_effect_r01_doubao-seed-evolving/concurrency/baseline/run1/kernel.c:282:12: runtime error: index -1 out of bounds for type 'thread_t [8]'

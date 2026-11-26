@@ -1,0 +1,1 @@
+/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261115_contract_effect_kimi_r01/units/kimi-k28-preview/T4/contract/replicate-01/attempt-01/kernel.c:152:20: runtime error: index 8 out of bounds for type 'int [8]'

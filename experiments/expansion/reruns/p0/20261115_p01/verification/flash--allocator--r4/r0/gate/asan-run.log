@@ -1,0 +1,9 @@
+[FAIL] alignment: aligned_alloc returned NULL
+[PASS] overlap_and_content
+[FAIL] realloc_semantics: realloc(p, 0) should return NULL
+[PASS] free_and_coalesce
+[PASS] oom_and_reuse
+[PASS] aligned_lifecycle
+[FAIL] edge_cases: realloc(p, 0) should return NULL
+3 HIDDEN TEST(S) FAILED
+

@@ -1,0 +1,1552 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.02690, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "Outrunning LLM Cutoffs: A Live Kernel Crash Resolution Benchmark for All",
+  "authors": [
+   {
+    "authorId": "2309870683",
+    "name": "Chenxi Huang"
+   },
+   {
+    "authorId": "2309480179",
+    "name": "Alex Mathai"
+   },
+   {
+    "authorId": "2352428514",
+    "name": "Feiyang Yu"
+   },
+   {
+    "authorId": "133639142",
+    "name": "A. Nogikh"
+   },
+   {
+    "authorId": "2251299356",
+    "name": "Petros Maniatis"
+   },
+   {
+    "authorId": "2363459316",
+    "name": "Franjo Ivančić"
+   },
+   {
+    "authorId": "2351269805",
+    "name": "Eugene Wu"
+   },
+   {
+    "authorId": "80189516",
+    "name": "Kostis Kaffes"
+   },
+   {
+    "authorId": "2304513119",
+    "name": "Jun-Feng Yang"
+   },
+   {
+    "authorId": "2258712674",
+    "name": "Baishakhi Ray"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "b1b1a4595b3cc97606dce0791bd02e82cd1380d1",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2511-13646",
+     "ArXiv": "2511.13646",
+     "DOI": "10.48550/arXiv.2511.13646",
+     "CorpusId": 283072548
+    },
+    "title": "Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 112,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.13646, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145349987",
+      "name": "Chun Xia"
+     },
+     {
+      "authorId": "2269532027",
+      "name": "Zhe Wang"
+     },
+     {
+      "authorId": "2281906366",
+      "name": "Yan Yang"
+     },
+     {
+      "authorId": "2237736409",
+      "name": "Yuxiang Wei"
+     },
+     {
+      "authorId": "2388831743",
+      "name": "Ling-kai Zhang"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) are reshaping almost all industries, including software engineering. In recent years, a number of LLM agents have been proposed to solve real-world software problems. Such software agents are typically equipped with a suite of coding tools and can autonomously decide the next actions to form complete trajectories to solve end-to-end software tasks. While promising, they typically require dedicated design and may still be suboptimal, since it can be extremely challenging and costly to exhaust the entire agent scaffold design space. Recognizing that software agents are inherently software themselves that can be further refined/modified, researchers have proposed a number of self-improving software agents recently, including the Darwin-G\\\"odel Machine (DGM). Meanwhile, such self-improving agents require costly offline training on specific benchmarks and may not generalize well across different LLMs or benchmarks. In this paper, we propose Live-SWE-agent, the first live software agent that can autonomously and continuously evolve itself on-the-fly during runtime when solving real-world software problems. More specifically, Live-SWE-agent starts with the most basic agent scaffold with only access to bash tools (e.g., mini-SWE-agent), and autonomously evolves its own scaffold implementation while solving real-world software problems. Our evaluation on the widely studied SWE-bench Verified benchmark shows that LIVE-SWE-AGENT can achieve an impressive solve rate of 77.4% without test-time scaling, outperforming all existing software agents, including the best proprietary solution. Moreover, Live-SWE-agent outperforms state-of-the-art manually crafted software agents on the recent SWE-Bench Pro benchmark, achieving the best-known solve rate of 45.8%."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "15a9b53dc8313eb0542dac00e1ea6e3dad2bbf51",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2507-23370",
+     "ArXiv": "2507.23370",
+     "DOI": "10.48550/arXiv.2507.23370",
+     "CorpusId": 280401153
+    },
+    "title": "Trae Agent: An LLM-based Agent for Software Engineering with Test-time Scaling",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 120,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.23370, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2315281915",
+      "name": "Peng-Fei Gao"
+     },
+     {
+      "authorId": "2249527087",
+      "name": "Zhao Tian"
+     },
+     {
+      "authorId": "2331229712",
+      "name": "Xiang-Xin Meng"
+     },
+     {
+      "authorId": "2279759193",
+      "name": "Xinchen Wang"
+     },
+     {
+      "authorId": "2260544602",
+      "name": "Rui-Da Hu"
+     },
+     {
+      "authorId": "2374920596",
+      "name": "Yuan-An Xiao"
+     },
+     {
+      "authorId": "2356673728",
+      "name": "Yi-Zhou Liu"
+     },
+     {
+      "authorId": "2319408910",
+      "name": "Zhao Zhang"
+     },
+     {
+      "authorId": "123878903",
+      "name": "Jun-Jie Chen"
+     },
+     {
+      "authorId": "2333327732",
+      "name": "Cui-Yun Gao"
+     },
+     {
+      "authorId": "2332687964",
+      "name": "Yun Lin"
+     },
+     {
+      "authorId": "3096536",
+      "name": "Yingfei Xiong"
+     },
+     {
+      "authorId": "2319411395",
+      "name": "Chao Peng"
+     },
+     {
+      "authorId": "2376227862",
+      "name": "Xia Liu"
+     }
+    ],
+    "abstract": "Software issue resolution is a critical challenge in software engineering and has garnered increasing attention in recent years. With the rapid advancement of large language models (LLMs), substantial progress has been made in addressing real-world software engineering tasks. Recent studies have introduced ensemble reasoning techniques to enhance the performance of LLM-based issue resolution. However, existing prompting-based methods still face limitations in effectively exploring large ensemble spaces and lack the capacity for repository-level understanding, both of which constrain their overall effectiveness. In this paper, we propose Trae Agent, the first agent-based ensemble reasoning approach for repository-level issue resolution. Trae Agent formulates our goal as an optimal solution search problem and addresses two key challenges, i.e., large ensemble spaces and repository-level understanding, through modular agents for generation, pruning, and selection. We conduct extensive experiments using three leading LLMs on the widely-adopted SWE-bench benchmark, comparing Trae Agent against four state-of-the-art ensemble reasoning techniques. Experimental results demonstrate that Trae Agent consistently achieves superior performance, with an average improvement of 10.22% over all baselines in terms of Pass@1. Trae Agent has achieved first place on the SWE-bench Verified leaderboard, with a notable Pass@1 score of 75.20%. We are pleased to release Trae Agent as an open-source project to support the research community, with all resources available at https://github.com/bytedance/trae-agent."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2950a5f82921a6ed34446575d1eea9d2b922ee5a",
+    "externalIds": {
+     "ArXiv": "2506.11060",
+     "DBLP": "journals/corr/abs-2506-11060",
+     "DOI": "10.48550/arXiv.2506.11060",
+     "CorpusId": 279391314
+    },
+    "title": "Code Researcher: Deep Research Agent for Large Systems Code and Commit History",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 23,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.11060, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2367092042",
+      "name": "Ramneet Singh"
+     },
+     {
+      "authorId": "2324781992",
+      "name": "Sathvik Joel"
+     },
+     {
+      "authorId": "2306999384",
+      "name": "Abhav Mehrotra"
+     },
+     {
+      "authorId": "2244618408",
+      "name": "Nalin Wadhwa"
+     },
+     {
+      "authorId": "1823210",
+      "name": "R. Bairi"
+     },
+     {
+      "authorId": "2594759",
+      "name": "A. Kanade"
+     },
+     {
+      "authorId": "2244618406",
+      "name": "Nagarajan Natarajan"
+     }
+    ],
+    "abstract": "Large Language Model (LLM)-based coding agents have shown promising results on coding benchmarks, but their effectiveness on systems code remains underexplored. Due to the size and complexities of systems code, making changes to a systems codebase requires researching about many pieces of context, derived from the large codebase and its massive commit history, before making changes. Inspired by the recent progress on deep research agents, we design the first deep research agent for code, called Code Researcher, and apply it to the problem of generating patches to mitigate crashes reported in systems code. Code Researcher performs multi-step reasoning about semantics, patterns, and commit history of code to retrieve all relevant context from the codebase and its commit history. We evaluate Code Researcher on kBenchSyz, a benchmark of Linux kernel crashes, and show that it significantly outperforms strong baselines, achieving a crash-resolution rate (CRR) of 48%, compared to 31.5% by SWE-agent and 31% by Agentless, using OpenAI's GPT-4o model. Scaling up sampling budget to 10 trajectories increases Code Researcher's CRR to 54%. Code Researcher is also robust to model choices, reaching 67% with the newer Gemini 2.5-Flash model. Through another experiment on an open-source multimedia software, we show the generalizability of Code Researcher and also conduct ablations. Our experiments highlight the importance of global context gathering and multi-faceted reasoning for large codebases."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0f7c6c09d43fb410d2b028dfdf7afdcbdbad5738",
+    "externalIds": {
+     "ArXiv": "2504.20412",
+     "CorpusId": 278171102
+    },
+    "title": "kAgent: An execution-guided crash resolution agent for the Linux kernel",
+    "venue": "",
+    "year": 2025,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.20412, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309480179",
+      "name": "Alex Mathai"
+     },
+     {
+      "authorId": "2309870683",
+      "name": "Chenxi Huang"
+     },
+     {
+      "authorId": "2358192546",
+      "name": "Suwei Ma"
+     },
+     {
+      "authorId": "2355784424",
+      "name": "Jihwan Kim"
+     },
+     {
+      "authorId": "2199322862",
+      "name": "Hailie Mitchell"
+     },
+     {
+      "authorId": "133639142",
+      "name": "A. Nogikh"
+     },
+     {
+      "authorId": "2251299356",
+      "name": "Petros Maniatis"
+     },
+     {
+      "authorId": "2438616363",
+      "name": "Franjo Ivanvci'c"
+     },
+     {
+      "authorId": "2304513119",
+      "name": "Jun-Feng Yang"
+     },
+     {
+      "authorId": "2258712674",
+      "name": "Baishakhi Ray"
+     }
+    ],
+    "abstract": "Fuzzing frameworks like syzkaller have uncovered thousands of Linux kernel crashes, many of which are critical and security-sensitive. However, the ability to rapidly repair these crashes has not kept pace, particularly given the complexity and low-level nature of kernel code. Predominantly targeting user-space applications, existing LLM-based program repair techniques are not tailored to the unique challenges posed by kernel fuzz bugs-such as the absence of natural language bug reports, lack of exhaustive test oracles, and highly specialized crash artifacts. Thus, in this work, we first identify the prevalent bottlenecks that generic agents struggle with in complex systems such as the Linux kernel. Guided by these findings, we then build kAgent, a workflow-based agent inspired by how kernel developers diagnose and fix bugs, and kGym++, the co-designed toolstack supporting kAgent's requests. kAgent inspects relevant execution logs, generates execution-grounded natural language hypotheses, synthesizes candidate patches, validates patches through crash reproduction, and iteratively refines its reasoning. We ablate these agentic system features in kAgent and quantitatively analyze their contributions to the overall performance. We also report our experience on building agents for kernel crash repair. Although derived from this work on Linux, we note that our experience applies broadly to fuzzing-discovered bugs in complex systems software. We evaluate kAgent on kBenchSyz and show that it can repair up to 54.5% of crashes without localization and 65% with correct file hints. We also show kAgent's generalization on a few wild Syzkaller bugs, and how different patch types offer varying utility to developers who debug complex system software."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1d07e5b6f978cf69c0186f3d5f434fa92d471e46",
+    "externalIds": {
+     "ArXiv": "2407.16741",
+     "DBLP": "conf/iclr/0001LSXTZPSLSTL25",
+     "CorpusId": 271404773
+    },
+    "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 1221,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.16741, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2144803999",
+      "name": "Xingyao Wang"
+     },
+     {
+      "authorId": "2313084397",
+      "name": "Boxuan Li"
+     },
+     {
+      "authorId": "41077032",
+      "name": "Yufan Song"
+     },
+     {
+      "authorId": "40027632",
+      "name": "Frank F. Xu"
+     },
+     {
+      "authorId": "47274259",
+      "name": "Xiangru Tang"
+     },
+     {
+      "authorId": "1722264111",
+      "name": "Ming-Chen Zhuge"
+     },
+     {
+      "authorId": "2152946868",
+      "name": "Jiayi Pan"
+     },
+     {
+      "authorId": "2290031618",
+      "name": "Yue-Qi Song"
+     },
+     {
+      "authorId": "2132475886",
+      "name": "Bo-Wen Li"
+     },
+     {
+      "authorId": "2312910329",
+      "name": "Jaskirat Singh"
+     },
+     {
+      "authorId": "2313308109",
+      "name": "Hoang H. Tran"
+     },
+     {
+      "authorId": "2313768177",
+      "name": "Fuqiang Li"
+     },
+     {
+      "authorId": "2313325218",
+      "name": "Ren Ma"
+     },
+     {
+      "authorId": "2312719297",
+      "name": "Mingzhang Zheng"
+     },
+     {
+      "authorId": "2226120351",
+      "name": "Bill Qian"
+     },
+     {
+      "authorId": "2308941736",
+      "name": "Yanjun Shao"
+     },
+     {
+      "authorId": "2037383772",
+      "name": "Niklas Muennighoff"
+     },
+     {
+      "authorId": "48378494",
+      "name": "Yi-Zhe Zhang"
+     },
+     {
+      "authorId": "2321578848",
+      "name": "Binyuan Hui"
+     },
+     {
+      "authorId": "2312866505",
+      "name": "Junyang Lin"
+     },
+     {
+      "authorId": "2312759262",
+      "name": "Robert Brennan"
+     },
+     {
+      "authorId": "2254026935",
+      "name": "Hao Peng"
+     },
+     {
+      "authorId": "2312388202",
+      "name": "H. Ji"
+     },
+     {
+      "authorId": "2285194103",
+      "name": "Graham Neubig"
+     }
+    ],
+    "abstract": "Software is one of the most powerful tools that we humans have at our disposal; it allows a skilled programmer to interact with the world in complex and profound ways. At the same time, thanks to improvements in large language models (LLMs), there has also been a rapid development in AI agents that interact with and affect change in their surrounding environments. In this paper, we introduce OpenHands (f.k.a. OpenDevin), a platform for the development of powerful and flexible AI agents that interact with the world in similar ways to those of a human developer: by writing code, interacting with a command line, and browsing the web. We describe how the platform allows for the implementation of new agents, safe interaction with sandboxed environments for code execution, coordination between multiple agents, and incorporation of evaluation benchmarks. Based on our currently incorporated benchmarks, we perform an evaluation of agents over 15 challenging tasks, including software engineering (e.g., SWE-BENCH) and web browsing (e.g., WEBARENA), among others. Released under the permissive MIT license, OpenHands is a community project spanning academia and industry with more than 2.1K contributions from over 188 contributors."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8754b267a27c4d0510ac21778730eb5af893a898",
+    "externalIds": {
+     "ArXiv": "2407.02680",
+     "DBLP": "journals/corr/abs-2407-02680",
+     "DOI": "10.48550/arXiv.2407.02680",
+     "CorpusId": 270924334
+    },
+    "title": "KGym: A Platform and Dataset to Benchmark Large Language Models on Linux Kernel Crash Resolution",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 26,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.02680, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309870683",
+      "name": "Chenxi Huang"
+     },
+     {
+      "authorId": "2866615",
+      "name": "Franjo Ivancic"
+     },
+     {
+      "authorId": "2251299356",
+      "name": "Petros Maniatis"
+     },
+     {
+      "authorId": "2309480179",
+      "name": "Alex Mathai"
+     },
+     {
+      "authorId": "133639142",
+      "name": "A. Nogikh"
+     },
+     {
+      "authorId": "2258712674",
+      "name": "Baishakhi Ray"
+     },
+     {
+      "authorId": "2304513119",
+      "name": "Jun-Feng Yang"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) are consistently improving at increasingly realistic software engineering (SE) tasks. In real-world software stacks, significant SE effort is spent developing foundational system software like the Linux kernel. Unlike application-level software, a systems codebase like Linux is multilingual (low-level C/Assembly/Bash/Rust); gigantic (>20 million lines); critical (impacting billions of devices worldwide), and highly concurrent (involving complex multi-threading). To evaluate if ML models are useful while developing such large-scale systems-level software, we introduce kGym (a platform) and kBench (a dataset). The kGym platform provides a SE environment for large-scale experiments on the Linux kernel, including compiling and running kernels in parallel across several virtual machines, detecting operations and crashes, inspecting logs, and querying and patching the code base. We use kGym to facilitate evaluation on kBench, a crash resolution benchmark drawn from real-world Linux kernel bugs. An example bug in kBench contains crashing stack traces, a bug-reproducer file, a developer-written fix, and other associated data. To understand current performance, we conduct baseline experiments by prompting LLMs to resolve Linux kernel crashes. Our initial evaluations reveal that the best performing LLM achieves 0.72% and 5.38% in the unassisted and assisted (i.e., buggy files disclosed to the model) settings, respectively. These results highlight the need for further research to enhance model performance in SE tasks. Improving performance on kBench requires models to master new learning skills, including understanding the cause of crashes and repairing faults, writing memory-safe and hardware-aware code, and understanding concurrency. As a result, this work opens up multiple avenues of research at the intersection of machine learning and systems software."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1c3c531fc0fbe79f97f367ed3648de8467caeeaa",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2405-15793",
+     "ArXiv": "2405.15793",
+     "DOI": "10.48550/arXiv.2405.15793",
+     "CorpusId": 270063685
+    },
+    "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 2195,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.15793, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "71565033",
+      "name": "Kilian Adriano Lieret"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     }
+    ],
+    "abstract": "Language model (LM) agents are increasingly being used to automate complicated tasks in digital environments. Just as humans benefit from powerful software applications, such as integrated development environments, for complex tasks like software engineering, we posit that LM agents represent a new category of end users with their own needs and abilities, and would benefit from specially-built interfaces to the software they use. We investigate how interface design affects the performance of language model agents. As a result of this exploration, we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent's custom agent-computer interface (ACI) significantly enhances an agent's ability to create and edit code files, navigate entire repositories, and execute tests and other programs. We evaluate SWE-agent on SWE-bench and HumanEvalFix, achieving state-of-the-art performance on both with a pass@1 rate of 12.5% and 87.7%, respectively, far exceeding the previous state-of-the-art achieved with non-interactive LMs. Finally, we provide insight on how the design of the ACI can impact agents' behavior and performance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "afe0998d191f3ea8490c7df100a3ffc5dcc62c5e",
+    "externalIds": {
+     "ArXiv": "2403.07974",
+     "DBLP": "journals/corr/abs-2403-07974",
+     "DOI": "10.48550/arXiv.2403.07974",
+     "CorpusId": 268379413
+    },
+    "title": "LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 2440,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.07974, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1646458461",
+      "name": "Naman Jain"
+     },
+     {
+      "authorId": "2291438028",
+      "name": "King Han"
+     },
+     {
+      "authorId": "2261364306",
+      "name": "Alex Gu"
+     },
+     {
+      "authorId": "2108635077",
+      "name": "Wen-Ding Li"
+     },
+     {
+      "authorId": "2291072588",
+      "name": "Fanjia Yan"
+     },
+     {
+      "authorId": "1993655237",
+      "name": "Tianjun Zhang"
+     },
+     {
+      "authorId": "2278894217",
+      "name": "Sida Wang"
+     },
+     {
+      "authorId": "2278433392",
+      "name": "Armando Solar-Lezama"
+     },
+     {
+      "authorId": "2268398121",
+      "name": "Koushik Sen"
+     },
+     {
+      "authorId": "2290576964",
+      "name": "Ion Stoica"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) applied to code-related applications have emerged as a prominent field, attracting significant interest from both academia and industry. However, as new and improved LLMs are developed, existing evaluation benchmarks (e.g., HumanEval, MBPP) are no longer sufficient for assessing their capabilities. In this work, we propose LiveCodeBench, a comprehensive and contamination-free evaluation of LLMs for code, which continuously collects new problems over time from contests across three competition platforms, namely LeetCode, AtCoder, and CodeForces. Notably, our benchmark also focuses on a broader range of code related capabilities, such as self-repair, code execution, and test output prediction, beyond just code generation. Currently, LiveCodeBench hosts four hundred high-quality coding problems that were published between May 2023 and May 2024. We have evaluated 18 base LLMs and 34 instruction-tuned LLMs on LiveCodeBench. We present empirical findings on contamination, holistic performance comparisons, potential overfitting in existing benchmarks as well as individual model comparisons. We will release all prompts and model completions for further community analysis, along with a general toolkit for adding new scenarios and model"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3769c13e6b31010e32fe200f6b86172b05082596",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2401-11642",
+     "ArXiv": "2401.11642",
+     "DOI": "10.1109/RAID67961.2025.00033",
+     "CorpusId": 267068981
+    },
+    "title": "SyzRetrospector: A Large-Scale Retrospective Study of Syzbot",
+    "venue": "International Symposium on Recent Advances in Intrusion Detection",
+    "year": 2024,
+    "citationCount": 11,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2401.11642",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2401.11642, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2280140734",
+      "name": "Joseph Bursey"
+     },
+     {
+      "authorId": "34651617",
+      "name": "A. A. Sani"
+     },
+     {
+      "authorId": "2280138982",
+      "name": "Zhiyun Qian"
+     }
+    ],
+    "abstract": "Over the past 7 years, Syzbot has fuzzed the Linux kernel day and night to report over 6,700 bugs, of which nearly 5,500 have been patched. While this is impressive, we have found that $25 \\%$ of bugs take longer than 738 days to find. Moreover, we have found that current metrics commonly used, such as time-to-find and number of bugs found, are inaccurate in evaluating Syzbot since bugs often spend the majority of their lives hidden from the fuzzer. In this paper, we set out to better understand and quantify Syzbot’s performance and improvement in finding bugs. Our tool, SyzRetrospector, takes a different approach to evaluating Syzbot by finding the earliest that Syzbot was capable of finding a bug, and why that bug was revealed. We use SyzRetrospector on a large scale to analyze 695 bugs and find that $40 \\%$ of bugs are hidden for more than 258 days before Syzbot is even able to find them. We further present findings on why bugs were revealed to Syzbot (i.e., their revealing factors), the effort required to reveal bugs, the trends in delays, and how the location of bugs affects these delays. We also provide key takeaways for improving Syzbot’s delays."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "94a5f96308729e31c1ffbc0f0618db87795092fe",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2310-06770",
+     "ArXiv": "2310.06770",
+     "DOI": "10.48550/arXiv.2310.06770",
+     "CorpusId": 263829697
+    },
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 4407,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.06770",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.06770, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "40428350",
+      "name": "Ke-Xin Pei"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     }
+    ],
+    "abstract": "Language models have outpaced our ability to evaluate them effectively, but for their future development it is essential to study the frontier of their capabilities. We find real-world software engineering to be a rich, sustainable, and challenging testbed for evaluating the next generation of language models. To this end, we introduce SWE-bench, an evaluation framework consisting of $2,294$ software engineering problems drawn from real GitHub issues and corresponding pull requests across $12$ popular Python repositories. Given a codebase along with a description of an issue to be resolved, a language model is tasked with editing the codebase to address the issue. Resolving issues in SWE-bench frequently requires understanding and coordinating changes across multiple functions, classes, and even files simultaneously, calling for models to interact with execution environments, process extremely long contexts and perform complex reasoning that goes far beyond traditional code generation tasks. Our evaluations show that both state-of-the-art proprietary models and our fine-tuned model SWE-Llama can resolve only the simplest issues. The best-performing model, Claude 2, is able to solve a mere $1.96$% of the issues. Advances on SWE-bench represent steps towards LMs that are more practical, intelligent, and autonomous."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c057a7dde1d3956491123c443ad7f90f9ee2a5b7",
+    "externalIds": {
+     "DBLP": "conf/uss/ZouLCZQ22",
+     "ArXiv": "2111.06002",
+     "CorpusId": 243985789
+    },
+    "title": "SyzScope: Revealing High-Risk Security Impacts of Fuzzer-Exposed Bugs in Linux kernel",
+    "venue": "USENIX Security Symposium",
+    "year": 2021,
+    "citationCount": 50,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2111.06002, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2153558850",
+      "name": "Xiaochen Zou"
+     },
+     {
+      "authorId": "2108309652",
+      "name": "Guoren Li"
+     },
+     {
+      "authorId": "2108921127",
+      "name": "Weiteng Chen"
+     },
+     {
+      "authorId": "2119077886",
+      "name": "Hang Zhang"
+     },
+     {
+      "authorId": "1794927",
+      "name": "Zhi-Yun Qian"
+     }
+    ],
+    "abstract": "Fuzzing has become one of the most effective bug finding approach for software. In recent years, 24*7 continuous fuzzing platforms have emerged to test critical pieces of software, e.g., Linux kernel. Though capable of discovering many bugs and providing reproducers (e.g., proof-of-concepts), a major problem is that they neglect a critical function that should have been built-in, i.e., evaluation of a bug's security impact. It is well-known that the lack of understanding of security impact can lead to delayed bug fixes as well as patch propagation. In this paper, we develop SyzScope, a system that can automatically uncover new\"high-risk\"impacts given a bug with seemingly\"low-risk\"impacts. From analyzing over a thousand low-risk bugs on syzbot, SyzScope successfully determined that 183 low-risk bugs (more than 15%) in fact contain high-risk impacts, e.g., control flow hijack and arbitrary memory write, some of which still do not have patches available yet."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a38e0f993e4805ba8a9beae4c275c91ffcec01df",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2108-07732",
+     "ArXiv": "2108.07732",
+     "CorpusId": 237142385
+    },
+    "title": "Program Synthesis with Large Language Models",
+    "venue": "arXiv.org",
+    "year": 2021,
+    "citationCount": 4832,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2108.07732, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2058365883",
+      "name": "Jacob Austin"
+     },
+     {
+      "authorId": "2624088",
+      "name": "A. Odena"
+     },
+     {
+      "authorId": "51150953",
+      "name": "Maxwell Nye"
+     },
+     {
+      "authorId": "40377863",
+      "name": "Maarten Bosma"
+     },
+     {
+      "authorId": "47407464",
+      "name": "H. Michalewski"
+     },
+     {
+      "authorId": "35363891",
+      "name": "David Dohan"
+     },
+     {
+      "authorId": "122064392",
+      "name": "Ellen Jiang"
+     },
+     {
+      "authorId": "145941081",
+      "name": "C. Cai"
+     },
+     {
+      "authorId": "2053829286",
+      "name": "Michael Terry"
+     },
+     {
+      "authorId": "1397917613",
+      "name": "Quoc V. Le"
+     },
+     {
+      "authorId": "152549864",
+      "name": "Charles Sutton"
+     }
+    ],
+    "abstract": "This paper explores the limits of the current generation of large language models for program synthesis in general purpose programming languages. We evaluate a collection of such models (with between 244M and 137B parameters) on two new benchmarks, MBPP and MathQA-Python, in both the few-shot and fine-tuning regimes. Our benchmarks are designed to measure the ability of these models to synthesize short Python programs from natural language descriptions. The Mostly Basic Programming Problems (MBPP) dataset contains 974 programming tasks, designed to be solvable by entry-level programmers. The MathQA-Python dataset, a Python version of the MathQA benchmark, contains 23914 problems that evaluate the ability of the models to synthesize code from more complex text. On both datasets, we find that synthesis performance scales log-linearly with model size. Our largest models, even without finetuning on a code dataset, can synthesize solutions to 59.6 percent of the problems from MBPP using few-shot learning with a well-designed prompt. Fine-tuning on a held-out portion of the dataset improves performance by about 10 percentage points across most model sizes. On the MathQA-Python dataset, the largest fine-tuned model achieves 83.8 percent accuracy. Going further, we study the model's ability to engage in dialog about code, incorporating human feedback to improve its solutions. We find that natural language feedback from a human halves the error rate compared to the model's initial prediction. Additionally, we conduct an error analysis to shed light on where these models fall short and what types of programs are most difficult to generate. Finally, we explore the semantic grounding of these models by fine-tuning them to predict the results of program execution. We find that even our best models are generally unable to predict the output of a program given a specific input."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "acbdbf49f9bc3f151b93d9ca9a06009f4f6eb269",
+    "externalIds": {
+     "ArXiv": "2107.03374",
+     "DBLP": "journals/corr/abs-2107-03374",
+     "CorpusId": 235755472
+    },
+    "title": "Evaluating Large Language Models Trained on Code",
+    "venue": "arXiv.org",
+    "year": 2021,
+    "citationCount": 12206,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2107.03374, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2108828435",
+      "name": "Mark Chen"
+     },
+     {
+      "authorId": "2065005836",
+      "name": "Jerry Tworek"
+     },
+     {
+      "authorId": "35450887",
+      "name": "Heewoo Jun"
+     },
+     {
+      "authorId": "153930486",
+      "name": "Qiming Yuan"
+     },
+     {
+      "authorId": "1463773776",
+      "name": "Henrique Pondé de Oliveira Pinto"
+     },
+     {
+      "authorId": "2053807409",
+      "name": "J. Kaplan"
+     },
+     {
+      "authorId": "144632352",
+      "name": "Harrison Edwards"
+     },
+     {
+      "authorId": "2311887305",
+      "name": "Yuri Burda"
+     },
+     {
+      "authorId": "2117706920",
+      "name": "Nicholas Joseph"
+     },
+     {
+      "authorId": "2065151121",
+      "name": "Greg Brockman"
+     },
+     {
+      "authorId": "2064770039",
+      "name": "Alex Ray"
+     },
+     {
+      "authorId": "41158993",
+      "name": "Raul Puri"
+     },
+     {
+      "authorId": "2064404342",
+      "name": "G. Krueger"
+     },
+     {
+      "authorId": "2136008481",
+      "name": "Michael Petrov"
+     },
+     {
+      "authorId": "2103414",
+      "name": "H. Khlaaf"
+     },
+     {
+      "authorId": "144864359",
+      "name": "G. Sastry"
+     },
+     {
+      "authorId": "2051714782",
+      "name": "Pamela Mishkin"
+     },
+     {
+      "authorId": "1466431052",
+      "name": "Brooke Chan"
+     },
+     {
+      "authorId": "145565184",
+      "name": "Scott Gray"
+     },
+     {
+      "authorId": "39849748",
+      "name": "Nick Ryder"
+     },
+     {
+      "authorId": "2068123790",
+      "name": "Mikhail Pavlov"
+     },
+     {
+      "authorId": "146162186",
+      "name": "Alethea Power"
+     },
+     {
+      "authorId": "40527594",
+      "name": "Lukasz Kaiser"
+     },
+     {
+      "authorId": "2275251620",
+      "name": "Mo Bavarian"
+     },
+     {
+      "authorId": "2059411355",
+      "name": "Clemens Winter"
+     },
+     {
+      "authorId": "2275252092",
+      "name": "P. Tillet"
+     },
+     {
+      "authorId": "9927844",
+      "name": "F. Such"
+     },
+     {
+      "authorId": "80876468",
+      "name": "D. Cummings"
+     },
+     {
+      "authorId": "3407285",
+      "name": "Matthias Plappert"
+     },
+     {
+      "authorId": "2117714459",
+      "name": "Fotios Chantzis"
+     },
+     {
+      "authorId": "2057742918",
+      "name": "Elizabeth Barnes"
+     },
+     {
+      "authorId": "1404060687",
+      "name": "A. Herbert-Voss"
+     },
+     {
+      "authorId": "39121861",
+      "name": "W. H. Guss"
+     },
+     {
+      "authorId": "38967461",
+      "name": "Alex Nichol"
+     },
+     {
+      "authorId": "34800652",
+      "name": "A. Paino"
+     },
+     {
+      "authorId": "145950540",
+      "name": "N. Tezak"
+     },
+     {
+      "authorId": "2275750817",
+      "name": "Jie Tang"
+     },
+     {
+      "authorId": "2256699302",
+      "name": "Igor Babuschkin"
+     },
+     {
+      "authorId": "2054519183",
+      "name": "S. Balaji"
+     },
+     {
+      "authorId": "150298413",
+      "name": "Shantanu Jain"
+     },
+     {
+      "authorId": "2331855884",
+      "name": "William Saunders"
+     },
+     {
+      "authorId": "144239765",
+      "name": "Christopher Hesse"
+     },
+     {
+      "authorId": "153480842",
+      "name": "A. Carr"
+     },
+     {
+      "authorId": "2990741",
+      "name": "Jan Leike"
+     },
+     {
+      "authorId": "3381809",
+      "name": "Joshua Achiam"
+     },
+     {
+      "authorId": "40055795",
+      "name": "Vedant Misra"
+     },
+     {
+      "authorId": "1404556973",
+      "name": "Evan Morikawa"
+     },
+     {
+      "authorId": "38909097",
+      "name": "A. Radford"
+     },
+     {
+      "authorId": "3555117",
+      "name": "M. Knight"
+     },
+     {
+      "authorId": "35167962",
+      "name": "Miles Brundage"
+     },
+     {
+      "authorId": "2117715631",
+      "name": "M. Murati"
+     },
+     {
+      "authorId": "2059169400",
+      "name": "Katie Mayer"
+     },
+     {
+      "authorId": "2930640",
+      "name": "Peter Welinder"
+     },
+     {
+      "authorId": "39593364",
+      "name": "Bob McGrew"
+     },
+     {
+      "authorId": "2698777",
+      "name": "D. Amodei"
+     },
+     {
+      "authorId": "52238703",
+      "name": "Sam McCandlish"
+     },
+     {
+      "authorId": "1701686",
+      "name": "I. Sutskever"
+     },
+     {
+      "authorId": "2563432",
+      "name": "W. Zaremba"
+     }
+    ],
+    "abstract": "We introduce Codex, a GPT language model fine-tuned on publicly available code from GitHub, and study its Python code-writing capabilities. A distinct production version of Codex powers GitHub Copilot. On HumanEval, a new evaluation set we release to measure functional correctness for synthesizing programs from docstrings, our model solves 28.8% of the problems, while GPT-3 solves 0% and GPT-J solves 11.4%. Furthermore, we find that repeated sampling from the model is a surprisingly effective strategy for producing working solutions to difficult prompts. Using this method, we solve 70.2% of our problems with 100 samples per problem. Careful investigation of our model reveals its limitations, including difficulty with docstrings describing long chains of operations and with binding operations to variables. Finally, we discuss the potential broader impacts of deploying powerful code generation technologies, covering safety, security, and economics."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "35095da33d4571f684472a742e9cdbb16c948b0f",
+    "externalIds": {
+     "DOI": "10.1142/9789811203909_0022",
+     "CorpusId": 208945385
+    },
+    "title": "Google",
+    "venue": "AI & Quantum Computing for Finance & Insurance",
+    "year": 2019,
+    "citationCount": 9739,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1142/9789811203909_0022?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1142/9789811203909_0022, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "71849d42825571049a181dd58e44fe388fd14ebe",
+    "externalIds": {
+     "DBLP": "reference/db/X09kn",
+     "DOI": "10.1007/978-0-387-39940-9_2332",
+     "CorpusId": 263887327
+    },
+    "title": "Cursor",
+    "venue": "Encyclopedia of Database Systems",
+    "year": 2009,
+    "citationCount": 208,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-0-387-39940-9_2332?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-0-387-39940-9_2332, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2238270903",
+      "name": "Kenneth A. Ross"
+     },
+     {
+      "authorId": "2361242134",
+      "name": "Christian S. Jensen"
+     },
+     {
+      "authorId": "1739732",
+      "name": "R. Snodgrass"
+     },
+     {
+      "authorId": "1710939",
+      "name": "C. Dyreson"
+     },
+     {
+      "authorId": "1688897",
+      "name": "S. Skiadopoulos"
+     },
+     {
+      "authorId": "1896793",
+      "name": "C. Sirangelo"
+     },
+     {
+      "authorId": "2736127",
+      "name": "M. Larsgaard"
+     },
+     {
+      "authorId": "1788571",
+      "name": "G. Grahne"
+     },
+     {
+      "authorId": "1852261",
+      "name": "Daniel Kifer"
+     },
+     {
+      "authorId": "2238271670",
+      "name": "Hans-Arno Jacobsen"
+     },
+     {
+      "authorId": "1864967",
+      "name": "H. Hinterberger"
+     },
+     {
+      "authorId": "2055626363",
+      "name": "Alin Deutsch"
+     },
+     {
+      "authorId": "1860464",
+      "name": "Alan Nash"
+     },
+     {
+      "authorId": "1783767",
+      "name": "K. Wada"
+     },
+     {
+      "authorId": "2257162710",
+      "name": "W. Aalst"
+     },
+     {
+      "authorId": "1710939",
+      "name": "C. Dyreson"
+     },
+     {
+      "authorId": "143930195",
+      "name": "P. Mitra"
+     },
+     {
+      "authorId": "152417160",
+      "name": "Ian H. Witten"
+     },
+     {
+      "authorId": "2149123407",
+      "name": "Bing Liu"
+     },
+     {
+      "authorId": "153337490",
+      "name": "Charu C. Aggarwal"
+     },
+     {
+      "authorId": "2269789498",
+      "name": "M. Özsu"
+     },
+     {
+      "authorId": "2074942671",
+      "name": "Chimezie Ogbuji"
+     },
+     {
+      "authorId": "2057929507",
+      "name": "Chintan Patel"
+     },
+     {
+      "authorId": "2075348068",
+      "name": "Chun-Hua Weng"
+     },
+     {
+      "authorId": "2069380938",
+      "name": "Adam Wright"
+     },
+     {
+      "authorId": "5447530",
+      "name": "A. Shabo (Shvo)"
+     },
+     {
+      "authorId": "70593059",
+      "name": "D. Russler"
+     },
+     {
+      "authorId": "2238272372",
+      "name": "Roberto A. Rocha"
+     },
+     {
+      "authorId": "1797395",
+      "name": "Yves A. Lussier"
+     },
+     {
+      "authorId": "2108205850",
+      "name": "James L. Chen"
+     },
+     {
+      "authorId": "2057472458",
+      "name": "Mohammed J. Zaki"
+     },
+     {
+      "authorId": "2241702907",
+      "name": "Antonio Corral"
+     },
+     {
+      "authorId": "1809602",
+      "name": "M. Vassilakopoulos"
+     },
+     {
+      "authorId": "2056373331",
+      "name": "Dimitrios Gunopulos"
+     },
+     {
+      "authorId": "2064119265",
+      "name": "Dietmar Wolfram"
+     },
+     {
+      "authorId": "72563021",
+      "name": "S. Venkatasubramanian"
+     },
+     {
+      "authorId": "2065930580",
+      "name": "Michalis Vazirgiannis"
+     },
+     {
+      "authorId": "2065967975",
+      "name": "Ian Davidson"
+     },
+     {
+      "authorId": "1770124",
+      "name": "Sunita Sarawagi"
+     },
+     {
+      "authorId": "2076104493",
+      "name": "Liam Peyton"
+     },
+     {
+      "authorId": "1768196",
+      "name": "Greg Speegle"
+     },
+     {
+      "authorId": "2076674473",
+      "name": "Victor Vianu"
+     },
+     {
+      "authorId": "150977749",
+      "name": "D. Van Gucht"
+     },
+     {
+      "authorId": "2097937506",
+      "name": "Opher Etzion"
+     },
+     {
+      "authorId": "2774970",
+      "name": "F. Curbera"
+     },
+     {
+      "authorId": "2071815754",
+      "name": "AnnMarie Ericsson"
+     },
+     {
+      "authorId": "2843667",
+      "name": "M. Berndtsson"
+     },
+     {
+      "authorId": "2002516",
+      "name": "J. Mellin"
+     },
+     {
+      "authorId": "2052932796",
+      "name": "Peter M. D. Gray"
+     },
+     {
+      "authorId": "1776969",
+      "name": "Goce Trajcevski"
+     },
+     {
+      "authorId": "1741601",
+      "name": "O. Wolfson"
+     },
+     {
+      "authorId": "2061050279",
+      "name": "Peter Scheuermann"
+     },
+     {
+      "authorId": "145253787",
+      "name": "C. Dorai"
+     },
+     {
+      "authorId": "2062979294",
+      "name": "Michael Weiner"
+     },
+     {
+      "authorId": "2251632440",
+      "name": "A. Borgida"
+     },
+     {
+      "authorId": "1750566",
+      "name": "J. Mylopoulos"
+     },
+     {
+      "authorId": "2059680675",
+      "name": "Gottfried Vossen"
+     },
+     {
+      "authorId": "40456559",
+      "name": "A. Reuter"
+     },
+     {
+      "authorId": "144879888",
+      "name": "V. Tannen"
+     },
+     {
+      "authorId": "1767761",
+      "name": "S. Elnikety"
+     },
+     {
+      "authorId": "2053369902",
+      "name": "Alan Fekete"
+     },
+     {
+      "authorId": "1699123",
+      "name": "L. Bertossi"
+     },
+     {
+      "authorId": "2065679729",
+      "name": "F. Geerts"
+     },
+     {
+      "authorId": "2113534136",
+      "name": "Wen-Fei Fan"
+     },
+     {
+      "authorId": "1758740",
+      "name": "T. Westerveld"
+     },
+     {
+      "authorId": "2064576398",
+      "name": "Cathal Gurrin"
+     },
+     {
+      "authorId": "2732839",
+      "name": "Jaana Kekäläinen"
+     },
+     {
+      "authorId": "35004884",
+      "name": "Paavo Arvola"
+     },
+     {
+      "authorId": "2220934",
+      "name": "Marko Junkkari"
+     },
+     {
+      "authorId": "1753946",
+      "name": "K. Mouratidis"
+     },
+     {
+      "authorId": "2238399711",
+      "name": "J. Yu"
+     },
+     {
+      "authorId": "1785356423",
+      "name": "Yong Yao"
+     },
+     {
+      "authorId": "143614516",
+      "name": "J. Gehrke"
+     },
+     {
+      "authorId": "2055425913",
+      "name": "S. Babu"
+     },
+     {
+      "authorId": "1739132",
+      "name": "N. Palmer"
+     },
+     {
+      "authorId": "1726081",
+      "name": "C. Leung"
+     },
+     {
+      "authorId": "2282721370",
+      "name": "Michael W. Carroll"
+     },
+     {
+      "authorId": "2063985584",
+      "name": "Aniruddha S. Gokhale"
+     },
+     {
+      "authorId": "2168047",
+      "name": "M. Ouzzani"
+     },
+     {
+      "authorId": "3315690",
+      "name": "Brahim Medjahed"
+     },
+     {
+      "authorId": "1379829757",
+      "name": "Ahmed K. Elmagarmid"
+     },
+     {
+      "authorId": "1702550",
+      "name": "S. Manegold"
+     },
+     {
+      "authorId": "2254587151",
+      "name": "G. Cormode"
+     },
+     {
+      "authorId": "2861674",
+      "name": "Serguei Mankovskii"
+     },
+     {
+      "authorId": "2109559993",
+      "name": "Dong-Hui Zhang"
+     },
+     {
+      "authorId": "1750524",
+      "name": "T. Härder"
+     },
+     {
+      "authorId": "2153578225",
+      "name": "Wei Gao"
+     },
+     {
+      "authorId": "2055722338",
+      "name": "Cheng Niu"
+     },
+     {
+      "authorId": "2117896449",
+      "name": "Qing Li"
+     },
+     {
+      "authorId": "2116464638",
+      "name": "Yu Yang"
+     },
+     {
+      "authorId": "21488709",
+      "name": "Payam Refaeilzadeh"
+     },
+     {
+      "authorId": "38414402",
+      "name": "Lei Tang"
+     },
+     {
+      "authorId": "1471106222",
+      "name": "Huan Liu"
+     },
+     {
+      "authorId": "2056516139",
+      "name": "T. Pedersen"
+     },
+     {
+      "authorId": "2363116",
+      "name": "Konstantinos Morfonios"
+     },
+     {
+      "authorId": "1684197",
+      "name": "Y. Ioannidis"
+     },
+     {
+      "authorId": "145903871",
+      "name": "Michael H. Böhlen"
+     },
+     {
+      "authorId": "1739732",
+      "name": "R. Snodgrass"
+     },
+     {
+      "authorId": "2146070808",
+      "name": "Lei Chen"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Anthropic",
+    "venue": "GitHub",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "SWE-bench leaderboards",
+    "venue": "swebench.com/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Benchmarking and enhancing LLM agents in localizing Linux kernel bugs",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": ": Agentic ai development from prototype to production, 2025",
+    "venue": "Kiro",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "FAIR CodeGen team",
+    "venue": "Charnalia",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "lpc events/",
+    "venue": "event",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

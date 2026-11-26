@@ -1,0 +1,902 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.20501, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "MKEvolve: A Modular Multi-Agent Framework for Kernel Code Generation",
+  "authors": [
+   {
+    "authorId": "2115662753",
+    "name": "Jason Yoo"
+   },
+   {
+    "authorId": "2343637122",
+    "name": "R. Saha"
+   },
+   {
+    "authorId": "2353419706",
+    "name": "Shaowei Zhu"
+   },
+   {
+    "authorId": "2300996598",
+    "name": "Tao Yu"
+   },
+   {
+    "authorId": "2452196319",
+    "name": "Wei Tang"
+   },
+   {
+    "authorId": "2296621337",
+    "name": "Youngsuk Park"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "1fd0aa53188fd776bc230f18c59a0b757dc584dc",
+    "externalIds": {
+     "ArXiv": "2602.24286",
+     "DBLP": "journals/corr/abs-2602-24286",
+     "DOI": "10.48550/arXiv.2602.24286",
+     "CorpusId": 286171349
+    },
+    "title": "CUDA Agent: Large-Scale Agentic RL for High-Performance CUDA Kernel Generation",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 59,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.24286, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2352019542",
+      "name": "Wei-Nan Dai"
+     },
+     {
+      "authorId": "2407277151",
+      "name": "Han Wu"
+     },
+     {
+      "authorId": "2354247190",
+      "name": "Qi-Ying Yu"
+     },
+     {
+      "authorId": "2374490066",
+      "name": "Huan Gao"
+     },
+     {
+      "authorId": "2269799692",
+      "name": "Jiahao Li"
+     },
+     {
+      "authorId": "2305750714",
+      "name": "Chengquan Jiang"
+     },
+     {
+      "authorId": "2356588152",
+      "name": "Weiqiang Lou"
+     },
+     {
+      "authorId": "41077032",
+      "name": "Yufan Song"
+     },
+     {
+      "authorId": "2363723160",
+      "name": "Hongli Yu"
+     },
+     {
+      "authorId": "2354167553",
+      "name": "Jia-Ze Chen"
+     },
+     {
+      "authorId": "2304519697",
+      "name": "Wei Ma"
+     },
+     {
+      "authorId": "2306057512",
+      "name": "Ya-Qin Zhang"
+     },
+     {
+      "authorId": "2379048729",
+      "name": "Jingjing Liu"
+     },
+     {
+      "authorId": "2285763682",
+      "name": "Ming-Xuan Wang"
+     },
+     {
+      "authorId": "2260844820",
+      "name": "Xin Liu"
+     },
+     {
+      "authorId": "2363595990",
+      "name": "Hao Zhou"
+     }
+    ],
+    "abstract": "GPU kernel optimization is fundamental to modern deep learning but remains a highly specialized task requiring deep hardware expertise. Despite strong performance in general programming, large language models (LLMs) remain uncompetitive with compiler-based systems such as torch.compile for CUDA kernel generation. Existing CUDA code generation approaches either rely on training-free refinement or fine-tune models within fixed multi-turn execution-feedback loops, but both paradigms fail to fundamentally improve the model's intrinsic CUDA optimization ability, resulting in limited performance gains. We present CUDA Agent, a large-scale agentic reinforcement learning system that develops CUDA kernel expertise through three components: a scalable data synthesis pipeline, a skill-augmented CUDA development environment with automated verification and profiling to provide reliable reward signals, and reinforcement learning algorithmic techniques enabling stable training. CUDA Agent achieves state-of-the-art results on KernelBench, delivering 100\\%, 100\\%, and 92\\% faster rate over torch.compile on KernelBench Level-1, Level-2, and Level-3 splits, outperforming the strongest proprietary models such as Claude Opus 4.5 and Gemini 3 Pro by about 40\\% on the hardest Level-3 setting."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "645723b529122e6e68cc6a094d9e0a144b495957",
+    "externalIds": {
+     "ArXiv": "2601.00227",
+     "DBLP": "journals/corr/abs-2601-00227",
+     "DOI": "10.48550/arXiv.2601.00227",
+     "CorpusId": 284475841
+    },
+    "title": "FlashInfer-Bench: Building the Virtuous Cycle for AI-driven LLM Systems",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 29,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.00227, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2402608769",
+      "name": "Shanli Xing"
+     },
+     {
+      "authorId": "2336741526",
+      "name": "Yiyan Zhai"
+     },
+     {
+      "authorId": "2402608934",
+      "name": "Alexander Jiang"
+     },
+     {
+      "authorId": "2331885042",
+      "name": "Yi-Xin Dong"
+     },
+     {
+      "authorId": "2265597269",
+      "name": "Yong Wu"
+     },
+     {
+      "authorId": "3060913",
+      "name": "Zihao Ye"
+     },
+     {
+      "authorId": "2296709915",
+      "name": "Charlie F. Ruan"
+     },
+     {
+      "authorId": "2387861175",
+      "name": "Yingyi Huang"
+     },
+     {
+      "authorId": "2342359502",
+      "name": "Yineng Zhang"
+     },
+     {
+      "authorId": "2273793944",
+      "name": "Liangsheng Yin"
+     },
+     {
+      "authorId": "2402607985",
+      "name": "Aksara Bayyapu"
+     },
+     {
+      "authorId": "2262445189",
+      "name": "Luis Ceze"
+     },
+     {
+      "authorId": "2257252152",
+      "name": "Tian-Qi Chen"
+     }
+    ],
+    "abstract": "Recent advances show that large language models (LLMs) can act as autonomous agents capable of generating GPU kernels, but integrating these AI-generated kernels into real-world inference systems remains challenging. FlashInfer-Bench addresses this gap by establishing a standardized, closed-loop framework that connects kernel generation, benchmarking, and deployment. At its core, FlashInfer Trace provides a unified schema describing kernel definitions, workloads, implementations, and evaluations, enabling consistent communication between agents and systems. Built on real serving traces, FlashInfer-Bench includes a curated dataset, a robust correctness- and performance-aware benchmarking framework, a public leaderboard to track LLM agents'GPU programming capabilities, and a dynamic substitution mechanism (apply()) that seamlessly injects the best-performing kernels into production LLM engines such as SGLang and vLLM. Using FlashInfer-Bench, we further evaluate the performance and limitations of LLM agents, compare the trade-offs among different GPU programming languages, and provide insights for future agent design. FlashInfer-Bench thus establishes a practical, reproducible pathway for continuously improving AI-generated kernels and deploying them into large-scale LLM inference."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f9e3416f5cb2f207f35d0b372c94d453e7c41e23",
+    "externalIds": {
+     "ArXiv": "2511.15915",
+     "DBLP": "journals/corr/abs-2511-15915",
+     "DOI": "10.48550/arXiv.2511.15915",
+     "CorpusId": 283109792
+    },
+    "title": "AccelOpt: A Self-Improving LLM Agentic System for AI Accelerator Kernel Optimization",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 30,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.15915, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2184278623",
+      "name": "Genghan Zhang"
+     },
+     {
+      "authorId": "2353419706",
+      "name": "Shaowei Zhu"
+     },
+     {
+      "authorId": "2028616391",
+      "name": "Anjiang Wei"
+     },
+     {
+      "authorId": "2367119287",
+      "name": "Zhenyu Song"
+     },
+     {
+      "authorId": "2253756381",
+      "name": "Allen Nie"
+     },
+     {
+      "authorId": "2256028791",
+      "name": "Zhen Jia"
+     },
+     {
+      "authorId": "1920997",
+      "name": "N. Vijaykumar"
+     },
+     {
+      "authorId": "2253834098",
+      "name": "Yida Wang"
+     },
+     {
+      "authorId": "1746638",
+      "name": "K. Olukotun"
+     }
+    ],
+    "abstract": "We present AccelOpt, a self-improving large language model (LLM) agentic system that autonomously optimizes kernels for emerging AI acclerators, eliminating the need for expert-provided hardware-specific optimization knowledge. AccelOpt explores the kernel optimization space through iterative generation, informed by an optimization memory that curates experiences and insights from previously encountered slow-fast kernel pairs. We build NKIBench, a new benchmark suite of AWS Trainium accelerator kernels with varying complexity extracted from real-world LLM workloads to evaluate the effectiveness of AccelOpt. Our evaluation confirms that AccelOpt's capability improves over time, boosting the average percentage of peak throughput from $49\\%$ to $61\\%$ on Trainium 1 and from $45\\%$ to $59\\%$ on Trainium 2 for NKIBench kernels. Moreover, AccelOpt is highly cost-effective: using open-source models, it matches the kernel improvements of Claude Sonnet 4 while being $26\\times$ cheaper. The code is open-sourced at https://github.com/zhang677/AccelOpt."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "970bad474e5907e26b5301e4653d891ed75c6c12",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2510-17891",
+     "ArXiv": "2510.17891",
+     "DOI": "10.48550/arXiv.2510.17891",
+     "CorpusId": 282246586
+    },
+    "title": "TritonRL: Training LLMs to Think and Code Triton Without Cheating",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 30,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.17891, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2283306049",
+      "name": "Jiin Woo"
+     },
+     {
+      "authorId": "2353419706",
+      "name": "Shaowei Zhu"
+     },
+     {
+      "authorId": "2253756381",
+      "name": "Allen Nie"
+     },
+     {
+      "authorId": "2343826870",
+      "name": "Zhen Jia"
+     },
+     {
+      "authorId": "2253834098",
+      "name": "Yida Wang"
+     },
+     {
+      "authorId": "2296621337",
+      "name": "Youngsuk Park"
+     }
+    ],
+    "abstract": "The rapid evolution of Large Language Models (LLMs) has driven a growing demand for automated, high-performance system kernels to accelerate machine learning workloads. We introduce TritonRL, a domain-specialized 8B-scale LLM for Triton programming, trained via a novel reinforcement learning (RL) framework. While Triton synthesis faces unique challenges, including data scarcity and a high susceptibility to reward hacking, our approach enables robust kernel generation through two primary innovations. First, we implement a multi-layered verification system that provides high-fidelity reward signals, ensuring that generated kernels are both syntactically and functionally valid. Second, we propose Hierarchical Reward Decomposition (HRD), which decouples reinforcement for high-level reasoning and low-level implementation to resolve the credit assignment problem in long-sequence generation. Comprehensive evaluations on KernelBench demonstrate that TritonRL achieves state-of-the-art correctness and runtime speedup, outperforming concurrent Triton-specific models and matching the performance of frontier models with over 100B parameters. Our results highlight the effectiveness of hardware-aware RL paradigms in specialized domain adaptation."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "292c64dbc88a049db39ae548c50fe76939d8577a",
+    "externalIds": {
+     "ArXiv": "2510.07356",
+     "DBLP": "journals/corr/abs-2510-07356",
+     "DOI": "10.48550/arXiv.2510.07356",
+     "CorpusId": 281950960
+    },
+    "title": "ConCuR: Conciseness Makes State-of-the-Art Kernel Generation",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 15,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.07356, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2387828798",
+      "name": "Lingcheng Kong"
+     },
+     {
+      "authorId": "2330242586",
+      "name": "Jiateng Wei"
+     },
+     {
+      "authorId": "2404413347",
+      "name": "Han Shen"
+     },
+     {
+      "authorId": "2385164056",
+      "name": "Huan Wang"
+     }
+    ],
+    "abstract": "GPU kernel generation by LLMs has recently experienced rapid development, leveraging test-time scaling and reinforcement learning techniques. However, a key challenge for kernel generation is the scarcity of high-quality data, as most high-quality kernels are proprietary and not open-source. This challenge prevents us from leveraging supervised fine-tuning to align LLMs to the kernel generation task. To address this challenge, we develop a pipeline that generates and curates high-quality CUDA kernels with reasoning traces, motivated by a critical observation that concise yet informative reasoning traces result in robust generation of high-performance kernels. Using this pipeline, we construct our dataset ConCuR and introduce our model KernelCoder, which is the first model trained on a curated dataset consisting of PyTorch, reasoning, and CUDA kernel pairs, to our knowledge. In the KernelBench setup, our model achieves significant improvements over the existing top-performing model, QwQ-32B, and outperforms all open-source models fine-tuned for kernel generation, as well as frontier models such as DeepSeek-V3.1-Think and Claude-4-sonnet. Finally, we show that the average reasoning length can serve as a metric to assess the difficulty of kernel generation tasks. The observations, metrics, and our data collection and curation pipeline can help obtain better data in the kernel generation task in the future."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "19f467da35b2b69478ac3a4cb884030e044bfdf0",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2509-14279",
+     "ArXiv": "2509.14279",
+     "DOI": "10.48550/arXiv.2509.14279",
+     "CorpusId": 281394455
+    },
+    "title": "Towards Robust Agentic CUDA Kernel Benchmarking, Verification, and Optimization",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 71,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.14279, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2265496110",
+      "name": "Robert Lange"
+     },
+     {
+      "authorId": "2326487319",
+      "name": "Qi Sun"
+     },
+     {
+      "authorId": "2259165465",
+      "name": "A. Prasad"
+     },
+     {
+      "authorId": "2210859817",
+      "name": "Maxence Faldor"
+     },
+     {
+      "authorId": "2326422916",
+      "name": "Yu-Jin Tang"
+     },
+     {
+      "authorId": "2292260083",
+      "name": "David Ha"
+     }
+    ],
+    "abstract": "Recent advances in large language models (LLMs) demonstrate their effectiveness in scaling test-time compute for software engineering tasks. However, these approaches often focus on high-level solutions, with limited attention to optimizing low-level CUDA kernel implementations. Additionally, existing kernel generation benchmarks suffer from exploitable loopholes and insufficient diversity in testing conditions, hindering true generalization assessment. To address these limitations, we introduce robust-kbench, a new benchmark for rigorous evaluation of kernel performance and correctness across varied scenarios. Furthermore, we present a comprehensive agentic framework that automates CUDA kernel discovery, verification, and optimization. This pipeline enables frontier LLMs to translate torch code to CUDA kernels and iteratively improve their runtime within our robust evaluation setting. Our sequential workflow first translates PyTorch code into equivalent CUDA kernels. It then optimizes their runtime using a novel evolutionary meta-generation procedure tailored to the CUDA ecosystem, guided by LLM-based verifiers for correctness and efficient filtering. Evaluated on robust-kbench, our approach produces CUDA kernels outperforming torch implementations for practical applications, including forward and backward passes. It can fuse operations and deploy various runtime optimization strategies. The verifier workflow accurately classifies incorrect kernels, enhancing hardware verification efficiency."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "57613b5ea0c64ce6ed1257fe359aff85689f9e61",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2507-17773",
+     "ArXiv": "2507.17773",
+     "DOI": "10.1145/3832783.3837460",
+     "CorpusId": 280018482
+    },
+    "title": "MultiKernelBench: A Multi-platform Benchmark for Kernel Generation",
+    "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
+    "year": 2025,
+    "citationCount": 43,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3832783.3837460",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.17773, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2321110250",
+      "name": "Zhong-Zhen Wen"
+     },
+     {
+      "authorId": "2397779503",
+      "name": "Ying-Hui Zhang"
+     },
+     {
+      "authorId": "2334563710",
+      "name": "Zhong Li"
+     },
+     {
+      "authorId": "2373344955",
+      "name": "Zhong-Xin Liu"
+     },
+     {
+      "authorId": "2319463077",
+      "name": "Lin-Na Xie"
+     },
+     {
+      "authorId": "2482582139",
+      "name": "Tian Zhang"
+     }
+    ],
+    "abstract": "The automatic generation of deep learning (DL) kernels using large language models (LLMs) has emerged as a promising approach to reduce the manual effort and hardware-specific expertise required for writing high-performance operator implementations. However, existing benchmarks for evaluating LLMs in this domain suffer from limited hardware support, coarse-grained kernel categorization, and imbalanced task coverage. To address these limitations, we introduce MultiKernelBench, the first comprehensive, multi-platform benchmark for LLM-based DL kernel generation. MultiKernelBench spans 300 tasks across 15 well-defined kernel categories and supports three major hardware platforms: NVIDIA GPUs, Huawei NPUs, and Google TPUs. To enable future extensibility, we design a modular backend abstraction layer that decouples platform-specific logic from the core benchmarking infrastructure, allowing easy integration of new hardware platforms. We further propose a simple yet effective category-aware one-shot prompting method that improves generation quality by providing in-category exemplars. Through systematic evaluations of seven state-of-the-art LLMs, we reveal significant variation in task difficulty, poor generalization to platforms with less training exposure, and the effectiveness of targeted prompting strategies."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "bd10897908a37b6210f30fb92750027848e10e72",
+    "externalIds": {
+     "ArXiv": "2507.11948",
+     "DBLP": "journals/corr/abs-2507-11948",
+     "DOI": "10.48550/arXiv.2507.11948",
+     "CorpusId": 280232580
+    },
+    "title": "Kevin: Multi-Turn RL for Generating CUDA Kernels",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 89,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.11948, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2391807554",
+      "name": "Carlo Baronio"
+     },
+     {
+      "authorId": "2373275805",
+      "name": "Pietro Marsella"
+     },
+     {
+      "authorId": "2372873983",
+      "name": "Ben Pan"
+     },
+     {
+      "authorId": "2345859822",
+      "name": "Simon Guo"
+     },
+     {
+      "authorId": "2281641748",
+      "name": "Silas Alberti"
+     }
+    ],
+    "abstract": "Writing GPU kernels is a challenging task and critical for AI systems'efficiency. It is also highly iterative: domain experts write code and improve performance through execution feedback. Moreover, it presents verifiable rewards like correctness and speedup, making it a natural environment to apply Reinforcement Learning (RL). To explicitly incorporate the iterative nature of this process into training, we develop a flexible multi-turn RL recipe that addresses unique challenges encountered in real-world settings, such as learning from long trajectories and effective reward attribution across turns. We present Kevin - K(ernel D)evin, the first model trained with multi-turn RL for CUDA kernel generation and optimization. In our evaluation setup, Kevin shows significant gains over its base model (QwQ-32B), improving correctness of generated kernels (in pure CUDA) from 56% to 82% and mean speedup from 0.53x to 1.10x of baseline (PyTorch Eager), and surpassing frontier models like o4-mini (0.78x). Finally, we study its behavior across test-time scaling axes: we found scaling serial refinement more beneficial than parallel sampling. In particular, when given more refinement turns, Kevin shows a higher rate of improvement."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e6dd46403e4077bd02b94d2fdd40b9ff8095c6d4",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2507-05687",
+     "ArXiv": "2507.05687",
+     "DOI": "10.48550/arXiv.2507.05687",
+     "CorpusId": 280142706
+    },
+    "title": "AutoTriton: Automatic Triton Programming with Reinforcement Learning in LLMs",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 46,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.05687, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109154767",
+      "name": "Sha Li"
+     },
+     {
+      "authorId": "2343748278",
+      "name": "Zefan Wang"
+     },
+     {
+      "authorId": "2381069300",
+      "name": "Ye He"
+     },
+     {
+      "authorId": "2346445183",
+      "name": "Yuxuan Li"
+     },
+     {
+      "authorId": "2326109929",
+      "name": "Qi Shi"
+     },
+     {
+      "authorId": "2346328232",
+      "name": "Jianling Li"
+     },
+     {
+      "authorId": "2109370537",
+      "name": "Yong-Gang Hu"
+     },
+     {
+      "authorId": "2321552437",
+      "name": "Wanxiang Che"
+     },
+     {
+      "authorId": "2284728053",
+      "name": "Xu Han"
+     },
+     {
+      "authorId": "2301534001",
+      "name": "Zhiyuan Liu"
+     },
+     {
+      "authorId": "2273551430",
+      "name": "Maosong Sun"
+     }
+    ],
+    "abstract": "Kernel development in deep learning requires optimizing computational units across hardware while balancing memory management, parallelism, and hardware-specific optimizations through extensive empirical tuning. Although domain-specific languages like Triton simplify GPU programming by abstracting low-level details, developers must still manually tune critical parameters such as tile sizes and memory access patterns through iterative experimentation, creating substantial barriers to optimal performance and wider adoption. In this work, we introduce AutoTriton, the first model dedicated to Triton programming powered by reinforcement learning (RL). AutoTriton performs supervised fine-tuning (SFT) to be equipped with essential Triton programming expertise using a high-quality data gathering pipeline, and conducts RL with Group Relative Policy Optimization (GRPO) algorithm, combining a rule-based reward and an execution-based reward to further improve Triton programming ability, sequentially. Experiments across five evaluation channels of TritonBench and KernelBench illustrate that our 8B model AutoTriton achieves performance comparable to mainstream large models, including Claude-4-Sonnet and DeepSeek-R1-0528. Further experimental analysis demonstrates the crucial role of each module within AutoTriton, including the SFT stage, the RL stage, and the reward design strategy. These findings underscore the promise of RL for automatically generating high-performance kernels, and since high-performance kernels are core components of AI systems, this breakthrough establishes an important foundation for building more efficient AI systems. The model and code will be available at https://github.com/AI9Stars/AutoTriton."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ffea1f0412dfa8149535dbfc3ca0e94e629afad7",
+    "externalIds": {
+     "DBLP": "conf/icml/Ouyang0AZHRM25",
+     "ArXiv": "2502.10517",
+     "DOI": "10.48550/arXiv.2502.10517",
+     "CorpusId": 276408165
+    },
+    "title": "KernelBench: Can LLMs Write Efficient GPU Kernels?",
+    "venue": "International Conference on Machine Learning",
+    "year": 2025,
+    "citationCount": 275,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.10517, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2345816364",
+      "name": "Anne Ouyang"
+     },
+     {
+      "authorId": "2345859822",
+      "name": "Simon Guo"
+     },
+     {
+      "authorId": "2259924225",
+      "name": "Simran Arora"
+     },
+     {
+      "authorId": "2324917699",
+      "name": "Alex L. Zhang"
+     },
+     {
+      "authorId": "2345878831",
+      "name": "William Hu"
+     },
+     {
+      "authorId": "2313917068",
+      "name": "Christopher Ré"
+     },
+     {
+      "authorId": "1861312",
+      "name": "Azalia Mirhoseini"
+     }
+    ],
+    "abstract": "Efficient GPU kernels are crucial for building performant machine learning architectures, but writing them is a time-consuming challenge that requires significant expertise; therefore, we explore using language models (LMs) to automate kernel generation. We introduce KernelBench, an open-source framework for evaluating LMs' ability to write fast and correct kernels on a suite of 250 carefully selected PyTorch ML workloads. KernelBench represents a real-world engineering environment and making progress on the introduced benchmark directly translates to faster practical kernels. We introduce a new evaluation metric fast_p, which measures the percentage of generated kernels that are functionally correct and offer a speedup greater than an adjustable threshold p over baseline. Our experiments across various state-of-the-art models and test-time methods show that frontier reasoning models perform the best out of the box but still fall short overall, matching the PyTorch baseline in less than 20% of the cases. While we show that results can improve by leveraging execution and profiling feedback during iterative refinement, KernelBench remains a challenging benchmark, with its difficulty increasing as we raise speedup threshold p."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2cb91c1a9488c3bdb05eee7668ac4a77c7e18a3b",
+    "externalIds": {
+     "ArXiv": "2312.14820",
+     "DBLP": "conf/icml/CastinAP24",
+     "CorpusId": 266521373
+    },
+    "title": "How Smooth Is Attention?",
+    "venue": "International Conference on Machine Learning",
+    "year": 2023,
+    "citationCount": 54,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2312.14820, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2276206919",
+      "name": "Valérie Castin"
+     },
+     {
+      "authorId": "1763708",
+      "name": "Pierre Ablin"
+     },
+     {
+      "authorId": "2266240200",
+      "name": "Gabriel Peyré"
+     }
+    ],
+    "abstract": "Self-attention and masked self-attention are at the heart of Transformers' outstanding success. Still, our mathematical understanding of attention, in particular of its Lipschitz properties - which are key when it comes to analyzing robustness and expressive power - is incomplete. We provide a detailed study of the Lipschitz constant of self-attention in several practical scenarios, discussing the impact of the sequence length $n$ and layer normalization on the local Lipschitz constant of both unmasked and masked self-attention. In particular, we show that for inputs of length $n$ in any compact set, the Lipschitz constant of self-attention is bounded by $\\sqrt{n}$ up to a constant factor and that this bound is tight for reasonable sequence lengths. When the sequence length $n$ is too large for the previous bound to be tight, which we refer to as the mean-field regime, we provide an upper bound and a matching lower bound which are independent of $n$. Our mean-field framework for masked self-attention is novel and of independent interest. Our experiments on pretrained and randomly initialized BERT and GPT-2 support our theoretical findings."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "45988d39ab1b0e5199e1f0f31952760bc763e611",
+    "externalIds": {
+     "DBLP": "conf/icml/KimPM21",
+     "ArXiv": "2006.04710",
+     "MAG": "3033357972",
+     "CorpusId": 219530837
+    },
+    "title": "The Lipschitz Constant of Self-Attention",
+    "venue": "International Conference on Machine Learning",
+    "year": 2020,
+    "citationCount": 263,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2006.04710, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3407176",
+      "name": "Hyunjik Kim"
+     },
+     {
+      "authorId": "3065681",
+      "name": "G. Papamakarios"
+     },
+     {
+      "authorId": "1714004",
+      "name": "Andriy Mnih"
+     }
+    ],
+    "abstract": "Lipschitz constants of neural networks have been explored in various contexts in deep learning, such as provable adversarial robustness, estimating Wasserstein distance, stabilising training of GANs, and formulating invertible neural networks. Such works have focused on bounding the Lipschitz constant of fully connected or convolutional networks, composed of linear maps and pointwise non-linearities. In this paper, we investigate the Lipschitz constant of self-attention, a non-linear neural network module widely used in sequence modelling. We prove that the standard dot-product self-attention is not Lipschitz, and propose an alternative L2 self-attention that is Lipschitz. We derive an upper bound on the Lipschitz constant of L2 self-attention and provide empirical evidence for its asymptotic tightness. To demonstrate the practical relevance of the theory, we formulate invertible self-attention and use it in a Transformer-based architecture for a character-level language modelling task."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2f4f0bc7c58bddf49d4818d2a0191ee6a9970b81",
+    "externalIds": {
+     "MAG": "3000958723",
+     "DBLP": "journals/siamsc/HighamM20",
+     "DOI": "10.1137/20M1314355",
+     "CorpusId": 211123568
+    },
+    "title": "Sharper Probabilistic Backward Error Analysis for Basic Linear Algebra Kernels with Random Data",
+    "venue": "SIAM Journal on Scientific Computing",
+    "year": 2020,
+    "citationCount": 40,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1137/20m1314355",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1137/20M1314355?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1137/20M1314355, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1699285",
+      "name": "N. Higham"
+     },
+     {
+      "authorId": "144615299",
+      "name": "Théo Mary"
+     }
+    ],
+    "abstract": "Standard backward error analyses for numerical linear algebra algorithms provide worst-case bounds that can significantly overestimate the backward error. Our recent probabilistic error analysis, w..."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "80587b6eff43b5e3b539fe2770d3f85f52f055d7",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2512-23236",
+     "DOI": "10.48550/arXiv.2512.23236",
+     "CorpusId": 284313792
+    },
+    "title": "KernelEvolve: Scaling Agentic Kernel Coding for Heterogeneous AI Accelerators at Meta",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 45,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.48550/arXiv.2512.23236?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.48550/arXiv.2512.23236, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2408663023",
+      "name": "KernelEvolve Team"
+     },
+     {
+      "authorId": "2293100044",
+      "name": "Meta Platforms"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "MKEvolve: A Modular Multi-Agent Framework Constant, November 2023",
+    "venue": "http://arxiv.or g/abs/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "A multi-agent system for gpu kernel performance",
+    "venue": "Astra:",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "KernelFalcon: Autonomous GPU Kernel Generation via Deep Agents",
+    "venue": "PyTorch Blog",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "self.weight2",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Invoke the kernel function(s) from above *inside a PyTorch module named ModelNew* to solve the problem (cid:44) → class ModelNew(nn.Module): ..",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Understanding Optimization of Deep Learning via Jacobian Matrix and Lipschitz",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Deterministic and probabilistic rounding error analysis of neural networks in floating-point arithmetic",
+    "venue": "IMA Journal of Numerical Analysis",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Auto-comp: A powerful and portable code optimizer for tensor accelerators, 2025",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Making Kernel Development More Accessible",
+    "venue": "KernelLLM:",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "variation operators for autonomous evolutionary",
+    "venue": "Avo: Agentic",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "self.weight1, self.bias1 = nn.Parameter(torch.empty(dim_feedforward, d_model))",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "init.kaiming_uniform_(self.weight2, a=math.sqrt(5)); fan_in2, _ = init. _calculate_fan_in_and_fan_out(self.weight2); init.uniform_(self.bias2, -1/math .sqrt(fan_in2), 1/math.sqrt(fan_in2))",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

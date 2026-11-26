@@ -1,0 +1,748 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.21058, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "How Much of a Real Workload Can LLM-Generated GPU Kernels Actually Reach?",
+  "authors": [
+   {
+    "authorId": "2295822215",
+    "name": "Gaurav Agarwal"
+   },
+   {
+    "authorId": "2501726212",
+    "name": "Ashish Garg"
+   },
+   {
+    "authorId": "2501727777",
+    "name": "Isha Singhal"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "687332d8654d0e09ba63dedbf21bd6ae79f2e064",
+    "externalIds": {
+     "ArXiv": "2607.04454",
+     "DBLP": "journals/corr/abs-2607-04454",
+     "DOI": "10.48550/arXiv.2607.04454",
+     "CorpusId": 289934792
+    },
+    "title": "Correct but Slow: An Empirical Study of the GPU Kernel Evaluation Gap in Modern Domain-Specific Languages",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.04454, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2367042901",
+      "name": "Ting-Xi Li"
+     },
+     {
+      "authorId": "2224624126",
+      "name": "Ravishka Rathnasuriya"
+     },
+     {
+      "authorId": "2342970263",
+      "name": "Wei Yang"
+     }
+    ],
+    "abstract": "Modern GPU domain-specific languages (DSLs), such as Triton and TileLang, are increasingly used to implement specialized deep-learning kernels and as target languages for automated kernel-generation systems. Existing DSL-kernel evaluations establish correctness through reference-based numerical validation -- necessary, but silent on replacement quality: a functionally valid kernel may still fall far below the throughput of the optimized library operator it is intended to replace. We study this correctness-performance gap using 22 Triton and TileLang kernels from five operator categories on NVIDIA A100 and GH200 GPUs, asking whether correctness-based evaluation identifies kernels unsuitable as library replacements, why such failures occur, and how they can be detected without exhaustive benchmark coverage. The study yields three results. \\emph{First}, correctness-based evaluation can admit severe slowdowns: an idiomatic TileLang LayerNorm kernel passes KernelBench's correctness check while running more than 300$\\times$ slower than the PyTorch baseline. \\emph{Second}, the causes differ by kernel family. TileLang normalization and reduction slowdowns are mainly repairable authoring defects, such as sequential reductions and unnecessary dtype conversions, whereas convolution and large general matrix multiplication (GEMM) retain residual gaps after optimization due to code-generation and autotuning-coverage limits; vendor-library algorithm selection contributes only marginally. \\emph{Third}, two lightweight checks -- library-relative efficiency and roofline utilization -- are complementary screening criteria: together they flag every functionally valid but inefficient kernel in our suite and separate repairable authoring defects from structural residuals."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d01faf5e5fb3e38e236211c70596203318acf092",
+    "externalIds": {
+     "ArXiv": "2605.04956",
+     "DBLP": "journals/corr/abs-2605-04956",
+     "DOI": "10.48550/arXiv.2605.04956",
+     "CorpusId": 287988509
+    },
+    "title": "KernelBenchX: A Comprehensive Benchmark for Evaluating LLM-Generated GPU Kernels",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 13,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.04956, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2217880065",
+      "name": "Han Wang"
+     },
+     {
+      "authorId": "2324058513",
+      "name": "Jintao Zhang"
+     },
+     {
+      "authorId": "2342407392",
+      "name": "Kai Jiang"
+     },
+     {
+      "authorId": "2135581124",
+      "name": "Hao-Xu Wang"
+     },
+     {
+      "authorId": "2276707",
+      "name": "Jian-Fei Chen"
+     },
+     {
+      "authorId": "2287800407",
+      "name": "Jun Zhu"
+     }
+    ],
+    "abstract": "LLM-based Triton kernel generation has attracted significant interest, yet a fundamental empirical question remains unanswered: where does this capability break down, and why? We present KernelBenchX, a benchmark designed to answer this question through category-aware evaluation of correctness and hardware efficiency across 176 tasks in 15 categories. Our systematic comparison of five representative methods yields three main findings. First, task structure determines correctness more than method design. Category explains nearly three times more variance in semantic correctness than method (9.4% vs 3.3% explained deviance), and 72% of Fusion tasks fail across all five methods while Math tasks are solved consistently. Second, iterative refinement improves correctness, but not performance. Across GEAK iterations, compile rate rises from 52.3% to 68.8% while average speedup declines from $1.58\\times$ to $1.44\\times$; newly rescued kernels consistently underperform persistently correct ones ($1.16\\times$ vs $1.58\\times$ speedup in round~0$\\to$1). Third, correctness does not imply efficiency. 46.6% of correct kernels are slower than the PyTorch eager baseline, and cross-hardware speedup variance reaches $21.4\\times$. Besides, quantization remains completely unsolved (0/30 successes) despite non-trivial compilation rates, revealing systematic misunderstanding of numerical computation contracts rather than surface-level syntax errors. These findings suggest that future progress depends on handling global coordination, explicitly modeling numerical precision, and incorporating hardware efficiency into generation. The code is available at https://github.com/BonnieW05/KernelBenchX"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "292c64dbc88a049db39ae548c50fe76939d8577a",
+    "externalIds": {
+     "ArXiv": "2510.07356",
+     "DBLP": "journals/corr/abs-2510-07356",
+     "DOI": "10.48550/arXiv.2510.07356",
+     "CorpusId": 281950960
+    },
+    "title": "ConCuR: Conciseness Makes State-of-the-Art Kernel Generation",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 15,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.07356, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2387828798",
+      "name": "Lingcheng Kong"
+     },
+     {
+      "authorId": "2330242586",
+      "name": "Jiateng Wei"
+     },
+     {
+      "authorId": "2404413347",
+      "name": "Han Shen"
+     },
+     {
+      "authorId": "2385164056",
+      "name": "Huan Wang"
+     }
+    ],
+    "abstract": "GPU kernel generation by LLMs has recently experienced rapid development, leveraging test-time scaling and reinforcement learning techniques. However, a key challenge for kernel generation is the scarcity of high-quality data, as most high-quality kernels are proprietary and not open-source. This challenge prevents us from leveraging supervised fine-tuning to align LLMs to the kernel generation task. To address this challenge, we develop a pipeline that generates and curates high-quality CUDA kernels with reasoning traces, motivated by a critical observation that concise yet informative reasoning traces result in robust generation of high-performance kernels. Using this pipeline, we construct our dataset ConCuR and introduce our model KernelCoder, which is the first model trained on a curated dataset consisting of PyTorch, reasoning, and CUDA kernel pairs, to our knowledge. In the KernelBench setup, our model achieves significant improvements over the existing top-performing model, QwQ-32B, and outperforms all open-source models fine-tuned for kernel generation, as well as frontier models such as DeepSeek-V3.1-Think and Claude-4-sonnet. Finally, we show that the average reasoning length can serve as a metric to assess the difficulty of kernel generation tasks. The observations, metrics, and our data collection and curation pipeline can help obtain better data in the kernel generation task in the future."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7b38139f4b33bf135da90e76989cfc2ab8184361",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2506-20807",
+     "ArXiv": "2506.20807",
+     "DOI": "10.48550/arXiv.2506.20807",
+     "CorpusId": 280010681
+    },
+    "title": "GPU Kernel Scientist: An LLM-Driven Framework for Iterative Kernel Optimization",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 27,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.20807, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145054309",
+      "name": "Martin Andrews"
+     },
+     {
+      "authorId": "115583560",
+      "name": "Sam Witteveen"
+     }
+    ],
+    "abstract": "Optimizing GPU kernels for high performance is a complex task, often demanding deep architectural knowledge, extensive profiling, and iterative experimentation. This challenge is amplified when targeting newer or less-documented GPU architectures where traditional development aids are scarce. This paper introduces an LLM-powered\"GPU Kernel Scientist,\"an automated methodology for iteratively refining accelerator kernels. Our methodology employs LLMs in a multi-stage, evolutionary process: (a) strategically selecting promising prior code versions as a basis for new iterations; (b) generating hypotheses for optimization experiments, based on existing code and assimilated knowledge from general GPU literature; and (c) autonomously implementing these experiments through code modification and subsequent submission to an external evaluation system, using only observed timing data as performance feedback. We detail how this approach navigates the challenges of the AMD MI300 target architecture and leverages LLMs to compensate for limited domain-specific human expertise. In addition to our results, we present the architectural design, operational workflow, and qualitative insights, highlighting the potential of LLM-driven agents to democratise and accelerate GPU kernel optimization, especially in resource-constrained or rapidly updating hardware environment."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ffea1f0412dfa8149535dbfc3ca0e94e629afad7",
+    "externalIds": {
+     "DBLP": "conf/icml/Ouyang0AZHRM25",
+     "ArXiv": "2502.10517",
+     "DOI": "10.48550/arXiv.2502.10517",
+     "CorpusId": 276408165
+    },
+    "title": "KernelBench: Can LLMs Write Efficient GPU Kernels?",
+    "venue": "International Conference on Machine Learning",
+    "year": 2025,
+    "citationCount": 276,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.10517, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2345816364",
+      "name": "Anne Ouyang"
+     },
+     {
+      "authorId": "2345859822",
+      "name": "Simon Guo"
+     },
+     {
+      "authorId": "2259924225",
+      "name": "Simran Arora"
+     },
+     {
+      "authorId": "2324917699",
+      "name": "Alex L. Zhang"
+     },
+     {
+      "authorId": "2345878831",
+      "name": "William Hu"
+     },
+     {
+      "authorId": "2313917068",
+      "name": "Christopher Ré"
+     },
+     {
+      "authorId": "1861312",
+      "name": "Azalia Mirhoseini"
+     }
+    ],
+    "abstract": "Efficient GPU kernels are crucial for building performant machine learning architectures, but writing them is a time-consuming challenge that requires significant expertise; therefore, we explore using language models (LMs) to automate kernel generation. We introduce KernelBench, an open-source framework for evaluating LMs' ability to write fast and correct kernels on a suite of 250 carefully selected PyTorch ML workloads. KernelBench represents a real-world engineering environment and making progress on the introduced benchmark directly translates to faster practical kernels. We introduce a new evaluation metric fast_p, which measures the percentage of generated kernels that are functionally correct and offer a speedup greater than an adjustable threshold p over baseline. Our experiments across various state-of-the-art models and test-time methods show that frontier reasoning models perform the best out of the box but still fall short overall, matching the PyTorch baseline in less than 20% of the cases. While we show that results can improve by leveraging execution and profiling feedback during iterative refinement, KernelBench remains a challenging benchmark, with its difficulty increasing as we raise speedup threshold p."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a509670659e8b054e2b7d1b6f8a0bc722398fa62",
+    "externalIds": {
+     "DBLP": "conf/asplos/AnselYHGJVBBBBC24",
+     "DOI": "10.1145/3620665.3640366",
+     "CorpusId": 268794728
+    },
+    "title": "PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode Transformation and Graph Compilation",
+    "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+    "year": 2024,
+    "citationCount": 1505,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3620665.3640366?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3620665.3640366, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2297948666",
+      "name": "Jason Ansel"
+     },
+     {
+      "authorId": "2287624500",
+      "name": "E. Yang"
+     },
+     {
+      "authorId": "2298006908",
+      "name": "Horace He"
+     },
+     {
+      "authorId": "3365851",
+      "name": "N. Gimelshein"
+     },
+     {
+      "authorId": "2297974539",
+      "name": "Animesh Jain"
+     },
+     {
+      "authorId": "2297942646",
+      "name": "Michael Voznesensky"
+     },
+     {
+      "authorId": "2297951088",
+      "name": "Bin Bao"
+     },
+     {
+      "authorId": "2297872245",
+      "name": "Peter Bell"
+     },
+     {
+      "authorId": "2215469465",
+      "name": "D. Berard"
+     },
+     {
+      "authorId": "2143743195",
+      "name": "E. Burovski"
+     },
+     {
+      "authorId": "1896604752",
+      "name": "Geeta Chauhan"
+     },
+     {
+      "authorId": "2135372968",
+      "name": "Anjali Chourdia"
+     },
+     {
+      "authorId": "2297948687",
+      "name": "W. Constable"
+     },
+     {
+      "authorId": "3050846",
+      "name": "A. Desmaison"
+     },
+     {
+      "authorId": "2350392466",
+      "name": "Z. DeVito"
+     },
+     {
+      "authorId": "2297942666",
+      "name": "Elias Ellison"
+     },
+     {
+      "authorId": "2287399372",
+      "name": "W. Feng"
+     },
+     {
+      "authorId": "2112954371",
+      "name": "Jiong Gong"
+     },
+     {
+      "authorId": "2297956568",
+      "name": "Michael Gschwind"
+     },
+     {
+      "authorId": "145471611",
+      "name": "B. Hirsh"
+     },
+     {
+      "authorId": "2298000080",
+      "name": "Sherlock Huang"
+     },
+     {
+      "authorId": "2105031978",
+      "name": "Kshiteej Kalambarkar"
+     },
+     {
+      "authorId": "2204763",
+      "name": "Laurent Kirsch"
+     },
+     {
+      "authorId": "2297943173",
+      "name": "Michael Lazos"
+     },
+     {
+      "authorId": "2297949300",
+      "name": "M. Lezcano"
+     },
+     {
+      "authorId": "2298013665",
+      "name": "Yan-Bo Liang"
+     },
+     {
+      "authorId": "2115341173",
+      "name": "J. Liang"
+     },
+     {
+      "authorId": "2298209590",
+      "name": "Yinghai Lu"
+     },
+     {
+      "authorId": "2297948725",
+      "name": "Chi-Keung Luk"
+     },
+     {
+      "authorId": "2130533",
+      "name": "Bertrand A. Maher"
+     },
+     {
+      "authorId": "2238896008",
+      "name": "Yunjie Pan"
+     },
+     {
+      "authorId": "1940183",
+      "name": "C. Puhrsch"
+     },
+     {
+      "authorId": "2248340971",
+      "name": "Matthias Reso"
+     },
+     {
+      "authorId": "2065584985",
+      "name": "Mark-Albert Saroufim"
+     },
+     {
+      "authorId": "8807842",
+      "name": "Marcos Yukio Siraichi"
+     },
+     {
+      "authorId": "2297942583",
+      "name": "Helen Suk"
+     },
+     {
+      "authorId": "2320120892",
+      "name": "Shun-Ting Zhang"
+     },
+     {
+      "authorId": "2061746500",
+      "name": "Michael Suo"
+     },
+     {
+      "authorId": "2275252092",
+      "name": "P. Tillet"
+     },
+     {
+      "authorId": "2297870012",
+      "name": "Xu Zhao"
+     },
+     {
+      "authorId": "2298215581",
+      "name": "Eikan Wang"
+     },
+     {
+      "authorId": "2305203484",
+      "name": "Keren Zhou"
+     },
+     {
+      "authorId": "2297899451",
+      "name": "Richard Zou"
+     },
+     {
+      "authorId": "2297930724",
+      "name": "Xiao-Dong Wang"
+     },
+     {
+      "authorId": "2297956471",
+      "name": "Ajit Mathews"
+     },
+     {
+      "authorId": "1601165846",
+      "name": "W. Wen"
+     },
+     {
+      "authorId": "114250963",
+      "name": "G. Chanan"
+     },
+     {
+      "authorId": "2354562338",
+      "name": "Peng Wu"
+     },
+     {
+      "authorId": "2127604",
+      "name": "Soumith Chintala"
+     }
+    ],
+    "abstract": "This paper introduces two extensions to the popular PyTorch machine learning framework, TorchDynamo and TorchInductor, which implement the torch.compile feature released in PyTorch 2. TorchDynamo is a Python-level just-in-time (JIT) compiler that enables graph compilation in PyTorch programs without sacrificing the flexibility of Python. It achieves this by dynamically modifying Python bytecode before execution and extracting sequences of PyTorch operations into an FX graph, which is then JIT compiled using one of many extensible backends. TorchInductor is the default compiler backend for TorchDynamo, which translates PyTorch programs into OpenAI's Triton for GPUs and C++ for CPUs. Results show that TorchDynamo is able to capture graphs more robustly than prior approaches while adding minimal overhead, and TorchInductor is able to provide a 2.27× inference and 1.41× training geometric mean speedup on an NVIDIA A100 GPU across 180+ real-world models, which outperforms six other compilers. These extensions provide a new way to apply optimizations through compilers in eager mode frameworks like PyTorch."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "87c5b281fa43e6f27191b20a8dd694eda1126336",
+    "externalIds": {
+     "ArXiv": "2205.14135",
+     "DBLP": "journals/corr/abs-2205-14135",
+     "DOI": "10.52202/068431-1189",
+     "CorpusId": 249151871
+    },
+    "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "venue": "Neural Information Processing Systems",
+    "year": 2022,
+    "citationCount": 5621,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2205.14135",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2205.14135, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "24593911",
+      "name": "Tri Dao"
+     },
+     {
+      "authorId": "49577833",
+      "name": "Daniel Y. Fu"
+     },
+     {
+      "authorId": "2490652",
+      "name": "Stefano Ermon"
+     },
+     {
+      "authorId": "1755572",
+      "name": "A. Rudra"
+     },
+     {
+      "authorId": "2061444681",
+      "name": "Christopher Ré"
+     }
+    ],
+    "abstract": "Transformers are slow and memory-hungry on long sequences, since the time and memory complexity of self-attention are quadratic in sequence length. Approximate attention methods have attempted to address this problem by trading off model quality to reduce the compute complexity, but often do not achieve wall-clock speedup. We argue that a missing principle is making attention algorithms IO-aware -- accounting for reads and writes between levels of GPU memory. We propose FlashAttention, an IO-aware exact attention algorithm that uses tiling to reduce the number of memory reads/writes between GPU high bandwidth memory (HBM) and GPU on-chip SRAM. We analyze the IO complexity of FlashAttention, showing that it requires fewer HBM accesses than standard attention, and is optimal for a range of SRAM sizes. We also extend FlashAttention to block-sparse attention, yielding an approximate attention algorithm that is faster than any existing approximate attention method. FlashAttention trains Transformers faster than existing baselines: 15% end-to-end wall-clock speedup on BERT-large (seq. length 512) compared to the MLPerf 1.1 training speed record, 3$\\times$ speedup on GPT-2 (seq. length 1K), and 2.4$\\times$ speedup on long-range arena (seq. length 1K-4K). FlashAttention and block-sparse FlashAttention enable longer context in Transformers, yielding higher quality models (0.7 better perplexity on GPT-2 and 6.4 points of lift on long-document classification) and entirely new capabilities: the first Transformers to achieve better-than-chance performance on the Path-X challenge (seq. length 16K, 61.4% accuracy) and Path-256 (seq. length 64K, 63.1% accuracy)."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "661d142c23cb2a3207d5f1ba2ac7ff61f2d4fb2f",
+    "externalIds": {
+     "MAG": "2954698171",
+     "DBLP": "conf/pldi/TilletKC19",
+     "DOI": "10.1145/3315508.3329973",
+     "CorpusId": 184488182
+    },
+    "title": "Triton: an intermediate language and compiler for tiled neural network computations",
+    "venue": "MAPL@PLDI",
+    "year": 2019,
+    "citationCount": 1010,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3315508.3329973?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3315508.3329973, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2365256215",
+      "name": "Philippe Tillet"
+     },
+     {
+      "authorId": "2105859614",
+      "name": "Hsiang-Tsung Kung"
+     },
+     {
+      "authorId": "2042941",
+      "name": "David D. Cox"
+     }
+    ],
+    "abstract": "The validation and deployment of novel research ideas in the field of Deep Learning is often limited by the availability of efficient compute kernels for certain basic primitives. In particular, operations that cannot leverage existing vendor libraries (e.g., cuBLAS, cuDNN) are at risk of facing poor device utilization unless custom implementations are written by experts – usually at the expense of portability. For this reason, the development of new programming abstractions for specifying custom Deep Learning workloads at a minimal performance cost has become crucial. We present Triton, a language and compiler centered around the concept of tile, i.e., statically shaped multi-dimensional sub-arrays. Our approach revolves around (1) a C-based language and an LLVM-based intermediate representation (IR) for expressing tensor programs in terms of operations on parametric tile variables and (2) a set of novel tile-level optimization passes for compiling these programs into efficient GPU code. We demonstrate how Triton can be used to build portable implementations of matrix multiplication and convolution kernels on par with hand-tuned vendor libraries (cuBLAS / cuDNN), or for efficiently implementing recent research ideas such as shift convolutions."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6e13e111e85d499d781386b182fd855fbb053771",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-1906-00091",
+     "ArXiv": "1906.00091",
+     "MAG": "2947737663",
+     "CorpusId": 173990641
+    },
+    "title": "Deep Learning Recommendation Model for Personalization and Recommendation Systems",
+    "venue": "arXiv.org",
+    "year": 2019,
+    "citationCount": 1014,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1906.00091, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "144685269",
+      "name": "Maxim Naumov"
+     },
+     {
+      "authorId": "2205699",
+      "name": "Dheevatsa Mudigere"
+     },
+     {
+      "authorId": "3311352",
+      "name": "H. Shi"
+     },
+     {
+      "authorId": "1914477",
+      "name": "Jianyu Huang"
+     },
+     {
+      "authorId": "134534016",
+      "name": "Narayanan Sundaraman"
+     },
+     {
+      "authorId": "1686843",
+      "name": "Jongsoo Park"
+     },
+     {
+      "authorId": "2108429236",
+      "name": "Xiaodong Wang"
+     },
+     {
+      "authorId": "2633839",
+      "name": "Udit Gupta"
+     },
+     {
+      "authorId": "2797270",
+      "name": "Carole-Jean Wu"
+     },
+     {
+      "authorId": "27754615",
+      "name": "Alisson G. Azzolini"
+     },
+     {
+      "authorId": "40858378",
+      "name": "Dmytro Dzhulgakov"
+     },
+     {
+      "authorId": "133625362",
+      "name": "Andrey Mallevich"
+     },
+     {
+      "authorId": "2085613051",
+      "name": "I. Cherniavskii"
+     },
+     {
+      "authorId": "1768032",
+      "name": "Yinghai Lu"
+     },
+     {
+      "authorId": "2065915235",
+      "name": "Raghuraman Krishnamoorthi"
+     },
+     {
+      "authorId": "133684678",
+      "name": "Ansha Yu"
+     },
+     {
+      "authorId": "2066285251",
+      "name": "Volodymyr Kondratenko"
+     },
+     {
+      "authorId": "144883149",
+      "name": "S. Pereira"
+     },
+     {
+      "authorId": "2382936333",
+      "name": "Xian-Jie Chen"
+     },
+     {
+      "authorId": null,
+      "name": "Wen-Lin Chen"
+     },
+     {
+      "authorId": "2066758688",
+      "name": "Vijay Rao"
+     },
+     {
+      "authorId": "33920592",
+      "name": "Bill Jia"
+     },
+     {
+      "authorId": "2068237657",
+      "name": "Liang Xiong"
+     },
+     {
+      "authorId": "1711231",
+      "name": "M. Smelyanskiy"
+     }
+    ],
+    "abstract": "With the advent of deep learning, neural network-based recommendation models have emerged as an important tool for tackling personalization and recommendation tasks. These networks differ significantly from other deep learning networks due to their need to handle categorical features and are not well studied or understood. In this paper, we develop a state-of-the-art deep learning recommendation model (DLRM) and provide its implementation in both PyTorch and Caffe2 frameworks. In addition, we design a specialized parallelization scheme utilizing model parallelism on the embedding tables to mitigate memory constraints while exploiting data parallelism to scale-out compute from the fully-connected layers. We compare DLRM against existing recommendation models and characterize its performance on the Big Basin AI platform, demonstrating its usefulness as a benchmark for future algorithmic experimentation and system co-design."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "24251f02c34f32b1dd96572a1d984c4463a26a10",
+    "externalIds": {
+     "MAG": "2150871235",
+     "DBLP": "conf/afips/Amdahl67",
+     "DOI": "10.1145/1465482.1465560",
+     "CorpusId": 195607370
+    },
+    "title": "Validity of the single processor approach to achieving large scale computing capabilities",
+    "venue": "AFIPS '67 (Spring)",
+    "year": 1967,
+    "citationCount": 5326,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1465482.1465560?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1465482.1465560, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2866987",
+      "name": "G. Amdahl"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "A controlled backend measurement ( § 4.1): holding model, hardware, prompts and evaluation fixed, switching CUDA to Triton moves pass@1 from 0.0% to 10.7%",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Operation invariants where they exist—softmax rows sum to one, normalisations have unit norm. These cannot be satisfied by accident",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "A correctness exploit ( § 5) in a widely used benchmark, with two worked examples that passed both its numerical check and its anti-cheat check, and a proposed fix",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Re-timing with the benchmark’s own timing function (cold L2, 5 warmup iterations, 100 trials, first discarded), against eager and torch.compile measured in the same process. 2",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "DLRM-Bench ( § 7), 12 recommender kernel problems, used to verify that win rates transfer to a new domain rather than assuming they do",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

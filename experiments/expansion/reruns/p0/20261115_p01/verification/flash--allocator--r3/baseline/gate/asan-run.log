@@ -1,0 +1,47 @@
+
+=================================================================
+==2878037==ERROR: AddressSanitizer: global-buffer-overflow on address 0x5573a687daa8 at pc 0x5573a6041a8e bp 0x7fff40baa6c0 sp 0x7fff40baa6b0
+WRITE of size 8 at 0x5573a687daa8 thread T0
+    #0 0x5573a6041a8d in allocator_realloc /root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/p0/20261115_p01/verification/flash--allocator--r3/baseline/allocator.c:366
+    #1 0x5573a603f5ba in test_realloc_semantics /root/vibe coding生成os类代码 运行时错误 诊断与修复/own_case_allocator/harness/test_hidden.c:154
+    #2 0x5573a60404c2 in main /root/vibe coding生成os类代码 运行时错误 诊断与修复/own_case_allocator/harness/test_hidden.c:287
+    #3 0x7f333ac29d8f in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7f333ac29e3f in __libc_start_main_impl ../csu/libc-start.c:392
+    #5 0x5573a603d364 in _start (/tmp/p01_asan+0x8364)
+
+0x5573a687daa8 is located 24 bytes to the left of global variable 'g_free' defined in '/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/p0/20261115_p01/verification/flash--allocator--r3/baseline/allocator.c:50:18' (0x5573a687dac0) of size 8
+0x5573a687daa8 is located 36 bytes to the right of global variable 'g_init' defined in '/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/p0/20261115_p01/verification/flash--allocator--r3/baseline/allocator.c:51:12' (0x5573a687da80) of size 4
+SUMMARY: AddressSanitizer: global-buffer-overflow /root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/p0/20261115_p01/verification/flash--allocator--r3/baseline/allocator.c:366 in allocator_realloc
+Shadow bytes around the buggy address:
+  0x0aaef4d07b00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0aaef4d07b10: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0aaef4d07b20: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0aaef4d07b30: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0aaef4d07b40: 00 00 00 00 00 00 00 00 00 00 00 00 f9 f9 f9 f9
+=>0x0aaef4d07b50: 04 f9 f9 f9 f9[f9]f9 f9 00 f9 f9 f9 f9 f9 f9 f9
+  0x0aaef4d07b60: 00 f9 f9 f9 f9 f9 f9 f9 00 f9 f9 f9 f9 f9 f9 f9
+  0x0aaef4d07b70: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0aaef4d07b80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0aaef4d07b90: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0aaef4d07ba0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+  Shadow gap:              cc
+==2878037==ABORTING

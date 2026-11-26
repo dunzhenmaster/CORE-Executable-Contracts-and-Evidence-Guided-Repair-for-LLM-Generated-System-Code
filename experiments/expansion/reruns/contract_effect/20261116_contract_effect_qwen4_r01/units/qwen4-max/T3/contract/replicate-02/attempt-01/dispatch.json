@@ -1,0 +1,44 @@
+{
+ "unit": "T3/contract/run2",
+ "session_id": "f4c6706e-2633-598e-a2bd-a99d1c1a8d42",
+ "mode": "agentic-session",
+ "model_key": "qmodel_latest",
+ "model_display": "Qwen4-Max",
+ "runtime_config": {
+  "type": "runtime-config",
+  "sessionId": "f4c6706e-2633-598e-a2bd-a99d1c1a8d42",
+  "model": "qmodel_latest",
+  "reasoningEffort": null,
+  "contextWindow": null,
+  "generation": null,
+  "timestamp": 1794808627510
+ },
+ "history": [
+  {
+   "unit": "T3/contract/run2",
+   "session_id": "f4c6706e-2633-598e-a2bd-a99d1c1a8d42",
+   "status": "dispatched",
+   "model_requested": "Qwen4-Max",
+   "model_key": "qmodel_latest",
+   "model_resolved": "qmodel_latest",
+   "reasoning_effort": null,
+   "dispatch": "create_chat_session/agentic-session",
+   "isolation_tier": "weak",
+   "ts_utc": "2026-11-16T05:57:12.330456+00:00",
+   "note": ""
+  },
+  {
+   "unit": "T3/contract/run2",
+   "session_id": "f4c6706e-2633-598e-a2bd-a99d1c1a8d42",
+   "status": "done",
+   "model_requested": "Qwen4-Max",
+   "model_key": "qmodel_latest",
+   "model_resolved": "qmodel_latest",
+   "reasoning_effort": null,
+   "dispatch": "create_chat_session/agentic-session",
+   "isolation_tier": "weak",
+   "ts_utc": "2026-11-16T05:58:39.190227+00:00",
+   "note": "self-reported VISIBLE TESTS PASSED; gate pending"
+  }
+ ]
+}

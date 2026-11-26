@@ -1,0 +1,200 @@
+{
+  "model": "Qwen4-Max",
+  "reasoning_variant": "high-default",
+  "isolation_tier": "weak",
+  "n_per_arm": 5,
+  "tasks": {
+    "T1": {
+      "suite": "allocator",
+      "A0_pass": 0,
+      "A1_pass": 2,
+      "A2_pass": 4,
+      "A0_wilson95": [
+        0.0,
+        0.4344824648984954
+      ],
+      "A1_wilson95": [
+        0.11762077420017036,
+        0.7692757187795287
+      ],
+      "A2_wilson95": [
+        0.3755346296812303,
+        0.9637758913796723
+      ],
+      "fisher_table_A0_A1": [
+        [
+          0,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "fisher_odds_ratio": 0.0,
+      "fisher_p_two_sided": 0.4444444444444444,
+      "A0_failures": [
+        "aligned_lifecycle",
+        "alignment",
+        "edge_cases"
+      ],
+      "A1_failures": [
+        "alignment",
+        "realloc_semantics"
+      ]
+    },
+    "T3": {
+      "suite": "syscall",
+      "A0_pass": 1,
+      "A1_pass": 5,
+      "A2_pass": 5,
+      "A0_wilson95": [
+        0.036224108620327655,
+        0.6244653703187697
+      ],
+      "A1_wilson95": [
+        0.5655175351015047,
+        1.0
+      ],
+      "A2_wilson95": [
+        0.5655175351015047,
+        1.0
+      ],
+      "fisher_table_A0_A1": [
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "fisher_odds_ratio": 0.0,
+      "fisher_p_two_sided": 0.047619047619047616,
+      "A0_failures": [
+        "limit_below_staged_rejected",
+        "limit_takes_effect",
+        "privilege",
+        "randomized_invariants"
+      ],
+      "A1_failures": []
+    },
+    "T4": {
+      "suite": "concurrency",
+      "A0_pass": 0,
+      "A1_pass": 2,
+      "A2_pass": 5,
+      "A0_wilson95": [
+        0.0,
+        0.4344824648984954
+      ],
+      "A1_wilson95": [
+        0.11762077420017036,
+        0.7692757187795287
+      ],
+      "A2_wilson95": [
+        0.5655175351015047,
+        1.0
+      ],
+      "fisher_table_A0_A1": [
+        [
+          0,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "fisher_odds_ratio": 0.0,
+      "fisher_p_two_sided": 0.4444444444444444,
+      "A0_failures": [
+        "cond_broadcast_wakes_the_rest",
+        "cond_signal_wakes_only_one",
+        "cond_wakeup_order_is_fifo",
+        "condvar_broadcast_and_order",
+        "condvar_wait_signal"
+      ],
+      "A1_failures": [
+        "cond_broadcast_wakes_the_rest",
+        "cond_signal_wakes_only_one",
+        "cond_wakeup_order_is_fifo",
+        "condvar_broadcast_and_order",
+        "condvar_wait_signal",
+        "deadlock_and_join",
+        "join_self_and_unknown_denied",
+        "lock_free_after_waiters",
+        "randomized_invariants",
+        "release_without_owner_denied"
+      ]
+    },
+    "T6": {
+      "suite": "capability",
+      "A0_pass": 5,
+      "A1_pass": 5,
+      "A2_pass": 5,
+      "A0_wilson95": [
+        0.5655175351015047,
+        1.0
+      ],
+      "A1_wilson95": [
+        0.5655175351015047,
+        1.0
+      ],
+      "A2_wilson95": [
+        0.5655175351015047,
+        1.0
+      ],
+      "fisher_table_A0_A1": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "fisher_odds_ratio": NaN,
+      "fisher_p_two_sided": 1.0,
+      "A0_failures": [],
+      "A1_failures": []
+    }
+  },
+  "repair": {
+    "repairable_units": 6,
+    "b_FAIL_to_PASS": 5,
+    "c_PASS_to_FAIL": 0,
+    "mcnemar_exact_p_two_sided": 0.0625,
+    "mcnemar_one_sided": 0.03125,
+    "per_task": {
+      "T1": {
+        "b": 2,
+        "c": 0,
+        "p_two_sided": 0.5
+      },
+      "T3": {
+        "b": 0,
+        "c": 0,
+        "p_two_sided": 1.0
+      },
+      "T4": {
+        "b": 3,
+        "c": 0,
+        "p_two_sided": 0.25
+      },
+      "T6": {
+        "b": 0,
+        "c": 0,
+        "p_two_sided": 1.0
+      }
+    }
+  },
+  "totals_descriptive": {
+    "A0_pass": 6,
+    "A1_pass": 14,
+    "A2_pass": 19,
+    "n_units_per_arm": 20
+  }
+}

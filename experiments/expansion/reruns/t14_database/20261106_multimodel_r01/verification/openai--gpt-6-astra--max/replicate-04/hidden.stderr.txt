@@ -1,0 +1,8 @@
+/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/t14_database/20261106_multimodel_r01/units/openai--gpt-6-astra--max/replicate-04/attempt-01/db.c: In function ‘recover’:
+/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/t14_database/20261106_multimodel_r01/units/openai--gpt-6-astra--max/replicate-04/attempt-01/db.c:187:38: warning: comparison is always false due to limited range of data type [-Wtype-limits]
+  187 |             if (bad || (uintmax_t)id > (uintmax_t)LONG_MAX ||
+      |                                      ^
+/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/t14_database/20261106_multimodel_r01/units/openai--gpt-6-astra--max/replicate-04/attempt-01/db.c: In function ‘db_commit’:
+/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/t14_database/20261106_multimodel_r01/units/openai--gpt-6-astra--max/replicate-04/attempt-01/db.c:389:31: warning: comparison is always false due to limited range of data type [-Wtype-limits]
+  389 |         (uintmax_t)s.sequence >= (uintmax_t)LONG_MAX)
+      |                               ^~

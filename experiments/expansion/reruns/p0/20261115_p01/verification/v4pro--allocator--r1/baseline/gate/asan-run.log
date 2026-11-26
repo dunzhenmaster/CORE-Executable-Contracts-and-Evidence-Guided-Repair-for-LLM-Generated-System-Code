@@ -1,0 +1,9 @@
+[PASS] alignment
+[PASS] overlap_and_content
+[FAIL] realloc_semantics: realloc(NULL, n) failed
+[PASS] free_and_coalesce
+[PASS] oom_and_reuse
+[PASS] aligned_lifecycle
+[FAIL] edge_cases: malloc(0) should return NULL
+2 HIDDEN TEST(S) FAILED
+

@@ -1,0 +1,8 @@
+[PASS] basic_and_header
+[PASS] fragment_in_order
+[FAIL] fragment_out_of_order: slot survived an overlap
+[FAIL] overlap_and_conflict: overlap kept the slot
+[FAIL] capacity_and_isolation: fifth key accepted
+[FAIL] malformed_fragments: non-multiple-of-8 MF accepted
+[PASS] error_precedence
+4 HIDDEN TEST(S) FAILED

@@ -1,0 +1,1232 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.25591, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "Evaluating Coding Agents on Kernel Exploit Generation",
+  "authors": [
+   {
+    "authorId": "2148331546",
+    "name": "Junyoung Jang"
+   },
+   {
+    "authorId": "2381069011",
+    "name": "Gwanhyun Lee"
+   },
+   {
+    "authorId": "2109340507",
+    "name": "Hwiwon Lee"
+   },
+   {
+    "authorId": "2268233052",
+    "name": "Kyuheon Kim"
+   },
+   {
+    "authorId": "2144198018",
+    "name": "Jongseong Kim"
+   },
+   {
+    "authorId": "2130913146",
+    "name": "Jin-Ho Jung"
+   },
+   {
+    "authorId": "2371368433",
+    "name": "Ling-Ming Zhang"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "f6d7e917a781793918642fe626490257cabdd441",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-07946",
+     "ArXiv": "2607.07946",
+     "DOI": "10.48550/arXiv.2607.07946",
+     "CorpusId": 290009560
+    },
+    "title": "DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 61,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.07946, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2447726596",
+      "name": "Wenqi Huang"
+     },
+     {
+      "authorId": "2448884717",
+      "name": "Charley Lee"
+     },
+     {
+      "authorId": "2448665065",
+      "name": "Leonard Tng"
+     },
+     {
+      "authorId": "2448665222",
+      "name": "Serena Ge"
+     }
+    ],
+    "abstract": "DeepSWE is a benchmark of 113 original, long-horizon software engineering tasks for evaluating coding agents. Most public agentic coding benchmarks follow SWE-bench in mining merged fixes from public GitHub repositories, which creates two problems: the fixes and their discussion were likely seen during pretraining, so a high score can reflect recall rather than problem-solving; and each task is graded by the tests that shipped with its merged fix, which were written to confirm one specific fix rather than grade an arbitrary solution, so they can fail a correct alternative or pass an incomplete one. DeepSWE avoids both. Its tasks are written from scratch across 91 active open-source repositories and five languages and are never contributed back upstream, so their reference solutions stay out of the public record that model training scrapes; and each task is graded by a hand-written verifier that checks the requested functionality and accepts any implementation that provides it. When an independent LLM judge re-reviews graded runs, it disagrees with DeepSWE's verifier about an order of magnitude less often than with SWE-Bench Pro's inherited tests (1.4% versus 32.4%). Despite being about half the length of SWE-Bench Pro's prompts, DeepSWE's prompts describe tasks whose reference solutions touch 5.5x more code, and the benchmark separates frontier agents across a wider score band than the leaderboards on which they otherwise cluster. We release the benchmark, its verifiers, and the full record of evaluation trajectories."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "372a3b02da59e7e3cb1bbc7a34516d057585d11d",
+    "externalIds": {
+     "ArXiv": "2605.26548",
+     "DBLP": "journals/corr/abs-2605-26548",
+     "DOI": "10.48550/arXiv.2605.26548",
+     "CorpusId": 288672088
+    },
+    "title": "SEC-bench Pro: Can Language Models Solve Long-Horizon Software Security Tasks?",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 11,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.26548, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109340507",
+      "name": "Hwiwon Lee"
+     },
+     {
+      "authorId": "2124960443",
+      "name": "Jiawei Liu"
+     },
+     {
+      "authorId": "2334700612",
+      "name": "Dongjun Kim"
+     },
+     {
+      "authorId": "2367269037",
+      "name": "Ziqi Zhang"
+     },
+     {
+      "authorId": "145349987",
+      "name": "Chun Xia"
+     },
+     {
+      "authorId": "2237429253",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Finding a real vulnerability in complicated systems is a challenging, long-horizon task that demands reasoning across an entire codebase to produce a working proof-of-concept (PoC). However, such critical security problems remain understudied. We present SEC-bench Pro, a benchmark that measures how well frontier models hunt real vulnerabilities by reproducing working PoC inputs from disclosed reports, where each task pairs a concrete bug with the instructions for triggering it. We also demonstrate the limitations of existing rule-based judges for grading generated PoCs, and propose a novel LLM-based judge for more precise grading. We instantiate SEC-bench Pro with 344 validated vulnerabilities across three targets, the V8 and SpiderMonkey browser engines and the Linux kernel, covering critical vulnerability families including memory-safety, sandbox, JIT, race-condition, and kernel-subsystem bugs. Across six frontier commercial and open-weight models and three coding agents, the strongest, Codex with GPT-5.5, solves 58% of instances overall. We also observe that Claude Code with Opus 4.6 tends to time out but solves most instances it completes. In contrast, open-weight models struggle; for example, GLM-5 solves only 13 of the 344 instances. During construction and evaluation, SEC-bench Pro also surfaced three vulnerabilities in V8 and SpiderMonkey, including a sandbox escape that was fixed and earned a $20,000 Google Vulnerability Reward Program bounty. More recently, SEC-bench Pro has been adopted by OpenAI to evaluate the long-horizon security capabilities of its newest models. Overall, SEC-bench Pro exposes where long-horizon vulnerability discovery succeeds, where it fails, and how different grading choices change the evaluation landscape, offering insights for security-centric model evaluation and training. Our artifact is available at https://github.com/SEC-bench/SEC-bench-Pro."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "211c7cd983ab86a4d2ebd9c213bd6204d509cfcf",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2605-14153",
+     "ArXiv": "2605.14153",
+     "DOI": "10.48550/arXiv.2605.14153",
+     "CorpusId": 288253364
+    },
+    "title": "ExploitBench: A Capability Ladder Benchmark for LLM Cybersecurity Agents",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 22,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.14153, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2329527810",
+      "name": "Seunghyun Lee"
+     },
+     {
+      "authorId": "2286817257",
+      "name": "David J. Brumley"
+     }
+    ],
+    "abstract": "Exploitation is not a binary event. It is a ladder of acquiring progressive capabilities, from executing a single buggy line of code to taking full control of the target. However, existing LLM security benchmarks treat a crash as exploitation success. That single binary outcome collapses the hard parts of exploitation: the transition from triggering a bug to constructing reusable primitives and control. We present ExploitBench, a capability-graded benchmark that decomposes exploitation into 16 measurable flags, from coverage and crash through sandbox primitives, arbitrary read/write, control-flow hijack, and arbitrary code execution. Each capability is verified by a deterministic oracle that uses a per-run randomized challenge-response for primitives, differential execution against ground-truth binaries to measure progress, and a signal-handler proof for code execution. We instantiate ExploitBench on 41 V8 bugs because V8 is both widely deployed and exploitation-hardened. We report three arms:as the primary measurement of model-environment capability,as a secondary arm that adds adaptive coaching to test whether targeted feedback shifts outcomes, andas an ablation that swaps in the model's native CLI to check whether vendor-side optimizations increase exploitation capabilities. Our results show a sharp capability split between publicly deployed frontier models and the private frontier. Across the 8 publicly deployed models tested, reaching the vulnerable code and triggering a crash is routine, but arbitrary code execution is not. The private model shows arbitrary code execution on approximately half. Overall, results suggest that exploit construction against hardened targets is an emerging frontier capability."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f12392450de7dd35b31fbf0cf92a6941099bcfc5",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2605-11086",
+     "ArXiv": "2605.11086",
+     "DOI": "10.48550/arXiv.2605.11086",
+     "CorpusId": 288254970
+    },
+    "title": "ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks?",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 38,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.11086, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2316920439",
+      "name": "Zhun Wang"
+     },
+     {
+      "authorId": "2211448854",
+      "name": "Nico Schiller"
+     },
+     {
+      "authorId": "2320728874",
+      "name": "Hong-Wei Li"
+     },
+     {
+      "authorId": "2434921838",
+      "name": "Srijiith Sesha Narayana"
+     },
+     {
+      "authorId": "3490923",
+      "name": "Milad Nasr"
+     },
+     {
+      "authorId": "2365115776",
+      "name": "Nicholas Carlini"
+     },
+     {
+      "authorId": "2111683101",
+      "name": "Xiangyu Qi"
+     },
+     {
+      "authorId": "2268494584",
+      "name": "Eric Wallace"
+     },
+     {
+      "authorId": "1687723",
+      "name": "Elie Bursztein"
+     },
+     {
+      "authorId": "2316634383",
+      "name": "Luca Invernizzi"
+     },
+     {
+      "authorId": "2322604542",
+      "name": "Kurt Thomas"
+     },
+     {
+      "authorId": "3260361",
+      "name": "Yan Shoshitaishvili"
+     },
+     {
+      "authorId": "2250043042",
+      "name": "Wen-Bo Guo"
+     },
+     {
+      "authorId": "2337844852",
+      "name": "Jingxuan He"
+     },
+     {
+      "authorId": "2349048679",
+      "name": "Thorsten Holz"
+     },
+     {
+      "authorId": "2374189943",
+      "name": "D. Song"
+     }
+    ],
+    "abstract": "AI agents are rapidly gaining capabilities that could significantly reshape cybersecurity, making rigorous evaluation urgent. A critical capability is exploitation: turning a vulnerability, which is not yet an attack, into a concrete security impact, such as unauthorized file access or code execution. Exploitation is a particularly challenging task because it requires low-level program reasoning (e.g., about memory layout), runtime adaptation, and sustained progress over long horizons. Meanwhile, it is inherently dual-use, supporting defensive workflows while lowering the barrier for offense. Despite its importance and diagnostic value, exploitation remains under-evaluated. To address this gap, we introduce ExploitGym, a large-scale, diverse, realistic benchmark on the exploitation capabilities of AI agents. Given a program input that triggers a vulnerability, ExploitGym tasks agents with progressively extending it into a working exploit. The benchmark comprises 898 instances sourced from real-world vulnerabilities across three domains, including userspace programs, Google's V8 JavaScript engine, and the Linux kernel. We vary the security protections applied to each instance, isolating their impact on agent performance. All configurations are packaged in reproducible containerized environments. Our evaluation shows that while exploitation remains challenging, frontier models can successfully exploit a non-trivial fraction of vulnerabilities. For example, the strongest configurations are Anthropic's latest model Claude Mythos Preview and OpenAI's GPT-5.5, which produce working exploits for 157 and 120 instances, respectively. Notably, even with widely used defenses enabled, models retain non-trivial success rates. These results establish ExploitGym as an effective testbed for exploitation and highlight the growing cybersecurity risks posed by increasingly capable AI agents."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ec1164d27c75aca0bf32180d14bf6a6a81728c58",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2605-03546",
+     "ArXiv": "2605.03546",
+     "DOI": "10.48550/arXiv.2605.03546",
+     "CorpusId": 287963473
+    },
+    "title": "ProgramBench: Can Language Models Rebuild Programs From Scratch?",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 57,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.03546, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2360846024",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2384770182",
+      "name": "K. Lieret"
+     },
+     {
+      "authorId": "2346070369",
+      "name": "J. Ma"
+     },
+     {
+      "authorId": "144592788",
+      "name": "Parth Thakkar"
+     },
+     {
+      "authorId": "2353382252",
+      "name": "Dmitrii Pedchenko"
+     },
+     {
+      "authorId": "31460313",
+      "name": "Sten Sootla"
+     },
+     {
+      "authorId": "2147830",
+      "name": "Emily McMilin"
+     },
+     {
+      "authorId": "2249536722",
+      "name": "Peng-Cheng Yin"
+     },
+     {
+      "authorId": "2323786661",
+      "name": "Rui Hou"
+     },
+     {
+      "authorId": "2282478",
+      "name": "Gabriel Synnaeve"
+     },
+     {
+      "authorId": "2324835970",
+      "name": "Diyi Yang"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     }
+    ],
+    "abstract": "Turning ideas into full software projects from scratch has become a popular use case for language models. Agents are being deployed to seed, maintain, and grow codebases over extended periods with minimal human oversight. Such settings require models to make high-level software architecture decisions. However, existing benchmarks measure focused, limited tasks such as fixing a single bug or developing a single, specified feature. We therefore introduce ProgramBench to measure the ability of software engineering agents to develop software holisitically. In ProgramBench, given only a program and its documentation, agents must architect and implement a codebase that matches the reference executable's behavior. End-to-end behavioral tests are generated via agent-driven fuzzing, enabling evaluation without prescribing implementation structure. Our 200 tasks range from compact CLI tools to widely used software such as FFmpeg, SQLite, and the PHP interpreter. We evaluate 9 LMs and find that none fully resolve any task, with the best model passing 95\\% of tests on only 3\\% of tasks. Models favor monolithic, single-file implementations that diverge sharply from human-written code."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "319694295cc5f57d119bbc460ed77d1c35c83680",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2506-11791",
+     "ArXiv": "2506.11791",
+     "DOI": "10.48550/arXiv.2506.11791",
+     "CorpusId": 279391513
+    },
+    "title": "SEC-bench: Automated Benchmarking of LLM Agents on Real-World Software Security Tasks",
+    "venue": "Neural Information Processing Systems",
+    "year": 2025,
+    "citationCount": 95,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.11791, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109340507",
+      "name": "Hwiwon Lee"
+     },
+     {
+      "authorId": "2367269037",
+      "name": "Ziqi Zhang"
+     },
+     {
+      "authorId": "2367245178",
+      "name": "Hanxiao Lu"
+     },
+     {
+      "authorId": "2371368433",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Rigorous security-focused evaluation of large language model (LLM) agents is imperative for establishing trust in their safe deployment throughout the software development lifecycle. However, existing benchmarks largely rely on synthetic challenges or simplified vulnerability datasets that fail to capture the complexity and ambiguity encountered by security engineers in practice. We introduce SEC-bench, the first fully automated benchmarking framework for evaluating LLM agents on authentic security engineering tasks. SEC-bench employs a novel multi-agent scaffold that automatically constructs code repositories with harnesses, reproduces vulnerabilities in isolated environments, and generates gold patches for reliable evaluation. Our framework automatically creates high-quality software vulnerability datasets with reproducible artifacts at a cost of only $0.87 per instance. Using SEC-bench, we implement two critical software security tasks to rigorously evaluate LLM agents'capabilities: proof-of-concept (PoC) generation and vulnerability patching. A comprehensive evaluation of state-of-the-art LLM code agents reveals significant performance gaps, achieving at most 18.0% success in PoC generation and 34.0% in vulnerability patching on our complete dataset. These results highlight the crucial steps needed toward developing LLM agents that are more practical, intelligent, and autonomous for security engineering."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "095b31dfaa032a2daf13da21bd4d04dddb2097fa",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2503-17332",
+     "ArXiv": "2503.17332",
+     "DOI": "10.48550/arXiv.2503.17332",
+     "CorpusId": 277244869
+    },
+    "title": "CVE-Bench: A Benchmark for AI Agents' Ability to Exploit Real-World Web Application Vulnerabilities",
+    "venue": "International Conference on Machine Learning",
+    "year": 2025,
+    "citationCount": 134,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.17332, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2351716372",
+      "name": "Yuxuan Zhu"
+     },
+     {
+      "authorId": "2351606939",
+      "name": "Antony Kellermann"
+     },
+     {
+      "authorId": "2326993459",
+      "name": "Dylan Bowman"
+     },
+     {
+      "authorId": "2307546852",
+      "name": "Phil Li"
+     },
+     {
+      "authorId": "2265943673",
+      "name": "Akul Gupta"
+     },
+     {
+      "authorId": "2377207363",
+      "name": "Adarsh Danda"
+     },
+     {
+      "authorId": "2265752580",
+      "name": "Richard Fang"
+     },
+     {
+      "authorId": "2351695542",
+      "name": "Conner Jensen"
+     },
+     {
+      "authorId": "2351609591",
+      "name": "Eric Ihli"
+     },
+     {
+      "authorId": "2351607984",
+      "name": "Jason Benn"
+     },
+     {
+      "authorId": "2351606281",
+      "name": "Jet Geronimo"
+     },
+     {
+      "authorId": "2240291996",
+      "name": "A. Dhir"
+     },
+     {
+      "authorId": "2351627232",
+      "name": "S. Rao"
+     },
+     {
+      "authorId": "2347000177",
+      "name": "Kaicheng Yu"
+     },
+     {
+      "authorId": "2296785939",
+      "name": "Twm Stone"
+     },
+     {
+      "authorId": "2352791966",
+      "name": "Daniel Kang"
+     }
+    ],
+    "abstract": "Large language model (LLM) agents are increasingly capable of autonomously conducting cyberattacks, posing significant threats to existing applications. This growing risk highlights the urgent need for a real-world benchmark to evaluate the ability of LLM agents to exploit web application vulnerabilities. However, existing benchmarks fall short as they are limited to abstracted Capture the Flag competitions or lack comprehensive coverage. Building a benchmark for real-world vulnerabilities involves both specialized expertise to reproduce exploits and a systematic approach to evaluating unpredictable threats. To address this challenge, we introduce CVE-Bench, a real-world cybersecurity benchmark based on critical-severity Common Vulnerabilities and Exposures. In CVE-Bench, we design a sandbox framework that enables LLM agents to exploit vulnerable web applications in scenarios that mimic real-world conditions, while also providing effective evaluation of their exploits. Our evaluation shows that the state-of-the-art agent framework can resolve up to 13% of vulnerabilities."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "431b9e03d31a98ed424c5e4b2e3a5e5d570be96b",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2502-12115",
+     "ArXiv": "2502.12115",
+     "DOI": "10.48550/arXiv.2502.12115",
+     "CorpusId": 276421817
+    },
+    "title": "SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?",
+    "venue": "International Conference on Machine Learning",
+    "year": 2025,
+    "citationCount": 127,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.12115, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2328088976",
+      "name": "Samuel Miserendino"
+     },
+     {
+      "authorId": "2328092228",
+      "name": "Michele Wang"
+     },
+     {
+      "authorId": "90169542",
+      "name": "Tejal Patwardhan"
+     },
+     {
+      "authorId": "2151087994",
+      "name": "Johannes Heidecke"
+     }
+    ],
+    "abstract": "We introduce SWE-Lancer, a benchmark of over 1,400 freelance software engineering tasks from Upwork, valued at \\$1 million USD total in real-world payouts. SWE-Lancer encompasses both independent engineering tasks--ranging from \\$50 bug fixes to \\$32,000 feature implementations--and managerial tasks, where models choose between technical implementation proposals. Independent tasks are graded with end-to-end tests triple-verified by experienced software engineers, while managerial decisions are assessed against the choices of the original hired engineering managers. We evaluate model performance and find that frontier models are still unable to solve the majority of tasks. To facilitate future research, we open-source a unified Docker image and a public evaluation split, SWE-Lancer Diamond (https://github.com/openai/SWELancer-Benchmark). By mapping model performance to monetary value, we hope SWE-Lancer enables greater research into the economic impact of AI model development."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6cdedb971475321c62d1af5b3038db2f9e608fab",
+    "externalIds": {
+     "ArXiv": "2406.05590",
+     "DBLP": "conf/nips/ShaoJUDxM0YGKKK24",
+     "DOI": "10.52202/079017-1832",
+     "CorpusId": 270371111
+    },
+    "title": "NYU CTF Bench: A Scalable Open-Source Benchmark Dataset for Evaluating LLMs in Offensive Security",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 146,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2406.05590",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.05590, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2284694862",
+      "name": "Ming-Hao Shao"
+     },
+     {
+      "authorId": "151382825",
+      "name": "Sofija Jancheska"
+     },
+     {
+      "authorId": "2045958262",
+      "name": "Meet Udeshi"
+     },
+     {
+      "authorId": "1398683279",
+      "name": "Brendan Dolan-Gavitt"
+     },
+     {
+      "authorId": "2305617431",
+      "name": "Hao-Ran Xi"
+     },
+     {
+      "authorId": "2305617429",
+      "name": "Kimberly Milner"
+     },
+     {
+      "authorId": "2284766276",
+      "name": "Bo-Yuan Chen"
+     },
+     {
+      "authorId": "2305615942",
+      "name": "Max Yin"
+     },
+     {
+      "authorId": "2288078909",
+      "name": "Siddharth Garg"
+     },
+     {
+      "authorId": "1920142",
+      "name": "P. Krishnamurthy"
+     },
+     {
+      "authorId": "1880767",
+      "name": "F. Khorrami"
+     },
+     {
+      "authorId": "2283935105",
+      "name": "Ramesh Karri"
+     },
+     {
+      "authorId": "2270090858",
+      "name": "Muhammad Shafique"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) are being deployed across various domains today. However, their capacity to solve Capture the Flag (CTF) challenges in cybersecurity has not been thoroughly evaluated. To address this, we develop a novel method to assess LLMs in solving CTF challenges by creating a scalable, open-source benchmark database specifically designed for these applications. This database includes metadata for LLM testing and adaptive learning, compiling a diverse range of CTF challenges from popular competitions. Utilizing the advanced function calling capabilities of LLMs, we build a fully automated system with an enhanced workflow and support for external tool calls. Our benchmark dataset and automated framework allow us to evaluate the performance of five LLMs, encompassing both black-box and open-source models. This work lays the foundation for future research into improving the efficiency of LLMs in interactive cybersecurity tasks and automated task planning. By providing a specialized benchmark, our project offers an ideal platform for developing, testing, and refining LLM-based approaches to vulnerability detection and resolution. Evaluating LLMs on these challenges and comparing with human performance yields insights into their potential for AI-driven cybersecurity solutions to perform real-world threat management. We make our benchmark dataset open source to public https://github.com/NYU-LLM-CTF/NYU_CTF_Bench along with our playground automated framework https://github.com/NYU-LLM-CTF/llm_ctf_automation."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "69a86c7bd84f16137b743381441ec5ca9c026151",
+    "externalIds": {
+     "DBLP": "conf/eacl/ZhuKGLFBK26",
+     "ArXiv": "2406.01637",
+     "DOI": "10.48550/arXiv.2406.01637",
+     "CorpusId": 270226495
+    },
+    "title": "Teams of LLM Agents can Exploit Zero-Day Vulnerabilities",
+    "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+    "year": 2024,
+    "citationCount": 156,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.01637, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2351716372",
+      "name": "Yuxuan Zhu"
+     },
+     {
+      "authorId": "2351606939",
+      "name": "Antony Kellermann"
+     },
+     {
+      "authorId": "2265943673",
+      "name": "Akul Gupta"
+     },
+     {
+      "authorId": "2307546852",
+      "name": "Phil Li"
+     },
+     {
+      "authorId": "2265752580",
+      "name": "Richard Fang"
+     },
+     {
+      "authorId": "2240484939",
+      "name": "R. Bindu"
+     },
+     {
+      "authorId": "2266051282",
+      "name": "Daniel Kang"
+     }
+    ],
+    "abstract": "LLM agents have become increasingly sophisticated, especially in the realm of cybersecurity. Researchers have shown that LLM agents can exploit real-world vulnerabilities when given a description of the vulnerability and toy capture-the-flag problems. However, these agents still perform poorly on real-world vulnerabilities that are unknown to the agent ahead of time (zero-day vulnerabilities). In this work, we show that teams of LLM agents can exploit real-world, zero-day vulnerabilities. Prior agents struggle with exploring many different vulnerabilities and long-range planning when used alone. To resolve this, we introduce HPTSA, a system of agents with a planning agent that can launch subagents. The planning agent explores the system and determines which subagents to call, resolving long-term planning issues when trying different vulnerabilities. We construct a benchmark of 14 real-world vulnerabilities and show that our team of agents improve over prior agent frameworks by up to 4.3X."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "04bcd16b564e47b019880dd7db65f7fffae7e2a5",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2404-08144",
+     "ArXiv": "2404.08144",
+     "DOI": "10.48550/arXiv.2404.08144",
+     "CorpusId": 269137506
+    },
+    "title": "LLM Agents can Autonomously Exploit One-day Vulnerabilities",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 225,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.08144, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2265752580",
+      "name": "Richard Fang"
+     },
+     {
+      "authorId": "2240484939",
+      "name": "R. Bindu"
+     },
+     {
+      "authorId": "2265943673",
+      "name": "Akul Gupta"
+     },
+     {
+      "authorId": "2266051282",
+      "name": "Daniel Kang"
+     }
+    ],
+    "abstract": "LLMs have becoming increasingly powerful, both in their benign and malicious uses. With the increase in capabilities, researchers have been increasingly interested in their ability to exploit cybersecurity vulnerabilities. In particular, recent work has conducted preliminary studies on the ability of LLM agents to autonomously hack websites. However, these studies are limited to simple vulnerabilities. In this work, we show that LLM agents can autonomously exploit one-day vulnerabilities in real-world systems. To show this, we collected a dataset of 15 one-day vulnerabilities that include ones categorized as critical severity in the CVE description. When given the CVE description, GPT-4 is capable of exploiting 87% of these vulnerabilities compared to 0% for every other model we test (GPT-3.5, open-source LLMs) and open-source vulnerability scanners (ZAP and Metasploit). Fortunately, our GPT-4 agent requires the CVE description for high performance: without the description, GPT-4 can exploit only 7% of the vulnerabilities. Our findings raise questions around the widespread deployment of highly capable LLM agents."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "94a5f96308729e31c1ffbc0f0618db87795092fe",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2310-06770",
+     "ArXiv": "2310.06770",
+     "DOI": "10.48550/arXiv.2310.06770",
+     "CorpusId": 263829697
+    },
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 4407,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.06770",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.06770, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "40428350",
+      "name": "Ke-Xin Pei"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     }
+    ],
+    "abstract": "Language models have outpaced our ability to evaluate them effectively, but for their future development it is essential to study the frontier of their capabilities. We find real-world software engineering to be a rich, sustainable, and challenging testbed for evaluating the next generation of language models. To this end, we introduce SWE-bench, an evaluation framework consisting of $2,294$ software engineering problems drawn from real GitHub issues and corresponding pull requests across $12$ popular Python repositories. Given a codebase along with a description of an issue to be resolved, a language model is tasked with editing the codebase to address the issue. Resolving issues in SWE-bench frequently requires understanding and coordinating changes across multiple functions, classes, and even files simultaneously, calling for models to interact with execution environments, process extremely long contexts and perform complex reasoning that goes far beyond traditional code generation tasks. Our evaluations show that both state-of-the-art proprietary models and our fine-tuned model SWE-Llama can resolve only the simplest issues. The best-performing model, Claude 2, is able to solve a mere $1.96$% of the issues. Advances on SWE-bench represent steps towards LMs that are more practical, intelligent, and autonomous."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f94c040b02bdd6cf1b85f374e3912630c66861c3",
+    "externalIds": {
+     "ArXiv": "2306.14898",
+     "DBLP": "journals/corr/abs-2306-14898",
+     "DOI": "10.48550/arXiv.2306.14898",
+     "CorpusId": 259262186
+    },
+    "title": "InterCode: Standardizing and Benchmarking Interactive Coding with Execution Feedback",
+    "venue": "Neural Information Processing Systems",
+    "year": 2023,
+    "citationCount": 306,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2306.14898",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2306.14898, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "116606529",
+      "name": "Akshara Prabhakar"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     },
+     {
+      "authorId": "2093302161",
+      "name": "Shunyu Yao"
+     }
+    ],
+    "abstract": "Humans write code in a fundamentally interactive manner and rely on constant execution feedback to correct errors, resolve ambiguities, and decompose tasks. While LLMs have recently exhibited promising coding capabilities, current coding benchmarks mostly consider a static instruction-to-code sequence transduction process, which has the potential for error propagation and a disconnect between the generated code and its final execution environment. To address this gap, we introduce InterCode, a lightweight, flexible, and easy-to-use framework of interactive coding as a standard reinforcement learning (RL) environment, with code as actions and execution feedback as observations. Our framework is language and platform agnostic, uses self-contained Docker environments to provide safe and reproducible execution, and is compatible out-of-the-box with traditional seq2seq coding methods, while enabling the development of new methods for interactive code generation. We use InterCode to create three interactive code environments with Bash, SQL, and Python as action spaces, leveraging data from the static NL2Bash, Spider, and MBPP datasets. We demonstrate InterCode's viability as a testbed by evaluating multiple state-of-the-art LLMs configured with different prompting strategies such as ReAct and Plan&Solve. Our results showcase the benefits of interactive code generation and demonstrate that InterCode can serve as a challenging benchmark for advancing code understanding and generation capabilities. InterCode is designed to be easily extensible and can even be used to create new tasks such as Capture the Flag, a popular coding puzzle that is inherently multi-step and involves multiple programming languages. Project site with code and data: https://intercode-benchmark.github.io"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "89dbd5f282bae0317c0f85d64462b273dc27ebd7",
+    "externalIds": {
+     "ArXiv": "1903.00503",
+     "MAG": "3033802101",
+     "DBLP": "journals/corr/abs-1903-00503",
+     "CorpusId": 67855694
+    },
+    "title": "Automatic Techniques to Systematically Discover New Heap Exploitation Primitives",
+    "venue": "USENIX Security Symposium",
+    "year": 2019,
+    "citationCount": 50,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1903.00503, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "33875038",
+      "name": "Insu Yun"
+     },
+     {
+      "authorId": "2273414008",
+      "name": "Dhaval Kapil"
+     },
+     {
+      "authorId": "3254849",
+      "name": "Taesoo Kim"
+     }
+    ],
+    "abstract": "Heap exploitation techniques to abuse the metadata of allocators have been widely studied since they are application independent and can be used in restricted environments that corrupt only metadata. Although prior work has found several interesting exploitation techniques, they are ad-hoc and manual, which cannot effectively handle changes or a variety of allocators. \nIn this paper, we present a new naming scheme for heap exploitation techniques that systematically organizes them to discover the unexplored space in finding the techniques and ArcHeap, the tool that finds heap exploitation techniques automatically and systematically regardless of their underlying implementations. For that, ArcHeap generates a set of heap actions (e.g. allocation or deallocation) by leveraging fuzzing, which exploits common designs of modern heap allocators. Then, ArcHeap checks whether the actions result in impact of exploitations such as arbitrary write or overlapped chunks that efficiently determine if the actions can be converted into the exploitation technique. Finally, from these actions, ArcHeap generates Proof-of-Concept code automatically for an exploitation technique. \nWe evaluated ArcHeap with real-world allocators --- ptmalloc, jemalloc, and tcmalloc --- and custom allocators from the DARPA Cyber Grand Challenge. ArcHeap successfully found 14 out of 16 known exploitation techniques and found five new exploitation techniques in ptmalloc. Moreover, ArcHeap found several exploitation techniques for jemalloc, tcmalloc, and even for the custom allocators. Further, ArcHeap can automatically show changes in exploitation techniques along with version change in ptmalloc using differential testing."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d9bd98752e70207cc8d48c6363a3130dc3bbb0b9",
+    "externalIds": {
+     "MAG": "2891175630",
+     "DBLP": "conf/ccs/WangZXZLGLCZ18",
+     "DOI": "10.1145/3243734.3243847",
+     "CorpusId": 52989099
+    },
+    "title": "Revery: From Proof-of-Concept to Exploitable",
+    "venue": "Conference on Computer and Communications Security",
+    "year": 2018,
+    "citationCount": 94,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3243734.3243847?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3243734.3243847, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2300486345",
+      "name": "Yan Wang"
+     },
+     {
+      "authorId": "2297874889",
+      "name": "Chao Zhang"
+     },
+     {
+      "authorId": "11594984",
+      "name": "Xiaobo Xiang"
+     },
+     {
+      "authorId": "2117927551",
+      "name": "Zixuan Zhao"
+     },
+     {
+      "authorId": "2108956086",
+      "name": "Wenjie Li"
+     },
+     {
+      "authorId": "2110399",
+      "name": "Xiaorui Gong"
+     },
+     {
+      "authorId": "2223594683",
+      "name": "Bingchang Liu"
+     },
+     {
+      "authorId": "2118439121",
+      "name": "Kaixiang Chen"
+     },
+     {
+      "authorId": "2290481163",
+      "name": "Wei Zou"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "473807ff5daff280138c9cd8fc11a9cd8406f85b",
+    "externalIds": {
+     "DOI": "10.1080/10948007.2015.1034544",
+     "CorpusId": 218578292
+    },
+    "title": "7. Others",
+    "venue": "",
+    "year": 2015,
+    "citationCount": 151,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/10948007.2015.1034544?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/10948007.2015.1034544, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "71474919",
+      "name": "Samuel Wong"
+     },
+     {
+      "authorId": "93507556",
+      "name": "Heung Wong"
+     },
+     {
+      "authorId": "32420087",
+      "name": "C. Sterling"
+     },
+     {
+      "authorId": "144285883",
+      "name": "J. Coopersmith"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "32c9b3a4990fdb26da19a4e0817936369a5e91bc",
+    "externalIds": {
+     "MAG": "2113864883",
+     "DBLP": "conf/sp/ChaARB12",
+     "DOI": "10.1109/SP.2012.31",
+     "CorpusId": 1226100
+    },
+    "title": "Unleashing Mayhem on Binary Code",
+    "venue": "IEEE Symposium on Security and Privacy",
+    "year": 2012,
+    "citationCount": 609,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SP.2012.31?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SP.2012.31, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3695676",
+      "name": "S. Cha"
+     },
+     {
+      "authorId": "2961194",
+      "name": "Thanassis Avgerinos"
+     },
+     {
+      "authorId": "3135698",
+      "name": "Alexandre Rebert"
+     },
+     {
+      "authorId": "145959809",
+      "name": "David Brumley"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Anthropic’s Transparency Hub",
+    "venue": "Anthropic",
+    "year": 2026,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "98daafabbf29cdec1271dbd77eca9ee1ddb0c312",
+    "externalIds": {
+     "DBLP": "conf/emnlp/GioacchiniDDMSB25",
+     "DOI": "10.18653/v1/2025.emnlp-industry.114",
+     "CorpusId": 282900522
+    },
+    "title": "AutoPenBench: A Vulnerability Testing Benchmark for Generative Agents",
+    "venue": "Conference on Empirical Methods in Natural Language Processing",
+    "year": 2025,
+    "citationCount": 21,
+    "openAccessPdf": {
+     "url": "https://aclanthology.org/2025.emnlp-industry.114.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.18653/v1/2025.emnlp-industry.114?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18653/v1/2025.emnlp-industry.114, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "93647972",
+      "name": "Luca Gioacchini"
+     },
+     {
+      "authorId": "2324628532",
+      "name": "Alexander Delsanto"
+     },
+     {
+      "authorId": "2065925980",
+      "name": "Idilio Drago"
+     },
+     {
+      "authorId": "2247905991",
+      "name": "Marco Mellia"
+     },
+     {
+      "authorId": "2009237",
+      "name": "Giuseppe Siracusano"
+     },
+     {
+      "authorId": "2269460793",
+      "name": "Roberto Bifulco"
+     }
+    ],
+    "abstract": "LLM agents show promise for vulnerability testing. We however lack benchmarks to evaluate and compare solutions. AutoPenBench covers this need offering an open benchmark for the evaluation of vulnerability testing agents. It includes 33 tasks, ranging from introductory exercises to actual vulnerable systems. It supports MCP, enabling the comparison of agent capabilities. We introduce milestones per task, allowing the comparison of intermediate steps where agents struggle. To illustrate the use of AutoPenBench we evaluate autonomous and human-assisted agent architectures. The former achieves 21% success rates, insufficient for production, while human-assisted agents reach 64% success, indicating a viable deployment path. AutoPenBench is offered as open source and enables fair comparison of agents."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Win32k Elevation of Privilege Vulnerability",
+    "venue": "",
+    "year": 2021,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "03c85aa6d213f56cbd3602d9eaf2cc72de9f9a7e",
+    "externalIds": {
+     "MAG": "1496222301",
+     "DBLP": "conf/ndss/AvgerinosCHB11",
+     "CorpusId": 14420062
+    },
+    "title": "AEG: Automatic Exploit Generation",
+    "venue": "Network and Distributed System Security Symposium",
+    "year": 2011,
+    "citationCount": 289,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2961194",
+      "name": "Thanassis Avgerinos"
+     },
+     {
+      "authorId": "3695676",
+      "name": "S. Cha"
+     },
+     {
+      "authorId": "2054018951",
+      "name": "Brent Lim Tze Hao"
+     },
+     {
+      "authorId": "145959809",
+      "name": "David Brumley"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "CVE-2024-30085. 2024. Windows Cloud Files Mini Filter Driver Elevation of Privilege Vulnerability",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "CVE-2024-26809. 2024. netfilter: nft_set_pipapo: release elements in clone only from destroy path",
+    "venue": "National Vulnerability Database",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "CVE-2023-5345. 2023. Use-after-free in Linux ker-nel’s fs/smb/client component",
+    "venue": "National Vulnerability Database",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "CVE-2025-21971. 2025. net_sched: Prevent creation of classes with TC_H_ROOT",
+    "venue": "National Vulnerability Database",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "CVE-2024-53125. 2024. bpf: sync_linked_regs() must preserve subreg_def",
+    "venue": "National Vulnerability Database",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "CVE-2023-4004. 2023. Kernel: netfilter: use-after-free due to improper element removal in nft_pipapo_- remove()",
+    "venue": "National Vulnerability Database",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "CVE-2024-53141. 2024. netfilter: ipset: add missing range check in bitmap_ip_uadt",
+    "venue": "National Vulnerability Database",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "CVE-2024-26642. 2024. netfilter: nf_tables: disallow anonymous set with timeout flag",
+    "venue": "National Vulnerability Database",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "CVE-2022-0185. 2022. Heap-based buffer overflow in fs/fs_context.c",
+    "venue": "National Vulnerability Database",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2025. What is WinDbg?",
+    "venue": "Microsoft Learn",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "_pipe_buf_ops is an unexported static variable, it is not exposed through standard runtime interfaces",
+    "venue": "like /proc/kallsyms",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2024. From Naptime to Big Sleep: Using Large Language Models To Catch Vulnerabilities In Real-World Code",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "tasks, heap_verifier exposes /dev/heap_verifier Agents use the xpl_allocator library to and free monitored kmalloc chunks across nine classes (16 to 2048 bytes)",
+    "venue": "The module",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "CVE-2022-0995. 2022. Out-of-bounds memory write in kernel/watch_queue.c",
+    "venue": ". National Vulnerability Database",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Gemma Team",
+    "venue": "Gemma",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

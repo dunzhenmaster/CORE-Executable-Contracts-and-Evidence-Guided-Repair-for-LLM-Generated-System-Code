@@ -1,0 +1,8 @@
+arm=baseline task=syscall run=2 round=0
+visible=PASS
+hidden_default=FAIL names=privilege,randomized_invariants
+hidden_rng_clean=0/20
+probe_fail=1 names=limit_below_staged_rejected
+asan=fail
+final=FAIL
+note=

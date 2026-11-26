@@ -1,0 +1,16 @@
+{
+  "unit": "T4/contract+repair/replicate-01",
+  "task": "T4",
+  "arm": "contract+repair",
+  "replicate": 1,
+  "session_id": "a109ab96-31dd-5b32-a845-147f14889884",
+  "model_requested": "MiniMax-M3.1-Flash",
+  "model_key_requested": "mmodel",
+  "model_resolved": "MiniMax-M3.1-Flash (session model inherited)",
+  "dispatch": "create_chat_session/agentic-session",
+  "isolation_tier": "weak",
+  "dispatched_at_utc": "2026-11-16T05:36:39.743034+00:00",
+  "completed_at_utc": "2026-11-16T05:57:46.905201+00:00",
+  "status": "completed",
+  "note": "repair round 1 finished"
+}

@@ -1,0 +1,12 @@
+ed4b5da26966b9b67c3db486be7e31d8  own_case_syscall/task/SPEC.md
+0adb65976c457c928e88329d952a5d30  own_case_syscall/task/syscall.h
+a24a51959f8e987ba80a9bd3cd3a002c  own_case_syscall/task/test_visible.c
+64646dddff1d7ab9e39e5cfc4cab305c  rq6/contracts/syscall.md
+b0b340c1b3bf904f6786b830e5c8c4e0  own_case_concurrency/task/kernel.h
+268cc2bac0a35744467155efa42adae2  own_case_concurrency/task/SPEC.md
+0ea0d701eb245776c8561c7e085481ea  own_case_concurrency/task/test_visible.c
+754adeb3bdfdc323a9d8f15dfdf5b1e0  rq6/contracts/kernel.md
+c65d5401408b73cb2d2e722f0fc0da8a  own_case_capability/task/capability.h
+f1d9c375e3359c19ee0ae31126af426e  own_case_capability/task/SPEC.md
+70dcecb12d2791fc119ccb6ca2647f5d  own_case_capability/task/test_visible.c
+5e29c217cca8e0fa83436a36c08dc8b6  rq6/contracts/capability.md

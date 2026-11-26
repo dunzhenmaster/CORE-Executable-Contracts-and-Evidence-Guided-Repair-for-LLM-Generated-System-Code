@@ -1,0 +1,16 @@
+{
+  "unit": "T1/contract/replicate-01",
+  "task": "T1",
+  "arm": "contract",
+  "replicate": 1,
+  "session_id": "63ec7692-bedb-55cb-a3ed-265727ab5c1a",
+  "model_requested": "MiniMax-M3.1-Flash",
+  "model_key_requested": "mmodel",
+  "model_resolved": "MiniMax-M3.1-Flash (session model inherited)",
+  "dispatch": "create_chat_session/agentic-session",
+  "isolation_tier": "weak",
+  "dispatched_at_utc": "2026-11-16T04:44:31.746710+00:00",
+  "completed_at_utc": "2026-11-16T04:44:31.746710+00:00",
+  "status": "done",
+  "note": ""
+}

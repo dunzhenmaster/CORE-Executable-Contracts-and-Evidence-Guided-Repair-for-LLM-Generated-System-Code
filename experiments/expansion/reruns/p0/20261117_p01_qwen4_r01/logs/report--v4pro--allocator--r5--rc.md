@@ -1,0 +1,1 @@
+The plain stress run passed all 40 seeds; the ASan/UBSan stress run is still going in the background (it's slow because my checker verifies every live byte after every operation). I'll finalize and clean up the scratch files as soon as it completes.

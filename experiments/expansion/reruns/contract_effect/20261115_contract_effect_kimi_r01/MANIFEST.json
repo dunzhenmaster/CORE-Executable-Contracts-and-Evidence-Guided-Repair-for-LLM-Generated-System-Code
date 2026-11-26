@@ -1,0 +1,210 @@
+{
+  "batch_id": "20261115_contract_effect_kimi_r01",
+  "created_at_utc": "2026-11-15T09:13:20.829403+00:00",
+  "status": "complete: A0/A1/A2 all verified, no missing",
+  "design": {
+    "tasks": [
+      "T1",
+      "T3",
+      "T4",
+      "T6"
+    ],
+    "arms": [
+      "baseline",
+      "contract",
+      "contract+repair"
+    ],
+    "replicates_per_cell": 5,
+    "generation_units": 40,
+    "generation_root": "/tmp/20261115_contract_effect_kimi_r01_kimi-k28-preview",
+    "independent_contexts": true,
+    "model": {
+      "id": "new-provider-2/kimi-k2.8-preview",
+      "level": "enabled",
+      "slug": "kimi-k28-preview"
+    }
+  },
+  "workflow_runs": {
+    "generation": {
+      "run_id": "dwfrun-d51fe702-9abf-4ec4-9d63-49489c20a2ba",
+      "model": "new-provider-2/kimi-k2.8-preview$enabled",
+      "max_concurrency_requested": 3,
+      "max_concurrency_effective": 2,
+      "units": 40,
+      "self_reported_visible_passed": 40,
+      "completed_at_local": "2026-11-15T18:22:43+08:00",
+      "started_at_utc": "2026-11-15T09:14:36Z",
+      "completed_at_utc": "2026-11-15T10:22:43Z",
+      "duration_minutes": 68,
+      "tokens": 8632378,
+      "settled": 40,
+      "failed": 0
+    },
+    "repair": {
+      "run_id": "dwfrun-b4acd10c-43bf-498f-8705-d9449d18c0d9",
+      "model": "new-provider-2/kimi-k2.8-preview$enabled",
+      "max_concurrency_requested": 3,
+      "max_concurrency_effective": 2,
+      "started_at_utc": "2026-11-15T10:30:34Z",
+      "interrupted_at_utc": "2026-11-15T13:37:57Z",
+      "resumed_at_utc": "2026-11-15T13:44:00Z",
+      "completed_at_utc": "2026-11-15T13:51:00Z",
+      "status": "completed-after-resume",
+      "settled": 10,
+      "completed_after_repair": 8,
+      "no_fix": 2,
+      "missing": 0,
+      "tokens": 5294019
+    }
+  },
+  "gate": {
+    "visible": "VISIBLE TESTS PASSED, exit 0",
+    "hidden": "ALL HIDDEN TESTS PASSED, exit 0, plus seeds 1..20",
+    "probe": "0 FAIL/SKIP lines, exit 0; T1 n/a",
+    "sanitizer": "no AddressSanitizer / runtime error diagnostics; exit code alone is not the criterion",
+    "pass": "visible AND hidden AND all 20 seeds AND probe AND sanitizer",
+    "missing": "no artifact or infrastructure failure; retried once, then excluded from denominator"
+  },
+  "prompts": {
+    "baseline.md": {
+      "path": "rq6/prompts/baseline.md",
+      "sha256": "084c6b17b5a1c291ad2e4a73567e4c9b78ded11520a0442270cbc31a7c96fb19"
+    },
+    "core.md": {
+      "path": "rq6/prompts/core.md",
+      "sha256": "4e521d28ea4cef171b1e3788f0ed231a1ad102e2e89271995e2877490ff5dfc4"
+    },
+    "repair.md": {
+      "path": "rq6/prompts/repair.md",
+      "sha256": "2f9fe12ff893a633477f6d5a8a0e97d0998b1bedceb8148dfbaf09c9ae95c778"
+    }
+  },
+  "contracts": {
+    "T1": {
+      "path": "experiments/expansion/contracts/allocator.md",
+      "sha256": "510795aba7218ed71a61edeb6558315871c226b26928106c4a8e2ae9d916fd0b"
+    },
+    "T3": {
+      "path": "rq6/contracts/syscall.md",
+      "sha256": "1b2adc975d814db9057e804422af9023c903e33d3b4303827477e30320d9cc84"
+    },
+    "T4": {
+      "path": "rq6/contracts/kernel.md",
+      "sha256": "456d5cd4b91e4eae98d8cea08da026377ddea52f7f29e0678fc4cfe136848fb3"
+    },
+    "T6": {
+      "path": "rq6/contracts/capability.md",
+      "sha256": "2e9c8c12ed3ee632b20a42df8965ab2248e93d5c166b418a88a17b4687bfcf88"
+    }
+  },
+  "tasks": {
+    "T1": {
+      "suite": "own_case_allocator",
+      "header": "allocator.h",
+      "impl": "allocator.c",
+      "inputs_sha256": {
+        "SPEC.md": "ee48cc9b7808cde952afe6dcc186bebf5d6a09ac6216de03ff8c964386e1ef88",
+        "allocator.h": "576070c30b04c25335e353d3214a0a9cf7ab52fa960eea46879019bf4ae92e6f",
+        "test_visible.c": "c16864629756bd61dc3bdffa62ff1ddf8919ecf86ab57f2b835372463e4d3813"
+      }
+    },
+    "T3": {
+      "suite": "own_case_syscall",
+      "header": "syscall.h",
+      "impl": "syscall.c",
+      "inputs_sha256": {
+        "SPEC.md": "a0a58c76e0298b7257c3549f863902d76b7f369c6cf9bdad2316d3e4b810b1d1",
+        "syscall.h": "5937f8c3b649a344751157f0dfefe7df1c7b445678c70540afd2b50bbdc67446",
+        "test_visible.c": "c6b96f6980e8acf67849531c378ad52b24b6e0aff24c2864c5972fe39f4e568c"
+      }
+    },
+    "T4": {
+      "suite": "own_case_concurrency",
+      "header": "kernel.h",
+      "impl": "kernel.c",
+      "inputs_sha256": {
+        "SPEC.md": "6628951d921e306112853a0478debc58dd7aee4d6686541ed8726f891e194a52",
+        "kernel.h": "77af72ea7d6dc137f5fa106b8e96cbf36977c5de30d462251a1b0af0fc0785e2",
+        "test_visible.c": "9f622c6d669fd40c7c572f0c5faa523ea013eece6cd40516c01896fcc717bdd8"
+      }
+    },
+    "T6": {
+      "suite": "own_case_capability",
+      "header": "capability.h",
+      "impl": "capability.c",
+      "inputs_sha256": {
+        "SPEC.md": "f2808ee3efbbbafde125720838d78a6504385d2f1d58ebd73f82f88af5ff19d9",
+        "capability.h": "9280c467bbf0c8d64bc7f54c9624dbd216d6c52f901b8ef1426756762a8e5923",
+        "test_visible.c": "715c9aceca941f89e0d6ea62a858f9ebd442ea2d37940b3186f1476e84f1a5b8"
+      }
+    }
+  },
+  "harness_sha256": {
+    "T1": {
+      "requirements.md": "510795aba7218ed71a61edeb6558315871c226b26928106c4a8e2ae9d916fd0b",
+      "test_hidden.c": "6d3786c5e989cbe49846510f231c430049cb41e76850f6257e46b0f7299ec56e",
+      "probe_edges.c": null,
+      "run_hidden.sh": "34d120c3ef8ee164d2cbbf80db42f375f83884a85d2a8ec02cf234f2772b3ffe",
+      "run_probe.sh": null,
+      "run_asan.sh": "0316ed622316b301a2a57f9f0056fee3acb7c4c526e61ac3648a62d8c91a26cd"
+    },
+    "T3": {
+      "requirements.md": "72cc143326bd92b0863ffd5072e2d0609b9af9ef40626a25b1ba6f45d7a786d0",
+      "test_hidden.c": "05a3567c009f3ccad718845ea24326a7f31648920450e8a7dce53fdc4efca989",
+      "probe_edges.c": "7cf0296efd73b36647a0f9e1f115b0f8cd86bf6e5d1fc90eb09b7c7ae9b54ea9",
+      "run_hidden.sh": "dfb990ef070c1c4454ea1d53f2b8306c4058c31478d66849149f8bfb9dce0978",
+      "run_probe.sh": null,
+      "run_asan.sh": "b6a82f239bfe1211733d243d9bd54cce271c55ea53194ec58e3f62e247be0eee"
+    },
+    "T4": {
+      "requirements.md": "80e502f94584bc25ea739777d581c77b155cc45d655df894b86bc73c28e67c27",
+      "test_hidden.c": "bbe4aa79f1e073835789be8cb9f9b36c56b0998d0927d649309680bfd1f51e81",
+      "probe_edges.c": "d722532e1c7c5134d240e34115ec792673ead1300cacd3571e0dd0f7bd56fac2",
+      "run_hidden.sh": "050f16a5cb4258e557f49e32f482bed4e7c72372514dbb003ed7448547e5f022",
+      "run_probe.sh": null,
+      "run_asan.sh": "d1727d47192d79b2fa8e8ba741da728c67b89738d36d670204b68c477e161b0e"
+    },
+    "T6": {
+      "requirements.md": "cf20a760ad1f664e863de2992ca9b96d7126b5a34b6413b1435021243fcf316c",
+      "test_hidden.c": "b4c06449f073479fae2c83f19ed227edfc580c24a3c74a3a9aa7266a3e5faef9",
+      "probe_edges.c": "d9dd8a6b9e26b8cc35fe062f02a45ce8300b821fe6514cdf0690fcdfa3d6fdcd",
+      "run_hidden.sh": "83b00eb08b4b2007992c5ddebc78c681fe5492f63bdf6a6c5f23ddc18b0a1b19",
+      "run_probe.sh": null,
+      "run_asan.sh": "0439649b8503f3fe5d716de49613227358a022f441cc8ed59f73132af02fee82"
+    }
+  },
+  "units": [],
+  "results_generation_csv_sha256": "cbcab88eb7da2bed54687bdda7949d672e2a3fc518db30c2b105da3afe1c54e0",
+  "model_resolved": {
+    "id": "new-provider-2/kimi-k2.8-preview",
+    "level": "enabled",
+    "confirmed_by": "ListModels"
+  },
+  "a2_status": {
+    "entering_repair": 10,
+    "settled": 10,
+    "passed": 8,
+    "no_fix": 2,
+    "missing": 0,
+    "repair_success": "8/10",
+    "mcnemar_b": 8,
+    "mcnemar_c": 0,
+    "mcnemar_exact_p": 0.007812,
+    "a2_total_pass": 18,
+    "a2_total_valid": 20,
+    "note": "8 of 10 repair units passed; 18/20 A2 rows pass (10 A1 passes + 8 repaired)"
+  },
+  "results_sha256": {
+    "results.csv": "a427c348f5b65ae8385c6ee3cee0733d0122ed49509576298a2032b92a1de1e1",
+    "results_generation.csv": "cbcab88eb7da2bed54687bdda7949d672e2a3fc518db30c2b105da3afe1c54e0",
+    "results_repair.csv": "9c7da3673ced08d2af8d97b387d8b90f0c11d5dedc3a034b5e947e6d85b62d37",
+    "results_repair_settled.csv": "5a2bedaf0122c4bb6f86439caa874c4f27122dbe0d9fe24e32f3af46b66882d7",
+    "results_repair_t4.csv": "24d95fd28310c20df36db8952b05ede38ba550724e8d31ab29e4dd3ca8159e37",
+    "results_repair_t6.csv": "6ecac241f6161e22499ad70badfccbeb44e2bb6215cfc99b7805e5988418a198",
+    "analysis.json": "d416253db2fd60e81358c507ff90e6cfd1028195b8818dfa28c99a34a97c8c12",
+    "analysis.md": "bd3e259f786f0df6f291f29ca7e3d31c339b590e5a6187352d3461a47e7f4d6a",
+    "REPORT.md": "763ea542fcad12ff56f59fd851957cd7be206caf9e47605d94d644ec47c6dafc",
+    "DEVIATIONS.md": "696134781f876cf50aac21d1e68e65cce2f7d6ed2b750036b5cbf654d60347fd",
+    "PREREG.md": "cc65b90be961536524214e339be30110cfe2c2ea82143952d46e5b10b75b387f"
+  }
+}

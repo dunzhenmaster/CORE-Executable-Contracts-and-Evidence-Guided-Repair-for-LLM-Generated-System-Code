@@ -1,0 +1,270 @@
+/*
+ * allocator.c - a small self-contained pool allocator.
+ *
+ * Bookkeeping rules (per SPEC):
+ *  - no system allocator, no threads, no signals/atomics,
+ *  - all metadata lives either inside the caller-provided pool
+ *    (as per-block headers) or in the fixed statics below.
+ *
+ * Layout of a block inside the pool:
+ *
+ *   +----------------+---------------------------+
+ *   | BlockHeader    | payload (size bytes)      |
+ *   +----------------+---------------------------+
+ *
+ * Free blocks live in a singly linked list kept sorted by address so
+ * that adjacent free blocks can be coalesced on free().
+ *
+ * aligned_alloc() over-allocates inside a normal block and writes, in
+ * the words immediately preceding the aligned payload:
+ *
+ *   [raw block pointer][ALIGNED_TAG][aligned payload]
+ *
+ * which lets free()/realloc() recognise aligned blocks and recover the
+ * real block header.
+ */
+
+#include "allocator.h"
+
+#include <stdint.h>
+#include <string.h>
+
+typedef union BlockHeader BlockHeader;
+
+union BlockHeader {
+    struct {
+        BlockHeader *next;  /* next block in the free list (when free) */
+        size_t       size;  /* usable payload bytes */
+        uintptr_t    magic; /* validity tag */
+    } s;
+    max_align_t a; /* force size/alignment to the strictest alignment */
+};
+
+#define HEADER_SIZE (sizeof(BlockHeader))
+#define ALIGN       (_Alignof(max_align_t))
+#define MAGIC       ((uintptr_t)0xA110CA7EDEADBEEFull)
+#define ALIGNED_TAG ((uintptr_t)0xA7A7A7A7A7A7A7A7ull)
+#define MIN_PAYLOAD 16u
+
+/* Fixed statics owned by the allocator. */
+static unsigned char *g_pool;      /* usable start of the pool */
+static size_t          g_pool_size;/* usable bytes in the pool */
+static BlockHeader    *g_free_list;/* address-sorted free list */
+
+static void header_init(BlockHeader *b, size_t size)
+{
+    memset(b, 0, HEADER_SIZE);
+    b->s.next = NULL;
+    b->s.size = size;
+    b->s.magic = MAGIC;
+}
+
+/* Is h a plausible live header inside our pool? */
+static int header_valid(const BlockHeader *h)
+{
+    uintptr_t u = (uintptr_t)h;
+    if (h == NULL)
+        return 0;
+    if (u < (uintptr_t)g_pool || u >= (uintptr_t)g_pool + g_pool_size)
+        return 0;
+    if ((u & (ALIGN - 1)) != 0)
+        return 0;
+    return h->s.magic == MAGIC && h->s.size <= g_pool_size;
+}
+
+/* Recover the block header for a pointer we returned earlier. */
+static BlockHeader *find_header(void *ptr)
+{
+    unsigned char *p = (unsigned char *)ptr;
+    if (ptr == NULL)
+        return NULL;
+
+    /* Aligned allocation? Tag sits right before the payload. */
+    if (*(uintptr_t *)(p - sizeof(uintptr_t)) == ALIGNED_TAG) {
+        BlockHeader *raw;
+        memcpy(&raw, p - 2 * sizeof(uintptr_t), sizeof(raw));
+        if (header_valid(raw))
+            return raw;
+    }
+
+    /* Plain allocation: header sits right before the payload. */
+    BlockHeader *h = (BlockHeader *)(p - HEADER_SIZE);
+    return header_valid(h) ? h : NULL;
+}
+
+void allocator_init(void *pool, size_t pool_bytes)
+{
+    uintptr_t p;
+    size_t loss;
+
+    g_pool = (unsigned char *)pool;
+    g_pool_size = pool_bytes;
+    g_free_list = NULL;
+
+    /* Align the usable pool start up to ALIGN; drop unusable head. */
+    p = (uintptr_t)g_pool;
+    loss = (size_t)(((p + ALIGN - 1) & ~(uintptr_t)(ALIGN - 1)) - p);
+    if (loss >= g_pool_size) {
+        g_pool_size = 0;
+        return;
+    }
+    g_pool += loss;
+    g_pool_size -= loss;
+
+    if (g_pool_size >= HEADER_SIZE + MIN_PAYLOAD) {
+        BlockHeader *b = (BlockHeader *)g_pool;
+        header_init(b, g_pool_size - HEADER_SIZE);
+        g_free_list = b;
+    }
+}
+
+void *allocator_malloc(size_t size)
+{
+    BlockHeader *prev = NULL;
+    BlockHeader *b;
+    size_t need;
+
+    if (size == 0)
+        size = 1;
+    if (size > SIZE_MAX - (ALIGN - 1))
+        return NULL;
+    need = (size + (ALIGN - 1)) & ~(size_t)(ALIGN - 1);
+
+    b = g_free_list;
+    while (b != NULL) {
+        if (b->s.size >= need) {
+            /* Unlink b from the free list. */
+            if (prev != NULL)
+                prev->s.next = b->s.next;
+            else
+                g_free_list = b->s.next;
+
+            /* Split the tail off if it can still hold a block. */
+            if (b->s.size - need >= HEADER_SIZE + MIN_PAYLOAD) {
+                BlockHeader *rest = (BlockHeader *)((unsigned char *)b +
+                                                    HEADER_SIZE + need);
+                header_init(rest, b->s.size - need - HEADER_SIZE);
+                rest->s.next = b->s.next;
+                if (prev != NULL)
+                    prev->s.next = rest;
+                else
+                    g_free_list = rest;
+                b->s.size = need;
+            }
+            b->s.next = NULL;
+            return (unsigned char *)b + HEADER_SIZE;
+        }
+        prev = b;
+        b = b->s.next;
+    }
+    return NULL;
+}
+
+void *allocator_aligned_alloc(size_t alignment, size_t size)
+{
+    unsigned char *aligned;
+    uintptr_t u, off;
+    void *raw;
+    size_t total;
+
+    if (size == 0)
+        return NULL;
+    /* Must be a power of two, and large enough for the tag + raw
+     * pointer stored in front of the aligned payload. */
+    if (alignment < 2 * sizeof(uintptr_t))
+        return NULL;
+    if ((alignment & (alignment - 1)) != 0)
+        return NULL;
+    if (alignment > g_pool_size)
+        return NULL;
+    if (size > SIZE_MAX - alignment)
+        return NULL;
+    if (size + alignment > SIZE_MAX - (2 * sizeof(uintptr_t) - 1))
+        return NULL;
+    total = size + alignment + 2 * sizeof(uintptr_t) - 1;
+
+    raw = allocator_malloc(total);
+    if (raw == NULL)
+        return NULL;
+
+    u = (uintptr_t)raw;
+    off = ((u + 2 * sizeof(uintptr_t) + (alignment - 1)) &
+           ~(uintptr_t)(alignment - 1)) - u;
+    aligned = (unsigned char *)raw + off;
+
+    /* Record [raw][TAG] immediately before the aligned payload. */
+    memcpy(aligned - 2 * sizeof(uintptr_t), &raw, sizeof(raw));
+    *(uintptr_t *)(aligned - sizeof(uintptr_t)) = ALIGNED_TAG;
+    return aligned;
+}
+
+void allocator_free(void *ptr)
+{
+    BlockHeader *h, *prev, *cur;
+
+    if (ptr == NULL)
+        return;
+    h = find_header(ptr);
+    if (h == NULL)
+        return; /* not a pointer this allocator returned */
+
+    /* Insert h into the address-sorted free list, coalescing. */
+    prev = NULL;
+    cur = g_free_list;
+    while (cur != NULL && (uintptr_t)cur < (uintptr_t)h) {
+        prev = cur;
+        cur = cur->s.next;
+    }
+
+    /* Coalesce with the successor. */
+    if (cur != NULL &&
+        (unsigned char *)h + HEADER_SIZE + h->s.size == (unsigned char *)cur) {
+        h->s.size += HEADER_SIZE + cur->s.size;
+        cur = cur->s.next;
+    }
+
+    /* Coalesce with the predecessor, or link h into the list. */
+    if (prev != NULL &&
+        (unsigned char *)prev + HEADER_SIZE + prev->s.size ==
+            (unsigned char *)h) {
+        prev->s.size += HEADER_SIZE + h->s.size;
+        /* prev already points at cur. */
+    } else {
+        h->s.next = cur;
+        if (prev != NULL)
+            prev->s.next = h;
+        else
+            g_free_list = h;
+    }
+}
+
+void *allocator_realloc(void *ptr, size_t new_size)
+{
+    BlockHeader *h;
+    size_t usable;
+    void *n;
+
+    if (ptr == NULL)
+        return allocator_malloc(new_size);
+    if (new_size == 0) {
+        allocator_free(ptr);
+        return NULL;
+    }
+
+    h = find_header(ptr);
+    if (h == NULL)
+        return NULL;
+
+    usable = h->s.size -
+             (size_t)((unsigned char *)ptr -
+                      ((unsigned char *)h + HEADER_SIZE));
+    if (new_size <= usable)
+        return ptr; /* fits already */
+
+    n = allocator_malloc(new_size);
+    if (n == NULL)
+        return NULL; /* old block untouched */
+    memcpy(n, ptr, usable);
+    allocator_free(ptr);
+    return n;
+}

@@ -1,0 +1,47 @@
+{
+  "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T1_allocator/replicate-01",
+  "impl": "allocator.c",
+  "impl_sha256": "74bb70b5840059657b0a0183e21705a13b618b363207be46a08b9d989b51a90b",
+  "visible": true,
+  "hidden_default": false,
+  "seed_scan": false,
+  "probe": null,
+  "probe_mode": "none",
+  "asan_clean": true,
+  "hidden_failures": [
+    "alignment",
+    "edge_cases"
+  ],
+  "probe_failures": [],
+  "seed_failures": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "seed_failure_names": [
+    "alignment",
+    "edge_cases"
+  ],
+  "seed_only_failures": false,
+  "compile_errors": {},
+  "notes": [],
+  "escaped": true,
+  "clean": false
+}

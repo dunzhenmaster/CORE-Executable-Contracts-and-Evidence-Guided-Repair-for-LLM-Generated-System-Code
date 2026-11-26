@@ -1,0 +1,7 @@
+[FAIL] priority_order: sched_run(1) did not stop after the last task exited
+[FAIL] sleep_timing: sched_run(1) did not stop when nothing was ready or sleeping
+[PASS] wake_and_lost_wakeup
+[FAIL] exit_and_capacity: sched_run advanced ticks with no live task
+[PASS] randomized_invariants
+[FAIL] long_run_and_edges: sched_run with no tasks did not report zero ticks
+4 HIDDEN TEST(S) FAILED

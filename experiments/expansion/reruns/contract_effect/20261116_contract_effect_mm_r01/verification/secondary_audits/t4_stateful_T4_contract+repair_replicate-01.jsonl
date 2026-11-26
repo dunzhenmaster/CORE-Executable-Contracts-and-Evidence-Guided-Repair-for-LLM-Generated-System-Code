@@ -1,0 +1,22 @@
+{"seed": 1, "violations": ["lock 0: handoff owner 0, contract requires 3", "lock 0: handoff owner 0, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 29}
+{"seed": 2, "violations": ["lock 0: handoff owner 1, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 28}
+{"seed": 3, "violations": ["lock 0: handoff owner 1, contract requires 3", "lock 0: handoff owner -1, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 28}
+{"seed": 4, "violations": ["lock 0: handoff owner 1, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 29}
+{"seed": 5, "violations": ["lock 0: handoff owner -1, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 34}
+{"seed": 6, "violations": ["lock 0: handoff owner 0, contract requires 3", "lock 0: handoff owner 0, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 34}
+{"seed": 7, "violations": ["lock 0: handoff owner 0, contract requires 3", "lock 0: handoff owner 0, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 33}
+{"seed": 8, "violations": ["lock 0: handoff owner 1, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 28}
+{"seed": 9, "violations": ["lock 0: handoff owner 1, contract requires 3", "lock 0: handoff owner -1, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 30}
+{"seed": 10, "violations": ["lock 0: handoff owner -1, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 34}
+{"seed": 11, "violations": ["lock 0: handoff owner 0, contract requires 3", "lock 0: handoff owner 0, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 32}
+{"seed": 12, "violations": ["lock 0: handoff owner -1, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 30}
+{"seed": 13, "violations": ["lock 0: handoff owner -1, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 31}
+{"seed": 14, "violations": ["lock 0: handoff owner 0, contract requires 3", "lock 0: handoff owner 0, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 29}
+{"seed": 15, "violations": ["lock 0: handoff owner 1, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 27}
+{"seed": 16, "violations": ["lock 0: handoff owner 1, contract requires 3", "lock 0: handoff owner -1, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 31}
+{"seed": 17, "violations": ["lock 0: handoff owner 0, contract requires 3", "lock 0: handoff owner 0, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 34}
+{"seed": 18, "violations": ["lock 0: handoff owner 1, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 29}
+{"seed": 19, "violations": ["lock 0: handoff owner -1, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 33}
+{"seed": 20, "violations": ["lock 0: handoff owner 0, contract requires 3", "lock 0: handoff owner 0, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 33}
+{"seed": 21, "violations": ["lock 0: handoff owner 0, contract requires 3", "lock 0: handoff owner 0, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 31}
+{"seed": 22, "violations": ["lock 0: handoff owner 1, contract requires 3", "lock 0: handoff owner -1, contract requires 3"], "steps": 28}

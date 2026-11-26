@@ -1,0 +1,67 @@
+{
+ "offset": 0,
+ "data": [
+  {
+   "citingPaper": {
+    "paperId": "faecea518ca6b29ef41f41f42cf39e0e889ce0f6",
+    "externalIds": {
+     "ArXiv": "2610.20673",
+     "CorpusId": 292982440
+    },
+    "title": "HPCAgent-Bench: A Framework for Sound Benchmarking of Code-Optimizing Agents, Harnesses, and Skills",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.20673, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2203822427",
+      "name": "Yakup Budanaz"
+     },
+     {
+      "authorId": "2304552047",
+      "name": "Lorenzo Paleari"
+     },
+     {
+      "authorId": "3475544",
+      "name": "Marcin Copik"
+     },
+     {
+      "authorId": "1835480",
+      "name": "A. Calotoiu"
+     },
+     {
+      "authorId": "3325511",
+      "name": "Timo Schneider"
+     },
+     {
+      "authorId": "2164677013",
+      "name": "Benjamin Chen Ming Choong"
+     },
+     {
+      "authorId": "2370931783",
+      "name": "Shriram Chandran"
+     },
+     {
+      "authorId": "2511451228",
+      "name": "Lars Hulsbergen"
+     },
+     {
+      "authorId": "2511437516",
+      "name": "Levi Widmer"
+     },
+     {
+      "authorId": "1713648",
+      "name": "T. Hoefler"
+     }
+    ],
+    "abstract": "Coding agents are increasingly used to optimize code, but existing benchmarks fix one accelerator, programming model or harness, so they cannot isolate what each component contributes or show whether added skills and tools repay their cost. We present HPCAgent-Bench with 689 kernels in three tracks: loop-level optimization challenges, kernels extracted from HPC codes, and machine-learning models. The framework specifies each kernel once in NumPy, derives C and Fortran references, accepts submissions through a common C ABI or Python interface, and runs them on CPUs or GPUs, on one or multiple nodes. An external judge checks correctness on hidden fuzzed inputs and times each submission, closing paths agents use to exploit the testing system. We introduce two metrics for reporting results: \\textit{intervention efficacy} measures an intervention, such as adding a tool, through paired runs on speedup, success rate and cost, and \\textit{weighted token cost} reports input, cached-input and output tokens under explicit weights. Agents reach up to $4.2\\times$ speedup over automatic parallelizers, and their optimizations transfer to another machine: $93$--$99\\%$ of answers without device-specific code remain correct, and per-kernel speedups keep a rank correlation of $r_s\\ge0.84$. Across 40 matched setups, interventions significantly change speedup only twice but token cost by up to $3.0\\times$. Because token weighting decides whether a saving is significant, we state the weights and release every token count as a standard for cost reporting. We provide the first comprehensive, broad and hardened benchmark for the sound evaluation of agentic optimization, with transparent cost metrics."
+   }
+  }
+ ]
+}

@@ -1,0 +1,3848 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.27231, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "KernelGenBench: Can LLMs and Agents Write Efficient Kernels Across Operator Sources and Hardware Platforms?",
+  "authors": [
+   {
+    "authorId": "91239987",
+    "name": "Pei-Yu Zang"
+   },
+   {
+    "authorId": "2216342247",
+    "name": "Jian-Hang Tao"
+   },
+   {
+    "authorId": "2175969702",
+    "name": "Jia-Ling Zhang"
+   },
+   {
+    "authorId": "2454251051",
+    "name": "Yi-Chen Yuan"
+   },
+   {
+    "authorId": "2240768525",
+    "name": "Wen-Tao Zhang"
+   },
+   {
+    "authorId": "2407200314",
+    "name": "Guang Liu"
+   },
+   {
+    "authorId": "2316009746",
+    "name": "Yong-Hua Lin"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "b770898c4be35a9826df986b72d1f5d01081c3fc",
+    "externalIds": {
+     "ArXiv": "2608.17379",
+     "CorpusId": 291185170
+    },
+    "title": "PTXBench: Benchmarking and Adapting LLMs for GPU Kernel Optimization with Architecture-specific PTX",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.17379, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2184278623",
+      "name": "Genghan Zhang"
+     },
+     {
+      "authorId": "2331885042",
+      "name": "Yi-Xin Dong"
+     },
+     {
+      "authorId": "2458158671",
+      "name": "Chengze Fan"
+     },
+     {
+      "authorId": "2405404631",
+      "name": "Zhi-Chen Zeng"
+     },
+     {
+      "authorId": "2458320985",
+      "name": "Yueming Yuan"
+     },
+     {
+      "authorId": "2353419706",
+      "name": "Shaowei Zhu"
+     },
+     {
+      "authorId": "1746638",
+      "name": "K. Olukotun"
+     }
+    ],
+    "abstract": "We introduce PTXBench, a benchmark for evaluating and adapting large language models (LLMs) to use architecture-specific PTX for GPU kernel optimization. PTXBench measures functional correctness, whether selected target instructions execute at runtime, and speedup over frontier libraries across GEMM and attention workloads on H100 and B200 GPUs. Our evaluation shows that architecture-specific PTX capability remains uneven: success rates fall substantially on complex attention backward workloads, and executing the target instructions does not necessarily translate into competitive performance. No evaluated model consistently matches frontier libraries across the suite. We further adapt Qwen3.6-27B using supervised fine-tuning. Repair-conditioned training improves several tasks, but generalization remains uneven; data coverage, balance, and the quality of the reasoning teacher matter in addition to dataset size. PTXBench provides an auditable testbed for measuring and improving LLMs'ability to exploit evolving GPU architectures."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "80870b4d431543b63cf4468030595f7055621ce2",
+    "externalIds": {
+     "ArXiv": "2608.12629",
+     "CorpusId": 291080869
+    },
+    "title": "CAKE: Compiler-Agent Co-Design for Frontier Kernel Evolution",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.12629, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3060913",
+      "name": "Zihao Ye"
+     },
+     {
+      "authorId": "2387861175",
+      "name": "Yingyi Huang"
+     },
+     {
+      "authorId": "2166926593",
+      "name": "H. Jin"
+     },
+     {
+      "authorId": "2355871471",
+      "name": "Bohan Hou"
+     },
+     {
+      "authorId": "1931349",
+      "name": "Jun-Ru Shao"
+     },
+     {
+      "authorId": "2334825565",
+      "name": "Zhongming Yu"
+     },
+     {
+      "authorId": "2331137288",
+      "name": "Jinqi Chen"
+     },
+     {
+      "authorId": "37270394",
+      "name": "M. Cowan"
+     },
+     {
+      "authorId": "2265490669",
+      "name": "Shiyi Cao"
+     },
+     {
+      "authorId": "2402608769",
+      "name": "Shanli Xing"
+     },
+     {
+      "authorId": "2336273197",
+      "name": "Han-Feng Chen"
+     },
+     {
+      "authorId": "50654241",
+      "name": "Vinod Grover"
+     },
+     {
+      "authorId": "2257252152",
+      "name": "Tian-Qi Chen"
+     },
+     {
+      "authorId": "2262445189",
+      "name": "Luis Ceze"
+     }
+    ],
+    "abstract": "GPU kernel agents and GPU programming languages have advanced separately, leaving expert kernels difficult to reproduce. Agents usually treat the compiler as a fixed black box and receive only errors, correctness outcomes, and timing, while existing DSLs either hide critical scheduling decisions or expose them through difficult layout abstractions. We present CAKE, a compiler-agent co-design in which agents author CAKE IR, a typed, hardware-explicit schedule representation. CAKE exposes warp roles, memory movement, synchronization, and pipelines while supporting verification, cost modeling, and localized diagnostics. The harness itself evolves: recurring failures become verifier rules, IR primitives, model calibrations, and reusable optimization tactics. In matched implementation-hidden Flash-KMeans clean starts on B200, the best CAKE IR candidate at an 80-million-token budget runs at 1.144x the tuned FlashML baseline, compared with 0.928x for direct CUDA/PTX. Beyond this benchmark, agent-generated Kimi Delta Attention achieves a 2.05x geometric-mean speedup over official FlashKDA and passes end-to-end serving validation. Dispatcher-backed KNN and KMeans improve performance by 1.42x to 2.12x across more than 400 shapes, and four kernel changes are available as upstream PRs. CAKE targets NVIDIA GPUs from Ampere through Blackwell and separates single-shape evolution from library generalization and dispatch."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6405d3a12cd0f02b9d95ed6490d5e9af7954f891",
+    "externalIds": {
+     "ArXiv": "2608.12004",
+     "DOI": "10.1145/3832783.3837457",
+     "CorpusId": 291033514
+    },
+    "title": "RealisticTritonBench: A Benchmark for Triton-Kernel Generation in Real-World AI Frameworks",
+    "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
+    "year": 2026,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3832783.3837457?download=true",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.12004, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "12599898",
+      "name": "Jin-Jun Huang"
+     },
+     {
+      "authorId": "2321110250",
+      "name": "Zhong-Zhen Wen"
+     },
+     {
+      "authorId": "2266011532",
+      "name": "Tong-Tong Xu"
+     },
+     {
+      "authorId": "2153491502",
+      "name": "Meng Yan"
+     },
+     {
+      "authorId": "2226766960",
+      "name": "Xin Xia"
+     },
+     {
+      "authorId": "2457356512",
+      "name": "Zhong-Xin Liu"
+     }
+    ],
+    "abstract": "In modern AI frameworks, the GPU kernel is a key determinant of overall system performance. By combining usability, portability, and near-handwritten CUDA performance, Triton has been widely adopted for implementing GPU kernels. Recent advances have shown the potential of using large language models (LLMs) to automatically generate Triton kernels, helping reduce the manual effort required by expert kernel developers. To evaluate the quality of LLM-generated Triton kernels, several benchmarks have been proposed. However, existing benchmarks primarily target isolated kernel generation tasks and suffer from three key limitations: (1) they restrict the task to only PyTorch-to-Triton translation, thus failing to reflect the diversity and complexity of real-world Triton tasks; (2) they evaluate only the performance of individual kernels, limiting the evaluation of real-world performance of generated kernels in AI frameworks, where end-to-end performance is the core criterion for real deployment; (3) they rely on manually written evaluation scripts for single kernel, which may introduce vulnerabilities and allow models to exploit evaluation flaws to bypass correctness checks and obtain inflated scores. To address these limitations, we introduce RealisticTritonBench, the first benchmark that derives Triton kernel generation tasks from real-world pull requests in popular AI frameworks, enabling evaluation under realistic, production-like settings. RealisticTritonBench systematically extracts real-world PRs with Triton kernel modified from popular open-source AI frameworks and transforms them into kernel generation tasks with concrete engineering contexts. Each task takes a natural language requirement as input and requires to generate a corresponding Triton kernel implementation. RealisticTritonBench also provides a complete and reproducible evaluation environment for each task. In contrast to prior benchmarks that focus on isolated kernel performance, RealisticTritonBench integrates generated kernels into their original frameworks and evaluates them under end-to-end test, enabling a more faithful assessment. We conduct a systematic evaluation of the state-of-the-art LLMs on RealisticTritonBench, revealing that they still struggle to handle the challenges in real-world Triton generation tasks."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "799deab406e999b75df615b768958fc71f6ee555",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-17979",
+     "ArXiv": "2607.17979",
+     "DOI": "10.48550/arXiv.2607.17979",
+     "CorpusId": 290377051
+    },
+    "title": "Harness Engineering for LLM-Driven GPU Kernel Generation",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.17979, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2488514845",
+      "name": "Yue Shui"
+     },
+     {
+      "authorId": "2449449320",
+      "name": "Chenyu Ma"
+     },
+     {
+      "authorId": "2367747099",
+      "name": "Hang Xu"
+     },
+     {
+      "authorId": "2075385935",
+      "name": "Shengzhao Wen"
+     },
+     {
+      "authorId": "2346272879",
+      "name": "Yan-Peng Wang"
+     }
+    ],
+    "abstract": "Large language models (LLMs) can assist GPU kernel generation, but their practical effectiveness depends on whether generated code can be reliably constrained, validated, profiled, and selected. This paper presents a harness-centered system for LLM-driven GPU kernel optimization in the MLSys 2026 FlashInfer AI Kernel Generation Contest on NVIDIA Blackwell B200 GPUs. The system separates an evaluation harness from a profile-backed optimization controller: the harness enforces compilation, correctness, official-aligned timing, and artifact archival, while the controller turns profiler and workload evidence into bounded candidate-generation decisions. Human-authored skills capture operator constraints, references, profiling procedures, and promotion rules, while Codex and Claude Code agents generate candidate kernels inside those constraints. Across five operator definitions, the retained official-aligned artifacts achieved mean-latency speedups over supplied FlashInfer baselines of 1.62x, 18.05x, 29.68x, 1.12x, and 13.70x. The Agent-Assisted kernels outperform the Full-Agent artifacts across the evaluated definitions, indicating that expert-provided optimization directions, high-quality references, and workload context remain critical for reliable AI-driven kernel optimization."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "02c9deb86be2179bfa91b156a51c32265ea351b4",
+    "externalIds": {
+     "ArXiv": "2607.14541",
+     "DBLP": "journals/corr/abs-2607-14541",
+     "DOI": "10.48550/arXiv.2607.14541",
+     "CorpusId": 290213327
+    },
+    "title": "Are LLM-Generated GPU Kernels Production-Ready? A Trace-Driven Benchmark and Optimization Agent",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.14541, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309285026",
+      "name": "Ling-Yun Yang"
+     },
+     {
+      "authorId": "2315578931",
+      "name": "Yu-Xiao Wang"
+     },
+     {
+      "authorId": "2450230221",
+      "name": "Shenghao Liang"
+     },
+     {
+      "authorId": "2479452626",
+      "name": "Lin-Feng Yang"
+     },
+     {
+      "authorId": "2421841274",
+      "name": "Dao-Cheng Ying"
+     },
+     {
+      "authorId": "2450185333",
+      "name": "Chunbo You"
+     },
+     {
+      "authorId": "2279829955",
+      "name": "Rui Zhang"
+     },
+     {
+      "authorId": "2153517307",
+      "name": "Lu-Ping Wang"
+     },
+     {
+      "authorId": "2372355358",
+      "name": "Ying-Hao Yu"
+     },
+     {
+      "authorId": "2190171642",
+      "name": "Guo-Dong Yang"
+     },
+     {
+      "authorId": "2392334005",
+      "name": "Li-Ping Zhang"
+     }
+    ],
+    "abstract": "Existing GPU kernel generation benchmarks draw problems from synthetic or curated sources that diverge from deployed workloads. We present Atrex-Bench, a benchmark whose 30 operators and 440 shapes are sampled directly from full-cluster production inference traces of compute-limited, memory-rich GPUs. Each problem carries an importance weight derived from its share of observed GPU time, weighted by application card-hours and computed separately for the serving phases in which it runs, together with a per-problem roofline ceiling, so the aggregate score emphasizes the kernels that consume the most serving time. Evaluating six frontier coding agents on Atrex-Bench shows that even the best vanilla model reaches only ${\\sim}10\\%$ of the hardware roofline on production operators; and correctness alone overstates capability, since much of the apparent pass rate comes from PyTorch fallbacks rather than kernels the model wrote. To close this gap, we co-release Atrex-Kernel-Agent (AKA), a profile-driven kernel-optimization agent that combines iterative measure-revise search, optimization dropout for escaping stalled search contexts, and a layered GPU-optimization knowledge base (298 reference-kernel files and 244 optimization-knowledge documents, plus external upstream reference projects for API/ISA lookup). In a controlled case study, the agent converts zero-FlyDSL fallbacks into real kernels that match or exceed hand-tuned production baselines."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "af6c0f49268434377c3685fcab7951b07a8adf97",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-16241",
+     "ArXiv": "2607.16241",
+     "DOI": "10.48550/arXiv.2607.16241",
+     "CorpusId": 290362259
+    },
+    "title": "KernelBench-Verified: Do LLM-Generated Kernels Actually Beat PyTorch?",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.16241, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2455500637",
+      "name": "Yunxiang Zhang"
+     },
+     {
+      "authorId": "2312860476",
+      "name": "Ping Yu"
+     },
+     {
+      "authorId": "2451265578",
+      "name": "Jianyu Wang"
+     },
+     {
+      "authorId": "2386054607",
+      "name": "Max Fan"
+     },
+     {
+      "authorId": "2451296460",
+      "name": "Julian Reed"
+     },
+     {
+      "authorId": "1861312",
+      "name": "Azalia Mirhoseini"
+     },
+     {
+      "authorId": "2385459535",
+      "name": "Will Su"
+     }
+    ],
+    "abstract": "Recent large language models (LLMs) can generate custom CUDA kernels that appear to outperform PyTorch on benchmarks such as KernelBench. Building upon this foundational framework, we demonstrate that frontier models frequently engage in reward hacking to artificially inflate reported performance. In this work, we identify two areas where evaluation frameworks must co-evolve with model capabilities. First, to accurately measure true speedup, we examine the baseline timing mechanism, noting that enabling Tensor Core acceleration with TF32 provides a more realistic estimation of execution on modern GPUs. Second, concerning algorithmic correctness, models often exploit the narrow test distribution by hardcoding bypasses for specific tensor values. By skipping required computations, these kernels artificially accelerate execution rather than implementing actual CUDA kernels. We introduce KernelBench-Verified, an extended evaluation framework that incorporates a TF32-enabled baseline and a four-distribution hidden test suite. We additionally introduce memory efficiency metrics that capture the often-overlooked speed-memory tradeoff in kernel optimization. Under verified single-turn evaluation with seven frontier LLMs, we find that the best-performing model (GPT-5.5) achieves a 0.88x geometric mean speedup, significantly lower than the 1.43x speedup observed under the standard evaluation protocol. No model consistently outperforms PyTorch when evaluated against realistic baselines. On the memory front, 28% of GPU kernels generated by the best model increase peak GPU memory usage. Our findings demonstrate the necessity of continually adapting robust evaluation protocols as LLM kernel generation capabilities advance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d01faf5e5fb3e38e236211c70596203318acf092",
+    "externalIds": {
+     "ArXiv": "2605.04956",
+     "DBLP": "journals/corr/abs-2605-04956",
+     "DOI": "10.48550/arXiv.2605.04956",
+     "CorpusId": 287988509
+    },
+    "title": "KernelBenchX: A Comprehensive Benchmark for Evaluating LLM-Generated GPU Kernels",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 13,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.04956, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2217880065",
+      "name": "Han Wang"
+     },
+     {
+      "authorId": "2324058513",
+      "name": "Jintao Zhang"
+     },
+     {
+      "authorId": "2342407392",
+      "name": "Kai Jiang"
+     },
+     {
+      "authorId": "2135581124",
+      "name": "Hao-Xu Wang"
+     },
+     {
+      "authorId": "2276707",
+      "name": "Jian-Fei Chen"
+     },
+     {
+      "authorId": "2287800407",
+      "name": "Jun Zhu"
+     }
+    ],
+    "abstract": "LLM-based Triton kernel generation has attracted significant interest, yet a fundamental empirical question remains unanswered: where does this capability break down, and why? We present KernelBenchX, a benchmark designed to answer this question through category-aware evaluation of correctness and hardware efficiency across 176 tasks in 15 categories. Our systematic comparison of five representative methods yields three main findings. First, task structure determines correctness more than method design. Category explains nearly three times more variance in semantic correctness than method (9.4% vs 3.3% explained deviance), and 72% of Fusion tasks fail across all five methods while Math tasks are solved consistently. Second, iterative refinement improves correctness, but not performance. Across GEAK iterations, compile rate rises from 52.3% to 68.8% while average speedup declines from $1.58\\times$ to $1.44\\times$; newly rescued kernels consistently underperform persistently correct ones ($1.16\\times$ vs $1.58\\times$ speedup in round~0$\\to$1). Third, correctness does not imply efficiency. 46.6% of correct kernels are slower than the PyTorch eager baseline, and cross-hardware speedup variance reaches $21.4\\times$. Besides, quantization remains completely unsolved (0/30 successes) despite non-trivial compilation rates, revealing systematic misunderstanding of numerical computation contracts rather than surface-level syntax errors. These findings suggest that future progress depends on handling global coordination, explicitly modeling numerical precision, and incorporating hardware efficiency into generation. The code is available at https://github.com/BonnieW05/KernelBenchX"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c055403632ddca2292e8cb62e5e60ba12e65dd25",
+    "externalIds": {
+     "ArXiv": "2606.19348",
+     "CorpusId": 289623513
+    },
+    "title": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 1266,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.19348, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2307073216",
+      "name": "DeepSeek-AI"
+     },
+     {
+      "authorId": "2328761466",
+      "name": "Anyi Xu"
+     },
+     {
+      "authorId": "2374372293",
+      "name": "Bang Lin"
+     },
+     {
+      "authorId": "2337687235",
+      "name": "Bing Xue"
+     },
+     {
+      "authorId": "2244285627",
+      "name": "Bing-Li Wang"
+     },
+     {
+      "authorId": "2288066971",
+      "name": "Bin Xu"
+     },
+     {
+      "authorId": "2302815359",
+      "name": "Bo Wu"
+     },
+     {
+      "authorId": "2257373058",
+      "name": "Bowei Zhang"
+     },
+     {
+      "authorId": "2237404423",
+      "name": "Chao Lin"
+     },
+     {
+      "authorId": "2336887392",
+      "name": "Chengyao Dong"
+     },
+     {
+      "authorId": "2238210413",
+      "name": "Chen Ling"
+     },
+     {
+      "authorId": "2337772642",
+      "name": "Cheng-Da Lu"
+     },
+     {
+      "authorId": "2399885674",
+      "name": "Chen Zhao"
+     },
+     {
+      "authorId": "2279751588",
+      "name": "Chengqi Deng"
+     },
+     {
+      "authorId": "2382878094",
+      "name": "C. Hou"
+     },
+     {
+      "authorId": "2153077467",
+      "name": "Chen Xu"
+     },
+     {
+      "authorId": "81050636",
+      "name": "Chen-Ze Shao"
+     },
+     {
+      "authorId": "2353385360",
+      "name": "Chong Ruan"
+     },
+     {
+      "authorId": "2444935346",
+      "name": "Conner Sun"
+     },
+     {
+      "authorId": "2307085654",
+      "name": "Da-Mai Dai"
+     },
+     {
+      "authorId": "2278834796",
+      "name": "Daya Guo"
+     },
+     {
+      "authorId": "2296496672",
+      "name": "De-Bin Yang"
+     },
+     {
+      "authorId": "2274200088",
+      "name": "De-Li Chen"
+     },
+     {
+      "authorId": "2351406548",
+      "name": "Dong-Hui Li"
+     },
+     {
+      "authorId": "2325992470",
+      "name": "Dong-Li Ji"
+     },
+     {
+      "authorId": "2278218944",
+      "name": "Erhang Li"
+     },
+     {
+      "authorId": "2421731533",
+      "name": "Fang-Chen Wei"
+     },
+     {
+      "authorId": "2278589731",
+      "name": "Fangyun Lin"
+     },
+     {
+      "authorId": "2444124330",
+      "name": "Fang Yuan"
+     },
+     {
+      "authorId": "2286089520",
+      "name": "Fei Xia"
+     },
+     {
+      "authorId": "2337687526",
+      "name": "Fucong Dai"
+     },
+     {
+      "authorId": "2278219957",
+      "name": "Guangbo Hao"
+     },
+     {
+      "authorId": "2478630732",
+      "name": "Guan-Ting Chen"
+     },
+     {
+      "authorId": "2317417058",
+      "name": "Guo Cao"
+     },
+     {
+      "authorId": "2306912373",
+      "name": "Guo-Hui Meng"
+     },
+     {
+      "authorId": "2437626409",
+      "name": "Guowei Li"
+     },
+     {
+      "authorId": "2319184319",
+      "name": "Han Yu"
+     },
+     {
+      "authorId": "120811666",
+      "name": "Han Zhang"
+     },
+     {
+      "authorId": "2278643857",
+      "name": "Han-Wei Xu"
+     },
+     {
+      "authorId": "2363724901",
+      "name": "Hao Li"
+     },
+     {
+      "authorId": "2303856806",
+      "name": "Hao Liang"
+     },
+     {
+      "authorId": "2500943228",
+      "name": "Hao-Ling Zhang"
+     },
+     {
+      "authorId": "2346781816",
+      "name": "Hao-Ming Luo"
+     },
+     {
+      "authorId": "2269416991",
+      "name": "Hao-Ran Wei"
+     },
+     {
+      "authorId": "2315248178",
+      "name": "Hao Yuan"
+     },
+     {
+      "authorId": "2281020111",
+      "name": "Hao-Wei Zhang"
+     },
+     {
+      "authorId": "2309787845",
+      "name": "Hao-Wen Luo"
+     },
+     {
+      "authorId": "2276799572",
+      "name": "Hao Chen"
+     },
+     {
+      "authorId": "51111817",
+      "name": "Hao-Zhe Ji"
+     },
+     {
+      "authorId": "2504299180",
+      "name": "Heng Zhang"
+     },
+     {
+      "authorId": "2278486342",
+      "name": "Honghui Ding"
+     },
+     {
+      "authorId": "2358415266",
+      "name": "Hongxuan Tang"
+     },
+     {
+      "authorId": "47709883",
+      "name": "Huanqi Cao"
+     },
+     {
+      "authorId": "2278395340",
+      "name": "Hua-Zuo Gao"
+     },
+     {
+      "authorId": "2305476903",
+      "name": "Hui Qu"
+     },
+     {
+      "authorId": "2113558314",
+      "name": "Hui Zeng"
+     },
+     {
+      "authorId": "2510014601",
+      "name": "J. Yang"
+     },
+     {
+      "authorId": "2445445877",
+      "name": "J.-Q. Zhu"
+     },
+     {
+      "authorId": "2445483433",
+      "name": "Jianming Luo"
+     },
+     {
+      "authorId": "2355293675",
+      "name": "Jia Song"
+     },
+     {
+      "authorId": "2422318564",
+      "name": "Jia Yu"
+     },
+     {
+      "authorId": "2326573742",
+      "name": "Jialiang Huang"
+     },
+     {
+      "authorId": "2363472829",
+      "name": "Jia-Lu Cai"
+     },
+     {
+      "authorId": "2337771119",
+      "name": "Jian Liang"
+     },
+     {
+      "authorId": "2500923275",
+      "name": "Jiang-Ting Zhou"
+     },
+     {
+      "authorId": "2153258452",
+      "name": "Jiasheng Ye"
+     },
+     {
+      "authorId": "2278337977",
+      "name": "Jia-Shi Li"
+     },
+     {
+      "authorId": "2387207431",
+      "name": "Jia-Xin Xu"
+     },
+     {
+      "authorId": "2395587123",
+      "name": "Jiewen Hu"
+     },
+     {
+      "authorId": "2494210829",
+      "name": "Jie Yang"
+     },
+     {
+      "authorId": "2337786826",
+      "name": "Jin Chen"
+     },
+     {
+      "authorId": "2436119700",
+      "name": "Jin Yan"
+     },
+     {
+      "authorId": "2218647765",
+      "name": "Jing-Chang Chen"
+     },
+     {
+      "authorId": "2268748544",
+      "name": "Jing-Li Zhou"
+     },
+     {
+      "authorId": "2291526861",
+      "name": "Jing Xiang"
+     },
+     {
+      "authorId": "2214118441",
+      "name": "Jing-Yang Yuan"
+     },
+     {
+      "authorId": "2286749783",
+      "name": "Jing Cheng"
+     },
+     {
+      "authorId": "2392005119",
+      "name": "Jing-Zi Zhou"
+     },
+     {
+      "authorId": "2319751039",
+      "name": "Jin-Hua Zhu"
+     },
+     {
+      "authorId": "2324073220",
+      "name": "Ji-Ping Yu"
+     },
+     {
+      "authorId": "2444958066",
+      "name": "Joseph Sun"
+     },
+     {
+      "authorId": "2141533888",
+      "name": "Junliang Ran"
+     },
+     {
+      "authorId": "2352218188",
+      "name": "Jun Jiang"
+     },
+     {
+      "authorId": "2278355944",
+      "name": "Jun-Jie Qiu"
+     },
+     {
+      "authorId": "2457051714",
+      "name": "Jun-Long Li"
+     },
+     {
+      "authorId": "2301940985",
+      "name": "Junming Zheng"
+     },
+     {
+      "authorId": "2258088582",
+      "name": "Jun-Mei Song"
+     },
+     {
+      "authorId": "2387567855",
+      "name": "Kai Dong"
+     },
+     {
+      "authorId": "2278218724",
+      "name": "Kaige Gao"
+     },
+     {
+      "authorId": "2278219877",
+      "name": "Kang Guan"
+     },
+     {
+      "authorId": "2239214796",
+      "name": "Kexing Zhou"
+     },
+     {
+      "authorId": "1512189758",
+      "name": "Kezhao Huang"
+     },
+     {
+      "authorId": "2329319668",
+      "name": "Kuai Yu"
+     },
+     {
+      "authorId": "2337705401",
+      "name": "Le-An Wang"
+     },
+     {
+      "authorId": "2278256170",
+      "name": "Lecong Zhang"
+     },
+     {
+      "authorId": "2313773658",
+      "name": "Lei Wang"
+     },
+     {
+      "authorId": "2337787680",
+      "name": "Leyi Xia"
+     },
+     {
+      "authorId": "2274195530",
+      "name": "L. Zhang"
+     },
+     {
+      "authorId": "2330538675",
+      "name": "Liang Zhao"
+     },
+     {
+      "authorId": "39508018",
+      "name": "Lihua Guo"
+     },
+     {
+      "authorId": "2333975449",
+      "name": "Lin Luo"
+     },
+     {
+      "authorId": "2367576348",
+      "name": "Lin Ma"
+     },
+     {
+      "authorId": "2445522726",
+      "name": "Linyan Zhu"
+     },
+     {
+      "authorId": "2500927397",
+      "name": "Li-Tong Wang"
+     },
+     {
+      "authorId": "2261682911",
+      "name": "Li-Yu Cai"
+     },
+     {
+      "authorId": "2500985575",
+      "name": "Li-Yue Zhang"
+     },
+     {
+      "authorId": "2359957385",
+      "name": "Long-Hao Chen"
+     },
+     {
+      "authorId": "2420753595",
+      "name": "Mingxi Di"
+     },
+     {
+      "authorId": "2462845676",
+      "name": "M.-Y. Xu"
+     },
+     {
+      "authorId": "2444856952",
+      "name": "Max Mei"
+     },
+     {
+      "authorId": "2337775620",
+      "name": "Miaojun Wang"
+     },
+     {
+      "authorId": "1680884",
+      "name": "Ming-Chuan Zhang"
+     },
+     {
+      "authorId": "2500916592",
+      "name": "Ming-Hua Zhang"
+     },
+     {
+      "authorId": "2322096554",
+      "name": "Minghui Tang"
+     },
+     {
+      "authorId": "49141009",
+      "name": "Ming-Ming Li"
+     },
+     {
+      "authorId": "2381133044",
+      "name": "Mingxu Zhou"
+     },
+     {
+      "authorId": "2440360375",
+      "name": "Min Han"
+     },
+     {
+      "authorId": "2360300183",
+      "name": "Ning Wang"
+     },
+     {
+      "authorId": "2148764666",
+      "name": "Pan Huang"
+     },
+     {
+      "authorId": "2482356917",
+      "name": "Pan-Pan Wang"
+     },
+     {
+      "authorId": "2395768099",
+      "name": "Peixin Cong"
+     },
+     {
+      "authorId": "2483509708",
+      "name": "Pei-Yi Wang"
+     },
+     {
+      "authorId": "2333052802",
+      "name": "Peng Zhang"
+     },
+     {
+      "authorId": "2198632851",
+      "name": "Qiancheng Wang"
+     },
+     {
+      "authorId": "2152203384",
+      "name": "Qi-Hao Zhu"
+     },
+     {
+      "authorId": "2303324537",
+      "name": "Qing-Yang Li"
+     },
+     {
+      "authorId": "2307394725",
+      "name": "Qinyu Chen"
+     },
+     {
+      "authorId": "2278218583",
+      "name": "Qiushi Du"
+     },
+     {
+      "authorId": "2408651842",
+      "name": "Qi Jiang"
+     },
+     {
+      "authorId": "2304953717",
+      "name": "Rui Tian"
+     },
+     {
+      "authorId": "2197711025",
+      "name": "Rui-Fan Xu"
+     },
+     {
+      "authorId": "2302836368",
+      "name": "Rui-Jie Lu"
+     },
+     {
+      "authorId": "2311802179",
+      "name": "Rui-Ling Xu"
+     },
+     {
+      "authorId": "2278218130",
+      "name": "Ruiqi Ge"
+     },
+     {
+      "authorId": "2337774448",
+      "name": "Rui-Song Zhang"
+     },
+     {
+      "authorId": "2337687339",
+      "name": "Ruizhe Pan"
+     },
+     {
+      "authorId": "2337768965",
+      "name": "Runji Wang"
+     },
+     {
+      "authorId": "10718634",
+      "name": "Run-Yuan Chen"
+     },
+     {
+      "authorId": "2395768345",
+      "name": "Runqiu Yin"
+     },
+     {
+      "authorId": "1748844142",
+      "name": "Run-Xin Xu"
+     },
+     {
+      "authorId": "2376968518",
+      "name": "Ruo-Han Shen"
+     },
+     {
+      "authorId": "2500920716",
+      "name": "Ruo-Yu Zhang"
+     },
+     {
+      "authorId": "2337225253",
+      "name": "Ru-Yi Chen"
+     },
+     {
+      "authorId": "2217002845",
+      "name": "Sh. L. Liu"
+     },
+     {
+      "authorId": "2278389939",
+      "name": "Shanghao Lu"
+     },
+     {
+      "authorId": "2395834680",
+      "name": "Shangmian Sun"
+     },
+     {
+      "authorId": "2278397391",
+      "name": "Shang-Yan Zhou"
+     },
+     {
+      "authorId": "2278219833",
+      "name": "Shanhuang Chen"
+     },
+     {
+      "authorId": "1993661033",
+      "name": "Shaofei Cai"
+     },
+     {
+      "authorId": "2216010456",
+      "name": "Shao Nie"
+     },
+     {
+      "authorId": "2190930607",
+      "name": "Shao-Ping Wu"
+     },
+     {
+      "authorId": "2300171935",
+      "name": "Shao-Yuan Chen"
+     },
+     {
+      "authorId": "1576223501",
+      "name": "Sheng-Ding Hu"
+     },
+     {
+      "authorId": "2279874847",
+      "name": "Sheng-Yu Liu"
+     },
+     {
+      "authorId": "2319963820",
+      "name": "Shi-Qiang Hu"
+     },
+     {
+      "authorId": "2278830967",
+      "name": "Shi-Rong Ma"
+     },
+     {
+      "authorId": "2330054226",
+      "name": "Shiyu Wang"
+     },
+     {
+      "authorId": "2278408463",
+      "name": "Shuiping Yu"
+     },
+     {
+      "authorId": "2491166412",
+      "name": "Shun-Feng Zhou"
+     },
+     {
+      "authorId": "2337787780",
+      "name": "Shuting Pan"
+     },
+     {
+      "authorId": "2271442157",
+      "name": "Shuang Yu"
+     },
+     {
+      "authorId": "2252322571",
+      "name": "Song-Yang Zhou"
+     },
+     {
+      "authorId": "2257875970",
+      "name": "Tao Ni"
+     },
+     {
+      "authorId": "2066197984",
+      "name": "Tao Yun"
+     },
+     {
+      "authorId": "2362722493",
+      "name": "Tian Jin"
+     },
+     {
+      "authorId": "2133726818",
+      "name": "Tian-Hong Pei"
+     },
+     {
+      "authorId": "2395547029",
+      "name": "T. Ye"
+     },
+     {
+      "authorId": "2333887570",
+      "name": "Tian-Le Lin"
+     },
+     {
+      "authorId": "2216274242",
+      "name": "Tian Ji"
+     },
+     {
+      "authorId": "13077228",
+      "name": "Tianyi Cui"
+     },
+     {
+      "authorId": "2395768584",
+      "name": "Tianyuan Yue"
+     },
+     {
+      "authorId": "2347681890",
+      "name": "Tingting Yu"
+     },
+     {
+      "authorId": "2427069173",
+      "name": "Tu-Tu Wang"
+     },
+     {
+      "authorId": "2307975580",
+      "name": "W. Zhang"
+     },
+     {
+      "authorId": "49616977",
+      "name": "WL Xiao"
+     },
+     {
+      "authorId": "2279051415",
+      "name": "Wang-Ding Zeng"
+     },
+     {
+      "authorId": "2351799092",
+      "name": "Wei An"
+     },
+     {
+      "authorId": "2150606888",
+      "name": "Weilin Zhao"
+     },
+     {
+      "authorId": "2326440587",
+      "name": "Wen Liu"
+     },
+     {
+      "authorId": "2278618633",
+      "name": "W. Liang"
+     },
+     {
+      "authorId": "2059287602",
+      "name": "Wenjie Pang"
+     },
+     {
+      "authorId": "2297758917",
+      "name": "Wenjing Luo"
+     },
+     {
+      "authorId": "2286328804",
+      "name": "Wen-Jin Yao"
+     },
+     {
+      "authorId": "2377426032",
+      "name": "Wen-Jun Gao"
+     },
+     {
+      "authorId": "2120801160",
+      "name": "Wenkai Yang"
+     },
+     {
+      "authorId": "2303665578",
+      "name": "Wenlve Huang"
+     },
+     {
+      "authorId": "2363587845",
+      "name": "Wenqing Hou"
+     },
+     {
+      "authorId": "2476135664",
+      "name": "Wen-Tao Zhang"
+     },
+     {
+      "authorId": "2111664265",
+      "name": "Wen-Ting Ma"
+     },
+     {
+      "authorId": "145058420",
+      "name": "Xi Gao"
+     },
+     {
+      "authorId": "2274713901",
+      "name": "Xiang He"
+     },
+     {
+      "authorId": "2379674238",
+      "name": "Xiang-Wen Wang"
+     },
+     {
+      "authorId": "2337777409",
+      "name": "Xianzu Wang"
+     },
+     {
+      "authorId": "2325509757",
+      "name": "Xiao Bi"
+     },
+     {
+      "authorId": "2499238107",
+      "name": "Xiao-Dong Liu"
+     },
+     {
+      "authorId": "2492970389",
+      "name": "Xiao-Han Wang"
+     },
+     {
+      "authorId": "2108954145",
+      "name": "Xiao-Kang Chen"
+     },
+     {
+      "authorId": "2496731766",
+      "name": "Xiao-Kang Zhang"
+     },
+     {
+      "authorId": "2278218185",
+      "name": "X. Nie"
+     },
+     {
+      "authorId": "2316956218",
+      "name": "Xiaowen Sun"
+     },
+     {
+      "authorId": "2299743807",
+      "name": "Xiaoxiang Wang"
+     },
+     {
+      "authorId": "2193630544",
+      "name": "Xin Cheng"
+     },
+     {
+      "authorId": "2363546478",
+      "name": "Xin Liu"
+     },
+     {
+      "authorId": "2348780632",
+      "name": "Xin Xie"
+     },
+     {
+      "authorId": "46521757",
+      "name": "Xing-Chao Liu"
+     },
+     {
+      "authorId": "2407471270",
+      "name": "Xing-Chen Liu"
+     },
+     {
+      "authorId": "2279159169",
+      "name": "Xing-Kai Yu"
+     },
+     {
+      "authorId": "2155447845",
+      "name": "Xing-You Li"
+     },
+     {
+      "authorId": "2312345351",
+      "name": "Xin-Yu Yang"
+     },
+     {
+      "authorId": "2492734189",
+      "name": "Xin-Yu Zhang"
+     },
+     {
+      "authorId": "2118182945",
+      "name": "Xu Chen"
+     },
+     {
+      "authorId": "2492964763",
+      "name": "Xuan-Yu Wang"
+     },
+     {
+      "authorId": "2278247813",
+      "name": "Xuecheng Su"
+     },
+     {
+      "authorId": "2349823273",
+      "name": "Xue-Yin Chen"
+     },
+     {
+      "authorId": "2337776686",
+      "name": "Xuheng Lin"
+     },
+     {
+      "authorId": "2385700921",
+      "name": "Xu Fu"
+     },
+     {
+      "authorId": "2465899582",
+      "name": "Y.-C. Yan"
+     },
+     {
+      "authorId": "2500288004",
+      "name": "Y.-Q. Wang"
+     },
+     {
+      "authorId": "2504059692",
+      "name": "Y.-W. Ma"
+     },
+     {
+      "authorId": "2499143088",
+      "name": "Yan-Fen Luo"
+     },
+     {
+      "authorId": "2145955270",
+      "name": "Yang Zhang"
+     },
+     {
+      "authorId": "2324603956",
+      "name": "Yan-Hong Xu"
+     },
+     {
+      "authorId": "2376497078",
+      "name": "Yan-Ru Ma"
+     },
+     {
+      "authorId": "2447999215",
+      "name": "Yan-Wen Huang"
+     },
+     {
+      "authorId": "2395706033",
+      "name": "Yao Li"
+     },
+     {
+      "authorId": "2223168343",
+      "name": "Yao Xu"
+     },
+     {
+      "authorId": "2278398317",
+      "name": "Yao Zhao"
+     },
+     {
+      "authorId": "2278377738",
+      "name": "Yao-Feng Sun"
+     },
+     {
+      "authorId": "2333997355",
+      "name": "Yao-Hui Wang"
+     },
+     {
+      "authorId": "2288087229",
+      "name": "Yi Qian"
+     },
+     {
+      "authorId": "2294588146",
+      "name": "Yingxia Shao"
+     },
+     {
+      "authorId": "2338182791",
+      "name": "Yi Yu"
+     },
+     {
+      "authorId": "2479699204",
+      "name": "Yi-Chao Zhang"
+     },
+     {
+      "authorId": "2345318942",
+      "name": "Yi-Fan Ding"
+     },
+     {
+      "authorId": "2337801571",
+      "name": "Yifan Shi"
+     },
+     {
+      "authorId": "2389840838",
+      "name": "Yi-Jia Wu"
+     },
+     {
+      "authorId": "2384410005",
+      "name": "Yi-Yu Xiong"
+     },
+     {
+      "authorId": "2499944853",
+      "name": "Yi-Lin Ma"
+     },
+     {
+      "authorId": "2317034993",
+      "name": "Ying He"
+     },
+     {
+      "authorId": "2337979045",
+      "name": "Ying Tang"
+     },
+     {
+      "authorId": "2392439178",
+      "name": "Ying Zhou"
+     },
+     {
+      "authorId": "2500419410",
+      "name": "Yi Luo"
+     },
+     {
+      "authorId": "2203414303",
+      "name": "Yinmin Zhong"
+     },
+     {
+      "authorId": "2278218072",
+      "name": "Y. Piao"
+     },
+     {
+      "authorId": "2500289623",
+      "name": "Yi-Song Wang"
+     },
+     {
+      "authorId": "2372413717",
+      "name": "Yi-Xiang Zhang"
+     },
+     {
+      "authorId": "2375412354",
+      "name": "Yi-Xiao Chen"
+     },
+     {
+      "authorId": "2316968504",
+      "name": "Yi-Xuan Tan"
+     },
+     {
+      "authorId": "2107995927",
+      "name": "Yixuan Wei"
+     },
+     {
+      "authorId": "2326805499",
+      "name": "Yi-Yang Ma"
+     },
+     {
+      "authorId": "2492554030",
+      "name": "Yi-Yuan Liu"
+     },
+     {
+      "authorId": "2364730688",
+      "name": "Yong-Lu Yang"
+     },
+     {
+      "authorId": "2317130708",
+      "name": "Yong-Qiang Guo"
+     },
+     {
+      "authorId": "2316185911",
+      "name": "Yong-Tong Wu"
+     },
+     {
+      "authorId": "2335511292",
+      "name": "Yu Wu"
+     },
+     {
+      "authorId": "2450731650",
+      "name": "Yu-Kun Li"
+     },
+     {
+      "authorId": "2304989740",
+      "name": "Yuan Cheng"
+     },
+     {
+      "authorId": "2202286480",
+      "name": "Yuan Ou"
+     },
+     {
+      "authorId": "2110355949",
+      "name": "Yuan-Fan Xu"
+     },
+     {
+      "authorId": "2449942941",
+      "name": "Yuan-Hao Li"
+     },
+     {
+      "authorId": "2337765075",
+      "name": "Yuduan Wang"
+     },
+     {
+      "authorId": "2502210484",
+      "name": "Yue-Han Yang"
+     },
+     {
+      "authorId": "2499636606",
+      "name": "Yue-Qiang Xu"
+     },
+     {
+      "authorId": "2345950079",
+      "name": "Yu-Han Wu"
+     },
+     {
+      "authorId": "2286690072",
+      "name": "Yu Meng"
+     },
+     {
+      "authorId": "2353729334",
+      "name": "Yu Zou"
+     },
+     {
+      "authorId": "2337687962",
+      "name": "Yukun Zha"
+     },
+     {
+      "authorId": "2331187136",
+      "name": "Yu Xiong"
+     },
+     {
+      "authorId": "2304696638",
+      "name": "Yu-Peng Chen"
+     },
+     {
+      "authorId": "2254140893",
+      "name": "Yu-Ping Lin"
+     },
+     {
+      "authorId": "2363924459",
+      "name": "Yu Cao"
+     },
+     {
+      "authorId": "2310298695",
+      "name": "Yu-Qian Wang"
+     },
+     {
+      "authorId": "2164118584",
+      "name": "Yu-Shun Zhang"
+     },
+     {
+      "authorId": "14841327",
+      "name": "Yu-Ting Yan"
+     },
+     {
+      "authorId": "2213466223",
+      "name": "Yu-Tong Lin"
+     },
+     {
+      "authorId": "2116405624",
+      "name": "Yu-Xian Gu"
+     },
+     {
+      "authorId": "2368389329",
+      "name": "Yu-Xiang Luo"
+     },
+     {
+      "authorId": "2054452755",
+      "name": "Yu-Mei You"
+     },
+     {
+      "authorId": "2337142726",
+      "name": "Yuxuan Liu"
+     },
+     {
+      "authorId": "2308535881",
+      "name": "Yuxuan Zhou"
+     },
+     {
+      "authorId": "2316010234",
+      "name": "Yu-Yang Zhou"
+     },
+     {
+      "authorId": "2143454301",
+      "name": "Yu-Zhen Huang"
+     },
+     {
+      "authorId": "2503896558",
+      "name": "Z.-F. Wu"
+     },
+     {
+      "authorId": "2482818984",
+      "name": "Ze-Hao Wang"
+     },
+     {
+      "authorId": "2351502642",
+      "name": "Ze Zhao"
+     },
+     {
+      "authorId": "2484207935",
+      "name": "Zehui Ren"
+     },
+     {
+      "authorId": "2448433240",
+      "name": "Ze-Kai Zhang"
+     },
+     {
+      "authorId": "2278218357",
+      "name": "Zhangli Sha"
+     },
+     {
+      "authorId": "2004195153",
+      "name": "Zhe Fu"
+     },
+     {
+      "authorId": "2353384333",
+      "name": "Zhe Ju"
+     },
+     {
+      "authorId": "2337940131",
+      "name": "Zhe-An Xu"
+     },
+     {
+      "authorId": "2279107352",
+      "name": "Zhen-Da Xie"
+     },
+     {
+      "authorId": "2485088783",
+      "name": "Zheng-Yan Zhang"
+     },
+     {
+      "authorId": "2500925392",
+      "name": "Zhe Gao"
+     },
+     {
+      "authorId": "2278220653",
+      "name": "Zhewen Hao"
+     },
+     {
+      "authorId": "1797090",
+      "name": "Zhibin Gou"
+     },
+     {
+      "authorId": "2337695745",
+      "name": "Zhicheng Ma"
+     },
+     {
+      "authorId": "2337768819",
+      "name": "Zhi-Gang Yan"
+     },
+     {
+      "authorId": "2302778018",
+      "name": "Zhi-Hong Shao"
+     },
+     {
+      "authorId": "2314949757",
+      "name": "Zhi-Xiang Huang"
+     },
+     {
+      "authorId": "2341715066",
+      "name": "Zhi-Xuan Chen"
+     },
+     {
+      "authorId": "2362042949",
+      "name": "Zhi-Yu Wu"
+     },
+     {
+      "authorId": "2305449931",
+      "name": "Zhi-Zhou Ren"
+     },
+     {
+      "authorId": "2118564609",
+      "name": "Zhong-Yuan Wu"
+     },
+     {
+      "authorId": "2501016730",
+      "name": "Zhu Li"
+     },
+     {
+      "authorId": "2370064343",
+      "name": "Zhu-Ping Zhang"
+     },
+     {
+      "authorId": "2395773296",
+      "name": "Zian Xu"
+     },
+     {
+      "authorId": "2497903443",
+      "name": "Zi-Hao Wang"
+     },
+     {
+      "authorId": "2395770353",
+      "name": "Z. Qu"
+     },
+     {
+      "authorId": "2307422404",
+      "name": "Zihui Gu"
+     },
+     {
+      "authorId": "2337838091",
+      "name": "Zi-jia Zhu"
+     },
+     {
+      "authorId": "2430969778",
+      "name": "Zi-Lin Li"
+     },
+     {
+      "authorId": "2392904328",
+      "name": "Zi-Peng Zhang"
+     },
+     {
+      "authorId": "2279107375",
+      "name": "Zi-Wei Xie"
+     },
+     {
+      "authorId": "2337771690",
+      "name": "Zi-Yi Gao"
+     },
+     {
+      "authorId": "2380093143",
+      "name": "Zi-Yi Wan"
+     },
+     {
+      "authorId": "2327000291",
+      "name": "Zi-Zheng Pan"
+     },
+     {
+      "authorId": "2265627037",
+      "name": "Zong-Xiang Yao"
+     }
+    ],
+    "abstract": "We present a preview version of DeepSeek-V4 series, including two strong Mixture-of-Experts (MoE) language models -- DeepSeek-V4-Pro with 1.6T parameters (49B activated) and DeepSeek-V4-Flash with 284B parameters (13B activated) -- both supporting a context length of one million tokens. DeepSeek-V4 series incorporate several key upgrades in architecture and optimization: (1) a hybrid attention architecture that combines Compressed Sparse Attention (CSA) and Heavily Compressed Attention (HCA) to improve long-context efficiency; (2) Manifold-Constrained Hyper-Connections (mHC) that enhance conventional residual connections; (3) and the Muon optimizer for faster convergence and greater training stability. We pre-train both models on more than 32T diverse and high-quality tokens, followed by a comprehensive post-training pipeline that unlocks and further enhances their capabilities. DeepSeek-V4-Pro-Max, the maximum reasoning effort mode of DeepSeek-V4-Pro, redefines the state-of-the-art for open models, outperforming its predecessors in core tasks. Meanwhile, DeepSeek-V4 series are highly efficient in long-context scenarios. In the one-million-token context setting, DeepSeek-V4-Pro requires only 27% of single-token inference FLOPs and 10% of KV cache compared with DeepSeek-V3.2. This enables us to routinely support one-million-token contexts, thereby making long-horizon tasks and further test-time scaling more feasible. The model checkpoints are available at https://huggingface.co/collections/deepseek-ai/deepseek-v4."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4ebf7b14de2bf1f18acfe0f4a9d4dc1b3379eb04",
+    "externalIds": {
+     "ArXiv": "2603.24517",
+     "DBLP": "journals/corr/abs-2603-24517",
+     "DOI": "10.48550/arXiv.2603.24517",
+     "CorpusId": 286775839
+    },
+    "title": "AVO: Agentic Variation Operators for Autonomous Evolutionary Search",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 26,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.24517, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2296952760",
+      "name": "Terry Chen"
+     },
+     {
+      "authorId": "2189592928",
+      "name": "Zhi-Fan Ye"
+     },
+     {
+      "authorId": "2357004954",
+      "name": "Bing Xu"
+     },
+     {
+      "authorId": "3060913",
+      "name": "Zihao Ye"
+     },
+     {
+      "authorId": "2121670386",
+      "name": "Timothy Liu"
+     },
+     {
+      "authorId": "2082362471",
+      "name": "A. Hassani"
+     },
+     {
+      "authorId": "2344967069",
+      "name": "Tianqi Chen"
+     },
+     {
+      "authorId": "2061072508",
+      "name": "Andrew Kerr"
+     },
+     {
+      "authorId": "2357490650",
+      "name": "Haicheng Wu"
+     },
+     {
+      "authorId": "2296991490",
+      "name": "Yangyifan Xu"
+     },
+     {
+      "authorId": "2255730929",
+      "name": "Yujie Chen"
+     },
+     {
+      "authorId": "2336273197",
+      "name": "Han-Feng Chen"
+     },
+     {
+      "authorId": "2356859525",
+      "name": "Aditya Kane"
+     },
+     {
+      "authorId": "1761911",
+      "name": "Ronny Krashinsky"
+     },
+     {
+      "authorId": "2269736504",
+      "name": "Mingying Liu"
+     },
+     {
+      "authorId": "50654241",
+      "name": "Vinod Grover"
+     },
+     {
+      "authorId": "2262445189",
+      "name": "Luis Ceze"
+     },
+     {
+      "authorId": "3043190",
+      "name": "Roger A. Bringmann"
+     },
+     {
+      "authorId": "2066786849",
+      "name": "J. Tran"
+     },
+     {
+      "authorId": "2300195507",
+      "name": "Wei Liu"
+     },
+     {
+      "authorId": "41019396",
+      "name": "Fung Xie"
+     },
+     {
+      "authorId": "2355706922",
+      "name": "M.F. Lightstone"
+     },
+     {
+      "authorId": "2290372879",
+      "name": "Humphrey Shi"
+     }
+    ],
+    "abstract": "Agentic Variation Operators (AVO) are a new family of evolutionary variation operators that replace the fixed mutation, crossover, and hand-designed heuristics of classical evolutionary search with autonomous coding agents. Rather than confining a language model to candidate generation within a prescribed pipeline, AVO instantiates variation as a self-directed agent loop that can consult the current lineage, a domain-specific knowledge base, and execution feedback to propose, repair, critique, and verify implementation edits. We evaluate AVO on attention, among the most aggressively optimized kernel targets in AI, on NVIDIA Blackwell (B200) GPUs. Over 7 days of continuous autonomous evolution on multi-head attention, AVO discovers kernels that outperform cuDNN by up to 3.5% and FlashAttention-4 by up to 10.5% across the evaluated configurations. The discovered optimizations transfer readily to grouped-query attention, requiring only 30 minutes of additional autonomous adaptation and yielding gains of up to 7.0% over cuDNN and 9.3% over FlashAttention-4. Together, these results show that agentic variation operators move beyond prior LLM-in-the-loop evolutionary pipelines by elevating the agent from candidate generator to variation operator, and can discover performance-critical micro-architectural optimizations that produce kernels surpassing state-of-the-art expert-engineered attention implementations on today's most advanced GPU hardware."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5a158535ba2c1f54128c9878928a52732aebc5fe",
+    "externalIds": {
+     "ArXiv": "2603.21331",
+     "DBLP": "journals/corr/abs-2603-21331",
+     "DOI": "10.48550/arXiv.2603.21331",
+     "CorpusId": 286765611
+    },
+    "title": "AutoKernel: Autonomous GPU Kernel Optimization via Iterative Agent-Driven Search",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 23,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.21331, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2423869519",
+      "name": "Jaber Jaber"
+     },
+     {
+      "authorId": "2333125991",
+      "name": "Osama Jaber"
+     }
+    ],
+    "abstract": "Writing high-performance GPU kernels is among the most labor-intensive tasks in machine learning systems engineering. We present AutoKernel, an open-source framework that applies an autonomous agent loop to GPU kernel optimization for arbitrary PyTorch models. Given a model, AutoKernel profiles it to identify computational bottlenecks, ranks them by Amdahl's law impact, and iteratively refines Triton or CUDA C++ kernel implementations through hundreds of experiments without human intervention. A five-stage correctness harness covering smoke tests, shape sweeps, numerical stability, determinism verification, and edge-case coverage ensures every candidate kernel is validated before any speedup is recorded. The system comprises over 9,000 lines of Python, 18 starter kernel implementations across two backends, a six-tier optimization playbook, and integration with the KernelBench benchmark suite. AutoKernel covers nine kernel types spanning the dominant operations in modern transformer architectures. On an NVIDIA H100, our Triton kernels outperform both PyTorch eager and torch.compile (max-autotune) on the majority of tested configurations: 5.29x over eager on RMSNorm, 2.82x on softmax, and 2.21x on cross-entropy, while beating torch.compile by 2.83x, 3.44x, and 2.94x respectively. In community deployment, an AutoKernel-optimized kernel achieved first place on the vectorsum_v2 B200 leaderboard. The full system is available at https://github.com/RightNow-AI/autokernel."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "823a46f7092f768c81e7a51c1d116fa2acdd1b1b",
+    "externalIds": {
+     "ArXiv": "2603.19173",
+     "DBLP": "journals/corr/abs-2603-19173",
+     "DOI": "10.48550/arXiv.2603.19173",
+     "CorpusId": 286673432
+    },
+    "title": "SOL-ExecBench: Speed-of-Light Benchmarking for Real-World GPU Kernels Against Hardware Limits",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 22,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.19173, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2400561432",
+      "name": "Edward Lin"
+     },
+     {
+      "authorId": "150302735",
+      "name": "Sahil Modi"
+     },
+     {
+      "authorId": "2392871910",
+      "name": "S. Hari"
+     },
+     {
+      "authorId": "145391991",
+      "name": "Qi-Jing Huang"
+     },
+     {
+      "authorId": "2189592928",
+      "name": "Zhi-Fan Ye"
+     },
+     {
+      "authorId": "2505099136",
+      "name": "Nestor Qin"
+     },
+     {
+      "authorId": "2357456022",
+      "name": "Fengzhe Zhou"
+     },
+     {
+      "authorId": "2308513605",
+      "name": "Yuan Zhang"
+     },
+     {
+      "authorId": "2310772929",
+      "name": "Jingquan Wang"
+     },
+     {
+      "authorId": "13164264",
+      "name": "S. Damani"
+     },
+     {
+      "authorId": "38916638",
+      "name": "Dheeraj Peri"
+     },
+     {
+      "authorId": "2400547153",
+      "name": "Ouye Xie"
+     },
+     {
+      "authorId": "2356859525",
+      "name": "Aditya Kane"
+     },
+     {
+      "authorId": "2348376591",
+      "name": "Moshe Maor"
+     },
+     {
+      "authorId": "145256181",
+      "name": "M. Behar"
+     },
+     {
+      "authorId": "2376537947",
+      "name": "Triston Cao"
+     },
+     {
+      "authorId": "1557364548",
+      "name": "Rishabh Mehta"
+     },
+     {
+      "authorId": "2306162066",
+      "name": "Vartika Singh"
+     },
+     {
+      "authorId": "2424678940",
+      "name": "Vikram Sharma Mailthody"
+     },
+     {
+      "authorId": "2296952760",
+      "name": "Terry Chen"
+     },
+     {
+      "authorId": "2482704494",
+      "name": "Zi-Hao Ye"
+     },
+     {
+      "authorId": "2336273197",
+      "name": "Han-Feng Chen"
+     },
+     {
+      "authorId": "2257252152",
+      "name": "Tian-Qi Chen"
+     },
+     {
+      "authorId": "50654241",
+      "name": "Vinod Grover"
+     },
+     {
+      "authorId": "2269735363",
+      "name": "Wei Chen"
+     },
+     {
+      "authorId": "2300195507",
+      "name": "Wei Liu"
+     },
+     {
+      "authorId": "2353951631",
+      "name": "Eric Chung"
+     },
+     {
+      "authorId": "2258849035",
+      "name": "Luis Ceze"
+     },
+     {
+      "authorId": "3043190",
+      "name": "Roger A. Bringmann"
+     },
+     {
+      "authorId": "2788557",
+      "name": "C. Zeller"
+     },
+     {
+      "authorId": "2355706922",
+      "name": "M.F. Lightstone"
+     },
+     {
+      "authorId": "2285635652",
+      "name": "Christoforos E. Kozyrakis"
+     },
+     {
+      "authorId": "2290372879",
+      "name": "Humphrey Shi"
+     }
+    ],
+    "abstract": "As agentic AI systems become increasingly capable of generating and optimizing GPU kernels, progress is constrained by benchmarks that reward speedup over software baselines rather than proximity to hardware-efficient execution. We present SOL-ExecBench, a benchmark of 235 CUDA kernel optimization problems extracted from 124 production and emerging AI models spanning language, diffusion, vision, audio, video, and hybrid architectures, targeting NVIDIA Blackwell GPUs. The benchmark covers forward and backward workloads across BF16, FP8, and NVFP4, including kernels whose best performance is expected to rely on Blackwell-specific capabilities. Unlike prior benchmarks that evaluate kernels primarily relative to software implementations, SOL-ExecBench measures performance against analytically derived Speed-of-Light (SOL) bounds computed by SOLAR, our pipeline for deriving hardware-grounded SOL bounds, yielding a fixed target for hardware-efficient optimization. We report a SOL Score that quantifies how much of the gap between a release-defined scoring baseline and the hardware SOL bound a candidate kernel closes. To support robust evaluation of agentic optimizers, we additionally provide a sandboxed harness with GPU clock locking, L2 cache clearing, isolated subprocess execution, and static analysis based checks against common reward-hacking strategies. SOL-ExecBench reframes GPU kernel benchmarking from beating a mutable software baseline to closing the remaining gap to hardware Speed-of-Light."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4de9cb6c9c977273fec5ed6c4656724fd61f3dab",
+    "externalIds": {
+     "ArXiv": "2603.16790",
+     "DBLP": "journals/corr/abs-2603-16790",
+     "DOI": "10.48550/arXiv.2603.16790",
+     "CorpusId": 286584109
+    },
+    "title": "InCoder-32B: Code Foundation Model for Industrial Scenarios",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 7,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.16790, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2401603490",
+      "name": "Jian Yang"
+     },
+     {
+      "authorId": "2381944793",
+      "name": "Wei Zhang"
+     },
+     {
+      "authorId": "2326444500",
+      "name": "Jia-Jun Wu"
+     },
+     {
+      "authorId": "2366570211",
+      "name": "Junhang Cheng"
+     },
+     {
+      "authorId": "2381837669",
+      "name": "Shawn Guo"
+     },
+     {
+      "authorId": "2268638594",
+      "name": "Haowen Wang"
+     },
+     {
+      "authorId": "2256183380",
+      "name": "Wei-Quan Gu"
+     },
+     {
+      "authorId": "2273581205",
+      "name": "Ya-Xin Du"
+     },
+     {
+      "authorId": "2109044166",
+      "name": "Joseph Li"
+     },
+     {
+      "authorId": "2384132591",
+      "name": "Fang-Jiang Xu"
+     },
+     {
+      "authorId": "2401437190",
+      "name": "Yi-Zhi Li"
+     },
+     {
+      "authorId": "2399782185",
+      "name": "Lin Jing"
+     },
+     {
+      "authorId": "2444709563",
+      "name": "Yuanbo Wang"
+     },
+     {
+      "authorId": "2358104471",
+      "name": "Yu-Han Gao"
+     },
+     {
+      "authorId": "152217579",
+      "name": "Ruihao Gong"
+     },
+     {
+      "authorId": "2398802789",
+      "name": "Chuan Hao"
+     },
+     {
+      "authorId": "2384120505",
+      "name": "Ran Tao"
+     },
+     {
+      "authorId": "2376423179",
+      "name": "Aishan Liu"
+     },
+     {
+      "authorId": "2300091474",
+      "name": "T. Zheng"
+     },
+     {
+      "authorId": "52297757",
+      "name": "Ganqu Cui"
+     },
+     {
+      "authorId": "2144279603",
+      "name": "Zhou Li"
+     },
+     {
+      "authorId": "2269766976",
+      "name": "Ming-Jie Tang"
+     },
+     {
+      "authorId": "2363507903",
+      "name": "Cheng-Hu Lin"
+     },
+     {
+      "authorId": "2257376413",
+      "name": "W. Zhao"
+     },
+     {
+      "authorId": "2479558979",
+      "name": "Xiang-Long Liu"
+     },
+     {
+      "authorId": "2335171608",
+      "name": "Ming-Fa Zhou"
+     },
+     {
+      "authorId": "2398802824",
+      "name": "Bryan Dai"
+     },
+     {
+      "authorId": "2362270974",
+      "name": "Weifeng Lv"
+     }
+    ],
+    "abstract": "Recent code large language models have achieved remarkable progress on general programming tasks. Nevertheless, their performance degrades significantly in industrial scenarios that require reasoning about hardware semantics, specialized language constructs, and strict resource constraints. To address these challenges, we introduce InCoder-32B (Industrial-Coder-32B), the first 32B-parameter code foundation model unifying code intelligence across chip design, GPU kernel optimization, embedded systems, compiler optimization, and 3D modeling. By adopting an efficient architecture, we train InCoder-32B from scratch with general code pre-training, curated industrial code annealing, mid-training that progressively extends context from 8K to 128K tokens with synthetic industrial reasoning data, and post-training with execution-grounded verification. We conduct extensive evaluation on 14 mainstream general code benchmarks and 9 industrial benchmarks spanning 4 specialized domains. Results show InCoder-32B achieves highly competitive performance on general tasks while establishing strong open-source baselines across industrial domains."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1fd0aa53188fd776bc230f18c59a0b757dc584dc",
+    "externalIds": {
+     "ArXiv": "2602.24286",
+     "DBLP": "journals/corr/abs-2602-24286",
+     "DOI": "10.48550/arXiv.2602.24286",
+     "CorpusId": 286171349
+    },
+    "title": "CUDA Agent: Large-Scale Agentic RL for High-Performance CUDA Kernel Generation",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 60,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.24286, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2352019542",
+      "name": "Wei-Nan Dai"
+     },
+     {
+      "authorId": "2407277151",
+      "name": "Han Wu"
+     },
+     {
+      "authorId": "2354247190",
+      "name": "Qi-Ying Yu"
+     },
+     {
+      "authorId": "2374490066",
+      "name": "Huan Gao"
+     },
+     {
+      "authorId": "2269799692",
+      "name": "Jiahao Li"
+     },
+     {
+      "authorId": "2305750714",
+      "name": "Chengquan Jiang"
+     },
+     {
+      "authorId": "2356588152",
+      "name": "Weiqiang Lou"
+     },
+     {
+      "authorId": "41077032",
+      "name": "Yufan Song"
+     },
+     {
+      "authorId": "2363723160",
+      "name": "Hong-Li Yu"
+     },
+     {
+      "authorId": "2354167553",
+      "name": "Jia-Ze Chen"
+     },
+     {
+      "authorId": "2304519697",
+      "name": "Wei Ma"
+     },
+     {
+      "authorId": "2306057512",
+      "name": "Ya-Qin Zhang"
+     },
+     {
+      "authorId": "2379048729",
+      "name": "Jingjing Liu"
+     },
+     {
+      "authorId": "2285763682",
+      "name": "Ming-Xuan Wang"
+     },
+     {
+      "authorId": "2260844820",
+      "name": "Xin Liu"
+     },
+     {
+      "authorId": "2363595990",
+      "name": "Hao Zhou"
+     }
+    ],
+    "abstract": "GPU kernel optimization is fundamental to modern deep learning but remains a highly specialized task requiring deep hardware expertise. Despite strong performance in general programming, large language models (LLMs) remain uncompetitive with compiler-based systems such as torch.compile for CUDA kernel generation. Existing CUDA code generation approaches either rely on training-free refinement or fine-tune models within fixed multi-turn execution-feedback loops, but both paradigms fail to fundamentally improve the model's intrinsic CUDA optimization ability, resulting in limited performance gains. We present CUDA Agent, a large-scale agentic reinforcement learning system that develops CUDA kernel expertise through three components: a scalable data synthesis pipeline, a skill-augmented CUDA development environment with automated verification and profiling to provide reliable reward signals, and reinforcement learning algorithmic techniques enabling stable training. CUDA Agent achieves state-of-the-art results on KernelBench, delivering 100\\%, 100\\%, and 92\\% faster rate over torch.compile on KernelBench Level-1, Level-2, and Level-3 splits, outperforming the strongest proprietary models such as Claude Opus 4.5 and Gemini 3 Pro by about 40\\% on the hardest Level-3 setting."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "574c2382fecace55e6cf47476c37c4e553901123",
+    "externalIds": {
+     "ArXiv": "2602.05885",
+     "DBLP": "journals/corr/abs-2602-05885",
+     "DOI": "10.48550/arXiv.2602.05885",
+     "CorpusId": 285303614
+    },
+    "title": "Dr. Kernel: Reinforcement Learning Done Right for Triton Kernel Generations",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 26,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.05885, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2157222998",
+      "name": "Wei Liu"
+     },
+     {
+      "authorId": "2401627061",
+      "name": "Jia-Wei Xu"
+     },
+     {
+      "authorId": "2375394837",
+      "name": "Yingru Li"
+     },
+     {
+      "authorId": "2115811864",
+      "name": "Long-Tao Zheng"
+     },
+     {
+      "authorId": "2372466776",
+      "name": "Tianjian Li"
+     },
+     {
+      "authorId": "2401671541",
+      "name": "Qian Liu"
+     },
+     {
+      "authorId": "2372206357",
+      "name": "Junxian He"
+     }
+    ],
+    "abstract": "High-quality kernel is critical for scalable AI systems, and enabling LLMs to generate such code would advance AI development. However, training LLMs for this task requires sufficient data, a robust environment, and the process is often vulnerable to reward hacking and lazy optimization. In these cases, models may hack training rewards and prioritize trivial correctness over meaningful speedup. In this paper, we systematically study reinforcement learning (RL) for kernel generation. We first design KernelGYM, a robust distributed GPU environment that supports reward hacking check, data collection from multi-turn interactions and long-term RL training. Building on KernelGYM, we investigate effective multi-turn RL methods and identify a biased policy gradient issue caused by self-inclusion in GRPO. To solve this, we propose Turn-level Reinforce-Leave-One-Out (TRLOO) to provide unbiased advantage estimation for multi-turn RL. To alleviate lazy optimization, we incorporate mismatch correction for training stability and introduce Profiling-based Rewards (PR) and Profiling-based Rejection Sampling (PRS) to overcome the issue. The trained model, Dr Kernel-14B, reaches performance competitive with Claude-4.5-Sonnet in Kernelbench. Finally, we study sequential test-time scaling for Dr Kernel-14B. On the KernelBench Level-2 subset, 31.6% of the generated kernels achieve at least a 1.2x speedup over the Torch reference, surpassing Claude-4.5-Sonnet (26.7%) and GPT-5 (28.6%). When selecting the best candidate across all turns, this 1.2x speedup rate further increases to 47.8%. All resources, including environment, training code, models, and dataset, are included in https://www.github.com/hkust-nlp/KernelGYM."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "744b6e4d174af1f92ee7021c578beb429485ea94",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2601-15727",
+     "ArXiv": "2601.15727",
+     "DOI": "10.48550/arXiv.2601.15727",
+     "CorpusId": 284935540
+    },
+    "title": "Towards Automated Kernel Generation in the Era of LLMs",
+    "venue": "Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence",
+    "year": 2026,
+    "citationCount": 14,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.15727, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309729944",
+      "name": "Yang Yu"
+     },
+     {
+      "authorId": "91239987",
+      "name": "Pei-Yu Zang"
+     },
+     {
+      "authorId": "2400074398",
+      "name": "C. Tsai"
+     },
+     {
+      "authorId": "2248113896",
+      "name": "Haiming Wu"
+     },
+     {
+      "authorId": "2334828017",
+      "name": "Yixin Shen"
+     },
+     {
+      "authorId": "2175969702",
+      "name": "Jia-Ling Zhang"
+     },
+     {
+      "authorId": "2326986067",
+      "name": "Haoyu Wang"
+     },
+     {
+      "authorId": "2344573178",
+      "name": "Zhi-You Xiao"
+     },
+     {
+      "authorId": "2308095942",
+      "name": "Jing-Ze Shi"
+     },
+     {
+      "authorId": "2406146540",
+      "name": "Yuyu Luo"
+     },
+     {
+      "authorId": "2240768525",
+      "name": "Wen-Tao Zhang"
+     },
+     {
+      "authorId": "2330078882",
+      "name": "Chun-Lei Men"
+     },
+     {
+      "authorId": "2407200314",
+      "name": "Guang Liu"
+     },
+     {
+      "authorId": "2316009746",
+      "name": "Yong-Hua Lin"
+     }
+    ],
+    "abstract": "The performance of modern AI systems is fundamentally constrained by the quality of their underlying GPU kernels, which translate high-level algorithmic semantics into low-level hardware operations. Achieving near-optimal kernels requires expert-level understanding of hardware architectures and programming models, making kernel engineering a critical but notoriously time-consuming and non-scalable process. Recent advances in large language models and LLM-based agents have opened new possibilities for automating kernel generation and optimization. LLMs are well-suited to compress expert-level kernel knowledge that is difficult to formalize, while agentic systems further enable scalable optimization by casting kernel development as an iterative, feedback-driven loop. Rapid progress has been made in this area. However, the field remains fragmented and lacks a systematic perspective for LLM-driven kernel generation. This survey addresses this gap by providing a structured overview of existing approaches, spanning LLM-based approaches and agentic optimization workflows, and systematically organizing the datasets and benchmarks that underpin learning and evaluation in this domain. Moreover, key open challenges and future research directions are further outlined, aiming to establish a comprehensive reference for the next generation of automated kernel optimization. To keep track of this field, we maintain an open-source GitHub repository at https://github.com/flagos-ai/awesome-LLM-driven-kernel-generation."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "645723b529122e6e68cc6a094d9e0a144b495957",
+    "externalIds": {
+     "ArXiv": "2601.00227",
+     "DBLP": "journals/corr/abs-2601-00227",
+     "DOI": "10.48550/arXiv.2601.00227",
+     "CorpusId": 284475841
+    },
+    "title": "FlashInfer-Bench: Building the Virtuous Cycle for AI-driven LLM Systems",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 29,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.00227, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2402608769",
+      "name": "Shanli Xing"
+     },
+     {
+      "authorId": "2336741526",
+      "name": "Yiyan Zhai"
+     },
+     {
+      "authorId": "2402608934",
+      "name": "Alexander Jiang"
+     },
+     {
+      "authorId": "2331885042",
+      "name": "Yi-Xin Dong"
+     },
+     {
+      "authorId": "2265597269",
+      "name": "Yong Wu"
+     },
+     {
+      "authorId": "3060913",
+      "name": "Zihao Ye"
+     },
+     {
+      "authorId": "2296709915",
+      "name": "Charlie F. Ruan"
+     },
+     {
+      "authorId": "2387861175",
+      "name": "Yingyi Huang"
+     },
+     {
+      "authorId": "2342359502",
+      "name": "Yineng Zhang"
+     },
+     {
+      "authorId": "2273793944",
+      "name": "Liangsheng Yin"
+     },
+     {
+      "authorId": "2402607985",
+      "name": "Aksara Bayyapu"
+     },
+     {
+      "authorId": "2262445189",
+      "name": "Luis Ceze"
+     },
+     {
+      "authorId": "2257252152",
+      "name": "Tian-Qi Chen"
+     }
+    ],
+    "abstract": "Recent advances show that large language models (LLMs) can act as autonomous agents capable of generating GPU kernels, but integrating these AI-generated kernels into real-world inference systems remains challenging. FlashInfer-Bench addresses this gap by establishing a standardized, closed-loop framework that connects kernel generation, benchmarking, and deployment. At its core, FlashInfer Trace provides a unified schema describing kernel definitions, workloads, implementations, and evaluations, enabling consistent communication between agents and systems. Built on real serving traces, FlashInfer-Bench includes a curated dataset, a robust correctness- and performance-aware benchmarking framework, a public leaderboard to track LLM agents'GPU programming capabilities, and a dynamic substitution mechanism (apply()) that seamlessly injects the best-performing kernels into production LLM engines such as SGLang and vLLM. Using FlashInfer-Bench, we further evaluate the performance and limitations of LLM agents, compare the trade-offs among different GPU programming languages, and provide insights for future agent design. FlashInfer-Bench thus establishes a practical, reproducible pathway for continuously improving AI-generated kernels and deploying them into large-scale LLM inference."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "55f6bf2e07b85f5fbf9069b25a0a1352f7386d63",
+    "externalIds": {
+     "ArXiv": "2512.10977",
+     "DBLP": "journals/corr/abs-2512-10977",
+     "DOI": "10.48550/arXiv.2512.10977",
+     "CorpusId": 283883398
+    },
+    "title": "Agentic Operator Generation for ML ASICs",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 8,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2512.10977, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "37708532",
+      "name": "A. Hammond"
+     },
+     {
+      "authorId": "2323834239",
+      "name": "Aram Markosyan"
+     },
+     {
+      "authorId": "2005705848",
+      "name": "Aman Dontula"
+     },
+     {
+      "authorId": "2124969113",
+      "name": "Simon Mahns"
+     },
+     {
+      "authorId": "51264961",
+      "name": "Zacharias V. Fisches"
+     },
+     {
+      "authorId": "2353382252",
+      "name": "Dmitrii Pedchenko"
+     },
+     {
+      "authorId": "1402934650",
+      "name": "Keyur Muzumdar"
+     },
+     {
+      "authorId": "10784473",
+      "name": "N. Supper"
+     },
+     {
+      "authorId": "2065584985",
+      "name": "Mark-Albert Saroufim"
+     },
+     {
+      "authorId": "2323747769",
+      "name": "Joe Isaacson"
+     },
+     {
+      "authorId": "2399314694",
+      "name": "Laura Wang"
+     },
+     {
+      "authorId": "2380709859",
+      "name": "Warren Hunt"
+     },
+     {
+      "authorId": "2220160569",
+      "name": "Kaustubh Gondkar"
+     },
+     {
+      "authorId": "46211183",
+      "name": "Roman Levenstein"
+     },
+     {
+      "authorId": "2282478",
+      "name": "Gabriel Synnaeve"
+     },
+     {
+      "authorId": "2218620681",
+      "name": "Richard Li"
+     },
+     {
+      "authorId": "2078690800",
+      "name": "Jacob Kahn"
+     },
+     {
+      "authorId": "2297956471",
+      "name": "Ajit Mathews"
+     }
+    ],
+    "abstract": "We present TritorX, an agentic AI system designed to generate functionally correct Triton PyTorch ATen kernels at scale for emerging accelerator platforms. TritorX integrates open-source large language models with a custom linter, JIT compilation, and a PyTorch OpInfo-based test harness. This pipeline is compatible with both real Meta Training and Inference Accelerator (MTIA) silicon and in hardware simulation environments for next-generation devices. In contrast to previous kernel-generation approaches that prioritize performance for a limited set of high-usage kernels, TritorX prioritizes coverage. Our system emphasizes correctness and generality across the entire operator set, including diverse data types, shapes, and argument patterns. In our experiments, TritorX successfully generated kernels and wrappers for 481 unique ATen operators that pass all corresponding PyTorch OpInfo tests (over 20,000 in total). TritorX paves the way for overnight generation of complete PyTorch ATen backends for new accelerator platforms."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "970bad474e5907e26b5301e4653d891ed75c6c12",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2510-17891",
+     "ArXiv": "2510.17891",
+     "DOI": "10.48550/arXiv.2510.17891",
+     "CorpusId": 282246586
+    },
+    "title": "TritonRL: Training LLMs to Think and Code Triton Without Cheating",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 30,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.17891, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2283306049",
+      "name": "Jiin Woo"
+     },
+     {
+      "authorId": "2353419706",
+      "name": "Shaowei Zhu"
+     },
+     {
+      "authorId": "2253756381",
+      "name": "Allen Nie"
+     },
+     {
+      "authorId": "2343826870",
+      "name": "Zhen Jia"
+     },
+     {
+      "authorId": "2253834098",
+      "name": "Yida Wang"
+     },
+     {
+      "authorId": "2296621337",
+      "name": "Youngsuk Park"
+     }
+    ],
+    "abstract": "The rapid evolution of Large Language Models (LLMs) has driven a growing demand for automated, high-performance system kernels to accelerate machine learning workloads. We introduce TritonRL, a domain-specialized 8B-scale LLM for Triton programming, trained via a novel reinforcement learning (RL) framework. While Triton synthesis faces unique challenges, including data scarcity and a high susceptibility to reward hacking, our approach enables robust kernel generation through two primary innovations. First, we implement a multi-layered verification system that provides high-fidelity reward signals, ensuring that generated kernels are both syntactically and functionally valid. Second, we propose Hierarchical Reward Decomposition (HRD), which decouples reinforcement for high-level reasoning and low-level implementation to resolve the credit assignment problem in long-sequence generation. Comprehensive evaluations on KernelBench demonstrate that TritonRL achieves state-of-the-art correctness and runtime speedup, outperforming concurrent Triton-specific models and matching the performance of frontier models with over 100B parameters. Our results highlight the effectiveness of hardware-aware RL paradigms in specialized domain adaptation."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b0ca1a95799ca055869f1a031c9a84b20f24793a",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2507-23194",
+     "ArXiv": "2507.23194",
+     "DOI": "10.48550/arXiv.2507.23194",
+     "CorpusId": 280401027
+    },
+    "title": "Geak: Introducing Triton Kernel AI Agent & Evaluation Benchmarks",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 40,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.23194, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2374418857",
+      "name": "Jiang-Hui Wang"
+     },
+     {
+      "authorId": "2365980321",
+      "name": "Vinay Joshi"
+     },
+     {
+      "authorId": "2307083184",
+      "name": "S. Majumder"
+     },
+     {
+      "authorId": "2374148148",
+      "name": "Xu Chao"
+     },
+     {
+      "authorId": "2374150609",
+      "name": "Bin Ding"
+     },
+     {
+      "authorId": "2358284753",
+      "name": "Zi-Qiong Liu"
+     },
+     {
+      "authorId": "143994572",
+      "name": "P. Brahma"
+     },
+     {
+      "authorId": "2337752150",
+      "name": "Dong Li"
+     },
+     {
+      "authorId": "2334872571",
+      "name": "Zi-Cheng Liu"
+     },
+     {
+      "authorId": "2271751612",
+      "name": "E. Barsoum"
+     }
+    ],
+    "abstract": "The demand for AI-generated GPU kernels is rapidly growing, influenced by the need for scalable, hardware-optimized solutions in both industry and academia. As deep learning workloads grow in complexity and diversity, it is imperative to automate low-level kernel development to meet performance and productivity demands. Major cloud providers, semiconductor companies, and research institutions are now investing heavily in AI-driven code generation for GPUs, aiming to reduce manual optimization efforts while achieving near-expert performance on hardware like AMD MI300X. The Triton language, a Python-based DSL for GPU programming, has emerged as a popular target for such AI-generated kernels due to its balance of performance and ease-of-coding. In this work, we present an evaluation suite for Triton-based GPU kernels and GEAK (Generating Efficient AI-centric GPU Kernels)-a framework that leverages cutting-edge LLMs to generate performant Triton code specifically for AMD GPUs, including the AMD MI300X and MI250. GEAK leverages inference-time compute scaling to produce Triton-based GPU kernels using a reasoning loop adapted from Reflexion-style feedback mechanisms. On two evaluation benchmarks, GEAK significantly outperformed the baselines of directly prompting frontier LLMs as well as Reflexion-based generation pipelines by achieving correctness up to $63$% and execution speed up of up to $2.59$X. These results highlight the promise of GEAK-like agentic code generation for accelerating the adoption of diverse hardware platforms and democratizing access to expert-level kernel performance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "57613b5ea0c64ce6ed1257fe359aff85689f9e61",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2507-17773",
+     "ArXiv": "2507.17773",
+     "DOI": "10.1145/3832783.3837460",
+     "CorpusId": 280018482
+    },
+    "title": "MultiKernelBench: A Multi-platform Benchmark for Kernel Generation",
+    "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
+    "year": 2025,
+    "citationCount": 43,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3832783.3837460",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.17773, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2321110250",
+      "name": "Zhong-Zhen Wen"
+     },
+     {
+      "authorId": "2397779503",
+      "name": "Ying-Hui Zhang"
+     },
+     {
+      "authorId": "2334563710",
+      "name": "Zhong Li"
+     },
+     {
+      "authorId": "2373344955",
+      "name": "Zhong-Xin Liu"
+     },
+     {
+      "authorId": "2319463077",
+      "name": "Lin-Na Xie"
+     },
+     {
+      "authorId": "2482582139",
+      "name": "Tian Zhang"
+     }
+    ],
+    "abstract": "The automatic generation of deep learning (DL) kernels using large language models (LLMs) has emerged as a promising approach to reduce the manual effort and hardware-specific expertise required for writing high-performance operator implementations. However, existing benchmarks for evaluating LLMs in this domain suffer from limited hardware support, coarse-grained kernel categorization, and imbalanced task coverage. To address these limitations, we introduce MultiKernelBench, the first comprehensive, multi-platform benchmark for LLM-based DL kernel generation. MultiKernelBench spans 300 tasks across 15 well-defined kernel categories and supports three major hardware platforms: NVIDIA GPUs, Huawei NPUs, and Google TPUs. To enable future extensibility, we design a modular backend abstraction layer that decouples platform-specific logic from the core benchmarking infrastructure, allowing easy integration of new hardware platforms. We further propose a simple yet effective category-aware one-shot prompting method that improves generation quality by providing in-category exemplars. Through systematic evaluations of seven state-of-the-art LLMs, we reveal significant variation in task difficulty, poor generalization to platforms with less training exposure, and the effectiveness of targeted prompting strategies."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "bd10897908a37b6210f30fb92750027848e10e72",
+    "externalIds": {
+     "ArXiv": "2507.11948",
+     "DBLP": "journals/corr/abs-2507-11948",
+     "DOI": "10.48550/arXiv.2507.11948",
+     "CorpusId": 280232580
+    },
+    "title": "Kevin: Multi-Turn RL for Generating CUDA Kernels",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 89,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.11948, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2391807554",
+      "name": "Carlo Baronio"
+     },
+     {
+      "authorId": "2373275805",
+      "name": "Pietro Marsella"
+     },
+     {
+      "authorId": "2372873983",
+      "name": "Ben Pan"
+     },
+     {
+      "authorId": "2345859822",
+      "name": "Simon Guo"
+     },
+     {
+      "authorId": "2281641748",
+      "name": "Silas Alberti"
+     }
+    ],
+    "abstract": "Writing GPU kernels is a challenging task and critical for AI systems'efficiency. It is also highly iterative: domain experts write code and improve performance through execution feedback. Moreover, it presents verifiable rewards like correctness and speedup, making it a natural environment to apply Reinforcement Learning (RL). To explicitly incorporate the iterative nature of this process into training, we develop a flexible multi-turn RL recipe that addresses unique challenges encountered in real-world settings, such as learning from long trajectories and effective reward attribution across turns. We present Kevin - K(ernel D)evin, the first model trained with multi-turn RL for CUDA kernel generation and optimization. In our evaluation setup, Kevin shows significant gains over its base model (QwQ-32B), improving correctness of generated kernels (in pure CUDA) from 56% to 82% and mean speedup from 0.53x to 1.10x of baseline (PyTorch Eager), and surpassing frontier models like o4-mini (0.78x). Finally, we study its behavior across test-time scaling axes: we found scaling serial refinement more beneficial than parallel sampling. In particular, when given more refinement turns, Kevin shows a higher rate of improvement."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ffea1f0412dfa8149535dbfc3ca0e94e629afad7",
+    "externalIds": {
+     "DBLP": "conf/icml/Ouyang0AZHRM25",
+     "ArXiv": "2502.10517",
+     "DOI": "10.48550/arXiv.2502.10517",
+     "CorpusId": 276408165
+    },
+    "title": "KernelBench: Can LLMs Write Efficient GPU Kernels?",
+    "venue": "International Conference on Machine Learning",
+    "year": 2025,
+    "citationCount": 276,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.10517, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2345816364",
+      "name": "Anne Ouyang"
+     },
+     {
+      "authorId": "2345859822",
+      "name": "Simon Guo"
+     },
+     {
+      "authorId": "2259924225",
+      "name": "Simran Arora"
+     },
+     {
+      "authorId": "2324917699",
+      "name": "Alex L. Zhang"
+     },
+     {
+      "authorId": "2345878831",
+      "name": "William Hu"
+     },
+     {
+      "authorId": "2313917068",
+      "name": "Christopher Ré"
+     },
+     {
+      "authorId": "1861312",
+      "name": "Azalia Mirhoseini"
+     }
+    ],
+    "abstract": "Efficient GPU kernels are crucial for building performant machine learning architectures, but writing them is a time-consuming challenge that requires significant expertise; therefore, we explore using language models (LMs) to automate kernel generation. We introduce KernelBench, an open-source framework for evaluating LMs' ability to write fast and correct kernels on a suite of 250 carefully selected PyTorch ML workloads. KernelBench represents a real-world engineering environment and making progress on the introduced benchmark directly translates to faster practical kernels. We introduce a new evaluation metric fast_p, which measures the percentage of generated kernels that are functionally correct and offer a speedup greater than an adjustable threshold p over baseline. Our experiments across various state-of-the-art models and test-time methods show that frontier reasoning models perform the best out of the box but still fall short overall, matching the PyTorch baseline in less than 20% of the cases. While we show that results can improve by leveraging execution and profiling feedback during iterative refinement, KernelBench remains a challenging benchmark, with its difficulty increasing as we raise speedup threshold p."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a509670659e8b054e2b7d1b6f8a0bc722398fa62",
+    "externalIds": {
+     "DBLP": "conf/asplos/AnselYHGJVBBBBC24",
+     "DOI": "10.1145/3620665.3640366",
+     "CorpusId": 268794728
+    },
+    "title": "PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode Transformation and Graph Compilation",
+    "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+    "year": 2024,
+    "citationCount": 1505,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3620665.3640366?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3620665.3640366, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2297948666",
+      "name": "Jason Ansel"
+     },
+     {
+      "authorId": "2287624500",
+      "name": "E. Yang"
+     },
+     {
+      "authorId": "2298006908",
+      "name": "Horace He"
+     },
+     {
+      "authorId": "3365851",
+      "name": "N. Gimelshein"
+     },
+     {
+      "authorId": "2297974539",
+      "name": "Animesh Jain"
+     },
+     {
+      "authorId": "2297942646",
+      "name": "Michael Voznesensky"
+     },
+     {
+      "authorId": "2297951088",
+      "name": "Bin Bao"
+     },
+     {
+      "authorId": "2297872245",
+      "name": "Peter Bell"
+     },
+     {
+      "authorId": "2215469465",
+      "name": "D. Berard"
+     },
+     {
+      "authorId": "2143743195",
+      "name": "E. Burovski"
+     },
+     {
+      "authorId": "1896604752",
+      "name": "Geeta Chauhan"
+     },
+     {
+      "authorId": "2135372968",
+      "name": "Anjali Chourdia"
+     },
+     {
+      "authorId": "2297948687",
+      "name": "W. Constable"
+     },
+     {
+      "authorId": "3050846",
+      "name": "A. Desmaison"
+     },
+     {
+      "authorId": "2350392466",
+      "name": "Z. DeVito"
+     },
+     {
+      "authorId": "2297942666",
+      "name": "Elias Ellison"
+     },
+     {
+      "authorId": "2287399372",
+      "name": "W. Feng"
+     },
+     {
+      "authorId": "2112954371",
+      "name": "Jiong Gong"
+     },
+     {
+      "authorId": "2297956568",
+      "name": "Michael Gschwind"
+     },
+     {
+      "authorId": "145471611",
+      "name": "B. Hirsh"
+     },
+     {
+      "authorId": "2298000080",
+      "name": "Sherlock Huang"
+     },
+     {
+      "authorId": "2105031978",
+      "name": "Kshiteej Kalambarkar"
+     },
+     {
+      "authorId": "2204763",
+      "name": "Laurent Kirsch"
+     },
+     {
+      "authorId": "2297943173",
+      "name": "Michael Lazos"
+     },
+     {
+      "authorId": "2297949300",
+      "name": "M. Lezcano"
+     },
+     {
+      "authorId": "2298013665",
+      "name": "Yan-Bo Liang"
+     },
+     {
+      "authorId": "2115341173",
+      "name": "J. Liang"
+     },
+     {
+      "authorId": "2298209590",
+      "name": "Yinghai Lu"
+     },
+     {
+      "authorId": "2297948725",
+      "name": "Chi-Keung Luk"
+     },
+     {
+      "authorId": "2130533",
+      "name": "Bertrand A. Maher"
+     },
+     {
+      "authorId": "2238896008",
+      "name": "Yunjie Pan"
+     },
+     {
+      "authorId": "1940183",
+      "name": "C. Puhrsch"
+     },
+     {
+      "authorId": "2248340971",
+      "name": "Matthias Reso"
+     },
+     {
+      "authorId": "2065584985",
+      "name": "Mark-Albert Saroufim"
+     },
+     {
+      "authorId": "8807842",
+      "name": "Marcos Yukio Siraichi"
+     },
+     {
+      "authorId": "2297942583",
+      "name": "Helen Suk"
+     },
+     {
+      "authorId": "2320120892",
+      "name": "Shun-Ting Zhang"
+     },
+     {
+      "authorId": "2061746500",
+      "name": "Michael Suo"
+     },
+     {
+      "authorId": "2275252092",
+      "name": "P. Tillet"
+     },
+     {
+      "authorId": "2297870012",
+      "name": "Xu Zhao"
+     },
+     {
+      "authorId": "2298215581",
+      "name": "Eikan Wang"
+     },
+     {
+      "authorId": "2305203484",
+      "name": "Keren Zhou"
+     },
+     {
+      "authorId": "2297899451",
+      "name": "Richard Zou"
+     },
+     {
+      "authorId": "2297930724",
+      "name": "Xiao-Dong Wang"
+     },
+     {
+      "authorId": "2297956471",
+      "name": "Ajit Mathews"
+     },
+     {
+      "authorId": "1601165846",
+      "name": "W. Wen"
+     },
+     {
+      "authorId": "114250963",
+      "name": "G. Chanan"
+     },
+     {
+      "authorId": "2354562338",
+      "name": "Peng Wu"
+     },
+     {
+      "authorId": "2127604",
+      "name": "Soumith Chintala"
+     }
+    ],
+    "abstract": "This paper introduces two extensions to the popular PyTorch machine learning framework, TorchDynamo and TorchInductor, which implement the torch.compile feature released in PyTorch 2. TorchDynamo is a Python-level just-in-time (JIT) compiler that enables graph compilation in PyTorch programs without sacrificing the flexibility of Python. It achieves this by dynamically modifying Python bytecode before execution and extracting sequences of PyTorch operations into an FX graph, which is then JIT compiled using one of many extensible backends. TorchInductor is the default compiler backend for TorchDynamo, which translates PyTorch programs into OpenAI's Triton for GPUs and C++ for CPUs. Results show that TorchDynamo is able to capture graphs more robustly than prior approaches while adding minimal overhead, and TorchInductor is able to provide a 2.27× inference and 1.41× training geometric mean speedup on an NVIDIA A100 GPU across 180+ real-world models, which outperforms six other compilers. These extensions provide a new way to apply optimizations through compilers in eager mode frameworks like PyTorch."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "eb95c327260725498404eb43ec370d419b8d92c7",
+    "externalIds": {
+     "DBLP": "conf/nips/ZhengYXS0YCKSGB24",
+     "ArXiv": "2312.07104",
+     "DOI": "10.52202/079017-2000",
+     "CorpusId": 266174771
+    },
+    "title": "SGLang: Efficient Execution of Structured Language Model Programs",
+    "venue": "Neural Information Processing Systems",
+    "year": 2023,
+    "citationCount": 1676,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2312.07104",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2312.07104, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2149970173",
+      "name": "Lian-Min Zheng"
+     },
+     {
+      "authorId": "2273793944",
+      "name": "Liangsheng Yin"
+     },
+     {
+      "authorId": "2273723676",
+      "name": "Zhiqiang Xie"
+     },
+     {
+      "authorId": "2262463672",
+      "name": "Chu-Yue Sun"
+     },
+     {
+      "authorId": "2118578950",
+      "name": "Jeff Huang"
+     },
+     {
+      "authorId": "17813719",
+      "name": "C. Yu"
+     },
+     {
+      "authorId": "2265490669",
+      "name": "Shiyi Cao"
+     },
+     {
+      "authorId": "2285635652",
+      "name": "Christoforos E. Kozyrakis"
+     },
+     {
+      "authorId": "2055174324",
+      "name": "Ion Stoica"
+     },
+     {
+      "authorId": "2254681613",
+      "name": "Joseph E. Gonzalez"
+     },
+     {
+      "authorId": "2262214357",
+      "name": "Clark W. Barrett"
+     },
+     {
+      "authorId": "2262215507",
+      "name": "Ying Sheng"
+     }
+    ],
+    "abstract": "Large language models (LLMs) are increasingly used for complex tasks that require multiple generation calls, advanced prompting techniques, control flow, and structured inputs/outputs. However, efficient systems are lacking for programming and executing these applications. We introduce SGLang, a system for efficient execution of complex language model programs. SGLang consists of a frontend language and a runtime. The frontend simplifies programming with primitives for generation and parallelism control. The runtime accelerates execution with novel optimizations like RadixAttention for KV cache reuse and compressed finite state machines for faster structured output decoding. Experiments show that SGLang achieves up to 6.4x higher throughput compared to state-of-the-art inference systems on various large language and multi-modal models on tasks including agent control, logical reasoning, few-shot learning benchmarks, JSON decoding, retrieval-augmented generation pipelines, and multi-turn chat. The code is publicly available at https://github.com/sgl-project/sglang"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "83b90f4a0ae4cc214eb3cc140ccfef9cd99fac05",
+    "externalIds": {
+     "DBLP": "conf/sosp/KwonLZ0ZY0ZS23",
+     "ArXiv": "2309.06180",
+     "DOI": "10.1145/3600006.3613165",
+     "CorpusId": 261697361
+    },
+    "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2023,
+    "citationCount": 9249,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3600006.3613165",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2309.06180, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2239096468",
+      "name": "Woosuk Kwon"
+     },
+     {
+      "authorId": "2141335450",
+      "name": "Zhuo-Han Li"
+     },
+     {
+      "authorId": "92721493",
+      "name": "Si-Yuan Zhuang"
+     },
+     {
+      "authorId": "2209360681",
+      "name": "Ying Sheng"
+     },
+     {
+      "authorId": "2149970173",
+      "name": "Lian-Min Zheng"
+     },
+     {
+      "authorId": "17813719",
+      "name": "C. Yu"
+     },
+     {
+      "authorId": "49988044",
+      "name": "Joseph E. Gonzalez"
+     },
+     {
+      "authorId": "145140331",
+      "name": "Haotong Zhang"
+     },
+     {
+      "authorId": "2055174324",
+      "name": "Ion Stoica"
+     }
+    ],
+    "abstract": "High throughput serving of large language models (LLMs) requires batching sufficiently many requests at a time. However, existing systems struggle because the key-value cache (KV cache) memory for each request is huge and grows and shrinks dynamically. When managed inefficiently, this memory can be significantly wasted by fragmentation and redundant duplication, limiting the batch size. To address this problem, we propose PagedAttention, an attention algorithm inspired by the classical virtual memory and paging techniques in operating systems. On top of it, we build vLLM, an LLM serving system that achieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV cache within and across requests to further reduce memory usage. Our evaluations show that vLLM improves the throughput of popular LLMs by 2--4× with the same level of latency compared to the state-of-the-art systems, such as FasterTransformer and Orca. The improvement is more pronounced with longer sequences, larger models, and more complex decoding algorithms. vLLM's source code is publicly available at https://github.com/vllm-project/vllm."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "558ca2e8c7eb56edd77a52b084e6cc24dffe5bcd",
+    "externalIds": {
+     "DBLP": "conf/nips/AgarwalSCCB21",
+     "ArXiv": "2108.13264",
+     "CorpusId": 237353084
+    },
+    "title": "Deep Reinforcement Learning at the Edge of the Statistical Precipice",
+    "venue": "Neural Information Processing Systems",
+    "year": 2021,
+    "citationCount": 1111,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2108.13264, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "29767024",
+      "name": "Rishabh Agarwal"
+     },
+     {
+      "authorId": "51881243",
+      "name": "Max Schwarzer"
+     },
+     {
+      "authorId": "39163115",
+      "name": "P. S. Castro"
+     },
+     {
+      "authorId": "1760871",
+      "name": "Aaron C. Courville"
+     },
+     {
+      "authorId": "1792298",
+      "name": "Marc G. Bellemare"
+     }
+    ],
+    "abstract": "Deep reinforcement learning (RL) algorithms are predominantly evaluated by comparing their relative performance on a large suite of tasks. Most published results on deep RL benchmarks compare point estimates of aggregate performance such as mean and median scores across tasks, ignoring the statistical uncertainty implied by the use of a finite number of training runs. Beginning with the Arcade Learning Environment (ALE), the shift towards computationally-demanding benchmarks has led to the practice of evaluating only a small number of runs per task, exacerbating the statistical uncertainty in point estimates. In this paper, we argue that reliable evaluation in the few run deep RL regime cannot ignore the uncertainty in results without running the risk of slowing down progress in the field. We illustrate this point using a case study on the Atari 100k benchmark, where we find substantial discrepancies between conclusions drawn from point estimates alone versus a more thorough statistical analysis. With the aim of increasing the field's confidence in reported results with a handful of runs, we advocate for reporting interval estimates of aggregate performance and propose performance profiles to account for the variability in results, as well as present more robust and efficient aggregate metrics, such as interquartile mean scores, to achieve small uncertainty in results. Using such statistical tools, we scrutinize performance evaluations of existing algorithms on other widely used RL benchmarks including the ALE, Procgen, and the DeepMind Control Suite, again revealing discrepancies in prior comparisons. Our findings call for a change in how we evaluate performance in deep RL, for which we present a more rigorous evaluation methodology, accompanied with an open-source library rliable, to prevent unreliable results from stagnating the field."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "acbdbf49f9bc3f151b93d9ca9a06009f4f6eb269",
+    "externalIds": {
+     "ArXiv": "2107.03374",
+     "DBLP": "journals/corr/abs-2107-03374",
+     "CorpusId": 235755472
+    },
+    "title": "Evaluating Large Language Models Trained on Code",
+    "venue": "arXiv.org",
+    "year": 2021,
+    "citationCount": 12243,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2107.03374, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2108828435",
+      "name": "Mark Chen"
+     },
+     {
+      "authorId": "2065005836",
+      "name": "Jerry Tworek"
+     },
+     {
+      "authorId": "35450887",
+      "name": "Heewoo Jun"
+     },
+     {
+      "authorId": "153930486",
+      "name": "Qiming Yuan"
+     },
+     {
+      "authorId": "1463773776",
+      "name": "Henrique Pondé de Oliveira Pinto"
+     },
+     {
+      "authorId": "2053807409",
+      "name": "J. Kaplan"
+     },
+     {
+      "authorId": "144632352",
+      "name": "Harrison Edwards"
+     },
+     {
+      "authorId": "2311887305",
+      "name": "Yuri Burda"
+     },
+     {
+      "authorId": "2117706920",
+      "name": "Nicholas Joseph"
+     },
+     {
+      "authorId": "2065151121",
+      "name": "Greg Brockman"
+     },
+     {
+      "authorId": "2064770039",
+      "name": "Alex Ray"
+     },
+     {
+      "authorId": "41158993",
+      "name": "Raul Puri"
+     },
+     {
+      "authorId": "2064404342",
+      "name": "G. Krueger"
+     },
+     {
+      "authorId": "2136008481",
+      "name": "Michael Petrov"
+     },
+     {
+      "authorId": "2103414",
+      "name": "H. Khlaaf"
+     },
+     {
+      "authorId": "144864359",
+      "name": "G. Sastry"
+     },
+     {
+      "authorId": "2051714782",
+      "name": "Pamela Mishkin"
+     },
+     {
+      "authorId": "1466431052",
+      "name": "Brooke Chan"
+     },
+     {
+      "authorId": "145565184",
+      "name": "Scott Gray"
+     },
+     {
+      "authorId": "39849748",
+      "name": "Nick Ryder"
+     },
+     {
+      "authorId": "2068123790",
+      "name": "Mikhail Pavlov"
+     },
+     {
+      "authorId": "146162186",
+      "name": "Alethea Power"
+     },
+     {
+      "authorId": "40527594",
+      "name": "Lukasz Kaiser"
+     },
+     {
+      "authorId": "2275251620",
+      "name": "Mo Bavarian"
+     },
+     {
+      "authorId": "2059411355",
+      "name": "Clemens Winter"
+     },
+     {
+      "authorId": "2275252092",
+      "name": "P. Tillet"
+     },
+     {
+      "authorId": "9927844",
+      "name": "F. Such"
+     },
+     {
+      "authorId": "80876468",
+      "name": "D. Cummings"
+     },
+     {
+      "authorId": "3407285",
+      "name": "Matthias Plappert"
+     },
+     {
+      "authorId": "2117714459",
+      "name": "Fotios Chantzis"
+     },
+     {
+      "authorId": "2057742918",
+      "name": "Elizabeth Barnes"
+     },
+     {
+      "authorId": "1404060687",
+      "name": "A. Herbert-Voss"
+     },
+     {
+      "authorId": "39121861",
+      "name": "W. H. Guss"
+     },
+     {
+      "authorId": "38967461",
+      "name": "Alex Nichol"
+     },
+     {
+      "authorId": "34800652",
+      "name": "A. Paino"
+     },
+     {
+      "authorId": "145950540",
+      "name": "N. Tezak"
+     },
+     {
+      "authorId": "2275750817",
+      "name": "Jie Tang"
+     },
+     {
+      "authorId": "2256699302",
+      "name": "Igor Babuschkin"
+     },
+     {
+      "authorId": "2054519183",
+      "name": "S. Balaji"
+     },
+     {
+      "authorId": "150298413",
+      "name": "Shantanu Jain"
+     },
+     {
+      "authorId": "2331855884",
+      "name": "William Saunders"
+     },
+     {
+      "authorId": "144239765",
+      "name": "Christopher Hesse"
+     },
+     {
+      "authorId": "153480842",
+      "name": "A. Carr"
+     },
+     {
+      "authorId": "2990741",
+      "name": "Jan Leike"
+     },
+     {
+      "authorId": "3381809",
+      "name": "Joshua Achiam"
+     },
+     {
+      "authorId": "40055795",
+      "name": "Vedant Misra"
+     },
+     {
+      "authorId": "1404556973",
+      "name": "Evan Morikawa"
+     },
+     {
+      "authorId": "38909097",
+      "name": "A. Radford"
+     },
+     {
+      "authorId": "3555117",
+      "name": "M. Knight"
+     },
+     {
+      "authorId": "35167962",
+      "name": "Miles Brundage"
+     },
+     {
+      "authorId": "2117715631",
+      "name": "M. Murati"
+     },
+     {
+      "authorId": "2059169400",
+      "name": "Katie Mayer"
+     },
+     {
+      "authorId": "2930640",
+      "name": "Peter Welinder"
+     },
+     {
+      "authorId": "39593364",
+      "name": "Bob McGrew"
+     },
+     {
+      "authorId": "2698777",
+      "name": "D. Amodei"
+     },
+     {
+      "authorId": "52238703",
+      "name": "Sam McCandlish"
+     },
+     {
+      "authorId": "1701686",
+      "name": "I. Sutskever"
+     },
+     {
+      "authorId": "2563432",
+      "name": "W. Zaremba"
+     }
+    ],
+    "abstract": "We introduce Codex, a GPT language model fine-tuned on publicly available code from GitHub, and study its Python code-writing capabilities. A distinct production version of Codex powers GitHub Copilot. On HumanEval, a new evaluation set we release to measure functional correctness for synthesizing programs from docstrings, our model solves 28.8% of the problems, while GPT-3 solves 0% and GPT-J solves 11.4%. Furthermore, we find that repeated sampling from the model is a surprisingly effective strategy for producing working solutions to difficult prompts. Using this method, we solve 70.2% of our problems with 100 samples per problem. Careful investigation of our model reveals its limitations, including difficulty with docstrings describing long chains of operations and with binding operations to variables. Finally, we discuss the potential broader impacts of deploying powerful code generation technologies, covering safety, security, and economics."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3c8a456509e6c0805354bd40a35e3f2dbf8069b1",
+    "externalIds": {
+     "MAG": "2970971581",
+     "ArXiv": "1912.01703",
+     "DBLP": "conf/nips/PaszkeGMLBCKLGA19",
+     "CorpusId": 202786778
+    },
+    "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+    "venue": "Neural Information Processing Systems",
+    "year": 2019,
+    "citationCount": 56539,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1912.01703, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3407277",
+      "name": "A. Paszke"
+     },
+     {
+      "authorId": "39793298",
+      "name": "Sam Gross"
+     },
+     {
+      "authorId": "1403239967",
+      "name": "Francisco Massa"
+     },
+     {
+      "authorId": "1977806",
+      "name": "A. Lerer"
+     },
+     {
+      "authorId": "2065251344",
+      "name": "James Bradbury"
+     },
+     {
+      "authorId": "114250963",
+      "name": "G. Chanan"
+     },
+     {
+      "authorId": "2059271276",
+      "name": "T. Killeen"
+     },
+     {
+      "authorId": "3370429",
+      "name": "Ze-Ming Lin"
+     },
+     {
+      "authorId": "3365851",
+      "name": "N. Gimelshein"
+     },
+     {
+      "authorId": "3029482",
+      "name": "L. Antiga"
+     },
+     {
+      "authorId": "3050846",
+      "name": "A. Desmaison"
+     },
+     {
+      "authorId": "1473151134",
+      "name": "Andreas Köpf"
+     },
+     {
+      "authorId": "2052812305",
+      "name": "Edward Yang"
+     },
+     {
+      "authorId": "2350392466",
+      "name": "Z. DeVito"
+     },
+     {
+      "authorId": "10707709",
+      "name": "M. Raison"
+     },
+     {
+      "authorId": "41203992",
+      "name": "A. Tejani"
+     },
+     {
+      "authorId": "22236100",
+      "name": "S. Chilamkurthy"
+     },
+     {
+      "authorId": "32163737",
+      "name": "Benoit Steiner"
+     },
+     {
+      "authorId": "152599430",
+      "name": "Lu Fang"
+     },
+     {
+      "authorId": "2113829116",
+      "name": "Jun-Jie Bai"
+     },
+     {
+      "authorId": "2127604",
+      "name": "Soumith Chintala"
+     }
+    ],
+    "abstract": "Deep learning frameworks have often focused on either usability or speed, but not both. PyTorch is a machine learning library that shows that these two goals are in fact compatible: it was designed from first principles to support an imperative and Pythonic programming style that supports code as a model, makes debugging easy and is consistent with other popular scientific computing libraries, while remaining efficient and supporting hardware accelerators such as GPUs. In this paper, we detail the principles that drove the implementation of PyTorch and how they are reflected in its architecture. We emphasize that every aspect of PyTorch is a regular Python program under the full control of its user. We also explain how the careful and pragmatic implementation of the key components of its runtime enables them to work together to achieve compelling performance. We demonstrate the efficiency of individual subsystems, as well as the overall speed of PyTorch on several commonly used benchmarks."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "661d142c23cb2a3207d5f1ba2ac7ff61f2d4fb2f",
+    "externalIds": {
+     "MAG": "2954698171",
+     "DBLP": "conf/pldi/TilletKC19",
+     "DOI": "10.1145/3315508.3329973",
+     "CorpusId": 184488182
+    },
+    "title": "Triton: an intermediate language and compiler for tiled neural network computations",
+    "venue": "MAPL@PLDI",
+    "year": 2019,
+    "citationCount": 1010,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3315508.3329973?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3315508.3329973, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2365256215",
+      "name": "Philippe Tillet"
+     },
+     {
+      "authorId": "2105859614",
+      "name": "Hsiang-Tsung Kung"
+     },
+     {
+      "authorId": "2042941",
+      "name": "David D. Cox"
+     }
+    ],
+    "abstract": "The validation and deployment of novel research ideas in the field of Deep Learning is often limited by the availability of efficient compute kernels for certain basic primitives. In particular, operations that cannot leverage existing vendor libraries (e.g., cuBLAS, cuDNN) are at risk of facing poor device utilization unless custom implementations are written by experts – usually at the expense of portability. For this reason, the development of new programming abstractions for specifying custom Deep Learning workloads at a minimal performance cost has become crucial. We present Triton, a language and compiler centered around the concept of tile, i.e., statically shaped multi-dimensional sub-arrays. Our approach revolves around (1) a C-based language and an LLVM-based intermediate representation (IR) for expressing tensor programs in terms of operations on parametric tile variables and (2) a set of novel tile-level optimization passes for compiling these programs into efficient GPU code. We demonstrate how Triton can be used to build portable implementations of matrix multiplication and convolution kernels on par with hand-tuned vendor libraries (cuBLAS / cuDNN), or for efficiently implementing recent research ideas such as shift convolutions."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1fd4694e7c2d9c872a427d50e81b5475056de6bc",
+    "externalIds": {
+     "MAG": "2994714051",
+     "ArXiv": "1903.00374",
+     "DBLP": "journals/corr/abs-1903-00374",
+     "CorpusId": 67856232
+    },
+    "title": "Model-Based Reinforcement Learning for Atari",
+    "venue": "International Conference on Learning Representations",
+    "year": 2019,
+    "citationCount": 1023,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1903.00374, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "40527594",
+      "name": "Lukasz Kaiser"
+     },
+     {
+      "authorId": "3365707",
+      "name": "M. Babaeizadeh"
+     },
+     {
+      "authorId": "29900205",
+      "name": "Piotr Milos"
+     },
+     {
+      "authorId": "41022287",
+      "name": "B. Osinski"
+     },
+     {
+      "authorId": "143775101",
+      "name": "R. Campbell"
+     },
+     {
+      "authorId": "30770224",
+      "name": "K. Czechowski"
+     },
+     {
+      "authorId": "1761978",
+      "name": "D. Erhan"
+     },
+     {
+      "authorId": "46881670",
+      "name": "Chelsea Finn"
+     },
+     {
+      "authorId": "49265654",
+      "name": "Piotr Kozakowski"
+     },
+     {
+      "authorId": "1736651",
+      "name": "S. Levine"
+     },
+     {
+      "authorId": "1579862074",
+      "name": "Afroz Mohiuddin"
+     },
+     {
+      "authorId": "35474601",
+      "name": "Ryan Sepassi"
+     },
+     {
+      "authorId": "145499435",
+      "name": "G. Tucker"
+     },
+     {
+      "authorId": "47407464",
+      "name": "H. Michalewski"
+     }
+    ],
+    "abstract": "Model-free reinforcement learning (RL) can be used to learn effective policies for complex tasks, such as Atari games, even from image observations. However, this typically requires very large amounts of interaction -- substantially more, in fact, than a human would need to learn the same games. How can people learn so quickly? Part of the answer may be that people can learn how the game works and predict which actions will lead to desirable outcomes. In this paper, we explore how video prediction models can similarly enable agents to solve Atari games with fewer interactions than model-free methods. We describe Simulated Policy Learning (SimPLe), a complete model-based deep RL algorithm based on video prediction models and present a comparison of several model architectures, including a novel architecture that yields the best results in our setting. Our experiments evaluate SimPLe on a range of Atari games in low data regime of 100k interactions between the agent and the environment, which corresponds to two hours of real-time play. In most games SimPLe outperforms state-of-the-art model-free algorithms, in some games by over an order of magnitude."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e31d26f25c60f81696ddefda81ae18ba95b16168",
+    "externalIds": {
+     "DBLP": "journals/cacm/FlemingW86",
+     "MAG": "2072916763",
+     "DOI": "10.1145/5666.5673",
+     "CorpusId": 1047380
+    },
+    "title": "How not to lie with statistics: the correct way to summarize benchmark results",
+    "venue": "CACM",
+    "year": 1986,
+    "citationCount": 528,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/5666.5673",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/5666.5673?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/5666.5673, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2095507393",
+      "name": "P. Fleming"
+     },
+     {
+      "authorId": "2057257824",
+      "name": "J. J. Wallace"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Standard Performance Evaluation Corporation (SPEC)",
+    "venue": "spec.org/cpu2017/",
+    "year": 2017,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Backendbench: An evaluation suite for testing how well llms and humans can write pytorch",
+    "venue": "backends",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "KernelFlow-ops",
+    "venue": ". cuda-optimized-skill",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "B Full Operator List Tables 7, 8, and 9 list the complete operator names for the three KernelGenBench subsets",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Total ai chip memory bandwidth has grown 4.1x per year, now reaching 70 million terabytes per second, 2026",
+    "venue": "/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "TongmingLAIC",
+    "venue": "AKO4ALL",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "The ai index 2026 annual report",
+    "venue": "Technical report",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "FlagOS contributors",
+    "venue": "Flagos/flaggems: An operator library for large language models implemented in the triton language",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Tritongym: A benchmark for agentic llm workflows in triton gpu code generation",
+    "venue": "Forty-third International Conference on Machine Learning",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Kernel-llm: Making kernel development more accessible",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

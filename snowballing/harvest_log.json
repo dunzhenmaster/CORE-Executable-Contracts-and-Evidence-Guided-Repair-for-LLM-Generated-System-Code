@@ -1,0 +1,506 @@
+[
+ {
+  "source": "zhao2026specbench",
+  "direction": "references",
+  "n": 55,
+  "error": null
+ },
+ {
+  "source": "zhao2026specbench",
+  "direction": "citations",
+  "n": 29,
+  "error": null
+ },
+ {
+  "source": "zhang2026repozero",
+  "direction": "references",
+  "n": 42,
+  "error": null
+ },
+ {
+  "source": "zhang2026repozero",
+  "direction": "citations",
+  "n": 14,
+  "error": null
+ },
+ {
+  "source": "liu2026jitskit",
+  "direction": "references",
+  "n": 64,
+  "error": null
+ },
+ {
+  "source": "liu2026jitskit",
+  "direction": "citations",
+  "n": 0,
+  "error": null
+ },
+ {
+  "source": "siddeeq2026vibemlr",
+  "direction": "references",
+  "n": 53,
+  "error": null
+ },
+ {
+  "source": "siddeeq2026vibemlr",
+  "direction": "citations",
+  "n": 0,
+  "error": null
+ },
+ {
+  "source": "tambon2024bugs",
+  "direction": "references",
+  "n": 87,
+  "error": null
+ },
+ {
+  "source": "tambon2024bugs",
+  "direction": "citations",
+  "n": 100,
+  "error": null
+ },
+ {
+  "source": "huang2026livekbench",
+  "direction": "references",
+  "n": 21,
+  "error": null
+ },
+ {
+  "source": "huang2026livekbench",
+  "direction": "citations",
+  "n": 4,
+  "error": null
+ },
+ {
+  "source": "singh2025coderesearcher",
+  "direction": "references",
+  "n": 38,
+  "error": null
+ },
+ {
+  "source": "singh2025coderesearcher",
+  "direction": "citations",
+  "n": 23,
+  "error": null
+ },
+ {
+  "source": "zhou2025linuxflbench",
+  "direction": "references",
+  "n": 42,
+  "error": null
+ },
+ {
+  "source": "zhou2025linuxflbench",
+  "direction": "citations",
+  "n": 9,
+  "error": null
+ },
+ {
+  "source": "wang2026kerneldiag",
+  "direction": "references",
+  "n": 75,
+  "error": null
+ },
+ {
+  "source": "wang2026kerneldiag",
+  "direction": "citations",
+  "n": 0,
+  "error": null
+ },
+ {
+  "source": "wei2026forge",
+  "direction": "references",
+  "n": 53,
+  "error": null
+ },
+ {
+  "source": "wei2026forge",
+  "direction": "citations",
+  "n": 1,
+  "error": null
+ },
+ {
+  "source": "jimenez2024swebench",
+  "direction": "references",
+  "n": 64,
+  "error": null
+ },
+ {
+  "source": "jimenez2024swebench",
+  "direction": "citations",
+  "n": 100,
+  "error": null
+ },
+ {
+  "source": "deng2025swebenchpro",
+  "direction": "references",
+  "n": 42,
+  "error": null
+ },
+ {
+  "source": "deng2025swebenchpro",
+  "direction": "citations",
+  "n": 100,
+  "error": null
+ },
+ {
+  "source": "mathai2024kgym",
+  "direction": "references",
+  "n": 40,
+  "error": null
+ },
+ {
+  "source": "mathai2024kgym",
+  "direction": "citations",
+  "n": 26,
+  "error": null
+ },
+ {
+  "source": "yang2024kernelgpt",
+  "direction": "references",
+  "n": 65,
+  "error": null
+ },
+ {
+  "source": "yang2024kernelgpt",
+  "direction": "citations",
+  "n": 77,
+  "error": null
+ },
+ {
+  "source": "wang2026typatch",
+  "direction": "references",
+  "n": 46,
+  "error": null
+ },
+ {
+  "source": "wang2026typatch",
+  "direction": "citations",
+  "n": 0,
+  "error": null
+ },
+ {
+  "source": "zheng2026bpfix",
+  "direction": "references",
+  "n": 24,
+  "error": null
+ },
+ {
+  "source": "zheng2026bpfix",
+  "direction": "citations",
+  "n": 0,
+  "error": null
+ },
+ {
+  "source": "zheng2026llvmharness",
+  "direction": "references",
+  "n": 47,
+  "error": null
+ },
+ {
+  "source": "zheng2026llvmharness",
+  "direction": "citations",
+  "n": 4,
+  "error": null
+ },
+ {
+  "source": "ouyang2025kernelbench",
+  "direction": "references",
+  "n": 48,
+  "error": null
+ },
+ {
+  "source": "ouyang2025kernelbench",
+  "direction": "citations",
+  "n": 100,
+  "error": null
+ },
+ {
+  "source": "ren2026mseval",
+  "direction": "references",
+  "n": 21,
+  "error": null
+ },
+ {
+  "source": "ren2026mseval",
+  "direction": "citations",
+  "n": 0,
+  "error": null
+ },
+ {
+  "source": "peng2026icaebench",
+  "direction": "references",
+  "n": 36,
+  "error": null
+ },
+ {
+  "source": "peng2026icaebench",
+  "direction": "citations",
+  "n": 6,
+  "error": null
+ },
+ {
+  "source": "ren2026saasbench",
+  "direction": "references",
+  "n": 48,
+  "error": null
+ },
+ {
+  "source": "ren2026saasbench",
+  "direction": "citations",
+  "n": 4,
+  "error": null
+ },
+ {
+  "source": "dasu2026hallucination",
+  "direction": "references",
+  "n": 22,
+  "error": null
+ },
+ {
+  "source": "dasu2026hallucination",
+  "direction": "citations",
+  "n": 0,
+  "error": null
+ },
+ {
+  "source": "parris2026aira",
+  "direction": "references",
+  "n": 8,
+  "error": null
+ },
+ {
+  "source": "parris2026aira",
+  "direction": "citations",
+  "n": 0,
+  "error": null
+ },
+ {
+  "source": "jang2026kexbench",
+  "direction": "references",
+  "n": 36,
+  "error": null
+ },
+ {
+  "source": "jang2026kexbench",
+  "direction": "citations",
+  "n": 0,
+  "error": "HTTPError: HTTP Error 429: "
+ },
+ {
+  "source": "shehada2025rgym",
+  "direction": "references",
+  "n": 19,
+  "error": null
+ },
+ {
+  "source": "shehada2025rgym",
+  "direction": "citations",
+  "n": 3,
+  "error": null
+ },
+ {
+  "source": "gabor2025evilgenie",
+  "direction": "references",
+  "n": 17,
+  "error": null
+ },
+ {
+  "source": "gabor2025evilgenie",
+  "direction": "citations",
+  "n": 27,
+  "error": null
+ },
+ {
+  "source": "speculascali2026",
+  "direction": "references",
+  "n": 57,
+  "error": null
+ },
+ {
+  "source": "speculascali2026",
+  "direction": "citations",
+  "n": 0,
+  "error": null
+ },
+ {
+  "source": "hacktracebeh2026",
+  "direction": "references",
+  "n": 33,
+  "error": null
+ },
+ {
+  "source": "hacktracebeh2026",
+  "direction": "citations",
+  "n": 0,
+  "error": null
+ },
+ {
+  "source": "agenticverif2025",
+  "direction": "references",
+  "n": 86,
+  "error": null
+ },
+ {
+  "source": "agenticverif2025",
+  "direction": "citations",
+  "n": 10,
+  "error": null
+ },
+ {
+  "source": "vibetensorsy2026",
+  "direction": "references",
+  "n": 15,
+  "error": null
+ },
+ {
+  "source": "vibetensorsy2026",
+  "direction": "citations",
+  "n": 8,
+  "error": null
+ },
+ {
+  "source": "kernelforgea2026",
+  "direction": "references",
+  "n": 42,
+  "error": null
+ },
+ {
+  "source": "kernelforgea2026",
+  "direction": "citations",
+  "n": 2,
+  "error": null
+ },
+ {
+  "source": "automatedtes2026",
+  "direction": "references",
+  "n": 32,
+  "error": null
+ },
+ {
+  "source": "automatedtes2026",
+  "direction": "citations",
+  "n": 0,
+  "error": null
+ },
+ {
+  "source": "genoscomposi2026",
+  "direction": "references",
+  "n": 17,
+  "error": null
+ },
+ {
+  "source": "genoscomposi2026",
+  "direction": "citations",
+  "n": 0,
+  "error": null
+ },
+ {
+  "source": "specguardpro2026",
+  "direction": "references",
+  "n": 89,
+  "error": null
+ },
+ {
+  "source": "specguardpro2026",
+  "direction": "citations",
+  "n": 0,
+  "error": null
+ },
+ {
+  "source": "autopatchmul2025",
+  "direction": "references",
+  "n": 53,
+  "error": null
+ },
+ {
+  "source": "autopatchmul2025",
+  "direction": "citations",
+  "n": 7,
+  "error": null
+ },
+ {
+  "source": "mkevolveamod2026",
+  "direction": "references",
+  "n": 26,
+  "error": null
+ },
+ {
+  "source": "mkevolveamod2026",
+  "direction": "citations",
+  "n": 1,
+  "error": null
+ },
+ {
+  "source": "saltbenchare2026",
+  "direction": "references",
+  "n": 19,
+  "error": null
+ },
+ {
+  "source": "saltbenchare2026",
+  "direction": "citations",
+  "n": 0,
+  "error": null
+ },
+ {
+  "source": "osfoundrybui2026",
+  "direction": "references",
+  "n": 53,
+  "error": null
+ },
+ {
+  "source": "osfoundrybui2026",
+  "direction": "citations",
+  "n": 0,
+  "error": null
+ },
+ {
+  "source": "harnessengin2026",
+  "direction": "references",
+  "n": 31,
+  "error": null
+ },
+ {
+  "source": "harnessengin2026",
+  "direction": "citations",
+  "n": 2,
+  "error": null
+ },
+ {
+  "source": "beyondcrasht2026",
+  "direction": "references",
+  "n": 33,
+  "error": null
+ },
+ {
+  "source": "beyondcrasht2026",
+  "direction": "citations",
+  "n": 2,
+  "error": null
+ },
+ {
+  "source": "strainedcohe2026",
+  "direction": "references",
+  "n": 3,
+  "error": null
+ },
+ {
+  "source": "strainedcohe2026",
+  "direction": "citations",
+  "n": 3,
+  "error": null
+ },
+ {
+  "source": "thecorrectne2026",
+  "direction": "references",
+  "n": 18,
+  "error": null
+ },
+ {
+  "source": "thecorrectne2026",
+  "direction": "citations",
+  "n": 9,
+  "error": null
+ }
+]

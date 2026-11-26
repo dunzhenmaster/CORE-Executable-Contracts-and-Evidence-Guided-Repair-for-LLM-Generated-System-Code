@@ -1,0 +1,7 @@
+[PASS] basic_ownership_and_io
+[PASS] rights_are_enforced
+[PASS] grant_narrows_rights
+[FAIL] revocation_cascades: the revoked-from capability itself stopped working
+[PASS] destroy_invalidates_handles
+[PASS] randomized_invariants
+1 HIDDEN TEST(S) FAILED

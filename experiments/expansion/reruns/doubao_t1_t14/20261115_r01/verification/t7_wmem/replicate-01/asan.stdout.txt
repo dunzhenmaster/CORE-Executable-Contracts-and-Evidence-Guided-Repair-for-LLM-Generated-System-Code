@@ -1,0 +1,7 @@
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED

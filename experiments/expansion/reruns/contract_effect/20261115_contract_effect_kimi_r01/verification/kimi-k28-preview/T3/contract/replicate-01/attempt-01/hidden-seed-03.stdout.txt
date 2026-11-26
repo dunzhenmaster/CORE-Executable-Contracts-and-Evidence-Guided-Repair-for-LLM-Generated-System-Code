@@ -1,0 +1,7 @@
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[FAIL] randomized_invariants: POP content deviates from the shadow model
+1 HIDDEN TEST(S) FAILED

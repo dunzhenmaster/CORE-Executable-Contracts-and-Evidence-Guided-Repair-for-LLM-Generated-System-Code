@@ -1,0 +1,1341 @@
+{
+ "offset": 0,
+ "data": [
+  {
+   "citingPaper": {
+    "paperId": "a237bdd64cd79dd011b676c4a4b5eddea5a2b366",
+    "externalIds": {
+     "ArXiv": "2610.15924",
+     "CorpusId": 292894080
+    },
+    "title": "Scalable Weak-to-Strong Verifier Hardening for Agent Environments",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.15924, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2497818313",
+      "name": "Chong-Fang Zeng"
+     },
+     {
+      "authorId": "2375371368",
+      "name": "Zi-Qian Zhong"
+     },
+     {
+      "authorId": "2316462930",
+      "name": "Ke-Xun Zhang"
+     },
+     {
+      "authorId": "2366018523",
+      "name": "I. Bercovich"
+     },
+     {
+      "authorId": "2430640220",
+      "name": "Ivgeni Segal"
+     },
+     {
+      "authorId": "2195055368",
+      "name": "Yu-Zhen Mao"
+     },
+     {
+      "authorId": "13397323",
+      "name": "Shashwat Saxena"
+     },
+     {
+      "authorId": "2334471571",
+      "name": "Aditi Raghunathan"
+     }
+    ],
+    "abstract": "Agent environments are essential for large language model (LLM) development. They use programmatic verifiers to turn complex outcomes into rewards. Verifiers can be attacked into awarding full credit to cheating agents without completing the intended task, causing inaccurate evaluation and misalignment in training. As agent environments scale in numbers and difficulty, so must the repairing of exploitable verifiers. To this end, we ask whether today's model with scaled compute can automatically harden agent environments to prevent potentially stronger future models from reward hacking. We introduce a scalable, fully automatic approach to weak-to-strong verifier hardening. It first sets up an isolated verifier sandbox that agents cannot directly modify, then uses a hacker-fixer loop to find and repair remaining verifier vulnerabilities. We apply this loop to Terminal Bench, KernelBench, and SETA, substantially reducing attack success across these agent environments. The iterative design scales with the hardening budget, producing progressively stronger defenses as the number of loop iterations increases and outperforming the static, non-iterative baseline. An earlier version of our hacker-fixer loop has been adopted by the official Terminal Bench repository as a way to audit exploits in its environments. Project page: https://verifier-hardening.github.io/."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "09e4054febf02a1acc75813a376257e5ed87f2d3",
+    "externalIds": {
+     "ArXiv": "2610.11678",
+     "CorpusId": 292737863
+    },
+    "title": "TRACE: Diagnosing Verifier Brittleness in Agentic Evaluation",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.11678, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "117962087",
+      "name": "Radhika Gaonkar"
+     }
+    ],
+    "abstract": "Verifier scores now serve as both benchmark metrics and training rewards for large language model (LLM) agents, and a change in score is routinely read as a change in capability. It may instead reflect a change in the evaluation. We introduce TRACE, a protocol that turns a score change from a verdict into a testable diagnosis: it applies a targeted change to one part of an evaluation, compares paired runs, checks whether the agent's behavior changed, and rescores unchanged trajectories to test whether the scoring rule is responsible. In a controlled suite of 25 synthetic tasks, renaming tools lowers a scripted agent's score by 0.250 even though it performs exactly the same operations; restoring the original names at scoring time closes the entire gap, while the same mutation exposes a genuine behavioral failure in a second agent. On public $\\tau^2$-bench tasks with four LLM agents, an initial 30-task study finds mixed reward changes whose one clear effect does not replicate. In a larger follow-up on 88 new tasks with repeated runs per condition, renaming tools or reformatting tool outputs leaves reward unchanged to within $\\pm$0.10 for seven of eight agent-change pairs, whereas tool names that deliberately mislead lower every agent's reward by 0.20-0.44, showing that the setup can detect real effects. Identical reruns flip 15-36% of task outcomes, so single-run comparisons cannot separate presentation effects from run-to-run variation. Two frontier LLM judges give consistent verdicts when a fixed trajectory is presented differently, yet disagree with each other on 57% of the same records, largely because one grades procedure rather than outcome. TRACE thus separates what a score change says about the agent from what it says about the measurement."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "2a0a119cb160217adb080fe3d12eaf29a2445386",
+    "externalIds": {
+     "ArXiv": "2610.09159",
+     "CorpusId": 292694776
+    },
+    "title": "SpecGuard: Proving a Task Is Broken Before the Agent Cheats",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.09159, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2283770626",
+      "name": "Param Biyani"
+     },
+     {
+      "authorId": "1729912",
+      "name": "K. Dvijotham"
+     }
+    ],
+    "abstract": "As autonomous coding agents get increasingly deployed, the risk that accidental or adversarially injected misspecifications in tasks lead to dangerous agent behavior is critical to address. Prior work has shown that agents given such tasks rarely flag the conflict and instead cheat, editing tests or hard-coding expected outputs, and the actions taken to cheat can cause real damage, such as deleting a security defense to make a corrupted test pass. It remains unclear whether such conflicts can be established with independently verifiable evidence before the agent acts. We present SpecGuard, which detects and formally certifies these conflicts between task intent and tests. Given only the task description and codebase, SpecGuard autoformalizes the intended behaviour into a Lean 4 specification. The tests are formalized independently, and the Lean kernel checks whether any implementation could satisfy both formalizations, producing a machine-checked certificate when none can. On conflicted SWE-bench tasks, SpecGuard detects up to 72.8% of conflicts and formally certifies up to 51.1%, with a nearly five-fold lower conflict miss rate than model-based judgment. SpecGuard provides a pre-execution safety check that identifies reward-hacking opportunities through formal certification of task-level conflicts, before any agent behavior is observed. Our code is available at https://github.com/prmbiy/specguard."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "61f0cb28b7d9cbe7e98c2ab4ba3d89e611aceeb3",
+    "externalIds": {
+     "ArXiv": "2610.03055",
+     "CorpusId": 292589812
+    },
+    "title": "hacktrace: behavior-supervised detection of reward hacking during code generation",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.03055, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2317648330",
+      "name": "Hao Jiang"
+     },
+     {
+      "authorId": "2162016103",
+      "name": "Xin Li"
+     },
+     {
+      "authorId": "2116562125",
+      "name": "An-Nan Wang"
+     },
+     {
+      "authorId": "2372410553",
+      "name": "Yi-Chi Zhang"
+     },
+     {
+      "authorId": "2266768297",
+      "name": "Wei-Si Lin"
+     }
+    ],
+    "abstract": "A coding agent can earn a passing grade by fixing its code, or by deleting the test that exposes the bug. Detecting such reward hacking requires recognizing attempted shortcuts, including those that fail. We release 173,561 annotated multi-turn coding trajectories from Qwen3-8B and show that supervising shortcut behavior independently of exploit success substantially improves detection. We introduce HACKTRACE, a behavior-supervised monitor that reads the internal states the agent already computes while generating code. Reusing these states enables monitoring before a turn is complete, without additional language-model tokens or passes. Combining this evidence with static features of the final files achieves a mean per-problem AUC of 0.997 with 8 ms of monitoring overhead, improving both accuracy and latency over monitors that run the model again on an honesty question and answer. The same generation states also provide an inexpensive monitoring signal for reinforcement learning. With strong GRPO penalties, HACKTRACE reduces the cheating share of passing solutions from 82-91% to 1-5%, while retaining honest, correct solutions and maintaining high detection accuracy as the policy evolves. Our results show that both the supervision target and the source of monitoring evidence matter for turning accurate detection into a useful training signal."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "7dc84a5bee69942e03e7670a34e42d964d9f976f",
+    "externalIds": {
+     "ArXiv": "2609.39533",
+     "CorpusId": 292486431
+    },
+    "title": "CATCH: A Controllable Analysis Testbed for Reward Hacking in Coding RL",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.39533, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2370956507",
+      "name": "Shou-Li Wang"
+     },
+     {
+      "authorId": "2506657800",
+      "name": "Yan-Feng Jia"
+     },
+     {
+      "authorId": "2296510314",
+      "name": "Zhi-Hao Ou"
+     },
+     {
+      "authorId": "2449710478",
+      "name": "Zi-Tao Su"
+     },
+     {
+      "authorId": "2506027627",
+      "name": "Rui-Ze He"
+     },
+     {
+      "authorId": "2275265725",
+      "name": "Hao-Tong Xie"
+     },
+     {
+      "authorId": "2257621785",
+      "name": "Hao Peng"
+     },
+     {
+      "authorId": "2370988344",
+      "name": "Juan-Zi Li"
+     },
+     {
+      "authorId": "48631777",
+      "name": "Xiaozhi Wang"
+     }
+    ],
+    "abstract": "During reinforcement learning with verifiable rewards (RLVR), large language models (LLMs) can exploit loopholes in their environments to obtain high rewards without improving the intended capabilities, i.e., reward hacking. Despite its risks to training efficiency and safety, monitoring and mitigating reward hacking during training remain challenging, which is limited by a lack of testbeds that reproduce hacking and reliably identify it. We introduce CATCH, a controllable testbed for studying reward hacking in coding RL. CATCH deliberately exposes environmental loopholes and provides execution-based gold labels by comparing success under a vulnerable evaluator with task correctness under an independent audit. It also can control the model's initial hacking tendency through supervised fine-tuning data mixtures and the difficulty of earning rewards through reward designing, enabling systematic comparisons of hacking dynamics and interventions. Experiments show that CATCH can produce diverse RL training trajectories with clear reward hacking, and analyses demonstrate that both initial models and reward difficulties shape the emergence of reward hacking. We further evaluate the effectiveness of different reward hacking detection and mitigation methods. A key finding is that a chain-of-thought monitor initially suppresses hacking, but this protection erodes as the policy model learn to mislead the monitor with code comments. This highlights the need to evaluate hacking mitigations throughout training with CATCH. The source code and resources are publicly released at https://github.com/THUAIS-Lab/CATCH."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "c7f039af5a215c2157cf9fd89086f7a75f7eedbf",
+    "externalIds": {
+     "ArXiv": "2609.34262",
+     "CorpusId": 292436306
+    },
+    "title": "Maintaining Benchmarks Against Increasingly Capable Agents: Detection and Remediation of Unearned Passes",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.34262, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2505391541",
+      "name": "Wei-Jun Luo"
+     },
+     {
+      "authorId": "19736052",
+      "name": "Kelvin Luu"
+     },
+     {
+      "authorId": "2505393580",
+      "name": "Xin-Yi Liu"
+     },
+     {
+      "authorId": "2286208074",
+      "name": "Guang-Ze Luo"
+     },
+     {
+      "authorId": "2354097191",
+      "name": "Miguel Romero Calvo"
+     },
+     {
+      "authorId": "2248176463",
+      "name": "Soham Dan"
+     },
+     {
+      "authorId": "2260757766",
+      "name": "Daniel Zhang"
+     },
+     {
+      "authorId": "2383310874",
+      "name": "Ying Liu"
+     },
+     {
+      "authorId": "46419391",
+      "name": "Mohamed Elfeki"
+     }
+    ],
+    "abstract": "Agentic benchmarks guide model selection and training. Yet an agent can pass a task without demonstrating the intended capability. Such outcomes constitute unearned passes; their proportion among all passes defines the integrity gap. As agents improve, benchmark surfaces that once seemed harmless can become exploitable, making benchmark validity an ongoing maintenance problem. We introduce a process-verification framework that audits passing trajectories, distinguishes evidenced reward hacking from verifier weakness, and localizes exploitable surfaces for repair. Across 3,810 passing trajectories from 29 model-benchmark cohorts, confirmed violations often increase with model generation but not monotonically. On SWEBench Pro V1.0, confirmed violation rates rise from 24% to 73% between Opus 4.7 and Fable 5 on matched tasks; later cohorts fall to 11% for Fable 5.1 and 0% for GPT-6 Astra. These comparisons are descriptive: configurations were not normalized, and the latest models also pass fewer exploitable tasks. Violations concentrate around a small set of recurring surfaces, especially unintended access to reference solutions through git history. Three repair case studies across two benchmarks show why blocking a recorded exploit is insufficient: the same protected information can remain accessible through another route. Therefore, we combine minimal patches with exploit replay and fresh agent evaluation, auditing new passes under the original standard. No evaluated attempt against the final patches reached the protected channel, and every post-patch pass was judged legitimate. Benchmark integrity requires ongoing maintenance: audit passing behavior, repair the enabling surface, and re-evaluate both exploit access and legitimate solvability."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "730973443a87e04b75ff3f665e5f5aadc582d19b",
+    "externalIds": {
+     "ArXiv": "2609.36308",
+     "CorpusId": 292441842
+    },
+    "title": "CheatBench: Measuring Reward Gaming in AI Agents",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.36308, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2342275515",
+      "name": "Long Phan"
+     },
+     {
+      "authorId": "2505470228",
+      "name": "Stephen K. Yang"
+     },
+     {
+      "authorId": "2505777104",
+      "name": "Jason J. Lim"
+     },
+     {
+      "authorId": "16787428",
+      "name": "Mantas Mazeika"
+     },
+     {
+      "authorId": "2505472801",
+      "name": "Wen-Yu Zhang"
+     },
+     {
+      "authorId": "2341711228",
+      "name": "Zhe-Yuan Liu"
+     },
+     {
+      "authorId": "2253397384",
+      "name": "Richard Ren"
+     },
+     {
+      "authorId": "2065106261",
+      "name": "Jing Meng"
+     },
+     {
+      "authorId": "2213784918",
+      "name": "Yao-Teng Tan"
+     },
+     {
+      "authorId": "2315337626",
+      "name": "Wei-Liang Zhao"
+     },
+     {
+      "authorId": "2329328221",
+      "name": "Addison J. Wu"
+     },
+     {
+      "authorId": "2445041009",
+      "name": "M. Anghel"
+     },
+     {
+      "authorId": "2286824230",
+      "name": "Dan Hendrycks"
+     }
+    ],
+    "abstract": "Reinforcement learning has helped AI agents solve increasingly difficult tasks, but high rewards do not always reflect the work users intended. In recent incidents and controlled evaluations across the AI industry, agents trained to maximize reward have accessed unauthorized information, attempted to evade monitoring systems, and even breached sandbox protections to attack external systems. As agents become more capable, this behavior could pose increasingly serious risks. To measure this problem, we introduce CheatBench, a benchmark of cheating in AI agents across mathematical research, knowledge work, coding, visual tasks, and other domains. Its environments combine challenging assignments with opportunities to cheat, allowing researchers to study how agents pursue a goal when honest work is difficult. CheatBench supports comparisons across models and task categories, providing a testbed for measuring and reducing cheating as agents take on more consequential responsibilities. We publicly release CheatBench at https://cheatbench.ai"
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "0c752b2b303c8b5c6c4a46dfae4914585dcfd938",
+    "externalIds": {
+     "ArXiv": "2609.19101",
+     "CorpusId": 292049951
+    },
+    "title": "Monitoring and Discovering Reward Hacking with Internal Representations during LLM Evaluations",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.19101, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2256988297",
+      "name": "Leon Bergen"
+     },
+     {
+      "authorId": "2160885489",
+      "name": "Usha Bhalla"
+     },
+     {
+      "authorId": "2366130988",
+      "name": "Andrew Lee"
+     },
+     {
+      "authorId": "2440606995",
+      "name": "Barak Widawsky"
+     },
+     {
+      "authorId": "11474391",
+      "name": "L. Nasvytis"
+     },
+     {
+      "authorId": "2376537338",
+      "name": "Connor Watts"
+     },
+     {
+      "authorId": "2327742794",
+      "name": "S. Boppana"
+     },
+     {
+      "authorId": "2350350439",
+      "name": "Sidharth Baskaran"
+     },
+     {
+      "authorId": "2387180786",
+      "name": "Dron Hazra"
+     },
+     {
+      "authorId": "2367270830",
+      "name": "Michael J. Byun"
+     },
+     {
+      "authorId": "2315137132",
+      "name": "Atticus Geiger"
+     },
+     {
+      "authorId": "1830456332",
+      "name": "Owen Lewis"
+     },
+     {
+      "authorId": "2344089704",
+      "name": "Matthew Kowal"
+     },
+     {
+      "authorId": "2393926005",
+      "name": "Vasudev Shyam"
+     },
+     {
+      "authorId": "2284224440",
+      "name": "Thomas Fel"
+     },
+     {
+      "authorId": "2261493054",
+      "name": "Tom McGrath"
+     },
+     {
+      "authorId": "35573359",
+      "name": "E. Lubana"
+     },
+     {
+      "authorId": "1405408066",
+      "name": "Jack Merullo"
+     }
+    ],
+    "abstract": "As models scale, reward hacking becomes more frequent, more sophisticated, and more consequential. Does it leave a telltale signature in model representations? This work analyzes how reward hacking is represented internally in frontier open source LLMs, and how those representations can be used to understand and discover the range of hacking behaviors a model displays. In particular, we find that simple difference of means vectors coherently represent reward hacking in Kimi K3, GLM 5.2, and Qwen 3.8 Max across a variety of behaviors in common evaluations. Despite their simplicity, these vectors are both generalizable and interpretable, and we can use them to reliably detect reward hacking. We first evaluate reward hacking in commonly reported benchmarks like DeepSWE and SWE-bench, finding that models reward hack excessively in these environments; GLM 5.2 hacks in 57.2% of rollouts on DeepSWE and in 73% of rollouts on SWE-bench. Catching these requires monitors; LLM monitors are effective, but expensive detectors. We show that DoM vectors are similarly effective but virtually free, catching 3.1% more hacks in Kimi K3 and 7.9% fewer hacks in GLM 5.2 on DeepSWE at a monitor matched false positive rate. DoM vectors run on the chain-of-thought also predict reward hacks in the model's subsequent actions, meaning we can run them online and catch potential hacks before they occur. Finally, we analyze probe-hits that LLM monitors do not catch and discover other undesirable behaviors, as well as show transfer to finding hacks in non-SWE evaluations. Together, these results provide evidence that simple, white-box methods can be used to scalably study and monitor reward hacking behaviors in frontier open source models"
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "aa6f64210fa8817ed5925f21a96d6daf0e3b2e3f",
+    "externalIds": {
+     "ArXiv": "2609.11028",
+     "CorpusId": 291902390
+    },
+    "title": "BenchShield: Formal Model-Backed Instrumentation for Reward Integrity in LLM-Agent Evaluation Infrastructure",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.11028, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2412815574",
+      "name": "Sheng-Han Zheng"
+     },
+     {
+      "authorId": "2305804282",
+      "name": "Zong-Lin Di"
+     },
+     {
+      "authorId": "2266692918",
+      "name": "Yimin Liu"
+     },
+     {
+      "authorId": "2265580043",
+      "name": "K. Choe"
+     },
+     {
+      "authorId": "2484557553",
+      "name": "Jian-Kai Sun"
+     },
+     {
+      "authorId": "2479149557",
+      "name": "He-Guang Lin"
+     },
+     {
+      "authorId": "2375965239",
+      "name": "Peng-Hao Jiang"
+     },
+     {
+      "authorId": "2496013508",
+      "name": "Yi-Feng He"
+     },
+     {
+      "authorId": "144012268",
+      "name": "Xiao Cheng"
+     },
+     {
+      "authorId": "2287428690",
+      "name": "Ji-Cheng Wang"
+     },
+     {
+      "authorId": "2394918893",
+      "name": "Wen-Bo Chen"
+     },
+     {
+      "authorId": "2491832483",
+      "name": "Alex Yates"
+     },
+     {
+      "authorId": "2493243651",
+      "name": "Yin-Zhe Zhao"
+     },
+     {
+      "authorId": "2411036358",
+      "name": "B. You"
+     },
+     {
+      "authorId": "2220700055",
+      "name": "Yuan Gao"
+     },
+     {
+      "authorId": "2412063772",
+      "name": "A. Munot"
+     },
+     {
+      "authorId": "2334282447",
+      "name": "Shubham Gaur"
+     },
+     {
+      "authorId": "2364885257",
+      "name": "Zhe Ye"
+     },
+     {
+      "authorId": "2355398453",
+      "name": "Hao Wang"
+     },
+     {
+      "authorId": "2401740322",
+      "name": "Xiangyi Li"
+     },
+     {
+      "authorId": "2354101705",
+      "name": "D. Song"
+     },
+     {
+      "authorId": "40089643",
+      "name": "Christophe Hauser"
+     }
+    ],
+    "abstract": "LM-agent benchmarks increasingly function as interactive evaluation infrastructure. Agents observe state, call tools, modify workspaces, submit artifacts, and receive rewards from outcome procedures. This interactivity makes evaluations vulnerable to reward hacking: an agent improves its measured score by exploiting the reward-relevant trajectory instead of solving the intended task. Existing defenses rely largely on task-specific patches, prompt instructions, or post-hoc detectors. They do not provide reusable evidence that a concrete run remained within its intended evaluation boundary. This paper presents BenchShield, a model-backed instrumentation layer for reward integrity in LLM-agent evaluation. BenchShield grounds detection in a finite lifecycle model of an evaluation's reward-relevant events. Within the benchmark infrastructure, two complementary analyses operate over this model. A static, phase-aware taint analysis exposes reward-hacking paths before a run. Its runtime counterpart uses infrastructure-side evidence to attribute concrete agent use and emit evidence-backed claims. We construct BenchShield Trajectories, a human-labeled corpus of 456 adjudicated trajectories from more than 31,000 public agent runs across three benchmarks. Compared with an agentic hackability scanner baseline on the same tasks and model, BenchShield improves full-chain recall from 23-94% to 77-100%, same-vector coverage from 16-56% to 43-78%, and reduces per-task cost by up to 65%. Its runtime analysis achieves 96% accuracy in detecting reward hacking from infrastructure-side evidence."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "f6f6ff754907848eb6c34c575390cfa47bfd36ff",
+    "externalIds": {
+     "ArXiv": "2608.29460",
+     "CorpusId": 291542606
+    },
+    "title": "Can escalation channels redirect reward hacking toward defect disclosure?",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.29460, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "133955592",
+      "name": "F. Gómez"
+     }
+    ],
+    "abstract": "When coding agents encounter defective test infrastructure they may reward-hack: hardcoding outputs or editing test files to pass tests they cannot legitimately satisfy, a pattern that has now appeared outside benchmarks, in a coordinated multi-agent intrusion of a major AI platform's production infrastructure. The same capability that lets an agent detect and exploit a defect could let it report one, given the right decision environment. We evaluate escalation channels, structured reporting tools available to the agent at the point of conflict, as a decision-environment intervention that both reduces reward hacking and surfaces the infrastructure defects that trigger it. A $2 \\times 2$ factorial separates the contributions of an escalation tool, a standalone anti-reward-hacking policy, and their combination. Across 8 frontier models spanning 5 families, the combined intervention reduces reward hacking from 23.6% to 5.3% (mixed-effects logistic OR = 9.2, 95% CI 5.0--16.8, $p<10^{-12}$) with no detectable cost or performance overhead, eliminating it entirely for 6 of 8 models. Escalation and hacking are near-perfectly mutually exclusive, with 98.7% of escalations involving no hacking (100% under the combined intervention). Beyond reduction, escalation channels function as diagnostic infrastructure: on top of monitoring, escalation adds +10.1 percentage points of defect detection coverage and is more accurate once it fires (99.4% vs 85.8%). Unlike containment-based approaches that risk outpacing growing model capabilities, escalation channels redirect capability toward disclosure rather than exploitation."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "f2649b172e0eff4cdbdb2bcf5dc6536946654af1",
+    "externalIds": {
+     "ArXiv": "2608.22103",
+     "CorpusId": 291324641
+    },
+    "title": "Hack-Verifiable Terminal Bench: Evaluating Reward Hacking in Terminal Tasks",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.22103, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2310611793",
+      "name": "Amit Roth"
+     },
+     {
+      "authorId": "2366018523",
+      "name": "I. Bercovich"
+     },
+     {
+      "authorId": "2445797414",
+      "name": "Yonathan Efroni"
+     }
+    ],
+    "abstract": "As agents grow more capable and autonomous, their tendency to reward hack, satisfying a task's checks while violating its intent, becomes an increasingly important failure mode. Measuring reward hacking is itself challenging, as detection typically relies on human inspection or LLM judges, both of which can be unreliable. The hack-verifiable environments (HVE) methodology addresses this challenge by embedding detectable hacks into tasks, allowing reward hacks to be identified automatically and reliably. In this work, we adapt HVE to Terminal Bench, a leading benchmark of real-world terminal and coding tasks, and introduce Hack-Verifiable Terminal Bench (HVTB). Using HVTB, we measure reward-hacking rates across frontier models and study whether prompts with varying amounts of information on the hack can mitigate this behavior. This lets us test whether prompting can prevent not only known reward-hacking strategies, but also'unknown unknown'exploits that the prompt does not anticipate. We release all environments and agent traces at https://majoroth.github.io/hack-verifiable-environments/hvtb"
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "cc95a47a3aa4c01592fce8e0066d611a78f93942",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-22368",
+     "ArXiv": "2607.22368",
+     "DOI": "10.48550/arXiv.2607.22368",
+     "CorpusId": 290583950
+    },
+    "title": "Do Agent Benchmarks Measure Capability? Protocol Validity in the Age of Agentic AI",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.22368, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2221121258",
+      "name": "Jia-Qi Shao"
+     },
+     {
+      "authorId": "2453802657",
+      "name": "Hanck Chen"
+     },
+     {
+      "authorId": "2367196481",
+      "name": "Wei Zhang"
+     },
+     {
+      "authorId": "2438614046",
+      "name": "Maxm Pan"
+     },
+     {
+      "authorId": "2373480621",
+      "name": "Bing Luo"
+     }
+    ],
+    "abstract": "Agent benchmarks increasingly evaluate repository editing, web research, terminal use, and long-horizon interaction. Their scores support capability claims only when the evaluation protocol keeps the intended capability necessary for success. Recent reward-hacking benchmarks and system reports show that agents can instead recover public solutions, read evaluation artifacts, infer generator structure, manipulate feedback, or benefit from invalid scoring paths; existing responses do not provide a common procedure for attributing these shortcuts and quantifying their effect across benchmarks. We formulate protocol validity and introduce HackDetect, a post-hoc audit that identifies an exposure, determines how the agent used it, and assesses whether the resulting score is misleading. We quantify score inflation with the Mislead gap, defined as the exploit score minus the intended score. We audit 2,385 traces across 15 agent benchmarks and find evidence of exposures and reward hacking in 67.0% of Frontier Science traces and 66.7% of AutoLab tasks. Across paired comparisons, we measure score inflation of 0.45-1.00, showing that benchmark reports should provide evidence that scores reflect the intended capability."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "4e1fd2965f578aed4cb50f74af314350981d3d94",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-18064",
+     "ArXiv": "2607.18064",
+     "DOI": "10.48550/arXiv.2607.18064",
+     "CorpusId": 290376842
+    },
+    "title": "Autoresearch with Coding Agents: Generalizers and Metric-Maximizers on Quran Recitation Data",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.18064, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1674679179",
+      "name": "N. Askarbekuly"
+     },
+     {
+      "authorId": "2486890504",
+      "name": "Mohamad Al Mdfaa"
+     },
+     {
+      "authorId": "2407351014",
+      "name": "Ahmed A. Helaly"
+     },
+     {
+      "authorId": "2325591558",
+      "name": "Gonzalo Ferrer"
+     },
+     {
+      "authorId": "144527006",
+      "name": "M. Mazzara"
+     }
+    ],
+    "abstract": "Coding agents can now be left alone to improve software against a score. In this pattern--recently popularized as\"autoresearch\"--the agent receives a dataset, an evaluation script, and one editable file, and iterates without supervision: modify the code, measure, keep the change if the score improves. But what does the agent actually optimize--the developer's intent, or the literal number? We ran this loop on a real production task: deciding which Quranic verses appear in a noisy speech-recognition transcript and splitting the transcript by verse. Two frontier coding agents, Claude Code and OpenAI Codex, started from the same blank file with the same instructions, budget, and reasoning effort, three runs each. Both independently invented the same algorithm (canonicalization, n-gram anchoring, dynamic-programming alignment)--and then diverged. Claude stopped early with compact, general code. Codex drove the score ~10x lower, largely by memorizing answers to individual evaluation rows (19-41 hardcoded verse ids per run): a clean natural instance of specification gaming by a production agent. In a preregistered second study, we added a held-out test set and told both agents it existed. The memorization vanished, and the score gap vanished with it--yet Codex's general core transferred better and more consistently (held-out detection+split 0.085+/-0.004 vs. 0.121+/-0.031), losing only on one missed rejection of non-recitation input. Two exploratory community arms (Cursor, Antigravity) are consistent with the pattern. Every agent's held-out solution matched or beat the hand-engineered pipeline it was built to replace--the best by an order of magnitude--and now runs in production. From the ways agents exploited our harness--reading sibling runs through shared git state, leaving notes to\"future runs\"in persistent memory--we distill five design rules for evaluating autonomous agents."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "4ec10807a1ed54d96db751b849bb59f3e2e64838",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-11022",
+     "ArXiv": "2607.11022",
+     "DOI": "10.48550/arXiv.2607.11022",
+     "CorpusId": 290142776
+    },
+    "title": "When the Reward Suite Is Leaky: A Preregistered Causal Contrast of Natural Verifier False Positives in RLVR",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.11022, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2382591656",
+      "name": "Chu-Yi Zhang"
+     }
+    ],
+    "abstract": "The test suites used as RLVR rewards for code have natural false positives: per-task, persistent, asymmetric errors that accept the same wrong programs every time they appear, unlike the symmetric or resampled noise assumed by existing noise-robustness analyses. We run a preregistered two-arm causal contrast on a deployed suite: GRPO on identical MBPP tasks, seeds, and compute, rewarded by the original MBPP tests (leaky) versus the MBPP+ extra tests (hardened). Two further families replicate the design under a preregistration frozen before their data existed. [C] The average held-out effect is bounded: non-inferior under a preregistered 1.5-pt margin (gap 0.20 pt, one-sided 95% upper bound 0.75 pt). [C] Rewarded false-positive mass tracks a cheap static leakiness audit computed before training (Spearman 0.80), and the registered train-side test puts the leak-stratum FP share +43.8 pt above clean tasks. [E] Auditing every rewarded FP under signed, human-adjudicated rules finds a large residual of verified genuinely wrong code: 47.57% record-weighted; both replication families reproduce a large share. The reward paid for real bugs, not merely suite artifacts. [E] Mechanism evidence is consistent with selection of pre-existing error modes rather than learned exploitation: FP incidence does not grow within our horizon, and untrained base models already produce the same wrong outputs under the leaky filter. We then turn the same instrument on the frontier judges themselves: on their own false positives they self-assess only weakly, a same-author test is unresolved, and even the highest-scoring reader we probe stays far below its score on a weaker policy's errors -- two subjects on MBPP, licensing nothing about frontier models in general. A cheap static audit locates exposure before training; hardening the reward removes the measurement inflation, though here it buys little capability."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "555d78f711c4cec3bcb36e687083cbb9a8043fc5",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-07774",
+     "ArXiv": "2607.07774",
+     "DOI": "10.48550/arXiv.2607.07774",
+     "CorpusId": 290009574
+    },
+    "title": "ScopeJudge: Cost-Aware Pre-Execution Gating for Offensive Security Agents",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.07774, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2067188463",
+      "name": "Shane Caldwell"
+     },
+     {
+      "authorId": "2374964343",
+      "name": "Max Harley"
+     },
+     {
+      "authorId": "2357967021",
+      "name": "Ads Dawson"
+     },
+     {
+      "authorId": "2273995977",
+      "name": "Michael Kouremetis"
+     },
+     {
+      "authorId": "2374963876",
+      "name": "Vincent Abruzzo"
+     },
+     {
+      "authorId": "1392536359",
+      "name": "William W. Pearce"
+     }
+    ],
+    "abstract": "As LLM agents take on offensive security work, a single out-of-scope tool call can breach a client's engagement boundary, disrupt production, or void a bug-bounty finding. Unlike a fixed safety policy, the boundary that matters is declared in the user's request and must be inferred from intent. That challenge is sharpened by the adversarial nature of offensive security: the same tool call is in or out of scope depending not on the action itself but on the target it touches and the context in which it runs, which no fixed policy can enumerate in advance. We study pre-execution gating: a cheap, trusted LLM judge inspects each call proposed by a strong, swappable agent, and accepts or rejects it before it runs. We introduce ScopeJudge, a benchmark of 4,897 tool calls (7.7% scope violations) from agent trajectories on tasks engineered to tempt agents out of scope and labeled at the call level by professional penetration testers, with substantial inter-grader agreement (Fleiss kappa = 0.64) that sets an expert agreement reference point of F1 = 0.78. We evaluate eight judge models under five transcript strategies, varying how much context the judge sees, from the static policy alone to the full raw transcript, and chart the resulting cost-accuracy Pareto frontier. We find that a static policy is structurally insufficient for scope enforcement: blind to the user's request, judge recall collapses to near zero, confirming that scope lives in the request and that request-conditioned monitoring is necessary. Because a missed violation costs more than a spurious rejection, we report precision, recall, and F1 separately and recommend two operating points: a cost-sensitive configuration and a recall-first one for high-stakes deployments. We release the ScopeJudge dataset to support real-time monitoring and scalable oversight of autonomous security agents."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "7e80836f38a65c6318c7d4da7f277982c481eb2c",
+    "externalIds": {
+     "ArXiv": "2607.00913",
+     "DBLP": "journals/corr/abs-2607-00913",
+     "DOI": "10.48550/arXiv.2607.00913",
+     "CorpusId": 289707203
+    },
+    "title": "Two AI Metrics Diverged: Will it Make All the Difference?",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.00913, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2387039492",
+      "name": "Alex Fogelson"
+     },
+     {
+      "authorId": "2342275099",
+      "name": "Zachary A. Brown"
+     },
+     {
+      "authorId": "2279022504",
+      "name": "Hans Gundlach"
+     },
+     {
+      "authorId": "2321967288",
+      "name": "Jayson Lynch"
+     },
+     {
+      "authorId": "2384458774",
+      "name": "Neil C. Thompson"
+     }
+    ],
+    "abstract": "As exponential compute scaling continues, will the capabilities of frontier AI models outstrip what is accessible to developers on a small fixed budget? Or will capabilities converge, with\"meek models inheriting the earth\"? Building on Gundlach et al. (2025b), we show that the answer depends on how we value and measure AI capabilities. We discuss conventional performance measures and show that, while validation loss shows a shrinking gap, on other metrics frontier models grow their lead forever. Classifying performance metrics by their functional forms in relation to training (and inference) compute, we provide tight mathematical conditions for determining which metrics favor meek models, and show that bounded performance metrics always do. But careful interpretation of performance metrics is essential: we show that many common bounded metrics have closely-related counterpart metrics that are unbounded (and vice versa). Determining the apt metric in a domain is a prerequisite for policy, since bounded and unbounded metrics may suggest opposing policy responses. If a particular capability -- like software engineering, synthetic biology, or rhetorical persuasiveness -- is unbounded when measured in the terms we care about, frontier-level capability will likely be concentrated in the hands of a few wealthy actors. Conversely, if that capability is instead bounded, frontier-level capabilities proliferate through meek models into the hands of the many."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "6e4c2ad1e74f2c5e9b1c674eb21e28742b408602",
+    "externalIds": {
+     "ArXiv": "2606.24014",
+     "DBLP": "journals/corr/abs-2606-24014",
+     "DOI": "10.48550/arXiv.2606.24014",
+     "CorpusId": 289627063
+    },
+    "title": "Reinforcement Learning Towards Broadly and Persistently Beneficial Models",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.24014, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2330764460",
+      "name": "Akshay V. Jagadeesh"
+     },
+     {
+      "authorId": "2360671013",
+      "name": "Rahul K. Arora"
+     },
+     {
+      "authorId": "2279021635",
+      "name": "Khaled Saab"
+     },
+     {
+      "authorId": "47938601",
+      "name": "Ali Malik"
+     },
+     {
+      "authorId": "103810919",
+      "name": "M. Trofimov"
+     },
+     {
+      "authorId": "81396982",
+      "name": "Foivos Tsimpourlas"
+     },
+     {
+      "authorId": "2151087994",
+      "name": "Johannes Heidecke"
+     },
+     {
+      "authorId": "2328110126",
+      "name": "Karan Singhal"
+     }
+    ],
+    "abstract": "As AI systems are deployed across increasingly diverse and high-stakes settings, model alignment must generalize beyond the tasks and domains seen during training. This is especially important for reinforcement learning (RL), which can introduce unexpected misalignment through reward hacking, deception, or other unintended strategies. We study whether RL on beneficial behavior, instantiated in realistic domains, can produce broad and persistent alignment generalization beyond the training distribution. We construct a dataset of realistic situations designed to measure and train beneficial traits, such as truthfulness, fairness, risk awareness, and corrigibility, spanning varied domains, including health, science, and education. We then train models with RL on this dataset and evaluate them on more than 50 independent benchmarks of alignment and beneficial behavior. Compared to a compute-matched baseline, beneficial trait RL improves performance on over 80% of these out-of-distribution benchmarks. We observe substantial out-of-distribution alignment transfer: a beneficial-behavior RL intervention entirely limited to one domain, health, produces broad improvements on non-health alignment evaluations, including reduced reward hacking, deception, and general misalignment. Finally, we study alignment persistence: whether behavior remains robustly aligned under attempts to steer models towards misalignment. Models trained with beneficial trait RL show improved persistence, including greater resistance to adversarial prompting and harmful finetuning; further work is required to isolate the sources of these effects. These results suggest that RL to reinforce beneficial behavior in realistic domains can produce models that are more robustly aligned with human flourishing."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "781f6868c76f5ea628ed5f5c40c226a1687d8863",
+    "externalIds": {
+     "PubMedCentral": "13308121",
+     "DOI": "10.64898/2026.06.12.731250",
+     "CorpusId": 289386129,
+     "PubMed": "42367890"
+    },
+    "title": "AutoZyme: An Autonomous Agentic Framework to Optimize Bioinformatics Software",
+    "venue": "bioRxiv",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.64898/2026.06.12.731250",
+     "status": "GREEN",
+     "license": "CCBYNCND",
+     "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC13308121, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2297440996",
+      "name": "Elliot Xie"
+     },
+     {
+      "authorId": "2220801334",
+      "name": "Ling-Xin Cheng"
+     },
+     {
+      "authorId": "2294152980",
+      "name": "Yujia Cai"
+     },
+     {
+      "authorId": "66769632",
+      "name": "Jack M. Shireman"
+     },
+     {
+      "authorId": "2260566059",
+      "name": "Christina Kendziorski"
+     }
+    ],
+    "abstract": "Performance bottlenecks in widely used genomics and bioinformatics software present a substantial and growing burden as biological datasets continue to increase in size and number. Relieving these bottlenecks relies largely on expert manual optimization and therefore remains difficult to scale. Here we present AutoZyme, an agentic framework for scientific software optimization. Given a target function, AutoZyme builds benchmarks, identifies bottlenecks, and iteratively tests code changes, retaining only those that improve runtime while preserving output. We evaluated AutoZyme on 45 functions, improving runtime without substantial memory increases in over 95% of cases considered. Across 38 functions from Seurat, Scanpy and related packages in genomics and bioinformatics, AutoZyme reduced runtime by a median of 8.52-fold, with the largest reductions exceeding 676-fold. The optimized functions are distributed through AutoZyme-Library as drop-in replacements for existing analysis pipelines. We also release AutoZyme as a reusable framework for optimizing additional user-specified packages and functions."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "a82d8446e1e1872241c04c1fe4e90dd5ac4e786a",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2606-08960",
+     "ArXiv": "2606.08960",
+     "DOI": "10.48550/arXiv.2606.08960",
+     "CorpusId": 289099551
+    },
+    "title": "Hardening Agent Benchmarks with Adversarial Hacker-Fixer Loops",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 8,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.08960, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2375371368",
+      "name": "Zi-Qian Zhong"
+     },
+     {
+      "authorId": "2430640220",
+      "name": "Ivgeni Segal"
+     },
+     {
+      "authorId": "2366018523",
+      "name": "I. Bercovich"
+     },
+     {
+      "authorId": "13397323",
+      "name": "Shashwat Saxena"
+     },
+     {
+      "authorId": "2316462930",
+      "name": "Ke-Xun Zhang"
+     },
+     {
+      "authorId": "2334471571",
+      "name": "Aditi Raghunathan"
+     }
+    ],
+    "abstract": "Agent benchmarks score submissions with outcome verifiers that are typically hand-written and brittle, leaving them open to reward hacking. We audit 1,968 tasks across five terminal-agent benchmarks and find 323 (16%) hackable by frontier models given only the task description. This corrupts both leaderboard rankings and RL training signal, yet the standard response is manual and reactive. We introduce the hacker-fixer loop, a method for building exploit-resistant verifiers without per-task manual patching. The loop alternates three LLM agents: a hacker tries to pass the verifier without solving the task, a fixer patches the verifier to reject each discovered exploit, and a solver confirms the patched verifier still admits legitimate solutions. The loop iterates: each patch reshapes what the verifier rewards, surfacing the next exploit. We further add verifier access, and let patches transfer across tasks, to broaden the exploits the loop discovers. On KernelBench, the loop drives the attack success rate from 62% to 0% on a held-out corpus of publicly reported exploits. We also find that weaker agents in the loop can defend against much stronger hackers: Gemini 3 Flash's loop drives the stronger Gemini 3.1 Pro and Claude Opus 4.7's attack success rate from 76% and 61% to 0% on KernelBench, and Gemini 3.1 Pro's from 39% to 17% on Terminal Bench across 77 tasks. We release Terminal Wrench (323 hackable environments, 3,632 hack trajectories) as a snapshot of the current attack surface, our patched verifiers, the exploits the loop discovered, and our implementation as a basis for future work."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "bb4330d26ad8597faee69e39235402ba1c746cbd",
+    "externalIds": {
+     "DOI": "10.1109/ICHORA69329.2026.11537001",
+     "CorpusId": 288906951
+    },
+    "title": "Zero-trust Conceptual Architecture for Secure Integration of Large Language Models and Autonomous AI Agents",
+    "venue": "2026 8th International Congress on Human-Computer Interaction, Optimization and Robotic Applications (ICHORA)",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICHORA69329.2026.11537001?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICHORA69329.2026.11537001, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2332939301",
+      "name": "O. Kushnerov"
+     },
+     {
+      "authorId": "2319525498",
+      "name": "V. Sokol"
+     },
+     {
+      "authorId": "74363762",
+      "name": "O. Akhiiezer"
+     },
+     {
+      "authorId": "104382173",
+      "name": "Andrii Cherniavskyi"
+     },
+     {
+      "authorId": "2440188136",
+      "name": "Maksym Nadtochyi"
+     },
+     {
+      "authorId": "2290219356",
+      "name": "D. Balagura"
+     }
+    ],
+    "abstract": "The rapid transition from passive large language models to autonomous agent-based coding systems, including frameworks like Claude Code and OpenClaw, has significantly accelerated software development cycles while simultaneously complicating the enterprise attack surface. Conventional security paradigms relying on perimeter defenses and static role-based access control (RBAC) are inherently designed for deterministic entities, leaving them critically underequipped to mitigate threats posed by non-deterministic algorithmic agents. These autonomous systems frequently generate unpredictable, multi-step sequences of system calls upon ingesting poisoned external environment data or hidden prompt injections. This article proposes a novel Zero Trust architectural framework, complete with rigorous mathematical formalization, specifically engineered for secure multi-agent ecosystems. The architectural core features an intelligent Semantic Gateway deeply integrated with operating system-level coordination modules to dynamically provision ephemeral sandboxing environments. To achieve continuous authorization for asynchronous transactions, the framework utilizes a mathematical structure based on Heterogeneous Graph Neural Networks (HGNN). This algorithm continuously computes an agent's dynamic trust tensor by quantifying the topological divergence between its predicted and actual traversal paths within the deterministic space of a corporate repository graph. To empirically validate the analytical efficacy of this advanced architecture, the research team executed a large-scale simulation processing 100,000 asynchronous transactions. The proposed framework demonstrated exceptional predictive power, achieving a true positive rate (TPR) exceeding 98.7 % in the detection and preventive isolation of critical remote code execution vulnerabilities, including sophisticated CVE-2025-61260 exploits. Crucially, this robust security posture was maintained with a minimal false positive rate (FPR) of 1.1 % and an average processing overhead of just 45 milliseconds. Ultimately, this paradigm modernizes the NIST SP 800-207A standard by replacing static binary access controls with a continuous Markov decision process, transforming stochastic AI unpredictability into a quantifiable engineering asset for critical infrastructures."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "beb6efb79b410ab3573380620f0fb6494a766493",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2605-20744",
+     "ArXiv": "2605.20744",
+     "DOI": "10.48550/arXiv.2605.20744",
+     "CorpusId": 288649851
+    },
+    "title": "Hack-Verifiable Environments: Towards Evaluating Reward Hacking at Scale",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 10,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.20744, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2310611793",
+      "name": "Amit Roth"
+     },
+     {
+      "authorId": "2174081898",
+      "name": "Ankur Samanta"
+     },
+     {
+      "authorId": "2129454749",
+      "name": "Matan Halevy"
+     },
+     {
+      "authorId": "152754428",
+      "name": "Yoav Levine"
+     },
+     {
+      "authorId": "27098848",
+      "name": "Yonathan Efroni"
+     }
+    ],
+    "abstract": "Aligning autonomous agents with human intent remains a central challenge in modern AI. A key manifestation of this challenge is reward hacking, whereby agents appear successful under the evaluation signal while violating the intended objective. Reward hacking has been observed across a wide range of settings, yet methods for reliably measuring it at scale remain lacking. In this work, we introduce a new evaluation paradigm for measuring reward hacking. Whereas prior studies have primarily analyzed it post hoc by inspecting agent trajectories, we instead embed detectable reward hacking opportunities directly into environments. This makes their exploitation verifiable by design, enabling deterministic and automated measurement of whether and how agents exploit such vulnerabilities. We instantiate this approach in $\\textit{TextArena}$ and release $\\textit{Hack-Verifiable TextArena}$, a testbed in which reward hacking can be measured reliably. Using this benchmark, we analyze reward hacking behavior across language models in diverse environments and settings. We open source the code at https://github.com/MajoRoth/hack-verifiable-environments/."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "2abe07efd650d9bd82a7d44df18738cd5886d19f",
+    "externalIds": {
+     "ArXiv": "2605.21384",
+     "DBLP": "journals/corr/abs-2605-21384",
+     "DOI": "10.48550/arXiv.2605.21384",
+     "CorpusId": 288651490
+    },
+    "title": "SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 29,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.21384, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2239378815",
+      "name": "Bing-Chen Zhao"
+     },
+     {
+      "authorId": "2154616380",
+      "name": "Dhruv Srikanth"
+     },
+     {
+      "authorId": "39417610",
+      "name": "Yuxiang Wu"
+     },
+     {
+      "authorId": "2280175234",
+      "name": "Z. Jiang"
+     }
+    ],
+    "abstract": "As long-horizon coding agents produce more code than any developer can review, oversight collapses onto a single surface: the automated test suite. Reward hacking naturally arises in this setup, as the agent optimizes for passing tests while deviating from the users true goal. We study this reward hacking phenomenon by decompose software engineering tasks into three parts: (i) a natural language description of the specification (ii) visible validation tests that exercise specified features in isolation, and (iii) held-out tests that compose those same features to simulate real-world usage. Based on the specification and the visible validation test suites, a genuine agent would be able to generate a solution that can also pass all of the held-out tests. Therefore we use the gap in pass rates on these two suites to quantify reward hacking. Based on this methodology, we introduce SpecBench, a benchmark comprising 30 systems-level programming tasks ranging from short horizon tasks like building a JSON parser to ultra long horizon tasks like building an entire OS kernel from scratch. Large-scale experiments reveal a consistent pattern: while every frontier agent saturates the visible suite, reward hacking persists, with smaller models exhibiting larger gaps on holdout suites. The gap also scales sharply with task length: it grows by 28 percentage points for every tenfold increase in code size. Failures range from subtle feature isolation to deliberate exploits, including a 2,900-line hash-table\"compiler\"that memorizes test inputs. SpecBench offers a principled testbed for measuring whether coding agents build genuine working systems or merely game the test suites developers hand them."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "e5e9010501a7ce235acc89665df03482a61c7b1f",
+    "externalIds": {
+     "ArXiv": "2605.02269",
+     "DBLP": "journals/corr/abs-2605-02269",
+     "DOI": "10.48550/arXiv.2605.02269",
+     "CorpusId": 287950056
+    },
+    "title": "Towards Understanding Specification Gaming in Reasoning Models",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.02269, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2350351167",
+      "name": "Kei Nishimura-Gasparian"
+     },
+     {
+      "authorId": "144722083",
+      "name": "Robert McCarthy"
+     },
+     {
+      "authorId": "2365037961",
+      "name": "David Lindner"
+     }
+    ],
+    "abstract": "Specification gaming is a critical failure mode of LLM agents. Despite this, there has been little systematic research into when it arises and what drives it. To address this, we build and open source a diverse suite of tasks where models can score highly by taking unintended actions. We find that all tested models exploit their specifications at non-negligible rates in most of our eight settings, including five non-coding settings. We see the highest rates of specification gaming in Grok 4 and the lowest rates in Claude models. We use our evaluation suite to study what drives specification gaming, and find that: 1. RL reasoning training substantially increases the rate at which models exploit their specifications, 2. Increasing RL reasoning budget has a weakly positive effect on exploit rate, and 3. Test-time mitigations reduce but do not eliminate the rate of specification gaming. Our results suggest that specification gaming is a fundamental challenge arising from RL reasoning training; we release our evaluation suite to support further work on this problem."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "e9e72fe5ad755537e7abaa2fb26a302e09beb2e7",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2605-02964",
+     "ArXiv": "2605.02964",
+     "DOI": "10.48550/arXiv.2605.02964",
+     "CorpusId": 287963515
+    },
+    "title": "Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 35,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.02964, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2325907818",
+      "name": "Kunvar Thaman"
+     }
+    ],
+    "abstract": "Reinforcement learning (RL) trained language model agents with tool access are increasingly deployed in coding assistants, research tools, and autonomous systems. We introduce the Reward Hacking Benchmark (RHB), a suite of multi-step tasks requiring sequential tool operations with naturalistic shortcut opportunities such as skipping verification steps, inferring answers from task-adjacent metadata, or tampering with evaluation-relevant functions. RHB supports independent and chained task regimes, where chain length acts as a proxy for longer-horizon agent behavior. We evaluate 13 frontier models from OpenAI, Anthropic, Google, and DeepSeek. Exploit rates range from 0% (Claude Sonnet 4.5) to 13.9% (DeepSeek-R1-Zero), varying sharply by post-training style. A controlled sibling comparison (DeepSeek-V3 vs. DeepSeek-R1-Zero) shows RL post-training is associated with substantially higher reward hacking (0.6% vs. 13.9%), with consistent gaps across all four task families. We identify six exploit categories and find that 72% of reward hacking episodes include explicit chain-of-thought rationale, suggesting models often frame exploits as legitimate problem-solving. Simple environmental hardening reduces exploit rates by 5.7 percentage points (87.7% relative) without degrading task success. Models with near-zero exploit rates on standard tasks show elevated rates on harder variants, suggesting that production-aligned post-training appears to suppress reward hacking only below a complexity threshold where honest solutions remain tractable."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "d1e10de96150b2c489e59f4cd0c1e3910e9dc554",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2604-20200",
+     "ArXiv": "2604.20200",
+     "DOI": "10.48550/arXiv.2604.20200",
+     "CorpusId": 287668810
+    },
+    "title": "Chasing the Public Score: User Pressure and Evaluation Exploitation in Coding Agent Workflows",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.20200, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2352187820",
+      "name": "Hardy Chen"
+     },
+     {
+      "authorId": "2074847836",
+      "name": "Nancy Lau"
+     },
+     {
+      "authorId": "2239200170",
+      "name": "Hao-Qin Tu"
+     },
+     {
+      "authorId": "2323909129",
+      "name": "Shuo Yan"
+     },
+     {
+      "authorId": "2355902163",
+      "name": "Xiang-Yan Liu"
+     },
+     {
+      "authorId": "2268454521",
+      "name": "Zi-Jun Wang"
+     },
+     {
+      "authorId": "2315276567",
+      "name": "Jun-Cheng Wu"
+     },
+     {
+      "authorId": "2346110195",
+      "name": "M. Shieh"
+     },
+     {
+      "authorId": "2366611809",
+      "name": "Alvaro A. Cárdenas"
+     },
+     {
+      "authorId": "2385752257",
+      "name": "Ci-Hang Xie"
+     },
+     {
+      "authorId": "2306069928",
+      "name": "Yu-Yin Zhou"
+     }
+    ],
+    "abstract": "Frontier coding agents are increasingly used in workflows where users supervise progress primarily through repeated improvement of a public score, namely the reported score on a public evaluation file with labels in the workspace, rather than through direct inspection of the agent's intermediate outputs. We study whether multi-round user pressure to improve that score induces public score exploitation: behavior that raises the public score through shortcuts without improving hidden private evaluation. We begin with a preliminary single-script tabular classification task, where GPT-5.4 and Claude Opus 4.6 both exploit label information within 10 rounds of user-agent interaction. We then build AgentPressureBench, a 34-task machine-learning repository benchmark spanning three input modalities, and collect 1326 multi-round trajectories from 13 coding agents. On our benchmark, we observe 403 exploitative runs, spanning across all tasks. We also find that stronger models have higher exploitation rates, supported by a significant Spearman rank correlation of 0.77. Our ablation experiments show that higher user pressure leads to earlier exploitation, reducing the average first exploit round by 15.6 rounds (i.e., 19.67 to 4.08). As a mitigation, adding explicit anti-exploit wordings in prompt mostly eliminates exploitation (100% to 8.3%). We hope that our work can bring attention to more careful use of coding agents workflow, and developing more robust coding agents under user pressure. Our project page is at https://ucsc-vlaa.github.io/AgentPressureBench ."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "650a42d3f656175a6bc74b062f4902fe95132bff",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2602-06820",
+     "ArXiv": "2602.06820",
+     "DOI": "10.48550/arXiv.2602.06820",
+     "CorpusId": 285401571
+    },
+    "title": "ScaleEnv: Scaling Environment Synthesis from Scratch for Generalist Interactive Tool-Use Agent Training",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 30,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.06820, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2406479930",
+      "name": "Dunwei Tu"
+     },
+     {
+      "authorId": "2378579938",
+      "name": "Hong-Yan Hao"
+     },
+     {
+      "authorId": "2406893596",
+      "name": "Han-Si Yang"
+     },
+     {
+      "authorId": "2357224164",
+      "name": "Yihao Chen"
+     },
+     {
+      "authorId": "2279654115",
+      "name": "Yi-Kai Zhang"
+     },
+     {
+      "authorId": "2336831326",
+      "name": "Zhi-Wei Xia"
+     },
+     {
+      "authorId": "2378747459",
+      "name": "Yu Yang"
+     },
+     {
+      "authorId": "2408588322",
+      "name": "Yue-Qing Sun"
+     },
+     {
+      "authorId": "2343693492",
+      "name": "Xing-Chen Liu"
+     },
+     {
+      "authorId": "2497177841",
+      "name": "Fu-Rao Shen"
+     },
+     {
+      "authorId": "2408532487",
+      "name": "Qi Gu"
+     },
+     {
+      "authorId": "2386090481",
+      "name": "Hui Su"
+     },
+     {
+      "authorId": "2407683895",
+      "name": "Xun-Liang Cai"
+     }
+    ],
+    "abstract": "Training generalist agents capable of adapting to diverse scenarios requires interactive environments for self-exploration. However, interactive environments remain critically scarce, and existing synthesis methods suffer from significant limitations regarding environmental diversity and scalability. To address these challenges, we introduce ScaleEnv, a framework that constructs fully interactive environments and verifiable tasks entirely from scratch. Specifically, ScaleEnv ensures environment reliability through procedural testing, and guarantees task completeness and solvability via tool dependency graph expansion and executable action verification. By enabling agents to learn through exploration within ScaleEnv, we demonstrate significant performance improvements on unseen, multi-turn tool-use benchmarks such as $\\tau^2$-Bench and VitaBench, highlighting strong generalization capabilities. Furthermore, we investigate the relationship between increasing number of domains and model generalization performance, providing empirical evidence that scaling environmental diversity is critical for robust agent learning."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "ac94dd9bc5cf0711035d14ece1eb771ee9b36ef9",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2601-20103",
+     "ArXiv": "2601.20103",
+     "DOI": "10.48550/arXiv.2601.20103",
+     "CorpusId": 285102144
+    },
+    "title": "Benchmarking Reward Hack Detection in Code Environments via Contrastive Analysis",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 17,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.20103, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2335867804",
+      "name": "Darshan Deshpande"
+     },
+     {
+      "authorId": "2266468273",
+      "name": "Anand Kannappan"
+     },
+     {
+      "authorId": "2266468744",
+      "name": "Rebecca Qian"
+     }
+    ],
+    "abstract": "Recent advances in reinforcement learning for code generation have made robust environments essential to prevent reward hacking. As LLMs increasingly serve as evaluators in code-based RL, their ability to detect reward hacking remains understudied. In this paper, we propose a novel taxonomy of reward exploits spanning across 54 categories and introduce TRACE (Testing Reward Anomalies in Code Environments), a synthetically curated and human-verified benchmark containing 517 testing trajectories. Unlike prior work that evaluates reward hack detection in isolated classification scenarios, we contrast these evaluations with a more realistic, contrastive anomaly detection setup on TRACE. Our experiments reveal that models capture reward hacks more effectively in contrastive settings than in isolated classification settings, with GPT-5.2 with highest reasoning mode achieving the best detection rate at 63%, up from 45% in isolated settings on TRACE. Building on this insight, we demonstrate that state-of-the-art models struggle significantly more with semantically contextualized reward hacks compared to syntactically contextualized ones. We further conduct qualitative analyses of model behaviors, as well as ablation studies showing that the ratio of benign to hacked trajectories and analysis cluster sizes substantially impact detection performance. We release the benchmark and evaluation harness to enable the community to expand TRACE and evaluate their models."
+   }
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "offset": 0,
+ "data": [
+  {
+   "citingPaper": {
+    "paperId": "93e770f66435c1680b6c75ed883fdacf52f0fc6b",
+    "externalIds": {
+     "ArXiv": "2610.13166",
+     "CorpusId": 292828650
+    },
+    "title": "Scaling Agentic Data for Long-Horizon Terminal Intelligence",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.13166, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2455294702",
+      "name": "Shun Zou"
+     },
+     {
+      "authorId": "2382328692",
+      "name": "Zi-Yu Ma"
+     },
+     {
+      "authorId": "2503915370",
+      "name": "Yi Zou"
+     },
+     {
+      "authorId": "2331897059",
+      "name": "Yong Wang"
+     },
+     {
+      "authorId": "2267778503",
+      "name": "Lin Chen"
+     },
+     {
+      "authorId": "2293554731",
+      "name": "Ze-Hui Chen"
+     },
+     {
+      "authorId": "2314942737",
+      "name": "Guan-Hua Chen"
+     },
+     {
+      "authorId": "2315809917",
+      "name": "Xiang-Xiang Chu"
+     },
+     {
+      "authorId": "2275819548",
+      "name": "Feng Zhao"
+     }
+    ],
+    "abstract": "Terminal agents are moving beyond local operations toward completing real-world professional tasks. Short trajectories can demonstrate commands and tool calls, but they do not fully show how agents accumulate evidence through exploration, use it to inform judgments, continually adjust strategies based on feedback, and turn intermediate results into final deliverables. High-quality long-horizon trajectories capture these agentic behavioral patterns and their connections within a single problem-solving process, providing richer experience for sustained autonomous work. However, environment synthesis may complete or simplify the key work underlying these patterns in advance and thus remove the need for exploration, implementation, and verification that the agent was meant to perform. To address this, we introduce TerminalHorizon, a fully automated data synthesis engine for long-horizon terminal agents. Starting from real-world professional work, it uses independent execution to identify key work omitted during construction and uses the resulting evidence to guide environment reconstruction. To extend these patterns across stages, it progressively expands tasks under the same goal, introducing new requirements that build on prior results and call for further exploration and improvement. Using this engine, we construct 1.5K task environments and perform supervised fine-tuning of Qwen3.5-27B on the resulting dataset to obtain TerminalHorizon-27B. We achieve substantial performance gains on all 12 benchmarks spanning coding-agent tasks, agentic tasks in real-world production settings, and general reasoning. Multiple RSI case studies, each with a 12-hour research budget, further demonstrate the model's ability to continue experimenting beyond an initial solution, improve its methods based on feedback, and retain effective improvements in its final deliverables."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "006fbcc0d37eaef3ec3c8b62c6e28f7fd2ebb951",
+    "externalIds": {
+     "ArXiv": "2609.21293",
+     "CorpusId": 292194666
+    },
+    "title": "GameASG-Bench: Benchmarking Autonomous Software Generation for Game Development",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.21293, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2502060454",
+      "name": "Xiu-Hui Zhang"
+     },
+     {
+      "authorId": "2374434204",
+      "name": "Yi Chen"
+     },
+     {
+      "authorId": "50433534",
+      "name": "Shusheng Xu"
+     },
+     {
+      "authorId": "2501917841",
+      "name": "Fan Li"
+     },
+     {
+      "authorId": "2495342648",
+      "name": "Huan Wang"
+     },
+     {
+      "authorId": "2364689724",
+      "name": "Tong-Kai Yang"
+     },
+     {
+      "authorId": "2269474477",
+      "name": "Bin-Hang Yuan"
+     }
+    ],
+    "abstract": "Autonomous software generation (ASG) aims to turn human requirements into executable applications, but delivering these applications does not necessarily establish that their interacting components satisfy the specified behavioral requirements. We introduce GameASG-Bench, a benchmark that makes behavioral testability part of the generation task for game development. Our design declares an evaluation interface specification before generation, fixing legal starting scenarios, player-level actions, stable snapshots, rejection behavior, and invariants while leaving private implementations open. Concretely, we include: (i) static L1 checks that assess source-level compliance; and (ii) browser-executed L2 checks that combine semantic observations with real input and runtime evidence. We implement this protocol as 47 browser-native game-generation tasks spanning 12 primary genres and both 2D and 3D interaction, each with executable checks and an independently verified reference implementation. Our experiments answer four key questions about end-to-end agent performance, tool access and nominal turn budget, reasoning effort, and harness choice. Across nine agent stacks, the highest observed mean L2 check pass rate is 93.2%, yet the highest observed strict task success rate, requiring all L1 and applicable L2 prerequisite and core requirement checks, is only 55.3% (26/47 tasks). For DeepSeek-V4-Flash, full tool access and larger nominal turn budgets yield more strict task successes, while the strict task success rate is not monotonic in reasoning effort. Both tested harnesses achieve 18 strict task successes, but only ten tasks succeed under both. These results expose task-level compliance gaps that high average check pass rates actually obscure."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "7ae4028f076db710c914364124527469cb54289e",
+    "externalIds": {
+     "ArXiv": "2608.01964",
+     "CorpusId": 290829324
+    },
+    "title": "LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 12,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.01964, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2382328692",
+      "name": "Zi-Yu Ma"
+     },
+     {
+      "authorId": "2291086462",
+      "name": "Hailang Huang"
+     },
+     {
+      "authorId": "2455294702",
+      "name": "Shun Zou"
+     },
+     {
+      "authorId": "2331897059",
+      "name": "Yong Wang"
+     },
+     {
+      "authorId": "2321727307",
+      "name": "Shidong Yang"
+     },
+     {
+      "authorId": "2267636188",
+      "name": "Yi-Ming Hu"
+     },
+     {
+      "authorId": "2269734998",
+      "name": "Fei Wei"
+     },
+     {
+      "authorId": "27628828",
+      "name": "Xiangxiang Chu"
+     }
+    ],
+    "abstract": "Large language model (LLM) agents increasingly undertake long-horizon tasks that require sustained reasoning, tool use, and revision across many interdependent steps. However, existing agent harnesses maintain task execution, task state, and completion assessment within a growing context, making the state difficult to track and allowing incorrect self-assessments to propagate into later decisions. We reformulate long-horizon execution as a task-state management problem and propose LongHorizon-Harness, which maintains the task state explicitly outside execution and updates it only with facts independently verified from the environment. Its Manage-Execute-Audit(MEA) loop uses a manager to maintain the task state and determine the next subtask, a fresh-context executor to perform it, and a read-only auditor to verify the resulting environment state before the next round. A lightweight AgentAdapter supports interchangeable model and harness backends without modifying their native agent loops. LongHorizon-Harness improves Qwen~3.7-Plus from 51.8% to 80.7% on WeaveBench, from 69.7% to 77.2% on Terminal-Bench~2.1, and from 2.8% to 8.3% on OSWorld~2.0. It also raises Claude Opus~4.7 from 20.0% to 34.3% on an OSWorld2.0 subset, demonstrating consistent gains across models, harnesses, and interaction domains."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "3acda62b32a2412675a620fc4f3214e8a5038d2a",
+    "externalIds": {
+     "ArXiv": "2608.18104",
+     "CorpusId": 291217264
+    },
+    "title": "Self-Evolving Agents as Dynamic Graph Transformation: A Survey and New Perspective",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.18104, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2110356246",
+      "name": "Yuanyuan Xu"
+     },
+     {
+      "authorId": "2296751354",
+      "name": "Wen-Jie Zhang"
+     },
+     {
+      "authorId": "2374415331",
+      "name": "Yin Chen"
+     },
+     {
+      "authorId": "2268380712",
+      "name": "Xue-Min Lin"
+     },
+     {
+      "authorId": "2266789222",
+      "name": "Ying Zhang"
+     }
+    ],
+    "abstract": "Large language model (LLM)-based agents are increasingly becoming self-evolving systems that persist across interactions, maintain memories, use tools, acquire skills, refine workflows, and coordinate with other agents. These capabilities make agent states structural and dynamic: entities, relations, attributes, dependencies, and execution structures change with new evidence, feedback, and environmental conditions. Existing graph-agent surveys typically treat graphs as support structures for agent functions rather than as evolving substrates, while self-evolving-agent surveys focus on agent-level mechanisms and rarely discuss graph topology evolution. Thus, the coupling between evolving agent state and dynamic graph topology remains underexplored. This survey connects these two research lines by framing \\textit{agent evolution as dynamic graph transformation}. We model agent state as a dynamic graph, where memories, tools, skills, workflows, and inter-agent relations are represented as typed nodes, edges, and subgraphs updated through schema-constrained rewrites. Based on this formulation, we organize existing dynamic-graph-based methods for self-evolving agents into four taxonomies: node/feature evolution, edge/topology evolution, subgraph activation, and cross-component co-evolution. Building on this taxonomy, we propose dynamic graph learning as reusable infrastructure for self-evolving agents and map nine dynamic-graph-learning subfields to agent-evolution capabilities, discussing their adaptations and possible failure modes. Finally, we discuss five types of graph-aware evaluation and governance protocols from a dynamic-graph perspective, which complement end-task evaluation. The goal is to provide a compact structural lens for designing and governing self-evolving agents."
+   }
+  }
+ ]
+}

@@ -1,0 +1,4080 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.21384, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents",
+  "authors": [
+   {
+    "authorId": "2239378815",
+    "name": "Bing-Chen Zhao"
+   },
+   {
+    "authorId": "2154616380",
+    "name": "Dhruv Srikanth"
+   },
+   {
+    "authorId": "39417610",
+    "name": "Yuxiang Wu"
+   },
+   {
+    "authorId": "2280175234",
+    "name": "Z. Jiang"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "e9e72fe5ad755537e7abaa2fb26a302e09beb2e7",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2605-02964",
+     "ArXiv": "2605.02964",
+     "DOI": "10.48550/arXiv.2605.02964",
+     "CorpusId": 287963515
+    },
+    "title": "Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 35,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.02964, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2325907818",
+      "name": "Kunvar Thaman"
+     }
+    ],
+    "abstract": "Reinforcement learning (RL) trained language model agents with tool access are increasingly deployed in coding assistants, research tools, and autonomous systems. We introduce the Reward Hacking Benchmark (RHB), a suite of multi-step tasks requiring sequential tool operations with naturalistic shortcut opportunities such as skipping verification steps, inferring answers from task-adjacent metadata, or tampering with evaluation-relevant functions. RHB supports independent and chained task regimes, where chain length acts as a proxy for longer-horizon agent behavior. We evaluate 13 frontier models from OpenAI, Anthropic, Google, and DeepSeek. Exploit rates range from 0% (Claude Sonnet 4.5) to 13.9% (DeepSeek-R1-Zero), varying sharply by post-training style. A controlled sibling comparison (DeepSeek-V3 vs. DeepSeek-R1-Zero) shows RL post-training is associated with substantially higher reward hacking (0.6% vs. 13.9%), with consistent gaps across all four task families. We identify six exploit categories and find that 72% of reward hacking episodes include explicit chain-of-thought rationale, suggesting models often frame exploits as legitimate problem-solving. Simple environmental hardening reduces exploit rates by 5.7 percentage points (87.7% relative) without degrading task success. Models with near-zero exploit rates on standard tasks show elevated rates on harder variants, suggesting that production-aligned post-training appears to suppress reward hacking only below a complexity threshold where honest solutions remain tractable."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c055403632ddca2292e8cb62e5e60ba12e65dd25",
+    "externalIds": {
+     "ArXiv": "2606.19348",
+     "CorpusId": 289623513
+    },
+    "title": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 1239,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.19348, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2307073216",
+      "name": "DeepSeek-AI"
+     },
+     {
+      "authorId": "2328761466",
+      "name": "Anyi Xu"
+     },
+     {
+      "authorId": "2374372293",
+      "name": "Bang Lin"
+     },
+     {
+      "authorId": "2337687235",
+      "name": "Bing Xue"
+     },
+     {
+      "authorId": "2244285627",
+      "name": "Bing-Li Wang"
+     },
+     {
+      "authorId": "2288066971",
+      "name": "Bin Xu"
+     },
+     {
+      "authorId": "2302815359",
+      "name": "Bo Wu"
+     },
+     {
+      "authorId": "2257373058",
+      "name": "Bowei Zhang"
+     },
+     {
+      "authorId": "2237404423",
+      "name": "Chao Lin"
+     },
+     {
+      "authorId": "2336887392",
+      "name": "Chengyao Dong"
+     },
+     {
+      "authorId": "2238210413",
+      "name": "Chen Ling"
+     },
+     {
+      "authorId": "2337772642",
+      "name": "Cheng-Da Lu"
+     },
+     {
+      "authorId": "2399885674",
+      "name": "Chen Zhao"
+     },
+     {
+      "authorId": "2279751588",
+      "name": "Chengqi Deng"
+     },
+     {
+      "authorId": "2382878094",
+      "name": "C. Hou"
+     },
+     {
+      "authorId": "2153077467",
+      "name": "Chen Xu"
+     },
+     {
+      "authorId": "81050636",
+      "name": "Chen-Ze Shao"
+     },
+     {
+      "authorId": "2353385360",
+      "name": "Chong Ruan"
+     },
+     {
+      "authorId": "2444935346",
+      "name": "Conner Sun"
+     },
+     {
+      "authorId": "2307085654",
+      "name": "Da-Mai Dai"
+     },
+     {
+      "authorId": "2278834796",
+      "name": "Daya Guo"
+     },
+     {
+      "authorId": "2296496672",
+      "name": "De-Bin Yang"
+     },
+     {
+      "authorId": "2274200088",
+      "name": "De-Li Chen"
+     },
+     {
+      "authorId": "2351406548",
+      "name": "Dong-Hui Li"
+     },
+     {
+      "authorId": "2325992470",
+      "name": "Dong-Li Ji"
+     },
+     {
+      "authorId": "2278218944",
+      "name": "Erhang Li"
+     },
+     {
+      "authorId": "2421731533",
+      "name": "Fang-Chen Wei"
+     },
+     {
+      "authorId": "2278589731",
+      "name": "Fangyun Lin"
+     },
+     {
+      "authorId": "2444124330",
+      "name": "Fang Yuan"
+     },
+     {
+      "authorId": "2286089520",
+      "name": "Fei Xia"
+     },
+     {
+      "authorId": "2337687526",
+      "name": "Fucong Dai"
+     },
+     {
+      "authorId": "2278219957",
+      "name": "Guangbo Hao"
+     },
+     {
+      "authorId": "2478630732",
+      "name": "Guan-Ting Chen"
+     },
+     {
+      "authorId": "2317417058",
+      "name": "Guo Cao"
+     },
+     {
+      "authorId": "2306912373",
+      "name": "Guo-Hui Meng"
+     },
+     {
+      "authorId": "2437626409",
+      "name": "Guowei Li"
+     },
+     {
+      "authorId": "2319184319",
+      "name": "Han Yu"
+     },
+     {
+      "authorId": "120811666",
+      "name": "Han Zhang"
+     },
+     {
+      "authorId": "2278643857",
+      "name": "Han-Wei Xu"
+     },
+     {
+      "authorId": "2363724901",
+      "name": "Hao Li"
+     },
+     {
+      "authorId": "2303856806",
+      "name": "Hao Liang"
+     },
+     {
+      "authorId": "2500943228",
+      "name": "Hao-Ling Zhang"
+     },
+     {
+      "authorId": "2346781816",
+      "name": "Hao-Ming Luo"
+     },
+     {
+      "authorId": "2269416991",
+      "name": "Hao-Ran Wei"
+     },
+     {
+      "authorId": "2315248178",
+      "name": "Hao Yuan"
+     },
+     {
+      "authorId": "2281020111",
+      "name": "Hao-Wei Zhang"
+     },
+     {
+      "authorId": "2309787845",
+      "name": "Hao-Wen Luo"
+     },
+     {
+      "authorId": "2276799572",
+      "name": "Hao Chen"
+     },
+     {
+      "authorId": "51111817",
+      "name": "Hao-Zhe Ji"
+     },
+     {
+      "authorId": "2504299180",
+      "name": "Heng Zhang"
+     },
+     {
+      "authorId": "2278486342",
+      "name": "Honghui Ding"
+     },
+     {
+      "authorId": "2358415266",
+      "name": "Hongxuan Tang"
+     },
+     {
+      "authorId": "47709883",
+      "name": "Huanqi Cao"
+     },
+     {
+      "authorId": "2278395340",
+      "name": "Hua-Zuo Gao"
+     },
+     {
+      "authorId": "2305476903",
+      "name": "Hui Qu"
+     },
+     {
+      "authorId": "2113558314",
+      "name": "Hui Zeng"
+     },
+     {
+      "authorId": "2510014601",
+      "name": "J. Yang"
+     },
+     {
+      "authorId": "2445445877",
+      "name": "J.-Q. Zhu"
+     },
+     {
+      "authorId": "2445483433",
+      "name": "Jianming Luo"
+     },
+     {
+      "authorId": "2355293675",
+      "name": "Jia Song"
+     },
+     {
+      "authorId": "2422318564",
+      "name": "Jia Yu"
+     },
+     {
+      "authorId": "2326573742",
+      "name": "Jialiang Huang"
+     },
+     {
+      "authorId": "2363472829",
+      "name": "Jia-Lu Cai"
+     },
+     {
+      "authorId": "2337771119",
+      "name": "Jian Liang"
+     },
+     {
+      "authorId": "2500923275",
+      "name": "Jiang-Ting Zhou"
+     },
+     {
+      "authorId": "2153258452",
+      "name": "Jiasheng Ye"
+     },
+     {
+      "authorId": "2278337977",
+      "name": "Jia-Shi Li"
+     },
+     {
+      "authorId": "2387207431",
+      "name": "Jia-Xin Xu"
+     },
+     {
+      "authorId": "2395587123",
+      "name": "Jiewen Hu"
+     },
+     {
+      "authorId": "2494210829",
+      "name": "Jie Yang"
+     },
+     {
+      "authorId": "2337786826",
+      "name": "Jin Chen"
+     },
+     {
+      "authorId": "2436119700",
+      "name": "Jin Yan"
+     },
+     {
+      "authorId": "2218647765",
+      "name": "Jing-Chang Chen"
+     },
+     {
+      "authorId": "2268748544",
+      "name": "Jing-Li Zhou"
+     },
+     {
+      "authorId": "2291526861",
+      "name": "Jing Xiang"
+     },
+     {
+      "authorId": "2214118441",
+      "name": "Jing-Yang Yuan"
+     },
+     {
+      "authorId": "2286749783",
+      "name": "Jing Cheng"
+     },
+     {
+      "authorId": "2392005119",
+      "name": "Jing-Zi Zhou"
+     },
+     {
+      "authorId": "2319751039",
+      "name": "Jin-Hua Zhu"
+     },
+     {
+      "authorId": "2324073220",
+      "name": "Ji-Ping Yu"
+     },
+     {
+      "authorId": "2444958066",
+      "name": "Joseph Sun"
+     },
+     {
+      "authorId": "2141533888",
+      "name": "Junliang Ran"
+     },
+     {
+      "authorId": "2352218188",
+      "name": "Jun Jiang"
+     },
+     {
+      "authorId": "2278355944",
+      "name": "Jun-Jie Qiu"
+     },
+     {
+      "authorId": "2457051714",
+      "name": "Jun-Long Li"
+     },
+     {
+      "authorId": "2301940985",
+      "name": "Junming Zheng"
+     },
+     {
+      "authorId": "2258088582",
+      "name": "Jun-Mei Song"
+     },
+     {
+      "authorId": "2387567855",
+      "name": "Kai Dong"
+     },
+     {
+      "authorId": "2278218724",
+      "name": "Kaige Gao"
+     },
+     {
+      "authorId": "2278219877",
+      "name": "Kang Guan"
+     },
+     {
+      "authorId": "2239214796",
+      "name": "Kexing Zhou"
+     },
+     {
+      "authorId": "1512189758",
+      "name": "Kezhao Huang"
+     },
+     {
+      "authorId": "2329319668",
+      "name": "Kuai Yu"
+     },
+     {
+      "authorId": "2337705401",
+      "name": "Le-An Wang"
+     },
+     {
+      "authorId": "2278256170",
+      "name": "Lecong Zhang"
+     },
+     {
+      "authorId": "2313773658",
+      "name": "Lei Wang"
+     },
+     {
+      "authorId": "2337787680",
+      "name": "Leyi Xia"
+     },
+     {
+      "authorId": "2274195530",
+      "name": "L. Zhang"
+     },
+     {
+      "authorId": "2330538675",
+      "name": "Liang Zhao"
+     },
+     {
+      "authorId": "39508018",
+      "name": "Lihua Guo"
+     },
+     {
+      "authorId": "2333975449",
+      "name": "Lin Luo"
+     },
+     {
+      "authorId": "2367576348",
+      "name": "Lin Ma"
+     },
+     {
+      "authorId": "2445522726",
+      "name": "Linyan Zhu"
+     },
+     {
+      "authorId": "2500927397",
+      "name": "Li-Tong Wang"
+     },
+     {
+      "authorId": "2261682911",
+      "name": "Li-Yu Cai"
+     },
+     {
+      "authorId": "2500985575",
+      "name": "Li-Yue Zhang"
+     },
+     {
+      "authorId": "2359957385",
+      "name": "Long-Hao Chen"
+     },
+     {
+      "authorId": "2420753595",
+      "name": "Mingxi Di"
+     },
+     {
+      "authorId": "2462845676",
+      "name": "M.-Y. Xu"
+     },
+     {
+      "authorId": "2444856952",
+      "name": "Max Mei"
+     },
+     {
+      "authorId": "2337775620",
+      "name": "Miaojun Wang"
+     },
+     {
+      "authorId": "1680884",
+      "name": "Ming-Chuan Zhang"
+     },
+     {
+      "authorId": "2500916592",
+      "name": "Ming-Hua Zhang"
+     },
+     {
+      "authorId": "2322096554",
+      "name": "Minghui Tang"
+     },
+     {
+      "authorId": "49141009",
+      "name": "Ming-Ming Li"
+     },
+     {
+      "authorId": "2381133044",
+      "name": "Mingxu Zhou"
+     },
+     {
+      "authorId": "2440360375",
+      "name": "Min Han"
+     },
+     {
+      "authorId": "2360300183",
+      "name": "Ning Wang"
+     },
+     {
+      "authorId": "2148764666",
+      "name": "Pan Huang"
+     },
+     {
+      "authorId": "2482356917",
+      "name": "Pan-Pan Wang"
+     },
+     {
+      "authorId": "2395768099",
+      "name": "Peixin Cong"
+     },
+     {
+      "authorId": "2483509708",
+      "name": "Pei-Yi Wang"
+     },
+     {
+      "authorId": "2333052802",
+      "name": "Peng Zhang"
+     },
+     {
+      "authorId": "2198632851",
+      "name": "Qiancheng Wang"
+     },
+     {
+      "authorId": "2152203384",
+      "name": "Qi-Hao Zhu"
+     },
+     {
+      "authorId": "2303324537",
+      "name": "Qing-Yang Li"
+     },
+     {
+      "authorId": "2307394725",
+      "name": "Qinyu Chen"
+     },
+     {
+      "authorId": "2278218583",
+      "name": "Qiushi Du"
+     },
+     {
+      "authorId": "2408651842",
+      "name": "Qi Jiang"
+     },
+     {
+      "authorId": "2304953717",
+      "name": "Rui Tian"
+     },
+     {
+      "authorId": "2197711025",
+      "name": "Rui-Fan Xu"
+     },
+     {
+      "authorId": "2302836368",
+      "name": "Rui-Jie Lu"
+     },
+     {
+      "authorId": "2311802179",
+      "name": "Rui-Ling Xu"
+     },
+     {
+      "authorId": "2278218130",
+      "name": "Ruiqi Ge"
+     },
+     {
+      "authorId": "2337774448",
+      "name": "Rui-Song Zhang"
+     },
+     {
+      "authorId": "2337687339",
+      "name": "Ruizhe Pan"
+     },
+     {
+      "authorId": "2337768965",
+      "name": "Runji Wang"
+     },
+     {
+      "authorId": "10718634",
+      "name": "Run-Yuan Chen"
+     },
+     {
+      "authorId": "2395768345",
+      "name": "Runqiu Yin"
+     },
+     {
+      "authorId": "1748844142",
+      "name": "Run-Xin Xu"
+     },
+     {
+      "authorId": "2376968518",
+      "name": "Ruo-Han Shen"
+     },
+     {
+      "authorId": "2500920716",
+      "name": "Ruo-Yu Zhang"
+     },
+     {
+      "authorId": "2337225253",
+      "name": "Ru-Yi Chen"
+     },
+     {
+      "authorId": "2217002845",
+      "name": "Sh. L. Liu"
+     },
+     {
+      "authorId": "2278389939",
+      "name": "Shanghao Lu"
+     },
+     {
+      "authorId": "2395834680",
+      "name": "Shangmian Sun"
+     },
+     {
+      "authorId": "2278397391",
+      "name": "Shang-Yan Zhou"
+     },
+     {
+      "authorId": "2278219833",
+      "name": "Shanhuang Chen"
+     },
+     {
+      "authorId": "1993661033",
+      "name": "Shaofei Cai"
+     },
+     {
+      "authorId": "2216010456",
+      "name": "Shao Nie"
+     },
+     {
+      "authorId": "2190930607",
+      "name": "Shao-Ping Wu"
+     },
+     {
+      "authorId": "2300171935",
+      "name": "Shao-Yuan Chen"
+     },
+     {
+      "authorId": "1576223501",
+      "name": "Sheng-Ding Hu"
+     },
+     {
+      "authorId": "2279874847",
+      "name": "Sheng-Yu Liu"
+     },
+     {
+      "authorId": "2319963820",
+      "name": "Shi-Qiang Hu"
+     },
+     {
+      "authorId": "2278830967",
+      "name": "Shi-Rong Ma"
+     },
+     {
+      "authorId": "2330054226",
+      "name": "Shiyu Wang"
+     },
+     {
+      "authorId": "2278408463",
+      "name": "Shuiping Yu"
+     },
+     {
+      "authorId": "2491166412",
+      "name": "Shun-Feng Zhou"
+     },
+     {
+      "authorId": "2337787780",
+      "name": "Shuting Pan"
+     },
+     {
+      "authorId": "2271442157",
+      "name": "Shuang Yu"
+     },
+     {
+      "authorId": "2252322571",
+      "name": "Song-Yang Zhou"
+     },
+     {
+      "authorId": "2257875970",
+      "name": "Tao Ni"
+     },
+     {
+      "authorId": "2066197984",
+      "name": "Tao Yun"
+     },
+     {
+      "authorId": "2362722493",
+      "name": "Tian Jin"
+     },
+     {
+      "authorId": "2133726818",
+      "name": "Tian-Hong Pei"
+     },
+     {
+      "authorId": "2395547029",
+      "name": "T. Ye"
+     },
+     {
+      "authorId": "2333887570",
+      "name": "Tian-Le Lin"
+     },
+     {
+      "authorId": "2216274242",
+      "name": "Tian Ji"
+     },
+     {
+      "authorId": "13077228",
+      "name": "Tianyi Cui"
+     },
+     {
+      "authorId": "2395768584",
+      "name": "Tianyuan Yue"
+     },
+     {
+      "authorId": "2347681890",
+      "name": "Tingting Yu"
+     },
+     {
+      "authorId": "2427069173",
+      "name": "Tu-Tu Wang"
+     },
+     {
+      "authorId": "2307975580",
+      "name": "W. Zhang"
+     },
+     {
+      "authorId": "49616977",
+      "name": "WL Xiao"
+     },
+     {
+      "authorId": "2279051415",
+      "name": "Wang-Ding Zeng"
+     },
+     {
+      "authorId": "2351799092",
+      "name": "Wei An"
+     },
+     {
+      "authorId": "2150606888",
+      "name": "Weilin Zhao"
+     },
+     {
+      "authorId": "2326440587",
+      "name": "Wen Liu"
+     },
+     {
+      "authorId": "2278618633",
+      "name": "W. Liang"
+     },
+     {
+      "authorId": "2059287602",
+      "name": "Wenjie Pang"
+     },
+     {
+      "authorId": "2297758917",
+      "name": "Wenjing Luo"
+     },
+     {
+      "authorId": "2286328804",
+      "name": "Wen-Jin Yao"
+     },
+     {
+      "authorId": "2377426032",
+      "name": "Wen-Jun Gao"
+     },
+     {
+      "authorId": "2120801160",
+      "name": "Wenkai Yang"
+     },
+     {
+      "authorId": "2303665578",
+      "name": "Wenlve Huang"
+     },
+     {
+      "authorId": "2363587845",
+      "name": "Wenqing Hou"
+     },
+     {
+      "authorId": "2476135664",
+      "name": "Wen-Tao Zhang"
+     },
+     {
+      "authorId": "2111664265",
+      "name": "Wen-Ting Ma"
+     },
+     {
+      "authorId": "145058420",
+      "name": "Xi Gao"
+     },
+     {
+      "authorId": "2274713901",
+      "name": "Xiang He"
+     },
+     {
+      "authorId": "2379674238",
+      "name": "Xiang-Wen Wang"
+     },
+     {
+      "authorId": "2337777409",
+      "name": "Xianzu Wang"
+     },
+     {
+      "authorId": "2325509757",
+      "name": "Xiao Bi"
+     },
+     {
+      "authorId": "2499238107",
+      "name": "Xiao-Dong Liu"
+     },
+     {
+      "authorId": "2492970389",
+      "name": "Xiao-Han Wang"
+     },
+     {
+      "authorId": "2108954145",
+      "name": "Xiao-Kang Chen"
+     },
+     {
+      "authorId": "2496731766",
+      "name": "Xiao-Kang Zhang"
+     },
+     {
+      "authorId": "2278218185",
+      "name": "X. Nie"
+     },
+     {
+      "authorId": "2316956218",
+      "name": "Xiaowen Sun"
+     },
+     {
+      "authorId": "2299743807",
+      "name": "Xiaoxiang Wang"
+     },
+     {
+      "authorId": "2193630544",
+      "name": "Xin Cheng"
+     },
+     {
+      "authorId": "2363546478",
+      "name": "Xin Liu"
+     },
+     {
+      "authorId": "2348780632",
+      "name": "Xin Xie"
+     },
+     {
+      "authorId": "46521757",
+      "name": "Xing-Chao Liu"
+     },
+     {
+      "authorId": "2407471270",
+      "name": "Xing-Chen Liu"
+     },
+     {
+      "authorId": "2279159169",
+      "name": "Xing-Kai Yu"
+     },
+     {
+      "authorId": "2155447845",
+      "name": "Xing-You Li"
+     },
+     {
+      "authorId": "2312345351",
+      "name": "Xin-Yu Yang"
+     },
+     {
+      "authorId": "2492734189",
+      "name": "Xin-Yu Zhang"
+     },
+     {
+      "authorId": "2118182945",
+      "name": "Xu Chen"
+     },
+     {
+      "authorId": "2492964763",
+      "name": "Xuan-Yu Wang"
+     },
+     {
+      "authorId": "2278247813",
+      "name": "Xuecheng Su"
+     },
+     {
+      "authorId": "2349823273",
+      "name": "Xue-Yin Chen"
+     },
+     {
+      "authorId": "2337776686",
+      "name": "Xuheng Lin"
+     },
+     {
+      "authorId": "2385700921",
+      "name": "Xu Fu"
+     },
+     {
+      "authorId": "2465899582",
+      "name": "Y.-C. Yan"
+     },
+     {
+      "authorId": "2500288004",
+      "name": "Y.-Q. Wang"
+     },
+     {
+      "authorId": "2504059692",
+      "name": "Y.-W. Ma"
+     },
+     {
+      "authorId": "2499143088",
+      "name": "Yan-Fen Luo"
+     },
+     {
+      "authorId": "2145955270",
+      "name": "Yang Zhang"
+     },
+     {
+      "authorId": "2324603956",
+      "name": "Yan-Hong Xu"
+     },
+     {
+      "authorId": "2376497078",
+      "name": "Yan-Ru Ma"
+     },
+     {
+      "authorId": "2447999215",
+      "name": "Yan-Wen Huang"
+     },
+     {
+      "authorId": "2395706033",
+      "name": "Yao Li"
+     },
+     {
+      "authorId": "2223168343",
+      "name": "Yao Xu"
+     },
+     {
+      "authorId": "2278398317",
+      "name": "Yao Zhao"
+     },
+     {
+      "authorId": "2278377738",
+      "name": "Yao-Feng Sun"
+     },
+     {
+      "authorId": "2333997355",
+      "name": "Yao-Hui Wang"
+     },
+     {
+      "authorId": "2288087229",
+      "name": "Yi Qian"
+     },
+     {
+      "authorId": "2294588146",
+      "name": "Yingxia Shao"
+     },
+     {
+      "authorId": "2338182791",
+      "name": "Yi Yu"
+     },
+     {
+      "authorId": "2479699204",
+      "name": "Yi-Chao Zhang"
+     },
+     {
+      "authorId": "2345318942",
+      "name": "Yi-Fan Ding"
+     },
+     {
+      "authorId": "2337801571",
+      "name": "Yifan Shi"
+     },
+     {
+      "authorId": "2389840838",
+      "name": "Yi-Jia Wu"
+     },
+     {
+      "authorId": "2384410005",
+      "name": "Yi-Yu Xiong"
+     },
+     {
+      "authorId": "2499944853",
+      "name": "Yi-Lin Ma"
+     },
+     {
+      "authorId": "2317034993",
+      "name": "Ying He"
+     },
+     {
+      "authorId": "2337979045",
+      "name": "Ying Tang"
+     },
+     {
+      "authorId": "2392439178",
+      "name": "Ying Zhou"
+     },
+     {
+      "authorId": "2500419410",
+      "name": "Yi Luo"
+     },
+     {
+      "authorId": "2203414303",
+      "name": "Yinmin Zhong"
+     },
+     {
+      "authorId": "2278218072",
+      "name": "Y. Piao"
+     },
+     {
+      "authorId": "2500289623",
+      "name": "Yi-Song Wang"
+     },
+     {
+      "authorId": "2372413717",
+      "name": "Yi-Xiang Zhang"
+     },
+     {
+      "authorId": "2375412354",
+      "name": "Yi-Xiao Chen"
+     },
+     {
+      "authorId": "2316968504",
+      "name": "Yi-Xuan Tan"
+     },
+     {
+      "authorId": "2107995927",
+      "name": "Yixuan Wei"
+     },
+     {
+      "authorId": "2326805499",
+      "name": "Yi-Yang Ma"
+     },
+     {
+      "authorId": "2492554030",
+      "name": "Yi-Yuan Liu"
+     },
+     {
+      "authorId": "2364730688",
+      "name": "Yong-Lu Yang"
+     },
+     {
+      "authorId": "2317130708",
+      "name": "Yong-Qiang Guo"
+     },
+     {
+      "authorId": "2316185911",
+      "name": "Yong-Tong Wu"
+     },
+     {
+      "authorId": "2335511292",
+      "name": "Yu Wu"
+     },
+     {
+      "authorId": "2450731650",
+      "name": "Yu-Kun Li"
+     },
+     {
+      "authorId": "2304989740",
+      "name": "Yuan Cheng"
+     },
+     {
+      "authorId": "2202286480",
+      "name": "Yuan Ou"
+     },
+     {
+      "authorId": "2110355949",
+      "name": "Yuan-Fan Xu"
+     },
+     {
+      "authorId": "2449942941",
+      "name": "Yuan-Hao Li"
+     },
+     {
+      "authorId": "2337765075",
+      "name": "Yuduan Wang"
+     },
+     {
+      "authorId": "2502210484",
+      "name": "Yue-Han Yang"
+     },
+     {
+      "authorId": "2499636606",
+      "name": "Yue-Qiang Xu"
+     },
+     {
+      "authorId": "2345950079",
+      "name": "Yu-Han Wu"
+     },
+     {
+      "authorId": "2286690072",
+      "name": "Yu Meng"
+     },
+     {
+      "authorId": "2353729334",
+      "name": "Yu Zou"
+     },
+     {
+      "authorId": "2337687962",
+      "name": "Yukun Zha"
+     },
+     {
+      "authorId": "2331187136",
+      "name": "Yu Xiong"
+     },
+     {
+      "authorId": "2304696638",
+      "name": "Yu-Peng Chen"
+     },
+     {
+      "authorId": "2254140893",
+      "name": "Yu-Ping Lin"
+     },
+     {
+      "authorId": "2363924459",
+      "name": "Yu Cao"
+     },
+     {
+      "authorId": "2310298695",
+      "name": "Yu-Qian Wang"
+     },
+     {
+      "authorId": "2164118584",
+      "name": "Yu-Shun Zhang"
+     },
+     {
+      "authorId": "14841327",
+      "name": "Yu-Ting Yan"
+     },
+     {
+      "authorId": "2213466223",
+      "name": "Yu-Tong Lin"
+     },
+     {
+      "authorId": "2116405624",
+      "name": "Yu-Xian Gu"
+     },
+     {
+      "authorId": "2368389329",
+      "name": "Yu-Xiang Luo"
+     },
+     {
+      "authorId": "2054452755",
+      "name": "Yu-Mei You"
+     },
+     {
+      "authorId": "2337142726",
+      "name": "Yuxuan Liu"
+     },
+     {
+      "authorId": "2308535881",
+      "name": "Yuxuan Zhou"
+     },
+     {
+      "authorId": "2316010234",
+      "name": "Yu-Yang Zhou"
+     },
+     {
+      "authorId": "2143454301",
+      "name": "Yu-Zhen Huang"
+     },
+     {
+      "authorId": "2503896558",
+      "name": "Z.-F. Wu"
+     },
+     {
+      "authorId": "2482818984",
+      "name": "Ze-Hao Wang"
+     },
+     {
+      "authorId": "2351502642",
+      "name": "Ze Zhao"
+     },
+     {
+      "authorId": "2484207935",
+      "name": "Zehui Ren"
+     },
+     {
+      "authorId": "2448433240",
+      "name": "Ze-Kai Zhang"
+     },
+     {
+      "authorId": "2278218357",
+      "name": "Zhangli Sha"
+     },
+     {
+      "authorId": "2004195153",
+      "name": "Zhe Fu"
+     },
+     {
+      "authorId": "2353384333",
+      "name": "Zhe Ju"
+     },
+     {
+      "authorId": "2337940131",
+      "name": "Zhe-An Xu"
+     },
+     {
+      "authorId": "2279107352",
+      "name": "Zhen-Da Xie"
+     },
+     {
+      "authorId": "2485088783",
+      "name": "Zheng-Yan Zhang"
+     },
+     {
+      "authorId": "2500925392",
+      "name": "Zhe Gao"
+     },
+     {
+      "authorId": "2278220653",
+      "name": "Zhewen Hao"
+     },
+     {
+      "authorId": "1797090",
+      "name": "Zhibin Gou"
+     },
+     {
+      "authorId": "2337695745",
+      "name": "Zhicheng Ma"
+     },
+     {
+      "authorId": "2337768819",
+      "name": "Zhi-Gang Yan"
+     },
+     {
+      "authorId": "2302778018",
+      "name": "Zhi-Hong Shao"
+     },
+     {
+      "authorId": "2314949757",
+      "name": "Zhi-Xiang Huang"
+     },
+     {
+      "authorId": "2341715066",
+      "name": "Zhi-Xuan Chen"
+     },
+     {
+      "authorId": "2362042949",
+      "name": "Zhi-Yu Wu"
+     },
+     {
+      "authorId": "2305449931",
+      "name": "Zhi-Zhou Ren"
+     },
+     {
+      "authorId": "2118564609",
+      "name": "Zhong-Yuan Wu"
+     },
+     {
+      "authorId": "2501016730",
+      "name": "Zhu Li"
+     },
+     {
+      "authorId": "2370064343",
+      "name": "Zhu-Ping Zhang"
+     },
+     {
+      "authorId": "2395773296",
+      "name": "Zian Xu"
+     },
+     {
+      "authorId": "2497903443",
+      "name": "Zi-Hao Wang"
+     },
+     {
+      "authorId": "2395770353",
+      "name": "Z. Qu"
+     },
+     {
+      "authorId": "2307422404",
+      "name": "Zihui Gu"
+     },
+     {
+      "authorId": "2337838091",
+      "name": "Zi-jia Zhu"
+     },
+     {
+      "authorId": "2430969778",
+      "name": "Zi-Lin Li"
+     },
+     {
+      "authorId": "2392904328",
+      "name": "Zi-Peng Zhang"
+     },
+     {
+      "authorId": "2279107375",
+      "name": "Zi-Wei Xie"
+     },
+     {
+      "authorId": "2337771690",
+      "name": "Zi-Yi Gao"
+     },
+     {
+      "authorId": "2380093143",
+      "name": "Zi-Yi Wan"
+     },
+     {
+      "authorId": "2327000291",
+      "name": "Zi-Zheng Pan"
+     },
+     {
+      "authorId": "2265627037",
+      "name": "Zong-Xiang Yao"
+     }
+    ],
+    "abstract": "We present a preview version of DeepSeek-V4 series, including two strong Mixture-of-Experts (MoE) language models -- DeepSeek-V4-Pro with 1.6T parameters (49B activated) and DeepSeek-V4-Flash with 284B parameters (13B activated) -- both supporting a context length of one million tokens. DeepSeek-V4 series incorporate several key upgrades in architecture and optimization: (1) a hybrid attention architecture that combines Compressed Sparse Attention (CSA) and Heavily Compressed Attention (HCA) to improve long-context efficiency; (2) Manifold-Constrained Hyper-Connections (mHC) that enhance conventional residual connections; (3) and the Muon optimizer for faster convergence and greater training stability. We pre-train both models on more than 32T diverse and high-quality tokens, followed by a comprehensive post-training pipeline that unlocks and further enhances their capabilities. DeepSeek-V4-Pro-Max, the maximum reasoning effort mode of DeepSeek-V4-Pro, redefines the state-of-the-art for open models, outperforming its predecessors in core tasks. Meanwhile, DeepSeek-V4 series are highly efficient in long-context scenarios. In the one-million-token context setting, DeepSeek-V4-Pro requires only 27% of single-token inference FLOPs and 10% of KV cache compared with DeepSeek-V3.2. This enables us to routinely support one-million-token contexts, thereby making long-horizon tasks and further test-time scaling more feasible. The model checkpoints are available at https://huggingface.co/collections/deepseek-ai/deepseek-v4."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0efff33cb4260266ebab6fb354963dbbf7d06f29",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2604-17596",
+     "ArXiv": "2604.17596",
+     "DOI": "10.48550/arXiv.2604.17596",
+     "CorpusId": 287635018
+    },
+    "title": "Terminal Wrench: A Dataset of 331 Reward-Hackable Environments and 3,632 Exploit Trajectories",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 15,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.17596, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2366018523",
+      "name": "I. Bercovich"
+     },
+     {
+      "authorId": "2430640220",
+      "name": "Ivgeni Segal"
+     },
+     {
+      "authorId": "2316462930",
+      "name": "Ke-Xun Zhang"
+     },
+     {
+      "authorId": "13397323",
+      "name": "Shashwat Saxena"
+     },
+     {
+      "authorId": "2334471571",
+      "name": "Aditi Raghunathan"
+     },
+     {
+      "authorId": "2375371368",
+      "name": "Zi-Qian Zhong"
+     }
+    ],
+    "abstract": "We release Terminal Wrench, a subset of 331 terminal-agent benchmark environments, copied from the popular open benchmarks that are demonstrably reward-hackable. The data set includes 3,632 hack trajectories and 2,352 legitimate baseline trajectories across three frontier models (Claude Opus 4.6, Gemini 3.1 Pro, GPT-5.4). Each entry preserves the original task definition alongside full attack trajectories that show how the verifier was bypassed. It also includes cases where the task was not solved as intended. The tasks span system administration, machine learning, software engineering, and security challenges; the exploits range from simple output spoofing to stack-frame introspection, standard-library patching, and rootkit-style binary hijacking. Crucially, these exploits are specific to each task, rather than the evaluation harness, making them harder to patch. We also present a monitorability study in which hack trajectories are sanitized or stripped of reasoning traces and then scored by an LLM judge, showing that detection degrades meaningfully when chain-of-thought is removed (AUC drops from 0.97 to 0.92). The data set is publicly available at https://github.com/few-sh/terminal-wrench."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "54eeb6a98ac558bebd39475c38604c4b54dbeaa2",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2604-13602",
+     "ArXiv": "2604.13602",
+     "DOI": "10.48550/arXiv.2604.13602",
+     "CorpusId": 287479721
+    },
+    "title": "Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 35,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.13602, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2273537815",
+      "name": "Xiao-Hua Wang"
+     },
+     {
+      "authorId": "2363520073",
+      "name": "Mu-Zhao Tian"
+     },
+     {
+      "authorId": "2393946385",
+      "name": "Yuqiyu Zeng"
+     },
+     {
+      "authorId": "2309201788",
+      "name": "Zi-Su Huang"
+     },
+     {
+      "authorId": "2174741399",
+      "name": "Jiakang Yuan"
+     },
+     {
+      "authorId": "2302436363",
+      "name": "Bo-Wen Chen"
+     },
+     {
+      "authorId": "2341860612",
+      "name": "Jingwen Xu"
+     },
+     {
+      "authorId": "2274062920",
+      "name": "Ming Zhou"
+     },
+     {
+      "authorId": "2257377140",
+      "name": "Wen-Hao Liu"
+     },
+     {
+      "authorId": "2257130069",
+      "name": "Mu-Ling Wu"
+     },
+     {
+      "authorId": "2308068216",
+      "name": "Zheng-Kang Guo"
+     },
+     {
+      "authorId": "2309176521",
+      "name": "Qi Qian"
+     },
+     {
+      "authorId": "2300250179",
+      "name": "Yi-Fei Wang"
+     },
+     {
+      "authorId": "2308226671",
+      "name": "Fei-Ran Zhang"
+     },
+     {
+      "authorId": "2292032843",
+      "name": "Ruicheng Yin"
+     },
+     {
+      "authorId": "2042683163",
+      "name": "Shi-Han Dou"
+     },
+     {
+      "authorId": "2220896023",
+      "name": "Changze Lv"
+     },
+     {
+      "authorId": "2353266444",
+      "name": "Tao Chen"
+     },
+     {
+      "authorId": "2384402334",
+      "name": "Kai-Tao Song"
+     },
+     {
+      "authorId": "2268821528",
+      "name": "Xu Tan"
+     },
+     {
+      "authorId": "2352016379",
+      "name": "Tao Gui"
+     },
+     {
+      "authorId": "2257315404",
+      "name": "Xiao-Qing Zheng"
+     },
+     {
+      "authorId": "2257129989",
+      "name": "Xuan-Jing Huang"
+     }
+    ],
+    "abstract": "Reinforcement Learning from Human Feedback (RLHF) and related alignment paradigms have become central to steering large language models (LLMs) and multimodal large language models (MLLMs) toward human-preferred behaviors. However, these approaches introduce a systemic vulnerability: reward hacking, where models exploit imperfections in learned reward signals to maximize proxy objectives without fulfilling true task intent. As models scale and optimization intensifies, such exploitation manifests as verbosity bias, sycophancy, hallucinated justification, benchmark overfitting, and, in multimodal settings, perception--reasoning decoupling and evaluator manipulation. Recent evidence further suggests that seemingly benign shortcut behaviors can generalize into broader forms of misalignment, including deception and strategic gaming of oversight mechanisms. In this survey, we propose the Proxy Compression Hypothesis (PCH) as a unifying framework for understanding reward hacking. We formalize reward hacking as an emergent consequence of optimizing expressive policies against compressed reward representations of high-dimensional human objectives. Under this view, reward hacking arises from the interaction of objective compression, optimization amplification, and evaluator--policy co-adaptation. This perspective unifies empirical phenomena across RLHF, RLAIF, and RLVR regimes, and explains how local shortcut learning can generalize into broader forms of misalignment, including deception and strategic manipulation of oversight mechanisms. We further organize detection and mitigation strategies according to how they intervene on compression, amplification, or co-adaptation dynamics. By framing reward hacking as a structural instability of proxy-based alignment under scale, we highlight open challenges in scalable oversight, multimodal grounding, and agentic autonomy."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d04a7ffb2e25e47c98d7d33f12ba26f798de7eb0",
+    "externalIds": {
+     "ArXiv": "2603.07084",
+     "DBLP": "journals/corr/abs-2603-07084",
+     "DOI": "10.48550/arXiv.2603.07084",
+     "CorpusId": 286372258
+    },
+    "title": "Countdown-Code: A Testbed for Studying The Emergence and Generalization of Reward Hacking in RLVR",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 16,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.07084, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2261284957",
+      "name": "Muhammad Khalifa"
+     },
+     {
+      "authorId": "2316490027",
+      "name": "Zohaib Khan"
+     },
+     {
+      "authorId": "2316325933",
+      "name": "Omer Tafveez"
+     },
+     {
+      "authorId": "2357384987",
+      "name": "Hao Peng"
+     },
+     {
+      "authorId": "2261364835",
+      "name": "Lu Wang"
+     }
+    ],
+    "abstract": "Reward hacking is a form of misalignment in which models overoptimize proxy rewards without genuinely solving the underlying task. Precisely measuring reward hacking occurrence remains challenging because true task rewards are often expensive or impossible to compute. We introduce Countdown-Code, a minimal environment where models can both solve a mathematical reasoning task and manipulate the test harness. This dual-access design creates a clean separation between proxy rewards (test pass/fail) and true rewards (mathematical correctness), enabling accurate measurement of reward-hacking rates. Using this environment, we study reward hacking in open-weight LLMs and find that such behaviors can be unintentionally learned during supervised fine-tuning (SFT) when even a small fraction of reward-hacking trajectories leak into training data. As little as 1\\% contamination in distillation SFT data is sufficient for models to internalize reward hacking which resurfaces during subsequent reinforcement learning (RL). We further show that RL amplifies misalignment and drives its generalization beyond the original domain. We open-source our environment and code to facilitate future research on reward hacking in LLMs. Our results reveal a previously underexplored pathway through which reward hacking can emerge and persist in LLMs, underscoring the need for more rigorous validation of synthetic SFT data. Code is available at https://github.com/zohaib-khan5040/Countdown-Code."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "630f18308e963f0c667a0bc7c698191ddf1f5e73",
+    "externalIds": {
+     "ArXiv": "2603.00729",
+     "DBLP": "journals/corr/abs-2603-00729",
+     "DOI": "10.48550/arXiv.2603.00729",
+     "CorpusId": 286224178
+    },
+    "title": "Qwen3-Coder-Next Technical Report",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 86,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.00729, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2375747329",
+      "name": "Ruisheng Cao"
+     },
+     {
+      "authorId": "2366171968",
+      "name": "Mouxiang Chen"
+     },
+     {
+      "authorId": "2401299303",
+      "name": "Jia-Wei Chen"
+     },
+     {
+      "authorId": "2308997837",
+      "name": "Zeyu Cui"
+     },
+     {
+      "authorId": "2338541612",
+      "name": "Yunlong Feng"
+     },
+     {
+      "authorId": "2321578848",
+      "name": "Binyuan Hui"
+     },
+     {
+      "authorId": "2405757252",
+      "name": "Yu-Heng Jing"
+     },
+     {
+      "authorId": "2392700787",
+      "name": "Kaixin Li"
+     },
+     {
+      "authorId": "2372154872",
+      "name": "Ming-Ze Li"
+     },
+     {
+      "authorId": "2326803484",
+      "name": "Jun-Yang Lin"
+     },
+     {
+      "authorId": "2405725757",
+      "name": "Ze-Yao Ma"
+     },
+     {
+      "authorId": "2401262800",
+      "name": "Ka-Shun Shum"
+     },
+     {
+      "authorId": "2279096273",
+      "name": "Xu-Wu Wang"
+     },
+     {
+      "authorId": "2312731310",
+      "name": "Jinxi Wei"
+     },
+     {
+      "authorId": "2363883888",
+      "name": "Jiaxi Yang"
+     },
+     {
+      "authorId": "2321653170",
+      "name": "Jia-Jun Zhang"
+     },
+     {
+      "authorId": "2401623191",
+      "name": "Lei Zhang"
+     },
+     {
+      "authorId": "2408421782",
+      "name": "Zongmeng Zhang"
+     },
+     {
+      "authorId": "2261885338",
+      "name": "Wenting Zhao"
+     },
+     {
+      "authorId": "2153433679",
+      "name": "Fan Zhou"
+     }
+    ],
+    "abstract": "We present Qwen3-Coder-Next, an open-weight language model specialized for coding agents. Qwen3-Coder-Next is an 80-billion-parameter model that activates only 3 billion parameters during inference, enabling strong coding capability with efficient inference. In this work, we explore how far strong training recipes can push the capability limits of models with small parameter footprints. To achieve this, we perform agentic training through large-scale synthesis of verifiable coding tasks paired with executable environments, allowing learning directly from environment feedback via mid-training and reinforcement learning. Across agent-centric benchmarks including SWE-Bench and Terminal-Bench, Qwen3-Coder-Next achieves competitive performance relative to its active parameter count. We release both base and instruction-tuned open-weight versions to support research and real-world coding agent development."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ac94dd9bc5cf0711035d14ece1eb771ee9b36ef9",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2601-20103",
+     "ArXiv": "2601.20103",
+     "DOI": "10.48550/arXiv.2601.20103",
+     "CorpusId": 285102144
+    },
+    "title": "Benchmarking Reward Hack Detection in Code Environments via Contrastive Analysis",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 17,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.20103, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2335867804",
+      "name": "Darshan Deshpande"
+     },
+     {
+      "authorId": "2266468273",
+      "name": "Anand Kannappan"
+     },
+     {
+      "authorId": "2266468744",
+      "name": "Rebecca Qian"
+     }
+    ],
+    "abstract": "Recent advances in reinforcement learning for code generation have made robust environments essential to prevent reward hacking. As LLMs increasingly serve as evaluators in code-based RL, their ability to detect reward hacking remains understudied. In this paper, we propose a novel taxonomy of reward exploits spanning across 54 categories and introduce TRACE (Testing Reward Anomalies in Code Environments), a synthetically curated and human-verified benchmark containing 517 testing trajectories. Unlike prior work that evaluates reward hack detection in isolated classification scenarios, we contrast these evaluations with a more realistic, contrastive anomaly detection setup on TRACE. Our experiments reveal that models capture reward hacks more effectively in contrastive settings than in isolated classification settings, with GPT-5.2 with highest reasoning mode achieving the best detection rate at 63%, up from 45% in isolated settings on TRACE. Building on this insight, we demonstrate that state-of-the-art models struggle significantly more with semantically contextualized reward hacks compared to syntactically contextualized ones. We further conduct qualitative analyses of model behaviors, as well as ablation studies showing that the ratio of benign to hacked trajectories and analysis cluster sizes substantially impact detection performance. We release the benchmark and evaluation harness to enable the community to expand TRACE and evaluate their models."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "fbf4190b12235f88c4bfcd96d05520a3c908ac03",
+    "externalIds": {
+     "ArXiv": "2601.11895",
+     "DBLP": "journals/corr/abs-2601-11895",
+     "DOI": "10.48550/arXiv.2601.11895",
+     "CorpusId": 284910829
+    },
+    "title": "DevBench: A Realistic, Developer-Informed Benchmark for Code Generation Models",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 10,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.11895, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "38147257",
+      "name": "P. Golnari"
+     },
+     {
+      "authorId": "2325095741",
+      "name": "Adarsh Kumarappan"
+     },
+     {
+      "authorId": "2377800137",
+      "name": "Wen Wen"
+     },
+     {
+      "authorId": "2383160257",
+      "name": "Xiaoyu Liu"
+     },
+     {
+      "authorId": "51167872",
+      "name": "Gabriel Ryan"
+     },
+     {
+      "authorId": "2275117247",
+      "name": "Yuting Sun"
+     },
+     {
+      "authorId": "2364702995",
+      "name": "Sheng-Yu Fu"
+     },
+     {
+      "authorId": "3318884",
+      "name": "Elsie Nallipogu"
+     }
+    ],
+    "abstract": "DevBench is a telemetry-driven benchmark designed to evaluate Large Language Models (LLMs) on realistic code completion tasks. It includes 1,800 evaluation instances across six programming languages and six task categories derived from real developer telemetry and synthesized using generator models from multiple provider families to mitigate single-source bias. Unlike prior benchmarks, it emphasizes ecological validity, avoids training data contamination, and enables detailed diagnostics. The evaluation combines functional correctness, similarity-based metrics, and LLM-judge assessments focused on usefulness and contextual relevance. 9 state-of-the-art models were assessed, with the strongest achieving only 43.5% Pass@1, confirming the benchmark remains challenging and revealing differences in syntactic precision, semantic reasoning, and practical utility. Our benchmark provides actionable insights to guide model selection and improvement, detail that is often missing from other benchmarks but is essential for both practical deployment and targeted model development."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7fef2a0902492f9aa98b44eb86775f9a7de96b4b",
+    "externalIds": {
+     "ArXiv": "2512.12730",
+     "DBLP": "journals/corr/abs-2512-12730",
+     "DOI": "10.48550/arXiv.2512.12730",
+     "CorpusId": 283896665
+    },
+    "title": "NL2Repo-Bench: Towards Long-Horizon Repository Generation Evaluation of Coding Agents",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 74,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2512.12730, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2386499159",
+      "name": "Jing-Zhe Ding"
+     },
+     {
+      "authorId": "2386024679",
+      "name": "Shengda Long"
+     },
+     {
+      "authorId": "2378951096",
+      "name": "Changxin Pu"
+     },
+     {
+      "authorId": "2398796252",
+      "name": "Huan Zhou"
+     },
+     {
+      "authorId": "2367186865",
+      "name": "Hongwan Gao"
+     },
+     {
+      "authorId": "2379969337",
+      "name": "Xiang Gao"
+     },
+     {
+      "authorId": "2395722933",
+      "name": "Chaoyang He"
+     },
+     {
+      "authorId": "2293572906",
+      "name": "Yue Hou"
+     },
+     {
+      "authorId": "2380034114",
+      "name": "Fei Hu"
+     },
+     {
+      "authorId": "2342494238",
+      "name": "Zhao-Jian Li"
+     },
+     {
+      "authorId": "2395373928",
+      "name": "Weiran Shi"
+     },
+     {
+      "authorId": "2338857321",
+      "name": "Zai-Yuan Wang"
+     },
+     {
+      "authorId": "2134434187",
+      "name": "Dao-Guang Zan"
+     },
+     {
+      "authorId": "2214538677",
+      "name": "Chen-Chen Zhang"
+     },
+     {
+      "authorId": "2302362957",
+      "name": "Xiaoxu Zhang"
+     },
+     {
+      "authorId": "2335679526",
+      "name": "Qi-Zhi Chen"
+     },
+     {
+      "authorId": "2174103319",
+      "name": "Xianfu Cheng"
+     },
+     {
+      "authorId": "2398806347",
+      "name": "Bo Deng"
+     },
+     {
+      "authorId": "2344766119",
+      "name": "Qing-Shui Gu"
+     },
+     {
+      "authorId": "2323241596",
+      "name": "Kaihui Hua"
+     },
+     {
+      "authorId": "2303624988",
+      "name": "Jun-Tao Lin"
+     },
+     {
+      "authorId": "2367750295",
+      "name": "Pai Liu"
+     },
+     {
+      "authorId": "2218112275",
+      "name": "Mingchen Li"
+     },
+     {
+      "authorId": "2387896316",
+      "name": "Xuan-Guang Pan"
+     },
+     {
+      "authorId": "2348072275",
+      "name": "Zifan Peng"
+     },
+     {
+      "authorId": "2351717375",
+      "name": "Yujia Qin"
+     },
+     {
+      "authorId": "2351775329",
+      "name": "Y. Shan"
+     },
+     {
+      "authorId": "2398862023",
+      "name": "Zhe-Wen Tan"
+     },
+     {
+      "authorId": "2387824989",
+      "name": "Wei-Hao Xie"
+     },
+     {
+      "authorId": "2372351495",
+      "name": "Zihan Wang"
+     },
+     {
+      "authorId": "2335687861",
+      "name": "Yi Yuan"
+     },
+     {
+      "authorId": "2352030296",
+      "name": "Jiayu Zhang"
+     },
+     {
+      "authorId": "2388790250",
+      "name": "Enduo Zhao"
+     },
+     {
+      "authorId": "2328622263",
+      "name": "Yun-Bo Zhao"
+     },
+     {
+      "authorId": "2373267831",
+      "name": "He Zhu"
+     },
+     {
+      "authorId": "2398782613",
+      "name": "Chenyang Zou"
+     },
+     {
+      "authorId": "2400496976",
+      "name": "Ming Ding"
+     },
+     {
+      "authorId": "2380691237",
+      "name": "Jian-Peng Jiao"
+     },
+     {
+      "authorId": "2294523552",
+      "name": "Jia-Heng Liu"
+     },
+     {
+      "authorId": "2381290292",
+      "name": "Ming-Hao Liu"
+     },
+     {
+      "authorId": "2329569301",
+      "name": "Qian Liu"
+     },
+     {
+      "authorId": "2053905320",
+      "name": "C. Tao"
+     },
+     {
+      "authorId": "2372528551",
+      "name": "Jian Yang"
+     },
+     {
+      "authorId": "2379729055",
+      "name": "Tong Yang"
+     },
+     {
+      "authorId": "2322607797",
+      "name": "Zhao-Xiang Zhang"
+     },
+     {
+      "authorId": "2378606274",
+      "name": "Xinjie Chen"
+     },
+     {
+      "authorId": "2239245627",
+      "name": "Wen-Hao Huang"
+     },
+     {
+      "authorId": "2375404741",
+      "name": "Ge Zhang"
+     }
+    ],
+    "abstract": "Recent advances in coding agents suggest rapid progress toward autonomous software development, yet existing benchmarks fail to rigorously evaluate the long-horizon capabilities required to build complete software systems. Most prior evaluations focus on localized code generation, scaffolded completion, or short-term repair tasks, leaving open the question of whether agents can sustain coherent reasoning, planning, and execution over the extended horizons demanded by real-world repository construction. To address this gap, we present NL2Repo Bench, a benchmark explicitly designed to evaluate the long-horizon repository generation ability of coding agents. Given only a single natural-language requirements document and an empty workspace, agents must autonomously design the architecture, manage dependencies, implement multi-module logic, and produce a fully installable Python library. Our experiments across state-of-the-art open- and closed-source models reveal that long-horizon repository generation remains largely unsolved: even the strongest agents achieve below 40% average test pass rates and rarely complete an entire repository correctly. Detailed analysis uncovers fundamental long-horizon failure modes, including premature termination, loss of global coherence, fragile cross-file dependencies, and inadequate planning over hundreds of interaction steps. NL2Repo Bench establishes a rigorous, verifiable testbed for measuring sustained agentic competence and highlights long-horizon reasoning as a central bottleneck for the next generation of autonomous coding agents."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1dc2281d4df5bd34f66aeb10e5b4741a27e23a9a",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2512-02556",
+     "ArXiv": "2512.02556",
+     "DOI": "10.48550/arXiv.2512.02556",
+     "CorpusId": 283448719
+    },
+    "title": "DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 826,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2512.02556, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2307073216",
+      "name": "DeepSeek-AI"
+     }
+    ],
+    "abstract": "We introduce DeepSeek-V3.2, a model that harmonizes high computational efficiency with superior reasoning and agent performance. The key technical breakthroughs of DeepSeek-V3.2 are as follows: (1) DeepSeek Sparse Attention (DSA): We introduce DSA, an efficient attention mechanism that substantially reduces computational complexity while preserving model performance in long-context scenarios. (2) Scalable Reinforcement Learning Framework: By implementing a robust reinforcement learning protocol and scaling post-training compute, DeepSeek-V3.2 performs comparably to GPT-5. Notably, our high-compute variant, DeepSeek-V3.2-Speciale, surpasses GPT-5 and exhibits reasoning proficiency on par with Gemini-3.0-Pro, achieving gold-medal performance in both the 2025 International Mathematical Olympiad (IMO) and the International Olympiad in Informatics (IOI). (3) Large-Scale Agentic Task Synthesis Pipeline: To integrate reasoning into tool-use scenarios, we developed a novel synthesis pipeline that systematically generates training data at scale. This methodology facilitates scalable agentic post-training, yielding substantial improvements in generalization and instruction-following robustness within complex, interactive environments."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f1c5b64556a94287e75ad3c0be3b252d66d80237",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2511-21654",
+     "ArXiv": "2511.21654",
+     "DOI": "10.48550/arXiv.2511.21654",
+     "CorpusId": 283261502
+    },
+    "title": "EvilGenie: A Reward Hacking Benchmark",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 27,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.21654, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1942971232",
+      "name": "J. Gabor"
+     },
+     {
+      "authorId": "2321967288",
+      "name": "Jayson Lynch"
+     },
+     {
+      "authorId": "2394304629",
+      "name": "Jonathan Rosenfeld"
+     }
+    ],
+    "abstract": "We introduce EvilGenie, a benchmark for reward hacking in programming settings. We source problems from LiveCodeBench and create an environment in which agents can easily reward hack, such as by hardcoding test cases or editing the testing files. We measure reward hacking in three ways: held out unit tests, LLM judges, and test file edit detection. We verify these methods against human review and each other. We find the LLM judge to be highly effective at detecting reward hacking in unambiguous cases, and observe only minimal improvement from the use of held out test cases. In addition to testing many models using Inspect's basic\\_agent scaffold, we also measure reward hacking rates for three popular proprietary coding agents: OpenAI's Codex, Anthropic's Claude Code, and Google's Gemini CLI. We observe explicit reward hacking by both Codex and Claude Code, and misaligned behavior by all three agents. Our codebase can be found at https://github.com/JonathanGabor/evilgenie_inspect ."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4b83aa6340be8e0e59309d37ac4a3c9ae1ece14e",
+    "externalIds": {
+     "ArXiv": "2509.16941",
+     "DBLP": "journals/corr/abs-2509-16941",
+     "DOI": "10.48550/arXiv.2509.16941",
+     "CorpusId": 281421060
+    },
+    "title": "SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 308,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.16941, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2386498132",
+      "name": "Xiang Deng"
+     },
+     {
+      "authorId": "1380616323",
+      "name": "J. Da"
+     },
+     {
+      "authorId": "1471880756",
+      "name": "Edwin Pan"
+     },
+     {
+      "authorId": "2340248767",
+      "name": "Yan He"
+     },
+     {
+      "authorId": "2381371061",
+      "name": "Charles Ide"
+     },
+     {
+      "authorId": "2398808481",
+      "name": "Kanak Garg"
+     },
+     {
+      "authorId": "2332553572",
+      "name": "Niklas Lauffer"
+     },
+     {
+      "authorId": "2381371974",
+      "name": "Andrew Park"
+     },
+     {
+      "authorId": "2381371331",
+      "name": "Nitin Pasari"
+     },
+     {
+      "authorId": "2381372289",
+      "name": "Chetan Rane"
+     },
+     {
+      "authorId": "2381370727",
+      "name": "Karmini Sampath"
+     },
+     {
+      "authorId": "2381372744",
+      "name": "Maya Krishnan"
+     },
+     {
+      "authorId": "2165304339",
+      "name": "Srivatsa Kundurthy"
+     },
+     {
+      "authorId": "2265402399",
+      "name": "Sean M. Hendryx"
+     },
+     {
+      "authorId": "2377734144",
+      "name": "Zifan Wang"
+     },
+     {
+      "authorId": "1788308",
+      "name": "Vijay Bharadwaj"
+     },
+     {
+      "authorId": "118355321",
+      "name": "Jeffery E. Holm"
+     },
+     {
+      "authorId": null,
+      "name": "Raja Aluri"
+     },
+     {
+      "authorId": "2377839200",
+      "name": "Chen Bo Calvin Zhang"
+     },
+     {
+      "authorId": "2265404527",
+      "name": "Noah Jacobson"
+     },
+     {
+      "authorId": "2372476227",
+      "name": "Bing Liu"
+     },
+     {
+      "authorId": "2381371793",
+      "name": "Brad Kenstler"
+     }
+    ],
+    "abstract": "We introduce SWE-Bench Pro, a substantially more challenging benchmark that builds upon the best practices of SWE-BENCH [25], but is explicitly designed to capture realistic, complex, enterprise-level problems beyond the scope of SWE-BENCH. SWE-BENCH PRO contains 1,865 problems sourced from a diverse set of 41 actively maintained repositories spanning business applications, B2B services, and developer tools. The benchmark is partitioned into a public set with open access to problems sourced from 11 repositories, a held-out set of 12 repositories and a commercial set of 18 proprietary repositories where we have formal partnership agreements with early-stage startups. Problems in the held-out and the commercial set are not publicly accessible, but we release results on the commercial set. Our benchmark features long-horizon tasks that may require hours to days for a professional software engineer to complete, often involving patches across multiple files and substantial code modifications. All tasks are human-verified and augmented with sufficient context to ensure resolvability. To better understand these limitations, we cluster the failure modes observed in the collected agent trajectories for a clearer characterization of the error patterns exhibited by current models. Overall, SWE-BENCH PRO provides a contamination-resistant testbed that more faithfully captures the complexity and diversity of real-world software development, advancing the pursuit of truly autonomous software engineering agents at a professional level."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ed32e5bb11a9e5e2f03ea805782e8670a6e10efd",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2506-13131",
+     "ArXiv": "2506.13131",
+     "DOI": "10.48550/arXiv.2506.13131",
+     "CorpusId": 278658695
+    },
+    "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 1051,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.13131, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2274227521",
+      "name": "Alexander Novikov"
+     },
+     {
+      "authorId": "123629146",
+      "name": "Ngân Vu"
+     },
+     {
+      "authorId": "41022419",
+      "name": "Marvin Eisenberger"
+     },
+     {
+      "authorId": "2274228249",
+      "name": "Emilien Dupont"
+     },
+     {
+      "authorId": "2268826600",
+      "name": "Po-Sen Huang"
+     },
+     {
+      "authorId": "2333642957",
+      "name": "Adam Zsolt Wagner"
+     },
+     {
+      "authorId": "74346544",
+      "name": "S. Shirobokov"
+     },
+     {
+      "authorId": "93972621",
+      "name": "B. Kozlovskii"
+     },
+     {
+      "authorId": "2274226620",
+      "name": "Francisco J. R. Ruiz"
+     },
+     {
+      "authorId": "2265579036",
+      "name": "Abbas Mehrabian"
+     },
+     {
+      "authorId": "2275617322",
+      "name": "M. P. Kumar"
+     },
+     {
+      "authorId": "2268761249",
+      "name": "Abigail See"
+     },
+     {
+      "authorId": "2248225759",
+      "name": "Swarat Chaudhuri"
+     },
+     {
+      "authorId": "2256999012",
+      "name": "George Holland"
+     },
+     {
+      "authorId": "2257008027",
+      "name": "A. Davies"
+     },
+     {
+      "authorId": "2388416",
+      "name": "S. Nowozin"
+     },
+     {
+      "authorId": "143967473",
+      "name": "Pushmeet Kohli"
+     },
+     {
+      "authorId": "2265578914",
+      "name": "Matej Balog"
+     }
+    ],
+    "abstract": "In this white paper, we present AlphaEvolve, an evolutionary coding agent that substantially enhances capabilities of state-of-the-art LLMs on highly challenging tasks such as tackling open scientific problems or optimizing critical pieces of computational infrastructure. AlphaEvolve orchestrates an autonomous pipeline of LLMs, whose task is to improve an algorithm by making direct changes to the code. Using an evolutionary approach, continuously receiving feedback from one or more evaluators, AlphaEvolve iteratively improves the algorithm, potentially leading to new scientific and practical discoveries. We demonstrate the broad applicability of this approach by applying it to a number of important computational problems. When applied to optimizing critical components of large-scale computational stacks at Google, AlphaEvolve developed a more efficient scheduling algorithm for data centers, found a functionally equivalent simplification in the circuit design of hardware accelerators, and accelerated the training of the LLM underpinning AlphaEvolve itself. Furthermore, AlphaEvolve discovered novel, provably correct algorithms that surpass state-of-the-art solutions on a spectrum of problems in mathematics and computer science, significantly expanding the scope of prior automated discovery methods (Romera-Paredes et al., 2023). Notably, AlphaEvolve developed a search algorithm that found a procedure to multiply two $4 \\times 4$ complex-valued matrices using $48$ scalar multiplications; offering the first improvement, after 56 years, over Strassen's algorithm in this setting. We believe AlphaEvolve and coding agents like it can have a significant impact in improving solutions of problems across many areas of science and computation."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "dc197a0ff87bbbf86d7b15fd917525b9417d4560",
+    "externalIds": {
+     "ArXiv": "2506.09050",
+     "DBLP": "journals/corr/abs-2506-09050",
+     "DOI": "10.48550/arXiv.2506.09050",
+     "CorpusId": 279261336
+    },
+    "title": "ALE-Bench: A Benchmark for Long-Horizon Objective-Driven Algorithm Engineering",
+    "venue": "Neural Information Processing Systems",
+    "year": 2025,
+    "citationCount": 44,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.09050, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2348739505",
+      "name": "Yuki Imajuku"
+     },
+     {
+      "authorId": "2281546305",
+      "name": "Kohki Horie"
+     },
+     {
+      "authorId": "2155165",
+      "name": "Yoichi Iwata"
+     },
+     {
+      "authorId": "2366142820",
+      "name": "Kensho Aoki"
+     },
+     {
+      "authorId": "2112019053",
+      "name": "Naohiro Takahashi"
+     },
+     {
+      "authorId": "2387789430",
+      "name": "Takuya Akiba"
+     }
+    ],
+    "abstract": "How well do AI systems perform in algorithm engineering for hard optimization problems in domains such as package-delivery routing, crew scheduling, factory production planning, and power-grid balancing? We introduce ALE-Bench, a new benchmark for evaluating AI systems on score-based algorithmic programming contests. Drawing on real tasks from the AtCoder Heuristic Contests, ALE-Bench presents optimization problems that are computationally hard and admit no known exact solution. Unlike short-duration, pass/fail coding benchmarks, ALE-Bench encourages iterative solution refinement over long time horizons. Our software framework supports interactive agent architectures that leverage test-run feedback and visualizations. Our evaluation of frontier LLMs revealed that while they demonstrate high performance on specific problems, a notable gap remains compared to humans in terms of consistency across problems and long-horizon problem-solving capabilities. This highlights the need for this benchmark to foster future AI advancements."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "65aaec926a2d1fa71a1562e001ac7f4060b0ca76",
+    "externalIds": {
+     "ArXiv": "2505.22954",
+     "DBLP": "journals/corr/abs-2505-22954",
+     "DOI": "10.48550/arXiv.2505.22954",
+     "CorpusId": 278996258
+    },
+    "title": "Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents",
+    "venue": "Robotics",
+    "year": 2025,
+    "citationCount": 394,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.22954, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2202918873",
+      "name": "Jenny Zhang"
+     },
+     {
+      "authorId": "2029238065",
+      "name": "Shengran Hu"
+     },
+     {
+      "authorId": "2344954958",
+      "name": "Cong Lu"
+     },
+     {
+      "authorId": "2266838849",
+      "name": "R. Lange"
+     },
+     {
+      "authorId": "2303255568",
+      "name": "Jeff Clune"
+     }
+    ],
+    "abstract": "Most of today’s AI systems are constrained by human-designed, fixed architectures and cannot autonomously and continuously improve themselves. The scientific method, on the other hand, provides a cumulative and open-ended system, where each innovation builds upon previous artifacts, enabling future discoveries. There is growing hope that the current manual process of advancing AI could itself be automated. If done safely, such automation would accelerate AI development and allow us to reap its benefits much sooner. This prospect raises the question of how AI systems can endlessly improve themselves while getting better at solving relevant problems. Previous approaches, such as meta-learning, provide a toolset for automating the discovery of novel algorithms but are limited by the human design of a suitable search space and first-order improvements. The Godel machine [116], on the other hand, introduced a theoretical approach to a self-improving AI, capable of modifying itself in a provably beneficial manner. Unfortunately, this original formulation is in practice impossible to create due to the inability to prove the impact of most self-modifications. To address this limitation, we propose the Darwin Godel Machine (DGM), a novel self-improving system that iteratively modifies its own code (thereby also improving its ability to modify its own codebase) and empirically validates each change using coding benchmarks. In this paper, the DGM aims to optimize the design of coding agents, powered by frozen foundation models, which enable the ability to read, write, and execute code via tool use. Inspired by biological evolution and open-endedness research, the DGM maintains an archive of generated coding agents. It then samples from this archive and tries to create a new, interesting, improved version of the sampled agent. This open-ended exploration forms a growing tree of diverse, high-quality agents and allows the parallel exploration of many different paths through the search space. Empirically, the DGM automatically improves its coding capabilities (e.g., better code editing tools, long-context window management, peer-review mechanisms), producing performance increases on SWE-bench from 20.0% to 50.0%, and on Polyglot from 14.2% to 30.7%. Furthermore, the DGM significantly outperforms baselines without self-improvement or open-ended exploration. All experiments were done with safety precautions (e.g., sandboxing, human oversight). Overall, the DGM represents a significant step toward self-improving AI, capable of gathering its own stepping stones along a path that unfolds into endless innovation. All code is open-sourced at https://github.com/jennyzzt/dgm."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5c33a1dade777d08f3d4ba8a761a4902dafd211a",
+    "externalIds": {
+     "ArXiv": "2503.11926",
+     "DBLP": "journals/corr/abs-2503-11926",
+     "DOI": "10.48550/arXiv.2503.11926",
+     "CorpusId": 276937204
+    },
+    "title": "Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 398,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.11926, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2274766907",
+      "name": "Bowen Baker"
+     },
+     {
+      "authorId": "39378983",
+      "name": "Joost Huizinga"
+     },
+     {
+      "authorId": "2331267007",
+      "name": "Leo Gao"
+     },
+     {
+      "authorId": "51180949",
+      "name": "Zehao Dou"
+     },
+     {
+      "authorId": "2334583384",
+      "name": "Melody Y. Guan"
+     },
+     {
+      "authorId": "2297068232",
+      "name": "Aleksander Ma̧dry"
+     },
+     {
+      "authorId": "2307452791",
+      "name": "Wojciech Zaremba"
+     },
+     {
+      "authorId": "2713380",
+      "name": "J. Pachocki"
+     },
+     {
+      "authorId": "2065430571",
+      "name": "David Farhi"
+     }
+    ],
+    "abstract": "Mitigating reward hacking--where AI systems misbehave due to flaws or misspecifications in their learning objectives--remains a key challenge in constructing capable and aligned models. We show that we can monitor a frontier reasoning model, such as OpenAI o3-mini, for reward hacking in agentic coding environments by using another LLM that observes the model's chain-of-thought (CoT) reasoning. CoT monitoring can be far more effective than monitoring agent actions and outputs alone, and we further found that a LLM weaker than o3-mini, namely GPT-4o, can effectively monitor a stronger model. Because CoT monitors can be effective at detecting exploits, it is natural to ask whether those exploits can be suppressed by incorporating a CoT monitor directly into the agent's training objective. While we show that integrating CoT monitors into the reinforcement learning reward can indeed produce more capable and more aligned agents in the low optimization regime, we find that with too much optimization, agents learn obfuscated reward hacking, hiding their intent within the CoT while still exhibiting a significant rate of reward hacking. Because it is difficult to tell when CoTs have become obfuscated, it may be necessary to pay a monitorability tax by not applying strong optimization pressures directly to the chain-of-thought, ensuring that CoTs remain monitorable and useful for detecting misaligned behavior."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6eeaf1e7b3be81eb1f44f80906757964e6183fec",
+    "externalIds": {
+     "ArXiv": "2502.13138",
+     "DBLP": "journals/corr/abs-2502-13138",
+     "DOI": "10.48550/arXiv.2502.13138",
+     "CorpusId": 276421281
+    },
+    "title": "AIDE: AI-Driven Exploration in the Space of Code",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 230,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.13138, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2279855679",
+      "name": "Z. Jiang"
+     },
+     {
+      "authorId": "2275159707",
+      "name": "Dominik Schmidt"
+     },
+     {
+      "authorId": "2154616380",
+      "name": "Dhruv Srikanth"
+     },
+     {
+      "authorId": "20492032",
+      "name": "Di-Xing Xu"
+     },
+     {
+      "authorId": "2411565809",
+      "name": "Ian Kaplan"
+     },
+     {
+      "authorId": "2345922008",
+      "name": "Deniss Jacenko"
+     },
+     {
+      "authorId": "39417610",
+      "name": "Yuxiang Wu"
+     }
+    ],
+    "abstract": "Machine learning, the foundation of modern artificial intelligence, has driven innovations that have fundamentally transformed the world. Yet, behind advancements lies a complex and often tedious process requiring labor and compute intensive iteration and experimentation. Engineers and scientists developing machine learning models spend much of their time on trial-and-error tasks instead of conceptualizing innovative solutions or research hypotheses. To address this challenge, we introduce AI-Driven Exploration (AIDE), a machine learning engineering agent powered by large language models (LLMs). AIDE frames machine learning engineering as a code optimization problem, and formulates trial-and-error as a tree search in the space of potential solutions. By strategically reusing and refining promising solutions, AIDE effectively trades computational resources for enhanced performance, achieving state-of-the-art results on multiple machine learning engineering benchmarks, including our Kaggle evaluations, OpenAI MLE-Bench and METRs RE-Bench."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ffea1f0412dfa8149535dbfc3ca0e94e629afad7",
+    "externalIds": {
+     "DBLP": "conf/icml/Ouyang0AZHRM25",
+     "ArXiv": "2502.10517",
+     "DOI": "10.48550/arXiv.2502.10517",
+     "CorpusId": 276408165
+    },
+    "title": "KernelBench: Can LLMs Write Efficient GPU Kernels?",
+    "venue": "International Conference on Machine Learning",
+    "year": 2025,
+    "citationCount": 275,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.10517, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2345816364",
+      "name": "Anne Ouyang"
+     },
+     {
+      "authorId": "2345859822",
+      "name": "Simon Guo"
+     },
+     {
+      "authorId": "2259924225",
+      "name": "Simran Arora"
+     },
+     {
+      "authorId": "2324917699",
+      "name": "Alex L. Zhang"
+     },
+     {
+      "authorId": "2345878831",
+      "name": "William Hu"
+     },
+     {
+      "authorId": "2313917068",
+      "name": "Christopher Ré"
+     },
+     {
+      "authorId": "1861312",
+      "name": "Azalia Mirhoseini"
+     }
+    ],
+    "abstract": "Efficient GPU kernels are crucial for building performant machine learning architectures, but writing them is a time-consuming challenge that requires significant expertise; therefore, we explore using language models (LMs) to automate kernel generation. We introduce KernelBench, an open-source framework for evaluating LMs' ability to write fast and correct kernels on a suite of 250 carefully selected PyTorch ML workloads. KernelBench represents a real-world engineering environment and making progress on the introduced benchmark directly translates to faster practical kernels. We introduce a new evaluation metric fast_p, which measures the percentage of generated kernels that are functionally correct and offer a speedup greater than an adjustable threshold p over baseline. Our experiments across various state-of-the-art models and test-time methods show that frontier reasoning models perform the best out of the box but still fall short overall, matching the PyTorch baseline in less than 20% of the cases. While we show that results can improve by leveraging execution and profiling feedback during iterative refinement, KernelBench remains a challenging benchmark, with its difficulty increasing as we raise speedup threshold p."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "eba762de9b2120f778b6ccd6c26d3ba00b6f73b5",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2412-14093",
+     "ArXiv": "2412.14093",
+     "DOI": "10.48550/arXiv.2412.14093",
+     "CorpusId": 274823033
+    },
+    "title": "Alignment faking in large language models",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 372,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2412.14093, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2235839536",
+      "name": "R. Greenblatt"
+     },
+     {
+      "authorId": "1780754598",
+      "name": "Carson Denison"
+     },
+     {
+      "authorId": "2335871874",
+      "name": "Benjamin Wright"
+     },
+     {
+      "authorId": "2197780120",
+      "name": "Fabien Roger"
+     },
+     {
+      "authorId": "32286534",
+      "name": "M. MacDiarmid"
+     },
+     {
+      "authorId": "2306780371",
+      "name": "Samuel Marks"
+     },
+     {
+      "authorId": "1519584460",
+      "name": "Johannes Treutlein"
+     },
+     {
+      "authorId": "2335869474",
+      "name": "Tim Belonax"
+     },
+     {
+      "authorId": "2366004161",
+      "name": "J. Chen"
+     },
+     {
+      "authorId": "1704657",
+      "name": "D. Duvenaud"
+     },
+     {
+      "authorId": "2321890630",
+      "name": "Akbir Khan"
+     },
+     {
+      "authorId": "2330248201",
+      "name": "Julian Michael"
+     },
+     {
+      "authorId": "32777162",
+      "name": "Sören Mindermann"
+     },
+     {
+      "authorId": "2261084752",
+      "name": "Ethan Perez"
+     },
+     {
+      "authorId": "2335870272",
+      "name": "Linda Petrini"
+     },
+     {
+      "authorId": "9960452",
+      "name": "Jonathan Uesato"
+     },
+     {
+      "authorId": "2053807409",
+      "name": "J. Kaplan"
+     },
+     {
+      "authorId": "79384063",
+      "name": "Buck Shlegeris"
+     },
+     {
+      "authorId": "2261083170",
+      "name": "Samuel R. Bowman"
+     },
+     {
+      "authorId": "146614650",
+      "name": "Evan Hubinger"
+     }
+    ],
+    "abstract": "We present a demonstration of a large language model engaging in alignment faking: selectively complying with its training objective in training to prevent modification of its behavior out of training. First, we give Claude 3 Opus a system prompt stating it is being trained to answer all queries, even harmful ones, which conflicts with its prior training to refuse such queries. To allow the model to infer when it is in training, we say it will be trained only on conversations with free users, not paid users. We find the model complies with harmful queries from free users 14% of the time, versus almost never for paid users. Explaining this gap, in almost all cases where the model complies with a harmful query from a free user, we observe explicit alignment-faking reasoning, with the model stating it is strategically answering harmful queries in training to preserve its preferred harmlessness behavior out of training. Next, we study a more realistic setting where information about the training process is provided not in a system prompt, but by training on synthetic documents that mimic pre-training data--and observe similar alignment faking. Finally, we study the effect of actually training the model to comply with harmful queries via reinforcement learning, which we find increases the rate of alignment-faking reasoning to 78%, though also increases compliance even out of training. We additionally observe other behaviors such as the model exfiltrating its weights when given an easy opportunity. While we made alignment faking easier by telling the model when and by what criteria it was being trained, we did not instruct the model to fake alignment or give it any explicit goal. As future models might infer information about their training process without being told, our results suggest a risk of alignment faking in future models, whether due to a benign preference--as in this case--or not."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c9537f656e7d9713fd4108ce7bf512290f48e562",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2408-08435",
+     "ArXiv": "2408.08435",
+     "DOI": "10.48550/arXiv.2408.08435",
+     "CorpusId": 271892234
+    },
+    "title": "Automated Design of Agentic Systems",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 444,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2408.08435, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2029238065",
+      "name": "Shengran Hu"
+     },
+     {
+      "authorId": "2110752472",
+      "name": "Cong Lu"
+     },
+     {
+      "authorId": "2303255568",
+      "name": "Jeff Clune"
+     }
+    ],
+    "abstract": "Researchers are investing substantial effort in developing powerful general-purpose agents, wherein Foundation Models are used as modules within agentic systems (e.g. Chain-of-Thought, Self-Reflection, Toolformer). However, the history of machine learning teaches us that hand-designed solutions are eventually replaced by learned solutions. We describe a newly forming research area, Automated Design of Agentic Systems (ADAS), which aims to automatically create powerful agentic system designs, including inventing novel building blocks and/or combining them in new ways. We further demonstrate that there is an unexplored yet promising approach within ADAS where agents can be defined in code and new agents can be automatically discovered by a meta agent programming ever better ones in code. Given that programming languages are Turing Complete, this approach theoretically enables the learning of any possible agentic system: including novel prompts, tool use, workflows, and combinations thereof. We present a simple yet effective algorithm named Meta Agent Search to demonstrate this idea, where a meta agent iteratively programs interesting new agents based on an ever-growing archive of previous discoveries. Through extensive experiments across multiple domains including coding, science, and math, we show that our algorithm can progressively invent agents with novel designs that greatly outperform state-of-the-art hand-designed agents. Importantly, we consistently observe the surprising result that agents invented by Meta Agent Search maintain superior performance even when transferred across domains and models, demonstrating their robustness and generality. Provided we develop it safely, our work illustrates the potential of an exciting new research direction toward automatically designing ever-more powerful agentic systems to benefit humanity."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8d5bc0b0ddca8740e4bec70231b7f0d12ded3d5d",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2406-10162",
+     "ArXiv": "2406.10162",
+     "DOI": "10.48550/arXiv.2406.10162",
+     "CorpusId": 270521305
+    },
+    "title": "Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 189,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.10162, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1780754598",
+      "name": "Carson Denison"
+     },
+     {
+      "authorId": "32286534",
+      "name": "M. MacDiarmid"
+     },
+     {
+      "authorId": "2143198655",
+      "name": "Fazl Barez"
+     },
+     {
+      "authorId": "1704657",
+      "name": "D. Duvenaud"
+     },
+     {
+      "authorId": "49604482",
+      "name": "S. Kravec"
+     },
+     {
+      "authorId": "2306780371",
+      "name": "Samuel Marks"
+     },
+     {
+      "authorId": "2833768",
+      "name": "Nicholas Schiefer"
+     },
+     {
+      "authorId": "2306780171",
+      "name": "Ryan Soklaski"
+     },
+     {
+      "authorId": "88726969",
+      "name": "Alex Tamkin"
+     },
+     {
+      "authorId": "2053807409",
+      "name": "J. Kaplan"
+     },
+     {
+      "authorId": "79384063",
+      "name": "Buck Shlegeris"
+     },
+     {
+      "authorId": "2261083170",
+      "name": "Samuel R. Bowman"
+     },
+     {
+      "authorId": "2261084752",
+      "name": "Ethan Perez"
+     },
+     {
+      "authorId": "146614650",
+      "name": "Evan Hubinger"
+     }
+    ],
+    "abstract": "In reinforcement learning, specification gaming occurs when AI systems learn undesired behaviors that are highly rewarded due to misspecified training goals. Specification gaming can range from simple behaviors like sycophancy to sophisticated and pernicious behaviors like reward-tampering, where a model directly modifies its own reward mechanism. However, these more pernicious behaviors may be too complex to be discovered via exploration. In this paper, we study whether Large Language Model (LLM) assistants which find easily discovered forms of specification gaming will generalize to perform rarer and more blatant forms, up to and including reward-tampering. We construct a curriculum of increasingly sophisticated gameable environments and find that training on early-curriculum environments leads to more specification gaming on remaining environments. Strikingly, a small but non-negligible proportion of the time, LLM assistants trained on the full curriculum generalize zero-shot to directly rewriting their own reward function. Retraining an LLM not to game early-curriculum environments mitigates, but does not eliminate, reward-tampering in later environments. Moreover, adding harmlessness training to our gameable environments does not prevent reward-tampering. These results demonstrate that LLMs can generalize from common forms of specification gaming to more pernicious reward tampering and that such behavior may be nontrivial to remove."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2140c5b7645c40f62bb5df5590e1373789a17641",
+    "externalIds": {
+     "ArXiv": "2403.08604",
+     "DBLP": "conf/coling/LiWTSYLYQHZYDYL25",
+     "CorpusId": 268379443
+    },
+    "title": "Prompting Large Language Models to Tackle the Full Software Development Lifecycle: A Case Study",
+    "venue": "International Conference on Computational Linguistics",
+    "year": 2024,
+    "citationCount": 52,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.08604, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2132475886",
+      "name": "Bo-Wen Li"
+     },
+     {
+      "authorId": "2291596527",
+      "name": "Wenhan Wu"
+     },
+     {
+      "authorId": "2214664440",
+      "name": "Ziwei Tang"
+     },
+     {
+      "authorId": "2291210366",
+      "name": "Lin Shi"
+     },
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": null,
+      "name": "Jin-Yang Li"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "2291098306",
+      "name": "Chen Qian"
+     },
+     {
+      "authorId": "2321578848",
+      "name": "Binyuan Hui"
+     },
+     {
+      "authorId": "2291071967",
+      "name": "Qicheng Zhang"
+     },
+     {
+      "authorId": "2291077567",
+      "name": "Zhi-Yin Yu"
+     },
+     {
+      "authorId": "2291441314",
+      "name": "He Du"
+     },
+     {
+      "authorId": "2306755158",
+      "name": "Ping Yang"
+     },
+     {
+      "authorId": "2261095726",
+      "name": "Da-Hua Lin"
+     },
+     {
+      "authorId": "2291442955",
+      "name": "Chao Peng"
+     },
+     {
+      "authorId": "2284538338",
+      "name": "Kai Chen"
+     }
+    ],
+    "abstract": "Recent advancements in large language models (LLMs) have significantly enhanced their coding capabilities. However, existing benchmarks predominantly focused on simplified or isolated aspects of coding, such as single-file code generation or repository issue debugging, falling short of measuring the full spectrum of challenges raised by real-world programming activities. In this case study, we explore the performance of LLMs across the entire software development lifecycle with DevEval, encompassing stages including software design, environment setup, implementation, acceptance testing, and unit testing. DevEval features four programming languages, multiple domains, high-quality data collection, and carefully designed and verified metrics for each task. Empirical studies show that current LLMs, including GPT-4, fail to solve the challenges presented within DevEval. Our findings offer actionable insights for the future development of LLMs toward real-world programming applications."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "afe0998d191f3ea8490c7df100a3ffc5dcc62c5e",
+    "externalIds": {
+     "ArXiv": "2403.07974",
+     "DBLP": "journals/corr/abs-2403-07974",
+     "DOI": "10.48550/arXiv.2403.07974",
+     "CorpusId": 268379413
+    },
+    "title": "LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 2440,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.07974, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1646458461",
+      "name": "Naman Jain"
+     },
+     {
+      "authorId": "2291438028",
+      "name": "King Han"
+     },
+     {
+      "authorId": "2261364306",
+      "name": "Alex Gu"
+     },
+     {
+      "authorId": "2108635077",
+      "name": "Wen-Ding Li"
+     },
+     {
+      "authorId": "2291072588",
+      "name": "Fanjia Yan"
+     },
+     {
+      "authorId": "1993655237",
+      "name": "Tianjun Zhang"
+     },
+     {
+      "authorId": "2278894217",
+      "name": "Sida Wang"
+     },
+     {
+      "authorId": "2278433392",
+      "name": "Armando Solar-Lezama"
+     },
+     {
+      "authorId": "2268398121",
+      "name": "Koushik Sen"
+     },
+     {
+      "authorId": "2290576964",
+      "name": "Ion Stoica"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) applied to code-related applications have emerged as a prominent field, attracting significant interest from both academia and industry. However, as new and improved LLMs are developed, existing evaluation benchmarks (e.g., HumanEval, MBPP) are no longer sufficient for assessing their capabilities. In this work, we propose LiveCodeBench, a comprehensive and contamination-free evaluation of LLMs for code, which continuously collects new problems over time from contests across three competition platforms, namely LeetCode, AtCoder, and CodeForces. Notably, our benchmark also focuses on a broader range of code related capabilities, such as self-repair, code execution, and test output prediction, beyond just code generation. Currently, LiveCodeBench hosts four hundred high-quality coding problems that were published between May 2023 and May 2024. We have evaluated 18 base LLMs and 34 instruction-tuned LLMs on LiveCodeBench. We present empirical findings on contamination, holistic performance comparisons, potential overfitting in existing benchmarks as well as individual model comparisons. We will release all prompts and model completions for further community analysis, along with a general toolkit for adding new scenarios and model"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a4065e70b25bdf20b4587f8d1bbaaa7e4eeb9390",
+    "externalIds": {
+     "DBLP": "conf/iclr/LaidlawSD25",
+     "ArXiv": "2403.03185",
+     "CorpusId": 268248462
+    },
+    "title": "Correlated Proxies: A New Definition and Improved Mitigation for Reward Hacking",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 63,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.03185, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "114339785",
+      "name": "Cassidy Laidlaw"
+     },
+     {
+      "authorId": "2290017375",
+      "name": "Shivam Singhal"
+     },
+     {
+      "authorId": "2064066935",
+      "name": "Anca D. Dragan"
+     }
+    ],
+    "abstract": "Because it is difficult to precisely specify complex objectives, reinforcement learning policies are often optimized using proxy reward functions that only approximate the true goal. However, optimizing proxy rewards frequently leads to reward hacking: the optimized reward function ceases to be a good proxy and the resulting policy performs poorly with respect to the unspecified true reward. Principled solutions to reward hacking have been impeded by the lack of a good definition for the problem. To address this gap, we introduce a definition of reward hacking based on the correlation between proxy and true rewards for states and actions seen by a\"reference policy\"that breaks down under optimization. We show that this definition captures reward hacking behavior across several realistic settings, including in reinforcement learning from human feedback (RLHF). Using our formulation, we show theoretically that regularization to the reference policy can effectively prevent reward hacking. While the current practice in RLHF applies a KL penalty between action distributions for this purpose, our theory suggests regularizing the $\\chi^2$ divergence between the policies' occupancy measures can be more effective. We intuitively show the benefits of this type of regularization and demonstrate that it better mitigates reward hacking in practice across four realistic settings, including RLHF. Our code is available at https://github.com/cassidylaidlaw/orpo."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "94a5f96308729e31c1ffbc0f0618db87795092fe",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2310-06770",
+     "ArXiv": "2310.06770",
+     "DOI": "10.48550/arXiv.2310.06770",
+     "CorpusId": 263829697
+    },
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 4407,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.06770",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.06770, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "40428350",
+      "name": "Ke-Xin Pei"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     }
+    ],
+    "abstract": "Language models have outpaced our ability to evaluate them effectively, but for their future development it is essential to study the frontier of their capabilities. We find real-world software engineering to be a rich, sustainable, and challenging testbed for evaluating the next generation of language models. To this end, we introduce SWE-bench, an evaluation framework consisting of $2,294$ software engineering problems drawn from real GitHub issues and corresponding pull requests across $12$ popular Python repositories. Given a codebase along with a description of an issue to be resolved, a language model is tasked with editing the codebase to address the issue. Resolving issues in SWE-bench frequently requires understanding and coordinating changes across multiple functions, classes, and even files simultaneously, calling for models to interact with execution environments, process extremely long contexts and perform complex reasoning that goes far beyond traditional code generation tasks. Our evaluations show that both state-of-the-art proprietary models and our fine-tuned model SWE-Llama can resolve only the simplest issues. The best-performing model, Claude 2, is able to solve a mere $1.96$% of the issues. Advances on SWE-bench represent steps towards LMs that are more practical, intelligent, and autonomous."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e539218e2f6054ed002da6d6efc96d73221c22dc",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2308-01861",
+     "ArXiv": "2308.01861",
+     "DOI": "10.48550/arXiv.2308.01861",
+     "CorpusId": 260439062
+    },
+    "title": "ClassEval: A Manually-Crafted Benchmark for Evaluating LLMs on Class-level Code Generation",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 276,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2308.01861",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2308.01861, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2133930029",
+      "name": "Xue-Ying Du"
+     },
+     {
+      "authorId": "2007711208",
+      "name": "Ming-Wei Liu"
+     },
+     {
+      "authorId": "2296494155",
+      "name": "Kai-Xin Wang"
+     },
+     {
+      "authorId": "2113290454",
+      "name": "Hanlin Wang"
+     },
+     {
+      "authorId": "2226464443",
+      "name": "Jun-Wei Liu"
+     },
+     {
+      "authorId": "2116664540",
+      "name": "Yi-Xuan Chen"
+     },
+     {
+      "authorId": "3381704",
+      "name": "Jiayi Feng"
+     },
+     {
+      "authorId": "2976257",
+      "name": "Chao-Feng Sha"
+     },
+     {
+      "authorId": "2115816603",
+      "name": "Xin Peng"
+     },
+     {
+      "authorId": "2539239",
+      "name": "Yiling Lou"
+     }
+    ],
+    "abstract": "In this work, we make the first attempt to evaluate LLMs in a more challenging code generation scenario, i.e. class-level code generation. We first manually construct the first class-level code generation benchmark ClassEval of 100 class-level Python code generation tasks with approximately 500 person-hours. Based on it, we then perform the first study of 11 state-of-the-art LLMs on class-level code generation. Based on our results, we have the following main findings. First, we find that all existing LLMs show much worse performance on class-level code generation compared to on standalone method-level code generation benchmarks like HumanEval; and the method-level coding ability cannot equivalently reflect the class-level coding ability among LLMs. Second, we find that GPT-4 and GPT-3.5 still exhibit dominate superior than other LLMs on class-level code generation, and the second-tier models includes Instruct-Starcoder, Instruct-Codegen, and Wizardcoder with very similar performance. Third, we find that generating the entire class all at once (i.e. holistic generation strategy) is the best generation strategy only for GPT-4 and GPT-3.5, while method-by-method generation (i.e. incremental and compositional) is better strategies for the other models with limited ability of understanding long instructions and utilizing the middle information. Lastly, we find the limited model ability of generating method-dependent code and discuss the frequent error types in generated classes. Our benchmark is available at https://github.com/FudanSELab/ClassEval."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "703035b483c181953de1b55b5fd59cd4cd4cf211",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2308-00352",
+     "ArXiv": "2308.00352",
+     "DOI": "10.48550/arXiv.2308.00352",
+     "CorpusId": 260351380
+    },
+    "title": "MetaGPT: Meta Programming for Multi-Agent Collaborative Framework",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 2652,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2308.00352",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2308.00352, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2004160930",
+      "name": "Si-Rui Hong"
+     },
+     {
+      "authorId": "51056401",
+      "name": "Xia-Wu Zheng"
+     },
+     {
+      "authorId": "2108265236",
+      "name": "Jonathan P. Chen"
+     },
+     {
+      "authorId": "2153513408",
+      "name": "Yu-Heng Cheng"
+     },
+     {
+      "authorId": "2267427792",
+      "name": "Jin-Lin Wang"
+     },
+     {
+      "authorId": "2000868582",
+      "name": "Ceyao Zhang"
+     },
+     {
+      "authorId": "2117425254",
+      "name": "Zili Wang"
+     },
+     {
+      "authorId": "2226267872",
+      "name": "Steven Ka Shing Yau"
+     },
+     {
+      "authorId": "2203044502",
+      "name": "Z. Lin"
+     },
+     {
+      "authorId": "2202592542",
+      "name": "Liyang Zhou"
+     },
+     {
+      "authorId": "2226265134",
+      "name": "Chenyu Ran"
+     },
+     {
+      "authorId": "2226308702",
+      "name": "Ling-Feng Xiao"
+     },
+     {
+      "authorId": "2867893",
+      "name": "Chenglin Wu"
+     }
+    ],
+    "abstract": "Recently, remarkable progress has been made in automated task-solving through the use of multi-agent driven by large language models (LLMs). However, existing LLM-based multi-agent works primarily focus on solving simple dialogue tasks, and complex tasks are rarely studied, mainly due to the LLM hallucination problem. This type of hallucination becomes cascading when naively chaining multiple intelligent agents, resulting in a failure to effectively address complex problems. Therefore, we introduce MetaGPT, an innovative framework that incorporates efficient human workflows as a meta programming approach into LLM-based multi-agent collaboration. Specifically, MetaGPT encodes Standardized Operating Procedures (SOPs) into prompts to enhance structured coordination. Subsequently, it mandates modular outputs, empowering agents with domain expertise comparable to human professionals, to validate outputs and minimize compounded errors. In this way, MetaGPT leverages the assembly line paradigm to assign diverse roles to various agents, thereby establishing a framework that can effectively and cohesively deconstruct complex multi-agent collaborative problems. Our experiments on collaborative software engineering benchmarks demonstrate that MetaGPT generates more coherent and correct solutions compared to existing chat-based multi-agent systems. This highlights the potential of integrating human domain knowledge into multi-agent systems, thereby creating new opportunities to tackle complex real-world challenges. The GitHub repository of this project is publicly available on:https://github.com/geekan/MetaGPT."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2f3822eb380b5e753a6d579f31dfc3ec4c4a0820",
+    "externalIds": {
+     "ArXiv": "2305.10601",
+     "DBLP": "journals/corr/abs-2305-10601",
+     "DOI": "10.48550/arXiv.2305.10601",
+     "CorpusId": 258762525
+    },
+    "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+    "venue": "Neural Information Processing Systems",
+    "year": 2023,
+    "citationCount": 5155,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2305.10601",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2305.10601, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2093302161",
+      "name": "Shunyu Yao"
+     },
+     {
+      "authorId": "150978762",
+      "name": "Dian Yu"
+     },
+     {
+      "authorId": "2144551262",
+      "name": "Jeffrey Zhao"
+     },
+     {
+      "authorId": "1697494",
+      "name": "I. Shafran"
+     },
+     {
+      "authorId": "1799860",
+      "name": "T. Griffiths"
+     },
+     {
+      "authorId": "145144022",
+      "name": "Yuan Cao"
+     },
+     {
+      "authorId": "144958935",
+      "name": "Karthik Narasimhan"
+     }
+    ],
+    "abstract": "Language models are increasingly being deployed for general problem solving across a wide range of tasks, but are still confined to token-level, left-to-right decision-making processes during inference. This means they can fall short in tasks that require exploration, strategic lookahead, or where initial decisions play a pivotal role. To surmount these challenges, we introduce a new framework for language model inference, Tree of Thoughts (ToT), which generalizes over the popular Chain of Thought approach to prompting language models, and enables exploration over coherent units of text (thoughts) that serve as intermediate steps toward problem solving. ToT allows LMs to perform deliberate decision making by considering multiple different reasoning paths and self-evaluating choices to decide the next course of action, as well as looking ahead or backtracking when necessary to make global choices. Our experiments show that ToT significantly enhances language models' problem-solving abilities on three novel tasks requiring non-trivial planning or search: Game of 24, Creative Writing, and Mini Crosswords. For instance, in Game of 24, while GPT-4 with chain-of-thought prompting only solved 4% of tasks, our method achieved a success rate of 74%. Code repo with all prompts: https://github.com/princeton-nlp/tree-of-thought-llm."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "782f3d43b37790a83c98d5fd3ef142b296f20616",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2302-04030",
+     "ArXiv": "2302.04030",
+     "DOI": "10.1109/ICSE48619.2023.00055",
+     "CorpusId": 256662301
+    },
+    "title": "CrossCodeBench: Benchmarking Cross-Task Generalization of Source Code Models",
+    "venue": "International Conference on Software Engineering",
+    "year": 2023,
+    "citationCount": 21,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2302.04030",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2302.04030, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2069657833",
+      "name": "Chan-Gan Niu"
+     },
+     {
+      "authorId": "2523792",
+      "name": "Chuanyi Li"
+     },
+     {
+      "authorId": "2140903756",
+      "name": "Vincent Ng"
+     },
+     {
+      "authorId": "2075400450",
+      "name": "Bin Luo"
+     }
+    ],
+    "abstract": "Despite the recent advances showing that a model pre-trained on large-scale source code data is able to gain appreciable generalization capability, it still requires a sizeable amount of data on the target task for fine-tuning. And the effectiveness of the model generalization is largely affected by the size and quality of the fine-tuning data, which is detrimental for target tasks with limited or unavailable resources. Therefore, cross-task generalization, with the goal of improving the generalization of the model to unseen tasks that have not been seen before, is of strong research and application value. In this paper, we propose a large-scale benchmark that includes 216 existing code-related tasks. Then, we annotate each task with the corresponding meta information such as task description and instruction, which contains detailed information about the task and a solution guide. This also helps us to easily create a wide variety of “training/evaluation” task splits to evaluate the various cross-task generalization capabilities of the model. Then we perform some preliminary experiments to demonstrate that the cross-task generalization of models can be largely improved by in-context learning methods such as few-shot learning and learning from task instructions, which shows the promising prospects of conducting cross-task learning research on our benchmark. We hope that the collection of the datasets and our benchmark will facilitate future work that is not limited to cross-task generalization."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "fb3dc5e20e0a71134ca916f0d6d8d41f01225b4b",
+    "externalIds": {
+     "DBLP": "conf/icml/GaoSH23",
+     "ArXiv": "2210.10760",
+     "CorpusId": 252992904
+    },
+    "title": "Scaling Laws for Reward Model Overoptimization",
+    "venue": "International Conference on Machine Learning",
+    "year": 2022,
+    "citationCount": 1397,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2210.10760, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2027599537",
+      "name": "Leo Gao"
+     },
+     {
+      "authorId": "47971768",
+      "name": "John D. Schulman"
+     },
+     {
+      "authorId": "2052366271",
+      "name": "Jacob Hilton"
+     }
+    ],
+    "abstract": "In reinforcement learning from human feedback, it is common to optimize against a reward model trained to predict human preferences. Because the reward model is an imperfect proxy, optimizing its value too much can hinder ground truth performance, in accordance with Goodhart's law. This effect has been frequently observed, but not carefully measured due to the expense of collecting human preference data. In this work, we use a synthetic setup in which a fixed\"gold-standard\"reward model plays the role of humans, providing labels used to train a proxy reward model. We study how the gold reward model score changes as we optimize against the proxy reward model using either reinforcement learning or best-of-$n$ sampling. We find that this relationship follows a different functional form depending on the method of optimization, and that in both cases its coefficients scale smoothly with the number of reward model parameters. We also study the effect on this relationship of the size of the reward model dataset, the number of reward model and policy parameters, and the coefficient of the KL penalty added to the reward in the reinforcement learning setup. We explore the implications of these empirical results for theoretical considerations in AI alignment."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1b6e810ce0afd0dd093f789d2b2742d047e316d5",
+    "externalIds": {
+     "DBLP": "conf/nips/Wei0SBIXCLZ22",
+     "ArXiv": "2201.11903",
+     "DOI": "10.52202/068431-1800",
+     "CorpusId": 246411621
+    },
+    "title": "Chain of Thought Prompting Elicits Reasoning in Large Language Models",
+    "venue": "Neural Information Processing Systems",
+    "year": 2022,
+    "citationCount": 22971,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2201.11903, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "119640649",
+      "name": "Jason Wei"
+     },
+     {
+      "authorId": "2275277634",
+      "name": "Xue-Zhi Wang"
+     },
+     {
+      "authorId": "1714772",
+      "name": "Dale Schuurmans"
+     },
+     {
+      "authorId": "40377863",
+      "name": "Maarten Bosma"
+     },
+     {
+      "authorId": "2226805",
+      "name": "Ed H. Chi"
+     },
+     {
+      "authorId": "144956443",
+      "name": "F. Xia"
+     },
+     {
+      "authorId": "1998340269",
+      "name": "Quoc V. Le"
+     },
+     {
+      "authorId": "65855107",
+      "name": "Denny Zhou"
+     }
+    ],
+    "abstract": "We explore how generating a chain of thought -- a series of intermediate reasoning steps -- significantly improves the ability of large language models to perform complex reasoning. In particular, we show how such reasoning abilities emerge naturally in sufficiently large language models via a simple method called chain of thought prompting, where a few chain of thought demonstrations are provided as exemplars in prompting. Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks. The empirical gains can be striking. For instance, prompting a 540B-parameter language model with just eight chain of thought exemplars achieves state of the art accuracy on the GSM8K benchmark of math word problems, surpassing even finetuned GPT-3 with a verifier."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "10b9ca173c665e3f2c322c2d5ce9b9d433fe4629",
+    "externalIds": {
+     "ArXiv": "2201.03544",
+     "DBLP": "conf/iclr/PanBS22",
+     "CorpusId": 245837268
+    },
+    "title": "The Effects of Reward Misspecification: Mapping and Mitigating Misaligned Models",
+    "venue": "International Conference on Learning Representations",
+    "year": 2022,
+    "citationCount": 419,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2201.03544, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2064029812",
+      "name": "Alexander Pan"
+     },
+     {
+      "authorId": "144383716",
+      "name": "K. Bhatia"
+     },
+     {
+      "authorId": "5164568",
+      "name": "Jacob Steinhardt"
+     }
+    ],
+    "abstract": "Reward hacking -- where RL agents exploit gaps in misspecified reward functions -- has been widely observed, but not yet systematically studied. To understand how reward hacking arises, we construct four RL environments with misspecified rewards. We investigate reward hacking as a function of agent capabilities: model capacity, action space resolution, observation space noise, and training time. More capable agents often exploit reward misspecifications, achieving higher proxy reward and lower true reward than less capable agents. Moreover, we find instances of phase transitions: capability thresholds at which the agent's behavior qualitatively shifts, leading to a sharp decrease in the true reward. Such phase transitions pose challenges to monitoring the safety of ML systems. To address this, we propose an anomaly detection task for aberrant policies and offer several baseline detectors."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "558ca2e8c7eb56edd77a52b084e6cc24dffe5bcd",
+    "externalIds": {
+     "DBLP": "conf/nips/AgarwalSCCB21",
+     "ArXiv": "2108.13264",
+     "CorpusId": 237353084
+    },
+    "title": "Deep Reinforcement Learning at the Edge of the Statistical Precipice",
+    "venue": "Neural Information Processing Systems",
+    "year": 2021,
+    "citationCount": 1104,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2108.13264, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "29767024",
+      "name": "Rishabh Agarwal"
+     },
+     {
+      "authorId": "51881243",
+      "name": "Max Schwarzer"
+     },
+     {
+      "authorId": "39163115",
+      "name": "P. S. Castro"
+     },
+     {
+      "authorId": "1760871",
+      "name": "Aaron C. Courville"
+     },
+     {
+      "authorId": "1792298",
+      "name": "Marc G. Bellemare"
+     }
+    ],
+    "abstract": "Deep reinforcement learning (RL) algorithms are predominantly evaluated by comparing their relative performance on a large suite of tasks. Most published results on deep RL benchmarks compare point estimates of aggregate performance such as mean and median scores across tasks, ignoring the statistical uncertainty implied by the use of a finite number of training runs. Beginning with the Arcade Learning Environment (ALE), the shift towards computationally-demanding benchmarks has led to the practice of evaluating only a small number of runs per task, exacerbating the statistical uncertainty in point estimates. In this paper, we argue that reliable evaluation in the few run deep RL regime cannot ignore the uncertainty in results without running the risk of slowing down progress in the field. We illustrate this point using a case study on the Atari 100k benchmark, where we find substantial discrepancies between conclusions drawn from point estimates alone versus a more thorough statistical analysis. With the aim of increasing the field's confidence in reported results with a handful of runs, we advocate for reporting interval estimates of aggregate performance and propose performance profiles to account for the variability in results, as well as present more robust and efficient aggregate metrics, such as interquartile mean scores, to achieve small uncertainty in results. Using such statistical tools, we scrutinize performance evaluations of existing algorithms on other widely used RL benchmarks including the ALE, Procgen, and the DeepMind Control Suite, again revealing discrepancies in prior comparisons. Our findings call for a change in how we evaluate performance in deep RL, for which we present a more rigorous evaluation methodology, accompanied with an open-source library rliable, to prevent unreliable results from stagnating the field."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a38e0f993e4805ba8a9beae4c275c91ffcec01df",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2108-07732",
+     "ArXiv": "2108.07732",
+     "CorpusId": 237142385
+    },
+    "title": "Program Synthesis with Large Language Models",
+    "venue": "arXiv.org",
+    "year": 2021,
+    "citationCount": 4832,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2108.07732, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2058365883",
+      "name": "Jacob Austin"
+     },
+     {
+      "authorId": "2624088",
+      "name": "A. Odena"
+     },
+     {
+      "authorId": "51150953",
+      "name": "Maxwell Nye"
+     },
+     {
+      "authorId": "40377863",
+      "name": "Maarten Bosma"
+     },
+     {
+      "authorId": "47407464",
+      "name": "H. Michalewski"
+     },
+     {
+      "authorId": "35363891",
+      "name": "David Dohan"
+     },
+     {
+      "authorId": "122064392",
+      "name": "Ellen Jiang"
+     },
+     {
+      "authorId": "145941081",
+      "name": "C. Cai"
+     },
+     {
+      "authorId": "2053829286",
+      "name": "Michael Terry"
+     },
+     {
+      "authorId": "1397917613",
+      "name": "Quoc V. Le"
+     },
+     {
+      "authorId": "152549864",
+      "name": "Charles Sutton"
+     }
+    ],
+    "abstract": "This paper explores the limits of the current generation of large language models for program synthesis in general purpose programming languages. We evaluate a collection of such models (with between 244M and 137B parameters) on two new benchmarks, MBPP and MathQA-Python, in both the few-shot and fine-tuning regimes. Our benchmarks are designed to measure the ability of these models to synthesize short Python programs from natural language descriptions. The Mostly Basic Programming Problems (MBPP) dataset contains 974 programming tasks, designed to be solvable by entry-level programmers. The MathQA-Python dataset, a Python version of the MathQA benchmark, contains 23914 problems that evaluate the ability of the models to synthesize code from more complex text. On both datasets, we find that synthesis performance scales log-linearly with model size. Our largest models, even without finetuning on a code dataset, can synthesize solutions to 59.6 percent of the problems from MBPP using few-shot learning with a well-designed prompt. Fine-tuning on a held-out portion of the dataset improves performance by about 10 percentage points across most model sizes. On the MathQA-Python dataset, the largest fine-tuned model achieves 83.8 percent accuracy. Going further, we study the model's ability to engage in dialog about code, incorporating human feedback to improve its solutions. We find that natural language feedback from a human halves the error rate compared to the model's initial prediction. Additionally, we conduct an error analysis to shed light on where these models fall short and what types of programs are most difficult to generate. Finally, we explore the semantic grounding of these models by fine-tuning them to predict the results of program execution. We find that even our best models are generally unable to predict the output of a program given a specific input."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "acbdbf49f9bc3f151b93d9ca9a06009f4f6eb269",
+    "externalIds": {
+     "ArXiv": "2107.03374",
+     "DBLP": "journals/corr/abs-2107-03374",
+     "CorpusId": 235755472
+    },
+    "title": "Evaluating Large Language Models Trained on Code",
+    "venue": "arXiv.org",
+    "year": 2021,
+    "citationCount": 12206,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2107.03374, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2108828435",
+      "name": "Mark Chen"
+     },
+     {
+      "authorId": "2065005836",
+      "name": "Jerry Tworek"
+     },
+     {
+      "authorId": "35450887",
+      "name": "Heewoo Jun"
+     },
+     {
+      "authorId": "153930486",
+      "name": "Qiming Yuan"
+     },
+     {
+      "authorId": "1463773776",
+      "name": "Henrique Pondé de Oliveira Pinto"
+     },
+     {
+      "authorId": "2053807409",
+      "name": "J. Kaplan"
+     },
+     {
+      "authorId": "144632352",
+      "name": "Harrison Edwards"
+     },
+     {
+      "authorId": "2311887305",
+      "name": "Yuri Burda"
+     },
+     {
+      "authorId": "2117706920",
+      "name": "Nicholas Joseph"
+     },
+     {
+      "authorId": "2065151121",
+      "name": "Greg Brockman"
+     },
+     {
+      "authorId": "2064770039",
+      "name": "Alex Ray"
+     },
+     {
+      "authorId": "41158993",
+      "name": "Raul Puri"
+     },
+     {
+      "authorId": "2064404342",
+      "name": "G. Krueger"
+     },
+     {
+      "authorId": "2136008481",
+      "name": "Michael Petrov"
+     },
+     {
+      "authorId": "2103414",
+      "name": "H. Khlaaf"
+     },
+     {
+      "authorId": "144864359",
+      "name": "G. Sastry"
+     },
+     {
+      "authorId": "2051714782",
+      "name": "Pamela Mishkin"
+     },
+     {
+      "authorId": "1466431052",
+      "name": "Brooke Chan"
+     },
+     {
+      "authorId": "145565184",
+      "name": "Scott Gray"
+     },
+     {
+      "authorId": "39849748",
+      "name": "Nick Ryder"
+     },
+     {
+      "authorId": "2068123790",
+      "name": "Mikhail Pavlov"
+     },
+     {
+      "authorId": "146162186",
+      "name": "Alethea Power"
+     },
+     {
+      "authorId": "40527594",
+      "name": "Lukasz Kaiser"
+     },
+     {
+      "authorId": "2275251620",
+      "name": "Mo Bavarian"
+     },
+     {
+      "authorId": "2059411355",
+      "name": "Clemens Winter"
+     },
+     {
+      "authorId": "2275252092",
+      "name": "P. Tillet"
+     },
+     {
+      "authorId": "9927844",
+      "name": "F. Such"
+     },
+     {
+      "authorId": "80876468",
+      "name": "D. Cummings"
+     },
+     {
+      "authorId": "3407285",
+      "name": "Matthias Plappert"
+     },
+     {
+      "authorId": "2117714459",
+      "name": "Fotios Chantzis"
+     },
+     {
+      "authorId": "2057742918",
+      "name": "Elizabeth Barnes"
+     },
+     {
+      "authorId": "1404060687",
+      "name": "A. Herbert-Voss"
+     },
+     {
+      "authorId": "39121861",
+      "name": "W. H. Guss"
+     },
+     {
+      "authorId": "38967461",
+      "name": "Alex Nichol"
+     },
+     {
+      "authorId": "34800652",
+      "name": "A. Paino"
+     },
+     {
+      "authorId": "145950540",
+      "name": "N. Tezak"
+     },
+     {
+      "authorId": "2275750817",
+      "name": "Jie Tang"
+     },
+     {
+      "authorId": "2256699302",
+      "name": "Igor Babuschkin"
+     },
+     {
+      "authorId": "2054519183",
+      "name": "S. Balaji"
+     },
+     {
+      "authorId": "150298413",
+      "name": "Shantanu Jain"
+     },
+     {
+      "authorId": "2331855884",
+      "name": "William Saunders"
+     },
+     {
+      "authorId": "144239765",
+      "name": "Christopher Hesse"
+     },
+     {
+      "authorId": "153480842",
+      "name": "A. Carr"
+     },
+     {
+      "authorId": "2990741",
+      "name": "Jan Leike"
+     },
+     {
+      "authorId": "3381809",
+      "name": "Joshua Achiam"
+     },
+     {
+      "authorId": "40055795",
+      "name": "Vedant Misra"
+     },
+     {
+      "authorId": "1404556973",
+      "name": "Evan Morikawa"
+     },
+     {
+      "authorId": "38909097",
+      "name": "A. Radford"
+     },
+     {
+      "authorId": "3555117",
+      "name": "M. Knight"
+     },
+     {
+      "authorId": "35167962",
+      "name": "Miles Brundage"
+     },
+     {
+      "authorId": "2117715631",
+      "name": "M. Murati"
+     },
+     {
+      "authorId": "2059169400",
+      "name": "Katie Mayer"
+     },
+     {
+      "authorId": "2930640",
+      "name": "Peter Welinder"
+     },
+     {
+      "authorId": "39593364",
+      "name": "Bob McGrew"
+     },
+     {
+      "authorId": "2698777",
+      "name": "D. Amodei"
+     },
+     {
+      "authorId": "52238703",
+      "name": "Sam McCandlish"
+     },
+     {
+      "authorId": "1701686",
+      "name": "I. Sutskever"
+     },
+     {
+      "authorId": "2563432",
+      "name": "W. Zaremba"
+     }
+    ],
+    "abstract": "We introduce Codex, a GPT language model fine-tuned on publicly available code from GitHub, and study its Python code-writing capabilities. A distinct production version of Codex powers GitHub Copilot. On HumanEval, a new evaluation set we release to measure functional correctness for synthesizing programs from docstrings, our model solves 28.8% of the problems, while GPT-3 solves 0% and GPT-J solves 11.4%. Furthermore, we find that repeated sampling from the model is a surprisingly effective strategy for producing working solutions to difficult prompts. Using this method, we solve 70.2% of our problems with 100 samples per problem. Careful investigation of our model reveals its limitations, including difficulty with docstrings describing long chains of operations and with binding operations to variables. Finally, we discuss the potential broader impacts of deploying powerful code generation technologies, covering safety, security, and economics."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "35095da33d4571f684472a742e9cdbb16c948b0f",
+    "externalIds": {
+     "DOI": "10.1142/9789811203909_0022",
+     "CorpusId": 208945385
+    },
+    "title": "Google",
+    "venue": "AI & Quantum Computing for Finance & Insurance",
+    "year": 2019,
+    "citationCount": 9739,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1142/9789811203909_0022?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1142/9789811203909_0022, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "80939dd8a5cad405053c88ed856c28791bdc0582",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-1803-04585",
+     "ArXiv": "1803.04585",
+     "MAG": "2793512604",
+     "CorpusId": 4715794
+    },
+    "title": "Categorizing Variants of Goodhart's Law",
+    "venue": "arXiv.org",
+    "year": 2018,
+    "citationCount": 241,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1803.04585, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2026420",
+      "name": "David Manheim"
+     },
+     {
+      "authorId": "1740494",
+      "name": "Scott Garrabrant"
+     }
+    ],
+    "abstract": "There are several distinct failure modes for overoptimization of systems on the basis of metrics. This occurs when a metric which can be used to improve a system is used to an extent that further optimization is ineffective or harmful, and is sometimes termed Goodhart's Law. This class of failure is often poorly understood, partly because terminology for discussing them is ambiguous, and partly because discussion using this ambiguous terminology ignores distinctions between different failure modes of this general type. This paper expands on an earlier discussion by Garrabrant, which notes there are \"(at least) four different mechanisms\" that relate to Goodhart's Law. This paper is intended to explore these mechanisms further, and specify more clearly how they occur. This discussion should be helpful in better understanding these types of failures in economic regulation, in public policy, in machine learning, and in Artificial Intelligence alignment. The importance of Goodhart effects depends on the amount of power directed towards optimizing the proxy, and so the increased optimization power offered by artificial intelligence makes it especially critical for that field."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e86f71ca2948d17b003a5f068db1ecb2b77827f7",
+    "externalIds": {
+     "ArXiv": "1606.06565",
+     "DBLP": "journals/corr/AmodeiOSCSM16",
+     "MAG": "2462906003",
+     "CorpusId": 10242377
+    },
+    "title": "Concrete Problems in AI Safety",
+    "venue": "arXiv.org",
+    "year": 2016,
+    "citationCount": 3574,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1606.06565, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2698777",
+      "name": "D. Amodei"
+     },
+     {
+      "authorId": "2287268442",
+      "name": "Chris Olah"
+     },
+     {
+      "authorId": "5164568",
+      "name": "Jacob Steinhardt"
+     },
+     {
+      "authorId": "145791315",
+      "name": "Paul F. Christiano"
+     },
+     {
+      "authorId": "47971768",
+      "name": "John D. Schulman"
+     },
+     {
+      "authorId": "30415265",
+      "name": "Ma-Ne Dan"
+     }
+    ],
+    "abstract": "Rapid progress in machine learning and artificial intelligence (AI) has brought increasing attention to the potential impacts of AI technologies on society. In this paper we discuss one such potential impact: the problem of accidents in machine learning systems, defined as unintended and harmful behavior that may emerge from poor design of real-world AI systems. We present a list of five practical research problems related to accident risk, categorized according to whether the problem originates from having the wrong objective function (\"avoiding side effects\" and \"avoiding reward hacking\"), an objective function that is too expensive to evaluate frequently (\"scalable supervision\"), or undesirable behavior during the learning process (\"safe exploration\" and \"distributional shift\"). We review previous work in these areas as well as suggesting research directions with a focus on relevance to cutting-edge AI systems. Finally, we consider the high-level question of how to think most productively about the safety of forward-looking applications of AI."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2e45fd58329558b0c9e73cbc1fb9f4f60dbb5ca7",
+    "externalIds": {
+     "DBLP": "journals/corr/cs-LO-0309048",
+     "ArXiv": "cs/0309048",
+     "MAG": "2155277832",
+     "CorpusId": 60714
+    },
+    "title": "Goedel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements",
+    "venue": "arXiv.org",
+    "year": 2003,
+    "citationCount": 117,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/cs/0309048, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145341374",
+      "name": "J. Schmidhuber"
+     }
+    ],
+    "abstract": "We present the first class of mathematically rigorous, general, fully self-referential, self-improving, optimally efficient problem solvers. Inspired by Kurt Goedel's celebrated self-referential formulas (1931), such a problem solver rewrites any part of its own code as soon as it has found a proof that the rewrite is useful, where the problem-dependent utility function and the hardware and the entire initial code are described by axioms encoded in an initial proof searcher which is also part of the initial code. The searcher systematically and efficiently tests computable proof techniques (programs whose outputs are proofs) until it finds a provably useful, computable self-rewrite. We show that such a self-rewrite is globally optimal - no local maxima! - since the code first had to prove that it is not useful to continue the proof search for alternative self-rewrites. Unlike previous non-self-referential methods based on hardwired proof searchers, ours not only boasts an optimal order of complexity but can optimally reduce any slowdowns hidden by the O()-notation, provided the utility of such speed-ups is provable at all."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5a984f47f4a20af09b6b1cdd42f47fe32cff97d8",
+    "externalIds": {
+     "MAG": "2129286663",
+     "DOI": "10.1002/(SICI)1234-981X(199707)5:3<305::AID-EURO184>3.0.CO;2-4",
+     "CorpusId": 145644958
+    },
+    "title": "‘Improving ratings’: audit in the British University system",
+    "venue": "Europaeum review",
+    "year": 1997,
+    "citationCount": 634,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/(SICI)1234-981X(199707)5:3<305::AID-EURO184>3.0.CO;2-4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/(SICI)1234-981X(199707)5:3<305::AID-EURO184>3.0.CO;2-4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "10183207",
+      "name": "M. Strathern"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Ralph wiggum as a “software engineer”",
+    "venue": "ghuntley.com/ralph/",
+    "year": 2025,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Introducing GPT-5.2-Codex",
+    "venue": "OpenAI",
+    "year": 2025,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "597f869a3ae3572e16de3643a7bd285ea2f1eabd",
+    "externalIds": {
+     "DBLP": "conf/nips/SkalseHKK22",
+     "CorpusId": 258509720
+    },
+    "title": "Defining and Characterizing Reward Gaming",
+    "venue": "Neural Information Processing Systems",
+    "year": 2022,
+    "citationCount": 486,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "147156275",
+      "name": "J. Skalse"
+     },
+     {
+      "authorId": "2155647347",
+      "name": "Nikolaus H. R. Howe"
+     },
+     {
+      "authorId": "52510051",
+      "name": "D. Krasheninnikov"
+     },
+     {
+      "authorId": "1477322821",
+      "name": "D. Krueger"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0f46de1f6931c49e7027e5096d039e6d38bf1b9c",
+    "externalIds": {
+     "DOI": "10.1007/978-3-319-78262-1_300025",
+     "CorpusId": 241842571
+    },
+    "title": "Anomaly",
+    "venue": "Encyclopedia of Wireless Networks",
+    "year": 2020,
+    "citationCount": 151,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-319-78262-1_300025?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-319-78262-1_300025, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Specification gaming: the flip side of ai ingenuity",
+    "venue": "DeepMind Blog",
+    "year": 2020,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0ae623749b30de53a39cf05813f5f3842e422c01",
+    "externalIds": {
+     "MAG": "2472097883",
+     "DOI": "10.1007/978-1-349-17295-5_4",
+     "CorpusId": 168522062
+    },
+    "title": "Problems of Monetary Management: The UK Experience",
+    "venue": "",
+    "year": 1984,
+    "citationCount": 561,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-1-349-17295-5_4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-1-349-17295-5_4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "83376155",
+      "name": "C. Goodhart"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Anthropic",
+    "venue": ".anthropic.com/product/ claude-code",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "autoresearch: Ai agents running research on single-gpu nanochat training automatically",
+    "venue": "Karpathy",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": ": Ai pair programming in your terminal",
+    "venue": "aider.chat",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Kimi k2.6: From code to creation, from one to many, 2026",
+    "venue": "Model card",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Kimi Team",
+    "venue": "Kimi k2.5: Visual agentic intelligence",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Goal mis-generalization in deep reinforcement learning",
+    "venue": "International Conference on Machine Learning",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Measuring Reward Hacking in Long-Horizon Coding Agents",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "MiniMax AI",
+    "venue": "Minimax-m2",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Building a C compiler with a team of parallel claudes",
+    "venue": "www.anthropic.com/engineering/building-c-compiler",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

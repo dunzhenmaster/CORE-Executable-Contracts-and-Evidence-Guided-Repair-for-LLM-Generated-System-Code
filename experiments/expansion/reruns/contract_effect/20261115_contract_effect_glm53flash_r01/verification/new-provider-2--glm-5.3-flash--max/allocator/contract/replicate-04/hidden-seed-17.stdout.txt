@@ -1,0 +1,8 @@
+[FAIL] alignment: overlapping usable ranges
+[PASS] overlap_and_content
+[PASS] realloc_semantics
+[PASS] free_and_coalesce
+[PASS] oom_and_reuse
+[FAIL] aligned_lifecycle: overlapping usable ranges
+[PASS] edge_cases
+2 HIDDEN TEST(S) FAILED

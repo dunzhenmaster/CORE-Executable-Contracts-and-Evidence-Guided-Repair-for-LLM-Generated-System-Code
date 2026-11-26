@@ -1,0 +1,8 @@
+[FAIL] alignment: invalid alignment should return NULL
+[PASS] overlap_and_content
+[FAIL] realloc_semantics: realloc grow failed
+[PASS] free_and_coalesce
+[FAIL] oom_and_reuse: allocator unusable after freeing memory
+[PASS] aligned_lifecycle
+[FAIL] edge_cases: aligned_alloc(0, 64) should return NULL
+4 HIDDEN TEST(S) FAILED

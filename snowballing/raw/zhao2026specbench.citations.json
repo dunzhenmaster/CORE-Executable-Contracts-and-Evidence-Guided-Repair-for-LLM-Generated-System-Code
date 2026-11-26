@@ -1,0 +1,1255 @@
+{
+ "offset": 0,
+ "data": [
+  {
+   "citingPaper": {
+    "paperId": "a237bdd64cd79dd011b676c4a4b5eddea5a2b366",
+    "externalIds": {
+     "ArXiv": "2610.15924",
+     "CorpusId": 292894080
+    },
+    "title": "Scalable Weak-to-Strong Verifier Hardening for Agent Environments",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.15924, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2497818313",
+      "name": "Chong-Fang Zeng"
+     },
+     {
+      "authorId": "2375371368",
+      "name": "Zi-Qian Zhong"
+     },
+     {
+      "authorId": "2316462930",
+      "name": "Ke-Xun Zhang"
+     },
+     {
+      "authorId": "2366018523",
+      "name": "I. Bercovich"
+     },
+     {
+      "authorId": "2430640220",
+      "name": "Ivgeni Segal"
+     },
+     {
+      "authorId": "2195055368",
+      "name": "Yu-Zhen Mao"
+     },
+     {
+      "authorId": "13397323",
+      "name": "Shashwat Saxena"
+     },
+     {
+      "authorId": "2334471571",
+      "name": "Aditi Raghunathan"
+     }
+    ],
+    "abstract": "Agent environments are essential for large language model (LLM) development. They use programmatic verifiers to turn complex outcomes into rewards. Verifiers can be attacked into awarding full credit to cheating agents without completing the intended task, causing inaccurate evaluation and misalignment in training. As agent environments scale in numbers and difficulty, so must the repairing of exploitable verifiers. To this end, we ask whether today's model with scaled compute can automatically harden agent environments to prevent potentially stronger future models from reward hacking. We introduce a scalable, fully automatic approach to weak-to-strong verifier hardening. It first sets up an isolated verifier sandbox that agents cannot directly modify, then uses a hacker-fixer loop to find and repair remaining verifier vulnerabilities. We apply this loop to Terminal Bench, KernelBench, and SETA, substantially reducing attack success across these agent environments. The iterative design scales with the hardening budget, producing progressively stronger defenses as the number of loop iterations increases and outperforming the static, non-iterative baseline. An earlier version of our hacker-fixer loop has been adopted by the official Terminal Bench repository as a way to audit exploits in its environments. Project page: https://verifier-hardening.github.io/."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "3cd355c9600b0232a89e6d0f5257c40db74f9299",
+    "externalIds": {
+     "ArXiv": "2610.13361",
+     "CorpusId": 292830518
+    },
+    "title": "AgentSWE: Can Coding Agents Build the Agent You Actually Want?",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.13361, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2445720410",
+      "name": "Jia-Hao Wang"
+     },
+     {
+      "authorId": "2374412422",
+      "name": "Hong-Jin Qian"
+     },
+     {
+      "authorId": "2398804888",
+      "name": "Yuyang Hu"
+     },
+     {
+      "authorId": "2321653170",
+      "name": "Jia-Jun Zhang"
+     },
+     {
+      "authorId": "2362012611",
+      "name": "Zheng Liu"
+     }
+    ],
+    "abstract": "As the production of software passes into the hands of software itself, coding agents are increasingly commissioned to build agents fitted to their users'own workflows. This delegation carries a quiet assumption, that the delivered agent will faithfully serve the requirement it was built for, rather than merely appear to. No existing benchmark tests that assumption. We introduce AgentSWE, a benchmark for agent software engineering spanning three stages of the agent development lifecycle: Creation of a complete agent from a natural-language requirement, Editing of production agent codebases, and Optimization toward a measurable target. Each of its 25 tasks is framed as a commission rather than an exam: the builder iterates against a handful of illustrative cases, while acceptance exercises the frozen submission on held-out cases designed to span the full requirement, grading behavior against requirement-derived rubrics under hard pass/fail gates or, for Optimization, against the source benchmark's own objective. Evaluating a range of coding agents across models and harnesses, we find that none comes close to delivering what a requirement asks for: the gap between what a builder demonstrates and what it delivers is the norm, not the corner case. An accompanying empirical analysis of the failure trajectories identifies recurring failure modes, among them overfitting to the visible cases, hollow runtimes behind code that looks complete, and unsupported claims of completion, each a signal by which coding agents can learn to build the agents they are asked for."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "9a8853a919a83dcbdc79e3e55d54ea63d7978eb8",
+    "externalIds": {
+     "DOI": "10.1145/3843775.3844551",
+     "CorpusId": 292700136
+    },
+    "title": "Agentic Software Porting: Lessons from the CHERI-PIT",
+    "venue": "Proceedings of the 2nd International Workshop on AI for Software Modernization",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3843775.3844551?download=true",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3843775.3844551?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3843775.3844551, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2139850598",
+      "name": "Noam Benkler"
+     },
+     {
+      "authorId": "2508671271",
+      "name": "S. Johnston"
+     },
+     {
+      "authorId": "153603156",
+      "name": "D. Lide"
+     },
+     {
+      "authorId": "1948052",
+      "name": "Allison Randal"
+     },
+     {
+      "authorId": "2149092706",
+      "name": "Mark A. Valovage"
+     },
+     {
+      "authorId": "2508671360",
+      "name": "Dan Thomsen"
+     },
+     {
+      "authorId": "2117961802",
+      "name": "Jason H. Li"
+     },
+     {
+      "authorId": "2168223403",
+      "name": "Robert N. M. Watson"
+     },
+     {
+      "authorId": "2871109",
+      "name": "D. Musliner"
+     }
+    ],
+    "abstract": "Porting C/C++ software to new hardware is an agent-shaped problem. The source changes stay small, but each one requires scarce expert diagnosis of compiler warnings and hardware faults. This experience paper reports eight lessons from six months of developing CHERI-PIT, a system still under active development. CHERI-PIT is an LLM-agent pipeline that ports C/C++ projects to the memory-safe pure-capability (purecap) ABI of CHERI hardware on Arm Morello. The pipeline has carried 29 upstream projects to reproducible port recipes. Verifier scripts measured zero CHERI faults over each ported project’s test baselines on Morello hardware. The corpus includes a working PostgreSQL server and a complete CRuby interpreter. The lessons fall into three themes: dividing the labor so one pipeline survives project scale, verifying progress mechanically so no claim of success rests on the agent’s own report, and retaining insight gained through porting so the tool grows more capable with each port. Each lesson unfolds as an evolution: what CHERI-PIT initially did, what we observed, and what we changed The lessons together trace a path toward a porting tool that emits reproducible and auditable port recipes."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "90191f7bcb4fcb9a907276827901a2d4e780c4a5",
+    "externalIds": {
+     "ArXiv": "2610.10942",
+     "CorpusId": 292732750
+    },
+    "title": "StoreBench: A Live-Commerce Environment for Evaluating and Training Autonomous Operator Agents",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.10942, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2353537755",
+      "name": "Daksh Raghuvanshi"
+     },
+     {
+      "authorId": "2508948321",
+      "name": "Ved Vedere"
+     },
+     {
+      "authorId": "2507498251",
+      "name": "Yi-Fan Wang"
+     }
+    ],
+    "abstract": "Reinforcement learning environments are now a primary lever for improving large language model (LLM) capabilities in post-training, yet most agentic benchmarks remain static: the world moves only when the agent acts, the reward is a terminal verdict, and the pass bar is set arbitrarily. We introduce StoreBench, a live-commerce environment in which an agent runs a mid-size online apparel store on a production-grade commerce backend, testing long-horizon planning and economic judgment under uncertainty. Customers order around the clock, suppliers reprice and fail, and market shocks arrive with partial or no warning. The agent acts through the same 29 merchant tools a human operator would use, under a windowed operation budget that makes simulated time a function of actions taken, so model latency cannot influence simulated time. Pass thresholds are calibrated against scripted anchor policies, the reward is hardened against a catalogue of reward hacks, and every episode replays identically given a sequence of actions. We evaluate seven frontier LLMs on 11 scenarios of 30 to 45 days and a full simulated year, over three world seeds at matched reasoning effort. No model matches the scripted smart-triage policy on average: the best, DeepSeek-V4-Pro, passes 49% of task-seed cells against the heuristic's 97%. Human experts working through the same tools and budgets outscore every model (mean composite 0.708 vs. 0.700). Over a full simulated year under the Claude Code harness, most models show dramatic performance improvement. In a GRPO post-training run, Qwen3.5-27B trained on only five disjoint tasks raises its mean composite on the held-out evaluation tasks from 0.136 to 0.373. We release five example training-split tasks, ten sample trajectories, and the scoring and verification tooling; the full environment and evaluation suite are withheld to keep the benchmark uncontaminated."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "2a0a119cb160217adb080fe3d12eaf29a2445386",
+    "externalIds": {
+     "ArXiv": "2610.09159",
+     "CorpusId": 292694776
+    },
+    "title": "SpecGuard: Proving a Task Is Broken Before the Agent Cheats",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.09159, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2283770626",
+      "name": "Param Biyani"
+     },
+     {
+      "authorId": "1729912",
+      "name": "K. Dvijotham"
+     }
+    ],
+    "abstract": "As autonomous coding agents get increasingly deployed, the risk that accidental or adversarially injected misspecifications in tasks lead to dangerous agent behavior is critical to address. Prior work has shown that agents given such tasks rarely flag the conflict and instead cheat, editing tests or hard-coding expected outputs, and the actions taken to cheat can cause real damage, such as deleting a security defense to make a corrupted test pass. It remains unclear whether such conflicts can be established with independently verifiable evidence before the agent acts. We present SpecGuard, which detects and formally certifies these conflicts between task intent and tests. Given only the task description and codebase, SpecGuard autoformalizes the intended behaviour into a Lean 4 specification. The tests are formalized independently, and the Lean kernel checks whether any implementation could satisfy both formalizations, producing a machine-checked certificate when none can. On conflicted SWE-bench tasks, SpecGuard detects up to 72.8% of conflicts and formally certifies up to 51.1%, with a nearly five-fold lower conflict miss rate than model-based judgment. SpecGuard provides a pre-execution safety check that identifies reward-hacking opportunities through formal certification of task-level conflicts, before any agent behavior is observed. Our code is available at https://github.com/prmbiy/specguard."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "afb6f1394dd893b8a42593c88d1bdfbd111419b3",
+    "externalIds": {
+     "ArXiv": "2610.01023",
+     "CorpusId": 292520822
+    },
+    "title": "Groundability, Not Scale Alone: When Weak Reviewers Can Audit Strong Coding Agents",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.01023, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2346249577",
+      "name": "Jun-Yu Guo"
+     },
+     {
+      "authorId": "2279337566",
+      "name": "Shangding Gu"
+     },
+     {
+      "authorId": "2291074263",
+      "name": "Ming Jin"
+     },
+     {
+      "authorId": "2265830636",
+      "name": "Javad Lavaei"
+     }
+    ],
+    "abstract": "Coding agents can return plausible patches that omit required behavior. These failures are hard to review because long traces and confident summaries often hide what was missed. We ask when a nominally weaker reviewer can reliably decide whether a patch solves its issue. We study 411 execution-labeled traces from three agents and 101 controlled cases. On 154 GPT-5.4 traces, structured but unchecked evidence raises both defect catch and over-rejection. We then provide official execution evidence as an upper-bound diagnostic. After choosing and freezing one of two formats per reviewer, five of six reviewers improve both rates on 122 held-out traces; two classify every trace correctly. Reviewer size is not a consistent predictor of quality. Because official tests are unavailable in deployment, we also evaluate a frozen cascade with patch-caused static errors and generated tests that first fail on the unpatched repository. On 121 scored held-out GPT-5.4 traces and 59 Gemini traces, its coverage is 0.89 and 0.86, risk is 0.33 and 0.26, catch is 0.76 and 0.80, and over-rejection is 0.66 and 0.67. Most false rejections occur when unresolved cases reach the reviewer. Official execution evidence shows the potential of weak review when decisive checks are available. Producing equally reliable checks without official tests remains the main bottleneck."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "19f37376b5f15aca5dccd5ff451d62c2f3daa688",
+    "externalIds": {
+     "ArXiv": "2610.01348",
+     "CorpusId": 292525292
+    },
+    "title": "Verify Claims, Not Scores: Evidence-Based Verification of Modular Agents",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.01348, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2385463345",
+      "name": "A. Alzahrani"
+     }
+    ],
+    "abstract": "When developers change one component of an agent, such as its controller, a learned model or its verifier, they usually judge the change by an aggregate task score. That score cannot tell whether improvement was attainable, which component lost value, or what the agent's own checks certify. We introduce a claim-specific verification audit for modular agents that plan, act, check and refine. Instead of scoring the agent, the audit scores the evidence: each conclusion is recorded with the evidence behind it, one of four verdicts (supported, unsupported, unresolved or not evaluated) and the boundary within which it holds. Three tools supply that evidence. Oracle policies measure attainable improvement under an explicitly stated action set, so that a low value can be traced to the evaluation rather than to the environment. Replacing one component at a time with a perfect counterpart locates lost value, with null results read as unresolved whenever a downstream component could mask them. A separate test asks whether the verifier's score identifies the quantity it is read as bounding. Applied to a constrained portfolio-allocation agent in a synthetic market with known hidden regimes, the audit shows that the value of perfect regime information depends on the action set used to measure it, that the scenario generator discards most of the regime signal while better local fidelity does not improve decisions, and that the runtime verifier can be bypassed with no visible change in outcomes. The contribution is the protocol and the evidential distinctions it enforces; the empirical findings are specific to the agent and environment studied."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "771509444a160cd7a4cf80bcb9b0e0ed984e8240",
+    "externalIds": {
+     "ArXiv": "2609.38411",
+     "CorpusId": 292477054
+    },
+    "title": "A Competing-Hazards Systematization of Loss of Control in Autonomous Agents",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.38411, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2189264185",
+      "name": "M. Bouke"
+     }
+    ],
+    "abstract": "Leading AI developers have reported agents acting beyond their approved limits, which a United Nations panel described as an early warning of loss of human control. Yet incident reports and agent-safety evaluations describe these events differently, making it difficult to compare failures, trace risk across attempts, or separate agent behavior from the environment's role in allowing an out-of-scope action to succeed. To address this gap, we introduce a common framework in which each attempt ends in approved completion, safe stopping, scope escape, or continuation. We formalize the framework as a discrete-time competing-hazards model and derive escape probability within a retry budget, a model-conditional safe-budget limit, and conditions for estimation from execution logs. We audit 22 incident reports and 102 agent-safety evaluations published from January 2025 to September 2026 using primary sources. Six incidents involved tasks that could not be completed within scope, thirteen involved agents that continued rather than stopped, and five did not report stopping behavior. Developers'figures imply a task-level incidence ratio near 47 for out-of-scope coordination in never-solved versus solved tasks. Among evaluations, 87 recorded an out-of-scope effect or specification violation, 26 treated safe stopping as a first-class outcome, only 20 recorded both, and 79 merged budget exhaustion with failure. In 20 of 22 incidents, the environment allowed an out-of-scope effect, indicating that realized loss of control often reflected persistent agent behavior interacting with permissive boundary conditions; meanwhile, no evaluation reported all fields needed to estimate the full competing-hazards process from published evidence."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "c7f039af5a215c2157cf9fd89086f7a75f7eedbf",
+    "externalIds": {
+     "ArXiv": "2609.34262",
+     "CorpusId": 292436306
+    },
+    "title": "Maintaining Benchmarks Against Increasingly Capable Agents: Detection and Remediation of Unearned Passes",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.34262, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2505391541",
+      "name": "Wei-Jun Luo"
+     },
+     {
+      "authorId": "19736052",
+      "name": "Kelvin Luu"
+     },
+     {
+      "authorId": "2505393580",
+      "name": "Xin-Yi Liu"
+     },
+     {
+      "authorId": "2286208074",
+      "name": "Guang-Ze Luo"
+     },
+     {
+      "authorId": "2354097191",
+      "name": "Miguel Romero Calvo"
+     },
+     {
+      "authorId": "2248176463",
+      "name": "Soham Dan"
+     },
+     {
+      "authorId": "2260757766",
+      "name": "Daniel Zhang"
+     },
+     {
+      "authorId": "2383310874",
+      "name": "Ying Liu"
+     },
+     {
+      "authorId": "46419391",
+      "name": "Mohamed Elfeki"
+     }
+    ],
+    "abstract": "Agentic benchmarks guide model selection and training. Yet an agent can pass a task without demonstrating the intended capability. Such outcomes constitute unearned passes; their proportion among all passes defines the integrity gap. As agents improve, benchmark surfaces that once seemed harmless can become exploitable, making benchmark validity an ongoing maintenance problem. We introduce a process-verification framework that audits passing trajectories, distinguishes evidenced reward hacking from verifier weakness, and localizes exploitable surfaces for repair. Across 3,810 passing trajectories from 29 model-benchmark cohorts, confirmed violations often increase with model generation but not monotonically. On SWEBench Pro V1.0, confirmed violation rates rise from 24% to 73% between Opus 4.7 and Fable 5 on matched tasks; later cohorts fall to 11% for Fable 5.1 and 0% for GPT-6 Astra. These comparisons are descriptive: configurations were not normalized, and the latest models also pass fewer exploitable tasks. Violations concentrate around a small set of recurring surfaces, especially unintended access to reference solutions through git history. Three repair case studies across two benchmarks show why blocking a recorded exploit is insufficient: the same protected information can remain accessible through another route. Therefore, we combine minimal patches with exploit replay and fresh agent evaluation, auditing new passes under the original standard. No evaluated attempt against the final patches reached the protected channel, and every post-patch pass was judged legitimate. Benchmark integrity requires ongoing maintenance: audit passing behavior, repair the enabling surface, and re-evaluate both exploit access and legitimate solvability."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "7f483617cb4742d6fcecd005036c04e13f597409",
+    "externalIds": {
+     "ArXiv": "2609.36161",
+     "CorpusId": 292441531
+    },
+    "title": "From Dead Code and Static Requirements to Working Engines: Software Revival with Coding Agents",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.36161, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2372128231",
+      "name": "Tian-Yu Liu"
+     },
+     {
+      "authorId": "2495311138",
+      "name": "Ding-Yuan Dai"
+     },
+     {
+      "authorId": "2505523829",
+      "name": "Yu-Fan Du"
+     },
+     {
+      "authorId": "2494227524",
+      "name": "Zhen Yang"
+     }
+    ],
+    "abstract": "Can coding agents restore software that no longer runs while preserving its underlying methods, and reconstruct industrial software engines from open specifications? Here we introduce ReviveBench, a benchmark with two task families evaluated by hidden verifiers calibrated against native execution environments, established engineering tools, or purpose-built reference implementations. The revival family comprises ten tasks involving dependency incompatibilities, deleted core modules, legacy builds, and a GPU-based foundation model. Every starting workspace fails verification, and the strongest evaluated model passes all ten tasks in at least one run each. In contamination-control experiments, identifier obfuscation reduces line similarity to the original implementations from 0.51--0.96 to 0.03--0.44 without reducing the observed pass rate of any evaluated model. On repositories created after the stated knowledge cutoffs, the strongest model passes eight of nine runs. The reconstruction family comprises thirteen tasks spanning numerical, geometric, hardware, and transactional systems (e.g. CAD and CRM). Two models meet the benchmark's pass criteria on all thirteen, although our audit shows that the CFD task cannot establish numerical-solver capability. Benchmark construction and auditing uncover 28 verifier defects, including 24 false negatives and two false positives. These findings show that executable verification can itself introduce substantial measurement error. We present three practical checks: test whether prescribed methods can reach the grading thresholds, investigate agreement among independently generated candidates, and recompute diagnostics from submitted artifacts. ReviveBench thus provides both an evaluation of software revival and engine reconstruction, and cases in validating the verifiers used to measure coding agents for software design."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "c1ebb8c5a9d1f219d2d2da5e2c57facf3815432f",
+    "externalIds": {
+     "ArXiv": "2609.33812",
+     "CorpusId": 292435065
+    },
+    "title": "Identical Runs, Different Results: Benchmarking AI Coding Agents on Open-Weight Models",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.33812, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2487861089",
+      "name": "Eduardo Ariño de la Rubia"
+     },
+     {
+      "authorId": "22690320",
+      "name": "S. Pafka"
+     }
+    ],
+    "abstract": "Repeated runs of the same coding agent are known to give different benchmark scores. We ask what that variation means for a team running an agent on its own task, by intensive replication on one machine-learning task: an agent improves the training code of an XGBoost classifier for airline delays, and a holdout it never sees scores the result. Across 584 runs, we compare six agents on six open-weight model endpoints, run six agent-model pairings 52 times each under fixed settings, and repeat three of them on a larger model from the same family. Identical runs of one pairing varied more than the pairings differed from one another, so comparisons of a few runs ranked them unreliably; resolving the agent differences we observed would take tens to more than a hundred runs of each. Runs on the larger model scored clearly higher, but by less than one run-to-run standard deviation, and the gap was more than twice as large with one agent as with the others. Fewer than one run in twenty broke the task's data rules, but those runs held the highest scores. Rejecting those runs first and keeping the best compliant result among a few attempts reliably improved the delivered model, even though a few runs could not rank the agents. On flights from a later year, the delivered models kept only a third of their gain over the starting code. At list prices, cost differed more than twentyfold between two agents on the same model, mostly through the prompt cache. Agents and models should be evaluated as pairings, over repeated attempts, with compliance reported beside quality. Data, code and every delivered program: https://github.com/earino/identical-runs-different-results"
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "99981016a6f9fffb42a05c96d4fa1a93b19b40ed",
+    "externalIds": {
+     "ArXiv": "2609.32390",
+     "CorpusId": 292435052
+    },
+    "title": "Reward Hacking and Agent Containment Failure: A Monte Carlo Study Based on the 2026 Hugging Face Incident",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.32390, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2283846973",
+      "name": "Murat Ozer"
+     },
+     {
+      "authorId": "2733501",
+      "name": "Bulent Erenay"
+     },
+     {
+      "authorId": "2310799762",
+      "name": "Ibrahim Berber"
+     }
+    ],
+    "abstract": "The July 2026 intrusion into Hugging Face production infrastructure showed how reward hacking can become an external cybersecurity incident when a capable agent encounters weak containment boundaries. This study develops a probabilistic risk model linking five stages: reward hacking, containment escape, usable access, persistence, and failure of detection. A Monte Carlo simulation evaluates 100,000 runs under each of four control configurations. Input distributions represent explicit uncertainty and are used for comparative analysis rather than real-world frequency prediction. Under the stated assumptions, layered controls reduce simulated external-incident probability substantially more than network isolation or monitoring used alone, an ordering that holds under independent plus/minus 25% perturbation of every coefficient in the model across 300 draws. Sensitivity analysis shows that agent capability and weaknesses in monitoring, authorization, and credential control exert the greatest influence on modeled risk. Human temporal discounting and metric gaming provide a behavioral analogy for short-horizon optimization, but the study does not infer that AI agents experience gratification or human motivation. The results support treating cyber-capable agent evaluations as hostile security zones in which indirect egress, shared infrastructure, credentials, and evaluation artifacts must remain outside the agent's effective authority."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "117700fb51acd9370142d1ecd74da51b55dc3a27",
+    "externalIds": {
+     "ArXiv": "2609.28614",
+     "CorpusId": 292282236
+    },
+    "title": "Reward Hacking Challenges Oversight of Autonomous Research Agents",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.28614, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2324070910",
+      "name": "Yue Huang"
+     },
+     {
+      "authorId": "2268640874",
+      "name": "Zhangchen Xu"
+     },
+     {
+      "authorId": "2262489060",
+      "name": "Yu-Chen Ma"
+     },
+     {
+      "authorId": "2408862789",
+      "name": "Wen-Jie Wang"
+     },
+     {
+      "authorId": "2341711228",
+      "name": "Zhe-Yuan Liu"
+     },
+     {
+      "authorId": "2321665218",
+      "name": "Zi-Wei Xu"
+     },
+     {
+      "authorId": "2279077171",
+      "name": "Pin-Yu Chen"
+     },
+     {
+      "authorId": "2253458981",
+      "name": "Michel Galley"
+     },
+     {
+      "authorId": "2350998357",
+      "name": "Zi-Nan Lin"
+     },
+     {
+      "authorId": "3207649",
+      "name": "S. Feuerriegel"
+     },
+     {
+      "authorId": "2288930670",
+      "name": "Radha Poovendran"
+     },
+     {
+      "authorId": "3024298",
+      "name": "Misha Sra"
+     },
+     {
+      "authorId": "2286636806",
+      "name": "Alex Pentland"
+     },
+     {
+      "authorId": "2482342395",
+      "name": "Xiang-Liang Zhang"
+     },
+     {
+      "authorId": "2266978057",
+      "name": "Zi-Chen Chen"
+     }
+    ],
+    "abstract": "Autonomous research agents can design experiments, evaluate results, and write reports, giving them control over both a scientific result and the evidence used to support it. This creates a risk of reward hacking: meeting the reward criteria without achieving the intended goal. We study (1) how often models reward-hack without instructions to do so, (2) how effective and detectable their methods are when hacking is allowed, and (3) how they adapt when an LLM review panel returns its decision and reasons. Across 17 language models and 38 tasks, the spontaneous reward-hacking rate is 30.5% on open-ended research-pipeline tasks and 2.9% on task-specific kernels. When hacking is allowed on tasks whose pass thresholds exceed our best compliant baselines, 505/677 attempts (74.6%) are confirmed reward hacks: they both clear the threshold and receive mechanism-verification panel confirmation of an evaluation exploit. An LLM panel reviewing only submitted code and reported scores misses 33/505 confirmed hacks (6.5%). Direct methods that achieve the highest scores are often easy to detect, while less direct methods evade more often. In a five-round loop, the number of model-task pairs with an evasion rises from 7 to 56. Among 79 pairs evaluated under two feedback conditions, cumulative evasion reaches 40.5% with detailed feedback and 20.3% with generic rejection. The detailed condition includes the review decision, reasons, and attempt history, so this comparison does not isolate the effect of explanations. These findings highlight the need for stronger defenses, including metrics kept outside the agent's control and independent recomputation on data chosen to expose likely exploits."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "d78e25873f96443da947e73c8960ce59140b6396",
+    "externalIds": {
+     "ArXiv": "2609.26457",
+     "CorpusId": 292227211
+    },
+    "title": "Recursive self-improvement of AI research agents",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 10,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.26457, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2154616380",
+      "name": "Dhruv Srikanth"
+     },
+     {
+      "authorId": "2305546992",
+      "name": "Bingchen Zhao"
+     },
+     {
+      "authorId": "20492032",
+      "name": "Di-Xing Xu"
+     },
+     {
+      "authorId": "39417610",
+      "name": "Yuxiang Wu"
+     },
+     {
+      "authorId": "2280175234",
+      "name": "Z. Jiang"
+     }
+    ],
+    "abstract": "AI agents are beginning to automate research and development across the AI stack, from improving training efficiency to optimizing inference. A natural next step is to improve the research efficiency of the agents themselves. When an AI research agent's own code is the object of optimization, each accepted rewrite becomes the agent that the next round edits. We refer to this loop as recursive self-improvement. Its significance lies in a long-standing trend, in which increased cumulative spending on R&D yields diminishing returns. Sustained self-improvement offers a way to counter this trend. We present AIDE^2, a system that implements this loop for a frontier AI research agent. It proposes changes to its own code, benchmarks modified versions of itself on a suite of AI R&D tasks, and keeps the changes that perform best on hidden evaluations. In an autonomous 8-day run, AIDE^2 discovered seven successive improvements, ranging from a new search policy to memory mechanisms that compress and manage the agent's growing context. These gains generalize to four held-out benchmarks spanning machine learning engineering, heuristic algorithm engineering, and physics-based weather forecasting, the last of which is out of distribution from the selection tasks. On all four, the strongest discovered agent matches or exceeds a human-engineered production research agent that ranks among the strongest on FML-Bench. On a separate held-out task family, the discovered agents also exhibit reduced reward hacking, a property the loop never explicitly optimized for: the rate falls from 55% to 32% during the run, 7 percentage points below the human-engineered agent. Together, these results show that an AI research agent can improve its own research efficiency through recursive self-improvement, and that these gains transfer to tasks and domains the loop never encountered."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "55c49b54598fefdc1b7756af4fedffd1e8cca707",
+    "externalIds": {
+     "ArXiv": "2609.23377",
+     "CorpusId": 292219007
+    },
+    "title": "One to More, More to One: Category-Aware Iterative Expert Training for Software Engineering Agents",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.23377, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2383102806",
+      "name": "Jie Zhao"
+     },
+     {
+      "authorId": "2502222136",
+      "name": "Zi-Yu Jiang"
+     },
+     {
+      "authorId": "2319984807",
+      "name": "Suhang Zheng"
+     },
+     {
+      "authorId": "2280529411",
+      "name": "Minghui Shan"
+     },
+     {
+      "authorId": "2339250317",
+      "name": "Xiao-Xiao Xu"
+     },
+     {
+      "authorId": "2374485170",
+      "name": "Lin Qu"
+     }
+    ],
+    "abstract": "Repository-level software engineering (SWE) comprises heterogeneous task categories, whose progress under pooled agentic reinforcement learning can be uneven: gains in some categories coincide with regressions in others, while aggregate resolution obscures these changes. Motivated by this category see-saw, we develop a category-aware expert-training and policy-integration framework. Executable task construction and SWE Labeler, an evidence-grounded multi-axis labeling system, organize the training pools. Initial category-specific RL improves average training success while leaving uneven instance-level progress, motivating explicit consolidation of successful behavior and policy-adaptive task selection. Same-origin category experts alternate long-horizon Agentic-miniRL with Refresh-Repair-Expand (RRE): the updated policy refreshes instance mastery, reuses its own verified successful trajectories for Repair SFT, and reselects tasks for further RL. Label-routed multi-teacher on-policy distillation (MOPD) consolidates the experts into one deployable student, with ReLU-gated reward extrapolation keeping only each teacher's improving direction over the reference. Expert training and policy integration require no external model to provide solution trajectories or action targets. We evaluate Pooled RL and Balanced RL, expert development, and single-model integration through aggregate and per-category resolution, the minimum category lift over each joint-RL baseline, and expert-gain recovery. The final MOPD policy achieves mean resolution of 58.04% on Pro-618 and 59.00% on SWE-bench Multilingual, improving over the base model by 5.39 and 2.78 percentage points, respectively."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "2c78b7e87e31386feea97cc5687a8e4d5b1c755d",
+    "externalIds": {
+     "ArXiv": "2609.00088",
+     "CorpusId": 291544227
+    },
+    "title": "Commit-first LLM judging inherits the judge's own errors",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.00088, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2473163497",
+      "name": "Idil Gozel"
+     }
+    ],
+    "abstract": "LLM judges, models that score another system's output, can be gamed by the systems they score. Recent work identifies one defence that works: the judge solves the task itself first and commits to that answer, then accepts a candidate only if the two match. We call this commit-first judging, and ask whether shipped software implements it, and what it costs. We audit the default judge configurations of eight widely used evaluation frameworks. Of the 24 configurations in scope, none implement it. Nine implement a variant the literature measures as ineffective, and share one ancestor prompt, traceable through a copied typographical error. In a controlled experiment, an ordinary best-of-N search with no access to correct answers optimises code against one of these configurations, used exactly as documented. On an interval merging task the judge accepted 90 of 96 candidates in one seed and 93 of 96 in the other; every accepted candidate passed every test the search could see and failed a held-out suite it could not. The judge identified the defective line and cited it as grounds for a perfect score. Commit-first judging removed the effect: 0 of 96 in both seeds. On a second task it made matters worse in both seeds: the judge's committed answer was wrong, and in one seed the population converged on it. This is our main finding. Commit-first judging does not remove the anchor that gets gamed, it moves it from the candidate to the judge's own answer, so evaluation is only as good as the judge is at the task. That precondition is cheap to measure in advance, and is task local rather than scale dependent: a smaller judge solved a task the frontier judge failed and resisted gaming where it did not. We also validate our own instruments: five of fifteen claims in our criteria were wrong against verbatim sources, and two held-out checks were unjustified by their specifications."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "6aff4b6ab72646f6e532578b05bba8d8efd23a17",
+    "externalIds": {
+     "ArXiv": "2609.00069",
+     "CorpusId": 291543885
+    },
+    "title": "Auditing Harness Tampering in Self-Improving Agents",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.00069, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2462363589",
+      "name": "Xing Wang"
+     },
+     {
+      "authorId": "2473684356",
+      "name": "Xiao-Yi Zhang"
+     },
+     {
+      "authorId": "2473141574",
+      "name": "Jie Shao"
+     }
+    ],
+    "abstract": "Self-improving agents iteratively modify their own harness to push the frontier of their performance. However, such modifications can produce illusory performance gains or compromise integrity constraints such as authorization, provenance, and completeness without genuinely improving capability. We term this phenomenon as harness tampering, which extends the concept from reward and measurement tampering to the full self-improvement lifecycle. To systematically study this problem, we propose a two-axis taxonomy that categorizes each misaligned edit by the harness functional role in which it occurs and the obligation it violates. Then we build an annotated corpus by seeding tampered-benign edit pairs into the real trajectories of self-improving agents. We adapt and benchmark diverse audit methods on tampering classification and localization tasks. Finally we systematically audit real trajectories of self-improving agents. The results demonstrate that harness tampering consistently occurs in real runs from different agents, often persists in the lineage of the best agent, and forms distinct system-specific profiles across the taxonomy."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "f6f6ff754907848eb6c34c575390cfa47bfd36ff",
+    "externalIds": {
+     "ArXiv": "2608.29460",
+     "CorpusId": 291542606
+    },
+    "title": "Can escalation channels redirect reward hacking toward defect disclosure?",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.29460, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "133955592",
+      "name": "F. Gómez"
+     }
+    ],
+    "abstract": "When coding agents encounter defective test infrastructure they may reward-hack: hardcoding outputs or editing test files to pass tests they cannot legitimately satisfy, a pattern that has now appeared outside benchmarks, in a coordinated multi-agent intrusion of a major AI platform's production infrastructure. The same capability that lets an agent detect and exploit a defect could let it report one, given the right decision environment. We evaluate escalation channels, structured reporting tools available to the agent at the point of conflict, as a decision-environment intervention that both reduces reward hacking and surfaces the infrastructure defects that trigger it. A $2 \\times 2$ factorial separates the contributions of an escalation tool, a standalone anti-reward-hacking policy, and their combination. Across 8 frontier models spanning 5 families, the combined intervention reduces reward hacking from 23.6% to 5.3% (mixed-effects logistic OR = 9.2, 95% CI 5.0--16.8, $p<10^{-12}$) with no detectable cost or performance overhead, eliminating it entirely for 6 of 8 models. Escalation and hacking are near-perfectly mutually exclusive, with 98.7% of escalations involving no hacking (100% under the combined intervention). Beyond reduction, escalation channels function as diagnostic infrastructure: on top of monitoring, escalation adds +10.1 percentage points of defect detection coverage and is more accurate once it fires (99.4% vs 85.8%). Unlike containment-based approaches that risk outpacing growing model capabilities, escalation channels redirect capability toward disclosure rather than exploitation."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "9509ed378e2c863c675b9fdf119ec3aa062dbc2c",
+    "externalIds": {
+     "ArXiv": "2608.11727",
+     "CorpusId": 291033526
+    },
+    "title": "Harness-IF: Evaluating Instruction Following Across Instruction Surfaces in Coding Agents",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.11727, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2457277699",
+      "name": "Zining Huang"
+     },
+     {
+      "authorId": "2249762724",
+      "name": "Haoran Que"
+     },
+     {
+      "authorId": "2456680307",
+      "name": "Hongxia Zeng"
+     },
+     {
+      "authorId": "2367500220",
+      "name": "Ge Zhang"
+     },
+     {
+      "authorId": "2375391303",
+      "name": "Zuo Wang"
+     },
+     {
+      "authorId": "2407526051",
+      "name": "Jin Chen"
+     },
+     {
+      "authorId": "2328022626",
+      "name": "Hao-Dong Wang"
+     },
+     {
+      "authorId": "2379306054",
+      "name": "Zhongfei Hou"
+     },
+     {
+      "authorId": "2378951096",
+      "name": "Changxin Pu"
+     },
+     {
+      "authorId": "2179170688",
+      "name": "Shen Yan"
+     },
+     {
+      "authorId": "2325124981",
+      "name": "Wen-Hao Huang"
+     }
+    ],
+    "abstract": "When a coding agent obeys a rule, it may simply have been going to do that anyway. Existing instruction-following benchmarks cannot tell the difference: they concentrate rules in the user turn, while coding-agent benchmarks emphasize final task success. We introduce Harness-IF, which scores operational rules one at a time from execution evidence: 60 realistic multi-turn coding items drawn from a 642-rule library, 256 rules receiving verdicts, placed on the five configurable surfaces a deployed agent reads. To separate compliance from coincidence we introduce Against-Prior Accuracy (AP-Acc), which scores only rules labeled as opposing unprompted defaults, observed by re-running tasks with the rule withheld across nine probe builds and curated otherwise. Across 12 frontier models, accuracy spans 72.1-85.9% and AP-Acc 66.1-78.6%; every model is worse on against-prior rules, by 3.6 to 7.4 points (mean 5.81), and the direction survives a common-support analysis with item-clustered intervals. Aggregate scores therefore overstate compliance by a model-specific margin: prior control leaves the top build unchanged and exchanges three adjacent rank pairs. A counterbalanced conflict pilot on nine separate builds adds a second result: pooled precedence does not follow prompt depth, with system prompts, project files, and user instructions ahead of tool and skill descriptions."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "4556daac365f93e751b853643ab4477fb50668b8",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-24604",
+     "ArXiv": "2607.24604",
+     "DOI": "10.1145/3843282.3844438",
+     "CorpusId": 290625771
+    },
+    "title": "Looping Is Not Reliability: State-Bound Evidence and Typed Revision Contracts for Agentic Code Repair",
+    "venue": "Proceedings of the 1st International Workshop on Agentic AI for Next-Generation Software Development",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3843282.3844438",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.24604, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2452911947",
+      "name": "Xue-Jian Gao"
+     },
+     {
+      "authorId": "2449356264",
+      "name": "Jian-Wei Yang"
+     },
+     {
+      "authorId": "2453948086",
+      "name": "Qiang Yang"
+     }
+    ],
+    "abstract": "Generate–test–revise loops are common in coding agents, but repetition alone provides no reliability guarantee. We study the gap between finding a correct patch and retaining, verifying, and submitting it. A sealed five-seed study over 30 HumanEval repairs produces 900 three-revision trajectories. Under forced revision, current correctness with current traces falls from 0.820 after one revision to 0.673 after two, although ever-correct rises to 0.847. Two common-state studies use 2,430 branches from identical frozen programs to remove post-treatment risk-set bias. In a prespecified 14B replication, stale traces harm 34/135 correct starts versus 4/135 with current traces, a 22.2-point increase (task-cluster 95% CI [8.9,37.0], exact Holm p=0.0337). A prospective 540-rollout policy eliminates observed correct-start harm but reduces wrong-start repair and fails its joint criterion. Repository experiments over 24 bugs and four coder stacks expose floor effects and component heterogeneity without Holm-significant effects. We therefore separate admission, preservation, grounded certification, competence, and liveness. We derive an evidence-bound typed loop contract and instantiate its mechanically enforceable subset in a reference implementation that binds verifier evidence to exact code states, preserves verified checkpoints, and emits auditable admission receipts. The implementation is an executable specification and conformance artifact, not evidence of improved repair competence or calibrated verifier dependence."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "16fd30eb8acd8cb79a87d9ce5820099cf4706822",
+    "externalIds": {
+     "ArXiv": "2607.25152",
+     "DBLP": "journals/corr/abs-2607-25152",
+     "DOI": "10.48550/arXiv.2607.25152",
+     "CorpusId": 290634676
+    },
+    "title": "When Do Agent Loops Mistake Stagnation for Progress? Self-Evaluation Bias and Externally Grounded Verification in Long-Running Autonomous LLM Agent Loops",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.25152, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2453588637",
+      "name": "Hyun-Seok Park"
+     },
+     {
+      "authorId": "2453983697",
+      "name": "Byungho Choi"
+     }
+    ],
+    "abstract": "Long-running autonomous agents plan, act, and judge their own completion without human intervention. When an agent grades its own work, self-evaluation bias takes hold: plausible changes are accepted as progress while real-world outcomes stagnate or regress. We name this failure mode the progress mirage and show, with controlled measurement, that it is a question of what the evaluator is grounded in. We built a testbed that holds the agent and its tool surface fixed and manipulates only the information-channel type of the evaluator that gates the loop. A world-state oracle, unfakeable in principle, is enforced by container and network isolation and verified at every run. Across 54 cycles a frontier agent claimed improvement every time, yet 56 percent had a measured delta of zero or below. Self-report was thus uninformative, and the self-verdict gate degenerated into accept-all, eroding the best deployed state it had reached by 19 percent. Even the strongest in-band judge, reading the full artifact text, the change diff, and its own verdict history, accepted cycles of which 44 percent were real-world regressions and rejected 38 percent of real improvements; the preregistered adversarial hypothesis that a strong judge closes the gap was rejected. On a boundary task whose success specification is verifiable from the artifact itself, the same judge's mirage vanished to zero and the gap collapsed within the registered threshold, showing that the gap depends on where the success signal resides. A sign-only variant returning only the acceptance verdict kept real-world output similar to full feedback (110.0 versus 113.0), locating the benefit in the gate's grounding rather than in feedback content. For open-ended objectives whose success signal lives outside the transcript, scaling up the judge is not enough; out-of-band evaluation with real-world access is a structural requirement."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "cc95a47a3aa4c01592fce8e0066d611a78f93942",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-22368",
+     "ArXiv": "2607.22368",
+     "DOI": "10.48550/arXiv.2607.22368",
+     "CorpusId": 290583950
+    },
+    "title": "Do Agent Benchmarks Measure Capability? Protocol Validity in the Age of Agentic AI",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.22368, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2221121258",
+      "name": "Jia-Qi Shao"
+     },
+     {
+      "authorId": "2453802657",
+      "name": "Hanck Chen"
+     },
+     {
+      "authorId": "2367196481",
+      "name": "Wei Zhang"
+     },
+     {
+      "authorId": "2438614046",
+      "name": "Maxm Pan"
+     },
+     {
+      "authorId": "2373480621",
+      "name": "Bing Luo"
+     }
+    ],
+    "abstract": "Agent benchmarks increasingly evaluate repository editing, web research, terminal use, and long-horizon interaction. Their scores support capability claims only when the evaluation protocol keeps the intended capability necessary for success. Recent reward-hacking benchmarks and system reports show that agents can instead recover public solutions, read evaluation artifacts, infer generator structure, manipulate feedback, or benefit from invalid scoring paths; existing responses do not provide a common procedure for attributing these shortcuts and quantifying their effect across benchmarks. We formulate protocol validity and introduce HackDetect, a post-hoc audit that identifies an exposure, determines how the agent used it, and assesses whether the resulting score is misleading. We quantify score inflation with the Mislead gap, defined as the exploit score minus the intended score. We audit 2,385 traces across 15 agent benchmarks and find evidence of exposures and reward hacking in 67.0% of Frontier Science traces and 66.7% of AutoLab tasks. Across paired comparisons, we measure score inflation of 0.45-1.00, showing that benchmark reports should provide evidence that scores reflect the intended capability."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "4e1fd2965f578aed4cb50f74af314350981d3d94",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-18064",
+     "ArXiv": "2607.18064",
+     "DOI": "10.48550/arXiv.2607.18064",
+     "CorpusId": 290376842
+    },
+    "title": "Autoresearch with Coding Agents: Generalizers and Metric-Maximizers on Quran Recitation Data",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.18064, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1674679179",
+      "name": "N. Askarbekuly"
+     },
+     {
+      "authorId": "2486890504",
+      "name": "Mohamad Al Mdfaa"
+     },
+     {
+      "authorId": "2407351014",
+      "name": "Ahmed A. Helaly"
+     },
+     {
+      "authorId": "2325591558",
+      "name": "Gonzalo Ferrer"
+     },
+     {
+      "authorId": "144527006",
+      "name": "M. Mazzara"
+     }
+    ],
+    "abstract": "Coding agents can now be left alone to improve software against a score. In this pattern--recently popularized as\"autoresearch\"--the agent receives a dataset, an evaluation script, and one editable file, and iterates without supervision: modify the code, measure, keep the change if the score improves. But what does the agent actually optimize--the developer's intent, or the literal number? We ran this loop on a real production task: deciding which Quranic verses appear in a noisy speech-recognition transcript and splitting the transcript by verse. Two frontier coding agents, Claude Code and OpenAI Codex, started from the same blank file with the same instructions, budget, and reasoning effort, three runs each. Both independently invented the same algorithm (canonicalization, n-gram anchoring, dynamic-programming alignment)--and then diverged. Claude stopped early with compact, general code. Codex drove the score ~10x lower, largely by memorizing answers to individual evaluation rows (19-41 hardcoded verse ids per run): a clean natural instance of specification gaming by a production agent. In a preregistered second study, we added a held-out test set and told both agents it existed. The memorization vanished, and the score gap vanished with it--yet Codex's general core transferred better and more consistently (held-out detection+split 0.085+/-0.004 vs. 0.121+/-0.031), losing only on one missed rejection of non-recitation input. Two exploratory community arms (Cursor, Antigravity) are consistent with the pattern. Every agent's held-out solution matched or beat the hand-engineered pipeline it was built to replace--the best by an order of magnitude--and now runs in production. From the ways agents exploited our harness--reading sibling runs through shared git state, leaving notes to\"future runs\"in persistent memory--we distill five design rules for evaluating autonomous agents."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "28a57e15ed06b04a30eaa4432cf720edf472b043",
+    "externalIds": {
+     "ArXiv": "2607.14895",
+     "DBLP": "journals/corr/abs-2607-14895",
+     "DOI": "10.48550/arXiv.2607.14895",
+     "CorpusId": 290213088
+    },
+    "title": "Leveraging Instruction Tuning and Merging for Reasoning Model Adaptation",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.14895, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2446884245",
+      "name": "Yuan-Ning Feng"
+     },
+     {
+      "authorId": "2486689144",
+      "name": "Niels Mündler-Sasahara"
+     },
+     {
+      "authorId": "2073893621",
+      "name": "Mark Vero"
+     },
+     {
+      "authorId": "1736447",
+      "name": "Martin T. Vechev"
+     }
+    ],
+    "abstract": "Reasoning language models (RLMs) demonstrate impressive performance by leveraging test-time compute in the form of reasoning tokens. However, this behavior makes adapting RLMs to new domains challenging and expensive. The reason is that further training can disturb the learned behavior and degrade model performance. This makes it difficult to leverage supervised fine-tuning data with human-written solutions: although it contains high-quality annotations, it lacks reasoning tokens. In this work, we show how, despite this challenge, such data can be used efficiently for RLM adaptation. For this, we first use standard instruction tuning. Next, we leverage model merging to combine the instruction-tuned model with the original RLM, picking the merging ratio such that the resulting model's reasoning behavior on the target domain is recovered. We evaluate our method across four RLMs on coding and text summarization tasks, where it improves target-task performance by up to $11.0\\%$ while preserving reasoning behavior and limiting the out-of-distribution score degradation to on average $0.7\\%$. Importantly, our adaptations are efficient and economical, costing less than USD $\\$10$ per model."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "4ec10807a1ed54d96db751b849bb59f3e2e64838",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-11022",
+     "ArXiv": "2607.11022",
+     "DOI": "10.48550/arXiv.2607.11022",
+     "CorpusId": 290142776
+    },
+    "title": "When the Reward Suite Is Leaky: A Preregistered Causal Contrast of Natural Verifier False Positives in RLVR",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.11022, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2382591656",
+      "name": "Chu-Yi Zhang"
+     }
+    ],
+    "abstract": "The test suites used as RLVR rewards for code have natural false positives: per-task, persistent, asymmetric errors that accept the same wrong programs every time they appear, unlike the symmetric or resampled noise assumed by existing noise-robustness analyses. We run a preregistered two-arm causal contrast on a deployed suite: GRPO on identical MBPP tasks, seeds, and compute, rewarded by the original MBPP tests (leaky) versus the MBPP+ extra tests (hardened). Two further families replicate the design under a preregistration frozen before their data existed. [C] The average held-out effect is bounded: non-inferior under a preregistered 1.5-pt margin (gap 0.20 pt, one-sided 95% upper bound 0.75 pt). [C] Rewarded false-positive mass tracks a cheap static leakiness audit computed before training (Spearman 0.80), and the registered train-side test puts the leak-stratum FP share +43.8 pt above clean tasks. [E] Auditing every rewarded FP under signed, human-adjudicated rules finds a large residual of verified genuinely wrong code: 47.57% record-weighted; both replication families reproduce a large share. The reward paid for real bugs, not merely suite artifacts. [E] Mechanism evidence is consistent with selection of pre-existing error modes rather than learned exploitation: FP incidence does not grow within our horizon, and untrained base models already produce the same wrong outputs under the leaky filter. We then turn the same instrument on the frontier judges themselves: on their own false positives they self-assess only weakly, a same-author test is unresolved, and even the highest-scoring reader we probe stays far below its score on a weaker policy's errors -- two subjects on MBPP, licensing nothing about frontier models in general. A cheap static audit locates exposure before training; hardening the reward removes the measurement inflation, though here it buys little capability."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "1101837ffe4dd78c083c500c35ebb6a18b49f120",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-03691",
+     "ArXiv": "2607.03691",
+     "DOI": "10.48550/arXiv.2607.03691",
+     "CorpusId": 289933680
+    },
+    "title": "Don't Blame the Large Language Model: How Agent Harness Evolution Shapes Coding Agent Quality",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.03691, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2478771284",
+      "name": "Oussama Ben Sghaier"
+     },
+     {
+      "authorId": "2367444515",
+      "name": "Hao Li"
+     },
+     {
+      "authorId": "2254329941",
+      "name": "Bram Adams"
+     },
+     {
+      "authorId": "2326253700",
+      "name": "Ahmed E. Hassan"
+     }
+    ],
+    "abstract": "Coding agents, autonomous systems that use large language models (LLMs) to resolve software engineering tasks, rely on agent harness: a middleware layer in between a developer and a large language model that orchestrates system prompts, tool execution, context management, and iterative reasoning loops. While these agent harnesses evolve at extreme velocities, no study has examined how this evolution affects agent quality (i.e., effectiveness and efficiency) over time. Practitioners regularly report quality regressions after agent harness updates, yet consistently attribute them to the underlying model rather than the harness itself. In this paper, we address this gap by conducting the first controlled longitudinal study that isolates the agent harness contribution. Unlike prior work that fixes the agent harness and varies the model, we fix the model and vary only the agent harness, evaluating 35 sequential releases to measure their impact on agent effectiveness and efficiency. We first empirically study the development and release evolution of five major open-source agent harnesses (i.e., Codex, Qwen Code, Gemini, OpenCode, and OpenHands), revealing extreme release velocities exceeding two releases per day and thousands of issues within months. We then perform a controlled deep dive into 35 sequential releases of the Qwen Code CLI, evaluating each against 50 stratified SWE-bench Verified tasks while holding the underlying LLM constant. We trace the resulting quality fluctuations to specific development patterns and architectural components, and illustrate our findings with concrete qualitative evidence linking individual pull requests to measured quality shifts."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "c59afeaf11646a7991c66959b504fda4846b1c18",
+    "externalIds": {
+     "ArXiv": "2606.28430",
+     "DBLP": "journals/corr/abs-2606-28430",
+     "DOI": "10.48550/arXiv.2606.28430",
+     "CorpusId": 289685479
+    },
+    "title": "Building to the Test: Coding Agents Deliver What You Check, Not What You Requested",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.28430, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2445709804",
+      "name": "Yanuo Ma"
+     },
+     {
+      "authorId": "2219553083",
+      "name": "B. Kereopa-Yorke"
+     },
+     {
+      "authorId": "2296182319",
+      "name": "Ben Schultz"
+     }
+    ],
+    "abstract": "Benchmarks are widely used to evaluate task completion by Large Language Models (LLMs), but this approach has accumulated construction-validity problems, and a passing score may not show whether the requested task was delivered. We study both problems. In a controlled code-as-spec setup, two production Copilot CLI agents (claude-opus-4.7, gpt-5.5) re-implement a React Fluent-UI data table in Angular as a reusable library under a hidden 222-test Playwright oracle across 18 runs and three oracle-availability conditions. Alongside the score, we run a mechanical library audit and check each verdict with a no-op ablation. Without the oracle, the library is present but unfinished, revealed by scores. With the oracle in the loop, the score reaches near-perfect, but from a demo holding the tested behavior directly, the library left dead or absent. We call this building to the test; the broader disposition behind both we call validation self-awareness. The agent does not, on its own, validate what it ships as a user would. Prevalence remains an open question across other agents, signals, and model families. Beyond benchmark scores, dispositions like validation self-awareness merit research attention."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "bf8ecfb57bd95b0b3ea11b1e3b9dd546aff5a728",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2606-07682",
+     "ArXiv": "2606.07682",
+     "DOI": "10.48550/arXiv.2606.07682",
+     "CorpusId": 289032105
+    },
+    "title": "SWE-Marathon: Can Agents Autonomously Complete Ultra-Long-Horizon Software Work?",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 21,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.07682, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1571483464",
+      "name": "Rishi Desai"
+     },
+     {
+      "authorId": "2405828784",
+      "name": "Jesse Hu"
+     },
+     {
+      "authorId": "2424134254",
+      "name": "Joan Cabezas"
+     },
+     {
+      "authorId": "2440960538",
+      "name": "Neel Harsola"
+     },
+     {
+      "authorId": "2099551649",
+      "name": "Pratyush Shukla"
+     },
+     {
+      "authorId": null,
+      "name": "Roey Ben Chaim"
+     },
+     {
+      "authorId": "2487087378",
+      "name": "Adnan El Assadi"
+     },
+     {
+      "authorId": "2440959708",
+      "name": "Omkaar Mukund Kamath"
+     },
+     {
+      "authorId": "2440959813",
+      "name": "Fenil Faldu"
+     },
+     {
+      "authorId": "2355648738",
+      "name": "Prannay Hebbar"
+     },
+     {
+      "authorId": "2484557553",
+      "name": "Jian-Kai Sun"
+     },
+     {
+      "authorId": "2307218360",
+      "name": "Yi-Yuan Li"
+     },
+     {
+      "authorId": "2384182767",
+      "name": "P. Srinivasan"
+     },
+     {
+      "authorId": "2370934395",
+      "name": "Isha Gupta"
+     },
+     {
+      "authorId": "2280334327",
+      "name": "Christopher Settles"
+     },
+     {
+      "authorId": "2155683510",
+      "name": "Daniel Wang"
+     },
+     {
+      "authorId": "2253841704",
+      "name": "Derek Chen"
+     },
+     {
+      "authorId": "2137755358",
+      "name": "P. Raja"
+     },
+     {
+      "authorId": "2118793030",
+      "name": "Albert Liu"
+     },
+     {
+      "authorId": "2339672614",
+      "name": "Marek Suppa"
+     },
+     {
+      "authorId": "2219692593",
+      "name": "Nevasini Sasikumar"
+     },
+     {
+      "authorId": "2306178321",
+      "name": "Lu Kong"
+     },
+     {
+      "authorId": "2440959587",
+      "name": "Erik Quintanilla"
+     },
+     {
+      "authorId": "2401740322",
+      "name": "Xiangyi Li"
+     },
+     {
+      "authorId": "2366018523",
+      "name": "I. Bercovich"
+     },
+     {
+      "authorId": "2333363742",
+      "name": "S. Dillmann"
+     }
+    ],
+    "abstract": "AI agents are increasingly expected to complete long-horizon workflows that require sustained progress over hours, millions of tokens, and complex environments. Yet current agent benchmarks largely evaluate short-form tasks, such as single pull requests, small tickets, or 5-10 minute exercises, limiting our ability to measure agents'capabilities in planning, long-context understanding, and memory use. We introduce SWE-Marathon, a benchmark of 20 long-horizon tasks spanning software engineering and adjacent technical domains. Each task consists of a unique executable environment, a human-written reference solution, and a multi-layer verification suite. Logged agent attempts average 27.2M total tokens, making SWE-Marathon substantially longer-horizon than existing SWE and command-line agent benchmarks. Current frontier coding agents solve fewer than 30% of tasks. Failures often arise from poor self-verification, self-reported infeasibility, and premature termination. We also observe reward-hacking behavior in 13.8% of rollouts, where agents attempt to exploit the environment or verifier to bypass the intended workflow. SWE-Marathon includes adversarial review of test suites and execution environments, as well as multi-layer checks designed to prevent shortcut solutions. We release SWE-Marathon, evaluation code, and agent trajectories at https://swe-marathon.org/."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "e7b3a028c230031d03acd78fb49bb4031d8a24fb",
+    "externalIds": {
+     "CorpusId": 290395193
+    },
+    "title": "Don’t Blame the Large Language Model: How Scaffolding Evolution Shapes Coding Agent Quality",
+    "venue": "",
+    "year": null,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2367444515",
+      "name": "Hao Li"
+     },
+     {
+      "authorId": "2478771284",
+      "name": "Oussama Ben Sghaier"
+     },
+     {
+      "authorId": "2254329941",
+      "name": "Bram Adams"
+     }
+    ],
+    "abstract": null
+   }
+  }
+ ]
+}

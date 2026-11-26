@@ -1,0 +1,9 @@
+[FAIL] alignment: invalid alignment should return NULL
+[FAIL] overlap_and_content: realloc lost preserved bytes
+[FAIL] realloc_semantics: OOM realloc should fail
+[PASS] free_and_coalesce
+[PASS] oom_and_reuse
+[FAIL] aligned_lifecycle: live block content corrupted
+[FAIL] edge_cases: malloc(0) should return NULL
+5 HIDDEN TEST(S) FAILED
+

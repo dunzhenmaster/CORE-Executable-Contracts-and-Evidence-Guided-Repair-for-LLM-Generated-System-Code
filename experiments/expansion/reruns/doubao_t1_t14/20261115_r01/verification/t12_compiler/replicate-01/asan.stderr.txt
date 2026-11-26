@@ -1,0 +1,1 @@
+/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t12_compiler/replicate-01/as.c:369:43: runtime error: member access within null pointer of type 'struct as_error'

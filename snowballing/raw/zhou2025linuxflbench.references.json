@@ -1,0 +1,1390 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "https://aclanthology.org/2026.acl-long.862.pdf",
+   "status": "HYBRID",
+   "license": "CCBY",
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.19489, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "Taming System Complexity: Demystifying Software Engineering Agents in Diagnosing Linux Kernel Faults",
+  "authors": [
+   {
+    "authorId": "2296659524",
+    "name": "Zhen-Hao Zhou"
+   },
+   {
+    "authorId": "2298400388",
+    "name": "Zhuo-Cheng Huang"
+   },
+   {
+    "authorId": "2510267152",
+    "name": "Yi-Ke He"
+   },
+   {
+    "authorId": "2348700362",
+    "name": "Chong Wang"
+   },
+   {
+    "authorId": "2363490068",
+    "name": "Jia-Jun Wang"
+   },
+   {
+    "authorId": "1390683122",
+    "name": "Yi-Jian Wu"
+   },
+   {
+    "authorId": "2326640942",
+    "name": "Xin Peng"
+   },
+   {
+    "authorId": "2265400203",
+    "name": "Yiling Lou"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "431b9e03d31a98ed424c5e4b2e3a5e5d570be96b",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2502-12115",
+     "ArXiv": "2502.12115",
+     "DOI": "10.48550/arXiv.2502.12115",
+     "CorpusId": 276421817
+    },
+    "title": "SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?",
+    "venue": "International Conference on Machine Learning",
+    "year": 2025,
+    "citationCount": 127,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.12115, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2328088976",
+      "name": "Samuel Miserendino"
+     },
+     {
+      "authorId": "2328092228",
+      "name": "Michele Wang"
+     },
+     {
+      "authorId": "90169542",
+      "name": "Tejal Patwardhan"
+     },
+     {
+      "authorId": "2151087994",
+      "name": "Johannes Heidecke"
+     }
+    ],
+    "abstract": "We introduce SWE-Lancer, a benchmark of over 1,400 freelance software engineering tasks from Upwork, valued at \\$1 million USD total in real-world payouts. SWE-Lancer encompasses both independent engineering tasks--ranging from \\$50 bug fixes to \\$32,000 feature implementations--and managerial tasks, where models choose between technical implementation proposals. Independent tasks are graded with end-to-end tests triple-verified by experienced software engineers, while managerial decisions are assessed against the choices of the original hired engineering managers. We evaluate model performance and find that frontier models are still unable to solve the majority of tasks. To facilitate future research, we open-source a unified Docker image and a public evaluation split, SWE-Lancer Diamond (https://github.com/openai/SWELancer-Benchmark). By mapping model performance to monetary value, we hope SWE-Lancer enables greater research into the economic impact of AI model development."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "335589d44ca3067758822d84f83f7d3e194cb61e",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2409-02977",
+     "ArXiv": "2409.02977",
+     "DOI": "10.48550/arXiv.2409.02977",
+     "CorpusId": 272423732
+    },
+    "title": "Large Language Model-Based Agents for Software Engineering: A Survey",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2024,
+    "citationCount": 293,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2409.02977, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2226464443",
+      "name": "Jun-Wei Liu"
+     },
+     {
+      "authorId": "2296494155",
+      "name": "Kai-Xin Wang"
+     },
+     {
+      "authorId": "2116664540",
+      "name": "Yi-Xuan Chen"
+     },
+     {
+      "authorId": "2216694669",
+      "name": "Xin Peng"
+     },
+     {
+      "authorId": "2294925865",
+      "name": "Zhen-Peng Chen"
+     },
+     {
+      "authorId": "2268851903",
+      "name": "Lingming Zhang"
+     },
+     {
+      "authorId": "2265400203",
+      "name": "Yiling Lou"
+     }
+    ],
+    "abstract": "The recent advance in Large Language Models (LLMs) has shaped a new paradigm of AI agents, i.e., LLM-based agents. Compared to standalone LLMs, LLM-based agents substantially extend the versatility and expertise of LLMs by enhancing LLMs with the capabilities of perceiving and utilizing external resources and tools. To date, LLM-based agents have been applied and shown remarkable effectiveness in Software Engineering (SE). The synergy between multiple agents and human interaction brings further promise in tackling complex real-world SE problems. In this work, we present a comprehensive and systematic survey on LLM-based agents for SE. We collect 124 papers and categorize them from two perspectives, i.e., the SE and agent perspectives. In addition, we discuss open challenges and future directions in this critical domain. The repository of this survey is at https://github.com/FudanSELab/Agent4SE-Paper-List."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1f45dfdb7e2cf24c03c183ff878f7868130083f5",
+    "externalIds": {
+     "ArXiv": "2407.03618",
+     "DBLP": "journals/corr/abs-2407-03618",
+     "CorpusId": 271038831
+    },
+    "title": "BM25S: Orders of magnitude faster lexical search via eager sparse scoring",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 138,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.03618, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "50085049",
+      "name": "Xing Han Lù"
+     }
+    ],
+    "abstract": "We introduce BM25S, an efficient Python-based implementation of BM25 that only depends on Numpy and Scipy. BM25S achieves up to a 500x speedup compared to the most popular Python-based framework by eagerly computing BM25 scores during indexing and storing them into sparse matrices. It also achieves considerable speedups compared to highly optimized Java-based implementations, which are used by popular commercial products. Finally, BM25S reproduces the exact implementation of five BM25 variants based on Kamphuis et al. (2020) by extending eager scoring to non-sparse variants using a novel score shifting method. The code can be found at https://github.com/xhluca/bm25s"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8754b267a27c4d0510ac21778730eb5af893a898",
+    "externalIds": {
+     "ArXiv": "2407.02680",
+     "DBLP": "journals/corr/abs-2407-02680",
+     "DOI": "10.48550/arXiv.2407.02680",
+     "CorpusId": 270924334
+    },
+    "title": "KGym: A Platform and Dataset to Benchmark Large Language Models on Linux Kernel Crash Resolution",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 26,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.02680, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309870683",
+      "name": "Chenxi Huang"
+     },
+     {
+      "authorId": "2866615",
+      "name": "Franjo Ivancic"
+     },
+     {
+      "authorId": "2251299356",
+      "name": "Petros Maniatis"
+     },
+     {
+      "authorId": "2309480179",
+      "name": "Alex Mathai"
+     },
+     {
+      "authorId": "133639142",
+      "name": "A. Nogikh"
+     },
+     {
+      "authorId": "2258712674",
+      "name": "Baishakhi Ray"
+     },
+     {
+      "authorId": "2304513119",
+      "name": "Jun-Feng Yang"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) are consistently improving at increasingly realistic software engineering (SE) tasks. In real-world software stacks, significant SE effort is spent developing foundational system software like the Linux kernel. Unlike application-level software, a systems codebase like Linux is multilingual (low-level C/Assembly/Bash/Rust); gigantic (>20 million lines); critical (impacting billions of devices worldwide), and highly concurrent (involving complex multi-threading). To evaluate if ML models are useful while developing such large-scale systems-level software, we introduce kGym (a platform) and kBench (a dataset). The kGym platform provides a SE environment for large-scale experiments on the Linux kernel, including compiling and running kernels in parallel across several virtual machines, detecting operations and crashes, inspecting logs, and querying and patching the code base. We use kGym to facilitate evaluation on kBench, a crash resolution benchmark drawn from real-world Linux kernel bugs. An example bug in kBench contains crashing stack traces, a bug-reproducer file, a developer-written fix, and other associated data. To understand current performance, we conduct baseline experiments by prompting LLMs to resolve Linux kernel crashes. Our initial evaluations reveal that the best performing LLM achieves 0.72% and 5.38% in the unassisted and assisted (i.e., buggy files disclosed to the model) settings, respectively. These results highlight the need for further research to enhance model performance in SE tasks. Improving performance on kBench requires models to master new learning skills, including understanding the cause of crashes and repairing faults, writing memory-safe and hardware-aware code, and understanding concurrency. As a result, this work opens up multiple avenues of research at the intersection of machine learning and systems software."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1c3c531fc0fbe79f97f367ed3648de8467caeeaa",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2405-15793",
+     "ArXiv": "2405.15793",
+     "DOI": "10.48550/arXiv.2405.15793",
+     "CorpusId": 270063685
+    },
+    "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 2195,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.15793, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "71565033",
+      "name": "Kilian Adriano Lieret"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     }
+    ],
+    "abstract": "Language model (LM) agents are increasingly being used to automate complicated tasks in digital environments. Just as humans benefit from powerful software applications, such as integrated development environments, for complex tasks like software engineering, we posit that LM agents represent a new category of end users with their own needs and abilities, and would benefit from specially-built interfaces to the software they use. We investigate how interface design affects the performance of language model agents. As a result of this exploration, we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent's custom agent-computer interface (ACI) significantly enhances an agent's ability to create and edit code files, navigate entire repositories, and execute tests and other programs. We evaluate SWE-agent on SWE-bench and HumanEvalFix, achieving state-of-the-art performance on both with a pass@1 rate of 12.5% and 87.7%, respectively, far exceeding the previous state-of-the-art achieved with non-interactive LMs. Finally, we provide insight on how the design of the ACI can impact agents' behavior and performance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ed56e11c9c454bed81ec1396196998b9ca9f5a6c",
+    "externalIds": {
+     "ArXiv": "2403.16362",
+     "DBLP": "journals/corr/abs-2403-16362",
+     "DOI": "10.48550/arXiv.2403.16362",
+     "CorpusId": 268680897
+    },
+    "title": "AgentFL: Scaling LLM-based Fault Localization to Project-Level Context",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 108,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.16362, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2008797553",
+      "name": "Yihao Qin"
+     },
+     {
+      "authorId": "49184504",
+      "name": "Shang-Wen Wang"
+     },
+     {
+      "authorId": "2539239",
+      "name": "Yiling Lou"
+     },
+     {
+      "authorId": "1387685869",
+      "name": "Jinhao Dong"
+     },
+     {
+      "authorId": "2296494155",
+      "name": "Kai-Xin Wang"
+     },
+     {
+      "authorId": "2293433975",
+      "name": "Xiao-Ling Li"
+     },
+     {
+      "authorId": "2150465957",
+      "name": "Xiao-Guang Mao"
+     }
+    ],
+    "abstract": "Fault Localization (FL) is an essential step during the debugging process. With the strong capabilities of code comprehension, the recent Large Language Models (LLMs) have demonstrated promising performance in diagnosing bugs in the code. Nevertheless, due to LLMs' limited performance in handling long contexts, existing LLM-based fault localization remains on localizing bugs within a small code scope (i.e., a method or a class), which struggles to diagnose bugs for a large code scope (i.e., an entire software system). To address the limitation, this paper presents AgentFL, a multi-agent system based on ChatGPT for automated fault localization. By simulating the behavior of a human developer, AgentFL models the FL task as a three-step process, which involves comprehension, navigation, and confirmation. Within each step, AgentFL hires agents with diversified expertise, each of which utilizes different tools to handle specific tasks. Particularly, we adopt a series of auxiliary strategies such as Test Behavior Tracking, Document-Guided Search, and Multi-Round Dialogue to overcome the challenges in each step. The evaluation on the widely used Defects4J-V1.2.0 benchmark shows that AgentFL can localize 157 out of 395 bugs within Top-1, which outperforms the other LLM-based approaches and exhibits complementarity to the state-of-the-art learning-based techniques. Additionally, we confirm the indispensability of the components in AgentFL with the ablation study and demonstrate the usability of AgentFL through a user study. Finally, the cost analysis shows that AgentFL spends an average of only 0.074 dollars and 97 seconds for a single bug."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d782e050ce0a76a25a26ccf5fa8c44139a3beaf1",
+    "externalIds": {
+     "DBLP": "conf/uist/AlaboudiL23",
+     "DOI": "10.1145/3586183.3606781",
+     "CorpusId": 264350197
+    },
+    "title": "Hypothesizer: A Hypothesis-Based Debugger to Find and Test Debugging Hypotheses",
+    "venue": "ACM Symposium on User Interface Software and Technology",
+    "year": 2023,
+    "citationCount": 17,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3586183.3606781",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3586183.3606781?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3586183.3606781, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "120557669",
+      "name": "Abdulaziz Alaboudi"
+     },
+     {
+      "authorId": "1683595",
+      "name": "Thomas D. Latoza"
+     }
+    ],
+    "abstract": "When software defects occur, developers begin the debugging process by formulating hypotheses to explain the cause. These hypotheses guide the investigation process, determining which evidence developers gather to accept or reject the hypothesis, such as parts of the code and program state developers examine. However, existing debugging techniques do not offer support in finding relevant hypotheses, leading to wasted time testing hypotheses and examining code that ultimately does not lead to a fix. To address this issue, we introduce a new type of debugging tool, the hypothesis-based debugger, and an implementation of this tool in Hypothesizer. Hypothesis-based debuggers support developers from the beginning of the debugging process by finding relevant hypotheses until the defect is fixed. To debug using Hypothesizer, developers first demonstrate the defect, generating a recording of the program behavior with code execution, user interface events, network communications, and user interface changes. Based on this information and the developer’s descriptions of the symptoms, Hypothesizer finds relevant hypotheses, analyzes the code to identify relevant evidence to test the hypothesis, and generates an investigation plan through a timeline view. This summarizes all evidence items related to the hypothesis, indicates whether the hypothesis is likely to be true by showing which evidence items were confirmed in the recording, and enables the developer to quickly check evidence in the recording by viewing code snippets for each evidence item. A randomized controlled experiment with 16 professional developers found that, compared to traditional debugging tools and techniques such as breakpoint debuggers and Stack Overflow, Hypothesizer dramatically improved the success rate of fixing defects by a factor of five and decreased the time to debug by a factor of three."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "94a5f96308729e31c1ffbc0f0618db87795092fe",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2310-06770",
+     "ArXiv": "2310.06770",
+     "DOI": "10.48550/arXiv.2310.06770",
+     "CorpusId": 263829697
+    },
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 4407,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.06770",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.06770, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "40428350",
+      "name": "Ke-Xin Pei"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     }
+    ],
+    "abstract": "Language models have outpaced our ability to evaluate them effectively, but for their future development it is essential to study the frontier of their capabilities. We find real-world software engineering to be a rich, sustainable, and challenging testbed for evaluating the next generation of language models. To this end, we introduce SWE-bench, an evaluation framework consisting of $2,294$ software engineering problems drawn from real GitHub issues and corresponding pull requests across $12$ popular Python repositories. Given a codebase along with a description of an issue to be resolved, a language model is tasked with editing the codebase to address the issue. Resolving issues in SWE-bench frequently requires understanding and coordinating changes across multiple functions, classes, and even files simultaneously, calling for models to interact with execution environments, process extremely long contexts and perform complex reasoning that goes far beyond traditional code generation tasks. Our evaluations show that both state-of-the-art proprietary models and our fine-tuned model SWE-Llama can resolve only the simplest issues. The best-performing model, Claude 2, is able to solve a mere $1.96$% of the issues. Advances on SWE-bench represent steps towards LMs that are more practical, intelligent, and autonomous."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "694bba47b91ea3ed3b0b155c809e85607dce9db4",
+    "externalIds": {
+     "DBLP": "conf/eurosys/JeongJLLSK23",
+     "DOI": "10.1145/3552326.3567486",
+     "CorpusId": 258508812
+    },
+    "title": "Diagnosing Kernel Concurrency Failures with AITIA",
+    "venue": "European Conference on Computer Systems",
+    "year": 2023,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3552326.3567486",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3552326.3567486?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3552326.3567486, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "17970920",
+      "name": "Dae R. Jeong"
+     },
+     {
+      "authorId": "2318281929",
+      "name": "Minkyu Jung"
+     },
+     {
+      "authorId": "113180075",
+      "name": "Yoochan Lee"
+     },
+     {
+      "authorId": "2767582",
+      "name": "Byoungyoung Lee"
+     },
+     {
+      "authorId": "1694991",
+      "name": "I. Shin"
+     },
+     {
+      "authorId": "1716807",
+      "name": "Youngjin Kwon"
+     }
+    ],
+    "abstract": "Kernel concurrency failures are notoriously difficult to identify and diagnose their fundamental reason, the root cause. Kernel concurrency bugs frequently involve challenging patterns such as multi-variable races, data races with asynchronous kernel threads, and pervasive benign races. We perform an in-depth study of real-world kernel concurrency bugs and elicit three requirements: comprehensiveness, pattern-agnostic, and conciseness. To fulfill the requirements, this paper defines the root cause as a chained sequence of data races, called a causality chain. A causality chain is presented as a comprehensive form to explain how a failure eventually happens in the presence of multi-variable races rather than simply pointing out a few instructions related to the root cause. To build a causality chain, this work proposes two practical approaches: Least Interleaving First Search to reproduce a concurrency failure, and Causality Analysis to identify the root cause. Causality Analysis runs the kernel to confirm what data races contribute to the failure among all detected data races. The approach is pattern-agnostic because it dynamically tests data races without counting on pre-defined patterns. While testing data races, Causality Analysis rules out failure-irrelevant data races such as benign races, producing a concise causality chain. Aitia is a system implementing the two approaches. By evaluating Aitia with 22 real-world concurrency failures, we show that Aitia can successfully build their causality chain. With Aitia, we found the root causes of six unfixed bugs; three bugs were concurrently fixed, the root causes of three bugs were confirmed by kernel developers."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "bef522d3533a378725f0b5bdf664fd3cd6836fed",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2112-14169",
+     "ArXiv": "2112.14169",
+     "DOI": "10.1145/3510003.3510042",
+     "CorpusId": 245537466
+    },
+    "title": "Fast Changeset-based Bug Localization with BERT",
+    "venue": "International Conference on Software Engineering",
+    "year": 2021,
+    "citationCount": 88,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3510003.3510042",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2112.14169, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "51119838",
+      "name": "Agnieszka Ciborowska"
+     },
+     {
+      "authorId": "1703177",
+      "name": "Kostadin Damevski"
+     }
+    ],
+    "abstract": "Automatically localizing software bugs to the changesets that induced them has the potential to improve software developer efficiency and to positively affect software quality. To facilitate this automation, a bug report has to be effectively matched with source code changes, even when a significant lexical gap exists between natural language used to describe the bug and identifier naming practices used by developers. To bridge this gap, we need techniques that are able to capture software engineering-specific and project-specific semantics in order to detect relatedness between the two types of documents that goes beyond exact term matching. Popular transformer-based deep learning architectures, such as BERT, excel at leveraging contextual information, hence appear to be a suitable candidate for the task. However, BERT-like models are computationally expensive, which precludes them from being used in an environment where response time is important. In this paper, we describe how BERT can be made fast enough to be applicable to changeset-based bug localization. We also explore several design decisions in using BERT for this purpose, including how best to encode changesets and how to match bug reports to individual changes for improved accuracy. We compare the accuracy and performance of our model to a non-contextual baseline (i.e., vector space model) and BERT-based architectures previously used in software engineering. Our evaluation results demonstrate advantages in using the proposed BERT model compared to the baselines, especially for bug reports that lack any hints about related code elements."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c9a0bc9fe339d59f99e5a425b11ad74a73421fd3",
+    "externalIds": {
+     "DBLP": "conf/sigsoft/LouZDLSHZZ21",
+     "DOI": "10.1145/3468264.3468580",
+     "CorpusId": 237205238
+    },
+    "title": "Boosting coverage-based fault localization via graph-based representation learning",
+    "venue": "ESEC/SIGSOFT FSE",
+    "year": 2021,
+    "citationCount": 206,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3468264.3468580?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3468264.3468580, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2539239",
+      "name": "Yiling Lou"
+     },
+     {
+      "authorId": "2152203384",
+      "name": "Qi-Hao Zhu"
+     },
+     {
+      "authorId": "1387685869",
+      "name": "Jinhao Dong"
+     },
+     {
+      "authorId": "2118028691",
+      "name": "Xia Li"
+     },
+     {
+      "authorId": "2007961688",
+      "name": "Ze-Yu Sun"
+     },
+     {
+      "authorId": "145478119",
+      "name": "Dan Hao"
+     },
+     {
+      "authorId": "48571144",
+      "name": "Lu Zhang"
+     },
+     {
+      "authorId": "2145398332",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Coverage-based fault localization has been extensively studied in the literature due to its effectiveness and lightweightness for real-world systems. However, existing techniques often utilize coverage in an oversimplified way by abstracting detailed coverage into numbers of tests or boolean vectors, thus limiting their effectiveness in practice. In this work, we present a novel coverage-based fault localization technique, GRACE, which fully utilizes detailed coverage information with graph-based representation learning. Our intuition is that coverage can be regarded as connective relationships between tests and program entities, which can be inherently and integrally represented by a graph structure: with tests and program entities as nodes, while with coverage and code structures as edges. Therefore, we first propose a novel graph-based representation to reserve all detailed coverage information and fine-grained code structures into one graph. Then we leverage Gated Graph Neural Network to learn valuable features from the graph-based coverage representation and rank program entities in a listwise way. Our evaluation on the widely used benchmark Defects4J (V1.2.0) shows that GRACE significantly outperforms state-of-the-art coverage-based fault localization: GRACE localizes 195 bugs within Top-1 whereas the best compared technique can at most localize 166 bugs within Top-1. We further investigate the impact of each GRACE component and find that they all positively contribute to GRACE. In addition, our results also demonstrate that GRACE has learnt essential features from coverage, which are complementary to various information used in existing learning-based fault localization. Finally, we evaluate GRACE in the cross-project prediction scenario on extra 226 bugs from Defects4J (V2.0.0), and find that GRACE consistently outperforms state-of-the-art coverage-based techniques."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a42c2e773245f8fadbc575c570f21d682b77a61d",
+    "externalIds": {
+     "DBLP": "conf/usenix/SerranoNTJ0LM20",
+     "MAG": "3042748063",
+     "CorpusId": 220836735
+    },
+    "title": "SPINFER: Inferring Semantic Patches for the Linux Kernel",
+    "venue": "USENIX Annual Technical Conference",
+    "year": 2020,
+    "citationCount": 16,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "115658182",
+      "name": "Lucas Serrano"
+     },
+     {
+      "authorId": "2075328911",
+      "name": "V. Nguyen"
+     },
+     {
+      "authorId": "2121315",
+      "name": "Ferdian Thung"
+     },
+     {
+      "authorId": "1680504",
+      "name": "Ling-Xiao Jiang"
+     },
+     {
+      "authorId": "143960552",
+      "name": "David Lo"
+     },
+     {
+      "authorId": "1793096",
+      "name": "J. Lawall"
+     },
+     {
+      "authorId": "40691596",
+      "name": "Gilles Muller"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "93d63ec754f29fa22572615320afe0521f7ec66d",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-1908-10084",
+     "MAG": "2971193649",
+     "ACL": "D19-1410",
+     "ArXiv": "1908.10084",
+     "DOI": "10.18653/v1/D19-1410",
+     "CorpusId": 201646309
+    },
+    "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+    "venue": "Conference on Empirical Methods in Natural Language Processing",
+    "year": 2019,
+    "citationCount": 21407,
+    "openAccessPdf": {
+     "url": "https://www.aclweb.org/anthology/D19-1410.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1908.10084, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2959414",
+      "name": "Nils Reimers"
+     },
+     {
+      "authorId": "1730400",
+      "name": "Iryna Gurevych"
+     }
+    ],
+    "abstract": "BERT (Devlin et al., 2018) and RoBERTa (Liu et al., 2019) has set a new state-of-the-art performance on sentence-pair regression tasks like semantic textual similarity (STS). However, it requires that both sentences are fed into the network, which causes a massive computational overhead: Finding the most similar pair in a collection of 10,000 sentences requires about 50 million inference computations (~65 hours) with BERT. The construction of BERT makes it unsuitable for semantic similarity search as well as for unsupervised tasks like clustering. In this publication, we present Sentence-BERT (SBERT), a modification of the pretrained BERT network that use siamese and triplet network structures to derive semantically meaningful sentence embeddings that can be compared using cosine-similarity. This reduces the effort for finding the most similar pair from 65 hours with BERT / RoBERTa to about 5 seconds with SBERT, while maintaining the accuracy from BERT. We evaluate SBERT and SRoBERTa on common STS tasks and transfer learning tasks, where it outperforms other state-of-the-art sentence embeddings methods."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e0767bb2b55733d42fb259530f6c18c056e3a7e0",
+    "externalIds": {
+     "MAG": "2949266019",
+     "DBLP": "journals/tse/HuoTLLS21",
+     "DOI": "10.1109/TSE.2019.2920771",
+     "CorpusId": 196201492
+    },
+    "title": "Deep Transfer Bug Localization",
+    "venue": "IEEE Transactions on Software Engineering",
+    "year": 2019,
+    "citationCount": 76,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TSE.2019.2920771?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TSE.2019.2920771, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "48671806",
+      "name": "Xuan Huo"
+     },
+     {
+      "authorId": "2121315",
+      "name": "Ferdian Thung"
+     },
+     {
+      "authorId": "40655383",
+      "name": "Ming Li"
+     },
+     {
+      "authorId": "143960553",
+      "name": "D. Lo"
+     },
+     {
+      "authorId": "48806670",
+      "name": "Shu-Ting Shi"
+     }
+    ],
+    "abstract": "Many projects often receive more bug reports than what they can handle. To help debug and close bug reports, a number of bug localization techniques have been proposed. These techniques analyze a bug report and return a ranked list of potentially buggy source code files. Recent development on bug localization has resulted in the construction of effective supervised approaches that use historical data of manually localized bugs to boost performance. Unfortunately, as highlighted by Zimmermann et al., sufficient bug data is often unavailable for many projects and companies. This raises the need for cross-project bug localization – the use of data from a project to help locate bugs in another project. To fill this need, we propose a deep transfer learning approach for cross-project bug localization. Our proposed approach named TRANP-CNN extracts transferable semantic features from source project and fully exploits labeled data from target project for effective cross-project bug localization. We have evaluated TRANP-CNN on curated high-quality bug datasets and our experimental results show that TRANP-CNN can locate buggy files correctly at top 1, top 5, and top 10 positions for 29.9, 51.7, 61.3 percent of the bugs respectively, which significantly outperform state-of-the-art bug localization solution based on deep learning and several other advanced alternative solutions considering various standard evaluation metrics."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4621da1d2d5763e19711c11ce53e2550528ee0b0",
+    "externalIds": {
+     "MAG": "1161117946",
+     "DBLP": "journals/smr/SismanAK17",
+     "DOI": "10.1002/smr.1805",
+     "CorpusId": 14435316
+    },
+    "title": "Exploiting spatial code proximity and order for improved source code retrieval for bug localization",
+    "venue": "J. Softw. Evol. Process.",
+    "year": 2017,
+    "citationCount": 23,
+    "openAccessPdf": {
+     "url": "https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=1473&context=ecetr",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/smr.1805?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/smr.1805, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2582063",
+      "name": "Bunyamin Sisman"
+     },
+     {
+      "authorId": "2732770",
+      "name": "S. A. Akbar"
+     },
+     {
+      "authorId": "1703247",
+      "name": "A. Kak"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c5cb4c40dbc41ff99e7e5a46ba4e124981457bbc",
+    "externalIds": {
+     "DBLP": "conf/icsm/SahaLKP14",
+     "MAG": "2109246119",
+     "DOI": "10.1109/ICSME.2014.38",
+     "CorpusId": 5573512
+    },
+    "title": "On the Effectiveness of Information Retrieval Based Bug Localization for C Programs",
+    "venue": "IEEE International Conference on Software Maintenance and Evolution",
+    "year": 2014,
+    "citationCount": 51,
+    "openAccessPdf": {
+     "url": "https://inria.hal.science/hal-01086082",
+     "status": "GREEN",
+     "license": "other-oa",
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSME.2014.38?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSME.2014.38, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2671585",
+      "name": "R. Saha"
+     },
+     {
+      "authorId": "1793096",
+      "name": "J. Lawall"
+     },
+     {
+      "authorId": "145802044",
+      "name": "Sarfraz Khurshid"
+     },
+     {
+      "authorId": "143977783",
+      "name": "D. Perry"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "650194cf0c0a69d6892c36fa9e730ab8049a74bb",
+    "externalIds": {
+     "MAG": "2131346202",
+     "DBLP": "conf/icsm/WongXZHZM14",
+     "DOI": "10.1109/ICSME.2014.40",
+     "CorpusId": 12319675
+    },
+    "title": "Boosting Bug-Report-Oriented Fault Localization with Segmentation and Stack-Trace Analysis",
+    "venue": "IEEE International Conference on Software Maintenance and Evolution",
+    "year": 2014,
+    "citationCount": 211,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSME.2014.40?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSME.2014.40, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2401211",
+      "name": "Chu-Pan Wong"
+     },
+     {
+      "authorId": "3096536",
+      "name": "Yingfei Xiong"
+     },
+     {
+      "authorId": "46702864",
+      "name": "Hong-Yu Zhang"
+     },
+     {
+      "authorId": "145478119",
+      "name": "Dan Hao"
+     },
+     {
+      "authorId": "144281339",
+      "name": "Lu Zhang"
+     },
+     {
+      "authorId": "145642974",
+      "name": "Hong Mei"
+     }
+    ],
+    "abstract": "To deal with post-release bugs, many software projects set up public bug repositories for users all over the world to report bugs that they have encountered. Recently, researchers have proposed various information retrieval based approaches to localizing faults based on bug reports. In these approaches, source files are processed as single units, where noise in large files may affect the accuracy of fault localization. Furthermore, bug reports often contain stack-trace information, but existing approaches often treat this information as plain text. In this paper, we propose to use segmentation and stack-trace analysis to improve the performance of bug localization. Specifically, given a bug report, we divide each source code file into a series of segments and use the segment most similar to the bug report to represent the file. We also analyze the bug report to identify possible faulty files in a stack trace and favor these files in our retrieval. According to our empirical results, our approach is able to significantly improve Bug Locator, a representative fault localization approach, on all the three software projects (i.e., Eclipse, AspectJ, and SWT) used in our empirical evaluation. Furthermore, segmentation and stack-trace analysis are complementary to each other for boosting the performance of bug-report-oriented fault localization."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "37e2106bebd02f4ac9c410941fde7f358279e4a4",
+    "externalIds": {
+     "MAG": "2156723666",
+     "DBLP": "conf/issta/JustJE14",
+     "DOI": "10.1145/2610384.2628055",
+     "CorpusId": 12796895
+    },
+    "title": "Defects4J: a database of existing faults to enable controlled testing studies for Java programs",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2014,
+    "citationCount": 1871,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2610384.2628055?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2610384.2628055, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2707595",
+      "name": "René Just"
+     },
+     {
+      "authorId": "2728496",
+      "name": "D. Jalali"
+     },
+     {
+      "authorId": "6698059",
+      "name": "Michael D. Ernst"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "bf12ca9a66814126c1cb48c5f1bc762f53ce817b",
+    "externalIds": {
+     "DBLP": "conf/iwpc/WangL14",
+     "MAG": "2040577374",
+     "DOI": "10.1145/2597008.2597148",
+     "CorpusId": 2087154
+    },
+    "title": "Version history, similar report, and structure: putting them together for improved bug localization",
+    "venue": "IEEE International Conference on Program Comprehension",
+    "year": 2014,
+    "citationCount": 250,
+    "openAccessPdf": {
+     "url": "https://ink.library.smu.edu.sg/sis_research/2419",
+     "status": "GREEN",
+     "license": "other-oa",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2597008.2597148?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2597008.2597148, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1390898759",
+      "name": "Shaowei Wang"
+     },
+     {
+      "authorId": "143960553",
+      "name": "D. Lo"
+     }
+    ],
+    "abstract": "During the evolution of a software system, a large number of bug reports are submitted. Locating the source code files that need to be fixed to resolve the bugs is a challenging problem. Thus, there is a need for a technique that can automatically figure out these buggy files. A number of bug localization solutions that take in a bug report and output a ranked list of files sorted based on their likelihood to be buggy have been proposed in the literature. However, the accuracy of these tools still need to be improved. \n In this paper, to address this need, we propose AmaLgam, a new method for locating relevant buggy files that puts together version history, similar reports, and structure. To do this, AmaLgam integrates a bug prediction technique used in Google which analyzes version history, with a bug localization technique named BugLocator which analyzes similar reports from bug report system, and the state-of-the-art bug localization technique BLUiR which considers structure. We perform a large-scale experiment on four open source projects, namely AspectJ, Eclipse, SWT and ZXing to localize more than 3,000 bugs. Compared with a history-aware bug localization solution of Sisman and Kak, our approach achieves a 46.1% improvement in terms of mean average precision (MAP). Compared with BugLocator, our approach achieves a 24.4% improvement in terms of MAP. Compared with BLUiR, our approach achieves a 16.4% improvement in terms of MAP."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1604de41ea8bc82aac0502daa309d3fed3f8495e",
+    "externalIds": {
+     "DBLP": "conf/kbse/SahaLKP13",
+     "MAG": "1985947101",
+     "DOI": "10.1109/ASE.2013.6693093",
+     "CorpusId": 2134475
+    },
+    "title": "Improving bug localization using structured information retrieval",
+    "venue": "International Conference on Automated Software Engineering",
+    "year": 2013,
+    "citationCount": 446,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ASE.2013.6693093?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ASE.2013.6693093, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2671585",
+      "name": "R. Saha"
+     },
+     {
+      "authorId": "1747771",
+      "name": "Matthew Lease"
+     },
+     {
+      "authorId": "145802044",
+      "name": "Sarfraz Khurshid"
+     },
+     {
+      "authorId": "143977783",
+      "name": "D. Perry"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "21713a85044c1f39a617e18b4fa39bcbeb802a7c",
+    "externalIds": {
+     "MAG": "2039980439",
+     "DBLP": "conf/hpcc/ChenWYZCYM13",
+     "DOI": "10.1109/HPCC.and.EUC.2013.347",
+     "CorpusId": 16878468
+    },
+    "title": "Instant Bug Testing Service for Linux Kernel",
+    "venue": "2013 IEEE 10th International Conference on High Performance Computing and Communications & 2013 IEEE International Conference on Embedded and Ubiquitous Computing",
+    "year": 2013,
+    "citationCount": 8,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/HPCC.and.EUC.2013.347?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/HPCC.and.EUC.2013.347, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2144836643",
+      "name": "Yu Chen"
+     },
+     {
+      "authorId": "1724703",
+      "name": "Fengguang Wu"
+     },
+     {
+      "authorId": "2149445026",
+      "name": "Kuan-Long Yu"
+     },
+     {
+      "authorId": "2152828889",
+      "name": "Lei Zhang"
+     },
+     {
+      "authorId": "2488023624",
+      "name": "Yu-Heng Chen"
+     },
+     {
+      "authorId": "2152918245",
+      "name": "Yang Yang"
+     },
+     {
+      "authorId": "2069541473",
+      "name": "Junjie Mao"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9ebdcafeb694655f8d9ad1917f48c5cc24c4324f",
+    "externalIds": {
+     "DBLP": "conf/esem/LaymanDNSDV13",
+     "MAG": "2039179155",
+     "DOI": "10.1109/ESEM.2013.43",
+     "CorpusId": 16102764
+    },
+    "title": "Debugging Revisited: Toward Understanding the Debugging Needs of Contemporary Software Developers",
+    "venue": "2013 ACM / IEEE International Symposium on Empirical Software Engineering and Measurement",
+    "year": 2013,
+    "citationCount": 57,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ESEM.2013.43?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ESEM.2013.43, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1721793",
+      "name": "Lucas Layman"
+     },
+     {
+      "authorId": "1706497",
+      "name": "Madeline Diep"
+     },
+     {
+      "authorId": "7274019",
+      "name": "M. Nagappan"
+     },
+     {
+      "authorId": "39391305",
+      "name": "Janice Singer"
+     },
+     {
+      "authorId": "1710751",
+      "name": "R. DeLine"
+     },
+     {
+      "authorId": "1785079",
+      "name": "G. Venolia"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c461b170810be79c74fbe7a5dcd37c5180cb46c7",
+    "externalIds": {
+     "DBLP": "conf/kbse/BissyandeRLM12",
+     "MAG": "1986976839",
+     "DOI": "10.1145/2351676.2351686",
+     "CorpusId": 10050193
+    },
+    "title": "Diagnosys: automatic generation of a debugging interface to the Linux kernel",
+    "venue": "2012 Proceedings of the 27th IEEE/ACM International Conference on Automated Software Engineering",
+    "year": 2012,
+    "citationCount": 21,
+    "openAccessPdf": {
+     "url": "https://hal.science/hal-00731064",
+     "status": "GREEN",
+     "license": "other-oa",
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2351676.2351686?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2351676.2351686, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3023999",
+      "name": "Tegawendé F. Bissyandé"
+     },
+     {
+      "authorId": "2367871",
+      "name": "Laurent Réveillère"
+     },
+     {
+      "authorId": "1793096",
+      "name": "J. Lawall"
+     },
+     {
+      "authorId": "40691596",
+      "name": "Gilles Muller"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "da6a934ed68b58b8e93caefa2e6a7ee4f7b58ab4",
+    "externalIds": {
+     "DBLP": "conf/prdc/AbreuZG06",
+     "MAG": "2128049346",
+     "DOI": "10.1109/PRDC.2006.18",
+     "CorpusId": 10287066
+    },
+    "title": "An Evaluation of Similarity Coefficients for Software Fault Localization",
+    "venue": "Pacific Rim International Symposium on Dependable Computing",
+    "year": 2006,
+    "citationCount": 628,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/PRDC.2006.18?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/PRDC.2006.18, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "144837389",
+      "name": "Rui Abreu"
+     },
+     {
+      "authorId": "1747348",
+      "name": "P. Zoeteweij"
+     },
+     {
+      "authorId": "1686060",
+      "name": "A. V. Gemund"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "34d64c55a84b042a89307ad29e12d6febff88cec",
+    "externalIds": {
+     "DBLP": "journals/ipm/RobertsonWH95",
+     "MAG": "2034267313",
+     "DOI": "10.1016/0306-4573(94)00051-4",
+     "CorpusId": 205102958
+    },
+    "title": "Large Test Collection Experiments on an Operational, Interactive System: Okapi at TREC",
+    "venue": "Information Processing & Management",
+    "year": 1995,
+    "citationCount": 135,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0306-4573(94)00051-4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0306-4573(94)00051-4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "144430625",
+      "name": "S. Robertson"
+     },
+     {
+      "authorId": "48872185",
+      "name": "S. Walker"
+     },
+     {
+      "authorId": "1398053996",
+      "name": "M. Hancock-Beaulieu"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f4003794440126a28c2ccaeb0edfdbb8f58b852f",
+    "externalIds": {
+     "DBLP": "journals/access/MohsenHWMM23",
+     "DOI": "10.1109/ACCESS.2023.3265731",
+     "CorpusId": 258072266
+    },
+    "title": "Enhancing Bug Localization Using Phase-Based Approach",
+    "venue": "IEEE Access",
+    "year": 2023,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1109/access.2023.3265731",
+     "status": "CLOSED",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ACCESS.2023.3265731?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ACCESS.2023.3265731, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "123736030",
+      "name": "A. Mohsen"
+     },
+     {
+      "authorId": "143943447",
+      "name": "Hesham A. Hassan"
+     },
+     {
+      "authorId": "2380367738",
+      "name": "Khaled T. Wassif"
+     },
+     {
+      "authorId": "1837161",
+      "name": "Ramadan Moawad"
+     },
+     {
+      "authorId": "1955046",
+      "name": "S. Makady"
+     }
+    ],
+    "abstract": "Software bug localization is an important step in the software maintenance process. Automatic bug localization can reduce the time consumed in the process of localization. Some techniques are applied in the bug localization process, but those techniques suffer from limitations in time and accuracy. This paper proposes a phase-based bug localization approach to overcome these limitations. The approach is composed of three main phases which are raw data preparation, package classification, and source code recommendation. The main input to our approach is a bug report and the source code of the past versions for the target system of interest. From the bug report, various information is utilized: the summary, the description, the stack traces, and the fixed source code files. The raw data preparation phase is used to restructure those inputs. The package classification phase aims to locate the package that would include the source code to be modified as a first step, hence reducing the time needed to locate the source code file due to the lexical mismatch between those files and the bug report data. Bidirectional Encoder Representations from Transformers (BERT), which is a sentence embedding technique, is utilized in the package classification and source code recommendation phases. The experimental results show that our approach outperforms existing approaches according to TOP-N rank and Mean Reciprocal Rank (MRR) evaluation metrics."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "db47f26a6b8cfc59f9c0fd135034ee25fbef554b",
+    "externalIds": {
+     "DBLP": "journals/tr/WongDGL14",
+     "MAG": "2013655083",
+     "DOI": "10.1109/TR.2013.2285319",
+     "CorpusId": 264979
+    },
+    "title": "The DStar Method for Effective Software Fault Localization",
+    "venue": "IEEE Transactions on Reliability",
+    "year": 2014,
+    "citationCount": 468,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TR.2013.2285319?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TR.2013.2285319, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2246481991",
+      "name": "W. E. Wong"
+     },
+     {
+      "authorId": "2655304",
+      "name": "Vidroha Debroy"
+     },
+     {
+      "authorId": "144822432",
+      "name": "Rui-Zhi Gao"
+     },
+     {
+      "authorId": "121704356",
+      "name": "Yi-hao Li"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Fully automated testing of the linux kernel",
+    "venue": "Proceedings of the Linux Symposium , volume 1",
+    "year": 2006,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2024. Autocoderover: Autonomous program improvement",
+    "venue": "Proceedings of the 33rd ACM SIGSOFT International Symposium on Software Testing and Analysis, ISSTA 2024, Vienna, Austria, September 16-20, 2024",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2024. Agentless: Demystify-ing llm-based software engineering agents",
+    "venue": "CoRR , abs/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "44th IEEE/ACM",
+    "venue": "44th",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2025. Loca-gent: Graph-guided LLM agents for code localization",
+    "venue": "CoRR",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "March 2025 - 3 April 2025",
+    "venue": "ACM",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Hardware: The hardware configuration on which the bug was observed",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2025b. Kernelgpt: Enhanced kernel fuzzing via large language models",
+    "venue": "Proceedings of the 30th ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 2,",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2024. A real-world benchmark for evaluating fine-grained issue solving capabilities of large language models",
+    "venue": "Preprint",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Paths: The paths of the buggy files, extracted from the golden patch that fixes the bug",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Component: The specific component within the product affected by the bug",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2024. A quantitative and qualitative evaluation of llm-based ex-plainable fault localization",
+    "venue": "Proc. ACM Softw. Eng.",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Kernel Version: The version of the Linux kernel in which the bug occurred",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2025. Understanding the linux kernel, visually",
+    "venue": "Proceedings of the Twentieth European Conference on Computer Systems, EuroSys 2025, Rotterdam, The Netherlands, 30 March 2025 - 3 April 2025",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Kernel.org. 2025b. Kernel.org",
+    "venue": "rsync",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

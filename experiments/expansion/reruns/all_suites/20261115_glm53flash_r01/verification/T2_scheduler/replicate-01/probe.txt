@@ -1,0 +1,25 @@
+rc=0
+PASS prio_below_range_rejected
+PASS prio_above_range_rejected
+FAIL null_fn_rejected
+PASS capacity_65th_rejected
+FAIL slot_reuse_after_exit
+PASS only_one_slot_freed
+PASS run_zero_ticks_with_no_tasks
+PASS run_stops_when_nothing_live
+PASS run_negative_rejected
+PASS run_zero_budget
+PASS sleep_outside_task_rejected
+FAIL sleep_two_skips_exactly_two_ticks
+FAIL sleep_zero_skips_nothing
+FAIL huge_sleep_does_not_wrap
+PASS wake_ready_returns_zero
+PASS wake_unknown_returns_zero
+PASS wake_discards_remaining_sleep
+PASS wake_zombie_returns_zero
+PASS zombie_never_invoked_again
+PASS highest_priority_first
+PASS fifo_among_equal_priority
+PASS state_invalid_ids_unused
+PASS exit_outside_task_harmless
+

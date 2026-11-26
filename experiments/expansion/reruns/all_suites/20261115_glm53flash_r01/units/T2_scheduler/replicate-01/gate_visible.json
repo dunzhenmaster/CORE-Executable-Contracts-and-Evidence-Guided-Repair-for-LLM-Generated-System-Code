@@ -1,0 +1,12 @@
+{
+  "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T2_scheduler/replicate-01",
+  "impl": "scheduler.c",
+  "impl_exists": true,
+  "compile_ok": true,
+  "compile_rc": 0,
+  "compile_stderr": "",
+  "run_rc": 0,
+  "run_stdout": "VISIBLE TESTS PASSED\n",
+  "run_stderr": "",
+  "visible_passed": true
+}

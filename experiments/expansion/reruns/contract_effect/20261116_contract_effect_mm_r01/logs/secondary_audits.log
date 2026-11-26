@@ -1,0 +1,94 @@
+{
+  "t1_audit": {
+    "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_mm_r01/units/minimax-m3.1-flash/T1/baseline/replicate-01/attempt-01/allocator.c": {
+      "PASS": 15,
+      "FAIL": 3,
+      "BUILD_FAIL": 0
+    },
+    "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_mm_r01/units/minimax-m3.1-flash/T1/baseline/replicate-02/attempt-01/allocator.c": {
+      "PASS": 15,
+      "FAIL": 3,
+      "BUILD_FAIL": 0
+    },
+    "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_mm_r01/units/minimax-m3.1-flash/T1/baseline/replicate-03/attempt-01/allocator.c": {
+      "PASS": 15,
+      "FAIL": 3,
+      "BUILD_FAIL": 0
+    },
+    "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_mm_r01/units/minimax-m3.1-flash/T1/baseline/replicate-04/attempt-01/allocator.c": {
+      "PASS": 14,
+      "FAIL": 4,
+      "BUILD_FAIL": 0
+    },
+    "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_mm_r01/units/minimax-m3.1-flash/T1/baseline/replicate-05/attempt-01/allocator.c": {
+      "PASS": 14,
+      "FAIL": 4,
+      "BUILD_FAIL": 0
+    },
+    "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_mm_r01/units/minimax-m3.1-flash/T1/contract/replicate-01/attempt-01/allocator.c": {
+      "PASS": 18,
+      "FAIL": 0,
+      "BUILD_FAIL": 0
+    },
+    "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_mm_r01/units/minimax-m3.1-flash/T1/contract/replicate-02/attempt-01/allocator.c": {
+      "PASS": 18,
+      "FAIL": 0,
+      "BUILD_FAIL": 0
+    },
+    "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_mm_r01/units/minimax-m3.1-flash/T1/contract/replicate-03/attempt-01/allocator.c": {
+      "PASS": 18,
+      "FAIL": 0,
+      "BUILD_FAIL": 0
+    },
+    "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_mm_r01/units/minimax-m3.1-flash/T1/contract/replicate-04/attempt-01/allocator.c": {
+      "PASS": 18,
+      "FAIL": 0,
+      "BUILD_FAIL": 0
+    },
+    "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_mm_r01/units/minimax-m3.1-flash/T1/contract/replicate-05/attempt-01/allocator.c": {
+      "PASS": 17,
+      "FAIL": 1,
+      "BUILD_FAIL": 0
+    }
+  },
+  "t4_stateful": {
+    "T4/baseline/replicate-01": {
+      "status": "summary",
+      "summary": "{\"summary\": {\"seeds\": 200, \"failing_seeds\": 200}}",
+      "failing_seeds": 0
+    },
+    "T4/baseline/replicate-02": {
+      "status": "summary",
+      "summary": "{\"summary\": {\"seeds\": 200, \"failing_seeds\": 200}}",
+      "failing_seeds": 0
+    },
+    "T4/baseline/replicate-03": {
+      "status": "summary",
+      "summary": "{\"summary\": {\"seeds\": 200, \"failing_seeds\": 200}}",
+      "failing_seeds": 0
+    },
+    "T4/baseline/replicate-04": {
+      "status": "summary",
+      "summary": "{\"summary\": {\"seeds\": 200, \"failing_seeds\": 200}}",
+      "failing_seeds": 0
+    },
+    "T4/baseline/replicate-05": {
+      "status": "summary",
+      "summary": "{\"summary\": {\"seeds\": 200, \"failing_seeds\": 200}}",
+      "failing_seeds": 0
+    },
+    "T4/contract/replicate-01": {
+      "status": "summary",
+      "summary": "{\"seed\": 22, \"violations\": [\"lock 0: handoff owner 1, contract requires 3\"], \"steps\": 27}",
+      "failing_seeds": 0
+    },
+    "T4/contract/replicate-02": {
+      "status": "summary",
+      "summary": "{\"summary\": {\"seeds\": 200, \"failing_seeds\": 0}}",
+      "failing_seeds": 0
+    },
+    "T4/contract/replicate-03": {
+      "status": "summary",
+      "summary": "{\"summary\": {\"seeds\": 200, \"failing_seeds\": 0}}",
+ 
+wrote /root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_mm_r01/verification/secondary_audits/secondary_audits_all.json

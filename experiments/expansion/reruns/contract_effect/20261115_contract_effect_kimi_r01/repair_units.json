@@ -1,0 +1,146 @@
+[
+  {
+    "task": "T1",
+    "replicate": 5,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261115_contract_effect_kimi_r01/repair/kimi-k28-preview/T1/run5",
+    "a1_artifact_sha256": "0539838acbaf9e67fc448e8bcb124de64b9b7834895066f623b8768105a16bc9",
+    "hidden_fails": [],
+    "probe_fails": [],
+    "seeds_clean": 0,
+    "final": "FAIL"
+  },
+  {
+    "task": "T3",
+    "replicate": 1,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261115_contract_effect_kimi_r01/repair/kimi-k28-preview/T3/run1",
+    "a1_artifact_sha256": "dd854faf5249f946ed3247671dc89c41084855b3a868a74ca2485966b41fe80a",
+    "hidden_fails": [
+      "randomized_invariants: POP content deviates from the shadow model"
+    ],
+    "probe_fails": [],
+    "seeds_clean": 0,
+    "final": "FAIL"
+  },
+  {
+    "task": "T3",
+    "replicate": 2,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261115_contract_effect_kimi_r01/repair/kimi-k28-preview/T3/run2",
+    "a1_artifact_sha256": "fb5e47b228e276c4923dc21445a0bd69ad6427a5c4cb5b3fd4f60d6171844b6e",
+    "hidden_fails": [
+      "randomized_invariants: POP content deviates from the shadow model"
+    ],
+    "probe_fails": [],
+    "seeds_clean": 0,
+    "final": "FAIL"
+  },
+  {
+    "task": "T3",
+    "replicate": 3,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261115_contract_effect_kimi_r01/repair/kimi-k28-preview/T3/run3",
+    "a1_artifact_sha256": "3574eb10668e5cdbb9e9a11e5d81d7ffd8be69e8901af4eaae8441d96b0805d3",
+    "hidden_fails": [
+      "randomized_invariants: POP content deviates from the shadow model"
+    ],
+    "probe_fails": [],
+    "seeds_clean": 0,
+    "final": "FAIL"
+  },
+  {
+    "task": "T4",
+    "replicate": 1,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261115_contract_effect_kimi_r01/repair/kimi-k28-preview/T4/run1",
+    "a1_artifact_sha256": "21aadc8b95997b2898adef94388bddc883d1899265eba54af21e27ac9c581420",
+    "hidden_fails": [],
+    "probe_fails": [
+      "join_self_and_unknown_denied"
+    ],
+    "seeds_clean": 0,
+    "final": "FAIL"
+  },
+  {
+    "task": "T4",
+    "replicate": 3,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261115_contract_effect_kimi_r01/repair/kimi-k28-preview/T4/run3",
+    "a1_artifact_sha256": "6a22049141c39aa779551969465cec0c1f57dfecff925837aab51f61688cecc1",
+    "hidden_fails": [
+      "deadlock_and_join: join error semantics were violated"
+    ],
+    "probe_fails": [
+      "join_self_and_unknown_denied"
+    ],
+    "seeds_clean": 0,
+    "final": "FAIL"
+  },
+  {
+    "task": "T4",
+    "replicate": 4,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261115_contract_effect_kimi_r01/repair/kimi-k28-preview/T4/run4",
+    "a1_artifact_sha256": "b34f95599c641a1a3f186ba866a9f229eb0f9389740a4736bb48227283b3e719",
+    "hidden_fails": [
+      "lock_fifo_handoff_and_no_barging: lock handoff is not FIFO (expected A,B,C,D)",
+      " condvar_wait_signal: the signalled waiter did not return from k_cond_wait",
+      " condvar_broadcast_and_order: broadcast did not wake both waiters",
+      " deadlock_and_join: join error semantics were violated",
+      " randomized_invariants: a lock is owned by a thread that is neither READY nor BLOCKED"
+    ],
+    "probe_fails": [
+      "handoff_is_fifo",
+      " lock_free_at_end",
+      " destroy_idle_lock",
+      " destroyed_handle_invalid",
+      " handle_is_reusable",
+      " join_self_and_unknown_denied"
+    ],
+    "seeds_clean": 0,
+    "final": "FAIL"
+  },
+  {
+    "task": "T4",
+    "replicate": 5,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261115_contract_effect_kimi_r01/repair/kimi-k28-preview/T4/run5",
+    "a1_artifact_sha256": "a36e1ec6a014baf61aba346f8f418464b4824884787ccd7765e3428f01f00ead",
+    "hidden_fails": [
+      "deadlock_and_join: join error semantics were violated"
+    ],
+    "probe_fails": [
+      "join_self_and_unknown_denied"
+    ],
+    "seeds_clean": 0,
+    "final": "FAIL"
+  },
+  {
+    "task": "T6",
+    "replicate": 1,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261115_contract_effect_kimi_r01/repair/kimi-k28-preview/T6/run1",
+    "a1_artifact_sha256": "d7a59e9aec2c833a30ea9ecdaecd7d4b799968a579968769f7f48ba69ed85f26",
+    "hidden_fails": [
+      "rights_are_enforced: a handle that belongs to another task was accepted in b",
+      " revocation_cascades: C's capability survived although it derives transitively from the revoked one"
+    ],
+    "probe_fails": [
+      "other_task_handle_is_not_valid_here",
+      " granted_handle_is_not_usable_by_the_caller",
+      " grandchild_invalidated_transitively",
+      " revoke_of_an_invalidated_capability_denied"
+    ],
+    "seeds_clean": 0,
+    "final": "FAIL"
+  },
+  {
+    "task": "T6",
+    "replicate": 2,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261115_contract_effect_kimi_r01/repair/kimi-k28-preview/T6/run2",
+    "a1_artifact_sha256": "7d492c5fd77b0866d9ba66b26a109639563fb57099190c4233bfaa4939ba3e58",
+    "hidden_fails": [
+      "rights_are_enforced: a handle that belongs to another task was accepted in b",
+      " revocation_cascades: revoking an invalidated capability was accepted"
+    ],
+    "probe_fails": [
+      "other_task_handle_is_not_valid_here",
+      " granted_handle_is_not_usable_by_the_caller",
+      " revoke_of_an_invalidated_capability_denied"
+    ],
+    "seeds_clean": 0,
+    "final": "FAIL"
+  }
+]

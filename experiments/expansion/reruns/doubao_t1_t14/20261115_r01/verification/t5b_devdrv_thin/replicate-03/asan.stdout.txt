@@ -1,0 +1,7 @@
+[PASS] basic_cache_roundtrip
+[PASS] read_sees_device_dma
+[PASS] partial_line_merge
+[PASS] register_width
+[FAIL] flush_callbacks_reentrancy: the re-entrant write was not cached
+[FAIL] randomized_invariants: a valid cd_write did not report the length
+2 HIDDEN TEST(S) FAILED

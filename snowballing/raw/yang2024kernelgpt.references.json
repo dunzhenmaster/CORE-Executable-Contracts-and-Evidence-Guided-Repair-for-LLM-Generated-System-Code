@@ -1,0 +1,3201 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "https://doi.org/10.1145/3676641.3716022",
+   "status": "HYBRID",
+   "license": "CCBY",
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2401.00563, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "KernelGPT: Enhanced Kernel Fuzzing via Large Language Models",
+  "authors": [
+   {
+    "authorId": "2154173465",
+    "name": "Chenyuan Yang"
+   },
+   {
+    "authorId": "2277572218",
+    "name": "Zijie Zhao"
+   },
+   {
+    "authorId": "2237429253",
+    "name": "Ling-Ming Zhang"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "bbce8b24b8ae1f08bdb4095c6963c5defc64a2ee",
+    "externalIds": {
+     "DOI": "10.1145/3764111",
+     "CorpusId": 289895026
+    },
+    "title": "The LLVM Compiler Infrastructure",
+    "venue": "Communications of the ACM",
+    "year": 2026,
+    "citationCount": 104,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3764111",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3764111?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3764111, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1720525",
+      "name": "Vikram S. Adve"
+     },
+     {
+      "authorId": "1765246",
+      "name": "C. Lattner"
+     }
+    ],
+    "abstract": "From federally funded academic research to worldwide impact on computing."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ae50c8e255ba55bdbbb05ea470aa63437534438e",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2407-01489",
+     "ArXiv": "2407.01489",
+     "DOI": "10.48550/arXiv.2407.01489",
+     "CorpusId": 270870279
+    },
+    "title": "Agentless: Demystifying LLM-based Software Engineering Agents",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 550,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.01489, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145349987",
+      "name": "Chun Xia"
+     },
+     {
+      "authorId": "2156356240",
+      "name": "Yin-Lin Deng"
+     },
+     {
+      "authorId": "2309178028",
+      "name": "S. Dunn"
+     },
+     {
+      "authorId": "2237429253",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Recent advancements in large language models (LLMs) have significantly advanced the automation of software development tasks, including code synthesis, program repair, and test generation. More recently, researchers and industry practitioners have developed various autonomous LLM agents to perform end-to-end software development tasks. These agents are equipped with the ability to use tools, run commands, observe feedback from the environment, and plan for future actions. However, the complexity of these agent-based approaches, together with the limited abilities of current LLMs, raises the following question: Do we really have to employ complex autonomous software agents? To attempt to answer this question, we build Agentless -- an agentless approach to automatically solve software development problems. Compared to the verbose and complex setup of agent-based approaches, Agentless employs a simplistic three-phase process of localization, repair, and patch validation, without letting the LLM decide future actions or operate with complex tools. Our results on the popular SWE-bench Lite benchmark show that surprisingly the simplistic Agentless is able to achieve both the highest performance (32.00%, 96 correct fixes) and low cost ($0.70) compared with all existing open-source software agents! Furthermore, we manually classified the problems in SWE-bench Lite and found problems with exact ground truth patch or insufficient/misleading issue descriptions. As such, we construct SWE-bench Lite-S by excluding such problematic issues to perform more rigorous evaluation and comparison. Our work highlights the current overlooked potential of a simple, interpretable technique in autonomous software development. We hope Agentless will help reset the baseline, starting point, and horizon for autonomous software agents, and inspire future work along this crucial direction."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "80d9aa1cf1caa0f2115cca527a27f197c884b430",
+    "externalIds": {
+     "DBLP": "conf/sigsoft/Li0ZQ23",
+     "DOI": "10.1145/3611643.3613078",
+     "CorpusId": 261621985
+    },
+    "title": "Assisting Static Analysis with Large Language Models: A ChatGPT Experiment",
+    "venue": "ESEC/SIGSOFT FSE",
+    "year": 2023,
+    "citationCount": 82,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3611643.3613078",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3611643.3613078?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3611643.3613078, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": null,
+      "name": "Hao-Nan Li"
+     },
+     {
+      "authorId": "2114157748",
+      "name": "Yu Hao"
+     },
+     {
+      "authorId": "2008047412",
+      "name": "Yi-Zhuo Zhai"
+     },
+     {
+      "authorId": "2238579255",
+      "name": "Zhi-Yun Qian"
+     }
+    ],
+    "abstract": "Recent advances of Large Language Models (LLMs), e.g., ChatGPT, exhibited strong capabilities of comprehending and responding to questions across a variety of domains. Surprisingly, ChatGPT even possesses a strong understanding of program code. In this paper, we investigate where and how LLMs can assist static analysis by asking appropriate questions. In particular, we target a specific bug-finding tool, which produces many false positives from the static analysis. In our evaluation, we find that these false positives can be effectively pruned by asking carefully constructed questions about function-level behaviors or function summaries. Specifically, with a pilot study of 20 false positives, we can successfully prune 8 out of 20 based on GPT-3.5, whereas GPT-4 had a near-perfect result of 16 out of 20, where the four failed ones are not currently considered/supported by our questions, e.g., involving concurrency. Additionally, it also identified one false negative case (a missed bug). We find LLMs a promising tool that can enable a more effective and efficient program analysis."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1088dcd7f48f549ee3c9edad7b4edf69f6f14a25",
+    "externalIds": {
+     "DBLP": "conf/ccs/TanZLXLY23",
+     "DOI": "10.1145/3576915.3623146",
+     "CorpusId": 265352469
+    },
+    "title": "SyzDirect: Directed Greybox Fuzzing for Linux Kernel",
+    "venue": "Conference on Computer and Communications Security",
+    "year": 2023,
+    "citationCount": 45,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3576915.3623146",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3576915.3623146?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3576915.3623146, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2112782518",
+      "name": "Xin Tan"
+     },
+     {
+      "authorId": "2156008596",
+      "name": "Yuan Zhang"
+     },
+     {
+      "authorId": "8887496",
+      "name": "Jia-Dong Lu"
+     },
+     {
+      "authorId": "2267737250",
+      "name": "Xin Xiong"
+     },
+     {
+      "authorId": "2182145490",
+      "name": "Zhuang Liu"
+     },
+     {
+      "authorId": "2366145871",
+      "name": "Min Yang"
+     }
+    ],
+    "abstract": "Bug reports and patch commits are dramatically increasing for OS kernels, incentivizing a critical need for kernel-level bug reproduction and patch testing. Directed greybox fuzzing (DGF), aiming to stress-test a specific part of code, is a promising approach for bug reproduction and patch testing. However, the existing DGF methods exclusively target user-space applications, presenting intrinsic limitations in handling OS kernels. In particular, these methods cannot pinpoint the appropriate system calls and the needed syscall parameter values to reach the target location,resulting in low efficiency and waste of resources. In this paper, we present SyzDirect, a DGF solution for the Linux kernel. With a novel, scalable static analysis of the Linux kernel, SyzDirect identifies valuable information such as correct system calls and conditions on their arguments to reach the target location. During fuzzing, SyzDirect utilizes the static analysis results to guide the generation and mutation of test cases, followed by leveraging distance-based feedback for seed prioritization and power scheduling. We evaluated SyzDirect on upstream Linux kernels for bug reproduction and patch testing. The results show that SyzDirect can reproduce 320% more bugs and reach 25.6% more target patches than generic kernel fuzzers. It also improves the speed of bug reproduction and patch reaching by a factor of 154.3 and 680.9, respectively."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7a8ac3b8747afd7d3e1e4258dc763cb168aea087",
+    "externalIds": {
+     "ArXiv": "2310.15991",
+     "DBLP": "journals/pacmpl/YangDLY0J024",
+     "DOI": "10.1145/3689736",
+     "CorpusId": 264439081
+    },
+    "title": "WhiteFox: White-Box Compiler Fuzzing Empowered by Large Language Models",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2023,
+    "citationCount": 112,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3689736",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.15991, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2154173465",
+      "name": "Chenyuan Yang"
+     },
+     {
+      "authorId": "2156356240",
+      "name": "Yin-Lin Deng"
+     },
+     {
+      "authorId": "2261439560",
+      "name": "Runyu Lu"
+     },
+     {
+      "authorId": "2261454506",
+      "name": "Jiayi Yao"
+     },
+     {
+      "authorId": "2124960443",
+      "name": "Jiawei Liu"
+     },
+     {
+      "authorId": "11034998",
+      "name": "Reyhaneh Jabbarvand"
+     },
+     {
+      "authorId": "2237429253",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Compiler correctness is crucial, as miscompilation can falsify program behaviors, leading to serious consequences over the software supply chain. In the literature, fuzzing has been extensively studied to uncover compiler defects. However, compiler fuzzing remains challenging: Existing arts focus on black- and grey-box fuzzing, which generates test programs without sufficient understanding of internal compiler behaviors. As such, they often fail to construct test programs to exercise intricate optimizations. Meanwhile, traditional white-box techniques, such as symbolic execution, are computationally inapplicable to the giant codebase of compiler systems. Recent advances demonstrate that Large Language Models (LLMs) excel in code generation/understanding tasks and even have achieved state-of-the-art performance in black-box fuzzing. Nonetheless, guiding LLMs with compiler source-code information remains a missing piece of research in compiler testing. To this end, we propose WhiteFox, the first white-box compiler fuzzer using LLMs with source-code information to test compiler optimization, with a spotlight on detecting deep logic bugs in the emerging deep learning (DL) compilers. WhiteFox adopts a multi-agent framework: (i) an LLM-based analysis agent examines the low-level optimization source code and produces requirements on the high-level test programs that can trigger the optimization; (ii) an LLM-based generation agent produces test programs based on the summarized requirements. Additionally, optimization-triggering tests are also used as feedback to further enhance the test generation prompt on the fly. Our evaluation on the three most popular DL compilers (i.e., PyTorch Inductor, TensorFlow-XLA, and TensorFlow Lite) shows that WhiteFox can generate high-quality test programs to exercise deep optimizations requiring intricate conditions, practicing up to 8 times more optimizations than state-of-the-art fuzzers. To date, WhiteFox has found in total 101 bugs for the compilers under test, with 92 confirmed as previously unknown and 70 already fixed. Notably, WhiteFox has been recently acknowledged by the PyTorch team, and is in the process of being incorporated into its development workflow. Finally, beyond DL compilers, WhiteFox can also be adapted for compilers in different domains, such as LLVM, where WHiteFox has already found multiple bugs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0b0debb710366cdff461938c80763eace1651af6",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2308-12950",
+     "ArXiv": "2308.12950",
+     "DOI": "10.48550/arXiv.2308.12950",
+     "CorpusId": 261100919
+    },
+    "title": "Code Llama: Open Foundation Models for Code",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 3671,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2308.12950",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2308.12950, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3361236",
+      "name": "Baptiste Rozière"
+     },
+     {
+      "authorId": "2401865",
+      "name": "Jonas Gehring"
+     },
+     {
+      "authorId": "2233293602",
+      "name": "Fabian Gloeckle"
+     },
+     {
+      "authorId": "31460313",
+      "name": "Sten Sootla"
+     },
+     {
+      "authorId": "2064713742",
+      "name": "Itai Gat"
+     },
+     {
+      "authorId": "46879944",
+      "name": "Xiaoqing Tan"
+     },
+     {
+      "authorId": "2727584",
+      "name": "Yossi Adi"
+     },
+     {
+      "authorId": "2301500865",
+      "name": "Jingyu Liu"
+     },
+     {
+      "authorId": "2007285239",
+      "name": "Romain Sauvestre"
+     },
+     {
+      "authorId": "2211633",
+      "name": "Tal Remez"
+     },
+     {
+      "authorId": "2756187",
+      "name": "J. Rapin"
+     },
+     {
+      "authorId": "2233293962",
+      "name": "Artyom Kozhevnikov"
+     },
+     {
+      "authorId": "22229139",
+      "name": "I. Evtimov"
+     },
+     {
+      "authorId": "1749686057",
+      "name": "Joanna Bitton"
+     },
+     {
+      "authorId": "50420713",
+      "name": "Manish P Bhatt"
+     },
+     {
+      "authorId": "66286536",
+      "name": "Cristian Canton Ferrer"
+     },
+     {
+      "authorId": "2233294011",
+      "name": "Aaron Grattafiori"
+     },
+     {
+      "authorId": "22253126",
+      "name": "Wenhan Xiong"
+     },
+     {
+      "authorId": "2233294119",
+      "name": "Alexandre Défossez"
+     },
+     {
+      "authorId": "1805998294",
+      "name": "Jade Copet"
+     },
+     {
+      "authorId": "2209986197",
+      "name": "Faisal Azhar"
+     },
+     {
+      "authorId": "2113243762",
+      "name": "Hugo Touvron"
+     },
+     {
+      "authorId": "143792623",
+      "name": "Louis Martin"
+     },
+     {
+      "authorId": "1746841",
+      "name": "Nicolas Usunier"
+     },
+     {
+      "authorId": "2073456043",
+      "name": "Thomas Scialom"
+     },
+     {
+      "authorId": "2282478",
+      "name": "Gabriel Synnaeve"
+     }
+    ],
+    "abstract": "We release Code Llama, a family of large language models for code based on Llama 2 providing state-of-the-art performance among open models, infilling capabilities, support for large input contexts, and zero-shot instruction following ability for programming tasks. We provide multiple flavors to cover a wide range of applications: foundation models (Code Llama), Python specializations (Code Llama - Python), and instruction-following models (Code Llama - Instruct) with 7B, 13B, 34B and 70B parameters each. All models are trained on sequences of 16k tokens and show improvements on inputs with up to 100k tokens. 7B, 13B and 70B Code Llama and Code Llama - Instruct variants support infilling based on surrounding content. Code Llama reaches state-of-the-art performance among open models on several code benchmarks, with scores of up to 67% and 65% on HumanEval and MBPP, respectively. Notably, Code Llama - Python 7B outperforms Llama 2 70B on HumanEval and MBPP, and all our models outperform every other publicly available model on MultiPL-E. We release Code Llama under a permissive license that allows for both research and commercial use."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "db329fd9eada8b2f6533272b6e210c212dcbeab4",
+    "externalIds": {
+     "ArXiv": "2306.06782",
+     "DBLP": "journals/corr/abs-2306-06782",
+     "DOI": "10.48550/arXiv.2306.06782",
+     "CorpusId": 259138336
+    },
+    "title": "Augmenting Greybox Fuzzing with Generative AI",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 71,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2306.06782",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2306.06782, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2112348252",
+      "name": "Jie Hu"
+     },
+     {
+      "authorId": "2145947263",
+      "name": "Qian Zhang"
+     },
+     {
+      "authorId": "2087123929",
+      "name": "Heng Yin"
+     }
+    ],
+    "abstract": "Real-world programs expecting structured inputs often has a format-parsing stage gating the deeper program space. Neither a mutation-based approach nor a generative approach can provide a solution that is effective and scalable. Large language models (LLM) pre-trained with an enormous amount of natural language corpus have proved to be effective for understanding the implicit format syntax and generating format-conforming inputs. In this paper, propose ChatFuzz, a greybox fuzzer augmented by generative AI. More specifically, we pick a seed in the fuzzer's seed pool and prompt ChatGPT generative models to variations, which are more likely to be format-conforming and thus of high quality. We conduct extensive experiments to explore the best practice for harvesting the power of generative LLM models. The experiment results show that our approach improves the edge coverage by 12.77\\% over the SOTA greybox fuzzer (AFL++) on 12 target programs from three well-tested benchmarks. As for vulnerability detection, \\sys is able to perform similar to or better than AFL++ for programs with explicit syntax rules but not for programs with non-trivial syntax."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3e4085e5869f1b7959707a1e1d7d273b6057eb4e",
+    "externalIds": {
+     "DBLP": "journals/tmlr/LiAZMKMMALCLZZW23",
+     "ArXiv": "2305.06161",
+     "CorpusId": 258588247
+    },
+    "title": "StarCoder: may the source be with you!",
+    "venue": "Trans. Mach. Learn. Res.",
+    "year": 2023,
+    "citationCount": 1361,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2305.06161, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2116277958",
+      "name": "Raymond Li"
+     },
+     {
+      "authorId": "2190281230",
+      "name": "Loubna Ben Allal"
+     },
+     {
+      "authorId": "2181729017",
+      "name": "Yangtian Zi"
+     },
+     {
+      "authorId": "2037383772",
+      "name": "Niklas Muennighoff"
+     },
+     {
+      "authorId": "2192609008",
+      "name": "Denis Kocetkov"
+     },
+     {
+      "authorId": "35966970",
+      "name": "Chenghao Mou"
+     },
+     {
+      "authorId": "82893387",
+      "name": "Marc Marone"
+     },
+     {
+      "authorId": "2003696840",
+      "name": "Christopher Akiki"
+     },
+     {
+      "authorId": "2133337166",
+      "name": "Jia Li"
+     },
+     {
+      "authorId": "2164872258",
+      "name": "Jenny Chim"
+     },
+     {
+      "authorId": "1409707585",
+      "name": "Qian Liu"
+     },
+     {
+      "authorId": "23913513",
+      "name": "Evgenii Zheltonozhskii"
+     },
+     {
+      "authorId": "2080123731",
+      "name": "Terry Yue Zhuo"
+     },
+     {
+      "authorId": "2135734748",
+      "name": "Thomas Wang"
+     },
+     {
+      "authorId": "90133940",
+      "name": "Olivier Dehaene"
+     },
+     {
+      "authorId": "2216716007",
+      "name": "Mishig Davaadorj"
+     },
+     {
+      "authorId": "1404999623",
+      "name": "J. Lamy-Poirier"
+     },
+     {
+      "authorId": "2165647953",
+      "name": "João Monteiro"
+     },
+     {
+      "authorId": "2001138860",
+      "name": "Oleh Shliazhko"
+     },
+     {
+      "authorId": "51921879",
+      "name": "Nicolas Gontier"
+     },
+     {
+      "authorId": "150247363",
+      "name": "Nicholas Meade"
+     },
+     {
+      "authorId": "2216716005",
+      "name": "A. Zebaze"
+     },
+     {
+      "authorId": "39043661",
+      "name": "Ming-Ho Yee"
+     },
+     {
+      "authorId": "2160540450",
+      "name": "Logesh Kumar Umapathi"
+     },
+     {
+      "authorId": "144549416",
+      "name": "Jian Zhu"
+     },
+     {
+      "authorId": "2098806399",
+      "name": "Benjamin Lipkin"
+     },
+     {
+      "authorId": "2025767395",
+      "name": "Muhtasham Oblokulov"
+     },
+     {
+      "authorId": "1390877035",
+      "name": "Zhi-Ruo Wang"
+     },
+     {
+      "authorId": "2680174",
+      "name": "V. Rudramurthy"
+     },
+     {
+      "authorId": "2074988455",
+      "name": "J. Stillerman"
+     },
+     {
+      "authorId": "80836534",
+      "name": "S. Patel"
+     },
+     {
+      "authorId": "133810684",
+      "name": "Dmitry Abulkhanov"
+     },
+     {
+      "authorId": "145302471",
+      "name": "Marco Zocca"
+     },
+     {
+      "authorId": "1879591269",
+      "name": "Manan Dey"
+     },
+     {
+      "authorId": "72871419",
+      "name": "Zhihan Zhang"
+     },
+     {
+      "authorId": "1992948200",
+      "name": "N. Fahmy"
+     },
+     {
+      "authorId": "34518411",
+      "name": "Urvashi Bhattacharyya"
+     },
+     {
+      "authorId": "38767143",
+      "name": "W. Yu"
+     },
+     {
+      "authorId": "2216707828",
+      "name": "Swayam Singh"
+     },
+     {
+      "authorId": "2165225321",
+      "name": "Sasha Luccioni"
+     },
+     {
+      "authorId": "2176184659",
+      "name": "Paulo Villegas"
+     },
+     {
+      "authorId": "2216716363",
+      "name": "M. Kunakov"
+     },
+     {
+      "authorId": "2096007",
+      "name": "Fedor Zhdanov"
+     },
+     {
+      "authorId": "2068219897",
+      "name": "Manuel Romero"
+     },
+     {
+      "authorId": "2288311064",
+      "name": "Tony Lee"
+     },
+     {
+      "authorId": "2151790441",
+      "name": "N. Timor"
+     },
+     {
+      "authorId": "2202586855",
+      "name": "Jennifer Ding"
+     },
+     {
+      "authorId": "2216724826",
+      "name": "Claire Schlesinger"
+     },
+     {
+      "authorId": "2184031883",
+      "name": "Hailey Schoelkopf"
+     },
+     {
+      "authorId": "29968727",
+      "name": "Jana Ebert"
+     },
+     {
+      "authorId": "24593911",
+      "name": "Tri Dao"
+     },
+     {
+      "authorId": "1381446720",
+      "name": "Mayank Mishra"
+     },
+     {
+      "authorId": "2060030895",
+      "name": "A. Gu"
+     },
+     {
+      "authorId": "2216708905",
+      "name": "Jennifer Robinson"
+     },
+     {
+      "authorId": "144901955",
+      "name": "Carolyn Jane Anderson"
+     },
+     {
+      "authorId": "2345696772",
+      "name": "Brendan Dolan-Gavitt"
+     },
+     {
+      "authorId": "2075459",
+      "name": "Danish Contractor"
+     },
+     {
+      "authorId": "145732771",
+      "name": "Siva Reddy"
+     },
+     {
+      "authorId": "47070750",
+      "name": "Daniel Fried"
+     },
+     {
+      "authorId": "3335364",
+      "name": "D. Bahdanau"
+     },
+     {
+      "authorId": "2262249",
+      "name": "Yacine Jernite"
+     },
+     {
+      "authorId": "2005399190",
+      "name": "Carlos Muñoz Ferrandis"
+     },
+     {
+      "authorId": "2054162307",
+      "name": "Sean M. Hughes"
+     },
+     {
+      "authorId": "50335211",
+      "name": "Thomas Wolf"
+     },
+     {
+      "authorId": "2100712",
+      "name": "Arjun Guha"
+     },
+     {
+      "authorId": "51128119",
+      "name": "Leandro von Werra"
+     },
+     {
+      "authorId": "2246060255",
+      "name": "Harm de Vries"
+     }
+    ],
+    "abstract": "The BigCode community, an open-scientific collaboration working on the responsible development of Large Language Models for Code (Code LLMs), introduces StarCoder and StarCoderBase: 15.5B parameter models with 8K context length, infilling capabilities and fast large-batch inference enabled by multi-query attention. StarCoderBase is trained on 1 trillion tokens sourced from The Stack, a large collection of permissively licensed GitHub repositories with inspection tools and an opt-out process. We fine-tuned StarCoderBase on 35B Python tokens, resulting in the creation of StarCoder. We perform the most comprehensive evaluation of Code LLMs to date and show that StarCoderBase outperforms every open Code LLM that supports multiple programming languages and matches or outperforms the OpenAI code-cushman-001 model. Furthermore, StarCoder outperforms every model that is fine-tuned on Python, can be prompted to achieve 40\\% pass@1 on HumanEval, and still retains its performance on other programming languages. We take several important steps towards a safe open-access model release, including an improved PII redaction pipeline and a novel attribution tracing tool, and make the StarCoder models publicly available under a more commercially viable version of the Open Responsible AI Model license."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4c552ad10efda5283f7b681f7dd2e532445259fc",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2305-04207",
+     "ArXiv": "2305.04207",
+     "DOI": "10.48550/arXiv.2305.04207",
+     "CorpusId": 258557344
+    },
+    "title": "No More Manual Tests? Evaluating and Improving ChatGPT for Unit Test Generation",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 236,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2305.04207",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2305.04207, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2176159206",
+      "name": "Zhi-Qiang Yuan"
+     },
+     {
+      "authorId": "2539239",
+      "name": "Yiling Lou"
+     },
+     {
+      "authorId": "2007711208",
+      "name": "Ming-Wei Liu"
+     },
+     {
+      "authorId": "2216553856",
+      "name": "Shiji Ding"
+     },
+     {
+      "authorId": "2296494155",
+      "name": "Kai-Xin Wang"
+     },
+     {
+      "authorId": "2116664540",
+      "name": "Yi-Xuan Chen"
+     },
+     {
+      "authorId": "2216694669",
+      "name": "Xin Peng"
+     }
+    ],
+    "abstract": "Unit testing is essential in detecting bugs in functionally-discrete program units. Manually writing high-quality unit tests is time-consuming and laborious. Although traditional techniques can generate tests with reasonable coverage, they exhibit low readability and cannot be directly adopted by developers. Recent work has shown the large potential of large language models (LLMs) in unit test generation, which can generate more human-like and meaningful test code. ChatGPT, the latest LLM incorporating instruction tuning and reinforcement learning, has performed well in various domains. However, It remains unclear how effective ChatGPT is in unit test generation. In this work, we perform the first empirical study to evaluate ChatGPT's capability of unit test generation. Specifically, we conduct a quantitative analysis and a user study to systematically investigate the quality of its generated tests regarding the correctness, sufficiency, readability, and usability. The tests generated by ChatGPT still suffer from correctness issues, including diverse compilation errors and execution failures. Still, the passing tests generated by ChatGPT resemble manually-written tests by achieving comparable coverage, readability, and even sometimes developers' preference. Our findings indicate that generating unit tests with ChatGPT could be very promising if the correctness of its generated tests could be further improved. Inspired by our findings above, we propose ChatTESTER, a novel ChatGPT-based unit test generation approach, which leverages ChatGPT itself to improve the quality of its generated tests. ChatTESTER incorporates an initial test generator and an iterative test refiner. Our evaluation demonstrates the effectiveness of ChatTESTER by generating 34.3% more compilable tests and 18.7% more tests with correct assertions than the default ChatGPT."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d44534ff6cde13abf3bbc365e4fb10664e1a0372",
+    "externalIds": {
+     "DBLP": "conf/sp/HaoLZCZQS23",
+     "DOI": "10.1109/SP46215.2023.10179298",
+     "CorpusId": 259257950
+    },
+    "title": "SyzDescribe: Principled, Automated, Static Generation of Syscall Descriptions for Kernel Drivers",
+    "venue": "IEEE Symposium on Security and Privacy",
+    "year": 2023,
+    "citationCount": 42,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SP46215.2023.10179298?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SP46215.2023.10179298, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2274902740",
+      "name": "Yu Hao"
+     },
+     {
+      "authorId": "2108309652",
+      "name": "Guoren Li"
+     },
+     {
+      "authorId": "2153558850",
+      "name": "Xiaochen Zou"
+     },
+     {
+      "authorId": "2108921127",
+      "name": "Weiteng Chen"
+     },
+     {
+      "authorId": "2383237483",
+      "name": "Shitong Zhu"
+     },
+     {
+      "authorId": "2280138982",
+      "name": "Zhiyun Qian"
+     },
+     {
+      "authorId": "34651617",
+      "name": "A. A. Sani"
+     }
+    ],
+    "abstract": "Fuzz testing operating system kernels has been effective overall in recent years. For example, syzkaller manages to find thousands of bugs in the Linux kernel since 2017. One necessary component of syzkaller is a collection of syscall descriptions that are often provided by human experts. However, to our knowledge, current syscall descriptions are largely written manually, which is both time-consuming and error-prone. It is especially challenging considering that there are many kernel drivers (for new hardware devices and beyond) that are continuously being developed and evolving over time. In this paper, we present a principled solution for generating syscall descriptions for Linux kernel drivers. At its core, we summarize and model the key invariants or programming conventions, extracted from the \"contract\" between the core kernel and drivers. This allows us to understand programmatically how a kernel driver is initialized and how its associated interfaces are constructed. With this insight, we have developed a solution in a tool called SyzDescribe that has been tested for over hundreds of kernel drivers. We show that the syscall descriptions produced by SyzDescribe are competitive to manually-curated ones, and much better than prior work (i.e., DIFUZE and KSG). Finally, we analyze the gap between our descriptions and the ground truth and point to future improvement opportunities."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "470754e17de89081f63dde4719922fe9b63251d5",
+    "externalIds": {
+     "ArXiv": "2304.02014",
+     "DBLP": "journals/corr/abs-2304-02014",
+     "DOI": "10.48550/arXiv.2304.02014",
+     "CorpusId": 257921820
+    },
+    "title": "Large Language Models are Edge-Case Fuzzers: Testing Deep Learning Libraries via FuzzGPT",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 118,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2304.02014",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2304.02014, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2156356240",
+      "name": "Yin-Lin Deng"
+     },
+     {
+      "authorId": "145349987",
+      "name": "Chun Xia"
+     },
+     {
+      "authorId": "2154173465",
+      "name": "Chenyuan Yang"
+     },
+     {
+      "authorId": "2145401799",
+      "name": "S. Zhang"
+     },
+     {
+      "authorId": "2131855241",
+      "name": "Shujing Yang"
+     },
+     {
+      "authorId": "2145398332",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Deep Learning (DL) library bugs affect downstream DL applications, emphasizing the need for reliable systems. Generating valid input programs for fuzzing DL libraries is challenging due to the need for satisfying both language syntax/semantics and constraints for constructing valid computational graphs. Recently, the TitanFuzz work demonstrates that modern Large Language Models (LLMs) can be directly leveraged to implicitly learn all the constraints to generate valid DL programs for fuzzing. However, LLMs tend to generate ordinary programs following similar patterns seen in their massive training corpora, while fuzzing favors unusual inputs that cover edge cases or are unlikely to be manually produced. To fill this gap, this paper proposes FuzzGPT, the first technique to prime LLMs to synthesize unusual programs for fuzzing. FuzzGPT is built on the well-known hypothesis that historical bug-triggering programs may include rare/valuable code ingredients important for bug finding. Traditional techniques leveraging such historical information require intensive human efforts to design dedicated generators and ensure the validity of generated programs. FuzzGPT demonstrates that this process can be fully automated via the intrinsic capabilities of LLMs (including fine-tuning and in-context learning), while being generalizable and applicable to challenging domains. While FuzzGPT can be applied with different LLMs, this paper focuses on the powerful GPT-style models: Codex and CodeGen. Moreover, FuzzGPT also shows the potential of directly leveraging the instruct-following capability of the recent ChatGPT for effective fuzzing. Evaluation on two popular DL libraries (PyTorch and TensorFlow) shows that FuzzGPT can substantially outperform TitanFuzz, detecting 76 bugs, with 49 already confirmed as previously unknown bugs, including 11 high-priority bugs or security vulnerabilities."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8dbd57469bb32e6d57f23f5e765bf1c9ac8e080c",
+    "externalIds": {
+     "ArXiv": "2303.12712",
+     "DBLP": "journals/corr/abs-2303-12712",
+     "CorpusId": 257663729
+    },
+    "title": "Sparks of Artificial General Intelligence: Early experiments with GPT-4",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 4512,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.12712, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "121645690",
+      "name": "Sébastien Bubeck"
+     },
+     {
+      "authorId": "143754359",
+      "name": "Varun Chandrasekaran"
+     },
+     {
+      "authorId": "2315830",
+      "name": "Ronen Eldan"
+     },
+     {
+      "authorId": "143614516",
+      "name": "J. Gehrke"
+     },
+     {
+      "authorId": "2064595436",
+      "name": "Eric Horvitz"
+     },
+     {
+      "authorId": "1783184",
+      "name": "Ece Kamar"
+     },
+     {
+      "authorId": "2397827688",
+      "name": "Peter Lee"
+     },
+     {
+      "authorId": "2109308930",
+      "name": "Yin Lee"
+     },
+     {
+      "authorId": "152244300",
+      "name": "Yuan-Fang Li"
+     },
+     {
+      "authorId": "23451726",
+      "name": "Scott M. Lundberg"
+     },
+     {
+      "authorId": "2268494857",
+      "name": "Harsha Nori"
+     },
+     {
+      "authorId": "2247662718",
+      "name": "Hamid Palangi"
+     },
+     {
+      "authorId": "78846919",
+      "name": "Marco Tulio Ribeiro"
+     },
+     {
+      "authorId": "144884116",
+      "name": "Yi Zhang"
+     }
+    ],
+    "abstract": "Artificial intelligence (AI) researchers have been developing and refining large language models (LLMs) that exhibit remarkable capabilities across a variety of domains and tasks, challenging our understanding of learning and cognition. The latest model developed by OpenAI, GPT-4, was trained using an unprecedented scale of compute and data. In this paper, we report on our investigation of an early version of GPT-4, when it was still in active development by OpenAI. We contend that (this early version of) GPT-4 is part of a new cohort of LLMs (along with ChatGPT and Google's PaLM for example) that exhibit more general intelligence than previous AI models. We discuss the rising capabilities and implications of these models. We demonstrate that, beyond its mastery of language, GPT-4 can solve novel and difficult tasks that span mathematics, coding, vision, medicine, law, psychology and more, without needing any special prompting. Moreover, in all of these tasks, GPT-4's performance is strikingly close to human-level performance, and often vastly surpasses prior models such as ChatGPT. Given the breadth and depth of GPT-4's capabilities, we believe that it could reasonably be viewed as an early (yet still incomplete) version of an artificial general intelligence (AGI) system. In our exploration of GPT-4, we put special emphasis on discovering its limitations, and we discuss the challenges ahead for advancing towards deeper and more comprehensive versions of AGI, including the possible need for pursuing a new paradigm that moves beyond next-word prediction. We conclude with reflections on societal influences of the recent technological leap and future research directions."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "383157f9059061faba4364c7d2141d0ff78c87fa",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2302-10166",
+     "ArXiv": "2302.10166",
+     "DOI": "10.1109/ICSE48619.2023.00178",
+     "CorpusId": 257038920
+    },
+    "title": "Learning Deep Semantics for Test Completion",
+    "venue": "International Conference on Software Engineering",
+    "year": 2023,
+    "citationCount": 113,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2302.10166",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2302.10166, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "5890416",
+      "name": "Pengyu Nie"
+     },
+     {
+      "authorId": "2056613957",
+      "name": "Rahul Banerjee"
+     },
+     {
+      "authorId": "22319255",
+      "name": "Junyi Jessy Li"
+     },
+     {
+      "authorId": "1797655",
+      "name": "R. Mooney"
+     },
+     {
+      "authorId": "2020926",
+      "name": "Milos Gligoric"
+     }
+    ],
+    "abstract": "Writing tests is a time-consuming yet essential task during software development. We propose to leverage recent advances in deep learning for text and code generation to assist developers in writing tests. We formalize the novel task of test completion to automatically complete the next statement in a test method based on the context of prior statements and the code under test. We develop TECo-a deep learning model using code semantics for test completion. The key insight underlying TECO is that predicting the next statement in a test method requires reasoning about code execution, which is hard to do with only syntax-level data that existing code completion models use. Teco extracts and uses six kinds of code semantics data, including the execution result of prior statements and the execution context of the test method. To provide a testbed for this new task, as well as to evaluate TECO, we collect a corpus of 130,934 test methods from 1,270 open-source Java projects. Our results show that Teco achieves an exact-match accuracy of 18, which is 29% higher than the best baseline using syntax-level data only. When measuring functional correctness of generated next statement, Teco can generate runnable code in 29% of the cases compared to 18% obtained by the best baseline. Moreover, Teco is sianificantly better than prior work on test oracle generation."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "bf8491bef353df126e2306ad2fe4b898697b906a",
+    "externalIds": {
+     "ArXiv": "2302.04023",
+     "ACL": "2023.ijcnlp-main.45",
+     "DBLP": "conf/ijcnlp/BangCLDSWLJYCDXF23",
+     "DOI": "10.18653/v1/2023.ijcnlp-main.45",
+     "CorpusId": 256662612
+    },
+    "title": "A Multitask, Multilingual, Multimodal Evaluation of ChatGPT on Reasoning, Hallucination, and Interactivity",
+    "venue": "International Joint Conference on Natural Language Processing",
+    "year": 2023,
+    "citationCount": 1846,
+    "openAccessPdf": {
+     "url": "https://aclanthology.org/2023.ijcnlp-main.45.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2302.04023, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "23672613",
+      "name": "Yejin Bang"
+     },
+     {
+      "authorId": "66986482",
+      "name": "Samuel Cahyawijaya"
+     },
+     {
+      "authorId": "40221187",
+      "name": "Nayeon Lee"
+     },
+     {
+      "authorId": "47653392",
+      "name": "Wenliang Dai"
+     },
+     {
+      "authorId": "144610224",
+      "name": "Dan Su"
+     },
+     {
+      "authorId": "150048491",
+      "name": "Bryan Wilie"
+     },
+     {
+      "authorId": "116344405",
+      "name": "Holy Lovenia"
+     },
+     {
+      "authorId": "3391272",
+      "name": "Ziwei Ji"
+     },
+     {
+      "authorId": "1660855299",
+      "name": "Tiezheng Yu"
+     },
+     {
+      "authorId": "2160716372",
+      "name": "Willy Chung"
+     },
+     {
+      "authorId": "2187874252",
+      "name": "Quyet V. Do"
+     },
+     {
+      "authorId": "98271906",
+      "name": "Yan Xu"
+     },
+     {
+      "authorId": "2057151752",
+      "name": "Pascale Fung"
+     }
+    ],
+    "abstract": "This paper proposes a framework for quantitatively evaluating interactive LLMs such as ChatGPT using publicly available data sets. We carry out an extensive technical evaluation of ChatGPT using 23 data sets covering 8 different common NLP application tasks. We evaluate the multitask, multilingual and multi-modal aspects of ChatGPT based on these data sets and a newly designed multimodal dataset. We find that ChatGPT outperforms LLMs with zero-shot learning on most tasks and even outperforms fine-tuned models on some tasks. We find that it is better at understanding non-Latin script languages than generating them. It is able to generate multimodal content from textual prompts, via an intermediate code generation step. Moreover, we find that ChatGPT is 63.41% accurate on average in 10 different reasoning categories under logical reasoning, non-textual reasoning, and commonsense reasoning, hence making it an unreliable reasoner. It is, for example, better at deductive than inductive reasoning. ChatGPT suffers from hallucination problems like other LLMs and it generates more extrinsic hallucinations from its parametric memory as it does not have access to an external knowledge base. Finally, the interactive feature of ChatGPT enables human collaboration with the underlying LLM to improve its performance, i.e, 8% ROUGE-1 on summarization and 2% ChrF++ on machine translation, in a multi-turn\"prompt engineering\"fashion. We also release codebase for evaluation set extraction."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "61c4abaef7564161ca39f40d3c511d0036a85f6f",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2302-04351",
+     "ArXiv": "2302.04351",
+     "DOI": "10.1109/ICSE48619.2023.00105",
+     "CorpusId": 256697147
+    },
+    "title": "Fuzzing Automatic Differentiation in Deep-Learning Libraries",
+    "venue": "International Conference on Software Engineering",
+    "year": 2023,
+    "citationCount": 67,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2302.04351",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2302.04351, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2154173465",
+      "name": "Chenyuan Yang"
+     },
+     {
+      "authorId": "2156356240",
+      "name": "Yin-Lin Deng"
+     },
+     {
+      "authorId": "2179641804",
+      "name": "Jiayi Yao"
+     },
+     {
+      "authorId": "2334965490",
+      "name": "Y. Tu"
+     },
+     {
+      "authorId": "119885875",
+      "name": "Han Li"
+     },
+     {
+      "authorId": "2145398332",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Deep learning (DL) has attracted wide attention and has been widely deployed in recent years. As a result, more and more research efforts have been dedicated to testing DL libraries and frameworks. However, existing work largely overlooked one crucial component of any DL system, automatic differentiation (AD), which is the basis for the recent development of DL. To this end, we propose ∇Fuzz, the first general and practical approach specifically targeting the critical AD component in DL libraries. Our key insight is that each DL library API can be abstracted into a function processing tensors/vectors, which can be differentially tested under various execution scenarios (for computing outputs/gradients with different implementations). We have implemented $\\nabla \\text{Fuzz}$ as a fully automated API-level fuzzer targeting AD in DL libraries, which utilizes differential testing on different execution scenarios to test both first-order and high-order gradients, and also includes automated filtering strategies to remove false positives caused by numerical instability. We have performed an extensive study on four of the most popular and actively-maintained DL libraries, PyTorch, TensorFlow, JAX, and OneFlow. The result shows that $\\nabla \\text{Fuzz}$ substantially outperforms state-of-the-art fuzzers in terms of both code coverage and bug detection. To date, $\\nabla \\text{Fuzz}$ has detected 173 bugs for the studied DL libraries, with 144 already confirmed by developers (117 of which are previously unknown bugs and 107 are related to AD). Remarkably, $\\nabla \\text{Fuzz}$ contributed 58.3% (7/12) of all high-priority AD bugs for PyTorch and JAX during a two-month period. None of the confirmed AD bugs were detected by existing fuzzers."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "66476832701361c9f9b2a7eb2354ee8cd9f72e67",
+    "externalIds": {
+     "ArXiv": "2212.14834",
+     "DBLP": "conf/issta/DengXPY023",
+     "DOI": "10.1145/3597926.3598067",
+     "CorpusId": 255340904
+    },
+    "title": "Large Language Models Are Zero-Shot Fuzzers: Fuzzing Deep-Learning Libraries via Large Language Models",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2022,
+    "citationCount": 441,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3597926.3598067",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2212.14834, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2156356240",
+      "name": "Yin-Lin Deng"
+     },
+     {
+      "authorId": "145349987",
+      "name": "Chun Xia"
+     },
+     {
+      "authorId": "2149118115",
+      "name": "Haoran Peng"
+     },
+     {
+      "authorId": "2154173465",
+      "name": "Chenyuan Yang"
+     },
+     {
+      "authorId": "2145398332",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Deep Learning (DL) systems have received exponential growth in popularity and have become ubiquitous in our everyday life. Such systems are built on top of popular DL libraries, e.g., TensorFlow and PyTorch which provide APIs as building blocks for DL systems. Detecting bugs in these DL libraries is critical for almost all downstream DL systems in ensuring effectiveness/safety for end users. Meanwhile, traditional fuzzing techniques can be hardly effective for such a challenging domain since the input DL programs need to satisfy both the input language (e.g., Python) syntax/semantics and the DL API input/shape constraints for tensor computations. To address these limitations, we propose TitanFuzz – the first approach to directly leveraging Large Language Models (LLMs) to generate input programs for fuzzing DL libraries. LLMs are titanic models trained on billions of code snippets and can autoregressively generate human-like code snippets. Our key insight is that modern LLMs can also include numerous code snippets invoking DL library APIs in their training corpora, and thus can implicitly learn both language syntax/semantics and intricate DL API constraints for valid DL program generation. More specifically, we use both generative and infilling LLMs (e.g., Codex/InCoder) to generate and mutate valid/diverse input DL programs for fuzzing. Our experimental results demonstrate that TitanFuzz can achieve 30.38%/50.84% higher code coverage than state-of-the-art fuzzers on TensorFlow/PyTorch. Furthermore, TitanFuzz is able to detect 65 bugs, with 44 already confirmed as previously unknown bugs. This paper demonstrates that modern titanic LLMs can be leveraged to directly perform both generation-based and mutation-based fuzzing studied for decades, while being fully automated, generalizable, and applicable to domains challenging for traditional approaches (such as DL systems). We hope TitanFuzz can stimulate more work in this promising direction of LLMs for fuzzing."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5aec1050fd62971f2b40b597ef7526fbc820beab",
+    "externalIds": {
+     "ArXiv": "2210.14179",
+     "DBLP": "conf/icse/XiaWZ23",
+     "DOI": "10.1109/ICSE48619.2023.00129",
+     "CorpusId": 259860439
+    },
+    "title": "Automated Program Repair in the Era of Large Pre-trained Language Models",
+    "venue": "International Conference on Software Engineering",
+    "year": 2022,
+    "citationCount": 424,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2210.14179",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2210.14179, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145349987",
+      "name": "Chun Xia"
+     },
+     {
+      "authorId": null,
+      "name": "Yu-Xiang Wei"
+     },
+     {
+      "authorId": "2145398332",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Automated Program Repair (APR) aims to help developers automatically patch software bugs. However, current state-of-the-art traditional and learning-based APR techniques face the problem of limited patch variety, failing to fix complicated bugs. This is mainly due to the reliance on bug-fixing datasets to craft fix templates (traditional) or directly predict potential patches (learning-based). Large Pre-Trained Language Models (LLMs), trained using billions of text/code tokens, can potentially help avoid this issue. Very recently, researchers have directly leveraged LLMs for APR without relying on any bug-fixing datasets. Meanwhile, such existing work either failed to include state-of-the-art LLMs or was not evaluated on realistic datasets. Thus, the true power of modern LLMs on the important APR problem is yet to be revealed. In this work, we perform the first extensive study on directly applying LLMs for APR. We select 9 recent state-of-the-art LLMs, including both generative and infilling models, ranging from 125M to 20B in size. We designed 3 different repair settings to evaluate the different ways we can use LLMs to generate patches: 1) generate the entire patch function, 2) fill in a chunk of code given the prefix and suffix 3) output a single line fix. We apply the LLMs under these repair settings on 5 datasets across 3 different languages and compare different LLMs in the number of bugs fixed, generation speed and compilation rate. We also compare the LLMs against recent state-of-the-art APR tools. Our study demonstrates that directly applying state-of-the-art LLMs can already substantially outperform all existing APR techniques on all our datasets. Among the studied LLMs, the scaling effect exists for APR where larger models tend to achieve better performance. Also, we show for the first time that suffix code after the buggy line (adopted in infilling-style APR) is important in not only generating more fixes but more patches with higher compilation rate. Besides patch generation, the LLMs consider correct patches to be more natural than other ones, and can even be leveraged for effective patch ranking or patch correctness checking. Lastly, we show that LLM-based APR can be further substantially boosted via: 1) increasing the sample size, and 2) incorporating fix template information."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a7bca45c1e450de0d3abdbb65e805041027ea498",
+    "externalIds": {
+     "DBLP": "conf/issta/MaZRLMLZ22",
+     "DOI": "10.1145/3533767.3534226",
+     "CorpusId": 250562484
+    },
+    "title": "PrIntFuzz: fuzzing Linux drivers via automated virtual device simulation",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2022,
+    "citationCount": 32,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3533767.3534226",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3533767.3534226?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3533767.3534226, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2176493732",
+      "name": "Zheyu Ma"
+     },
+     {
+      "authorId": "49217507",
+      "name": "Bodong Zhao"
+     },
+     {
+      "authorId": "2176397494",
+      "name": "Letu Ren"
+     },
+     {
+      "authorId": "2117985339",
+      "name": "Zheming Li"
+     },
+     {
+      "authorId": "1796709",
+      "name": "Si-Qi Ma"
+     },
+     {
+      "authorId": "1708419",
+      "name": "Xia-Pu Luo"
+     },
+     {
+      "authorId": "2152737778",
+      "name": "Chao Zhang"
+     }
+    ],
+    "abstract": "Linux drivers share the same address space and privilege with the core of the kernel but have a much larger code base and attack surface. The Linux drivers are not well tested and have weaker security guarantees than the kernel. Missing support from hardware devices, existing fuzzing solutions fail to cover a large portion of the driver code, e.g., the initialization code and interrupt handlers. In this paper, we present PrIntFuzz, an efficient and universal fuzzing framework that can test the overlooked driver code, including the PRobing code and INTerrupt handlers. PrIntFuzz first extracts knowledge from the driver through inter-procedural field-sensitive, path-sensitive, and flow-sensitive static analysis. Then it utilizes the information to build a flexible and efficient simulator, which supports device probing, hardware interrupts emulation and device I/O interception. Lastly, PrIntFuzz applies a multi-dimension fuzzing strategy to explore the overlooked code. We have developed a prototype of PrIntFuzz and successfully simulated 311 virtual PCI (Peripheral Component Interconnect) devices, 472 virtual I2C (Inter-Integrated Circuit) devices, 169 virtual USB (Universal Serial Bus) devices, and found 150 bugs in the corresponding device drivers. We have submitted patches for these bugs to the Linux kernel community, and 59 patches have been merged so far. In a control experiment of Linux 5.10-rc6, PrIntFuzz found 99 bugs, while the state-of-the-art fuzzer only found 50. PrIntFuzz covers 11,968 basic blocks on the latest Linux kernel, while the state-of-the-art fuzzer Syzkaller only covers 2,353 basic blocks."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d766bffc357127e0dc86dd69561d5aeb520d6f4c",
+    "externalIds": {
+     "ArXiv": "2203.02155",
+     "DBLP": "journals/corr/abs-2203-02155",
+     "DOI": "10.52202/068431-2011",
+     "CorpusId": 246426909
+    },
+    "title": "Training language models to follow instructions with human feedback",
+    "venue": "Neural Information Processing Systems",
+    "year": 2022,
+    "citationCount": 25076,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2203.02155, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "31793034",
+      "name": "Long Ouyang"
+     },
+     {
+      "authorId": "49387725",
+      "name": "Jeff Wu"
+     },
+     {
+      "authorId": "2115903168",
+      "name": "Xu Jiang"
+     },
+     {
+      "authorId": "2061137049",
+      "name": "Diogo Almeida"
+     },
+     {
+      "authorId": "2064084601",
+      "name": "Carroll L. Wainwright"
+     },
+     {
+      "authorId": "2051714782",
+      "name": "Pamela Mishkin"
+     },
+     {
+      "authorId": null,
+      "name": "Chong Zhang"
+     },
+     {
+      "authorId": "144517868",
+      "name": "S. Agarwal"
+     },
+     {
+      "authorId": "2117680841",
+      "name": "Katarina Slama"
+     },
+     {
+      "authorId": "2064770039",
+      "name": "Alex Ray"
+     },
+     {
+      "authorId": "47971768",
+      "name": "John D. Schulman"
+     },
+     {
+      "authorId": "2052366271",
+      "name": "Jacob Hilton"
+     },
+     {
+      "authorId": "2151735262",
+      "name": "Fraser Kelton"
+     },
+     {
+      "authorId": "2142365973",
+      "name": "Luke E. Miller"
+     },
+     {
+      "authorId": "2151735251",
+      "name": "M. Simens"
+     },
+     {
+      "authorId": "119609682",
+      "name": "Amanda Askell"
+     },
+     {
+      "authorId": "2930640",
+      "name": "Peter Welinder"
+     },
+     {
+      "authorId": "145791315",
+      "name": "Paul F. Christiano"
+     },
+     {
+      "authorId": "2990741",
+      "name": "Jan Leike"
+     },
+     {
+      "authorId": "49407415",
+      "name": "Ryan J. Lowe"
+     }
+    ],
+    "abstract": "Making language models bigger does not inherently make them better at following a user's intent. For example, large language models can generate outputs that are untruthful, toxic, or simply not helpful to the user. In other words, these models are not aligned with their users. In this paper, we show an avenue for aligning language models with user intent on a wide range of tasks by fine-tuning with human feedback. Starting with a set of labeler-written prompts and prompts submitted through the OpenAI API, we collect a dataset of labeler demonstrations of the desired model behavior, which we use to fine-tune GPT-3 using supervised learning. We then collect a dataset of rankings of model outputs, which we use to further fine-tune this supervised model using reinforcement learning from human feedback. We call the resulting models InstructGPT. In human evaluations on our prompt distribution, outputs from the 1.3B parameter InstructGPT model are preferred to outputs from the 175B GPT-3, despite having 100x fewer parameters. Moreover, InstructGPT models show improvements in truthfulness and reductions in toxic output generation while having minimal performance regressions on public NLP datasets. Even though InstructGPT still makes simple mistakes, our results show that fine-tuning with human feedback is a promising direction for aligning language models with human intent."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b32a6f6ef7dd775e0f876b4713ceccebc56e651e",
+    "externalIds": {
+     "ArXiv": "2202.13169",
+     "DBLP": "conf/pldi/Xu0NH22",
+     "DOI": "10.1145/3520312.3534862",
+     "CorpusId": 247158549
+    },
+    "title": "A systematic evaluation of large language models of code",
+    "venue": "MAPS@PLDI",
+    "year": 2022,
+    "citationCount": 912,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3520312.3534862",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2202.13169, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "40027632",
+      "name": "Frank F. Xu"
+     },
+     {
+      "authorId": "47051926",
+      "name": "Uri Alon"
+     },
+     {
+      "authorId": "1700325",
+      "name": "Graham Neubig"
+     },
+     {
+      "authorId": "22747364",
+      "name": "Vincent J. Hellendoorn"
+     }
+    ],
+    "abstract": "Large language models (LMs) of code have recently shown tremendous promise in completing code and synthesizing code from natural language descriptions. However, the current state-of-the-art code LMs (e.g., Codex) are not publicly available, leaving many questions about their model and data design decisions. We aim to fill in some of these blanks through a systematic evaluation of the largest existing models: Codex, GPT-J, GPT-Neo, GPT-NeoX-20B, and CodeParrot, across various programming languages. Although Codex itself is not open-source, we find that existing opensource models do achieve close results in some programming languages, although targeted mainly for natural language modeling. We further identify an important missing piece in the form of a large open-source model trained exclusively on a multi-lingual corpus of code. We release a new model, PolyCoder, with 2.7B parameters based on the GPT-2 architecture, that was trained on 249GB of code across 12 programming languages on a single machine. In the C programming language, PolyCoder outperforms all models including Codex. Our trained models are open-source and publicly available at https://github.com/VHellendoorn/Code-LMs, which enables future research and application in this area. We have an online appendix at https://arxiv.org/abs/2202.13169."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3def68bd0f856886d34272840a7f81588f2bc082",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2202-03629",
+     "ArXiv": "2202.03629",
+     "DOI": "10.1145/3571730",
+     "CorpusId": 246652372
+    },
+    "title": "Survey of Hallucination in Natural Language Generation",
+    "venue": "ACM Computing Surveys",
+    "year": 2022,
+    "citationCount": 6311,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2202.03629",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2202.03629, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3391272",
+      "name": "Ziwei Ji"
+     },
+     {
+      "authorId": "40221187",
+      "name": "Nayeon Lee"
+     },
+     {
+      "authorId": "1397300094",
+      "name": "Rita Frieske"
+     },
+     {
+      "authorId": "1660855299",
+      "name": "Tiezheng Yu"
+     },
+     {
+      "authorId": "49678544",
+      "name": "D. Su"
+     },
+     {
+      "authorId": "98271906",
+      "name": "Yan Xu"
+     },
+     {
+      "authorId": "38524906",
+      "name": "Etsuko Ishii"
+     },
+     {
+      "authorId": "23672613",
+      "name": "Yejin Bang"
+     },
+     {
+      "authorId": "94210578",
+      "name": "Delong Chen"
+     },
+     {
+      "authorId": "47653392",
+      "name": "Wenliang Dai"
+     },
+     {
+      "authorId": "2111680936",
+      "name": "Andrea Madotto"
+     },
+     {
+      "authorId": "40539650",
+      "name": "Pascale Fung"
+     }
+    ],
+    "abstract": "Natural Language Generation (NLG) has improved exponentially in recent years thanks to the development of sequence-to-sequence deep learning technologies such as Transformer-based language models. This advancement has led to more fluent and coherent NLG, leading to improved development in downstream tasks such as abstractive summarization, dialogue generation, and data-to-text generation. However, it is also apparent that deep learning based generation is prone to hallucinate unintended text, which degrades the system performance and fails to meet user expectations in many real-world scenarios. To address this issue, many studies have been presented in measuring and mitigating hallucinated texts, but these have never been reviewed in a comprehensive manner before. In this survey, we thus provide a broad overview of the research progress and challenges in the hallucination problem in NLG. The survey is organized into two parts: (1) a general overview of metrics, mitigation methods, and future directions, and (2) an overview of task-specific research progress on hallucinations in the following downstream tasks, namely abstractive summarization, dialogue generation, generative question answering, data-to-text generation, and machine translation. This survey serves to facilitate collaborative efforts among researchers in tackling the challenge of hallucinated texts in NLG."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8c8d4698873fc56e0358cfd5c346ca8c669aaf3a",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2201-06589",
+     "ArXiv": "2201.06589",
+     "DOI": "10.1145/3510003.3510041",
+     "CorpusId": 246016475
+    },
+    "title": "Free Lunch for Testing: Fuzzing Deep-Learning Libraries from Open Source",
+    "venue": "International Conference on Software Engineering",
+    "year": 2022,
+    "citationCount": 169,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2201.06589, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2028616391",
+      "name": "Anjiang Wei"
+     },
+     {
+      "authorId": "2156356240",
+      "name": "Yin-Lin Deng"
+     },
+     {
+      "authorId": "2154173465",
+      "name": "Chenyuan Yang"
+     },
+     {
+      "authorId": "2145398332",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Deep learning (DL) systems can make our life much easier, and thus are gaining more and more attention from both academia and industry. Meanwhile, bugs in DL systems can be disastrous, and can even threaten human lives in safety-critical applications. To date, a huge body of research efforts have been dedicated to testing DL models. However, interestingly, there is still limited work for testing the underlying DL libraries, which are the foundation for building, optimizing, and running DL models. One potential reason is that test generation for the underlying DL libraries can be rather challenging since their public APIs are mainly exposed in Python, making it even hard to automatically determine the API input parameter types due to dynamic typing. In this paper, we propose FreeFuzz, the first approach to fuzzing DL libraries via mining from open source. More specifically, FreeFuzz obtains code/models from three different sources: 1) code snippets from the library documentation, 2) library developer tests, and 3) DL models in the wild. Then, FreeFuzz automatically runs all the collected code/models with instrumentation to trace the dynamic information for each covered API, including the types and values of each parameter during invocation, and shapes of input/output tensors. Lastly, FreeFuzz will leverage the traced dynamic information to perform fuzz testing for each covered API. The extensive study of FreeFuzz on PyTorch and TensorFlow, two of the most popular DL libraries, shows that FreeFuzz is able to automatically trace valid dynamic information for fuzzing 1158 popular APIs, 9X more than state-of-the-art LEMON with 3.5X lower overhead than LEMON. To date, FreeFuzz has detected 49 bugs for PyTorch and TensorFlow (with 38 already confirmed by developers as previously unknown)."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "15db861ed280cd348362fb9ca45a2571ef1217b2",
+    "externalIds": {
+     "DBLP": "conf/ccs/ChenWZQ21",
+     "DOI": "10.1145/3460120.3484564",
+     "CorpusId": 237624140
+    },
+    "title": "SyzGen: Automated Generation of Syscall Specification of Closed-Source macOS Drivers",
+    "venue": "Conference on Computer and Communications Security",
+    "year": 2021,
+    "citationCount": 48,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3460120.3484564",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3460120.3484564?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3460120.3484564, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2108921127",
+      "name": "Weiteng Chen"
+     },
+     {
+      "authorId": "2153605100",
+      "name": "Yu Wang"
+     },
+     {
+      "authorId": "2148906814",
+      "name": "Zheng Zhang"
+     },
+     {
+      "authorId": "1794927",
+      "name": "Zhi-Yun Qian"
+     }
+    ],
+    "abstract": "Kernel drivers are a critical part of the attack surface since they constitute a large fraction of kernel codebase and oftentimes lack proper vetting, especially for those closed-source ones. Unfortunately, the complex input structure and unknown relationships/dependencies among interfaces make them very challenging to understand. Thus, security analysts primarily rely on manual audit for interface recovery to generate meaningful fuzzing test cases. In this paper, we present SyzGen, a first attempt to automate the generation of syscall specifications for closed-source macOS drivers and facilitate interface-aware fuzzing. We leverage two insights to overcome the challenges of binary analysis: (1) iterative refinement of syscall knowledge and (2) extraction and extrapolation of dependencies from a small number of execution traces. We evaluated our approach on 25 targets. The results show that SyzGen can effectively produce high-quality specifications, leading to 34 bugs, including one that attackers can exploit to escalate privilege, and 2 CVEs to date."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "32740e3e19a6b34f1d5f04712d30f8028934e2d4",
+    "externalIds": {
+     "DBLP": "conf/sosp/SunSWLJCC21",
+     "DOI": "10.1145/3477132.3483547",
+     "CorpusId": 239029007
+    },
+    "title": "HEALER: Relation Learning Guided Kernel Fuzzing",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2021,
+    "citationCount": 92,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3477132.3483547?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3477132.3483547, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2118179408",
+      "name": "Hao Sun"
+     },
+     {
+      "authorId": "152687304",
+      "name": "Yu-Heng Shen"
+     },
+     {
+      "authorId": "2048626405",
+      "name": "Cong Wang"
+     },
+     {
+      "authorId": "2144167643",
+      "name": "Jian-Zhong Liu"
+     },
+     {
+      "authorId": "152771714",
+      "name": "Yu Jiang"
+     },
+     {
+      "authorId": "2117182905",
+      "name": "Ting Chen"
+     },
+     {
+      "authorId": "2133363225",
+      "name": "Aiguo Cui"
+     }
+    ],
+    "abstract": "Modern operating system kernels are too complex to be free of bugs. Fuzzing is a promising approach for vulnerability detection and has been applied to kernel testing. However, existing work does not consider the influence relations between system calls when generating and mutating inputs, resulting in difficulties when trying to reach into the kernel's deeper logic effectively. In this paper, we propose HEALER, a kernel fuzzer that improves fuzzing's effectiveness by utilizing system call relation learning. HEALER learns the influence relations between system calls by dynamically analyzing minimized test cases. Then, HEALER utilizes the learned relations to guide input generation and mutation, which improves the quality of test cases and the effectiveness of fuzzing. We implemented HEALER and evaluated its performance on recent versions of the Linux kernel. Compared to state-of-the-art kernel fuzzers such as Syzkaller and Moonshine, HEALER improves branch coverage by 28% and 21%, while achieving a speedup of 2.2x and 1.8x, respectively. In addition, HEALER detected 218 vulnerabilities, 33 of which are previously unknown and have been confirmed by the corresponding kernel maintainers."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "acbdbf49f9bc3f151b93d9ca9a06009f4f6eb269",
+    "externalIds": {
+     "ArXiv": "2107.03374",
+     "DBLP": "journals/corr/abs-2107-03374",
+     "CorpusId": 235755472
+    },
+    "title": "Evaluating Large Language Models Trained on Code",
+    "venue": "arXiv.org",
+    "year": 2021,
+    "citationCount": 12206,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2107.03374, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2108828435",
+      "name": "Mark Chen"
+     },
+     {
+      "authorId": "2065005836",
+      "name": "Jerry Tworek"
+     },
+     {
+      "authorId": "35450887",
+      "name": "Heewoo Jun"
+     },
+     {
+      "authorId": "153930486",
+      "name": "Qiming Yuan"
+     },
+     {
+      "authorId": "1463773776",
+      "name": "Henrique Pondé de Oliveira Pinto"
+     },
+     {
+      "authorId": "2053807409",
+      "name": "J. Kaplan"
+     },
+     {
+      "authorId": "144632352",
+      "name": "Harrison Edwards"
+     },
+     {
+      "authorId": "2311887305",
+      "name": "Yuri Burda"
+     },
+     {
+      "authorId": "2117706920",
+      "name": "Nicholas Joseph"
+     },
+     {
+      "authorId": "2065151121",
+      "name": "Greg Brockman"
+     },
+     {
+      "authorId": "2064770039",
+      "name": "Alex Ray"
+     },
+     {
+      "authorId": "41158993",
+      "name": "Raul Puri"
+     },
+     {
+      "authorId": "2064404342",
+      "name": "G. Krueger"
+     },
+     {
+      "authorId": "2136008481",
+      "name": "Michael Petrov"
+     },
+     {
+      "authorId": "2103414",
+      "name": "H. Khlaaf"
+     },
+     {
+      "authorId": "144864359",
+      "name": "G. Sastry"
+     },
+     {
+      "authorId": "2051714782",
+      "name": "Pamela Mishkin"
+     },
+     {
+      "authorId": "1466431052",
+      "name": "Brooke Chan"
+     },
+     {
+      "authorId": "145565184",
+      "name": "Scott Gray"
+     },
+     {
+      "authorId": "39849748",
+      "name": "Nick Ryder"
+     },
+     {
+      "authorId": "2068123790",
+      "name": "Mikhail Pavlov"
+     },
+     {
+      "authorId": "146162186",
+      "name": "Alethea Power"
+     },
+     {
+      "authorId": "40527594",
+      "name": "Lukasz Kaiser"
+     },
+     {
+      "authorId": "2275251620",
+      "name": "Mo Bavarian"
+     },
+     {
+      "authorId": "2059411355",
+      "name": "Clemens Winter"
+     },
+     {
+      "authorId": "2275252092",
+      "name": "P. Tillet"
+     },
+     {
+      "authorId": "9927844",
+      "name": "F. Such"
+     },
+     {
+      "authorId": "80876468",
+      "name": "D. Cummings"
+     },
+     {
+      "authorId": "3407285",
+      "name": "Matthias Plappert"
+     },
+     {
+      "authorId": "2117714459",
+      "name": "Fotios Chantzis"
+     },
+     {
+      "authorId": "2057742918",
+      "name": "Elizabeth Barnes"
+     },
+     {
+      "authorId": "1404060687",
+      "name": "A. Herbert-Voss"
+     },
+     {
+      "authorId": "39121861",
+      "name": "W. H. Guss"
+     },
+     {
+      "authorId": "38967461",
+      "name": "Alex Nichol"
+     },
+     {
+      "authorId": "34800652",
+      "name": "A. Paino"
+     },
+     {
+      "authorId": "145950540",
+      "name": "N. Tezak"
+     },
+     {
+      "authorId": "2275750817",
+      "name": "Jie Tang"
+     },
+     {
+      "authorId": "2256699302",
+      "name": "Igor Babuschkin"
+     },
+     {
+      "authorId": "2054519183",
+      "name": "S. Balaji"
+     },
+     {
+      "authorId": "150298413",
+      "name": "Shantanu Jain"
+     },
+     {
+      "authorId": "2331855884",
+      "name": "William Saunders"
+     },
+     {
+      "authorId": "144239765",
+      "name": "Christopher Hesse"
+     },
+     {
+      "authorId": "153480842",
+      "name": "A. Carr"
+     },
+     {
+      "authorId": "2990741",
+      "name": "Jan Leike"
+     },
+     {
+      "authorId": "3381809",
+      "name": "Joshua Achiam"
+     },
+     {
+      "authorId": "40055795",
+      "name": "Vedant Misra"
+     },
+     {
+      "authorId": "1404556973",
+      "name": "Evan Morikawa"
+     },
+     {
+      "authorId": "38909097",
+      "name": "A. Radford"
+     },
+     {
+      "authorId": "3555117",
+      "name": "M. Knight"
+     },
+     {
+      "authorId": "35167962",
+      "name": "Miles Brundage"
+     },
+     {
+      "authorId": "2117715631",
+      "name": "M. Murati"
+     },
+     {
+      "authorId": "2059169400",
+      "name": "Katie Mayer"
+     },
+     {
+      "authorId": "2930640",
+      "name": "Peter Welinder"
+     },
+     {
+      "authorId": "39593364",
+      "name": "Bob McGrew"
+     },
+     {
+      "authorId": "2698777",
+      "name": "D. Amodei"
+     },
+     {
+      "authorId": "52238703",
+      "name": "Sam McCandlish"
+     },
+     {
+      "authorId": "1701686",
+      "name": "I. Sutskever"
+     },
+     {
+      "authorId": "2563432",
+      "name": "W. Zaremba"
+     }
+    ],
+    "abstract": "We introduce Codex, a GPT language model fine-tuned on publicly available code from GitHub, and study its Python code-writing capabilities. A distinct production version of Codex powers GitHub Copilot. On HumanEval, a new evaluation set we release to measure functional correctness for synthesizing programs from docstrings, our model solves 28.8% of the problems, while GPT-3 solves 0% and GPT-J solves 11.4%. Furthermore, we find that repeated sampling from the model is a surprisingly effective strategy for producing working solutions to difficult prompts. Using this method, we solve 70.2% of our problems with 100 samples per problem. Careful investigation of our model reveals its limitations, including difficulty with docstrings describing long chains of operations and with binding operations to variables. Finally, we discuss the potential broader impacts of deploying powerful code generation technologies, covering safety, security, and economics."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "31465d428978ecc8c81fbd011132dd2051938df4",
+    "externalIds": {
+     "DBLP": "journals/pacmpl/LivinskiiBR20",
+     "MAG": "3107362213",
+     "DOI": "10.1145/3428264",
+     "CorpusId": 227044850
+    },
+    "title": "Random testing for C and C++ compilers with YARPGen",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2020,
+    "citationCount": 200,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3428264",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3428264?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3428264, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "103172904",
+      "name": "V. Livinskii"
+     },
+     {
+      "authorId": "3358887",
+      "name": "Dmitry Babokin"
+     },
+     {
+      "authorId": "1783210",
+      "name": "J. Regehr"
+     }
+    ],
+    "abstract": "Compilers should not crash and they should not miscompile applications. Random testing is an effective method for finding compiler bugs that have escaped other kinds of testing. This paper presents Yet Another Random Program Generator (YARPGen), a random test-case generator for C and C++ that we used to find and report more than 220 bugs in GCC, LLVM, and the Intel® C++ Compiler. Our research contributions include a method for generating expressive programs that avoid undefined behavior without using dynamic checks, and generation policies, a mechanism for increasing diversity of generated code and for triggering more optimizations. Generation policies decrease the testing time to find hard-to-trigger compiler bugs and, for the kinds of scalar optimizations YARPGen was designed to stress-test, increase the number of times these optimizations are applied by the compiler by an average of 20% for LLVM and 40% for GCC. We also created tools for automating most of the common tasks related to compiler fuzzing; these tools are also useful for fuzzers other than ours."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "90abbc2cf38462b954ae1b772fac9532e2ccd8b0",
+    "externalIds": {
+     "DBLP": "conf/nips/BrownMRSKDNSSAA20",
+     "MAG": "3030163527",
+     "ArXiv": "2005.14165",
+     "CorpusId": 218971783
+    },
+    "title": "Language Models are Few-Shot Learners",
+    "venue": "Neural Information Processing Systems",
+    "year": 2020,
+    "citationCount": 64827,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2005.14165, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "31035595",
+      "name": "Tom B. Brown"
+     },
+     {
+      "authorId": "2056658938",
+      "name": "Benjamin Mann"
+     },
+     {
+      "authorId": "39849748",
+      "name": "Nick Ryder"
+     },
+     {
+      "authorId": "2065894334",
+      "name": "Melanie Subbiah"
+     },
+     {
+      "authorId": "152724169",
+      "name": "J. Kaplan"
+     },
+     {
+      "authorId": "6515819",
+      "name": "Prafulla Dhariwal"
+     },
+     {
+      "authorId": "2072676",
+      "name": "Arvind Neelakantan"
+     },
+     {
+      "authorId": "67311962",
+      "name": "Pranav Shyam"
+     },
+     {
+      "authorId": "144864359",
+      "name": "G. Sastry"
+     },
+     {
+      "authorId": "119609682",
+      "name": "Amanda Askell"
+     },
+     {
+      "authorId": "144517868",
+      "name": "S. Agarwal"
+     },
+     {
+      "authorId": "1404060687",
+      "name": "A. Herbert-Voss"
+     },
+     {
+      "authorId": "2064404342",
+      "name": "G. Krueger"
+     },
+     {
+      "authorId": "103143311",
+      "name": "T. Henighan"
+     },
+     {
+      "authorId": "48422824",
+      "name": "R. Child"
+     },
+     {
+      "authorId": "1992922591",
+      "name": "A. Ramesh"
+     },
+     {
+      "authorId": "2052152920",
+      "name": "Daniel M. Ziegler"
+     },
+     {
+      "authorId": "49387725",
+      "name": "Jeff Wu"
+     },
+     {
+      "authorId": "2059411355",
+      "name": "Clemens Winter"
+     },
+     {
+      "authorId": "144239765",
+      "name": "Christopher Hesse"
+     },
+     {
+      "authorId": "2108828435",
+      "name": "Mark Chen"
+     },
+     {
+      "authorId": "2064673055",
+      "name": "Eric Sigler"
+     },
+     {
+      "authorId": "1380985420",
+      "name": "Mateusz Litwin"
+     },
+     {
+      "authorId": "145565184",
+      "name": "Scott Gray"
+     },
+     {
+      "authorId": "1490681878",
+      "name": "Benjamin Chess"
+     },
+     {
+      "authorId": "2115193883",
+      "name": "Jack Clark"
+     },
+     {
+      "authorId": "133740015",
+      "name": "Christopher Berner"
+     },
+     {
+      "authorId": "52238703",
+      "name": "Sam McCandlish"
+     },
+     {
+      "authorId": "38909097",
+      "name": "A. Radford"
+     },
+     {
+      "authorId": "1701686",
+      "name": "I. Sutskever"
+     },
+     {
+      "authorId": "2698777",
+      "name": "D. Amodei"
+     }
+    ],
+    "abstract": "Recent work has demonstrated substantial gains on many NLP tasks and benchmarks by pre-training on a large corpus of text followed by fine-tuning on a specific task. While typically task-agnostic in architecture, this method still requires task-specific fine-tuning datasets of thousands or tens of thousands of examples. By contrast, humans can generally perform a new language task from only a few examples or from simple instructions - something which current NLP systems still largely struggle to do. Here we show that scaling up language models greatly improves task-agnostic, few-shot performance, sometimes even reaching competitiveness with prior state-of-the-art fine-tuning approaches. Specifically, we train GPT-3, an autoregressive language model with 175 billion parameters, 10x more than any previous non-sparse language model, and test its performance in the few-shot setting. For all tasks, GPT-3 is applied without any gradient updates or fine-tuning, with tasks and few-shot demonstrations specified purely via text interaction with the model. GPT-3 achieves strong performance on many NLP datasets, including translation, question-answering, and cloze tasks, as well as several tasks that require on-the-fly reasoning or domain adaptation, such as unscrambling words, using a novel word in a sentence, or performing 3-digit arithmetic. At the same time, we also identify some datasets where GPT-3's few-shot learning still struggles, as well as some datasets where GPT-3 faces methodological issues related to training on large web corpora. Finally, we find that GPT-3 can generate samples of news articles which human evaluators have difficulty distinguishing from articles written by humans. We discuss broader societal impacts of this finding and of GPT-3 in general."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0fe2636446cd686830da3d971b31a004d6094b3c",
+    "externalIds": {
+     "ArXiv": "2002.08155",
+     "DBLP": "conf/emnlp/FengGTDFGS0LJZ20",
+     "MAG": "3008088841",
+     "ACL": "2020.findings-emnlp.139",
+     "DOI": "10.18653/v1/2020.findings-emnlp.139",
+     "CorpusId": 211171605
+    },
+    "title": "CodeBERT: A Pre-Trained Model for Programming and Natural Languages",
+    "venue": "Findings",
+    "year": 2020,
+    "citationCount": 4451,
+    "openAccessPdf": {
+     "url": "https://www.aclweb.org/anthology/2020.findings-emnlp.139.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2002.08155, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "51056532",
+      "name": "Zhang-Yin Feng"
+     },
+     {
+      "authorId": "2278834796",
+      "name": "Daya Guo"
+     },
+     {
+      "authorId": "39483833",
+      "name": "Du-Yu Tang"
+     },
+     {
+      "authorId": "46429989",
+      "name": "Nan Duan"
+     },
+     {
+      "authorId": "2674998",
+      "name": "Xiao-Cheng Feng"
+     },
+     {
+      "authorId": "50175330",
+      "name": "Ming Gong"
+     },
+     {
+      "authorId": "24962156",
+      "name": "Linjun Shou"
+     },
+     {
+      "authorId": "152277111",
+      "name": "Bing Qin"
+     },
+     {
+      "authorId": "40282288",
+      "name": "Ting Liu"
+     },
+     {
+      "authorId": "71790825",
+      "name": "Da-Xin Jiang"
+     },
+     {
+      "authorId": "92660691",
+      "name": "Ming Zhou"
+     }
+    ],
+    "abstract": "We present CodeBERT, a bimodal pre-trained model for programming language (PL) and natural language (NL). CodeBERT learns general-purpose representations that support downstream NL-PL applications such as natural language code search, code documentation generation, etc. We develop CodeBERT with Transformer-based neural architecture, and train it with a hybrid objective function that incorporates the pre-training task of replaced token detection, which is to detect plausible alternatives sampled from generators. This enables us to utilize both “bimodal” data of NL-PL pairs and “unimodal data, where the former provides input tokens for model training while the latter helps to learn better generators. We evaluate CodeBERT on two NL-PL applications by fine-tuning model parameters. Results show that CodeBERT achieves state-of-the-art performance on both natural language code search and code documentation generation. Furthermore, to investigate what type of knowledge is learned in CodeBERT, we construct a dataset for NL-PL probing, and evaluate in a zero-shot setting where parameters of pre-trained models are fixed. Results show that CodeBERT performs better than previous pre-trained models on NLPL probing."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "87ba716837af374824ea825cdfc8ab0002dcdd03",
+    "externalIds": {
+     "DBLP": "conf/aaai/LiuLPW19",
+     "MAG": "2904932877",
+     "DOI": "10.1609/AAAI.V33I01.33011044",
+     "CorpusId": 57597188
+    },
+    "title": "DeepFuzz: Automatic Generation of Syntax Valid C Programs for Fuzz Testing",
+    "venue": "AAAI Conference on Artificial Intelligence",
+    "year": 2019,
+    "citationCount": 116,
+    "openAccessPdf": {
+     "url": "https://aaai.org/ojs/index.php/AAAI/article/download/3895/3773",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1609/AAAI.V33I01.33011044?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1609/AAAI.V33I01.33011044, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2111310198",
+      "name": "Xiao Liu"
+     },
+     {
+      "authorId": "2145458559",
+      "name": "Xiao-Ting Li"
+     },
+     {
+      "authorId": "9265199",
+      "name": "Rupesh Prajapati"
+     },
+     {
+      "authorId": "9180687",
+      "name": "Dinghao Wu"
+     }
+    ],
+    "abstract": "Compilers are among the most fundamental programming tools for building software. However, production compilers remain buggy. Fuzz testing is often leveraged with newlygenerated, or mutated inputs in order to find new bugs or security vulnerabilities. In this paper, we propose a grammarbased fuzzing tool called DEEPFUZZ. Based on a generative Sequence-to-Sequence model, DEEPFUZZ automatically and continuously generates well-formed C programs. We use this set of new C programs to fuzz off-the-shelf C compilers, e.g., GCC and Clang/LLVM. We present a detailed case study to analyze the success rate and coverage improvement of the generated C programs for fuzz testing. We analyze the performance of DEEPFUZZ with three types of sampling methods as well as three types of generation strategies. Consequently, DEEPFUZZ improved the testing efficacy in regards to the line, function, and branch coverage. In our preliminary study, we found and reported 8 bugs of GCC, all of which are actively being addressed by developers."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "43d5b6213bf7c6da091f778e205bb1da7200ecec",
+    "externalIds": {
+     "DBLP": "conf/icisc/SablotnyJJ18",
+     "ArXiv": "1812.04852",
+     "MAG": "3101203912",
+     "DOI": "10.1007/978-3-030-12146-4_22",
+     "CorpusId": 54474423
+    },
+    "title": "Recurrent Neural Networks for Fuzz Testing Web Browsers",
+    "venue": "International Conference on Information Security and Cryptology",
+    "year": 2018,
+    "citationCount": 13,
+    "openAccessPdf": {
+     "url": "http://eprints.gla.ac.uk/view/author/45062.html>,",
+     "status": "GREEN",
+     "license": "CCBYSA",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1812.04852, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2065890806",
+      "name": "Martin Sablotny"
+     },
+     {
+      "authorId": "11002730",
+      "name": "Bjørn Sand Jensen"
+     },
+     {
+      "authorId": "3458804",
+      "name": "Chris W. Johnson"
+     }
+    ],
+    "abstract": "Generation-based fuzzing is a software testing approach which is able to discover different types of bugs and vulnerabilities in software. It is, however, known to be very time consuming to design and fine tune classical fuzzers to achieve acceptable coverage, even for small-scale software systems. To address this issue, we investigate a machine learning-based approach to fuzz testing in which we outline a family of test-case generators based on Recurrent Neural Networks (RNNs) and train those on readily available datasets with a minimum of human fine tuning. The proposed generators do, in contrast to previous work, not rely on heuristic sampling strategies but principled sampling from the predictive distributions. We provide a detailed analysis to demonstrate the characteristics and efficacy of the proposed generators in a challenging web browser testing scenario. The empirical results show that the RNN-based generators are able to provide better coverage than a mutation based method and are able to discover paths not discovered by a classical fuzzer. Our results supplement findings in other domains suggesting that generation based fuzzing with RNNs is a viable route to better software quality conditioned on the use of a suitable model selection/analysis procedure."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4c6e3dd70f0756f476263367c85fd229298fed8c",
+    "externalIds": {
+     "MAG": "2808279976",
+     "DBLP": "conf/issta/CumminsPML18",
+     "DOI": "10.1145/3213846.3213848",
+     "CorpusId": 49362428
+    },
+    "title": "Compiler fuzzing through deep learning",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2018,
+    "citationCount": 172,
+    "openAccessPdf": {
+     "url": "https://research.manchester.ac.uk/en/publications/25f667c9-55cf-4738-b416-688ee2d5e9f8",
+     "status": "GREEN",
+     "license": "other-oa",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3213846.3213848?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3213846.3213848, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2059804383",
+      "name": "Chris Cummins"
+     },
+     {
+      "authorId": "1955185",
+      "name": "Pavlos Petoumenos"
+     },
+     {
+      "authorId": "145914705",
+      "name": "A. Murray"
+     },
+     {
+      "authorId": "2476647",
+      "name": "Hugh Leather"
+     }
+    ],
+    "abstract": "Random program generation — fuzzing — is an effective technique for discovering bugs in compilers but successful fuzzers require extensive development effort for every language supported by the compiler, and often leave parts of the language space untested. We introduce DeepSmith, a novel machine learning approach to accelerating compiler validation through the inference of generative models for compiler inputs. Our approach infers a learned model of the structure of real world code based on a large corpus of open source code. Then, it uses the model to automatically generate tens of thousands of realistic programs. Finally, we apply established differential testing methodologies on them to expose bugs in compilers. We apply our approach to the OpenCL programming language, automatically exposing bugs with little effort on our side. In 1,000 hours of automated testing of commercial and open source compilers, we discover bugs in all of them, submitting 67 bug reports. Our test cases are on average two orders of magnitude smaller than the state-of-the-art, require 3.03× less time to generate and evaluate, and expose bugs which the state-of-the-art cannot. Our random program generator, comprising only 500 lines of code, took 12 hours to train for OpenCL versus the state-of-the-art taking 9 man months to port from a generator for C and 50,000 lines of code. With 18 lines of code we extended our program generator to a second language, uncovering crashes in Solidity compilers in 12 hours of automated testing."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e89fa2ae31c026d79c189b269b4df9f81e333719",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-1711-04596",
+     "MAG": "2769748476",
+     "ArXiv": "1711.04596",
+     "CorpusId": 22409059
+    },
+    "title": "Not all bytes are equal: Neural byte sieve for fuzzing",
+    "venue": "arXiv.org",
+    "year": 2017,
+    "citationCount": 130,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1711.04596, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "4791746",
+      "name": "Mohit Rajpal"
+     },
+     {
+      "authorId": "102868724",
+      "name": "W. Blum"
+     },
+     {
+      "authorId": "50631599",
+      "name": "Rishabh Singh"
+     }
+    ],
+    "abstract": "Fuzzing is a popular dynamic program analysis technique used to find vulnerabilities in complex software. Fuzzing involves presenting a target program with crafted malicious input designed to cause crashes, buffer overflows, memory errors, and exceptions. Crafting malicious inputs in an efficient manner is a difficult open problem and often the best approach to generating such inputs is through applying uniform random mutations to pre-existing valid inputs (seed files). We present a learning technique that uses neural networks to learn patterns in the input files from past fuzzing explorations to guide future fuzzing explorations. In particular, the neural models learn a function to predict good (and bad) locations in input files to perform fuzzing mutations based on the past mutations and corresponding code coverage information. We implement several neural models including LSTMs and sequence-to-sequence models that can encode variable length input files. We incorporate our models in the state-of-the-art AFL (American Fuzzy Lop) fuzzer and show significant improvements in terms of code coverage, unique code paths, and crashes for various input formats including ELF, PNG, PDF, and XML."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f1676dc526f3263e5ca1c7950f7a37221f599bf4",
+    "externalIds": {
+     "MAG": "2766711930",
+     "DBLP": "conf/ccs/CorinaMSSHKV17",
+     "DOI": "10.1145/3133956.3134069",
+     "CorpusId": 20707479
+    },
+    "title": "DIFUZE: Interface Aware Fuzzing for Kernel Drivers",
+    "venue": "Conference on Computer and Communications Security",
+    "year": 2017,
+    "citationCount": 213,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3133956.3134069?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3133956.3134069, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "15737370",
+      "name": "Jake Corina"
+     },
+     {
+      "authorId": "2275943",
+      "name": "A. Machiry"
+     },
+     {
+      "authorId": "3425110",
+      "name": "Christopher Salls"
+     },
+     {
+      "authorId": "3260361",
+      "name": "Yan Shoshitaishvili"
+     },
+     {
+      "authorId": "49107685",
+      "name": "S. Hao"
+     },
+     {
+      "authorId": "1715189",
+      "name": "Christopher Krügel"
+     },
+     {
+      "authorId": "1711242",
+      "name": "Giovanni Vigna"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6f546215728fa94b76344c35cb32253bd9f82bd3",
+    "externalIds": {
+     "DBLP": "conf/ccs/HanC17",
+     "MAG": "2765435026",
+     "DOI": "10.1145/3133956.3134103",
+     "CorpusId": 35027346
+    },
+    "title": "IMF: Inferred Model-based Fuzzer",
+    "venue": "Conference on Computer and Communications Security",
+    "year": 2017,
+    "citationCount": 147,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3133956.3134103?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3133956.3134103, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "143935376",
+      "name": "HyungSeok Han"
+     },
+     {
+      "authorId": "3695676",
+      "name": "S. Cha"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "874dfcc4598d7291ec8aeb660fd861caa1e2463e",
+    "externalIds": {
+     "MAG": "2899054783",
+     "DBLP": "journals/pacmpl/DonaldsonELT17",
+     "DOI": "10.1145/3133917",
+     "CorpusId": 24663125
+    },
+    "title": "Automated testing of graphics shader compilers",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2017,
+    "citationCount": 158,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3133917",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3133917?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3133917, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1734519",
+      "name": "Alastair F. Donaldson"
+     },
+     {
+      "authorId": "32078908",
+      "name": "Hugues Evrard"
+     },
+     {
+      "authorId": "41189278",
+      "name": "Andrei Lascu"
+     },
+     {
+      "authorId": "145003812",
+      "name": "Paul Thomson"
+     }
+    ],
+    "abstract": "We present an automated technique for finding defects in compilers for graphics shading languages. key challenge in compiler testing is the lack of an oracle that classifies an output as correct or incorrect; this is particularly pertinent in graphics shader compilers where the output is a rendered image that is typically under-specified. Our method builds on recent successful techniques for compiler validation based on metamorphic testing, and leverages existing high-value graphics shaders to create sets of transformed shaders that should be semantically equivalent. Rendering mismatches are then indicative of shader compilation bugs. Deviant shaders are automatically minimized to identify, in each case, a minimal change to an original high-value shader that induces a shader compiler bug. We have implemented the approach as a tool, GLFuzz, targeting the OpenGL shading language, GLSL. Our experiments over a set of 17 GPU and driver configurations, spanning the main 7 GPU designers, have led to us finding and reporting more than 60 distinct bugs, covering all tested configurations. As well as defective rendering, these issues identify security-critical vulnerabilities that affect WebGL, including a significant remote information leak security bug where a malicious web page can capture the contents of other browser tabs, and a bug whereby visiting a malicious web page can lead to a ``blue screen of death'' under Windows 10. Our findings show that shader compiler defects are prevalent, and that metamorphic testing provides an effective means for detecting them automatically."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5bd13e6313008e1555e530dda6d84c5004aa09ed",
+    "externalIds": {
+     "MAG": "2583649498",
+     "DBLP": "conf/kbse/GodefroidPS17",
+     "ArXiv": "1701.07232",
+     "DOI": "10.1109/ASE.2017.8115618",
+     "CorpusId": 1568498
+    },
+    "title": "Learn&Fuzz: Machine learning for input fuzzing",
+    "venue": "International Conference on Automated Software Engineering",
+    "year": 2017,
+    "citationCount": 423,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/1701.07232",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1701.07232, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1707506",
+      "name": "P. Godefroid"
+     },
+     {
+      "authorId": "50647712",
+      "name": "Hila Peleg"
+     },
+     {
+      "authorId": "50631599",
+      "name": "Rishabh Singh"
+     }
+    ],
+    "abstract": "Fuzzing consists of repeatedly testing an application with modified, or fuzzed, inputs with the goal of finding security vulnerabilities in input-parsing code. In this paper, we show how to automate the generation of an input grammar suitable for input fuzzing using sample inputs and neural-network-based statistical machine-learning techniques. We present a detailed case study with a complex input format, namely PDF, and a large complex security-critical parser for this format, namely, the PDF parser embedded in Microsoft's new Edge browser. We discuss and measure the tension between conflicting learning and fuzzing goals: learning wants to capture the structure of well-formed inputs, while fuzzing wants to break that structure in order to cover unexpected code paths and find bugs. We also present a new algorithm for this learn&fuzz challenge which uses a learnt input probability distribution to intelligently guide where to fuzz inputs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "79bbd54d5bdfd20980e5f9a65480f5e127fc1221",
+    "externalIds": {
+     "DBLP": "conf/pldi/LeAS14",
+     "MAG": "2170737051",
+     "DOI": "10.1145/2594291.2594334",
+     "CorpusId": 3027731
+    },
+    "title": "Compiler validation via equivalence modulo inputs",
+    "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+    "year": 2014,
+    "citationCount": 631,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2594291.2594334?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2594291.2594334, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "143914877",
+      "name": "Vu Le"
+     },
+     {
+      "authorId": "36889034",
+      "name": "M. Afshari"
+     },
+     {
+      "authorId": "38319925",
+      "name": "Zhen-Dong Su"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3b1bae14269d1e3bbb45f79bb471af3bd0bf4e1e",
+    "externalIds": {
+     "MAG": "2098456636",
+     "DBLP": "conf/pldi/YangCER11",
+     "DOI": "10.1145/1993498.1993532",
+     "CorpusId": 868674
+    },
+    "title": "Finding and understanding bugs in C compilers",
+    "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+    "year": 2011,
+    "citationCount": 1357,
+    "openAccessPdf": {
+     "url": "http://www.stanford.edu/class/cs343/resources/finding-bugs-compilers.pdf",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1993498.1993532?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1993498.1993532, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2145180765",
+      "name": "Xue-Jun Yang"
+     },
+     {
+      "authorId": "2144353532",
+      "name": "Yang Chen"
+     },
+     {
+      "authorId": "39080210",
+      "name": "E. Eide"
+     },
+     {
+      "authorId": "1783210",
+      "name": "J. Regehr"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a8519e1d0e528df4e695972d288204ad0c83fa2f",
+    "externalIds": {
+     "MAG": "2163439542",
+     "DOI": "10.1017/S1355617709990245",
+     "CorpusId": 43383194,
+     "PubMed": "19570308"
+    },
+    "title": "A large-scale retrospective study of closing-in behavior in Alzheimer’s disease",
+    "venue": "Journal of the International Neuropsychological Society",
+    "year": 2009,
+    "citationCount": 30,
+    "openAccessPdf": {
+     "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/AA5887D43EDB79E663939006EE346364/S1355617709990245a.pdf/div-class-title-a-large-scale-retrospective-study-of-closing-in-behavior-in-alzheimer-s-disease-div.pdf",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1017/S1355617709990245?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1017/S1355617709990245, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1836967",
+      "name": "Elisabetta Ambron"
+     },
+     {
+      "authorId": "145713568",
+      "name": "R. McIntosh"
+     },
+     {
+      "authorId": "5898441",
+      "name": "F. Allaria"
+     },
+     {
+      "authorId": "120766976",
+      "name": "S. Della Sala"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4db2b87478c87c677135e802dbeccc8e5e384aed",
+    "externalIds": {
+     "MAG": "1988524530",
+     "CorpusId": 62148617
+    },
+    "title": "Fuzzing: Brute Force Vulnerability Discovery",
+    "venue": "",
+    "year": 2007,
+    "citationCount": 667,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "38772073",
+      "name": "M. Sutton"
+     },
+     {
+      "authorId": "2060772270",
+      "name": "Adam R. Greene"
+     },
+     {
+      "authorId": "2105521141",
+      "name": "P. Amini"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "02482848f624a3ad10e846b2278379e6b93640e5",
+    "externalIds": {
+     "DOI": "10.1080/13533310500513041",
+     "CorpusId": 216148006
+    },
+    "title": "Documentation",
+    "venue": "",
+    "year": 2006,
+    "citationCount": 2510,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/13533310500513041?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/13533310500513041, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d0d3f4d1003db0fb637519ef5d8bb140e7df8355",
+    "externalIds": {
+     "MAG": "2399631432",
+     "CorpusId": 37645299,
+     "PubMed": "14513624"
+    },
+    "title": "May the source be with you.",
+    "venue": "Health Service Journal",
+    "year": 2003,
+    "citationCount": 292,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "6364619",
+      "name": "S. Mathieson"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "dceb9bf214c9e6f1293e6376ebed8f912127dbfa",
+    "externalIds": {
+     "DBLP": "conf/sosp/EnglerCC01",
+     "MAG": "2043811931",
+     "DOI": "10.1145/502034.502041",
+     "CorpusId": 1377888
+    },
+    "title": "Bugs as deviant behavior: a general approach to inferring errors in systems code",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2001,
+    "citationCount": 846,
+    "openAccessPdf": {
+     "url": "http://www.cs.purdue.edu/~xyzhang/fall07/Papers/engler.pdf",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/502034.502041?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/502034.502041, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2373056",
+      "name": "D. Engler"
+     },
+     {
+      "authorId": "32964770",
+      "name": "David Yu Chen"
+     },
+     {
+      "authorId": "3225446",
+      "name": "Seth Hallem"
+     },
+     {
+      "authorId": "36661920",
+      "name": "Andy Chou"
+     },
+     {
+      "authorId": "2327665",
+      "name": "Benjamin Chelf"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5911748095ce4c64129230f1a2cd253d1a598c0f",
+    "externalIds": {
+     "MAG": "3004040842",
+     "DOI": "10.1145/502059.502041",
+     "CorpusId": 215855832
+    },
+    "title": "Bugs as deviant behavior",
+    "venue": "",
+    "year": 2001,
+    "citationCount": 59,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/502059.502041?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/502059.502041, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2373056",
+      "name": "D. Engler"
+     },
+     {
+      "authorId": "32964770",
+      "name": "David Yu Chen"
+     },
+     {
+      "authorId": "3225446",
+      "name": "Seth Hallem"
+     },
+     {
+      "authorId": "36661920",
+      "name": "Andy Chou"
+     },
+     {
+      "authorId": "2327665",
+      "name": "Benjamin Chelf"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4aa95dc3682d664b333a868ce350d1567abc47cd",
+    "externalIds": {
+     "DOI": "10.1017/s0305741000011243",
+     "CorpusId": 210923373,
+     "PubMed": "31983695"
+    },
+    "title": "Contributors",
+    "venue": "The China Quarterly",
+    "year": 1966,
+    "citationCount": 2712,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1017/s0305741000011243?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1017/s0305741000011243, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2456592790",
+      "name": "J. F. Kennedy"
+     },
+     {
+      "authorId": "2478964798",
+      "name": "Jennifer Ma"
+     },
+     {
+      "authorId": "2488464193",
+      "name": "Michael S. Mcpherson"
+     }
+    ],
+    "abstract": "Younus Y. Mirza (Ph.D., Georgetown Univer­ sity) is a Visiting Researcher at Georgetown University and the Founding Director of Global Virtual Learning at Shenandoah University. His current research focuses on the relation­ ship between the Bible and the Qur’an and the shared stories between them. He is a co­author (with John Kaltner) of The Bible and the Qur’an: Biblical Figures in the Islamic Tradition (T&T Clark, 2018). He regularly teaches classes on the Qur’an, Biblical and Qur’anic Prophets, Marriage and Sexuality in Islam, and Islam and Other Religions."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4fcd49afa8d0a960c6d07aa4e7a37956f5307a8a",
+    "externalIds": {
+     "DBLP": "conf/ndss/MengMBR24",
+     "DOI": "10.14722/ndss.2024.24556",
+     "CorpusId": 265296188
+    },
+    "title": "Large Language Model guided Protocol Fuzzing",
+    "venue": "Network and Distributed System Security Symposium",
+    "year": 2024,
+    "citationCount": 372,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.14722/ndss.2024.24556",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.14722/ndss.2024.24556?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.14722/ndss.2024.24556, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "13582702",
+      "name": "Rui-Jie Meng"
+     },
+     {
+      "authorId": "2223115672",
+      "name": "Martin Mirchev"
+     },
+     {
+      "authorId": "34775038",
+      "name": "Marcel Böhme"
+     },
+     {
+      "authorId": "97501532",
+      "name": "Abhik Roychoudhury"
+     }
+    ],
+    "abstract": "—How to find security flaws in a protocol implementation without a machine-readable specification of the protocol? Facing the internet, protocol implementations are particularly security-critical software systems where inputs must adhere to a specific structure and order that is often informally specified in hundreds of pages in natural language (RFC). Without some machine-readable version of that protocol, it is difficult to automatically generate valid test inputs for its implementation that follow the required structure and order. It is possible to partially alleviate this challenge using mutational fuzzing on a set of recorded message sequences as seed inputs. However, the set of available seeds is often quite limited and will hardly cover the great diversity of protocol states and input structures. In this paper, we explore the opportunities of systematic interaction with pre-trained large language models (LLMs), which have ingested millions of pages of human-readable protocol specifications, to draw out machine-readable information about the protocol that can be used during protocol fuzzing. We use the knowledge of the LLMs about protocol message types for well-known protocols. We also checked the LLM’s capability in detecting “states” for stateful protocol implementations by generating sequences of messages and predicting response codes. Based on these observations, we have developed an LLM-guided protocol implementation fuzzing engine. Our protocol fuzzer C HAT AFL constructs grammars for each message type in a protocol, and then mutates messages or predicts the next messages in a message sequence via interactions with LLMs. Experiments on a wide range of real-world protocols from P RO F UZZ B ENCH show significant efficacy in state and code coverage. Our LLM-guided stateful fuzzer was compared with state-of-the-art fuzzers AFLN ET and NSF UZZ . C HAT AFL covers 47.60% and 42.69% more state transitions, 29.55% and 25.75% more"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a845bce29105f55dab1e47d2f92d7338eb183a4e",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2304-00385",
+     "DOI": "10.48550/arXiv.2304.00385",
+     "CorpusId": 274610860
+    },
+    "title": "Keep the Conversation Going: Fixing 162 out of 337 bugs for $0.42 each using ChatGPT",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 167,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2304.00385",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.48550/arXiv.2304.00385?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.48550/arXiv.2304.00385, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145349987",
+      "name": "Chun Xia"
+     },
+     {
+      "authorId": "2237429253",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6713f623e0c7ebc1c94c58a1c0a650e9a204182b",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2312-02120",
+     "DOI": "10.48550/arXiv.2312.02120",
+     "CorpusId": 265609970
+    },
+    "title": "Magicoder: Source Code Is All You Need",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 149,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.48550/arXiv.2312.02120?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.48550/arXiv.2312.02120, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2237736409",
+      "name": "Yuxiang Wei"
+     },
+     {
+      "authorId": "2269532027",
+      "name": "Zhe Wang"
+     },
+     {
+      "authorId": "2124960443",
+      "name": "Jiawei Liu"
+     },
+     {
+      "authorId": "2269694074",
+      "name": "Yifeng Ding"
+     },
+     {
+      "authorId": "2237429253",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "275f42329c483c2ff784490b085a97ea3589be34",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2310-15991",
+     "DOI": "10.48550/arXiv.2310.15991",
+     "CorpusId": 272424266
+    },
+    "title": "White-box Compiler Fuzzing Empowered by Large Language Models",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 31,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.48550/arXiv.2310.15991?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.48550/arXiv.2310.15991, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2154173465",
+      "name": "Chenyuan Yang"
+     },
+     {
+      "authorId": "2156356240",
+      "name": "Yin-Lin Deng"
+     },
+     {
+      "authorId": "2261439560",
+      "name": "Runyu Lu"
+     },
+     {
+      "authorId": "2261454506",
+      "name": "Jiayi Yao"
+     },
+     {
+      "authorId": null,
+      "name": "Jia-Wei Liu"
+     },
+     {
+      "authorId": "11034998",
+      "name": "Reyhaneh Jabbarvand"
+     },
+     {
+      "authorId": "2237429253",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "80b8d03f910bb252cb251f7f74ceaaf8f4c4aabe",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2302-06527",
+     "DOI": "10.48550/arXiv.2302.06527",
+     "CorpusId": 263896518
+    },
+    "title": "Adaptive Test Generation Using a Large Language Model",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 74,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2302.06527",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.48550/arXiv.2302.06527?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.48550/arXiv.2302.06527, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "34039763",
+      "name": "Max Schäfer"
+     },
+     {
+      "authorId": "2317114000",
+      "name": "Sarah Nadi"
+     },
+     {
+      "authorId": "46235560",
+      "name": "A. Eghbali"
+     },
+     {
+      "authorId": "2257181137",
+      "name": "Frank Tip"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9f59cdf0cd38d3899172b11db60280579f907bff",
+    "externalIds": {
+     "DBLP": "phd/us/Oswal23",
+     "DOI": "10.1184/r1/23593134.v1",
+     "CorpusId": 279310735
+    },
+    "title": "Improving Linux Kernel Fuzzing",
+    "venue": "",
+    "year": 2023,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1184/r1/23593134.v1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1184/r1/23593134.v1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2290012674",
+      "name": "Palash Oswal"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1ed55d73f6f677e6f12b7d05bd41ae95677408c5",
+    "externalIds": {
+     "DBLP": "conf/usenix/SunSLXJ22",
+     "CorpusId": 252494340
+    },
+    "title": "KSG: Augmenting Kernel Fuzzing with System Call Specification Generation",
+    "venue": "USENIX Annual Technical Conference",
+    "year": 2022,
+    "citationCount": 45,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2118179408",
+      "name": "Hao Sun"
+     },
+     {
+      "authorId": "152687304",
+      "name": "Yu-Heng Shen"
+     },
+     {
+      "authorId": "2144167643",
+      "name": "Jian-Zhong Liu"
+     },
+     {
+      "authorId": "2189041480",
+      "name": "Yiru Xu"
+     },
+     {
+      "authorId": "2116342717",
+      "name": "Yu Jiang"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "30155b1fa0eb7ee5ea8048457e5206a7262469ce",
+    "externalIds": {
+     "DBLP": "conf/uss/WangZZQKA21",
+     "CorpusId": 237057141
+    },
+    "title": "SyzVegas: Beating Kernel Fuzzing Odds with Reinforcement Learning",
+    "venue": "USENIX Security Symposium",
+    "year": 2021,
+    "citationCount": 94,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2111220445",
+      "name": "Daimeng Wang"
+     },
+     {
+      "authorId": "2148906814",
+      "name": "Zheng Zhang"
+     },
+     {
+      "authorId": "2119077886",
+      "name": "Hang Zhang"
+     },
+     {
+      "authorId": "1794927",
+      "name": "Zhi-Yun Qian"
+     },
+     {
+      "authorId": "38774813",
+      "name": "S. Krishnamurthy"
+     },
+     {
+      "authorId": "2113900189",
+      "name": "Nael B. Abu-Ghazaleh"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "The fuzzing book",
+    "venue": "",
+    "year": 2019,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "826582737698b979424be05b3df3901f55111389",
+    "externalIds": {
+     "DBLP": "conf/uss/PailoorAJ18",
+     "MAG": "2888922197",
+     "CorpusId": 51693630
+    },
+    "title": "MoonShine: Optimizing OS Fuzzer Seed Selection with Trace Distillation",
+    "venue": "USENIX Security Symposium",
+    "year": 2018,
+    "citationCount": 203,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "51192603",
+      "name": "Shankara Pailoor"
+     },
+     {
+      "authorId": "2299005698",
+      "name": "A. Aday"
+     },
+     {
+      "authorId": "39400201",
+      "name": "Suman Jana"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "automatic syscall interface extraction",
+    "venue": "github.com/ google/syzkaller/issues/590",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Thunderkaller",
+    "venue": "2023 38th IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "GPT4 Turbo",
+    "venue": "platform.openai.com/docs/models/ gpt-4-and-gpt-4-turbo",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Email thread with Linus",
+    "venue": ":/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "KernelGPT",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "NCC Group",
+    "venue": "Triforce Linux Syscall Fuzzer",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Syzkaller Project",
+    "venue": "github. com/google/syzkaller/pull/xxxx",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "OpenAI",
+    "venue": "Chatgpt",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "ASPLOS ’25, March 30-April 3, 2025, Rotterdam, Netherlands",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "syzlang",
+    "venue": "/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

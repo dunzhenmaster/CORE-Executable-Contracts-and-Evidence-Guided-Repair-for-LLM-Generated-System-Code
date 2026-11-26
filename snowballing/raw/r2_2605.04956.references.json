@@ -1,0 +1,1737 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.04956, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "KernelBenchX: A Comprehensive Benchmark for Evaluating LLM-Generated GPU Kernels",
+  "authors": [
+   {
+    "authorId": "2217880065",
+    "name": "Han Wang"
+   },
+   {
+    "authorId": "2324058513",
+    "name": "Jintao Zhang"
+   },
+   {
+    "authorId": "2342407392",
+    "name": "Kai Jiang"
+   },
+   {
+    "authorId": "2135581124",
+    "name": "Hao-Xu Wang"
+   },
+   {
+    "authorId": "2276707",
+    "name": "Jian-Fei Chen"
+   },
+   {
+    "authorId": "2287800407",
+    "name": "Jun Zhu"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "fac5826dee18e44dba1f09bbd9fd481f56fa48e2",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2603-02170",
+     "ArXiv": "2603.02170",
+     "DOI": "10.48550/arXiv.2603.02170",
+     "CorpusId": 286224577
+    },
+    "title": "SageBwd: A Trainable Low-bit Attention",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 7,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.02170, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2324058513",
+      "name": "Jintao Zhang"
+     },
+     {
+      "authorId": "2372304817",
+      "name": "Marco Chen"
+     },
+     {
+      "authorId": "2135581124",
+      "name": "Hao-Xu Wang"
+     },
+     {
+      "authorId": "2342407392",
+      "name": "Kai Jiang"
+     },
+     {
+      "authorId": "2316149874",
+      "name": "Ion Stoica"
+     },
+     {
+      "authorId": "2383252856",
+      "name": "Joseph E. Gonzalez"
+     },
+     {
+      "authorId": "2276707",
+      "name": "Jian-Fei Chen"
+     },
+     {
+      "authorId": "2287800407",
+      "name": "Jun Zhu"
+     }
+    ],
+    "abstract": "Low-bit attention, such as SageAttention, has emerged as an effective approach for accelerating model inference, but its applicability to training remains poorly understood. In prior work, we introduced SageBwd, a trainable INT8 attention that quantizes six of seven attention matrix multiplications while preserving fine-tuning performance. However, SageBwd exhibited a persistent performance gap to full-precision attention (FPA) during pre-training. In this work, we investigate why this gap occurs and demonstrate that SageBwd matches full-precision attention during pretraining. Through experiments and theoretical analysis, we reach a few important insights and conclusions: (i) QK-norm is necessary for stable training at large tokens per step, (ii) quantization errors primarily arise from the backward-pass score gradient dS, (iii) reducing tokens per step enables SageBwd to match FPA performance in pre-training, and (iv) K-smoothing remains essential for training stability, while Q-smoothing provides limited benefit during pre-training."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "bda109682ff33afbca2b327df1c77f8065f9454a",
+    "externalIds": {
+     "ArXiv": "2602.12675",
+     "DBLP": "journals/corr/abs-2602-12675",
+     "DOI": "10.48550/arXiv.2602.12675",
+     "CorpusId": 285606590
+    },
+    "title": "SLA2: Sparse-Linear Attention with Learnable Routing and QAT",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 24,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.12675, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2324058513",
+      "name": "Jintao Zhang"
+     },
+     {
+      "authorId": "2135581124",
+      "name": "Hao-Xu Wang"
+     },
+     {
+      "authorId": "2342407392",
+      "name": "Kai Jiang"
+     },
+     {
+      "authorId": "1864036526",
+      "name": "Kaiwen Zheng"
+     },
+     {
+      "authorId": "2003806796",
+      "name": "You-He Jiang"
+     },
+     {
+      "authorId": "2316149874",
+      "name": "Ion Stoica"
+     },
+     {
+      "authorId": "2327927796",
+      "name": "Jian-Fei Chen"
+     },
+     {
+      "authorId": "2268719003",
+      "name": "Jun Zhu"
+     },
+     {
+      "authorId": "2383252856",
+      "name": "Joseph E. Gonzalez"
+     }
+    ],
+    "abstract": "Sparse-Linear Attention (SLA) combines sparse and linear attention to accelerate diffusion models and has shown strong performance in video generation. However, (i) SLA relies on a heuristic split that assigns computations to the sparse or linear branch based on attention-weight magnitude, which can be suboptimal. Additionally, (ii) after formally analyzing the attention error in SLA, we identify a mismatch between SLA and a direct decomposition into sparse and linear attention. We propose SLA2, which introduces (I) a learnable router that dynamically selects whether each attention computation should use sparse or linear attention, (II) a more faithful and direct sparse-linear attention formulation that uses a learnable ratio to combine the sparse and linear attention branches, and (III) a sparse + low-bit attention design, where low-bit attention is introduced via quantization-aware fine-tuning to reduce quantization error. Experiments show that on video diffusion models, SLA2 can achieve 97% attention sparsity and deliver an 18.6x attention speedup while preserving generation quality."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "744b6e4d174af1f92ee7021c578beb429485ea94",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2601-15727",
+     "ArXiv": "2601.15727",
+     "DOI": "10.48550/arXiv.2601.15727",
+     "CorpusId": 284935540
+    },
+    "title": "Towards Automated Kernel Generation in the Era of LLMs",
+    "venue": "Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence",
+    "year": 2026,
+    "citationCount": 14,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.15727, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309729944",
+      "name": "Yang Yu"
+     },
+     {
+      "authorId": "91239987",
+      "name": "Pei-Yu Zang"
+     },
+     {
+      "authorId": "2400074398",
+      "name": "C. Tsai"
+     },
+     {
+      "authorId": "2248113896",
+      "name": "Haiming Wu"
+     },
+     {
+      "authorId": "2334828017",
+      "name": "Yixin Shen"
+     },
+     {
+      "authorId": "2175969702",
+      "name": "Jia-Ling Zhang"
+     },
+     {
+      "authorId": "2326986067",
+      "name": "Haoyu Wang"
+     },
+     {
+      "authorId": "2344573178",
+      "name": "Zhi-You Xiao"
+     },
+     {
+      "authorId": "2308095942",
+      "name": "Jing-Ze Shi"
+     },
+     {
+      "authorId": "2406146540",
+      "name": "Yuyu Luo"
+     },
+     {
+      "authorId": "2240768525",
+      "name": "Wen-Tao Zhang"
+     },
+     {
+      "authorId": "2330078882",
+      "name": "Chun-Lei Men"
+     },
+     {
+      "authorId": "2407200314",
+      "name": "Guang Liu"
+     },
+     {
+      "authorId": "2316009746",
+      "name": "Yong-Hua Lin"
+     }
+    ],
+    "abstract": "The performance of modern AI systems is fundamentally constrained by the quality of their underlying GPU kernels, which translate high-level algorithmic semantics into low-level hardware operations. Achieving near-optimal kernels requires expert-level understanding of hardware architectures and programming models, making kernel engineering a critical but notoriously time-consuming and non-scalable process. Recent advances in large language models and LLM-based agents have opened new possibilities for automating kernel generation and optimization. LLMs are well-suited to compress expert-level kernel knowledge that is difficult to formalize, while agentic systems further enable scalable optimization by casting kernel development as an iterative, feedback-driven loop. Rapid progress has been made in this area. However, the field remains fragmented and lacks a systematic perspective for LLM-driven kernel generation. This survey addresses this gap by providing a structured overview of existing approaches, spanning LLM-based approaches and agentic optimization workflows, and systematically organizing the datasets and benchmarks that underpin learning and evaluation in this domain. Moreover, key open challenges and future research directions are further outlined, aiming to establish a comprehensive reference for the next generation of automated kernel optimization. To keep track of this field, we maintain an open-source GitHub repository at https://github.com/flagos-ai/awesome-LLM-driven-kernel-generation."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ddec7faf5fc995962a71fe112d951488ff908fe0",
+    "externalIds": {
+     "ArXiv": "2512.16093",
+     "DBLP": "journals/corr/abs-2512-16093",
+     "DOI": "10.48550/arXiv.2512.16093",
+     "CorpusId": 283933995
+    },
+    "title": "TurboDiffusion: Accelerating Video Diffusion Models by 100-200 Times",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 34,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2512.16093, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2324058513",
+      "name": "Jintao Zhang"
+     },
+     {
+      "authorId": "1864036526",
+      "name": "Kaiwen Zheng"
+     },
+     {
+      "authorId": "2342407392",
+      "name": "Kai Jiang"
+     },
+     {
+      "authorId": "2135581124",
+      "name": "Hao-Xu Wang"
+     },
+     {
+      "authorId": "2316149874",
+      "name": "Ion Stoica"
+     },
+     {
+      "authorId": "2383252856",
+      "name": "Joseph E. Gonzalez"
+     },
+     {
+      "authorId": "2327927796",
+      "name": "Jian-Fei Chen"
+     },
+     {
+      "authorId": "2287800407",
+      "name": "Jun Zhu"
+     }
+    ],
+    "abstract": "We introduce TurboDiffusion, a video generation acceleration framework that can speed up end-to-end diffusion generation by 100-200x while maintaining video quality. TurboDiffusion mainly relies on several components for acceleration: (1) Attention acceleration: TurboDiffusion uses low-bit SageAttention and trainable Sparse-Linear Attention (SLA) to speed up attention computation. (2) Step distillation: TurboDiffusion adopts rCM for efficient step distillation. (3) W8A8 quantization: TurboDiffusion quantizes model parameters and activations to 8 bits to accelerate linear layers and compress the model. In addition, TurboDiffusion incorporates several other engineering optimizations. We conduct experiments on the Wan2.2-I2V-14B-720P, Wan2.1-T2V-1.3B-480P, Wan2.1-T2V-14B-720P, and Wan2.1-T2V-14B-480P models. Experimental results show that TurboDiffusion achieves 100-200x speedup for video generation even on a single RTX 5090 GPU, while maintaining comparable video quality. The GitHub repository, which includes model checkpoints and easy-to-use code, is available at https://github.com/thu-ml/TurboDiffusion."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "34203e77d2f7548bd681e6b439a9fb6c7ae856d5",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2510-19873",
+     "ArXiv": "2510.19873",
+     "DOI": "10.48550/arXiv.2510.19873",
+     "CorpusId": 282304227
+    },
+    "title": "From Large to Small: Transferring CUDA Optimization Expertise via Reasoning Graph",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 11,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.19873, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2313505066",
+      "name": "Junfeng Gong"
+     },
+     {
+      "authorId": "2297645485",
+      "name": "Zhiyi Wei"
+     },
+     {
+      "authorId": "2108170007",
+      "name": "Junying Chen"
+     },
+     {
+      "authorId": "2364961981",
+      "name": "Cheng Liu"
+     },
+     {
+      "authorId": "2144398866",
+      "name": "Hua-Wei Li"
+     }
+    ],
+    "abstract": "Despite significant evolution of CUDA programming and domain-specific libraries, effectively utilizing GPUs with massively parallel engines remains difficult. Large language models (LLMs) show strong potential in generating optimized CUDA code from sequential code. However, using LLMs in practice faces two major challenges: cloud-based APIs pose risks of code leakage, and local deployment is often computationally expensive and inefficient. These drawbacks have spurred interest in small language models (SLMs), which are more lightweight and privacy-friendly. Encouragingly, recent studies show that SLMs can achieve performance comparable to LLMs on specific tasks. While SLMs can match LLMs on domain-specific tasks, their limited reasoning abilities lead to suboptimal performance in complex CUDA generation according to our experiments. To bridge this gap, we propose ReGraphT, a training-free, retrieval-augmented generation framework that transfers LLM-level reasoning to smaller models. ReGraphT organizes CUDA optimization trajectories into a structured reasoning graph, modeling the combined CUDA optimizations as state transitions, and leverages Monte Carlo Graph Search (MCGS) for efficient exploration. We also present a CUDA-specific benchmark with difficulty tiers defined by reasoning complexity to evaluate models more comprehensively. Experiments show that ReGraphT outperforms HPC-specific fine-tuned models and other retrieval-augmented approaches, achieving an average 2.33X speedup on CUDAEval and ParEval. When paired with DeepSeek-Coder-V2-Lite-Instruct and Qwen2.5-Coder-7B-Instruct, ReGraphT enables SLMs to approach LLM-level performance without the associated privacy risks or excessive computing overhead."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f94347dcec03e03488bf7217310414027c10d0c1",
+    "externalIds": {
+     "ArXiv": "2510.16996",
+     "DBLP": "journals/corr/abs-2510-16996",
+     "DOI": "10.48550/arXiv.2510.16996",
+     "CorpusId": 282209164
+    },
+    "title": "STARK: Strategic Team of Agents for Refining Kernels",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 27,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.16996, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "27320445",
+      "name": "Jun-Cheng Dong"
+     },
+     {
+      "authorId": "2387851275",
+      "name": "Yang Yang"
+     },
+     {
+      "authorId": "2354092724",
+      "name": "Tao Liu"
+     },
+     {
+      "authorId": "2387184666",
+      "name": "Yang Wang"
+     },
+     {
+      "authorId": "2386605917",
+      "name": "F. Qi"
+     },
+     {
+      "authorId": "2257036955",
+      "name": "Vahid Tarokh"
+     },
+     {
+      "authorId": "19253234",
+      "name": "Kaushik Rangadurai"
+     },
+     {
+      "authorId": "2347414842",
+      "name": "Shuang Yang"
+     }
+    ],
+    "abstract": "The efficiency of GPU kernels is central to the progress of modern AI, yet optimizing them remains a difficult and labor-intensive task due to complex interactions between memory hierarchies, thread scheduling, and hardware-specific characteristics. While recent advances in large language models (LLMs) provide new opportunities for automated code generation, existing approaches largely treat LLMs as single-shot generators or naive refinement tools, limiting their effectiveness in navigating the irregular kernel optimization landscape. We introduce an LLM agentic framework for GPU kernel optimization that systematically explores the design space through multi-agent collaboration, grounded instruction, dynamic context management, and strategic search. This framework mimics the workflow of expert engineers, enabling LLMs to reason about hardware trade-offs, incorporate profiling feedback, and refine kernels iteratively. We evaluate our approach on KernelBench, a benchmark for LLM-based kernel optimization, and demonstrate substantial improvements over baseline agents: our system produces correct solutions where baselines often fail, and achieves kernels with up to 16x faster runtime performance. These results highlight the potential of agentic LLM frameworks to advance fully automated, scalable GPU kernel optimization."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "970bad474e5907e26b5301e4653d891ed75c6c12",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2510-17891",
+     "ArXiv": "2510.17891",
+     "DOI": "10.48550/arXiv.2510.17891",
+     "CorpusId": 282246586
+    },
+    "title": "TritonRL: Training LLMs to Think and Code Triton Without Cheating",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 30,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.17891, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2283306049",
+      "name": "Jiin Woo"
+     },
+     {
+      "authorId": "2353419706",
+      "name": "Shaowei Zhu"
+     },
+     {
+      "authorId": "2253756381",
+      "name": "Allen Nie"
+     },
+     {
+      "authorId": "2343826870",
+      "name": "Zhen Jia"
+     },
+     {
+      "authorId": "2253834098",
+      "name": "Yida Wang"
+     },
+     {
+      "authorId": "2296621337",
+      "name": "Youngsuk Park"
+     }
+    ],
+    "abstract": "The rapid evolution of Large Language Models (LLMs) has driven a growing demand for automated, high-performance system kernels to accelerate machine learning workloads. We introduce TritonRL, a domain-specialized 8B-scale LLM for Triton programming, trained via a novel reinforcement learning (RL) framework. While Triton synthesis faces unique challenges, including data scarcity and a high susceptibility to reward hacking, our approach enables robust kernel generation through two primary innovations. First, we implement a multi-layered verification system that provides high-fidelity reward signals, ensuring that generated kernels are both syntactically and functionally valid. Second, we propose Hierarchical Reward Decomposition (HRD), which decouples reinforcement for high-level reasoning and low-level implementation to resolve the credit assignment problem in long-sequence generation. Comprehensive evaluations on KernelBench demonstrate that TritonRL achieves state-of-the-art correctness and runtime speedup, outperforming concurrent Triton-specific models and matching the performance of frontier models with over 100B parameters. Our results highlight the effectiveness of hardware-aware RL paradigms in specialized domain adaptation."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "806efc65e30ec0854634a404ea0a2950791e9e69",
+    "externalIds": {
+     "ArXiv": "2509.24006",
+     "DBLP": "journals/corr/abs-2509-24006",
+     "DOI": "10.48550/arXiv.2509.24006",
+     "CorpusId": 281675722
+    },
+    "title": "SLA: Beyond Sparsity in Diffusion Transformers via Fine-Tunable Sparse-Linear Attention",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 61,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.24006, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2324058513",
+      "name": "Jintao Zhang"
+     },
+     {
+      "authorId": "2135581124",
+      "name": "Hao-Xu Wang"
+     },
+     {
+      "authorId": "2342407392",
+      "name": "Kai Jiang"
+     },
+     {
+      "authorId": "2265546903",
+      "name": "Shuo Yang"
+     },
+     {
+      "authorId": "1864036526",
+      "name": "Kaiwen Zheng"
+     },
+     {
+      "authorId": "2220346402",
+      "name": "Hao-Cheng Xi"
+     },
+     {
+      "authorId": "2287803073",
+      "name": "Zi-Teng Wang"
+     },
+     {
+      "authorId": "2300277736",
+      "name": "Hongzhou Zhu"
+     },
+     {
+      "authorId": "2489246855",
+      "name": "Min Zhao"
+     },
+     {
+      "authorId": "2316149874",
+      "name": "Ion Stoica"
+     },
+     {
+      "authorId": "2383252856",
+      "name": "Joseph E. Gonzalez"
+     },
+     {
+      "authorId": "2287800407",
+      "name": "Jun Zhu"
+     },
+     {
+      "authorId": "2276707",
+      "name": "Jian-Fei Chen"
+     }
+    ],
+    "abstract": "In Diffusion Transformer (DiT) models, particularly for video generation, attention latency is a major bottleneck due to the long sequence length and the quadratic complexity. We find that attention weights can be separated into two parts: a small fraction of large weights with high rank and the remaining weights with very low rank. This naturally suggests applying sparse acceleration to the first part and low-rank acceleration to the second. Based on this finding, we propose SLA (Sparse-Linear Attention), a trainable attention method that fuses sparse and linear attention to accelerate diffusion models. SLA classifies attention weights into critical, marginal, and negligible categories, applying O(N^2) attention to critical weights, O(N) attention to marginal weights, and skipping negligible ones. SLA combines these computations into a single GPU kernel and supports both forward and backward passes. With only a few fine-tuning steps using SLA, DiT models achieve a 20x reduction in attention computation, resulting in significant acceleration without loss of generation quality. Experiments show that SLA reduces attention computation by 95% without degrading end-to-end generation quality, outperforming baseline methods. In addition, we implement an efficient GPU kernel for SLA, which yields a 13.7x speedup in attention computation and a 2.2x end-to-end speedup in video generation on Wan2.1-1.3B. The code is available at https://github.com/thu-ml/SLA."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "19f467da35b2b69478ac3a4cb884030e044bfdf0",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2509-14279",
+     "ArXiv": "2509.14279",
+     "DOI": "10.48550/arXiv.2509.14279",
+     "CorpusId": 281394455
+    },
+    "title": "Towards Robust Agentic CUDA Kernel Benchmarking, Verification, and Optimization",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 72,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.14279, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2265496110",
+      "name": "Robert Lange"
+     },
+     {
+      "authorId": "2326487319",
+      "name": "Qi Sun"
+     },
+     {
+      "authorId": "2259165465",
+      "name": "A. Prasad"
+     },
+     {
+      "authorId": "2210859817",
+      "name": "Maxence Faldor"
+     },
+     {
+      "authorId": "2326422916",
+      "name": "Yu-Jin Tang"
+     },
+     {
+      "authorId": "2292260083",
+      "name": "David Ha"
+     }
+    ],
+    "abstract": "Recent advances in large language models (LLMs) demonstrate their effectiveness in scaling test-time compute for software engineering tasks. However, these approaches often focus on high-level solutions, with limited attention to optimizing low-level CUDA kernel implementations. Additionally, existing kernel generation benchmarks suffer from exploitable loopholes and insufficient diversity in testing conditions, hindering true generalization assessment. To address these limitations, we introduce robust-kbench, a new benchmark for rigorous evaluation of kernel performance and correctness across varied scenarios. Furthermore, we present a comprehensive agentic framework that automates CUDA kernel discovery, verification, and optimization. This pipeline enables frontier LLMs to translate torch code to CUDA kernels and iteratively improve their runtime within our robust evaluation setting. Our sequential workflow first translates PyTorch code into equivalent CUDA kernels. It then optimizes their runtime using a novel evolutionary meta-generation procedure tailored to the CUDA ecosystem, guided by LLM-based verifiers for correctness and efficient filtering. Evaluated on robust-kbench, our approach produces CUDA kernels outperforming torch implementations for practical applications, including forward and backward passes. It can fuse operations and deploy various runtime optimization strategies. The verifier workflow accurately classifies incorrect kernels, enhancing hardware verification efficiency."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b0ca1a95799ca055869f1a031c9a84b20f24793a",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2507-23194",
+     "ArXiv": "2507.23194",
+     "DOI": "10.48550/arXiv.2507.23194",
+     "CorpusId": 280401027
+    },
+    "title": "Geak: Introducing Triton Kernel AI Agent & Evaluation Benchmarks",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 40,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.23194, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2374418857",
+      "name": "Jiang-Hui Wang"
+     },
+     {
+      "authorId": "2365980321",
+      "name": "Vinay Joshi"
+     },
+     {
+      "authorId": "2307083184",
+      "name": "S. Majumder"
+     },
+     {
+      "authorId": "2374148148",
+      "name": "Xu Chao"
+     },
+     {
+      "authorId": "2374150609",
+      "name": "Bin Ding"
+     },
+     {
+      "authorId": "2358284753",
+      "name": "Zi-Qiong Liu"
+     },
+     {
+      "authorId": "143994572",
+      "name": "P. Brahma"
+     },
+     {
+      "authorId": "2337752150",
+      "name": "Dong Li"
+     },
+     {
+      "authorId": "2334872571",
+      "name": "Zi-Cheng Liu"
+     },
+     {
+      "authorId": "2271751612",
+      "name": "E. Barsoum"
+     }
+    ],
+    "abstract": "The demand for AI-generated GPU kernels is rapidly growing, influenced by the need for scalable, hardware-optimized solutions in both industry and academia. As deep learning workloads grow in complexity and diversity, it is imperative to automate low-level kernel development to meet performance and productivity demands. Major cloud providers, semiconductor companies, and research institutions are now investing heavily in AI-driven code generation for GPUs, aiming to reduce manual optimization efforts while achieving near-expert performance on hardware like AMD MI300X. The Triton language, a Python-based DSL for GPU programming, has emerged as a popular target for such AI-generated kernels due to its balance of performance and ease-of-coding. In this work, we present an evaluation suite for Triton-based GPU kernels and GEAK (Generating Efficient AI-centric GPU Kernels)-a framework that leverages cutting-edge LLMs to generate performant Triton code specifically for AMD GPUs, including the AMD MI300X and MI250. GEAK leverages inference-time compute scaling to produce Triton-based GPU kernels using a reasoning loop adapted from Reflexion-style feedback mechanisms. On two evaluation benchmarks, GEAK significantly outperformed the baselines of directly prompting frontier LLMs as well as Reflexion-based generation pipelines by achieving correctness up to $63$% and execution speed up of up to $2.59$X. These results highlight the promise of GEAK-like agentic code generation for accelerating the adoption of diverse hardware platforms and democratizing access to expert-level kernel performance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "57613b5ea0c64ce6ed1257fe359aff85689f9e61",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2507-17773",
+     "ArXiv": "2507.17773",
+     "DOI": "10.1145/3832783.3837460",
+     "CorpusId": 280018482
+    },
+    "title": "MultiKernelBench: A Multi-platform Benchmark for Kernel Generation",
+    "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
+    "year": 2025,
+    "citationCount": 43,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3832783.3837460",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.17773, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2321110250",
+      "name": "Zhong-Zhen Wen"
+     },
+     {
+      "authorId": "2397779503",
+      "name": "Ying-Hui Zhang"
+     },
+     {
+      "authorId": "2334563710",
+      "name": "Zhong Li"
+     },
+     {
+      "authorId": "2373344955",
+      "name": "Zhong-Xin Liu"
+     },
+     {
+      "authorId": "2319463077",
+      "name": "Lin-Na Xie"
+     },
+     {
+      "authorId": "2482582139",
+      "name": "Tian Zhang"
+     }
+    ],
+    "abstract": "The automatic generation of deep learning (DL) kernels using large language models (LLMs) has emerged as a promising approach to reduce the manual effort and hardware-specific expertise required for writing high-performance operator implementations. However, existing benchmarks for evaluating LLMs in this domain suffer from limited hardware support, coarse-grained kernel categorization, and imbalanced task coverage. To address these limitations, we introduce MultiKernelBench, the first comprehensive, multi-platform benchmark for LLM-based DL kernel generation. MultiKernelBench spans 300 tasks across 15 well-defined kernel categories and supports three major hardware platforms: NVIDIA GPUs, Huawei NPUs, and Google TPUs. To enable future extensibility, we design a modular backend abstraction layer that decouples platform-specific logic from the core benchmarking infrastructure, allowing easy integration of new hardware platforms. We further propose a simple yet effective category-aware one-shot prompting method that improves generation quality by providing in-category exemplars. Through systematic evaluations of seven state-of-the-art LLMs, we reveal significant variation in task difficulty, poor generalization to platforms with less training exposure, and the effectiveness of targeted prompting strategies."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e6dd46403e4077bd02b94d2fdd40b9ff8095c6d4",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2507-05687",
+     "ArXiv": "2507.05687",
+     "DOI": "10.48550/arXiv.2507.05687",
+     "CorpusId": 280142706
+    },
+    "title": "AutoTriton: Automatic Triton Programming with Reinforcement Learning in LLMs",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 46,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.05687, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109154767",
+      "name": "Sha Li"
+     },
+     {
+      "authorId": "2343748278",
+      "name": "Zefan Wang"
+     },
+     {
+      "authorId": "2381069300",
+      "name": "Ye He"
+     },
+     {
+      "authorId": "2346445183",
+      "name": "Yuxuan Li"
+     },
+     {
+      "authorId": "2326109929",
+      "name": "Qi Shi"
+     },
+     {
+      "authorId": "2346328232",
+      "name": "Jianling Li"
+     },
+     {
+      "authorId": "2109370537",
+      "name": "Yong-Gang Hu"
+     },
+     {
+      "authorId": "2321552437",
+      "name": "Wan-Xiang Che"
+     },
+     {
+      "authorId": "2284728053",
+      "name": "Xu Han"
+     },
+     {
+      "authorId": "2301534001",
+      "name": "Zhiyuan Liu"
+     },
+     {
+      "authorId": "2273551430",
+      "name": "Maosong Sun"
+     }
+    ],
+    "abstract": "Kernel development in deep learning requires optimizing computational units across hardware while balancing memory management, parallelism, and hardware-specific optimizations through extensive empirical tuning. Although domain-specific languages like Triton simplify GPU programming by abstracting low-level details, developers must still manually tune critical parameters such as tile sizes and memory access patterns through iterative experimentation, creating substantial barriers to optimal performance and wider adoption. In this work, we introduce AutoTriton, the first model dedicated to Triton programming powered by reinforcement learning (RL). AutoTriton performs supervised fine-tuning (SFT) to be equipped with essential Triton programming expertise using a high-quality data gathering pipeline, and conducts RL with Group Relative Policy Optimization (GRPO) algorithm, combining a rule-based reward and an execution-based reward to further improve Triton programming ability, sequentially. Experiments across five evaluation channels of TritonBench and KernelBench illustrate that our 8B model AutoTriton achieves performance comparable to mainstream large models, including Claude-4-Sonnet and DeepSeek-R1-0528. Further experimental analysis demonstrates the crucial role of each module within AutoTriton, including the SFT stage, the RL stage, and the reward design strategy. These findings underscore the promise of RL for automatically generating high-performance kernels, and since high-performance kernels are core components of AI systems, this breakthrough establishes an important foundation for building more efficient AI systems. The model and code will be available at https://github.com/AI9Stars/AutoTriton."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9a715094c0557dacd56e27013ff4bd5c2d2a9c14",
+    "externalIds": {
+     "ArXiv": "2505.21136",
+     "DBLP": "journals/corr/abs-2505-21136",
+     "DOI": "10.48550/arXiv.2505.21136",
+     "CorpusId": 278911442
+    },
+    "title": "SageAttention2++: A More Efficient Implementation of SageAttention2",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 31,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.21136, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2324058513",
+      "name": "Jintao Zhang"
+     },
+     {
+      "authorId": "2256584952",
+      "name": "Xiaoming Xu"
+     },
+     {
+      "authorId": "2324564942",
+      "name": "Jia Wei"
+     },
+     {
+      "authorId": "2331494647",
+      "name": "Hao-Feng Huang"
+     },
+     {
+      "authorId": "2324080276",
+      "name": "Pengle Zhang"
+     },
+     {
+      "authorId": "2213191361",
+      "name": "Chendong Xiang"
+     },
+     {
+      "authorId": "2287800407",
+      "name": "Jun Zhu"
+     },
+     {
+      "authorId": "2327927796",
+      "name": "Jian-Fei Chen"
+     }
+    ],
+    "abstract": "The efficiency of attention is critical because its time complexity grows quadratically with sequence length. SageAttention2 addresses this by utilizing quantization to accelerate matrix multiplications (Matmul) in attention. To further accelerate SageAttention2, we propose to utilize the faster instruction of FP8 Matmul accumulated in FP16. The instruction is 2x faster than the FP8 Matmul used in SageAttention2. Our experiments show that SageAttention2++ achieves a 3.9x speedup over FlashAttention while maintaining the same attention accuracy as SageAttention2. This means SageAttention2++ effectively accelerates various models, including those for language, image, and video generation, with negligible end-to-end metrics loss. The code will be available at https://github.com/thu-ml/SageAttention."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "fb6153c75b972e07b5604543d5f2d6f65955a57b",
+    "externalIds": {
+     "DBLP": "conf/nips/ZhangWWZXHJCZ25",
+     "ArXiv": "2505.11594",
+     "DOI": "10.48550/arXiv.2505.11594",
+     "CorpusId": 278740266
+    },
+    "title": "SageAttention3: Microscaling FP4 Attention for Inference and An Exploration of 8-Bit Training",
+    "venue": "Neural Information Processing Systems",
+    "year": 2025,
+    "citationCount": 82,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.11594, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2324058513",
+      "name": "Jintao Zhang"
+     },
+     {
+      "authorId": "2324564942",
+      "name": "Jia Wei"
+     },
+     {
+      "authorId": "2135581124",
+      "name": "Hao-Xu Wang"
+     },
+     {
+      "authorId": "2324080276",
+      "name": "Pengle Zhang"
+     },
+     {
+      "authorId": "2256584952",
+      "name": "Xiaoming Xu"
+     },
+     {
+      "authorId": "2331494647",
+      "name": "Hao-Feng Huang"
+     },
+     {
+      "authorId": "2342407392",
+      "name": "Kai Jiang"
+     },
+     {
+      "authorId": "2327927796",
+      "name": "Jian-Fei Chen"
+     },
+     {
+      "authorId": "2287800407",
+      "name": "Jun Zhu"
+     }
+    ],
+    "abstract": "The efficiency of attention is important due to its quadratic time complexity. We enhance the efficiency of attention through two key contributions: First, we leverage the new FP4 Tensor Cores in Blackwell GPUs to accelerate attention computation. Our implementation achieves 1038 TOPS on RTX5090, which is a 5x speedup over the fastest FlashAttention on RTX5090. Experiments show that our FP4 attention can accelerate inference of various models in a plug-and-play way. Second, we pioneer low-bit attention to training tasks. Existing low-bit attention works like FlashAttention3 and SageAttention focus only on inference. However, the efficiency of training large models is also important. To explore whether low-bit attention can be effectively applied to training tasks, we design an accurate and efficient 8-bit attention for both forward and backward propagation. Experiments indicate that 8-bit attention achieves lossless performance in fine-tuning tasks but exhibits slower convergence in pretraining tasks. The code is available at https://github.com/thu-ml/SageAttention."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ef7226f8c60b9ae0e71a41b8393733c39db407d1",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2502-14752",
+     "ArXiv": "2502.14752",
+     "DOI": "10.48550/arXiv.2502.14752",
+     "CorpusId": 276482305
+    },
+    "title": "TritonBench: Benchmarking Large Language Model Capabilities for Generating Triton Operators",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2025,
+    "citationCount": 95,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.14752, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2346328232",
+      "name": "Jianling Li"
+     },
+     {
+      "authorId": "2109154767",
+      "name": "Sha Li"
+     },
+     {
+      "authorId": "2346502876",
+      "name": "Zhenye Gao"
+     },
+     {
+      "authorId": "2326109929",
+      "name": "Qi Shi"
+     },
+     {
+      "authorId": "2346445183",
+      "name": "Yuxuan Li"
+     },
+     {
+      "authorId": "2343748278",
+      "name": "Zefan Wang"
+     },
+     {
+      "authorId": "2346350812",
+      "name": "Jia-Cheng Huang"
+     },
+     {
+      "authorId": null,
+      "name": "WangHaojie WangHaojie"
+     },
+     {
+      "authorId": "2460237701",
+      "name": "Jianrong Wang"
+     },
+     {
+      "authorId": "2284728053",
+      "name": "Xu Han"
+     },
+     {
+      "authorId": "2301534001",
+      "name": "Zhiyuan Liu"
+     },
+     {
+      "authorId": "2273551430",
+      "name": "Maosong Sun"
+     }
+    ],
+    "abstract": "Triton, a high-level Python-like language designed for building efficient GPU kernels, is widely adopted in deep learning frameworks due to its portability, flexibility, and accessibility. However, programming and parallel optimization still require considerable trial and error from Triton developers. Despite advances in large language models (LLMs) for conventional code generation, these models struggle to generate accurate, performance-optimized Triton code, as they lack awareness of its specifications and the complexities of GPU programming. More critically, there is an urgent need for systematic evaluations tailored to Triton. In this work, we introduce TritonBench, the first comprehensive benchmark for Triton operator generation. TritonBench features two evaluation channels: a curated set of 184 real-world operators from GitHub and a collection of operators aligned with PyTorch interfaces. Unlike conventional code benchmarks prioritizing functional correctness, TritonBench also profiles efficiency performance on widely deployed GPUs aligned with industry applications. Our study reveals that current state-of-the-art code LLMs struggle to generate efficient Triton operators, highlighting a significant gap in high-performance code generation. TritonBench will be available at https://github.com/thunlp/TritonBench."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ffea1f0412dfa8149535dbfc3ca0e94e629afad7",
+    "externalIds": {
+     "DBLP": "conf/icml/Ouyang0AZHRM25",
+     "ArXiv": "2502.10517",
+     "DOI": "10.48550/arXiv.2502.10517",
+     "CorpusId": 276408165
+    },
+    "title": "KernelBench: Can LLMs Write Efficient GPU Kernels?",
+    "venue": "International Conference on Machine Learning",
+    "year": 2025,
+    "citationCount": 276,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.10517, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2345816364",
+      "name": "Anne Ouyang"
+     },
+     {
+      "authorId": "2345859822",
+      "name": "Simon Guo"
+     },
+     {
+      "authorId": "2259924225",
+      "name": "Simran Arora"
+     },
+     {
+      "authorId": "2324917699",
+      "name": "Alex L. Zhang"
+     },
+     {
+      "authorId": "2345878831",
+      "name": "William Hu"
+     },
+     {
+      "authorId": "2313917068",
+      "name": "Christopher Ré"
+     },
+     {
+      "authorId": "1861312",
+      "name": "Azalia Mirhoseini"
+     }
+    ],
+    "abstract": "Efficient GPU kernels are crucial for building performant machine learning architectures, but writing them is a time-consuming challenge that requires significant expertise; therefore, we explore using language models (LMs) to automate kernel generation. We introduce KernelBench, an open-source framework for evaluating LMs' ability to write fast and correct kernels on a suite of 250 carefully selected PyTorch ML workloads. KernelBench represents a real-world engineering environment and making progress on the introduced benchmark directly translates to faster practical kernels. We introduce a new evaluation metric fast_p, which measures the percentage of generated kernels that are functionally correct and offer a speedup greater than an adjustable threshold p over baseline. Our experiments across various state-of-the-art models and test-time methods show that frontier reasoning models perform the best out of the box but still fall short overall, matching the PyTorch baseline in less than 20% of the cases. While we show that results can improve by leveraging execution and profiling feedback during iterative refinement, KernelBench remains a challenging benchmark, with its difficulty increasing as we raise speedup threshold p."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c7816ec1f692ca02b65068b327538a1270422493",
+    "externalIds": {
+     "DBLP": "conf/icml/ZhangHZW0C25",
+     "ArXiv": "2411.10958",
+     "CorpusId": 274130597
+    },
+    "title": "SageAttention2: Efficient Attention with Thorough Outlier Smoothing and Per-thread INT4 Quantization",
+    "venue": "International Conference on Machine Learning",
+    "year": 2024,
+    "citationCount": 136,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2411.10958, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2324058513",
+      "name": "Jintao Zhang"
+     },
+     {
+      "authorId": "2331494647",
+      "name": "Hao-Feng Huang"
+     },
+     {
+      "authorId": "2324080276",
+      "name": "Pengle Zhang"
+     },
+     {
+      "authorId": "2324564942",
+      "name": "Jia Wei"
+     },
+     {
+      "authorId": "2287800407",
+      "name": "Jun Zhu"
+     },
+     {
+      "authorId": "2276707",
+      "name": "Jian-Fei Chen"
+     }
+    ],
+    "abstract": "Although quantization for linear layers has been widely used, its application to accelerate the attention process remains limited. To further enhance the efficiency of attention computation compared to SageAttention while maintaining precision, we propose SageAttention2, which utilizes significantly faster 4-bit matrix multiplication (Matmul) alongside additional precision-enhancing techniques. First, we propose to quantize matrices $(Q, K)$ to INT4 in a hardware-friendly thread-level granularity and quantize matrices $(\\widetilde P, V)$ to FP8. Second, we propose a method to smooth $Q$, enhancing the accuracy of INT4 $QK^\\top$. Third, we propose a two-level accumulation strategy for $\\widetilde PV$ to enhance the accuracy of FP8 $\\widetilde PV$. The operations per second (OPS) of SageAttention2 surpass FlashAttention2 and xformers by about 3x and 4.5x on RTX4090, respectively. Moreover, SageAttention2 matches the speed of FlashAttention3(fp8) on the Hopper GPUs, while delivering much higher accuracy. Comprehensive experiments confirm that our approach incurs negligible end-to-end metrics loss across diverse models, including those for language, image, and video generation. The code is available at https://github.com/thu-ml/SageAttention."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "373d7bc9a5ad68f915ccf9c763ecdd308f204633",
+    "externalIds": {
+     "DBLP": "conf/iclr/ZhangwZZC25",
+     "ArXiv": "2410.02367",
+     "DOI": "10.48550/arXiv.2410.02367",
+     "CorpusId": 273098356
+    },
+    "title": "SageAttention: Accurate 8-Bit Attention for Plug-and-play Inference Acceleration",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 189,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.02367, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2324058513",
+      "name": "Jintao Zhang"
+     },
+     {
+      "authorId": "2324564942",
+      "name": "Jia Wei"
+     },
+     {
+      "authorId": "2331494647",
+      "name": "Hao-Feng Huang"
+     },
+     {
+      "authorId": "2324080276",
+      "name": "Pengle Zhang"
+     },
+     {
+      "authorId": "2287800407",
+      "name": "Jun Zhu"
+     },
+     {
+      "authorId": "2276707",
+      "name": "Jian-Fei Chen"
+     }
+    ],
+    "abstract": "The transformer architecture predominates across various models. As the heart of the transformer, attention has a computational complexity of $O(N^2)$, compared to $O(N)$ for linear transformations. When handling large sequence lengths, attention becomes the primary time-consuming component. Although quantization has proven to be an effective method for accelerating model inference, existing quantization methods primarily focus on optimizing the linear layer. In response, we first analyze the feasibility of quantization in attention detailedly. Following that, we propose SageAttention, a highly efficient and accurate quantization method for attention. The OPS (operations per second) of our approach outperforms FlashAttention2 and xformers by about 2.1 times and 2.7 times, respectively. SageAttention also achieves superior accuracy performance over FlashAttention3. Comprehensive experiments confirm that our approach incurs almost no end-to-end metrics loss across diverse models, including those for large language processing, image generation, and video generation. The codes are available at https://github.com/thu-ml/SageAttention."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5d1ca53a0b41f4f5c960cd9997556d7180d6b88d",
+    "externalIds": {
+     "ArXiv": "2407.08608",
+     "DBLP": "journals/corr/abs-2407-08608",
+     "DOI": "10.48550/arXiv.2407.08608",
+     "CorpusId": 271098045
+    },
+    "title": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 756,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.08608, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2275225725",
+      "name": "J. Shah"
+     },
+     {
+      "authorId": "3206527",
+      "name": "Ganesh Bikshandi"
+     },
+     {
+      "authorId": "2364038157",
+      "name": "Ying Zhang"
+     },
+     {
+      "authorId": "49150146",
+      "name": "Vijay Thakkar"
+     },
+     {
+      "authorId": "2381994933",
+      "name": "P. Ramani"
+     },
+     {
+      "authorId": "2363574323",
+      "name": "Tri Dao"
+     }
+    ],
+    "abstract": "Attention, as a core layer of the ubiquitous Transformer architecture, is the bottleneck for large language models and long-context applications. FlashAttention elaborated an approach to speed up attention on GPUs through minimizing memory reads/writes. However, it has yet to take advantage of new capabilities present in recent hardware, with FlashAttention-2 achieving only 35% utilization on the H100 GPU. We develop three main techniques to speed up attention on Hopper GPUs: exploiting asynchrony of the Tensor Cores and TMA to (1) overlap overall computation and data movement via warp-specialization and (2) interleave block-wise matmul and softmax operations, and (3) block quantization and incoherent processing that leverages hardware support for FP8 low-precision. We demonstrate that our method, FlashAttention-3, achieves speedup on H100 GPUs by 1.5-2.0$\\times$ with FP16 reaching up to 740 TFLOPs/s (75% utilization), and with FP8 reaching close to 1.2 PFLOPs/s. We validate that FP8 FlashAttention-3 achieves 2.6$\\times$ lower numerical error than a baseline FP8 attention."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "53a803388e83ae89261624099d7be4287ace67cb",
+    "externalIds": {
+     "ArXiv": "2405.04434",
+     "DBLP": "journals/corr/abs-2405-04434",
+     "DOI": "10.48550/arXiv.2405.04434",
+     "CorpusId": 269613809
+    },
+    "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 1543,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.04434, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "144485528",
+      "name": "Zhihong Shao"
+     },
+     {
+      "authorId": "10780897",
+      "name": "Damai Dai"
+     },
+     {
+      "authorId": "2278834796",
+      "name": "Daya Guo"
+     },
+     {
+      "authorId": "2243360876",
+      "name": "Zihan Wang"
+     },
+     {
+      "authorId": "2238628841",
+      "name": "Huajian Xin"
+     }
+    ],
+    "abstract": "We present DeepSeek-V2, a strong Mixture-of-Experts (MoE) language model characterized by economical training and efficient inference. It comprises 236B total parameters, of which 21B are activated for each token, and supports a context length of 128K tokens. DeepSeek-V2 adopts innovative architectures including Multi-head Latent Attention (MLA) and DeepSeekMoE. MLA guarantees efficient inference through significantly compressing the Key-Value (KV) cache into a latent vector, while DeepSeekMoE enables training strong models at an economical cost through sparse computation. Compared with DeepSeek 67B, DeepSeek-V2 achieves significantly stronger performance, and meanwhile saves 42.5% of training costs, reduces the KV cache by 93.3%, and boosts the maximum generation throughput to 5.76 times. We pretrain DeepSeek-V2 on a high-quality and multi-source corpus consisting of 8.1T tokens, and further perform Supervised Fine-Tuning (SFT) and Reinforcement Learning (RL) to fully unlock its potential. Evaluation results show that, even with only 21B activated parameters, DeepSeek-V2 and its chat versions still achieve top-tier performance among open-source models."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "acbdbf49f9bc3f151b93d9ca9a06009f4f6eb269",
+    "externalIds": {
+     "ArXiv": "2107.03374",
+     "DBLP": "journals/corr/abs-2107-03374",
+     "CorpusId": 235755472
+    },
+    "title": "Evaluating Large Language Models Trained on Code",
+    "venue": "arXiv.org",
+    "year": 2021,
+    "citationCount": 12243,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2107.03374, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2108828435",
+      "name": "Mark Chen"
+     },
+     {
+      "authorId": "2065005836",
+      "name": "Jerry Tworek"
+     },
+     {
+      "authorId": "35450887",
+      "name": "Heewoo Jun"
+     },
+     {
+      "authorId": "153930486",
+      "name": "Qiming Yuan"
+     },
+     {
+      "authorId": "1463773776",
+      "name": "Henrique Pondé de Oliveira Pinto"
+     },
+     {
+      "authorId": "2053807409",
+      "name": "J. Kaplan"
+     },
+     {
+      "authorId": "144632352",
+      "name": "Harrison Edwards"
+     },
+     {
+      "authorId": "2311887305",
+      "name": "Yuri Burda"
+     },
+     {
+      "authorId": "2117706920",
+      "name": "Nicholas Joseph"
+     },
+     {
+      "authorId": "2065151121",
+      "name": "Greg Brockman"
+     },
+     {
+      "authorId": "2064770039",
+      "name": "Alex Ray"
+     },
+     {
+      "authorId": "41158993",
+      "name": "Raul Puri"
+     },
+     {
+      "authorId": "2064404342",
+      "name": "G. Krueger"
+     },
+     {
+      "authorId": "2136008481",
+      "name": "Michael Petrov"
+     },
+     {
+      "authorId": "2103414",
+      "name": "H. Khlaaf"
+     },
+     {
+      "authorId": "144864359",
+      "name": "G. Sastry"
+     },
+     {
+      "authorId": "2051714782",
+      "name": "Pamela Mishkin"
+     },
+     {
+      "authorId": "1466431052",
+      "name": "Brooke Chan"
+     },
+     {
+      "authorId": "145565184",
+      "name": "Scott Gray"
+     },
+     {
+      "authorId": "39849748",
+      "name": "Nick Ryder"
+     },
+     {
+      "authorId": "2068123790",
+      "name": "Mikhail Pavlov"
+     },
+     {
+      "authorId": "146162186",
+      "name": "Alethea Power"
+     },
+     {
+      "authorId": "40527594",
+      "name": "Lukasz Kaiser"
+     },
+     {
+      "authorId": "2275251620",
+      "name": "Mo Bavarian"
+     },
+     {
+      "authorId": "2059411355",
+      "name": "Clemens Winter"
+     },
+     {
+      "authorId": "2275252092",
+      "name": "P. Tillet"
+     },
+     {
+      "authorId": "9927844",
+      "name": "F. Such"
+     },
+     {
+      "authorId": "80876468",
+      "name": "D. Cummings"
+     },
+     {
+      "authorId": "3407285",
+      "name": "Matthias Plappert"
+     },
+     {
+      "authorId": "2117714459",
+      "name": "Fotios Chantzis"
+     },
+     {
+      "authorId": "2057742918",
+      "name": "Elizabeth Barnes"
+     },
+     {
+      "authorId": "1404060687",
+      "name": "A. Herbert-Voss"
+     },
+     {
+      "authorId": "39121861",
+      "name": "W. H. Guss"
+     },
+     {
+      "authorId": "38967461",
+      "name": "Alex Nichol"
+     },
+     {
+      "authorId": "34800652",
+      "name": "A. Paino"
+     },
+     {
+      "authorId": "145950540",
+      "name": "N. Tezak"
+     },
+     {
+      "authorId": "2275750817",
+      "name": "Jie Tang"
+     },
+     {
+      "authorId": "2256699302",
+      "name": "Igor Babuschkin"
+     },
+     {
+      "authorId": "2054519183",
+      "name": "S. Balaji"
+     },
+     {
+      "authorId": "150298413",
+      "name": "Shantanu Jain"
+     },
+     {
+      "authorId": "2331855884",
+      "name": "William Saunders"
+     },
+     {
+      "authorId": "144239765",
+      "name": "Christopher Hesse"
+     },
+     {
+      "authorId": "153480842",
+      "name": "A. Carr"
+     },
+     {
+      "authorId": "2990741",
+      "name": "Jan Leike"
+     },
+     {
+      "authorId": "3381809",
+      "name": "Joshua Achiam"
+     },
+     {
+      "authorId": "40055795",
+      "name": "Vedant Misra"
+     },
+     {
+      "authorId": "1404556973",
+      "name": "Evan Morikawa"
+     },
+     {
+      "authorId": "38909097",
+      "name": "A. Radford"
+     },
+     {
+      "authorId": "3555117",
+      "name": "M. Knight"
+     },
+     {
+      "authorId": "35167962",
+      "name": "Miles Brundage"
+     },
+     {
+      "authorId": "2117715631",
+      "name": "M. Murati"
+     },
+     {
+      "authorId": "2059169400",
+      "name": "Katie Mayer"
+     },
+     {
+      "authorId": "2930640",
+      "name": "Peter Welinder"
+     },
+     {
+      "authorId": "39593364",
+      "name": "Bob McGrew"
+     },
+     {
+      "authorId": "2698777",
+      "name": "D. Amodei"
+     },
+     {
+      "authorId": "52238703",
+      "name": "Sam McCandlish"
+     },
+     {
+      "authorId": "1701686",
+      "name": "I. Sutskever"
+     },
+     {
+      "authorId": "2563432",
+      "name": "W. Zaremba"
+     }
+    ],
+    "abstract": "We introduce Codex, a GPT language model fine-tuned on publicly available code from GitHub, and study its Python code-writing capabilities. A distinct production version of Codex powers GitHub Copilot. On HumanEval, a new evaluation set we release to measure functional correctness for synthesizing programs from docstrings, our model solves 28.8% of the problems, while GPT-3 solves 0% and GPT-J solves 11.4%. Furthermore, we find that repeated sampling from the model is a surprisingly effective strategy for producing working solutions to difficult prompts. Using this method, we solve 70.2% of our problems with 100 samples per problem. Careful investigation of our model reveals its limitations, including difficulty with docstrings describing long chains of operations and with binding operations to variables. Finally, we discuss the potential broader impacts of deploying powerful code generation technologies, covering safety, security, and economics."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "661d142c23cb2a3207d5f1ba2ac7ff61f2d4fb2f",
+    "externalIds": {
+     "MAG": "2954698171",
+     "DBLP": "conf/pldi/TilletKC19",
+     "DOI": "10.1145/3315508.3329973",
+     "CorpusId": 184488182
+    },
+    "title": "Triton: an intermediate language and compiler for tiled neural network computations",
+    "venue": "MAPL@PLDI",
+    "year": 2019,
+    "citationCount": 1010,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3315508.3329973?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3315508.3329973, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2365256215",
+      "name": "Philippe Tillet"
+     },
+     {
+      "authorId": "2105859614",
+      "name": "Hsiang-Tsung Kung"
+     },
+     {
+      "authorId": "2042941",
+      "name": "David D. Cox"
+     }
+    ],
+    "abstract": "The validation and deployment of novel research ideas in the field of Deep Learning is often limited by the availability of efficient compute kernels for certain basic primitives. In particular, operations that cannot leverage existing vendor libraries (e.g., cuBLAS, cuDNN) are at risk of facing poor device utilization unless custom implementations are written by experts – usually at the expense of portability. For this reason, the development of new programming abstractions for specifying custom Deep Learning workloads at a minimal performance cost has become crucial. We present Triton, a language and compiler centered around the concept of tile, i.e., statically shaped multi-dimensional sub-arrays. Our approach revolves around (1) a C-based language and an LLVM-based intermediate representation (IR) for expressing tensor programs in terms of operations on parametric tile variables and (2) a set of novel tile-level optimization passes for compiling these programs into efficient GPU code. We demonstrate how Triton can be used to build portable implementations of matrix multiplication and convolution kernels on par with hand-tuned vendor libraries (cuBLAS / cuDNN), or for efficiently implementing recent research ideas such as shift convolutions."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "092217c2267f6e0673590aa151d811e579ff7760",
+    "externalIds": {
+     "MAG": "2002555321",
+     "DBLP": "journals/cacm/WilliamsWP09",
+     "DOI": "10.1145/1498765.1498785",
+     "CorpusId": 267923378
+    },
+    "title": "Roofline: an insightful visual performance model for multicore architectures",
+    "venue": "CACM",
+    "year": 2009,
+    "citationCount": 1444,
+    "openAccessPdf": {
+     "url": "https://www.osti.gov/servlets/purl/1407073",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1498765.1498785?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1498765.1498785, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2287794890",
+      "name": "Samuel Williams"
+     },
+     {
+      "authorId": "2286671642",
+      "name": "Andrew Waterman"
+     },
+     {
+      "authorId": "2052996765",
+      "name": "David A. Patterson"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "52cac262332110c37581fc030f5e45be447f8a87",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2502-18137",
+     "DOI": "10.48550/arXiv.2502.18137",
+     "CorpusId": 283013101
+    },
+    "title": "SpargeAttn: Accurate Sparse Attention Accelerating Any Model Inference",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 125,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.48550/arXiv.2502.18137?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.48550/arXiv.2502.18137, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2324058513",
+      "name": "Jintao Zhang"
+     },
+     {
+      "authorId": "2213191361",
+      "name": "Chendong Xiang"
+     },
+     {
+      "authorId": "2331494647",
+      "name": "Hao-Feng Huang"
+     },
+     {
+      "authorId": "2324564942",
+      "name": "Jia Wei"
+     },
+     {
+      "authorId": "2220346402",
+      "name": "Hao-Cheng Xi"
+     },
+     {
+      "authorId": "2287800407",
+      "name": "Jun Zhu"
+     },
+     {
+      "authorId": "2327927796",
+      "name": "Jian-Fei Chen"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "80587b6eff43b5e3b539fe2770d3f85f52f055d7",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2512-23236",
+     "DOI": "10.48550/arXiv.2512.23236",
+     "CorpusId": 284313792
+    },
+    "title": "KernelEvolve: Scaling Agentic Kernel Coding for Heterogeneous AI Accelerators at Meta",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 46,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.48550/arXiv.2512.23236?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.48550/arXiv.2512.23236, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2408663023",
+      "name": "KernelEvolve Team"
+     },
+     {
+      "authorId": "2293100044",
+      "name": "Meta Platforms"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c562bfd521a14c3f1ed9708a3e871a0de2eecef7",
+    "externalIds": {
+     "CorpusId": 286003188
+    },
+    "title": "Efficient Attention Methods: Hardware-efficient, Sparse, Compact, and Linear Attention",
+    "venue": "",
+    "year": null,
+    "citationCount": 22,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2324058513",
+      "name": "Jintao Zhang"
+     },
+     {
+      "authorId": "2352936213",
+      "name": "Run-Dong Su"
+     },
+     {
+      "authorId": "2293350226",
+      "name": "Chunyu Liu"
+     },
+     {
+      "authorId": "2324564942",
+      "name": "Jia Wei"
+     },
+     {
+      "authorId": "2287803073",
+      "name": "Zi-Teng Wang"
+     },
+     {
+      "authorId": "2135581124",
+      "name": "Hao-Xu Wang"
+     },
+     {
+      "authorId": "2324080276",
+      "name": "Pengle Zhang"
+     },
+     {
+      "authorId": "2181120463",
+      "name": "Huiqiang Jiang"
+     },
+     {
+      "authorId": "2331494647",
+      "name": "Hao-Feng Huang"
+     },
+     {
+      "authorId": "2213191361",
+      "name": "Chendong Xiang"
+     },
+     {
+      "authorId": "2220346402",
+      "name": "Hao-Cheng Xi"
+     },
+     {
+      "authorId": "2328522344",
+      "name": "Shuo Yang"
+     },
+     {
+      "authorId": "2479257531",
+      "name": "Xing-Yang Li"
+     },
+     {
+      "authorId": "2263892209",
+      "name": "Yi-Long Zhao"
+     },
+     {
+      "authorId": "2314057255",
+      "name": "Yuezhou Hu"
+     },
+     {
+      "authorId": "48737592",
+      "name": "Tianyu Fu"
+     },
+     {
+      "authorId": "2385442945",
+      "name": "Tiancheng Zhao"
+     },
+     {
+      "authorId": "2325702664",
+      "name": "Yicheng Zhang"
+     },
+     {
+      "authorId": "2398481490",
+      "name": "Bo-Shuo Cao"
+     },
+     {
+      "authorId": "2003806796",
+      "name": "You-He Jiang"
+     },
+     {
+      "authorId": "2382922048",
+      "name": "Changrui Chen"
+     },
+     {
+      "authorId": "2305769771",
+      "name": "Kai Jiang"
+     },
+     {
+      "authorId": "2333928927",
+      "name": "Huayu Chen"
+     },
+     {
+      "authorId": "2489246855",
+      "name": "Min Zhao"
+     },
+     {
+      "authorId": "2184278681",
+      "name": "Xiaoming Xu"
+     },
+     {
+      "authorId": "2356908005",
+      "name": "Yi Wu"
+     },
+     {
+      "authorId": "2071898125",
+      "name": "Fan Bao"
+     },
+     {
+      "authorId": "2419125731",
+      "name": "Fellow Ieee Ion Stoica"
+     },
+     {
+      "authorId": "2383252856",
+      "name": "Joseph E. Gonzalez"
+     },
+     {
+      "authorId": "2327927796",
+      "name": "Jian-Fei Chen"
+     },
+     {
+      "authorId": "2419125699",
+      "name": "Fellow Ieee Jun Zhu"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Kernelfalcon: Deep agent architecture for autonomous gpu kernel generation. https://pytorch.org/blog/ kernelagent-hardware-guided-gpu-kernel-optimization-via-multi-agent-orchestration/",
+    "venue": "PyTorch Blog",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

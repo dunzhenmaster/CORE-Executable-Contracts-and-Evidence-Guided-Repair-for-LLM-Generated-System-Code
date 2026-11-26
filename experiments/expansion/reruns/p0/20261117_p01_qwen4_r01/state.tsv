@@ -1,0 +1,65 @@
+unit	arm	status	session_id	attempt	model_resolved	ts_utc
+v4pro--syscall--r1	r0	completed	f141ce35-3f3d-5007-af77-822d170fccd5	2	qmodel_latest	2026-11-17T13:03:39.016287+00:00
+v4pro--syscall--r1	rc	completed	4f0d5c52-9267-5994-a01b-f571c978f147	2	qmodel_latest	2026-11-17T13:03:01.242016+00:00
+v4pro--syscall--r2	r0	completed	ad3fb9b1-2253-52c9-af0f-5400720a1186	2	qmodel_latest	2026-11-17T13:01:56.101966+00:00
+v4pro--syscall--r2	rc	completed	702f0ddb-70ac-50f1-aeb0-7e5007d5aec7	2	qmodel_latest	2026-11-17T13:04:35.112276+00:00
+v4pro--syscall--r3	r0	completed	ba082054-bbce-5eb3-a128-4ca99bdde704	2	qmodel_latest	2026-11-17T13:06:00.686623+00:00
+v4pro--syscall--r3	rc	completed	4d9ad4fb-d121-5cc3-ac3d-c53842850610	1	qmodel_latest	2026-11-17T13:06:35.610037+00:00
+v4pro--syscall--r4	r0	completed	6edf433b-3fd2-5098-a3c8-a04bf2f3de7c	1	qmodel_latest	2026-11-17T13:07:48.500870+00:00
+v4pro--syscall--r4	rc	completed	b0f29acd-77e6-5dbf-ab69-252139e5bdea	1	qmodel_latest	2026-11-17T13:10:13.701756+00:00
+v4pro--syscall--r5	r0	completed	ae6fb2ff-d6a0-520d-a5de-e8cec0413e4d	1	qmodel_latest	2026-11-17T13:10:47.968289+00:00
+v4pro--syscall--r5	rc	completed	a9b2c541-543c-51a9-a20b-38650c3876be	1	qmodel_latest	2026-11-17T13:11:27.295661+00:00
+v4pro--capability--r1	r0	completed	23164c08-36cf-56db-a14c-bb853dfc3919	1	qmodel_latest	2026-11-17T13:14:29.329064+00:00
+v4pro--capability--r1	rc	completed	b3892b4c-e3c2-5491-a6ec-8a4e37752508	1	qmodel_latest	2026-11-17T13:18:35.289101+00:00
+v4pro--capability--r2	r0	completed	64373eb4-6655-59ae-a22d-843f1506495c	1	qmodel_latest	2026-11-17T13:13:27.147404+00:00
+v4pro--capability--r2	rc	completed	2be46195-c24f-5397-a32c-eb1b8d0392cb	1	qmodel_latest	2026-11-17T13:16:22.899167+00:00
+v4pro--capability--r3	r0	completed	0f5d90e0-e91a-5751-ac75-09c4b8f3ff76	1	qmodel_latest	2026-11-17T13:21:22.794976+00:00
+v4pro--capability--r3	rc	completed	92235d9e-7743-546c-ac20-41df66672e06	1	qmodel_latest	2026-11-17T13:21:59.372749+00:00
+v4pro--allocator--r1	r0	completed	7e0e2162-85ac-5b85-a8bc-2f07befe4689	1	qmodel_latest	2026-11-17T13:30:31.727510+00:00
+v4pro--allocator--r1	rc	completed	b93d5e56-48ca-58ed-a4a2-29f10bb19a5d	1	qmodel_latest	2026-11-17T13:31:15.415179+00:00
+v4pro--allocator--r2	r0	completed	a3430ada-5eb6-57fb-a60b-f411d7dc9de8	1	qmodel_latest	2026-11-17T13:34:07.580953+00:00
+v4pro--allocator--r2	rc	completed	459cfe5b-eba8-543e-aa32-f9fd12e6b6c2	1	qmodel_latest	2026-11-17T13:44:30.088123+00:00
+v4pro--allocator--r3	r0	completed	b7244407-ef54-507d-ac73-0d654afe708c	1	qmodel_latest	2026-11-17T13:39:47.389912+00:00
+v4pro--allocator--r3	rc	completed	147f0aa6-edb1-5cc6-aac5-e132774089b0	1	qmodel_latest	2026-11-17T13:41:30.747077+00:00
+v4pro--allocator--r4	r0	completed	fb9007f7-21f1-5e0b-a4ce-f96094c0235b	1	qmodel_latest	2026-11-17T13:48:32.766746+00:00
+v4pro--allocator--r4	rc	completed	4458db9d-3390-52bc-adba-90a85b11aeaf	1	qmodel_latest	2026-11-17T14:04:22.896001+00:00
+v4pro--allocator--r5	r0	completed	8c465f60-d27a-57d6-a228-dffffc4a063a	1	qmodel_latest	2026-11-17T13:51:44.666588+00:00
+v4pro--allocator--r5	rc	completed	9d23c217-6b0a-5d00-a030-29fe65cfbb47	1	qmodel_latest	2026-11-17T13:59:51.361978+00:00
+v4pro--concurrency--r1	r0	completed	0d38f7e1-32fe-5c97-aa00-37a41cbe4d15	1	qmodel_latest	2026-11-17T14:03:22.326209+00:00
+v4pro--concurrency--r1	rc	completed	3cf01cf4-3af8-5315-add2-b3376a13f1d8	1	qmodel_latest	2026-11-17T14:13:27.989963+00:00
+v4pro--concurrency--r2	r0	dispatched	11032b98-f2e6-5c6b-a0fd-0ae48240be5a	1	qmodel_latest	2026-11-17T14:03:54.119169+00:00
+v4pro--concurrency--r2	rc	dispatched	8ac500c7-10f9-5a36-a500-5263a8aaa27d	1	qmodel_latest	2026-11-17T14:04:48.859402+00:00
+v4pro--concurrency--r3	r0	pending		1		
+v4pro--concurrency--r3	rc	pending		1		
+v4pro--concurrency--r4	r0	pending		1		
+v4pro--concurrency--r4	rc	pending		1		
+v4pro--concurrency--r5	r0	pending		1		
+v4pro--concurrency--r5	rc	pending		1		
+flash--allocator--r1	r0	pending		1		
+flash--allocator--r1	rc	pending		1		
+flash--allocator--r2	r0	pending		1		
+flash--allocator--r2	rc	pending		1		
+flash--allocator--r3	r0	pending		1		
+flash--allocator--r3	rc	pending		1		
+flash--allocator--r4	r0	pending		1		
+flash--allocator--r4	rc	pending		1		
+flash--allocator--r5	r0	pending		1		
+flash--allocator--r5	rc	pending		1		
+flash--syscall--r1	r0	pending		1		
+flash--syscall--r1	rc	pending		1		
+flash--syscall--r2	r0	pending		1		
+flash--syscall--r2	rc	pending		1		
+flash--syscall--r3	r0	pending		1		
+flash--syscall--r3	rc	pending		1		
+flash--syscall--r4	r0	pending		1		
+flash--syscall--r4	rc	pending		1		
+flash--syscall--r5	r0	pending		1		
+flash--syscall--r5	rc	pending		1		
+flash--concurrency--r1	r0	pending		1		
+flash--concurrency--r1	rc	pending		1		
+flash--concurrency--r3	r0	pending		1		
+flash--concurrency--r3	rc	pending		1		
+flash--concurrency--r4	r0	pending		1		
+flash--concurrency--r4	rc	pending		1		
+flash--concurrency--r5	r0	pending		1		
+flash--concurrency--r5	rc	pending		1		

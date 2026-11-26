@@ -1,0 +1,2851 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.24096, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "The Time is Here for Just-in-Time Systems: Challenges and Opportunities",
+  "authors": [
+   {
+    "authorId": "2290853114",
+    "name": "Shu Liu"
+   },
+   {
+    "authorId": "2314120528",
+    "name": "Alexander Krentsel"
+   },
+   {
+    "authorId": "2379989070",
+    "name": "Shubham Agarwal"
+   },
+   {
+    "authorId": "2183597606",
+    "name": "M. Cemri"
+   },
+   {
+    "authorId": "2297406205",
+    "name": "Zi-Ming Mao"
+   },
+   {
+    "authorId": "51110777",
+    "name": "Soujanya Ponnapalli"
+   },
+   {
+    "authorId": "2297674853",
+    "name": "Alexandros G. Dimakis"
+   },
+   {
+    "authorId": "2237799626",
+    "name": "Sylvia Ratnasamy"
+   },
+   {
+    "authorId": "2358385302",
+    "name": "Matei Zaharia"
+   },
+   {
+    "authorId": "145592539",
+    "name": "Aditya G. Parameswaran"
+   },
+   {
+    "authorId": "2316149874",
+    "name": "Ion Stoica"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "96c3b23e580c856a6bddef9fa79f2808db936957",
+    "externalIds": {
+     "ArXiv": "2603.02001",
+     "DBLP": "journals/corr/abs-2603-02001",
+     "DOI": "10.48550/arXiv.2603.02001",
+     "CorpusId": 286223778
+    },
+    "title": "Bespoke OLAP: Synthesizing Workload-Specific One-size-fits-one Database Engines",
+    "venue": "Proceedings of the VLDB Endowment",
+    "year": 2026,
+    "citationCount": 20,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.02001, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2343639886",
+      "name": "Johannes Wehrstein"
+     },
+     {
+      "authorId": "2373459759",
+      "name": "T. Eckmann"
+     },
+     {
+      "authorId": "1726070879",
+      "name": "Matthias Jasny"
+     },
+     {
+      "authorId": "2358353360",
+      "name": "Carsten Binnig"
+     }
+    ],
+    "abstract": "\n Modern OLAP engines support arbitrary analytical workloads, but this flexibility incurs overhead from runtime schema interpretation, generic data representations, and abstraction layers, even in compiled-query systems. Workload-specific engines can eliminate these costs and exploit specialized data structures and algorithms for higher performance, yet have historically been too expensive to build manually. Recent advances in LLM-based code synthesis challenge this tradeoff, but naive prompting does not produce correct or efficient engines due to deep architectural dependencies and the need for systematic refinement. We present\n Bespoke OLAP\n , a fully autonomous synthesis pipeline that constructs high-performance OLAP engines tailored to a target workload through iterative performance evaluation and automated validation. Bespoke OLAP generates engines from scratch within minutes to hours and achieves order-of-magnitude speedups over DuckDB and Umbra, demonstrating that the generality tax extends beyond query compilation to storage layout and algorithmic design.\n"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "57faa6ba3ed69fdd957aec24d0fda3a943bc9bdc",
+    "externalIds": {
+     "ArXiv": "2512.22087",
+     "DBLP": "journals/corr/abs-2512-22087",
+     "DOI": "10.48550/arXiv.2512.22087",
+     "CorpusId": 284275525
+    },
+    "title": "Context as a Tool: Context Management for Long-Horizon SWE-Agents",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 48,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2512.22087, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2283879816",
+      "name": "Shu-Kai Liu"
+     },
+     {
+      "authorId": "2399499739",
+      "name": "Jian Yang"
+     },
+     {
+      "authorId": "2374198526",
+      "name": "Bo Jiang"
+     },
+     {
+      "authorId": "2401437190",
+      "name": "Yi-Zhi Li"
+     },
+     {
+      "authorId": "2261414086",
+      "name": "Jin-Yang Guo"
+     },
+     {
+      "authorId": "2479558979",
+      "name": "Xiang-Long Liu"
+     },
+     {
+      "authorId": "2398802824",
+      "name": "Bryan Dai"
+     }
+    ],
+    "abstract": "Agents based on large language models have recently shown strong potential on real-world software engineering (SWE) tasks that require long-horizon interaction with repository-scale codebases. However, most existing agents rely on append-only context maintenance or passively triggered compression heuristics, which often lead to context explosion, semantic drift, and degraded reasoning in long-running interactions. We propose CAT, a new context management paradigm that elevates context maintenance to a callable tool integrated into the decision-making process of agents. CAT formalizes a structured context workspace consisting of stable task semantics, condensed long-term memory, and high-fidelity short-term interactions, and enables agents to proactively compress historical trajectories into actionable summaries at appropriate milestones. To support context management for SWE-agents, we propose a trajectory-level supervision framework, CAT-GENERATOR, based on an offline data construction pipeline that injects context-management actions into complete interaction trajectories. Using this framework, we train a context-aware model, SWE-Compressor. Experiments on SWE-Bench-Verified demonstrate that SWE-Compressor reaches a 57.6% solved rate and significantly outperforms ReAct-based agents and static compression baselines, while maintaining stable and scalable long-horizon reasoning under a bounded context budget."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a06573fc5502b2ff5d6917d794e71f04f9880e21",
+    "externalIds": {
+     "DBLP": "conf/cais/HamadanianKNNCP26",
+     "ArXiv": "2510.27176",
+     "DOI": "10.1145/3786335.3813125",
+     "CorpusId": 282719713
+    },
+    "title": "Glia: A Human-Inspired AI for Automated Systems Design and Optimization",
+    "venue": "CAIS",
+    "year": 2025,
+    "citationCount": 22,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3786335.3813125",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.27176, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1742310796",
+      "name": "Pouya Hamadanian"
+     },
+     {
+      "authorId": "1862464691",
+      "name": "Pantea Karimi"
+     },
+     {
+      "authorId": "2148898636",
+      "name": "Arash Nasr-Esfahany"
+     },
+     {
+      "authorId": "2131108591",
+      "name": "Kimia Noorbakhsh"
+     },
+     {
+      "authorId": "2274930921",
+      "name": "Joseph Chandler"
+     },
+     {
+      "authorId": "1756494",
+      "name": "Ali ParandehGheibi"
+     },
+     {
+      "authorId": "2249538615",
+      "name": "Mohammad Alizadeh"
+     },
+     {
+      "authorId": "2075886959",
+      "name": "Harinarayanan Balakrishnan"
+     }
+    ],
+    "abstract": "Can AI autonomously design mechanisms for computer systems on par with the creativity and reasoning of human experts? We present Glia, an AI architecture for networked systems design that uses large language models (LLMs) in a human-inspired multi-agent workflow. Each agent specializes in reasoning, experimentation, and analysis, collaborating through an evaluation framework that grounds abstract reasoning in empirical feedback. Unlike prior ML-for-systems methods that optimize black-box policies, Glia generates interpretable designs and exposes its reasoning. When applied to a distributed GPU cluster for LLM inference, it produces new algorithms for request routing, scheduling, and auto-scaling that perform at human-expert levels in significantly less time, while yielding novel insights into workload behavior. Our results suggest that by combining reasoning LLMs with structured experimentation, an AI can produce creative and understandable designs for complex systems problems."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3402c5e50789776eac66031cb9afe242d3f69ce5",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2412-05299",
+     "ArXiv": "2412.05299",
+     "DOI": "10.48550/arXiv.2412.05299",
+     "CorpusId": 274598322
+    },
+    "title": "Specifications: The missing link to making the development of LLM systems an engineering discipline",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 30,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2412.05299, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2055174324",
+      "name": "Ion Stoica"
+     },
+     {
+      "authorId": "2221547236",
+      "name": "Matei A. Zaharia"
+     },
+     {
+      "authorId": "2315457821",
+      "name": "Joseph Gonzalez"
+     },
+     {
+      "authorId": "2315497528",
+      "name": "Kenneth Y. Goldberg"
+     },
+     {
+      "authorId": "2268398121",
+      "name": "Koushik Sen"
+     },
+     {
+      "authorId": "2257340589",
+      "name": "Hao Zhang"
+     },
+     {
+      "authorId": "2334480745",
+      "name": "A. Angelopoulos"
+     },
+     {
+      "authorId": "2257979820",
+      "name": "Shishir G. Patil"
+     },
+     {
+      "authorId": "2305027534",
+      "name": "Lingjiao Chen"
+     },
+     {
+      "authorId": "2537924",
+      "name": "Wei-Lin Chiang"
+     },
+     {
+      "authorId": "2290026024",
+      "name": "J. Davis"
+     }
+    ],
+    "abstract": "Despite the significant strides made by generative AI in just a few short years, its future progress is constrained by the challenge of building modular and robust systems. This capability has been a cornerstone of past technological revolutions, which relied on combining components to create increasingly sophisticated and reliable systems. Cars, airplanes, computers, and software consist of components-such as engines, wheels, CPUs, and libraries-that can be assembled, debugged, and replaced. A key tool for building such reliable and modular systems is specification: the precise description of the expected behavior, inputs, and outputs of each component. However, the generality of LLMs and the inherent ambiguity of natural language make defining specifications for LLM-based components (e.g., agents) both a challenging and urgent problem. In this paper, we discuss the progress the field has made so far-through advances like structured outputs, process supervision, and test-time compute-and outline several future directions for research to enable the development of modular and reliable LLM-based systems through improved specifications."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a7fb4245b412f0e54ec26d5973f041d52c83c0ad",
+    "externalIds": {
+     "DBLP": "conf/acl/HuCC0S025",
+     "ArXiv": "2408.09559",
+     "DOI": "10.48550/arXiv.2408.09559",
+     "CorpusId": 271903203
+    },
+    "title": "HiAgent: Hierarchical Working Memory Management for Solving Long-Horizon Agent Tasks with Large Language Model",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2024,
+    "citationCount": 132,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2408.09559, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2166455111",
+      "name": "Meng-Kang Hu"
+     },
+     {
+      "authorId": "2316455829",
+      "name": "Tian-Xing Chen"
+     },
+     {
+      "authorId": "2133447633",
+      "name": "Qiguang Chen"
+     },
+     {
+      "authorId": "2248348669",
+      "name": "Yao Mu"
+     },
+     {
+      "authorId": "1485702259",
+      "name": "Wenqi Shao"
+     },
+     {
+      "authorId": "2286732887",
+      "name": "Ping Luo"
+     }
+    ],
+    "abstract": "Large Language Model (LLM)-based agents exhibit significant potential across various domains, operating as interactive systems that process environmental observations to generate executable actions for target tasks. The effectiveness of these agents is significantly influenced by their memory mechanism, which records historical experiences as sequences of action-observation pairs. We categorize memory into two types: cross-trial memory, accumulated across multiple attempts, and in-trial memory (working memory), accumulated within a single attempt. While considerable research has optimized performance through cross-trial memory, the enhancement of agent performance through improved working memory utilization remains underexplored. Instead, existing approaches often involve directly inputting entire historical action-observation pairs into LLMs, leading to redundancy in long-horizon tasks. Inspired by human problem-solving strategies, this paper introduces HiAgent, a framework that leverages subgoals as memory chunks to manage the working memory of LLM-based agents hierarchically. Specifically, HiAgent prompts LLMs to formulate subgoals before generating executable actions and enables LLMs to decide proactively to replace previous subgoals with summarized observations, retaining only the action-observation pairs relevant to the current subgoal. Experimental results across five long-horizon tasks demonstrate that HiAgent achieves a twofold increase in success rate and reduces the average number of steps required by 3.8. Additionally, our analysis shows that HiAgent consistently improves performance across various steps, highlighting its robustness and generalizability. Project Page: https://github.com/HiAgent2024/HiAgent ."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d32ba88571141ed0ebe7aeefbaa4ccaf8cda7be3",
+    "externalIds": {
+     "PubMedCentral": "10794145",
+     "DBLP": "journals/nature/RomeraParedesBNBKDREWFKF24",
+     "DOI": "10.1038/s41586-023-06924-6",
+     "CorpusId": 266223700,
+     "PubMed": "38096900"
+    },
+    "title": "Mathematical discoveries from program search with large language models",
+    "venue": "Nature",
+    "year": 2023,
+    "citationCount": 1484,
+    "openAccessPdf": {
+     "url": "https://www.nature.com/articles/s41586-023-06924-6_reference.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC10794145, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1403031665",
+      "name": "B. Romera-Paredes"
+     },
+     {
+      "authorId": "39393520",
+      "name": "Mohammadamin Barekatain"
+     },
+     {
+      "authorId": "2274227521",
+      "name": "Alexander Novikov"
+     },
+     {
+      "authorId": "2265578914",
+      "name": "Matej Balog"
+     },
+     {
+      "authorId": "2275617322",
+      "name": "M. P. Kumar"
+     },
+     {
+      "authorId": "2274228249",
+      "name": "Emilien Dupont"
+     },
+     {
+      "authorId": "2274226620",
+      "name": "Francisco J. R. Ruiz"
+     },
+     {
+      "authorId": "39820624",
+      "name": "J. Ellenberg"
+     },
+     {
+      "authorId": "2108231187",
+      "name": "Pengming Wang"
+     },
+     {
+      "authorId": "145602557",
+      "name": "Omar Fawzi"
+     },
+     {
+      "authorId": "143967473",
+      "name": "Pushmeet Kohli"
+     },
+     {
+      "authorId": "33054064",
+      "name": "Alhussein Fawzi"
+     }
+    ],
+    "abstract": "Large language models (LLMs) have demonstrated tremendous capabilities in solving complex tasks, from quantitative reasoning to understanding natural language. However, LLMs sometimes suffer from confabulations (or hallucinations), which can result in them making plausible but incorrect statements1,2. This hinders the use of current large models in scientific discovery. Here we introduce FunSearch (short for searching in the function space), an evolutionary procedure based on pairing a pretrained LLM with a systematic evaluator. We demonstrate the effectiveness of this approach to surpass the best-known results in important problems, pushing the boundary of existing LLM-based approaches3. Applying FunSearch to a central problem in extremal combinatorics—the cap set problem—we discover new constructions of large cap sets going beyond the best-known ones, both in finite dimensional and asymptotic cases. This shows that it is possible to make discoveries for established open problems using LLMs. We showcase the generality of FunSearch by applying it to an algorithmic problem, online bin packing, finding new heuristics that improve on widely used baselines. In contrast to most computer search approaches, FunSearch searches for programs that describe how to solve a problem, rather than what the solution is. Beyond being an effective and scalable strategy, discovered programs tend to be more interpretable than raw solutions, enabling feedback loops between domain experts and FunSearch, and the deployment of such programs in real-world applications. FunSearch makes discoveries in established open problems using large language models by searching for programs describing how to solve a problem, rather than what the solution is."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "94a5f96308729e31c1ffbc0f0618db87795092fe",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2310-06770",
+     "ArXiv": "2310.06770",
+     "DOI": "10.48550/arXiv.2310.06770",
+     "CorpusId": 263829697
+    },
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 4407,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.06770",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.06770, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "40428350",
+      "name": "Ke-Xin Pei"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     }
+    ],
+    "abstract": "Language models have outpaced our ability to evaluate them effectively, but for their future development it is essential to study the frontier of their capabilities. We find real-world software engineering to be a rich, sustainable, and challenging testbed for evaluating the next generation of language models. To this end, we introduce SWE-bench, an evaluation framework consisting of $2,294$ software engineering problems drawn from real GitHub issues and corresponding pull requests across $12$ popular Python repositories. Given a codebase along with a description of an issue to be resolved, a language model is tasked with editing the codebase to address the issue. Resolving issues in SWE-bench frequently requires understanding and coordinating changes across multiple functions, classes, and even files simultaneously, calling for models to interact with execution environments, process extremely long contexts and perform complex reasoning that goes far beyond traditional code generation tasks. Our evaluations show that both state-of-the-art proprietary models and our fine-tuned model SWE-Llama can resolve only the simplest issues. The best-performing model, Claude 2, is able to solve a mere $1.96$% of the issues. Advances on SWE-bench represent steps towards LMs that are more practical, intelligent, and autonomous."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "13f775d1b7f9de1168b5d37a2622ee1938bf43cd",
+    "externalIds": {
+     "DBLP": "journals/nature/MankowitzMZGSPL23",
+     "PubMedCentral": "10247365",
+     "DOI": "10.1038/s41586-023-06004-9",
+     "CorpusId": 259100399,
+     "PubMed": "37286649"
+    },
+    "title": "Faster sorting algorithms discovered using deep reinforcement learning",
+    "venue": "Nature",
+    "year": 2023,
+    "citationCount": 279,
+    "openAccessPdf": {
+     "url": "https://www.nature.com/articles/s41586-023-06004-9.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC10247365, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3187297",
+      "name": "D. Mankowitz"
+     },
+     {
+      "authorId": "82899350",
+      "name": "Andrea Michi"
+     },
+     {
+      "authorId": "1580363930",
+      "name": "A. Zhernov"
+     },
+     {
+      "authorId": "2219672228",
+      "name": "Marco Gelmi"
+     },
+     {
+      "authorId": "2269473701",
+      "name": "M. Selvi"
+     },
+     {
+      "authorId": "3316271",
+      "name": "Cosmin Paduraru"
+     },
+     {
+      "authorId": "73556237",
+      "name": "Edouard Leurent"
+     },
+     {
+      "authorId": "2899335",
+      "name": "Shariq Iqbal"
+     },
+     {
+      "authorId": "143783339",
+      "name": "Jean-Baptiste Lespiau"
+     },
+     {
+      "authorId": "2090143611",
+      "name": "Alexa Ahern"
+     },
+     {
+      "authorId": "2073947044",
+      "name": "Thomas Koppe"
+     },
+     {
+      "authorId": "2219672212",
+      "name": "Kevin Millikin"
+     },
+     {
+      "authorId": "50768854",
+      "name": "Stephen Gaffney"
+     },
+     {
+      "authorId": "2293394541",
+      "name": "Sophie Elster"
+     },
+     {
+      "authorId": "2026325402",
+      "name": "Jackson Broshear"
+     },
+     {
+      "authorId": "2219674086",
+      "name": "Chris Gamble"
+     },
+     {
+      "authorId": "8181864",
+      "name": "Kieran Milan"
+     },
+     {
+      "authorId": "144413646",
+      "name": "R. Tung"
+     },
+     {
+      "authorId": "2219674811",
+      "name": "Minjae Hwang"
+     },
+     {
+      "authorId": "122347685",
+      "name": "taylan. cemgil"
+     },
+     {
+      "authorId": "39393520",
+      "name": "Mohammadamin Barekatain"
+     },
+     {
+      "authorId": "2177254692",
+      "name": "Yujia Li"
+     },
+     {
+      "authorId": "2063800905",
+      "name": "Amol Mandhane"
+     },
+     {
+      "authorId": "2067208983",
+      "name": "T. Hubert"
+     },
+     {
+      "authorId": "4337102",
+      "name": "J. Schrittwieser"
+     },
+     {
+      "authorId": "48987704",
+      "name": "D. Hassabis"
+     },
+     {
+      "authorId": "143967473",
+      "name": "Pushmeet Kohli"
+     },
+     {
+      "authorId": "3137672",
+      "name": "Martin A. Riedmiller"
+     },
+     {
+      "authorId": "1689108",
+      "name": "O. Vinyals"
+     },
+     {
+      "authorId": "145824029",
+      "name": "David Silver"
+     }
+    ],
+    "abstract": " Artificial intelligence goes beyond the current state of the art by discovering unknown, faster sorting algorithms as a single-player game using a deep reinforcement learning agent. These algorithms are now used in the standard C++ sort library. Fundamental algorithms such as sorting or hashing are used trillions of times on any given day^ 1 . As demand for computation grows, it has become critical for these algorithms to be as performant as possible. Whereas remarkable progress has been achieved in the past^ 2 , making further improvements on the efficiency of these routines has proved challenging for both human scientists and computational approaches. Here we show how artificial intelligence can go beyond the current state of the art by discovering hitherto unknown routines. To realize this, we formulated the task of finding a better sorting routine as a single-player game. We then trained a new deep reinforcement learning agent, AlphaDev, to play this game. AlphaDev discovered small sorting algorithms from scratch that outperformed previously known human benchmarks. These algorithms have been integrated into the LLVM standard C++ sort library^ 3 . This change to this part of the sort library represents the replacement of a component with an algorithm that has been automatically discovered using reinforcement learning. We also present results in extra domains, showcasing the generality of the approach."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b6d75e887da3285117f4a80d2192ec1cbf046b00",
+    "externalIds": {
+     "ArXiv": "2305.01516",
+     "DBLP": "journals/pvldb/KanellisCHV25",
+     "DOI": "10.14778/3750601.3750615",
+     "CorpusId": 258436798
+    },
+    "title": "From FASTER to F2: Evolving Concurrent Key-Value Store Designs for Large Skewed Workloads",
+    "venue": "Proceedings of the VLDB Endowment",
+    "year": 2023,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2305.01516, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "26881855",
+      "name": "Konstantinos Kanellis"
+     },
+     {
+      "authorId": "2241445",
+      "name": "Badrish Chandramouli"
+     },
+     {
+      "authorId": "2375044214",
+      "name": "Ted Hart"
+     },
+     {
+      "authorId": "2697906",
+      "name": "S. Venkataraman"
+     }
+    ],
+    "abstract": "\n Modern large-scale services such as search engines, messaging platforms, and serverless functions, rely on key-value (KV) stores to maintain high performance at scale. When such services are deployed in constrained memory environments, they present challenging requirements: point operations requiring high throughput, working sets\n much larger\n than main memory, and natural skew in key access patterns. Traditional KV stores, based on LSM- and B-Trees, have been widely used to handle such use cases, but they often suffer from suboptimal use of modern hardware resources. The FASTER project, developed as a high-performance open-source KV storage library, has demonstrated remarkable success in both inmemory and hybrid storage environments. However, when tasked with serving large skewed workloads, it faced challenges, including high indexing and compactions overheads, and inefficient management of non-overlapping read-hot and write-hot working sets.\n \n In this paper, we introduce F2 (for FASTER v2), an evolution of FASTER designed to meet the requirements of large skewed workloads common in industry applications. F2 adopts a two-tier record-oriented design to handle larger-than-memory skewed workloads, along with new concurrent latch-free mechanisms and components to maximize performance on modern hardware. To realize this design, F2 tackles key challenges and introduces several innovations, including new latch-free algorithms for multi-threaded log compaction, a two-level hash index to reduce indexing overhead for cold records, and a read-cache for serving read-hot records. Our evaluation shows that F2 achieves 2–11.9× better throughput compared to existing KV stores, effectively serving the target workload. F2 is open-source and available as part of the FASTER project."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "99832586d55f540f603637e458a292406a0ed75d",
+    "externalIds": {
+     "DBLP": "conf/iclr/YaoZYDSN023",
+     "ArXiv": "2210.03629",
+     "CorpusId": 252762395
+    },
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "venue": "International Conference on Learning Representations",
+    "year": 2022,
+    "citationCount": 12685,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2210.03629, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2093302161",
+      "name": "Shunyu Yao"
+     },
+     {
+      "authorId": "2144551262",
+      "name": "Jeffrey Zhao"
+     },
+     {
+      "authorId": "150978762",
+      "name": "Dian Yu"
+     },
+     {
+      "authorId": "2140321952",
+      "name": "Nan Du"
+     },
+     {
+      "authorId": "1697494",
+      "name": "I. Shafran"
+     },
+     {
+      "authorId": "144958935",
+      "name": "Karthik Narasimhan"
+     },
+     {
+      "authorId": "145144022",
+      "name": "Yuan Cao"
+     }
+    ],
+    "abstract": "While large language models (LLMs) have demonstrated impressive capabilities across tasks in language understanding and interactive decision making, their abilities for reasoning (e.g. chain-of-thought prompting) and acting (e.g. action plan generation) have primarily been studied as separate topics. In this paper, we explore the use of LLMs to generate both reasoning traces and task-specific actions in an interleaved manner, allowing for greater synergy between the two: reasoning traces help the model induce, track, and update action plans as well as handle exceptions, while actions allow it to interface with external sources, such as knowledge bases or environments, to gather additional information. We apply our approach, named ReAct, to a diverse set of language and decision making tasks and demonstrate its effectiveness over state-of-the-art baselines, as well as improved human interpretability and trustworthiness over methods without reasoning or acting components. Concretely, on question answering (HotpotQA) and fact verification (Fever), ReAct overcomes issues of hallucination and error propagation prevalent in chain-of-thought reasoning by interacting with a simple Wikipedia API, and generates human-like task-solving trajectories that are more interpretable than baselines without reasoning traces. On two interactive decision making benchmarks (ALFWorld and WebShop), ReAct outperforms imitation and reinforcement learning methods by an absolute success rate of 34% and 10% respectively, while being prompted with only one or two in-context examples. Project site with code: https://react-lm.github.io"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "004357dd9bbf3012c8fe0ccada4da401bf85dfff",
+    "externalIds": {
+     "ArXiv": "2209.13085",
+     "DBLP": "journals/corr/abs-2209-13085",
+     "DOI": "10.48550/arXiv.2209.13085",
+     "CorpusId": 252545256
+    },
+    "title": "Defining and Characterizing Reward Hacking",
+    "venue": "Advances in Neural Information Processing Systems 35",
+    "year": 2022,
+    "citationCount": 266,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2209.13085",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2209.13085, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "147156275",
+      "name": "J. Skalse"
+     },
+     {
+      "authorId": "2155647347",
+      "name": "Nikolaus H. R. Howe"
+     },
+     {
+      "authorId": "52510051",
+      "name": "D. Krasheninnikov"
+     },
+     {
+      "authorId": "145055042",
+      "name": "D. Krueger"
+     }
+    ],
+    "abstract": "We provide the first formal definition of reward hacking, a phenomenon where optimizing an imperfect proxy reward function leads to poor performance according to the true reward function. We say that a proxy is unhackable if increasing the expected proxy return can never decrease the expected true return. Intuitively, it might be possible to create an unhackable proxy by leaving some terms out of the reward function (making it\"narrower\") or overlooking fine-grained distinctions between roughly equivalent outcomes, but we show this is usually not the case. A key insight is that the linearity of reward (in state-action visit counts) makes unhackability a very strong condition. In particular, for the set of all stochastic policies, two reward functions can only be unhackable if one of them is constant. We thus turn our attention to deterministic policies and finite sets of stochastic policies, where non-trivial unhackable pairs always exist, and establish necessary and sufficient conditions for the existence of simplifications, an important special case of unhackability. Our results reveal a tension between using reward functions to specify narrow tasks and aligning AI systems with human values."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "10b9ca173c665e3f2c322c2d5ce9b9d433fe4629",
+    "externalIds": {
+     "ArXiv": "2201.03544",
+     "DBLP": "conf/iclr/PanBS22",
+     "CorpusId": 245837268
+    },
+    "title": "The Effects of Reward Misspecification: Mapping and Mitigating Misaligned Models",
+    "venue": "International Conference on Learning Representations",
+    "year": 2022,
+    "citationCount": 419,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2201.03544, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2064029812",
+      "name": "Alexander Pan"
+     },
+     {
+      "authorId": "144383716",
+      "name": "K. Bhatia"
+     },
+     {
+      "authorId": "5164568",
+      "name": "Jacob Steinhardt"
+     }
+    ],
+    "abstract": "Reward hacking -- where RL agents exploit gaps in misspecified reward functions -- has been widely observed, but not yet systematically studied. To understand how reward hacking arises, we construct four RL environments with misspecified rewards. We investigate reward hacking as a function of agent capabilities: model capacity, action space resolution, observation space noise, and training time. More capable agents often exploit reward misspecifications, achieving higher proxy reward and lower true reward than less capable agents. Moreover, we find instances of phase transitions: capability thresholds at which the agent's behavior qualitatively shifts, leading to a sharp decrease in the true reward. Such phase transitions pose challenges to monitoring the safety of ML systems. To address this, we propose an anomaly detection task for aberrant policies and offer several baseline detectors."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0c52b7107892f6286161f221d96c1bf6549a3dda",
+    "externalIds": {
+     "DBLP": "journals/tos/DongKJS21",
+     "DOI": "10.1145/3483840",
+     "CorpusId": 243766902
+    },
+    "title": "RocksDB: Evolution of Development Priorities in a Key-value Store Serving Large-scale Applications",
+    "venue": "ACM Transactions on Storage",
+    "year": 2021,
+    "citationCount": 232,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3483840",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3483840?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3483840, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3389473",
+      "name": "Si-Ying Dong"
+     },
+     {
+      "authorId": "3074494",
+      "name": "Andrew Kryczka"
+     },
+     {
+      "authorId": "3358086",
+      "name": "Yanqin Jin"
+     },
+     {
+      "authorId": "1696433",
+      "name": "M. Stumm"
+     }
+    ],
+    "abstract": "This article is an eight-year retrospective on development priorities for RocksDB, a key-value store developed at Facebook that targets large-scale distributed systems and that is optimized for Solid State Drives (SSDs). We describe how the priorities evolved over time as a result of hardware trends and extensive experiences running RocksDB at scale in production at a number of organizations: from optimizing write amplification, to space amplification, to CPU utilization. We describe lessons from running large-scale applications, including that resource allocation needs to be managed across different RocksDB instances, that data formats need to remain backward- and forward-compatible to allow incremental software rollouts, and that appropriate support for database replication and backups are needed. Lessons from failure handling taught us that data corruption errors needed to be detected earlier and that data integrity protection mechanisms are needed at every layer of the system. We describe improvements to the key-value interface. We describe a number of efforts that in retrospect proved to be misguided. Finally, we describe a number of open problems that could benefit from future research."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a68555a8d702ad5add8ffacb8b5d654df5c2f30c",
+    "externalIds": {
+     "DBLP": "journals/pvldb/Kraska21",
+     "DOI": "10.14778/3476311.3476392",
+     "CorpusId": 237212968
+    },
+    "title": "Towards instance-optimized data systems",
+    "venue": "Proceedings of the VLDB Endowment",
+    "year": 2021,
+    "citationCount": 32,
+    "openAccessPdf": {
+     "url": "https://hdl.handle.net/1721.1/143734",
+     "status": "GREEN",
+     "license": "CCBYNCND",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.14778/3476311.3476392?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.14778/3476311.3476392, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1746961",
+      "name": "Tim Kraska"
+     }
+    ],
+    "abstract": "In recent years, we have seen increased interest in applyingmachine learning to system problems. For example, there has been work on applying machine learning to improve query optimization, indexing, storage layouts, scheduling, log-structured merge trees, sorting, compression, and sketches, among many other data management tasks. Arguably, the ideas behind these techniques are similar: machine learning is used to model the data and/or workload in order to derive a more efficient algorithm or data structure. Ultimately, these techniques will allow us to build “instance-optimized” systems: that is, systems that self-adjust to a given workload and data distribution to provide unprecedented performance without the need for tuning by an administrator. While many of these techniques promise orders-of-magnitude better performance in lab settings, there is still general skepticism about how practical the current techniques really are. The following is intended as a progress report on ML for Systems and its readiness for real-world deployments, with a focus on our projects done as part of the Data Systems and AI Lab (DSAIL) at MIT. By no means is it a comprehensive overview of all existing work, which has been steadily growing over the past several years not only in the database community but also in the systems, networking, theory, PL, and many other adjacent communities. PVLDB Reference Format: Tim Kraska. Towards instance-optimized data systems. PVLDB, 14(12):"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "51a203c2367b1ec540da788cec644290f0a4719d",
+    "externalIds": {
+     "MAG": "2949054050",
+     "DBLP": "conf/sigmod/RaasveldtM19",
+     "DOI": "10.1145/3299869.3320212",
+     "CorpusId": 195259571
+    },
+    "title": "DuckDB: an Embeddable Analytical Database",
+    "venue": "SIGMOD Conference",
+    "year": 2019,
+    "citationCount": 516,
+    "openAccessPdf": {
+     "url": "https://ir.cwi.nl/pub/28800/28800.pdf",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3299869.3320212?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3299869.3320212, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3428490",
+      "name": "Mark Raasveldt"
+     },
+     {
+      "authorId": "3011964",
+      "name": "H. Mühleisen"
+     }
+    ],
+    "abstract": "The immense popularity of SQLite shows that there is a need for unobtrusive in-process data management solutions. However, there is no such system yet geared towards analytical workloads. We demonstrate DuckDB, a novel data management system designed to execute analytical SQL queries while embedded in another process. In our demonstration, we pit DuckDB against other data management solutions to showcase its performance in the embedded analytics scenario. DuckDB is available as Open Source software under a permissive license."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ec9a3ddb8b748355931ca7146c16a363600e9eb7",
+    "externalIds": {
+     "DBLP": "conf/sigmod/ZhangLZLXCXWCLR19",
+     "MAG": "2948513753",
+     "DOI": "10.1145/3299869.3300085",
+     "CorpusId": 195259215
+    },
+    "title": "An End-to-End Automatic Cloud Database Tuning System Using Deep Reinforcement Learning",
+    "venue": "SIGMOD Conference",
+    "year": 2019,
+    "citationCount": 399,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3299869.3300085?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3299869.3300085, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2116922699",
+      "name": "Ji Zhang"
+     },
+     {
+      "authorId": "6782471",
+      "name": "Yu Liu"
+     },
+     {
+      "authorId": "2075359500",
+      "name": "Ke Zhou"
+     },
+     {
+      "authorId": "47949377",
+      "name": "Guo-Liang Li"
+     },
+     {
+      "authorId": "1510770245",
+      "name": "Zhili Xiao"
+     },
+     {
+      "authorId": "1752857201",
+      "name": "Bin Cheng"
+     },
+     {
+      "authorId": "147178991",
+      "name": "Jiashu Xing"
+     },
+     {
+      "authorId": "1777567",
+      "name": "Yangtao Wang"
+     },
+     {
+      "authorId": "46806979",
+      "name": "Tian-Heng Cheng"
+     },
+     {
+      "authorId": "2150978132",
+      "name": "Li Liu"
+     },
+     {
+      "authorId": "147577155",
+      "name": "Minwei Ran"
+     },
+     {
+      "authorId": "15401738",
+      "name": "Zekang Li"
+     }
+    ],
+    "abstract": "Configuration tuning is vital to optimize the performance of database management system (DBMS). It becomes more tedious and urgent for cloud databases (CDB) due to the diverse database instances and query workloads, which make the database administrator (DBA) incompetent. Although there are some studies on automatic DBMS configuration tuning, they have several limitations. Firstly, they adopt a pipelined learning model but cannot optimize the overall performance in an end-to-end manner. Secondly, they rely on large-scale high-quality training samples which are hard to obtain. Thirdly, there are a large number of knobs that are in continuous space and have unseen dependencies, and they cannot recommend reasonable configurations in such high-dimensional continuous space. Lastly, in cloud environment, they can hardly cope with the changes of hardware configurations and workloads, and have poor adaptability. To address these challenges, we design an end-to-end automatic CDB tuning system, CDBTune, using deep reinforcement learning (RL). CDBTune utilizes the deep deterministic policy gradient method to find the optimal configurations in high-dimensional continuous space. CDBTune adopts a try-and-error strategy to learn knob settings with a limited number of samples to accomplish the initial training, which alleviates the difficulty of collecting massive high-quality samples. CDBTune adopts the reward-feedback mechanism in RL instead of traditional regression, which enables end-to-end learning and accelerates the convergence speed of our model and improves efficiency of online tuning. We conducted extensive experiments under 6 different workloads on real cloud databases to demonstrate the superiority of CDBTune. Experimental results showed that CDBTune had a good adaptability and significantly outperformed the state-of-the-art tuning tools and DBA experts."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5ba52bbe1101939c490a06cc0cf316a09000834e",
+    "externalIds": {
+     "MAG": "2970148517",
+     "DBLP": "journals/pvldb/MarcusNMZAKPT19",
+     "ArXiv": "1904.03711",
+     "DOI": "10.14778/3342263.3342644",
+     "CorpusId": 102352007
+    },
+    "title": "Neo: A Learned Query Optimizer",
+    "venue": "Proceedings of the VLDB Endowment",
+    "year": 2019,
+    "citationCount": 563,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/1904.03711",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1904.03711, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "40412858",
+      "name": "Ryan Marcus"
+     },
+     {
+      "authorId": "50816104",
+      "name": "Parimarjan Negi"
+     },
+     {
+      "authorId": "2512621",
+      "name": "Hongzi Mao"
+     },
+     {
+      "authorId": "2145178613",
+      "name": "Chi Zhang"
+     },
+     {
+      "authorId": "79404966",
+      "name": "Mohammad Alizadeh"
+     },
+     {
+      "authorId": "1746961",
+      "name": "Tim Kraska"
+     },
+     {
+      "authorId": "1967562",
+      "name": "Olga Papaemmanouil"
+     },
+     {
+      "authorId": "1773620",
+      "name": "Nesime Tatbul"
+     }
+    ],
+    "abstract": "\n Query optimization is one of the most challenging problems in database systems. Despite the progress made over the past decades, query optimizers remain extremely complex components that require a great deal of hand-tuning for specific workloads and datasets. Motivated by this shortcoming and inspired by recent advances in applying machine learning to data management challenges, we introduce\n Neo\n (\n Neural Optimizer\n ), a novel learning-based query optimizer that relies on deep neural networks to generate query executions plans. Neo bootstraps its query optimization model from existing optimizers and continues to learn from incoming queries, building upon its successes and learning from its failures. Furthermore, Neo naturally adapts to underlying data patterns and is robust to estimation errors. Experimental results demonstrate that Neo, even when bootstrapped from a simple optimizer like PostgreSQL, can learn a model that offers similar performance to state-of-the-art commercial optimizers, and in some cases even surpass them.\n"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ac91892a8a6b6c3e97aa92b6fa8d54b42cade0ee",
+    "externalIds": {
+     "DBLP": "conf/sigcomm/MaoSVMA19",
+     "ArXiv": "1810.01963",
+     "MAG": "2894677423",
+     "DOI": "10.1145/3341302.3342080",
+     "CorpusId": 52918846
+    },
+    "title": "Learning scheduling algorithms for data processing clusters",
+    "venue": "Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication",
+    "year": 2018,
+    "citationCount": 874,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3341302.3342080",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1810.01963, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2512621",
+      "name": "Hongzi Mao"
+     },
+     {
+      "authorId": "1962485",
+      "name": "Malte Schwarzkopf"
+     },
+     {
+      "authorId": "2043402",
+      "name": "Shaileshh Bojja Venkatakrishnan"
+     },
+     {
+      "authorId": "40071013",
+      "name": "Zili Meng"
+     },
+     {
+      "authorId": "79404966",
+      "name": "Mohammad Alizadeh"
+     }
+    ],
+    "abstract": "Efficiently scheduling data processing jobs on distributed compute clusters requires complex algorithms. Current systems use simple, generalized heuristics and ignore workload characteristics, since developing and tuning a scheduling policy for each workload is infeasible. In this paper, we show that modern machine learning techniques can generate highly-efficient policies automatically. Decima uses reinforcement learning (RL) and neural networks to learn workload-specific scheduling algorithms without any human instruction beyond a high-level objective, such as minimizing average job completion time. However, off-the-shelf RL techniques cannot handle the complexity and scale of the scheduling problem. To build Decima, we had to develop new representations for jobs' dependency graphs, design scalable RL models, and invent RL training methods for dealing with continuous stochastic job arrivals. Our prototype integration with Spark on a 25-node cluster shows that Decima improves average job completion time by at least 21% over hand-tuned scheduling heuristics, achieving up to 2x improvement during periods of high cluster load."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "42f2a295e7826370f124cbb9b8d5a0da7b319092",
+    "externalIds": {
+     "MAG": "2890107604",
+     "DBLP": "conf/ics/0001SWHHLL0Y18",
+     "DOI": "10.1145/3205289.3205299",
+     "CorpusId": 52278667
+    },
+    "title": "Demystifying Cache Policies for Photo Stores at Scale: A Tencent Case Study",
+    "venue": "International Conference on Supercomputing",
+    "year": 2018,
+    "citationCount": 39,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3205289.3205299?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3205289.3205299, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "143904274",
+      "name": "Ke Zhou"
+     },
+     {
+      "authorId": "2109509183",
+      "name": "Si Sun"
+     },
+     {
+      "authorId": "2113253793",
+      "name": "Hua Wang"
+     },
+     {
+      "authorId": "12257008",
+      "name": "Ping-Hsiu Huang"
+     },
+     {
+      "authorId": "33367879",
+      "name": "Xu-Bin He"
+     },
+     {
+      "authorId": "2056286714",
+      "name": "Rui Lan"
+     },
+     {
+      "authorId": null,
+      "name": "Wen-Yan Li"
+     },
+     {
+      "authorId": "2401976",
+      "name": "Wenjie Liu"
+     },
+     {
+      "authorId": "33297200",
+      "name": "Tianming Yang"
+     }
+    ],
+    "abstract": "Photo service providers are facing critical challenges of dealing with the huge amount of photo storage, typically in a magnitude of billions of photos, while ensuring national-wide or world-wide satisfactory user experiences. Distributed photo caching architecture is widely deployed to meet high performance expectations, where efficient still mysterious caching policies play essential roles. In this work, we present a comprehensive study on internet-scale photo caching algorithms in the case of QQPhoto from Tencent Inc., the largest social network service company in China. We unveil that even advanced cache algorithms can only perform at a similar level as simple baseline algorithms and there still exists a large performance gap between these cache algorithms and the theoretically optimal algorithm due to the complicated access behaviors in such a large multi-tenant environment. We then expound the behind reasons for that phenomenon via extensively investigating the characteristics of QQPhoto workloads. Finally, in order to realistically further improve QQPhoto cache efficiency, we propose to incorporate a prefetcher in the cache stack based on the observed immediacy feature that is unique to the QQPhoto workload. Evaluation results show that with appropriate prefetching we improve the cache hit ratio by up to 7.4%, while reducing the average access latency by 6.9% at a marginal cost of 4.14% backend network traffic compared to the original system that performs no prefetching."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9ea2f3af46c0a9377fdf1cf27035e81d9576c66d",
+    "externalIds": {
+     "DBLP": "conf/sigmod/ChandramouliPKL18",
+     "MAG": "2795182149",
+     "DOI": "10.1145/3183713.3196898",
+     "CorpusId": 4542778
+    },
+    "title": "FASTER: A Concurrent Key-Value Store with In-Place Updates",
+    "venue": "SIGMOD Conference",
+    "year": 2018,
+    "citationCount": 208,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3183713.3196898?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3183713.3196898, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2241445",
+      "name": "Badrish Chandramouli"
+     },
+     {
+      "authorId": "40833497",
+      "name": "G. Prasaad"
+     },
+     {
+      "authorId": "1691108",
+      "name": "Donald Kossmann"
+     },
+     {
+      "authorId": "2386988",
+      "name": "Justin J. Levandoski"
+     },
+     {
+      "authorId": "2067995501",
+      "name": "Jim Hunter"
+     },
+     {
+      "authorId": "2803579",
+      "name": "Mike Barnett"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "bf04ddd0eb2e38e5fb1ca8928c81695be981e28f",
+    "externalIds": {
+     "DBLP": "conf/sigmod/IdreosZHKG18",
+     "MAG": "2798340189",
+     "DOI": "10.1145/3183713.3199671",
+     "CorpusId": 44083654
+    },
+    "title": "The Data Calculator: Data Structure Design and Cost Synthesis from First Principles and Learned Cost Models",
+    "venue": "SIGMOD Conference",
+    "year": 2018,
+    "citationCount": 94,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3183713.3199671",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3183713.3199671?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3183713.3199671, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2203901",
+      "name": "Stratos Idreos"
+     },
+     {
+      "authorId": "80287890",
+      "name": "Kostas Zoumpatianos"
+     },
+     {
+      "authorId": "2064396353",
+      "name": "Brian Hentschel"
+     },
+     {
+      "authorId": "3109687",
+      "name": "Michael S. Kester"
+     },
+     {
+      "authorId": "35578711",
+      "name": "Demi Guo"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ba49751f2f119c4f87d52a79d7cd84c441702b51",
+    "externalIds": {
+     "ArXiv": "1803.03453",
+     "DBLP": "journals/alife/LehmanCMAABBBBB20",
+     "MAG": "2792012198",
+     "DOI": "10.1162/artl_a_00319",
+     "CorpusId": 4519185,
+     "PubMed": "32271631"
+    },
+    "title": "The Surprising Creativity of Digital Evolution: A Collection of Anecdotes from the Evolutionary Computation and Artificial Life Research Communities",
+    "venue": "Artificial Life",
+    "year": 2018,
+    "citationCount": 328,
+    "openAccessPdf": {
+     "url": "https://direct.mit.edu/artl/article-pdf/26/2/274/1896071/artl_a_00319.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1803.03453, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "39799304",
+      "name": "J. Lehman"
+     },
+     {
+      "authorId": "2552141",
+      "name": "J. Clune"
+     },
+     {
+      "authorId": "1707548",
+      "name": "D. Misevic"
+     },
+     {
+      "authorId": "145882965",
+      "name": "C. Adami"
+     },
+     {
+      "authorId": "2597208",
+      "name": "Lee Altenberg"
+     },
+     {
+      "authorId": "2086111462",
+      "name": "Julie Beaulieu"
+     },
+     {
+      "authorId": "145074286",
+      "name": "P. Bentley"
+     },
+     {
+      "authorId": "2070814530",
+      "name": "Samuel Bernard"
+     },
+     {
+      "authorId": "1809282",
+      "name": "G. Beslon"
+     },
+     {
+      "authorId": "37251097",
+      "name": "David M. Bryson"
+     },
+     {
+      "authorId": "2800259",
+      "name": "Nick Cheney"
+     },
+     {
+      "authorId": "22259392",
+      "name": "P. Chrabaszcz"
+     },
+     {
+      "authorId": "1934171",
+      "name": "Antoine Cully"
+     },
+     {
+      "authorId": "1765955",
+      "name": "S. Doncieux"
+     },
+     {
+      "authorId": "2621816",
+      "name": "F. Dyer"
+     },
+     {
+      "authorId": "3341968",
+      "name": "K. Ellefsen"
+     },
+     {
+      "authorId": "145278906",
+      "name": "Robert Feldt"
+     },
+     {
+      "authorId": "152511330",
+      "name": "Stephan Fischer"
+     },
+     {
+      "authorId": "30123380",
+      "name": "S. Forrest"
+     },
+     {
+      "authorId": "1697243",
+      "name": "Antoine Frénoy"
+     },
+     {
+      "authorId": "1712120",
+      "name": "Christian Gagné"
+     },
+     {
+      "authorId": "2145007657",
+      "name": "Léni K. Le Goff"
+     },
+     {
+      "authorId": "3327342",
+      "name": "L. Grabowski"
+     },
+     {
+      "authorId": "3024670",
+      "name": "B. Hodjat"
+     },
+     {
+      "authorId": "144661829",
+      "name": "F. Hutter"
+     },
+     {
+      "authorId": "143868232",
+      "name": "L. Keller"
+     },
+     {
+      "authorId": "35083108",
+      "name": "C. Knibbe"
+     },
+     {
+      "authorId": "1965168",
+      "name": "Peter Krcah"
+     },
+     {
+      "authorId": "2450431",
+      "name": "R. Lenski"
+     },
+     {
+      "authorId": "51022452",
+      "name": "H. Lipson"
+     },
+     {
+      "authorId": "2192847",
+      "name": "R. Maccurdy"
+     },
+     {
+      "authorId": "144661263",
+      "name": "Carlos Maestre"
+     },
+     {
+      "authorId": "1686788",
+      "name": "R. Miikkulainen"
+     },
+     {
+      "authorId": "49837180",
+      "name": "Sara Mitri"
+     },
+     {
+      "authorId": "1859405",
+      "name": "David E. Moriarty"
+     },
+     {
+      "authorId": "145312416",
+      "name": "Jean-Baptiste Mouret"
+     },
+     {
+      "authorId": "151414531",
+      "name": "Anh Totti Nguyen"
+     },
+     {
+      "authorId": "152559260",
+      "name": "C. Ofria"
+     },
+     {
+      "authorId": "1747913",
+      "name": "M. Parizeau"
+     },
+     {
+      "authorId": "144641159",
+      "name": "David P. Parsons"
+     },
+     {
+      "authorId": "1779320",
+      "name": "Robert T. Pennock"
+     },
+     {
+      "authorId": "2344970",
+      "name": "W. Punch"
+     },
+     {
+      "authorId": "1793950",
+      "name": "T. Ray"
+     },
+     {
+      "authorId": "69881991",
+      "name": "Marc Schoenauer"
+     },
+     {
+      "authorId": "40356397",
+      "name": "Eric M. Schulte"
+     },
+     {
+      "authorId": "1391181439",
+      "name": "Karl Sims"
+     },
+     {
+      "authorId": "1846883",
+      "name": "Kenneth O. Stanley"
+     },
+     {
+      "authorId": "1697477",
+      "name": "F. Taddei"
+     },
+     {
+      "authorId": "144304371",
+      "name": "Danesh Tarapore"
+     },
+     {
+      "authorId": "38433480",
+      "name": "S. Thibault"
+     },
+     {
+      "authorId": "48364115",
+      "name": "R. Watson"
+     },
+     {
+      "authorId": "47211092",
+      "name": "Westley Weimer"
+     },
+     {
+      "authorId": "2965424",
+      "name": "J. Yosinski"
+     }
+    ],
+    "abstract": "Evolution provides a creative fount of complex and subtle adaptations that often surprise the scientists who discover them. However, the creativity of evolution is not limited to the natural world: Artificial organisms evolving in computational environments have also elicited surprise and wonder from the researchers studying them. The process of evolution is an algorithmic process that transcends the substrate in which it occurs. Indeed, many researchers in the field of digital evolution can provide examples of how their evolving algorithms and organisms have creatively subverted their expectations or intentions, exposed unrecognized bugs in their code, produced unexpectedly adaptations, or engaged in behaviors and outcomes, uncannily convergent with ones found in nature. Such stories routinely reveal surprise and creativity by evolution in these digital worlds, but they rarely fit into the standard scientific narrative. Instead they are often treated as mere obstacles to be overcome, rather than results that warrant study in their own right. Bugs are fixed, experiments are refocused, and one-off surprises are collapsed into a single data point. The stories themselves are traded among researchers through oral tradition, but that mode of information transmission is inefficient and prone to error and outright loss. Moreover, the fact that these stories tend to be shared only among practitioners means that many natural scientists do not realize how interesting and lifelike digital organisms are and how natural their evolution can be. To our knowledge, no collection of such anecdotes has been published before. This article is the crowd-sourced product of researchers in the fields of artificial life and evolutionary computation who have provided first-hand accounts of such cases. It thus serves as a written, fact-checked collection of scientifically important and even entertaining stories. In doing so we also present here substantial evidence that the existence and importance of evolutionary surprises extends beyond the natural world, and may indeed be a universal property of all complex evolving systems."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0539535989147bc7033f4a34931c7b8e17f1c650",
+    "externalIds": {
+     "DBLP": "conf/sigmod/KraskaBCDP18",
+     "MAG": "2773466258",
+     "ArXiv": "1712.01208",
+     "DOI": "10.1145/3183713.3196909",
+     "CorpusId": 6038777
+    },
+    "title": "The Case for Learned Index Structures",
+    "venue": "SIGMOD Conference",
+    "year": 2017,
+    "citationCount": 1326,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3183713.3196909",
+     "status": "HYBRID",
+     "license": "CCBYNCSA",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1712.01208, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1746961",
+      "name": "Tim Kraska"
+     },
+     {
+      "authorId": "2638246",
+      "name": "Alex Beutel"
+     },
+     {
+      "authorId": "2226805",
+      "name": "Ed H. Chi"
+     },
+     {
+      "authorId": "49959210",
+      "name": "Jeffrey Dean"
+     },
+     {
+      "authorId": "1763100",
+      "name": "Neoklis Polyzotis"
+     }
+    ],
+    "abstract": "Indexes are models: a \\btree-Index can be seen as a model to map a key to the position of a record within a sorted array, a Hash-Index as a model to map a key to a position of a record within an unsorted array, and a BitMap-Index as a model to indicate if a data record exists or not. In this exploratory research paper, we start from this premise and posit that all existing index structures can be replaced with other types of models, including deep-learning models, which we term \\em learned indexes. We theoretically analyze under which conditions learned indexes outperform traditional index structures and describe the main challenges in designing learned index structures. Our initial results show that our learned indexes can have significant advantages over traditional indexes. More importantly, we believe that the idea of replacing core components of a data management system through learned models has far reaching implications for future systems designs and that this work provides just a glimpse of what might be possible."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "07d639436125ee204202cb0b34a081cde31e5214",
+    "externalIds": {
+     "DBLP": "conf/sigcomm/MaoNA17",
+     "MAG": "2744628735",
+     "DOI": "10.1145/3098822.3098843",
+     "CorpusId": 27435112
+    },
+    "title": "Neural Adaptive Video Streaming with Pensieve",
+    "venue": "Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication",
+    "year": 2017,
+    "citationCount": 1504,
+    "openAccessPdf": {
+     "url": "https://dspace.mit.edu/bitstream/1721.1/137360/2/Pensieve-Sigcomm17.pdf",
+     "status": "GREEN",
+     "license": "CCBYNCSA",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3098822.3098843?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3098822.3098843, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2512621",
+      "name": "Hongzi Mao"
+     },
+     {
+      "authorId": "2846332",
+      "name": "Ravi Netravali"
+     },
+     {
+      "authorId": "79404966",
+      "name": "Mohammad Alizadeh"
+     }
+    ],
+    "abstract": "Client-side video players employ adaptive bitrate (ABR) algorithms to optimize user quality of experience (QoE). Despite the abundance of recently proposed schemes, state-of-the-art ABR algorithms suffer from a key limitation: they use fixed control rules based on simplified or inaccurate models of the deployment environment. As a result, existing schemes inevitably fail to achieve optimal performance across a broad set of network conditions and QoE objectives. We propose Pensieve, a system that generates ABR algorithms using reinforcement learning (RL). Pensieve trains a neural network model that selects bitrates for future video chunks based on observations collected by client video players. Pensieve does not rely on pre-programmed models or assumptions about the environment. Instead, it learns to make ABR decisions solely through observations of the resulting performance of past decisions. As a result, Pensieve automatically learns ABR algorithms that adapt to a wide range of environments and QoE metrics. We compare Pensieve to state-of-the-art ABR algorithms using trace-driven and real world experiments spanning a wide variety of network conditions, QoE metrics, and video properties. In all considered scenarios, Pensieve outperforms the best state-of-the-art scheme, with improvements in average QoE of 12%--25%. Pensieve also generalizes well, outperforming existing schemes even on networks for which it was not explicitly trained."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "bfbd10ebffc9494423770a5bd30ebd0f9cbce66d",
+    "externalIds": {
+     "MAG": "2617411258",
+     "DBLP": "journals/corr/MirhoseiniPLSLZ17",
+     "ArXiv": "1706.04972",
+     "CorpusId": 3635282
+    },
+    "title": "Device Placement Optimization with Reinforcement Learning",
+    "venue": "International Conference on Machine Learning",
+    "year": 2017,
+    "citationCount": 502,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1706.04972, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1861312",
+      "name": "Azalia Mirhoseini"
+     },
+     {
+      "authorId": "143950636",
+      "name": "Hieu Pham"
+     },
+     {
+      "authorId": "2827616",
+      "name": "Quoc V. Le"
+     },
+     {
+      "authorId": "32163737",
+      "name": "Benoit Steiner"
+     },
+     {
+      "authorId": "47223513",
+      "name": "Rasmus Larsen"
+     },
+     {
+      "authorId": "2116451595",
+      "name": "Yuefeng Zhou"
+     },
+     {
+      "authorId": "2116960562",
+      "name": "Naveen Kumar"
+     },
+     {
+      "authorId": "144739074",
+      "name": "Mohammad Norouzi"
+     },
+     {
+      "authorId": "1751569",
+      "name": "Samy Bengio"
+     },
+     {
+      "authorId": "48448318",
+      "name": "J. Dean"
+     }
+    ],
+    "abstract": "The past few years have witnessed a growth in size and computational requirements for training and inference with neural networks. Currently, a common approach to address these requirements is to use a heterogeneous distributed environment with a mixture of hardware devices such as CPUs and GPUs. Importantly, the decision of placing parts of the neural models on devices is often made by human experts based on simple heuristics and intuitions. In this paper, we propose a method which learns to optimize device placement for TensorFlow computational graphs. Key to our method is the use of a sequence-to-sequence model to predict which subsets of operations in a TensorFlow graph should run on which of the available devices. The execution time of the predicted placements is then used as the reward signal to optimize the parameters of the sequence-to-sequence model. Our main result is that on Inception-V3 for ImageNet classification, and on RNN LSTM, for language modeling and neural machine translation, our model finds non-trivial device placements that outperform hand-crafted heuristics and traditional algorithmic methods."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6a9fa4c579bfd4fe4b1b06f384b946c5c28e1c47",
+    "externalIds": {
+     "MAG": "2613206411",
+     "DBLP": "conf/sigmod/AkenPGZ17",
+     "DOI": "10.1145/3035918.3064029",
+     "CorpusId": 8635810
+    },
+    "title": "Automatic Database Management System Tuning Through Large-scale Machine Learning",
+    "venue": "SIGMOD Conference",
+    "year": 2017,
+    "citationCount": 727,
+    "openAccessPdf": {
+     "url": "http://dl.acm.org/ft_gateway.cfm?id=3064029&type=pdf",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3035918.3064029?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3035918.3064029, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2497422829",
+      "name": "Dana Van Aken"
+     },
+     {
+      "authorId": "1774210",
+      "name": "Andrew Pavlo"
+     },
+     {
+      "authorId": "21889436",
+      "name": "Geoffrey J. Gordon"
+     },
+     {
+      "authorId": "2903546",
+      "name": "Bohan Zhang"
+     }
+    ],
+    "abstract": "Database management system (DBMS) configuration tuning is an essential aspect of any data-intensive application effort. But this is historically a difficult task because DBMSs have hundreds of configuration \"knobs\" that control everything in the system, such as the amount of memory to use for caches and how often data is written to storage. The problem with these knobs is that they are not standardized (i.e., two DBMSs use a different name for the same knob), not independent (i.e., changing one knob can impact others), and not universal (i.e., what works for one application may be sub-optimal for another). Worse, information about the effects of the knobs typically comes only from (expensive) experience. To overcome these challenges, we present an automated approach that leverages past experience and collects new information to tune DBMS configurations: we use a combination of supervised and unsupervised machine learning methods to (1) select the most impactful knobs, (2) map unseen database workloads to previous workloads from which we can transfer experience, and (3) recommend knob settings. We implemented our techniques in a new tool called OtterTune and tested it on two DBMSs. Our evaluation shows that OtterTune recommends configurations that are as good as or better than ones generated by existing tools or a human expert."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "17650831f1900b849fd1914d02337e1d006aea0c",
+    "externalIds": {
+     "MAG": "2296559352",
+     "DBLP": "conf/nsdi/EisenbudYCSKMCC16",
+     "CorpusId": 15615186
+    },
+    "title": "Maglev: A Fast and Reliable Software Network Load Balancer",
+    "venue": "Symposium on Networked Systems Design and Implementation",
+    "year": 2016,
+    "citationCount": 363,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2504922398",
+      "name": "Danielle E. Eisenbud"
+     },
+     {
+      "authorId": "2055367808",
+      "name": "Cheng Yi"
+     },
+     {
+      "authorId": "9753146",
+      "name": "Carlo Contavalli"
+     },
+     {
+      "authorId": "2158117376",
+      "name": "Cody Smith"
+     },
+     {
+      "authorId": "9751343",
+      "name": "R. Kononov"
+     },
+     {
+      "authorId": "1409498234",
+      "name": "Eric Mann-Hielscher"
+     },
+     {
+      "authorId": "1409498265",
+      "name": "Ardas Cilingiroglu"
+     },
+     {
+      "authorId": "1409498199",
+      "name": "B. Cheyney"
+     },
+     {
+      "authorId": "2137052",
+      "name": "Wentao Shang"
+     },
+     {
+      "authorId": "1475750529",
+      "name": "J. Hosein"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3a043714354fe498752b45e4cf429dbae0fb2558",
+    "externalIds": {
+     "MAG": "2141992894",
+     "DBLP": "conf/eurosys/VermaPKOTW15",
+     "DOI": "10.1145/2741948.2741964",
+     "CorpusId": 1149996
+    },
+    "title": "Large-scale cluster management at Google with Borg",
+    "venue": "European Conference on Computer Systems",
+    "year": 2015,
+    "citationCount": 1774,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/2741948.2741964?download=true",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2741948.2741964?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2741948.2741964, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "89265689",
+      "name": "Abhishek Verma"
+     },
+     {
+      "authorId": "145236256",
+      "name": "Luís D. Pedrosa"
+     },
+     {
+      "authorId": "1752497",
+      "name": "M. Korupolu"
+     },
+     {
+      "authorId": "2082096090",
+      "name": "David Oppenheimer"
+     },
+     {
+      "authorId": "3206868",
+      "name": "E. Tune"
+     },
+     {
+      "authorId": "145024976",
+      "name": "J. Wilkes"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2a0d9931c1e794ffe96c4b6c37507e96a3c4cafc",
+    "externalIds": {
+     "DBLP": "conf/osdi/YuanLZRZZJS14",
+     "MAG": "2509983461",
+     "CorpusId": 8930101
+    },
+    "title": "Simple Testing Can Prevent Most Critical Failures: An Analysis of Production Failures in Distributed Data-Intensive Systems",
+    "venue": "USENIX Symposium on Operating Systems Design and Implementation",
+    "year": 2014,
+    "citationCount": 252,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2042324",
+      "name": "Ding Yuan"
+     },
+     {
+      "authorId": "2118198495",
+      "name": "Yu Luo"
+     },
+     {
+      "authorId": "2142629455",
+      "name": "Xin Zhuang"
+     },
+     {
+      "authorId": "2356852266",
+      "name": "G. Rodrigues"
+     },
+     {
+      "authorId": "2118490244",
+      "name": "Xu Zhao"
+     },
+     {
+      "authorId": "2108188432",
+      "name": "Yong-Le Zhang"
+     },
+     {
+      "authorId": "2066976803",
+      "name": "Pranay Jain"
+     },
+     {
+      "authorId": "1696433",
+      "name": "M. Stumm"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b88d9a54c65a9b16876aeea5945f2e54a96082c1",
+    "externalIds": {
+     "MAG": "2011688811",
+     "DBLP": "conf/pdp/EinzigerF14",
+     "ArXiv": "1512.00727",
+     "DOI": "10.1145/3149371",
+     "CorpusId": 592964
+    },
+    "title": "TinyLFU: A Highly Efficient Cache Admission Policy",
+    "venue": "2014 22nd Euromicro International Conference on Parallel, Distributed, and Network-Based Processing",
+    "year": 2014,
+    "citationCount": 296,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/1512.00727",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1512.00727, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2651037",
+      "name": "Gil Einziger"
+     },
+     {
+      "authorId": "47758713",
+      "name": "R. Friedman"
+     },
+     {
+      "authorId": "51180353",
+      "name": "Ben Manes"
+     }
+    ],
+    "abstract": "This paper proposes to use a frequency based cache admission policy in order to boost the effectiveness of caches subject to skewed access distributions. Rather than deciding on which object to evict, TinyLFU decides, based on the recent access history, whether it is worth admitting an accessed object into the cache at the expense of the eviction candidate. Realizing this concept is enabled through a novel approximate LFU structure called TinyLFU, which maintains an approximate representation of the access frequency of recently accessed objects. TinyLFU is extremely compact and lightweight as it builds upon Bloom filter theory. The paper shows an analysis of the properties of TinyLFU including simulations of both synthetic workloads as well as YouTube and Wikipedia traces."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4cb31c5150c4f12768e946c43849ff9d34f25440",
+    "externalIds": {
+     "MAG": "2102849319",
+     "DBLP": "conf/sosp/OusterhoutWZS13",
+     "DOI": "10.1145/2517349.2522716",
+     "CorpusId": 10529766
+    },
+    "title": "Sparrow: distributed, low latency scheduling",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2013,
+    "citationCount": 704,
+    "openAccessPdf": {
+     "url": "http://dl.acm.org/ft_gateway.cfm?id=2522716&type=pdf",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2517349.2522716?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2517349.2522716, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2599242",
+      "name": "Kay Ousterhout"
+     },
+     {
+      "authorId": "2128298",
+      "name": "Patrick Wendell"
+     },
+     {
+      "authorId": "143834867",
+      "name": "M. Zaharia"
+     },
+     {
+      "authorId": "2326149473",
+      "name": "Ion Stoica"
+     }
+    ],
+    "abstract": "Large-scale data analytics frameworks are shifting towards shorter task durations and larger degrees of parallelism to provide low latency. Scheduling highly parallel jobs that complete in hundreds of milliseconds poses a major challenge for task schedulers, which will need to schedule millions of tasks per second on appropriate machines while offering millisecond-level latency and high availability. We demonstrate that a decentralized, randomized sampling approach provides near-optimal performance while avoiding the throughput and availability limitations of a centralized design. We implement and deploy our scheduler, Sparrow, on a 110-machine cluster and demonstrate that Sparrow performs within 12% of an ideal scheduler."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5c295df1a7f302c97f6f379eab6abba592811d42",
+    "externalIds": {
+     "MAG": "2106352837",
+     "DBLP": "conf/sigcomm/PatelBYMGMKKZWKK13",
+     "DOI": "10.1145/2486001.2486026",
+     "CorpusId": 1027282
+    },
+    "title": "Ananta: cloud scale load balancing",
+    "venue": "Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication",
+    "year": 2013,
+    "citationCount": 338,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/2486001.2486026",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2486001.2486026?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2486001.2486026, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "40413635",
+      "name": "Parveen Patel"
+     },
+     {
+      "authorId": "2057114615",
+      "name": "D. Bansal"
+     },
+     {
+      "authorId": "46762778",
+      "name": "Li-Hua Yuan"
+     },
+     {
+      "authorId": "1381993027",
+      "name": "A. Murthy"
+     },
+     {
+      "authorId": "34820574",
+      "name": "A. Greenberg"
+     },
+     {
+      "authorId": "6103581",
+      "name": "D. Maltz"
+     },
+     {
+      "authorId": "153815536",
+      "name": "Randy Kern"
+     },
+     {
+      "authorId": "2343154603",
+      "name": "Hemanth Kumar"
+     },
+     {
+      "authorId": "2275046",
+      "name": "M. Zikos"
+     },
+     {
+      "authorId": "2120431459",
+      "name": "Hongyu Wu"
+     },
+     {
+      "authorId": "33742176",
+      "name": "Changhoon Kim"
+     },
+     {
+      "authorId": "2181081",
+      "name": "Naveen K. Karri"
+     }
+    ],
+    "abstract": "Layer-4 load balancing is fundamental to creating scale-out web services. We designed and implemented Ananta, a scale-out layer-4 load balancer that runs on commodity hardware and meets the performance, reliability and operational requirements of multi-tenant cloud computing environments. Ananta combines existing techniques in routing and distributed systems in a unique way and splits the components of a load balancer into a consensus-based reliable control plane and a decentralized scale-out data plane. A key component of Ananta is an agent in every host that can take over the packet modification function from the load balancer, thereby enabling the load balancer to naturally scale with the size of the data center. Due to its distributed architecture, Ananta provides direct server return (DSR) and network address translation (NAT) capabilities across layer-2 boundaries. Multiple instances of Ananta have been deployed in the Windows Azure public cloud with combined bandwidth capacity exceeding 1Tbps. It is serving traffic needs of a diverse set of tenants, including the blob, table and relational storage services. With its scale-out data plane we can easily achieve more than 100Gbps throughput for a single public IP address. In this paper, we describe the requirements of a cloud-scale load balancer, the design of Ananta and lessons learnt from its implementation and operation in the Windows Azure public cloud."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "313e8120c31fda6877ea426d8a3be9bcf1b6e088",
+    "externalIds": {
+     "MAG": "2949504798",
+     "ArXiv": "1208.4173",
+     "DBLP": "journals/corr/abs-1208-4173",
+     "DOI": "10.14778/2367502.2367518",
+     "CorpusId": 16022766
+    },
+    "title": "The Vertica Analytic Database: C-Store 7 Years Later",
+    "venue": "Proceedings of the VLDB Endowment",
+    "year": 2012,
+    "citationCount": 365,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1208.4173, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2063997405",
+      "name": "Andrew Lamb"
+     },
+     {
+      "authorId": "2060643923",
+      "name": "Matt Fuller"
+     },
+     {
+      "authorId": "34342488",
+      "name": "Ramakrishna Varadarajan"
+     },
+     {
+      "authorId": "145734035",
+      "name": "Nga Tran"
+     },
+     {
+      "authorId": "27024149",
+      "name": "Ben Vandiver"
+     },
+     {
+      "authorId": "2099682093",
+      "name": "Lyric Doshi"
+     },
+     {
+      "authorId": "40097469",
+      "name": "Chuck Bear"
+     }
+    ],
+    "abstract": "This paper describes the system architecture of the Vertica Analytic Database (Vertica), a commercialization of the design of the C-Store research prototype. Vertica demonstrates a modern commercial RDBMS system that presents a classical relational interface while at the same time achieving the high performance expected from modern \"web scale\" analytic systems by making appropriate architectural choices. Vertica is also an instructive lesson in how academic systems research can be directly commercialized into a successful product."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "02238222335347bf16048b9bdd306aab48c98002",
+    "externalIds": {
+     "DBLP": "conf/eurosys/MaoKM12",
+     "MAG": "2165663045",
+     "DOI": "10.1145/2168836.2168855",
+     "CorpusId": 216079050
+    },
+    "title": "Cache craftiness for fast multicore key-value storage",
+    "venue": "European Conference on Computer Systems",
+    "year": 2012,
+    "citationCount": 543,
+    "openAccessPdf": {
+     "url": "https://dspace.mit.edu/bitstream/1721.1/72690/1/Morris_Cache%20craftiness.pdf",
+     "status": "GREEN",
+     "license": "CCBYNCSA",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2168836.2168855?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2168836.2168855, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "40138830",
+      "name": "Yan-Dong Mao"
+     },
+     {
+      "authorId": "1686748",
+      "name": "E. Kohler"
+     },
+     {
+      "authorId": "2340964877",
+      "name": "R. Morris"
+     }
+    ],
+    "abstract": "We present Masstree, a fast key-value database designed for SMP machines. Masstree keeps all data in memory. Its main data structure is a trie-like concatenation of B+-trees, each of which handles a fixed-length slice of a variable-length key. This structure effectively handles arbitrary-length possiblybinary keys, including keys with long shared prefixes. +-tree fanout was chosen to minimize total DRAM delay when descending the tree and prefetching each tree node. Lookups use optimistic concurrency control, a read-copy-update-like technique, and do not write shared data structures; updates lock only affected nodes. Logging and checkpointing provide consistency and durability. Though some of these ideas appear elsewhere, Masstree is the first to combine them. We discuss design variants and their consequences.\n On a 16-core machine, with logging enabled and queries arriving over a network, Masstree executes more than six million simple queries per second. This performance is comparable to that of memcached, a non-persistent hash table server, and higher (often much higher) than that of VoltDB, MongoDB, and Redis."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8caa5a56d5897e7447a2604cd7bfafabbb30095a",
+    "externalIds": {
+     "DBLP": "journals/sigops/NygrenSS10",
+     "MAG": "1976986662",
+     "DOI": "10.1145/1842733.1842736",
+     "CorpusId": 207181702
+    },
+    "title": "The Akamai network: a platform for high-performance internet applications",
+    "venue": "OPSR",
+    "year": 2010,
+    "citationCount": 843,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1842733.1842736?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1842733.1842736, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "144170586",
+      "name": "Erik Nygren"
+     },
+     {
+      "authorId": "143987348",
+      "name": "R. Sitaraman"
+     },
+     {
+      "authorId": "5720529",
+      "name": "Jennifer M. Sun"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c69859fd9ee74e5287c5dbf22ee7e82663fe8bdd",
+    "externalIds": {
+     "DBLP": "conf/cloud/CooperSTRS10",
+     "MAG": "1985229168",
+     "DOI": "10.1145/1807128.1807152",
+     "CorpusId": 2589691
+    },
+    "title": "Benchmarking cloud serving systems with YCSB",
+    "venue": "ACM Symposium on Cloud Computing",
+    "year": 2010,
+    "citationCount": 4341,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1807128.1807152?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1807128.1807152, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2780009",
+      "name": "Brian F. Cooper"
+     },
+     {
+      "authorId": "2305624",
+      "name": "Adam Silberstein"
+     },
+     {
+      "authorId": "39023402",
+      "name": "Erwin Tam"
+     },
+     {
+      "authorId": "1709145",
+      "name": "R. Ramakrishnan"
+     },
+     {
+      "authorId": "145879573",
+      "name": "Russell Sears"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "54a08a0e23fa3c7d9a392f3e339136bade094ed4",
+    "externalIds": {
+     "DBLP": "journals/pvldb/DuanTB09",
+     "MAG": "2112474496",
+     "DOI": "10.14778/1687627.1687767",
+     "CorpusId": 17208102
+    },
+    "title": "Tuning Database Configuration Parameters with iTuned",
+    "venue": "Proceedings of the VLDB Endowment",
+    "year": 2009,
+    "citationCount": 353,
+    "openAccessPdf": {
+     "url": "http://www.cs.duke.edu/~shivnath/papers/ituned.pdf",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.14778/1687627.1687767?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.14778/1687627.1687767, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2496161",
+      "name": "Songyun Duan"
+     },
+     {
+      "authorId": "3189741",
+      "name": "Vamsidhar Thummala"
+     },
+     {
+      "authorId": "145664618",
+      "name": "Shivnath Babu"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d05a830e71e39d403919d760722c1961225ced1b",
+    "externalIds": {
+     "MAG": "1734799737",
+     "CorpusId": 60877498
+    },
+    "title": "Distributed caching with memcached",
+    "venue": "",
+    "year": 2004,
+    "citationCount": 810,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "30968564",
+      "name": "B. Fitzpatrick"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4a1b5343a034bc72aa636a743b8bd8bc18812cce",
+    "externalIds": {
+     "MAG": "1851390469",
+     "DBLP": "conf/vldb/ChaudhuriN97",
+     "CorpusId": 85382
+    },
+    "title": "An Efficient Cost-Driven Index Selection Tool for Microsoft SQL Server",
+    "venue": "Very Large Data Bases Conference",
+    "year": 1997,
+    "citationCount": 498,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "145647476",
+      "name": "S. Chaudhuri"
+     },
+     {
+      "authorId": "1765803",
+      "name": "Vivek R. Narasayya"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Closing the verification loop: Observability-driven harnesses for building with agents",
+    "venue": "https:/",
+    "year": 2026,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "518318763feb416551d68cd479dee4b6e132fac2",
+    "externalIds": {
+     "DBLP": "journals/pvldb/ChatterjeeJQI21",
+     "DOI": "10.14778/3485450.3485461",
+     "CorpusId": 245811523
+    },
+    "title": "Cosine: A Cloud-Cost Optimized Self-Designing Key-Value Storage Engine",
+    "venue": "Proceedings of the VLDB Endowment",
+    "year": 2021,
+    "citationCount": 50,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.14778/3485450.3485461?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.14778/3485450.3485461, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1753423",
+      "name": "Subarna Chatterjee"
+     },
+     {
+      "authorId": "145096211",
+      "name": "Meena Jagadeesan"
+     },
+     {
+      "authorId": "3416214",
+      "name": "Wilson Qin"
+     },
+     {
+      "authorId": "2203901",
+      "name": "Stratos Idreos"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1272035e20470623af4135fe985a297b1aab581b",
+    "externalIds": {
+     "MAG": "3097770476",
+     "DBLP": "conf/osdi/BergBMGGLUCBHG20",
+     "CorpusId": 226214305
+    },
+    "title": "The CacheLib Caching Engine: Design and Experiences at Scale",
+    "venue": "USENIX Symposium on Operating Systems Design and Implementation",
+    "year": 2020,
+    "citationCount": 172,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "48380635",
+      "name": "Benjamin Berg"
+     },
+     {
+      "authorId": "1998879",
+      "name": "Daniel S. Berger"
+     },
+     {
+      "authorId": "2069298027",
+      "name": "Sara McAllister"
+     },
+     {
+      "authorId": "2704305",
+      "name": "Isaac Grosof"
+     },
+     {
+      "authorId": "2037942732",
+      "name": "S. Gunasekar"
+     },
+     {
+      "authorId": "2121622525",
+      "name": "Jimmy Lu"
+     },
+     {
+      "authorId": "2037942760",
+      "name": "Michael Uhlar"
+     },
+     {
+      "authorId": "2037942671",
+      "name": "Jim Carrig"
+     },
+     {
+      "authorId": "2576892",
+      "name": "N. Beckmann"
+     },
+     {
+      "authorId": "1402983212",
+      "name": "Mor Harchol-Balter"
+     },
+     {
+      "authorId": "1707164",
+      "name": "G. Ganger"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "33cd5965745dc2e8bb8d0400d0b3c18d4e6369d4",
+    "externalIds": {
+     "MAG": "3096241851",
+     "DBLP": "conf/osdi/YangYR20",
+     "CorpusId": 225102317
+    },
+    "title": "A large scale analysis of hundreds of in-memory cache clusters at Twitter",
+    "venue": "USENIX Symposium on Operating Systems Design and Implementation",
+    "year": 2020,
+    "citationCount": 272,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "49499805",
+      "name": "Jun-Cheng Yang"
+     },
+     {
+      "authorId": "2105584750",
+      "name": "Yao Yue"
+     },
+     {
+      "authorId": "2453556",
+      "name": "K. Rashmi"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "bb9188ad5e3457a92afed7e82a304c7a4cb1b54e",
+    "externalIds": {
+     "MAG": "2913737421",
+     "DBLP": "conf/cidr/IdreosDQAHRLJGL19",
+     "CorpusId": 58013807
+    },
+    "title": "Design Continuums and the Path Toward Self-Designing Key-Value Stores that Know and Learn",
+    "venue": "Conference on Innovative Data Systems Research",
+    "year": 2019,
+    "citationCount": 83,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2203901",
+      "name": "Stratos Idreos"
+     },
+     {
+      "authorId": "3242478",
+      "name": "Niv Dayan"
+     },
+     {
+      "authorId": "3416214",
+      "name": "Wilson Qin"
+     },
+     {
+      "authorId": "66040739",
+      "name": "Mali Akmanalp"
+     },
+     {
+      "authorId": "67233765",
+      "name": "Sophie Hilgard"
+     },
+     {
+      "authorId": "2068943123",
+      "name": "Andrew Slavin Ross"
+     },
+     {
+      "authorId": "144512457",
+      "name": "James Lennon"
+     },
+     {
+      "authorId": "2061365149",
+      "name": "V. Jain"
+     },
+     {
+      "authorId": "48954267",
+      "name": "Harshita Gupta"
+     },
+     {
+      "authorId": "2108634784",
+      "name": "David Li"
+     },
+     {
+      "authorId": "2140564220",
+      "name": "Zichen Zhu"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e54414dca2e8bc0da410db0b7d08fee4651d2357",
+    "externalIds": {
+     "DBLP": "conf/cidr/KraskaABCKLMMN19",
+     "MAG": "2913631065",
+     "CorpusId": 58013814
+    },
+    "title": "SageDB: A Learned Database System",
+    "venue": "Conference on Innovative Data Systems Research",
+    "year": 2019,
+    "citationCount": 208,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "1746961",
+      "name": "Tim Kraska"
+     },
+     {
+      "authorId": "79404966",
+      "name": "Mohammad Alizadeh"
+     },
+     {
+      "authorId": "2638246",
+      "name": "Alex Beutel"
+     },
+     {
+      "authorId": "2226805",
+      "name": "Ed H. Chi"
+     },
+     {
+      "authorId": "2647009",
+      "name": "Jia-Lin Ding"
+     },
+     {
+      "authorId": "66851124",
+      "name": "Ani Kristo"
+     },
+     {
+      "authorId": "39224358",
+      "name": "Guillaume Leclerc"
+     },
+     {
+      "authorId": "144478906",
+      "name": "Samuel Madden"
+     },
+     {
+      "authorId": "2512621",
+      "name": "Hongzi Mao"
+     },
+     {
+      "authorId": "2335477",
+      "name": "Vikram Nathan"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "430ce959376460a5532d155c078d9603dd9dd4f6",
+    "externalIds": {
+     "MAG": "2798884765",
+     "DBLP": "conf/nsdi/OlteanuAVR18",
+     "CorpusId": 4781291
+    },
+    "title": "Stateless Datacenter Load-balancing with Beamer",
+    "venue": "Symposium on Networked Systems Design and Implementation",
+    "year": 2018,
+    "citationCount": 133,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "144157815",
+      "name": "V. Olteanu"
+     },
+     {
+      "authorId": "2015053",
+      "name": "A. Agache"
+     },
+     {
+      "authorId": "2926206",
+      "name": "Andrei Voinescu"
+     },
+     {
+      "authorId": "1758591",
+      "name": "C. Raiciu"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2018 International Conference on Management of Data (SIGMOD)",
+    "venue": "",
+    "year": 2018,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "20f4ebe5ac1af3b22f28595d7878ce7b050297aa",
+    "externalIds": {
+     "CorpusId": 12395843
+    },
+    "title": "Self-Driving Database Management Systems",
+    "venue": "Conference on Innovative Data Systems Research",
+    "year": 2017,
+    "citationCount": 285,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2336083170",
+      "name": "ET Zoom"
+     },
+     {
+      "authorId": null,
+      "name": "Jake Moshenko"
+     },
+     {
+      "authorId": null,
+      "name": "SpiceDB"
+     },
+     {
+      "authorId": "2497422829",
+      "name": "Dana Van Aken"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4c7db20078a55d7b86f9da246524306383a39ed8",
+    "externalIds": {
+     "DBLP": "conf/sigcomm/Jacobson88",
+     "DOI": "10.1145/52324.52356",
+     "CorpusId": 1143743
+    },
+    "title": "Congestion avoidance and control",
+    "venue": "Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication",
+    "year": 1988,
+    "citationCount": 4665,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/52324.52356",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/52324.52356?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/52324.52356, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1716421",
+      "name": "Van L. Jacobson"
+     }
+    ],
+    "abstract": "In October of '86, the Internet had the first of what became a series of 'congestion collapses'. During this period, the data throughput from LBL to UC Berkeley (sites separated by 400 yards and three IMP hops) dropped from 32 Kbps to 40 bps. Mike Karels<supscrpt>1</supscrpt> and I were fascinated by this sudden factor-of-thousand drop in bandwidth and embarked on an investigation of why things had gotten so bad. We wondered, in particular, if the 4.3BSD (Berkeley UNIX) TCP was mis-behaving or if it could be tuned to work better under abysmal network conditions. The answer to both of these questions was “yes”.\nSince that time, we have put seven new algorithms into the 4BSD TCP:<list><item>round-trip-time variance estimation\n</item><item>exponential retransmit timer backoff\n</item><item>slow-start\n</item><item>more aggressive receiver ack policy\n</item><item>dynamic window sizing on congestion\n</item><item>Karn's clamped retransmit backoff\n</item><item>fast retransmit Our measurements and the reports of beta testers suggest that the final product is fairly good at dealing with congested conditions on the Internet.\n</item></list>\nThis paper is a brief description of (<italic>i</italic>) - (<italic>v</italic>) and the rationale behind them. (<italic>vi</italic>) is an algorithm recently developed by Phil Karn of Bell Communications Research, described in [KP87]. (<italic>viii</italic>) is described in a soon-to-be-published RFC.\nAlgorithms (<italic>i</italic>) - (<italic>v</italic>) spring from one observation: The flow on a TCP connection (or ISO TP-4 or Xerox NS SPP connection) should obey a 'conservation of packets' principle. And, if this principle were obeyed, congestion collapse would become the exception rather than the rule. Thus congestion control involves finding places that violate conservation and fixing them.\nBy 'conservation of packets' I mean that for a connection 'in equilibrium', i.e., running stably with a full window of data in transit, the packet flow is what a physicist would call 'conservative': A new packet isn't put into the network until an old packet leaves. The physics of flow predicts that systems with this property should be robust in the face of congestion. Observation of the Internet suggests that it was not particularly robust. Why the discrepancy?\nThere are only three ways for packet conservation to fail:<list><item>The connection doesn't get to equilibrium, or\n</item><item>A sender injects a new packet before an old packet has exited, or\n</item><item>The equilibrium can't be reached because of resource limits along the path. In the following sections, we treat each of these in turn.\n</item></list>"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "The de-sign of Postgres",
+    "venue": "ACM SIGMOD Record",
+    "year": 1986,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "eceaa1478b8988527bfde1e88d452ab48b7a549f",
+    "externalIds": {
+     "CorpusId": 284352397
+    },
+    "title": "Self-Defining Systems",
+    "venue": "",
+    "year": null,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "144677261",
+      "name": "Thomas S. Anderson"
+     },
+     {
+      "authorId": "2288171917",
+      "name": "Ratul Mahajan"
+     },
+     {
+      "authorId": "2257036833",
+      "name": "Simon Peter"
+     },
+     {
+      "authorId": "2347353506",
+      "name": "Luke S. Zettlemoyer"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "28f13ebe8e17fdb4c2500c515759a3ee0c2783ce",
+    "externalIds": {
+     "CorpusId": 14198882
+    },
+    "title": "Usenix Association 10th Usenix Symposium on Networked Systems Design and Implementation (nsdi '13) 385 Scaling Memcache at Facebook",
+    "venue": "",
+    "year": null,
+    "citationCount": 986,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2344807",
+      "name": "Rajesh Nishtala"
+     },
+     {
+      "authorId": "3052512",
+      "name": "Hans Fugal"
+     },
+     {
+      "authorId": "2276244410",
+      "name": "S. Grimm"
+     },
+     {
+      "authorId": "2069812164",
+      "name": "Marc Kwiatkowski"
+     },
+     {
+      "authorId": "48412034",
+      "name": "Herman Lee"
+     },
+     {
+      "authorId": "2144397535",
+      "name": "Harry C. Li"
+     },
+     {
+      "authorId": "2068718084",
+      "name": "Ryan Mcelroy"
+     },
+     {
+      "authorId": "2473187",
+      "name": "Mike Paleczny"
+     },
+     {
+      "authorId": "1867763",
+      "name": "Daniel Peek"
+     },
+     {
+      "authorId": "15363587",
+      "name": "P. Saab"
+     },
+     {
+      "authorId": "2261942667",
+      "name": "David Stafford"
+     },
+     {
+      "authorId": "144139707",
+      "name": "Tony Tung"
+     },
+     {
+      "authorId": "40168066",
+      "name": "V. Venkataramani"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Measuring AI ability to complete long tasks",
+    "venue": "METR Blog",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "C Short values skip the log entirely; one atomic carries three states; key retention keeps open-addressing probe chains intact",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Building a C compiler with a team of parallel Claudes",
+    "venue": "Anthropic Engineering Blog",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Ring pages are never freed; the 40-bit per-thread offset never wraps within the trace; write-once keys have no version chain",
+    "venue": "Direct anti-thesis to FASTER’s epoch framework",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "C Readers touch no lock; writers settle on one CAS ; write-once keys eliminate invalidation entirely",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "OpenEvolve: An open-source implementation of AlphaEvolve",
+    "venue": "github.com /algorithmicsuperintelligence/openevolve",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Eliminates the RAM-cache → log translation that FASTER and F2 maintain. Cold reads are one pread with zero lookup overhead",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "U Reconciles three independent atomics (meta, safe_tail , ring bytes) without a reader-side lock. Depends on II.2’s shrink invariant to arm the detector",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Skydiscover: A flexible framework for ai-driven scientific and algorithmic discovery",
+    "venue": "skydiscover-ai.github.io/blog.html",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "U No separate version word; owner-thread invariant serializes in-place update against flush without a lock; shrink-only guarantees an observable bit flip on every mutation",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Towards open-ended and sample-efficient program",
+    "venue": "evolution",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Let the bar-barians",
+    "venue": "How ai can accelerate systems performance research",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

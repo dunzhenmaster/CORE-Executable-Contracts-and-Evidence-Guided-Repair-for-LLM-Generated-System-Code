@@ -1,0 +1,9 @@
+{
+ "type": "runtime-config",
+ "sessionId": "aeb1912e-a8d4-5e1c-a0ad-c05ca73f8737",
+ "model": "qmodel_latest",
+ "reasoningEffort": null,
+ "contextWindow": null,
+ "generation": null,
+ "timestamp": 1794811485748
+}

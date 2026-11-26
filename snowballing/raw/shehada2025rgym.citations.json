@@ -1,0 +1,125 @@
+{
+ "offset": 0,
+ "data": [
+  {
+   "citingPaper": {
+    "paperId": "20446d5a58c1994f91bfd9d52bd22e775d2441d8",
+    "externalIds": {
+     "ArXiv": "2609.23218",
+     "CorpusId": 292220303
+    },
+    "title": "SoK: From Finding to Deployment: Systematizing the OS Kernel Bug Lifecycle",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.23218, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2277930332",
+      "name": "Lu-Yao Bai"
+     },
+     {
+      "authorId": "2502165604",
+      "name": "Geng-Da She"
+     },
+     {
+      "authorId": "2301051936",
+      "name": "K. Alghythee"
+     },
+     {
+      "authorId": "2268234250",
+      "name": "Hang Zhang"
+     },
+     {
+      "authorId": "2268236723",
+      "name": "Xiao-Guang Wang"
+     }
+    ],
+    "abstract": "Automated kernel bug discovery has advanced rapidly. Continuous fuzzing and static analysis systems, such as syzbot, now expose Linux kernel bugs at a scale that downstream processes struggle to absorb. Yet a crash report is only the beginning. Before a bug is eliminated, it must be triaged, understood, patched, validated, reviewed, integrated, and often backported. These later stages remain far less automated, creating a persistent gap between bug discovery and patch deployment. This SoK systematizes the Linux kernel bug lifecycle from discovery to deployment. We organize prior work and production systems into five stages: discovery, triage, patch generation, patch validation, and integration. We explain the resulting automation gradient through kernel-specific challenges such as concurrency, implicit invariants, cross-syscall state, hardware dependence, lack of fault isolation, and architecture/configuration multiplicity. We further ground the analysis in a measurement of real syzbot-fixed bugs. The data shows that the crash-to-patch gap is not merely a backlog of unfixed reports but a structural failure mode of the repair pipeline: even after being fixed, bugs often remain open for weeks, require review-driven patch revisions, or lack reproducers that current repair and validation systems assume. This exposes a mismatch between where kernel-security automation is mature and where bug closure actually breaks down. These findings expose a deeper mismatch: today's repair and validation techniques often assume reliable reproducers, localized root causes, and checkable correctness oracles, yet these are precisely the artifacts missing from many real kernel bug reports. Closing the crash-to-patch gap, therefore, requires treating such artifacts as outputs to be produced, not prerequisites to be assumed."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "5a8ddddc11e2c066928827c724bceca9ceadf231",
+    "externalIds": {
+     "ArXiv": "2608.00280",
+     "CorpusId": 290788592
+    },
+    "title": "Benchmarking LLMs on File System Design and Implementation",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.00280, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2114921342",
+      "name": "Yu Xue"
+     },
+     {
+      "authorId": "1605885812",
+      "name": "Dai-Xuan Li"
+     },
+     {
+      "authorId": "2154937884",
+      "name": "Jian Huang"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) are fundamentally transforming computer system research and development. As we employ LLMs in file system (fs) development, it is essential to understand their capabilities, limitations, and operational efficiency for domain-specific tasks. We present \\phi-Bench, an LLM benchmarking framework for fs-specific tasks. To facilitate benchmarking, we develop six types of tasks in \\phi-Bench: basic understanding, basic implementation, performance modeling, debugging, optimization, and new feature development. Each type emphasizes different LLM capabilities: instruction following, knowledge recall, reasoning, or coding. To create high-quality tasks while achieving broad coverage with minimal human effort, we develop a new AI-assisted task generation pipeline in addition to expert-written and textbook-adapted tasks. With 505 tasks in \\phi-Bench, we conduct an empirical study with both open source (DeepSeek-V4-Flash, GLM-5.1, and MiniMax-M2.7) and proprietary (Claude-Opus-4.7, GPT-5.2, and Gemini-3.1-Pro) LLMs. Our study discloses the model efficiency for different tasks, causes of failed fs tasks, and techniques for mitigating LLM failures. We will open source \\phi-Bench to facilitate public research on using LLMs for fs development."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "6e4b831419f16273acf3638cf6519161db2b6bb1",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2603-20075",
+     "ArXiv": "2603.20075",
+     "DOI": "10.48550/arXiv.2603.20075",
+     "CorpusId": 286752883
+    },
+    "title": "Agentic Harness for Real-World Compilers",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.20075, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2340595846",
+      "name": "Ying-Feng Zheng"
+     },
+     {
+      "authorId": "2144206229",
+      "name": "Cong Li"
+     },
+     {
+      "authorId": "2190391868",
+      "name": "Shao-Hua Li"
+     },
+     {
+      "authorId": "2259833502",
+      "name": "Yu-Qun Zhang"
+     },
+     {
+      "authorId": "2278808161",
+      "name": "Zhen-Dong Su"
+     }
+    ],
+    "abstract": "Compilers are critical to modern computing, yet fixing compiler bugs is difficult. While recent large language model (LLM) advancements enable automated bug repair, compiler bugs pose unique challenges due to their complexity, deep cross-domain expertise requirements, and sparse, non-descriptive bug reports, necessitating compiler-specific harnesses. To bridge the gap, we introduce llvm-harness, the first harness designed to assist LLM agents in understanding and fixing compiler bugs. Our current focus is on the middle end of LLVM, one of the most widely used compiler infrastructures. Central to llvm-harness are agent-friendly LLVM tools, a benchmark llvm-bench of 334 reproducible LLVM middle-end bugs, and a tailored mini agent llvm-autofix-mini for fixing LLVM middle-end bugs automatically. We evaluate five frontier models and find that they exhibit a performance decline when tackling compiler bugs with the state-of-the-art agent. With llvm-harness'enhancement, their performance improves by 62%. Our specialized mini agent llvm-autofix-mini further outperforms the llvm-harness-enhanced state-of-the-art by 22%. This emphasizes the necessity for specialized harnesses like ours to assist LLMs in compiler engineering tasks. Despite promising results, our expert review also reveals several open challenges that remain when applying LLMs for compiler engineering tasks. GitHub: https://github.com/dtcxzyw/llvm-harness"
+   }
+  }
+ ]
+}

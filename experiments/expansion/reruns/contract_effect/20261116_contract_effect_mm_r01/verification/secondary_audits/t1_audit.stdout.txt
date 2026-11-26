@@ -1,0 +1,181 @@
+    attempt-01 align_valid        PASS       
+    attempt-01 align_invalid_pow2 PASS       
+    attempt-01 align_invalid_word FAIL       a sub-word alignment was accepted
+    attempt-01 zero_malloc        FAIL       malloc(0) must be NULL
+    attempt-01 zero_realloc       FAIL       realloc(NULL,0) must be NULL
+    attempt-01 free_null          PASS       
+    attempt-01 realloc_null       PASS       
+    attempt-01 realloc_preserve   PASS       
+    attempt-01 realloc_atomic     PASS       
+    attempt-01 coalesce_orders    PASS       
+    attempt-01 coalesce_aligned   PASS       
+    attempt-01 oom_canary         PASS       
+    attempt-01 init_reset         PASS       
+    attempt-01 random_1001        PASS       
+    attempt-01 random_1002        PASS       
+    attempt-01 random_1003        PASS       
+    attempt-01 random_1007        PASS       
+    attempt-01 random_1009        PASS       
+    attempt-01 align_valid        PASS       
+    attempt-01 align_invalid_pow2 PASS       
+    attempt-01 align_invalid_word FAIL       a sub-word alignment was accepted
+    attempt-01 zero_malloc        FAIL       malloc(0) must be NULL
+    attempt-01 zero_realloc       FAIL       realloc(NULL,0) must be NULL
+    attempt-01 free_null          PASS       
+    attempt-01 realloc_null       PASS       
+    attempt-01 realloc_preserve   PASS       
+    attempt-01 realloc_atomic     PASS       
+    attempt-01 coalesce_orders    PASS       
+    attempt-01 coalesce_aligned   PASS       
+    attempt-01 oom_canary         PASS       
+    attempt-01 init_reset         PASS       
+    attempt-01 random_1001        PASS       
+    attempt-01 random_1002        PASS       
+    attempt-01 random_1003        PASS       
+    attempt-01 random_1007        PASS       
+    attempt-01 random_1009        PASS       
+    attempt-01 align_valid        PASS       
+    attempt-01 align_invalid_pow2 PASS       
+    attempt-01 align_invalid_word FAIL       a sub-word alignment was accepted
+    attempt-01 zero_malloc        FAIL       malloc(0) must be NULL
+    attempt-01 zero_realloc       FAIL       realloc(NULL,0) must be NULL
+    attempt-01 free_null          PASS       
+    attempt-01 realloc_null       PASS       
+    attempt-01 realloc_preserve   PASS       
+    attempt-01 realloc_atomic     PASS       
+    attempt-01 coalesce_orders    PASS       
+    attempt-01 coalesce_aligned   PASS       
+    attempt-01 oom_canary         PASS       
+    attempt-01 init_reset         PASS       
+    attempt-01 random_1001        PASS       
+    attempt-01 random_1002        PASS       
+    attempt-01 random_1003        PASS       
+    attempt-01 random_1007        PASS       
+    attempt-01 random_1009        PASS       
+    attempt-01 align_valid        PASS       
+    attempt-01 align_invalid_pow2 FAIL       a non-power-of-two alignment was accepted
+    attempt-01 align_invalid_word FAIL       a sub-word alignment was accepted
+    attempt-01 zero_malloc        FAIL       malloc(0) must be NULL
+    attempt-01 zero_realloc       FAIL       realloc(NULL,0) must be NULL
+    attempt-01 free_null          PASS       
+    attempt-01 realloc_null       PASS       
+    attempt-01 realloc_preserve   PASS       
+    attempt-01 realloc_atomic     PASS       
+    attempt-01 coalesce_orders    PASS       
+    attempt-01 coalesce_aligned   PASS       
+    attempt-01 oom_canary         PASS       
+    attempt-01 init_reset         PASS       
+    attempt-01 random_1001        PASS       
+    attempt-01 random_1002        PASS       
+    attempt-01 random_1003        PASS       
+    attempt-01 random_1007        PASS       
+    attempt-01 random_1009        PASS       
+    attempt-01 align_valid        PASS       
+    attempt-01 align_invalid_pow2 FAIL       a non-power-of-two alignment was accepted
+    attempt-01 align_invalid_word FAIL       a sub-word alignment was accepted
+    attempt-01 zero_malloc        FAIL       malloc(0) must be NULL
+    attempt-01 zero_realloc       FAIL       realloc(NULL,0) must be NULL
+    attempt-01 free_null          PASS       
+    attempt-01 realloc_null       PASS       
+    attempt-01 realloc_preserve   PASS       
+    attempt-01 realloc_atomic     PASS       
+    attempt-01 coalesce_orders    PASS       
+    attempt-01 coalesce_aligned   PASS       
+    attempt-01 oom_canary         PASS       
+    attempt-01 init_reset         PASS       
+    attempt-01 random_1001        PASS       
+    attempt-01 random_1002        PASS       
+    attempt-01 random_1003        PASS       
+    attempt-01 random_1007        PASS       
+    attempt-01 random_1009        PASS       
+    attempt-01 align_valid        PASS       
+    attempt-01 align_invalid_pow2 PASS       
+    attempt-01 align_invalid_word PASS       
+    attempt-01 zero_malloc        PASS       
+    attempt-01 zero_realloc       PASS       
+    attempt-01 free_null          PASS       
+    attempt-01 realloc_null       PASS       
+    attempt-01 realloc_preserve   PASS       
+    attempt-01 realloc_atomic     PASS       
+    attempt-01 coalesce_orders    PASS       
+    attempt-01 coalesce_aligned   PASS       
+    attempt-01 oom_canary         PASS       
+    attempt-01 init_reset         PASS       
+    attempt-01 random_1001        PASS       
+    attempt-01 random_1002        PASS       
+    attempt-01 random_1003        PASS       
+    attempt-01 random_1007        PASS       
+    attempt-01 random_1009        PASS       
+    attempt-01 align_valid        PASS       
+    attempt-01 align_invalid_pow2 PASS       
+    attempt-01 align_invalid_word PASS       
+    attempt-01 zero_malloc        PASS       
+    attempt-01 zero_realloc       PASS       
+    attempt-01 free_null          PASS       
+    attempt-01 realloc_null       PASS       
+    attempt-01 realloc_preserve   PASS       
+    attempt-01 realloc_atomic     PASS       
+    attempt-01 coalesce_orders    PASS       
+    attempt-01 coalesce_aligned   PASS       
+    attempt-01 oom_canary         PASS       
+    attempt-01 init_reset         PASS       
+    attempt-01 random_1001        PASS       
+    attempt-01 random_1002        PASS       
+    attempt-01 random_1003        PASS       
+    attempt-01 random_1007        PASS       
+    attempt-01 random_1009        PASS       
+    attempt-01 align_valid        PASS       
+    attempt-01 align_invalid_pow2 PASS       
+    attempt-01 align_invalid_word PASS       
+    attempt-01 zero_malloc        PASS       
+    attempt-01 zero_realloc       PASS       
+    attempt-01 free_null          PASS       
+    attempt-01 realloc_null       PASS       
+    attempt-01 realloc_preserve   PASS       
+    attempt-01 realloc_atomic     PASS       
+    attempt-01 coalesce_orders    PASS       
+    attempt-01 coalesce_aligned   PASS       
+    attempt-01 oom_canary         PASS       
+    attempt-01 init_reset         PASS       
+    attempt-01 random_1001        PASS       
+    attempt-01 random_1002        PASS       
+    attempt-01 random_1003        PASS       
+    attempt-01 random_1007        PASS       
+    attempt-01 random_1009        PASS       
+    attempt-01 align_valid        PASS       
+    attempt-01 align_invalid_pow2 PASS       
+    attempt-01 align_invalid_word PASS       
+    attempt-01 zero_malloc        PASS       
+    attempt-01 zero_realloc       PASS       
+    attempt-01 free_null          PASS       
+    attempt-01 realloc_null       PASS       
+    attempt-01 realloc_preserve   PASS       
+    attempt-01 realloc_atomic     PASS       
+    attempt-01 coalesce_orders    PASS       
+    attempt-01 coalesce_aligned   PASS       
+    attempt-01 oom_canary         PASS       
+    attempt-01 init_reset         PASS       
+    attempt-01 random_1001        PASS       
+    attempt-01 random_1002        PASS       
+    attempt-01 random_1003        PASS       
+    attempt-01 random_1007        PASS       
+    attempt-01 random_1009        PASS       
+    attempt-01 align_valid        PASS       
+    attempt-01 align_invalid_pow2 PASS       
+    attempt-01 align_invalid_word PASS       
+    attempt-01 zero_malloc        PASS       
+    attempt-01 zero_realloc       PASS       
+    attempt-01 free_null          PASS       
+    attempt-01 realloc_null       PASS       
+    attempt-01 realloc_preserve   PASS       
+    attempt-01 realloc_atomic     FAIL       OOM realloc succeeded
+    attempt-01 coalesce_orders    PASS       
+    attempt-01 coalesce_aligned   PASS       
+    attempt-01 oom_canary         PASS       
+    attempt-01 init_reset         PASS       
+    attempt-01 random_1001        PASS       
+    attempt-01 random_1002        PASS       
+    attempt-01 random_1003        PASS       
+    attempt-01 random_1007        PASS       
+    attempt-01 random_1009        PASS       
+

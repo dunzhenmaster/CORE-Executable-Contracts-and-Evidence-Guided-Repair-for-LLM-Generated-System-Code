@@ -1,0 +1,3713 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.11060, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "Code Researcher: Deep Research Agent for Large Systems Code and Commit History",
+  "authors": [
+   {
+    "authorId": "2367092042",
+    "name": "Ramneet Singh"
+   },
+   {
+    "authorId": "2324781992",
+    "name": "Sathvik Joel"
+   },
+   {
+    "authorId": "2306999384",
+    "name": "Abhav Mehrotra"
+   },
+   {
+    "authorId": "2244618408",
+    "name": "Nalin Wadhwa"
+   },
+   {
+    "authorId": "1823210",
+    "name": "R. Bairi"
+   },
+   {
+    "authorId": "2594759",
+    "name": "A. Kanade"
+   },
+   {
+    "authorId": "2244618406",
+    "name": "Nagarajan Natarajan"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "23f655a7a596ab5f431ab9e18d5c641de3f8afb9",
+    "externalIds": {
+     "ArXiv": "2504.21776",
+     "DBLP": "journals/corr/abs-2504-21776",
+     "DOI": "10.48550/arXiv.2504.21776",
+     "CorpusId": 278207550
+    },
+    "title": "WebThinker: Empowering Large Reasoning Models with Deep Research Capability",
+    "venue": "Neural Information Processing Systems",
+    "year": 2025,
+    "citationCount": 373,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.21776, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2144456832",
+      "name": "Xiaoxi Li"
+     },
+     {
+      "authorId": "4376097",
+      "name": "Jiajie Jin"
+     },
+     {
+      "authorId": "2316562231",
+      "name": "Guan-Ting Dong"
+     },
+     {
+      "authorId": "1972030827",
+      "name": "Hong-Jin Qian"
+     },
+     {
+      "authorId": "2328436175",
+      "name": "Yongkang Wu"
+     },
+     {
+      "authorId": "2186578511",
+      "name": "Ji-Rong Wen"
+     },
+     {
+      "authorId": "1900406",
+      "name": "Yutao Zhu"
+     },
+     {
+      "authorId": "2257039188",
+      "name": "Zhi-Cheng Dou"
+     }
+    ],
+    "abstract": "Large reasoning models (LRMs), such as OpenAI-o1 and DeepSeek-R1, demonstrate impressive long-horizon reasoning capabilities. However, their reliance on static internal knowledge limits their performance on complex, knowledge-intensive tasks and hinders their ability to produce comprehensive research reports requiring synthesis of diverse web information. To address this, we propose WebThinker, a deep research agent that empowers LRMs to autonomously search the web, navigate among web pages, and draft reports during the reasoning process. WebThinker integrates a Deep Web Explorer module, enabling LRMs to dynamically search, navigate, and extract information from the web when encountering knowledge gaps. It also employs an Autonomous Think-Search-and-Draft strategy, allowing the model to seamlessly interleave reasoning, information gathering, and report writing in real time. To further enhance research tool utilization, we introduce an RL-based training strategy via iterative online Direct Preference Optimization (DPO). Extensive experiments on complex reasoning benchmarks (GPQA, GAIA, WebWalkerQA, HLE) and scientific report generation tasks (Glaive) demonstrate that WebThinker significantly outperforms existing methods and strong proprietary systems. Our approach enhances LRM reliability and applicability in complex scenarios, paving the way for more capable and versatile deep research systems. The code is available at https://github.com/RUC-NLPIR/WebThinker."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0f7c6c09d43fb410d2b028dfdf7afdcbdbad5738",
+    "externalIds": {
+     "ArXiv": "2504.20412",
+     "CorpusId": 278171102
+    },
+    "title": "kAgent: An execution-guided crash resolution agent for the Linux kernel",
+    "venue": "",
+    "year": 2025,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.20412, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309480179",
+      "name": "Alex Mathai"
+     },
+     {
+      "authorId": "2309870683",
+      "name": "Chenxi Huang"
+     },
+     {
+      "authorId": "2358192546",
+      "name": "Suwei Ma"
+     },
+     {
+      "authorId": "2355784424",
+      "name": "Jihwan Kim"
+     },
+     {
+      "authorId": "2199322862",
+      "name": "Hailie Mitchell"
+     },
+     {
+      "authorId": "133639142",
+      "name": "A. Nogikh"
+     },
+     {
+      "authorId": "2251299356",
+      "name": "Petros Maniatis"
+     },
+     {
+      "authorId": "2438616363",
+      "name": "Franjo Ivanvci'c"
+     },
+     {
+      "authorId": "2304513119",
+      "name": "Jun-Feng Yang"
+     },
+     {
+      "authorId": "2258712674",
+      "name": "Baishakhi Ray"
+     }
+    ],
+    "abstract": "Fuzzing frameworks like syzkaller have uncovered thousands of Linux kernel crashes, many of which are critical and security-sensitive. However, the ability to rapidly repair these crashes has not kept pace, particularly given the complexity and low-level nature of kernel code. Predominantly targeting user-space applications, existing LLM-based program repair techniques are not tailored to the unique challenges posed by kernel fuzz bugs-such as the absence of natural language bug reports, lack of exhaustive test oracles, and highly specialized crash artifacts. Thus, in this work, we first identify the prevalent bottlenecks that generic agents struggle with in complex systems such as the Linux kernel. Guided by these findings, we then build kAgent, a workflow-based agent inspired by how kernel developers diagnose and fix bugs, and kGym++, the co-designed toolstack supporting kAgent's requests. kAgent inspects relevant execution logs, generates execution-grounded natural language hypotheses, synthesizes candidate patches, validates patches through crash reproduction, and iteratively refines its reasoning. We ablate these agentic system features in kAgent and quantitatively analyze their contributions to the overall performance. We also report our experience on building agents for kernel crash repair. Although derived from this work on Linux, we note that our experience applies broadly to fuzzing-discovered bugs in complex systems software. We evaluate kAgent on kBenchSyz and show that it can repair up to 54.5% of crashes without localization and 65% with correct file hints. We also show kAgent's generalization on a few wild Syzkaller bugs, and how different patch types offer varying utility to developers who debug complex system software."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "97b2ba5dc2e90b45a8d8a0aa9f3ec200fbf4e668",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2503-09089",
+     "ArXiv": "2503.09089",
+     "DOI": "10.48550/arXiv.2503.09089",
+     "CorpusId": 276937964
+    },
+    "title": "LocAgent: Graph-Guided LLM Agents for Code Localization",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2025,
+    "citationCount": 125,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.09089, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2223913607",
+      "name": "Zhaoling Chen"
+     },
+     {
+      "authorId": "2284051144",
+      "name": "Xiang-Ru Tang"
+     },
+     {
+      "authorId": "2266201919",
+      "name": "Gangda Deng"
+     },
+     {
+      "authorId": "2408941235",
+      "name": "Fang Wu"
+     },
+     {
+      "authorId": "2349736952",
+      "name": "Jialong Wu"
+     },
+     {
+      "authorId": "2349738306",
+      "name": "Zhiwei Jiang"
+     },
+     {
+      "authorId": "2349640766",
+      "name": "Viktor K. Prasanna"
+     },
+     {
+      "authorId": "2266838179",
+      "name": "Arman Cohan"
+     },
+     {
+      "authorId": "2349629533",
+      "name": "Xing-Yao Wang"
+     }
+    ],
+    "abstract": "Code localization--identifying precisely where in a codebase changes need to be made--is a fundamental yet challenging task in software maintenance. Existing approaches struggle to efficiently navigate complex codebases when identifying relevant code sections. The challenge lies in bridging natural language problem descriptions with the appropriate code elements, often requiring reasoning across hierarchical structures and multiple dependencies. We introduce LocAgent, a framework that addresses code localization through graph-based representation. By parsing codebases into directed heterogeneous graphs, LocAgent creates a lightweight representation that captures code structures (files, classes, functions) and their dependencies (imports, invocations, inheritance), enabling LLM agents to effectively search and locate relevant entities through powerful multi-hop reasoning. Experimental results on real-world benchmarks demonstrate that our approach significantly enhances accuracy in code localization. Notably, our method with the fine-tuned Qwen-2.5-Coder-Instruct-32B model achieves comparable results to SOTA proprietary models at greatly reduced cost (approximately 86% reduction), reaching up to 92.7% accuracy on file-level localization while improving downstream GitHub issue resolution success rates by 12% for multiple attempts (Pass@10). Our code is available at https://github.com/gersteinlab/LocAgent."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "390c607723e9767a9a873ded3bc1f66808215e8e",
+    "externalIds": {
+     "ArXiv": "2502.18864",
+     "PubMedCentral": "13345910",
+     "DOI": "10.1038/s41586-026-10644-y",
+     "CorpusId": 276617649,
+     "PubMed": "42428019"
+    },
+    "title": "Accelerating scientific discovery with Co-Scientist",
+    "venue": "Nature",
+    "year": 2025,
+    "citationCount": 559,
+    "openAccessPdf": {
+     "url": "https://www.nature.com/articles/s41586-026-10644-y_reference.pdf",
+     "status": "HYBRID",
+     "license": "other-oa",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.18864, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2051681709",
+      "name": "Juraj Gottweis"
+     },
+     {
+      "authorId": "2239098855",
+      "name": "Wei-Hung Weng"
+     },
+     {
+      "authorId": "2347345594",
+      "name": "A. Daryin"
+     },
+     {
+      "authorId": "2244651851",
+      "name": "Tao Tu"
+     },
+     {
+      "authorId": "2679779",
+      "name": "Petar Sirković"
+     },
+     {
+      "authorId": "2346506169",
+      "name": "Artiom Myaskovsky"
+     },
+     {
+      "authorId": null,
+      "name": "Grzegorz Glowaty"
+     },
+     {
+      "authorId": "10805574",
+      "name": "Felix Weissenberger"
+     },
+     {
+      "authorId": "2367823022",
+      "name": "Alessio Orlandi"
+     },
+     {
+      "authorId": "2062591154",
+      "name": "D. Popovici"
+     },
+     {
+      "authorId": "2266472373",
+      "name": "Anil Palepu"
+     },
+     {
+      "authorId": "1996199677",
+      "name": "Keran Rong"
+     },
+     {
+      "authorId": "3480712",
+      "name": "Ryutaro Tanno"
+     },
+     {
+      "authorId": "2279021635",
+      "name": "Khaled Saab"
+     },
+     {
+      "authorId": "2298916585",
+      "name": "Fan Zhang"
+     },
+     {
+      "authorId": "2217621049",
+      "name": "Jacob Blum"
+     },
+     {
+      "authorId": "2336095347",
+      "name": "A. Carroll"
+     },
+     {
+      "authorId": "2269148145",
+      "name": "Kavita Kulkarni"
+     },
+     {
+      "authorId": "2213266",
+      "name": "Nenad Tomašev"
+     },
+     {
+      "authorId": "2508064022",
+      "name": "Dina Zverinski"
+     },
+     {
+      "authorId": null,
+      "name": "Ivor Rendulic"
+     },
+     {
+      "authorId": "2298901106",
+      "name": "E. Vedadi"
+     },
+     {
+      "authorId": "113494403",
+      "name": "F. Hasler"
+     },
+     {
+      "authorId": null,
+      "name": "Luka Rimanic"
+     },
+     {
+      "authorId": "2507734280",
+      "name": "Marina Boia"
+     },
+     {
+      "authorId": null,
+      "name": "Ivan Budiselic"
+     },
+     {
+      "authorId": null,
+      "name": "Ben Feinstein"
+     },
+     {
+      "authorId": "2359151678",
+      "name": "M. Bellaiche"
+     },
+     {
+      "authorId": null,
+      "name": "Tom Sheffer"
+     },
+     {
+      "authorId": null,
+      "name": "Jan Freyberg"
+     },
+     {
+      "authorId": "2255314955",
+      "name": "Jeremy D. Ratcliff"
+     },
+     {
+      "authorId": null,
+      "name": "Ottavia Bertolli"
+     },
+     {
+      "authorId": "2269148566",
+      "name": "Katherine Chou"
+     },
+     {
+      "authorId": "1809983",
+      "name": "A. Hassidim"
+     },
+     {
+      "authorId": "2225921342",
+      "name": "Burak Gokturk"
+     },
+     {
+      "authorId": "2257189937",
+      "name": "Amin Vahdat"
+     },
+     {
+      "authorId": "2261405027",
+      "name": "Yuan Guan"
+     },
+     {
+      "authorId": "12268808",
+      "name": "Vikram Dhillon"
+     },
+     {
+      "authorId": "10664723",
+      "name": "E. D. Vaishnav"
+     },
+     {
+      "authorId": "2305695545",
+      "name": "Byron Lee"
+     },
+     {
+      "authorId": "2346514434",
+      "name": "Tiago R D Costa"
+     },
+     {
+      "authorId": "2068738124",
+      "name": "J. Penadés"
+     },
+     {
+      "authorId": "2243119549",
+      "name": "Gary Peltz"
+     },
+     {
+      "authorId": "2269148232",
+      "name": "Y. Matias"
+     },
+     {
+      "authorId": "2254252286",
+      "name": "J. Manyika"
+     },
+     {
+      "authorId": "48987704",
+      "name": "D. Hassabis"
+     },
+     {
+      "authorId": "2275191526",
+      "name": "Yunhan Xu"
+     },
+     {
+      "authorId": "143967473",
+      "name": "Pushmeet Kohli"
+     },
+     {
+      "authorId": "2359249680",
+      "name": "Annalisa Pawlosky"
+     },
+     {
+      "authorId": "2213433382",
+      "name": "A. Karthikesalingam"
+     },
+     {
+      "authorId": "144223091",
+      "name": "Vivek Natarajan"
+     }
+    ],
+    "abstract": "Scientific discovery is driven by scientists generating hypotheses for complex problems that undergo rigorous experimental validation. To augment this process, we introduce Co-Scientist, a multi-agent artificial intelligence (AI) system built on Gemini for structured scientific thinking and hypothesis generation. Co-Scientist aims to help scientists discover new original knowledge. Conditioned on their research objectives and previous scientific evidence, it formulates demonstrably novel research hypotheses for experimental verification. The system’s design involves agents continuously generating, critiquing and refining hypotheses accelerated by scaling test-time compute. Key contributions include (1) a multi-agent architecture with an asynchronous task execution framework for flexible compute scaling, and (2) a tournament evolution process for self-improving hypotheses generation. Automated evaluations show continued benefits of test-time compute scaling, improving hypothesis quality over time. Although this is a general-purpose system, we focus the validation in three biomedical applications: drug repurposing; novel-target discovery1; and explaining mechanisms of antimicrobial resistance2. Specifically, Co-Scientist helped to identify new drug-repurposing candidates and synergistic combination therapies for acute myeloid leukaemia that were validated through in vitro experiments. These real-world validations demonstrate the potential of Co-Scientist to accelerate scientific discovery and usher in an era of AI-empowered scientists. Co-Scientist is an AI system for structured scientific thinking and generates research hypotheses for experimental verification."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9f88f56b592e1c1b8d012affec24ed6ca52d9e2b",
+    "externalIds": {
+     "DBLP": "conf/acl/WuZLXJ25",
+     "ArXiv": "2502.04644",
+     "DOI": "10.18653/v1/2025.acl-long.1383",
+     "CorpusId": 276235557
+    },
+    "title": "Agentic Reasoning: A Streamlined Framework for Enhancing LLM Reasoning with Agentic Tools",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2025,
+    "citationCount": 139,
+    "openAccessPdf": {
+     "url": "https://aclanthology.org/2025.acl-long.1383.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.04644, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2362231239",
+      "name": "Jun-De Wu"
+     },
+     {
+      "authorId": "2275784890",
+      "name": "Jia-Yuan Zhu"
+     },
+     {
+      "authorId": "2344630471",
+      "name": "Yuyuan Liu"
+     },
+     {
+      "authorId": "2491627871",
+      "name": "Min Xu"
+     },
+     {
+      "authorId": "2275765325",
+      "name": "Yue-Ming Jin"
+     }
+    ],
+    "abstract": "We introduce Agentic Reasoning, a framework that enhances large language model (LLM) reasoning by integrating external tool-using agents. Agentic Reasoning dynamically leverages web search, code execution, and structured memory to address complex problems requiring deep research. A key innovation in our framework is the Mind-Map agent, which constructs a structured knowledge graph to store reasoning context and track logical relationships, ensuring coherence in long reasoning chains with extensive tool usage. Additionally, we conduct a comprehensive exploration of the Web-Search agent, leading to a highly effective search mechanism that surpasses all prior approaches. When deployed on DeepSeek-R1, our method achieves a new state-of-the-art (SOTA) among public models and delivers performance comparable to OpenAI Deep Research, the leading proprietary model in this domain. Extensive ablation studies validate the optimal selection of agentic tools and confirm the effectiveness of our Mind-Map and Web-Search agents in enhancing LLM reasoning. The code is at: https://github.com/theworldofagents/Agentic-Reasoning"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "136acb324f4c6e0d371bb57c1e25ba4e18adc2ce",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2501-00888",
+     "ArXiv": "2501.00888",
+     "DOI": "10.48550/arXiv.2501.00888",
+     "CorpusId": 275212360
+    },
+    "title": "Unfolding the Headline: Iterative Self-Questioning for News Retrieval and Timeline Summarization",
+    "venue": "North American Chapter of the Association for Computational Linguistics",
+    "year": 2025,
+    "citationCount": 20,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2501.00888, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2194023617",
+      "name": "Weiqi Wu"
+     },
+     {
+      "authorId": "2186268584",
+      "name": "Shen Huang"
+     },
+     {
+      "authorId": "2256747040",
+      "name": "Yong Jiang"
+     },
+     {
+      "authorId": "35930962",
+      "name": "Peng-Jun Xie"
+     },
+     {
+      "authorId": "2276428076",
+      "name": "Fei Huang"
+     },
+     {
+      "authorId": "2338356168",
+      "name": "Hai Zhao"
+     }
+    ],
+    "abstract": "In the fast-changing realm of information, the capacity to construct coherent timelines from extensive event-related content has become increasingly significant and challenging. The complexity arises in aggregating related documents to build a meaningful event graph around a central topic. This paper proposes CHRONOS - Causal Headline Retrieval for Open-domain News Timeline SummarizatiOn via Iterative Self-Questioning, which offers a fresh perspective on the integration of Large Language Models (LLMs) to tackle the task of Timeline Summarization (TLS). By iteratively reflecting on how events are linked and posing new questions regarding a specific news topic to gather information online or from an offline knowledge base, LLMs produce and refresh chronological summaries based on documents retrieved in each round. Furthermore, we curate Open-TLS, a novel dataset of timelines on recent news topics authored by professional journalists to evaluate open-domain TLS where information overload makes it impossible to find comprehensive relevant documents from the web. Our experiments indicate that CHRONOS is not only adept at open-domain timeline summarization, but it also rivals the performance of existing state-of-the-art systems designed for closed-domain applications, where a related news corpus is provided for summarization."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e69f8eb68686c451fe87cfbc0c40438201a68c21",
+    "externalIds": {
+     "DBLP": "conf/iclr/Ouyang0MX0J00025",
+     "ArXiv": "2410.14684",
+     "DOI": "10.48550/arXiv.2410.14684",
+     "CorpusId": 273502041
+    },
+    "title": "RepoGraph: Enhancing AI Software Engineering with Repository-level Code Graph",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 139,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.14684, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2323779521",
+      "name": "Siru Ouyang"
+     },
+     {
+      "authorId": "2265843326",
+      "name": "Wen-Hao Yu"
+     },
+     {
+      "authorId": "2311458574",
+      "name": "Kai-Xin Ma"
+     },
+     {
+      "authorId": "2287647077",
+      "name": "Zi-Qiang Xiao"
+     },
+     {
+      "authorId": "2109087161",
+      "name": "Zhi-Han Zhang"
+     },
+     {
+      "authorId": "2266769392",
+      "name": "Meng-Zhao Jia"
+     },
+     {
+      "authorId": "2259869648",
+      "name": "Jiawei Han"
+     },
+     {
+      "authorId": "2254831297",
+      "name": "Hong-Ming Zhang"
+     },
+     {
+      "authorId": "2303999735",
+      "name": "Dong Yu"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) excel in code generation yet struggle with modern AI software engineering tasks. Unlike traditional function-level or file-level coding tasks, AI software engineering requires not only basic coding proficiency but also advanced skills in managing and interacting with code repositories. However, existing methods often overlook the need for repository-level code understanding, which is crucial for accurately grasping the broader context and developing effective solutions. On this basis, we present RepoGraph, a plug-in module that manages a repository-level structure for modern AI software engineering solutions. RepoGraph offers the desired guidance and serves as a repository-wide navigation for AI software engineers. We evaluate RepoGraph on the SWE-bench by plugging it into four different methods of two lines of approaches, where RepoGraph substantially boosts the performance of all systems, leading to a new state-of-the-art among open-source frameworks. Our analyses also demonstrate the extensibility and flexibility of RepoGraph by testing on another repo-level coding benchmark, CrossCodeEval. Our code is available at https://github.com/ozyyshr/RepoGraph."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4e148a693753ecb1cb55cc6458629c9fba0f93dd",
+    "externalIds": {
+     "ACL": "2024.emnlp-main.727",
+     "DBLP": "journals/corr/abs-2408-10490",
+     "ArXiv": "2408.10490",
+     "DOI": "10.48550/arXiv.2408.10490",
+     "CorpusId": 271909732
+    },
+    "title": "Analysis of Plan-based Retrieval for Grounded Text Generation",
+    "venue": "Conference on Empirical Methods in Natural Language Processing",
+    "year": 2024,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2408.10490, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "36851489",
+      "name": "Ameya Godbole"
+     },
+     {
+      "authorId": "2121348263",
+      "name": "Nicholas Monath"
+     },
+     {
+      "authorId": "2303840365",
+      "name": "Seungyeon Kim"
+     },
+     {
+      "authorId": "2241094",
+      "name": "A. Rawat"
+     },
+     {
+      "authorId": "2064329879",
+      "name": "Andrew McCallum"
+     },
+     {
+      "authorId": "1771307",
+      "name": "M. Zaheer"
+     }
+    ],
+    "abstract": "In text generation, hallucinations refer to the generation of seemingly coherent text that contradicts established knowledge. One compelling hypothesis is that hallucinations occur when a language model is given a generation task outside its parametric knowledge (due to rarity, recency, domain, etc.). A common strategy to address this limitation is to infuse the language models with retrieval mechanisms, providing the model with relevant knowledge for the task. In this paper, we leverage the planning capabilities of instruction-tuned LLMs and analyze how planning can be used to guide retrieval to further reduce the frequency of hallucinations. We empirically evaluate several variations of our proposed approach on long-form text generation tasks. By improving the coverage of relevant facts, plan-guided retrieval and generation can produce more informative responses while providing a higher rate of attribution to source documents."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1d07e5b6f978cf69c0186f3d5f434fa92d471e46",
+    "externalIds": {
+     "ArXiv": "2407.16741",
+     "DBLP": "conf/iclr/0001LSXTZPSLSTL25",
+     "CorpusId": 271404773
+    },
+    "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 1221,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.16741, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2144803999",
+      "name": "Xingyao Wang"
+     },
+     {
+      "authorId": "2313084397",
+      "name": "Boxuan Li"
+     },
+     {
+      "authorId": "41077032",
+      "name": "Yufan Song"
+     },
+     {
+      "authorId": "40027632",
+      "name": "Frank F. Xu"
+     },
+     {
+      "authorId": "47274259",
+      "name": "Xiangru Tang"
+     },
+     {
+      "authorId": "1722264111",
+      "name": "Ming-Chen Zhuge"
+     },
+     {
+      "authorId": "2152946868",
+      "name": "Jiayi Pan"
+     },
+     {
+      "authorId": "2290031618",
+      "name": "Yue-Qi Song"
+     },
+     {
+      "authorId": "2132475886",
+      "name": "Bo-Wen Li"
+     },
+     {
+      "authorId": "2312910329",
+      "name": "Jaskirat Singh"
+     },
+     {
+      "authorId": "2313308109",
+      "name": "Hoang H. Tran"
+     },
+     {
+      "authorId": "2313768177",
+      "name": "Fuqiang Li"
+     },
+     {
+      "authorId": "2313325218",
+      "name": "Ren Ma"
+     },
+     {
+      "authorId": "2312719297",
+      "name": "Mingzhang Zheng"
+     },
+     {
+      "authorId": "2226120351",
+      "name": "Bill Qian"
+     },
+     {
+      "authorId": "2308941736",
+      "name": "Yanjun Shao"
+     },
+     {
+      "authorId": "2037383772",
+      "name": "Niklas Muennighoff"
+     },
+     {
+      "authorId": "48378494",
+      "name": "Yi-Zhe Zhang"
+     },
+     {
+      "authorId": "2321578848",
+      "name": "Binyuan Hui"
+     },
+     {
+      "authorId": "2312866505",
+      "name": "Junyang Lin"
+     },
+     {
+      "authorId": "2312759262",
+      "name": "Robert Brennan"
+     },
+     {
+      "authorId": "2254026935",
+      "name": "Hao Peng"
+     },
+     {
+      "authorId": "2312388202",
+      "name": "H. Ji"
+     },
+     {
+      "authorId": "2285194103",
+      "name": "Graham Neubig"
+     }
+    ],
+    "abstract": "Software is one of the most powerful tools that we humans have at our disposal; it allows a skilled programmer to interact with the world in complex and profound ways. At the same time, thanks to improvements in large language models (LLMs), there has also been a rapid development in AI agents that interact with and affect change in their surrounding environments. In this paper, we introduce OpenHands (f.k.a. OpenDevin), a platform for the development of powerful and flexible AI agents that interact with the world in similar ways to those of a human developer: by writing code, interacting with a command line, and browsing the web. We describe how the platform allows for the implementation of new agents, safe interaction with sandboxed environments for code execution, coordination between multiple agents, and incorporation of evaluation benchmarks. Based on our currently incorporated benchmarks, we perform an evaluation of agents over 15 challenging tasks, including software engineering (e.g., SWE-BENCH) and web browsing (e.g., WEBARENA), among others. Released under the permissive MIT license, OpenHands is a community project spanning academia and industry with more than 2.1K contributions from over 188 contributors."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8754b267a27c4d0510ac21778730eb5af893a898",
+    "externalIds": {
+     "ArXiv": "2407.02680",
+     "DBLP": "journals/corr/abs-2407-02680",
+     "DOI": "10.48550/arXiv.2407.02680",
+     "CorpusId": 270924334
+    },
+    "title": "KGym: A Platform and Dataset to Benchmark Large Language Models on Linux Kernel Crash Resolution",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 26,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.02680, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309870683",
+      "name": "Chenxi Huang"
+     },
+     {
+      "authorId": "2866615",
+      "name": "Franjo Ivancic"
+     },
+     {
+      "authorId": "2251299356",
+      "name": "Petros Maniatis"
+     },
+     {
+      "authorId": "2309480179",
+      "name": "Alex Mathai"
+     },
+     {
+      "authorId": "133639142",
+      "name": "A. Nogikh"
+     },
+     {
+      "authorId": "2258712674",
+      "name": "Baishakhi Ray"
+     },
+     {
+      "authorId": "2304513119",
+      "name": "Jun-Feng Yang"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) are consistently improving at increasingly realistic software engineering (SE) tasks. In real-world software stacks, significant SE effort is spent developing foundational system software like the Linux kernel. Unlike application-level software, a systems codebase like Linux is multilingual (low-level C/Assembly/Bash/Rust); gigantic (>20 million lines); critical (impacting billions of devices worldwide), and highly concurrent (involving complex multi-threading). To evaluate if ML models are useful while developing such large-scale systems-level software, we introduce kGym (a platform) and kBench (a dataset). The kGym platform provides a SE environment for large-scale experiments on the Linux kernel, including compiling and running kernels in parallel across several virtual machines, detecting operations and crashes, inspecting logs, and querying and patching the code base. We use kGym to facilitate evaluation on kBench, a crash resolution benchmark drawn from real-world Linux kernel bugs. An example bug in kBench contains crashing stack traces, a bug-reproducer file, a developer-written fix, and other associated data. To understand current performance, we conduct baseline experiments by prompting LLMs to resolve Linux kernel crashes. Our initial evaluations reveal that the best performing LLM achieves 0.72% and 5.38% in the unassisted and assisted (i.e., buggy files disclosed to the model) settings, respectively. These results highlight the need for further research to enhance model performance in SE tasks. Improving performance on kBench requires models to master new learning skills, including understanding the cause of crashes and repairing faults, writing memory-safe and hardware-aware code, and understanding concurrency. As a result, this work opens up multiple avenues of research at the intersection of machine learning and systems software."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c0b6149a7ff72817d5cdb008566dc4f0ca9b9379",
+    "externalIds": {
+     "ArXiv": "2406.11638",
+     "DBLP": "journals/corr/abs-2406-11638",
+     "DOI": "10.48550/arXiv.2406.11638",
+     "CorpusId": 270558999
+    },
+    "title": "MASAI: Modular Architecture for Software-engineering AI Agents",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 67,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.11638, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2138481119",
+      "name": "Daman Arora"
+     },
+     {
+      "authorId": "2133345604",
+      "name": "Atharv Sonwane"
+     },
+     {
+      "authorId": "2244618408",
+      "name": "Nalin Wadhwa"
+     },
+     {
+      "authorId": "2306999384",
+      "name": "Abhav Mehrotra"
+     },
+     {
+      "authorId": "1512255229",
+      "name": "Saiteja Utpala"
+     },
+     {
+      "authorId": "1823210",
+      "name": "R. Bairi"
+     },
+     {
+      "authorId": "2594759",
+      "name": "A. Kanade"
+     },
+     {
+      "authorId": "2244618406",
+      "name": "Nagarajan Natarajan"
+     }
+    ],
+    "abstract": "A common method to solve complex problems in software engineering, is to divide the problem into multiple sub-problems. Inspired by this, we propose a Modular Architecture for Software-engineering AI (MASAI) agents, where different LLM-powered sub-agents are instantiated with well-defined objectives and strategies tuned to achieve those objectives. Our modular architecture offers several advantages: (1) employing and tuning different problem-solving strategies across sub-agents, (2) enabling sub-agents to gather information from different sources scattered throughout a repository, and (3) avoiding unnecessarily long trajectories which inflate costs and add extraneous context. MASAI enabled us to achieve the highest performance (28.33% resolution rate) on the popular and highly challenging SWE-bench Lite dataset consisting of 300 GitHub issues from 11 Python repositories. We conduct a comprehensive evaluation of MASAI relative to other agentic methods and analyze the effects of our design decisions and their contribution to the success of MASAI."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "329e8f3c261c82c72ba3b739269721f6bb4c4e8c",
+    "externalIds": {
+     "DBLP": "conf/sigsoft/MaYCL0L25",
+     "ArXiv": "2406.01422",
+     "DOI": "10.1145/3696630.3728549",
+     "CorpusId": 270215039
+    },
+    "title": "Alibaba LingmaAgent: Improving Automated Issue Resolution via Comprehensive Repository Exploration",
+    "venue": "SIGSOFT FSE Companion",
+    "year": 2024,
+    "citationCount": 84,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3696630.3728549",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.01422, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2304576674",
+      "name": "Yingwei Ma"
+     },
+     {
+      "authorId": "2304994006",
+      "name": "Qingping Yang"
+     },
+     {
+      "authorId": "2304468929",
+      "name": "Rongyu Cao"
+     },
+     {
+      "authorId": "66200440",
+      "name": "Bin-Hua Li"
+     },
+     {
+      "authorId": "2304136336",
+      "name": "Fei Huang"
+     },
+     {
+      "authorId": "2323761746",
+      "name": "Yong-Bin Li"
+     }
+    ],
+    "abstract": "This paper presents Alibaba LingmaAgent, a novel Automated Software Engineering method designed to comprehensively understand and utilize whole software repositories for issue resolution. Deployed in TONGYI Lingma, an IDE-based coding assistant developed by Alibaba Cloud, LingmaAgent addresses the limitations of existing LLM-based agents that primarily focus on local code information. Our approach introduces a top-down method to condense critical repository information into a knowledge graph, reducing complexity, and employs a Monte Carlo tree search based strategy enabling agents to explore and understand entire repositories. We guide agents to summarize, analyze, and plan using repository-level knowledge, allowing them to dynamically acquire information and generate patches for real-world GitHub issues. In extensive experiments, LingmaAgent demonstrated significant improvements, achieving an 18.5% relative improvement on the SWE-bench Lite benchmark compared to SWE-agent. In production deployment and evaluation at Alibaba Cloud, LingmaAgent automatically resolved 16.9% of in-house issues faced by development engineers, and solved 43.3% of problems after manual intervention. Additionally, we have open-sourced a Python prototype of LingmaAgent for reference by other industrial developers 1. In fact, LingmaAgent has been used as a developed reference by many subsequently agents."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1c3c531fc0fbe79f97f367ed3648de8467caeeaa",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2405-15793",
+     "ArXiv": "2405.15793",
+     "DOI": "10.48550/arXiv.2405.15793",
+     "CorpusId": 270063685
+    },
+    "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 2195,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.15793, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "71565033",
+      "name": "Kilian Adriano Lieret"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     }
+    ],
+    "abstract": "Language model (LM) agents are increasingly being used to automate complicated tasks in digital environments. Just as humans benefit from powerful software applications, such as integrated development environments, for complex tasks like software engineering, we posit that LM agents represent a new category of end users with their own needs and abilities, and would benefit from specially-built interfaces to the software they use. We investigate how interface design affects the performance of language model agents. As a result of this exploration, we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent's custom agent-computer interface (ACI) significantly enhances an agent's ability to create and edit code files, navigate entire repositories, and execute tests and other programs. We evaluate SWE-agent on SWE-bench and HumanEvalFix, achieving state-of-the-art performance on both with a pass@1 rate of 12.5% and 87.7%, respectively, far exceeding the previous state-of-the-art achieved with non-interactive LMs. Finally, we provide insight on how the design of the ACI can impact agents' behavior and performance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "38c90416352d35cbbffa4ba7486cabd04f21e951",
+    "externalIds": {
+     "DBLP": "conf/issta/0002RFR24",
+     "ArXiv": "2404.05427",
+     "DOI": "10.1145/3650212.3680384",
+     "CorpusId": 269005347
+    },
+    "title": "AutoCodeRover: Autonomous Program Improvement",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2024,
+    "citationCount": 517,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3650212.3680384?download=true",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.05427, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2044438157",
+      "name": "Yun-Tong Zhang"
+     },
+     {
+      "authorId": "2295640182",
+      "name": "Hai-Feng Ruan"
+     },
+     {
+      "authorId": "2113846907",
+      "name": "Zhi-Yu Fan"
+     },
+     {
+      "authorId": "97501532",
+      "name": "Abhik Roychoudhury"
+     }
+    ],
+    "abstract": "Researchers have made significant progress in automating the software development process in the past decades. Automated techniques for issue summarization, bug reproduction, fault localization, and program repair have been built to ease the workload of developers. Recent progress in Large Language Models (LLMs) has significantly impacted the development process, where developers can use LLM-based programming assistants to achieve automated coding. Nevertheless, software engineering involves the process of program improvement apart from coding, specifically to enable software maintenance (e.g. program repair to fix bugs) and software evolution (e.g. feature additions). In this paper, we propose an automated approach for solving Github issues to autonomously achieve program improvement. In our approach called AutoCodeRover, LLMs are combined with sophisticated code search capabilities, ultimately leading to a program modification or patch. In contrast to recent LLM agent approaches from AI researchers and practitioners, our outlook is more software engineering oriented. We work on a program representation (abstract syntax tree) as opposed to viewing a software project as a mere collection of files. Our code search exploits the program structure in the form of classes/methods to enhance LLM’s understanding of the issue’s root cause, and effectively retrieve a context via iterative search. The use of spectrum-based fault localization using tests, further sharpens the context, as long as a test-suite is available. Experiments on the recently proposed SWE-bench-lite (300 real-life Github issues) show increased efficacy in solving Github issues (19% on SWE-bench-lite), which is higher than the efficacy of the recently reported Swe-agent. Interestingly, our approach resolved 57 GitHub issues in about 4 minutes each (pass@1), whereas developers spent more than 2.68 days on average. In addition, AutoCodeRover achieved this efficacy with significantly lower cost (on average, $0.43 USD), compared to other baselines. We posit that our workflow enables autonomous software engineering, where, in future, auto-generated code from LLMs can be autonomously improved."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2717e5c7384ec12cfd6cf9c34897c6adad3230ed",
+    "externalIds": {
+     "DBLP": "journals/tmlr/Li0DYC25",
+     "ArXiv": "2404.02060",
+     "DOI": "10.48550/arXiv.2404.02060",
+     "CorpusId": 268857023
+    },
+    "title": "Long-context LLMs Struggle with Long In-context Learning",
+    "venue": "Trans. Mach. Learn. Res.",
+    "year": 2024,
+    "citationCount": 404,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.02060, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2157466550",
+      "name": "Tianle Li"
+     },
+     {
+      "authorId": "2143853895",
+      "name": "Ge Zhang"
+     },
+     {
+      "authorId": "2294572942",
+      "name": "Quy Duc Do"
+     },
+     {
+      "authorId": "2284988933",
+      "name": "Xiang Yue"
+     },
+     {
+      "authorId": "2249847177",
+      "name": "Wen-Hu Chen"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) have made significant strides in handling long sequences. Some models like Gemini could even to be capable of dealing with millions of tokens. However, their performance evaluation has largely been confined to metrics like perplexity and synthetic tasks, which may not fully capture their true abilities in more challenging, real-world scenarios. We introduce a benchmark (LongICLBench) for long in-context learning in extreme-label classification using six datasets with 28 to 174 classes and input lengths from 2K to 50K tokens. Our benchmark requires LLMs to comprehend the entire input to recognize the massive label spaces to make correct predictions. We evaluate on 15 long-context LLMs and find that they perform well on less challenging classification tasks with smaller label space and shorter demonstrations. However, they struggle with more challenging task like Discovery with 174 labels, suggesting a gap in their ability to process long, context-rich sequences. Further analysis reveals a bias towards labels presented later in the sequence and a need for improved reasoning over multiple pieces of information. Our study reveals that long context understanding and reasoning is still a challenging task for the existing LLMs. We believe LongICLBench could serve as a more realistic evaluation for the future long-context LLMs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "afe0998d191f3ea8490c7df100a3ffc5dcc62c5e",
+    "externalIds": {
+     "ArXiv": "2403.07974",
+     "DBLP": "journals/corr/abs-2403-07974",
+     "DOI": "10.48550/arXiv.2403.07974",
+     "CorpusId": 268379413
+    },
+    "title": "LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 2440,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.07974, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1646458461",
+      "name": "Naman Jain"
+     },
+     {
+      "authorId": "2291438028",
+      "name": "King Han"
+     },
+     {
+      "authorId": "2261364306",
+      "name": "Alex Gu"
+     },
+     {
+      "authorId": "2108635077",
+      "name": "Wen-Ding Li"
+     },
+     {
+      "authorId": "2291072588",
+      "name": "Fanjia Yan"
+     },
+     {
+      "authorId": "1993655237",
+      "name": "Tianjun Zhang"
+     },
+     {
+      "authorId": "2278894217",
+      "name": "Sida Wang"
+     },
+     {
+      "authorId": "2278433392",
+      "name": "Armando Solar-Lezama"
+     },
+     {
+      "authorId": "2268398121",
+      "name": "Koushik Sen"
+     },
+     {
+      "authorId": "2290576964",
+      "name": "Ion Stoica"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) applied to code-related applications have emerged as a prominent field, attracting significant interest from both academia and industry. However, as new and improved LLMs are developed, existing evaluation benchmarks (e.g., HumanEval, MBPP) are no longer sufficient for assessing their capabilities. In this work, we propose LiveCodeBench, a comprehensive and contamination-free evaluation of LLMs for code, which continuously collects new problems over time from contests across three competition platforms, namely LeetCode, AtCoder, and CodeForces. Notably, our benchmark also focuses on a broader range of code related capabilities, such as self-repair, code execution, and test output prediction, beyond just code generation. Currently, LiveCodeBench hosts four hundred high-quality coding problems that were published between May 2023 and May 2024. We have evaluated 18 base LLMs and 34 instruction-tuned LLMs on LiveCodeBench. We present empirical findings on contamination, holistic performance comparisons, potential overfitting in existing benchmarks as well as individual model comparisons. We will release all prompts and model completions for further community analysis, along with a general toolkit for adding new scenarios and model"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c811bedbe8f4c21d0cba9f9175f7c2eb203284a7",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2403-05530",
+     "ArXiv": "2403.05530",
+     "CorpusId": 268297180
+    },
+    "title": "Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 4110,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.05530, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1557386977",
+      "name": "Machel Reid"
+     },
+     {
+      "authorId": "2417003",
+      "name": "N. Savinov"
+     },
+     {
+      "authorId": "3035073",
+      "name": "Denis Teplyashin"
+     },
+     {
+      "authorId": "150077954",
+      "name": "Dmitry Lepikhin"
+     },
+     {
+      "authorId": "2542999",
+      "name": "T. Lillicrap"
+     },
+     {
+      "authorId": "2285263",
+      "name": "Jean-Baptiste Alayrac"
+     },
+     {
+      "authorId": "1737285",
+      "name": "Radu Soricut"
+     },
+     {
+      "authorId": "2672644",
+      "name": "Angeliki Lazaridou"
+     },
+     {
+      "authorId": "2273534960",
+      "name": "Orhan Firat"
+     },
+     {
+      "authorId": "4337102",
+      "name": "J. Schrittwieser"
+     },
+     {
+      "authorId": "2460849",
+      "name": "I. Antonoglou"
+     },
+     {
+      "authorId": "1508890387",
+      "name": "Rohan Anil"
+     },
+     {
+      "authorId": "148016269",
+      "name": "Sebastian Borgeaud"
+     },
+     {
+      "authorId": "2273563615",
+      "name": "Andrew M. Dai"
+     },
+     {
+      "authorId": "2143434227",
+      "name": "Katie Milli-can"
+     },
+     {
+      "authorId": "2275180676",
+      "name": "Ethan Dyer"
+     },
+     {
+      "authorId": "2143471164",
+      "name": "Mia Glaese"
+     },
+     {
+      "authorId": "2070364520",
+      "name": "Thibault Sottiaux"
+     },
+     {
+      "authorId": "2275292292",
+      "name": "Benjamin Lee"
+     },
+     {
+      "authorId": "2290484786",
+      "name": "Fabio Viola"
+     },
+     {
+      "authorId": "47447264",
+      "name": "M. Reynolds"
+     },
+     {
+      "authorId": "2145139570",
+      "name": "Yuan-Zhong Xu"
+     },
+     {
+      "authorId": "2065370007",
+      "name": "James Molloy"
+     },
+     {
+      "authorId": "2144168512",
+      "name": "Jilin Chen"
+     },
+     {
+      "authorId": "2090818",
+      "name": "M. Isard"
+     },
+     {
+      "authorId": "152399055",
+      "name": "Paul Barham"
+     },
+     {
+      "authorId": "2146532222",
+      "name": "T. Hennigan"
+     },
+     {
+      "authorId": "2275176102",
+      "name": "Ross Mcilroy"
+     },
+     {
+      "authorId": "2275525680",
+      "name": "Melvin Johnson"
+     },
+     {
+      "authorId": "1698491",
+      "name": "Johan Schalkwyk"
+     },
+     {
+      "authorId": "2275181648",
+      "name": "Eli Collins"
+     },
+     {
+      "authorId": "2143538252",
+      "name": "Eliza Rutherford"
+     },
+     {
+      "authorId": "2275185558",
+      "name": "Erica Moreira"
+     },
+     {
+      "authorId": "34122449",
+      "name": "Kareem W. Ayoub"
+     },
+     {
+      "authorId": "2275186741",
+      "name": "Megha Goel"
+     },
+     {
+      "authorId": "1406288863",
+      "name": "Clemens Meyer"
+     },
+     {
+      "authorId": "2005813",
+      "name": "Gregory Thornton"
+     },
+     {
+      "authorId": "2313915769",
+      "name": "Zhen Yang"
+     },
+     {
+      "authorId": "47407464",
+      "name": "H. Michalewski"
+     },
+     {
+      "authorId": "47738035",
+      "name": "Zaheer Abbas"
+     },
+     {
+      "authorId": "74530494",
+      "name": "Nathan Schucher"
+     },
+     {
+      "authorId": "12679121",
+      "name": "Ankesh Anand"
+     },
+     {
+      "authorId": "2275185509",
+      "name": "Richard Ives"
+     },
+     {
+      "authorId": "2058168486",
+      "name": "James Keeling"
+     },
+     {
+      "authorId": "3257286",
+      "name": "K. Lenc"
+     },
+     {
+      "authorId": "40269586",
+      "name": "S. Haykal"
+     },
+     {
+      "authorId": "2944868",
+      "name": "Siamak Shakeri"
+     },
+     {
+      "authorId": "67311962",
+      "name": "Pranav Shyam"
+     },
+     {
+      "authorId": "2841893",
+      "name": "A. Chowdhery"
+     },
+     {
+      "authorId": "81387328",
+      "name": "Roman Ring"
+     },
+     {
+      "authorId": "2135383313",
+      "name": "Stephen Spencer"
+     },
+     {
+      "authorId": "1413718981",
+      "name": "Eren Sezener"
+     },
+     {
+      "authorId": "2289035179",
+      "name": "Luke Vilnis"
+     },
+     {
+      "authorId": "2275186577",
+      "name": "Os-car Chang"
+     },
+     {
+      "authorId": "2288269273",
+      "name": "Nobuyuki Morioka"
+     },
+     {
+      "authorId": "2275183383",
+      "name": "George Tucker"
+     },
+     {
+      "authorId": "2276211400",
+      "name": "Ce Zheng"
+     },
+     {
+      "authorId": "2275186839",
+      "name": "Oliver Woodman"
+     },
+     {
+      "authorId": "80930649",
+      "name": "Nithya Attaluri"
+     },
+     {
+      "authorId": "2367821",
+      "name": "Tomás Kociský"
+     },
+     {
+      "authorId": "2275187189",
+      "name": "Evgenii Eltyshev"
+     },
+     {
+      "authorId": "2275535939",
+      "name": "Xi Chen"
+     },
+     {
+      "authorId": "2275188933",
+      "name": "Timothy Chung"
+     },
+     {
+      "authorId": "1394635460",
+      "name": "Vittorio Selo"
+     },
+     {
+      "authorId": "1791585",
+      "name": "Siddhartha Brahma"
+     },
+     {
+      "authorId": "1737522",
+      "name": "Petko Georgiev"
+     },
+     {
+      "authorId": "133666998",
+      "name": "Ambrose Slone"
+     },
+     {
+      "authorId": "2275539055",
+      "name": "Zhenkai Zhu"
+     },
+     {
+      "authorId": "2266398107",
+      "name": "James Lottes"
+     },
+     {
+      "authorId": "2275178766",
+      "name": "Siyuan Qiao"
+     },
+     {
+      "authorId": "2290484287",
+      "name": "Ben Caine"
+     },
+     {
+      "authorId": "2287841795",
+      "name": "Sebastian Riedel"
+     },
+     {
+      "authorId": "2275176047",
+      "name": "Alex Tomala"
+     },
+     {
+      "authorId": "2159545857",
+      "name": "Martin Chadwick"
+     },
+     {
+      "authorId": "2253158807",
+      "name": "Juliette Love"
+     },
+     {
+      "authorId": "2070068655",
+      "name": "Peter Choy"
+     },
+     {
+      "authorId": "2073395505",
+      "name": "Sid Mittal"
+     },
+     {
+      "authorId": "2815290",
+      "name": "N. Houlsby"
+     },
+     {
+      "authorId": "2269752766",
+      "name": "Yunhao Tang"
+     },
+     {
+      "authorId": "2289446231",
+      "name": "Matthew Lamm"
+     },
+     {
+      "authorId": "2275159462",
+      "name": "Libin Bai"
+     },
+     {
+      "authorId": "2197671266",
+      "name": "Qiao Zhang"
+     },
+     {
+      "authorId": "2253917827",
+      "name": "Luheng He"
+     },
+     {
+      "authorId": "2275287219",
+      "name": "Yong Cheng"
+     },
+     {
+      "authorId": "2275186692",
+      "name": "Peter C. Humphreys"
+     },
+     {
+      "authorId": "2275290025",
+      "name": "Yujia Li"
+     },
+     {
+      "authorId": "1786259",
+      "name": "S. Brin"
+     },
+     {
+      "authorId": "51042571",
+      "name": "Albin Cassirer"
+     },
+     {
+      "authorId": "2283231534",
+      "name": "Ying-Qi Miao"
+     },
+     {
+      "authorId": "1780245",
+      "name": "Lukas Zilka"
+     },
+     {
+      "authorId": "2275189014",
+      "name": "Taylor Tobin"
+     },
+     {
+      "authorId": "2266735761",
+      "name": "Kelvin Xu"
+     },
+     {
+      "authorId": "2161966573",
+      "name": "Lev Proleev"
+     },
+     {
+      "authorId": "2275175792",
+      "name": "Daniel Sohn"
+     },
+     {
+      "authorId": "2275182383",
+      "name": "Al-berto Magni"
+     },
+     {
+      "authorId": "2258347245",
+      "name": "L. Hendricks"
+     },
+     {
+      "authorId": "2290513267",
+      "name": "Isabel Gao"
+     },
+     {
+      "authorId": "2217756237",
+      "name": "Santiago Ontan'on"
+     },
+     {
+      "authorId": "2275177720",
+      "name": "Oskar Bunyan"
+     },
+     {
+      "authorId": "2275185667",
+      "name": "Nathan Byrd"
+     },
+     {
+      "authorId": "2275537981",
+      "name": "Abhanshu Sharma"
+     },
+     {
+      "authorId": "48335426",
+      "name": "Biao Zhang"
+     },
+     {
+      "authorId": "2290662953",
+      "name": "Mario Pinto"
+     },
+     {
+      "authorId": "2275170606",
+      "name": "Rishika Sinha"
+     },
+     {
+      "authorId": "18138802",
+      "name": "Harsh Mehta"
+     },
+     {
+      "authorId": "2275186531",
+      "name": "Dawei Jia"
+     },
+     {
+      "authorId": "1413064976",
+      "name": "Sergi Caelles"
+     },
+     {
+      "authorId": "1991019030",
+      "name": "Albert Webson"
+     },
+     {
+      "authorId": "2275162692",
+      "name": "A. Morris"
+     },
+     {
+      "authorId": "2080504963",
+      "name": "Becca Roelofs"
+     },
+     {
+      "authorId": "2290634593",
+      "name": "Yifan Ding"
+     },
+     {
+      "authorId": "86898863",
+      "name": "Robin Strudel"
+     },
+     {
+      "authorId": "2275193471",
+      "name": "Xuehan Xiong"
+     },
+     {
+      "authorId": "39687627",
+      "name": "Marvin Ritter"
+     },
+     {
+      "authorId": "2256989598",
+      "name": "M. Dehghani"
+     },
+     {
+      "authorId": "1706980",
+      "name": "R. Chaabouni"
+     },
+     {
+      "authorId": "2078909017",
+      "name": "Abhijit Karmarkar"
+     },
+     {
+      "authorId": "2290484705",
+      "name": "Guangda Lai"
+     },
+     {
+      "authorId": "3468078",
+      "name": "Fabian Mentzer"
+     },
+     {
+      "authorId": "2290664586",
+      "name": "Bibo Xu"
+     },
+     {
+      "authorId": "2261797906",
+      "name": "Yaguang Li"
+     },
+     {
+      "authorId": "2275534739",
+      "name": "Yujing Zhang"
+     },
+     {
+      "authorId": "40470211",
+      "name": "T. Paine"
+     },
+     {
+      "authorId": "40034895",
+      "name": "Alex Goldin"
+     },
+     {
+      "authorId": "3007442",
+      "name": "Behnam Neyshabur"
+     },
+     {
+      "authorId": "1734809439",
+      "name": "Kate Baumli"
+     },
+     {
+      "authorId": "6639036",
+      "name": "Anselm Levskaya"
+     },
+     {
+      "authorId": "2274104519",
+      "name": "Michael Laskin"
+     },
+     {
+      "authorId": "2275193644",
+      "name": "Wen-Hao Jia"
+     },
+     {
+      "authorId": "34269227",
+      "name": "Jack W. Rae"
+     },
+     {
+      "authorId": "2268673324",
+      "name": "Kefan Xiao"
+     },
+     {
+      "authorId": "2290485493",
+      "name": "Antoine He"
+     },
+     {
+      "authorId": "2290487747",
+      "name": "Skye Giordano"
+     },
+     {
+      "authorId": "2307454258",
+      "name": "Lakshman Yagati"
+     },
+     {
+      "authorId": "143783339",
+      "name": "Jean-Baptiste Lespiau"
+     },
+     {
+      "authorId": "122704930",
+      "name": "Paul Natsev"
+     },
+     {
+      "authorId": "2275185831",
+      "name": "S. Ganapathy"
+     },
+     {
+      "authorId": "144097210",
+      "name": "Fangyu Liu"
+     },
+     {
+      "authorId": "2290487616",
+      "name": "Danilo Martins"
+     },
+     {
+      "authorId": "2249840944",
+      "name": "Nanxin Chen"
+     },
+     {
+      "authorId": "2275191526",
+      "name": "Yunhan Xu"
+     },
+     {
+      "authorId": "2275180117",
+      "name": "Megan Barnes"
+     },
+     {
+      "authorId": "2268760156",
+      "name": "Rhys May"
+     },
+     {
+      "authorId": "2275188533",
+      "name": "Arpi Vezer"
+     },
+     {
+      "authorId": "2275114643",
+      "name": "Junhyuk Oh"
+     },
+     {
+      "authorId": "2118834006",
+      "name": "Ken Franko"
+     },
+     {
+      "authorId": "2273670422",
+      "name": "Sophie Bridgers"
+     },
+     {
+      "authorId": "2275832693",
+      "name": "Ruizhe Zhao"
+     },
+     {
+      "authorId": "2275291909",
+      "name": "Boxi Wu"
+     },
+     {
+      "authorId": "40608942",
+      "name": "Basil Mustafa"
+     },
+     {
+      "authorId": "2290487447",
+      "name": "Sean Sechrist"
+     },
+     {
+      "authorId": "3166516",
+      "name": "Emilio Parisotto"
+     },
+     {
+      "authorId": "2598683",
+      "name": "Thanumalayan Sankaranarayana Pillai"
+     },
+     {
+      "authorId": "2388208850",
+      "name": "Chris Larkin"
+     },
+     {
+      "authorId": "2275149073",
+      "name": "Chenjie Gu"
+     },
+     {
+      "authorId": "2275186804",
+      "name": "C. Sorokin"
+     },
+     {
+      "authorId": "2048712",
+      "name": "M. Krikun"
+     },
+     {
+      "authorId": "2275182203",
+      "name": "Alexey Guseynov"
+     },
+     {
+      "authorId": "2065404873",
+      "name": "Jessica Landon"
+     },
+     {
+      "authorId": "2275187147",
+      "name": "Romina Datta"
+     },
+     {
+      "authorId": "1863250",
+      "name": "A. Pritzel"
+     },
+     {
+      "authorId": "2151245633",
+      "name": "Phoebe Thacker"
+     },
+     {
+      "authorId": "2275801132",
+      "name": "Fan Yang"
+     },
+     {
+      "authorId": "2290487874",
+      "name": "Kevin Hui"
+     },
+     {
+      "authorId": "119556335",
+      "name": "Anja Hauth"
+     },
+     {
+      "authorId": "2273556813",
+      "name": "C. Yeh"
+     },
+     {
+      "authorId": "2290481818",
+      "name": "David Barker"
+     },
+     {
+      "authorId": "1423275766",
+      "name": "J. Mao-Jones"
+     },
+     {
+      "authorId": "2166051497",
+      "name": "Sophia Austin"
+     },
+     {
+      "authorId": "2307453241",
+      "name": "Hannah Sheahan"
+     },
+     {
+      "authorId": "2620528",
+      "name": "P. Schuh"
+     },
+     {
+      "authorId": "2275188153",
+      "name": "James Svensson"
+     },
+     {
+      "authorId": "2275193365",
+      "name": "Rohan Jain"
+     },
+     {
+      "authorId": "96641652",
+      "name": "V. Ramasesh"
+     },
+     {
+      "authorId": "2275185833",
+      "name": "Anton Briukhov"
+     },
+     {
+      "authorId": "2275180366",
+      "name": "D. Chung"
+     },
+     {
+      "authorId": "51029932",
+      "name": "Tamara von Glehn"
+     },
+     {
+      "authorId": "2275166845",
+      "name": "Christina Butterfield"
+     },
+     {
+      "authorId": "2275184551",
+      "name": "Priya Jhakra"
+     },
+     {
+      "authorId": "2275252154",
+      "name": "Matt Wiethoff"
+     },
+     {
+      "authorId": "2275193725",
+      "name": "Justin Frye"
+     },
+     {
+      "authorId": "2275175432",
+      "name": "Jordan Grimstad"
+     },
+     {
+      "authorId": "2158369306",
+      "name": "Beer Changpinyo"
+     },
+     {
+      "authorId": "153892869",
+      "name": "Charline Le Lan"
+     },
+     {
+      "authorId": "2275181572",
+      "name": "A. Bortsova"
+     },
+     {
+      "authorId": "2275892922",
+      "name": "Yonghui Wu"
+     },
+     {
+      "authorId": "2767859",
+      "name": "P. Voigtlaender"
+     },
+     {
+      "authorId": "2279918122",
+      "name": "T. Sainath"
+     },
+     {
+      "authorId": "2275575378",
+      "name": "Charlotte Smith"
+     },
+     {
+      "authorId": "2191689971",
+      "name": "Will Hawkins"
+     },
+     {
+      "authorId": "2275191626",
+      "name": "Kris Cao"
+     },
+     {
+      "authorId": "2275186515",
+      "name": "James Besley"
+     },
+     {
+      "authorId": "2059763226",
+      "name": "S. Srinivasan"
+     },
+     {
+      "authorId": "3175815",
+      "name": "Mark Omernick"
+     },
+     {
+      "authorId": "2160887964",
+      "name": "Colin Gaffney"
+     },
+     {
+      "authorId": "1956049835",
+      "name": "G. Surita"
+     },
+     {
+      "authorId": "2290484991",
+      "name": "Ryan Burnell"
+     },
+     {
+      "authorId": "2143374656",
+      "name": "Bogdan Damoc"
+     },
+     {
+      "authorId": "2275220028",
+      "name": "Junwhan Ahn"
+     },
+     {
+      "authorId": "2285740851",
+      "name": "Andrew Brock"
+     },
+     {
+      "authorId": "2146532125",
+      "name": "Mantas Pajarskas"
+     },
+     {
+      "authorId": "2275187155",
+      "name": "A. Petrushkina"
+     },
+     {
+      "authorId": "30155667",
+      "name": "Seb Noury"
+     },
+     {
+      "authorId": "2275186192",
+      "name": "Lorenzo Blanco"
+     },
+     {
+      "authorId": "1754860",
+      "name": "Kevin Swersky"
+     },
+     {
+      "authorId": "2275185727",
+      "name": "Arun Ahuja"
+     },
+     {
+      "authorId": "2261737895",
+      "name": "Thi Avrahami"
+     },
+     {
+      "authorId": "40055795",
+      "name": "Vedant Misra"
+     },
+     {
+      "authorId": "2275184736",
+      "name": "Raoul de Liedekerke"
+     },
+     {
+      "authorId": "2275181534",
+      "name": "Mariko Iinuma"
+     },
+     {
+      "authorId": "144703404",
+      "name": "A. Polozov"
+     },
+     {
+      "authorId": "143981350",
+      "name": "Sarah York"
+     },
+     {
+      "authorId": "47568983",
+      "name": "G. Driessche"
+     },
+     {
+      "authorId": "2275185732",
+      "name": "Paul Michel"
+     },
+     {
+      "authorId": "2273650801",
+      "name": "Justin Chiu"
+     },
+     {
+      "authorId": "46901218",
+      "name": "R. Blevins"
+     },
+     {
+      "authorId": "2275185661",
+      "name": "Zach Gleicher"
+     },
+     {
+      "authorId": "39257069",
+      "name": "Adrià Recasens"
+     },
+     {
+      "authorId": "2275186093",
+      "name": "Alban Rrustemi"
+     },
+     {
+      "authorId": "1980809",
+      "name": "E. Gribovskaya"
+     },
+     {
+      "authorId": "2275277736",
+      "name": "Au-rko Roy"
+     },
+     {
+      "authorId": "2290487054",
+      "name": "Wiktor Gworek"
+     },
+     {
+      "authorId": "2275186656",
+      "name": "Sébastien M. R. Arnold"
+     },
+     {
+      "authorId": "2275291886",
+      "name": "Lisa Lee"
+     },
+     {
+      "authorId": "2267341862",
+      "name": "James Lee-Thorp"
+     },
+     {
+      "authorId": "2090812426",
+      "name": "M. Maggioni"
+     },
+     {
+      "authorId": "2275183119",
+      "name": "Enrique Piqueras"
+     },
+     {
+      "authorId": "2051018967",
+      "name": "Kartikeya Badola"
+     },
+     {
+      "authorId": "2425230",
+      "name": "S. Vikram"
+     },
+     {
+      "authorId": "2275585027",
+      "name": "Lucas Gonzalez"
+     },
+     {
+      "authorId": "2275186584",
+      "name": "Anirudh Baddepudi"
+     },
+     {
+      "authorId": "2268665228",
+      "name": "Evan Senter"
+     },
+     {
+      "authorId": "2261961752",
+      "name": "J. Devlin"
+     },
+     {
+      "authorId": "47901308",
+      "name": "James Qin"
+     },
+     {
+      "authorId": "2275148073",
+      "name": "Michael Azzam"
+     },
+     {
+      "authorId": "1994939814",
+      "name": "Maja Trebacz"
+     },
+     {
+      "authorId": "35930544",
+      "name": "M. Polacek"
+     },
+     {
+      "authorId": "2290485355",
+      "name": "Kashyap Krishnakumar"
+     },
+     {
+      "authorId": "2275193337",
+      "name": "Shuo-yiin Chang"
+     },
+     {
+      "authorId": "2275176212",
+      "name": "Matthew Tung"
+     },
+     {
+      "authorId": "2275187196",
+      "name": "Ivo Penchev"
+     },
+     {
+      "authorId": "2258551072",
+      "name": "Rishabh Joshi"
+     },
+     {
+      "authorId": "2275180557",
+      "name": "Kate Olszewska"
+     },
+     {
+      "authorId": "2275184985",
+      "name": "Carrie Muir"
+     },
+     {
+      "authorId": "2275185968",
+      "name": "Mateo Wirth"
+     },
+     {
+      "authorId": "2275184113",
+      "name": "A. Hartman"
+     },
+     {
+      "authorId": "2160888100",
+      "name": "Joshua Newlan"
+     },
+     {
+      "authorId": "2252586080",
+      "name": "S. Kashem"
+     },
+     {
+      "authorId": "2218882489",
+      "name": "Vijay Bolina"
+     },
+     {
+      "authorId": "2290484418",
+      "name": "Elahe Dabir"
+     },
+     {
+      "authorId": "3038326",
+      "name": "Joost R. van Amersfoort"
+     },
+     {
+      "authorId": "2275130349",
+      "name": "Zafarali Ahmed"
+     },
+     {
+      "authorId": "2275185511",
+      "name": "James Cobon-Kerr"
+     },
+     {
+      "authorId": "2269391198",
+      "name": "Aishwarya Kamath"
+     },
+     {
+      "authorId": "2259962018",
+      "name": "A. M. Hrafnkelsson"
+     },
+     {
+      "authorId": "2274787555",
+      "name": "Le Hou"
+     },
+     {
+      "authorId": "2290485798",
+      "name": "Ian Mackinnon"
+     },
+     {
+      "authorId": "2156930381",
+      "name": "Alexandre Fréchette"
+     },
+     {
+      "authorId": "51210148",
+      "name": "Eric Noland"
+     },
+     {
+      "authorId": "2275182246",
+      "name": "Xi-ance Si"
+     },
+     {
+      "authorId": "2779842",
+      "name": "Emanuel Taropa"
+     },
+     {
+      "authorId": "2350430090",
+      "name": "Dong Li"
+     },
+     {
+      "authorId": "2275183277",
+      "name": "Phil Crone"
+     },
+     {
+      "authorId": "4478284",
+      "name": "Anmol Gulati"
+     },
+     {
+      "authorId": "2275180682",
+      "name": "S'ebastien Cevey"
+     },
+     {
+      "authorId": "2275173231",
+      "name": "Jonas Adler"
+     },
+     {
+      "authorId": "2275786213",
+      "name": "Ada Ma"
+     },
+     {
+      "authorId": "2275185813",
+      "name": "David Silver"
+     },
+     {
+      "authorId": "148152480",
+      "name": "Simon Tokumine"
+     },
+     {
+      "authorId": "2067745837",
+      "name": "Richard Powell"
+     },
+     {
+      "authorId": "2275280377",
+      "name": "Stephan Lee"
+     },
+     {
+      "authorId": "2275571997",
+      "name": "Michael B. Chang"
+     },
+     {
+      "authorId": "2275396476",
+      "name": "Samer Hassan"
+     },
+     {
+      "authorId": "2007712128",
+      "name": "Diana Mincu"
+     },
+     {
+      "authorId": "2064599701",
+      "name": "Antoine Yang"
+     },
+     {
+      "authorId": "153898744",
+      "name": "Nir Levine"
+     },
+     {
+      "authorId": "2275186701",
+      "name": "Jenny Brennan"
+     },
+     {
+      "authorId": "2316671524",
+      "name": "Ming-Qiu Wang"
+     },
+     {
+      "authorId": "2265053608",
+      "name": "Sarah Hodkinson"
+     },
+     {
+      "authorId": "2144551262",
+      "name": "Jeffrey Zhao"
+     },
+     {
+      "authorId": "2290487597",
+      "name": "Josh Lipschultz"
+     },
+     {
+      "authorId": "20702300",
+      "name": "Aedan Pope"
+     },
+     {
+      "authorId": "2275571997",
+      "name": "Michael B. Chang"
+     },
+     {
+      "authorId": "2504261869",
+      "name": "Cheng Li"
+     },
+     {
+      "authorId": "2121764",
+      "name": "Laurent El Shafey"
+     },
+     {
+      "authorId": "2264591527",
+      "name": "Michela Paganini"
+     },
+     {
+      "authorId": "2269733876",
+      "name": "Sholto Douglas"
+     },
+     {
+      "authorId": "2266464503",
+      "name": "Bernd Bohnet"
+     },
+     {
+      "authorId": "2274107421",
+      "name": "Fabio Pardo"
+     },
+     {
+      "authorId": "2275182230",
+      "name": "S. Odoom"
+     },
+     {
+      "authorId": "2269541835",
+      "name": "Mihaela Roșca"
+     },
+     {
+      "authorId": "2267546965",
+      "name": "Cicero Nogueira dos Santos"
+     },
+     {
+      "authorId": "2275185640",
+      "name": "K. Soparkar"
+     },
+     {
+      "authorId": "35099444",
+      "name": "A. Guez"
+     },
+     {
+      "authorId": "2275187110",
+      "name": "Tom Hudson"
+     },
+     {
+      "authorId": "2275188563",
+      "name": "Steven Hansen"
+     },
+     {
+      "authorId": "50844587",
+      "name": "Chulayuth Asawaroengchai"
+     },
+     {
+      "authorId": "104000494",
+      "name": "Ravichandra Addanki"
+     },
+     {
+      "authorId": "2290486855",
+      "name": "Tianhe Yu"
+     },
+     {
+      "authorId": "3448463",
+      "name": "Wojciech Stokowiec"
+     },
+     {
+      "authorId": "2258793616",
+      "name": "Mina Khan"
+     },
+     {
+      "authorId": "2243002880",
+      "name": "Justin Gilmer"
+     },
+     {
+      "authorId": "2253808003",
+      "name": "Jaehoon Lee"
+     },
+     {
+      "authorId": "2290485108",
+      "name": "Carrie Grimes Bostock"
+     },
+     {
+      "authorId": "1996199677",
+      "name": "Keran Rong"
+     },
+     {
+      "authorId": "2263289033",
+      "name": "Jonathan Caton"
+     },
+     {
+      "authorId": "2275184275",
+      "name": "Pedram Pejman"
+     },
+     {
+      "authorId": "1696719",
+      "name": "Filip Pavetic"
+     },
+     {
+      "authorId": "2259937157",
+      "name": "Geoff Brown"
+     },
+     {
+      "authorId": "2290595918",
+      "name": "V. Sharma"
+     },
+     {
+      "authorId": "2170162986",
+      "name": "Mario Luvci'c"
+     },
+     {
+      "authorId": "2275176205",
+      "name": "Rajku-mar Samuel"
+     },
+     {
+      "authorId": "2941141",
+      "name": "J. Djolonga"
+     },
+     {
+      "authorId": "2063800905",
+      "name": "Amol Mandhane"
+     },
+     {
+      "authorId": "2275187845",
+      "name": "Lars Lowe Sjosund"
+     },
+     {
+      "authorId": "118801223",
+      "name": "Elena Buchatskaya"
+     },
+     {
+      "authorId": "2275158927",
+      "name": "Elspeth White"
+     },
+     {
+      "authorId": "2201776471",
+      "name": "Natalie Clay"
+     },
+     {
+      "authorId": "2260169185",
+      "name": "Jie-Pu Jiang"
+     },
+     {
+      "authorId": "2275798209",
+      "name": "Hyeontaek Lim"
+     },
+     {
+      "authorId": "38637384",
+      "name": "Ross Hemsley"
+     },
+     {
+      "authorId": "2275184618",
+      "name": "Jane Labanowski"
+     },
+     {
+      "authorId": "41019080",
+      "name": "Nicola De Cao"
+     },
+     {
+      "authorId": "2275188258",
+      "name": "David Steiner"
+     },
+     {
+      "authorId": "3362306",
+      "name": "Sayed Hadi Hashemi"
+     },
+     {
+      "authorId": "2288056644",
+      "name": "Jacob Austin"
+     },
+     {
+      "authorId": "2105841261",
+      "name": "Anita Gergely"
+     },
+     {
+      "authorId": "2221119859",
+      "name": "Tim Blyth"
+     },
+     {
+      "authorId": "2275190309",
+      "name": "Joe Stanton"
+     },
+     {
+      "authorId": "2272718153",
+      "name": "K. Shivakumar"
+     },
+     {
+      "authorId": "9356387",
+      "name": "Aditya Siddhant"
+     },
+     {
+      "authorId": "39552848",
+      "name": "Anders Andreassen"
+     },
+     {
+      "authorId": "2279996944",
+      "name": "Carlos L. Araya"
+     },
+     {
+      "authorId": "2275187415",
+      "name": "Nikhil Sethi"
+     },
+     {
+      "authorId": "2934334",
+      "name": "Rakesh Shivanna"
+     },
+     {
+      "authorId": "2275161833",
+      "name": "Steven Hand"
+     },
+     {
+      "authorId": "12295226",
+      "name": "Ankur Bapna"
+     },
+     {
+      "authorId": "2402489",
+      "name": "A. Khodaei"
+     },
+     {
+      "authorId": "19200186",
+      "name": "Antoine Miech"
+     },
+     {
+      "authorId": "2287809580",
+      "name": "Garrett Tanzer"
+     },
+     {
+      "authorId": "1394189636",
+      "name": "Andy Swing"
+     },
+     {
+      "authorId": "41037204",
+      "name": "S. Thakoor"
+     },
+     {
+      "authorId": "2291169360",
+      "name": "Zhufeng Pan"
+     },
+     {
+      "authorId": "81408931",
+      "name": "Zachary Nado"
+     },
+     {
+      "authorId": "2218062983",
+      "name": "Stephanie Winkler"
+     },
+     {
+      "authorId": "2256337021",
+      "name": "Dian Yu"
+     },
+     {
+      "authorId": "144413479",
+      "name": "Mohammad Saleh"
+     },
+     {
+      "authorId": "108173905",
+      "name": "Lorenzo Maggiore"
+     },
+     {
+      "authorId": "2159207795",
+      "name": "Iain Barr"
+     },
+     {
+      "authorId": "2275187490",
+      "name": "Minh Giang"
+     },
+     {
+      "authorId": "2275186582",
+      "name": "Thais Kagohara"
+     },
+     {
+      "authorId": "1841008",
+      "name": "I. Danihelka"
+     },
+     {
+      "authorId": "2275176043",
+      "name": "Amit Marathe"
+     },
+     {
+      "authorId": "2275181199",
+      "name": "Vladimir Feinberg"
+     },
+     {
+      "authorId": "2275176049",
+      "name": "Mohamed Elhawaty"
+     },
+     {
+      "authorId": "3404697",
+      "name": "Nimesh Ghelani"
+     },
+     {
+      "authorId": "48257711",
+      "name": "Dan Horgan"
+     },
+     {
+      "authorId": "2275121046",
+      "name": "Helen Miller"
+     },
+     {
+      "authorId": "2275184334",
+      "name": "Lexi Walker"
+     },
+     {
+      "authorId": "1825728",
+      "name": "Richard Tanburn"
+     },
+     {
+      "authorId": "2275180099",
+      "name": "Mukarram Tariq"
+     },
+     {
+      "authorId": "2275113487",
+      "name": "Disha Shrivastava"
+     },
+     {
+      "authorId": "2290487337",
+      "name": "Fei Xia"
+     },
+     {
+      "authorId": "2284761701",
+      "name": "Chung-Cheng Chiu"
+     },
+     {
+      "authorId": "2333511945",
+      "name": "Zoe Ashwood"
+     },
+     {
+      "authorId": "2290486431",
+      "name": "Khuslen Baatarsukh"
+     },
+     {
+      "authorId": "2412073",
+      "name": "Sina Samangooei"
+     },
+     {
+      "authorId": "2275177971",
+      "name": "Fred Alcober"
+     },
+     {
+      "authorId": "2163521750",
+      "name": "Axel Stjerngren"
+     },
+     {
+      "authorId": "2258235140",
+      "name": "P. Komarek"
+     },
+     {
+      "authorId": "2275185589",
+      "name": "Katerina Tsihlas"
+     },
+     {
+      "authorId": "11167300",
+      "name": "Anudhyan Boral"
+     },
+     {
+      "authorId": "89066101",
+      "name": "R. Comanescu"
+     },
+     {
+      "authorId": "2275275439",
+      "name": "Jeremy Chen"
+     },
+     {
+      "authorId": "7247867",
+      "name": "Ruibo Liu"
+     },
+     {
+      "authorId": "2275185808",
+      "name": "Dawn Bloxwich"
+     },
+     {
+      "authorId": "2182971260",
+      "name": "Charlie Chen"
+     },
+     {
+      "authorId": "2265240845",
+      "name": "Yanhua Sun"
+     },
+     {
+      "authorId": "2275173841",
+      "name": "Fangxiaoyu Feng"
+     },
+     {
+      "authorId": "51182765",
+      "name": "M. Mauger"
+     },
+     {
+      "authorId": "1404332584",
+      "name": "Xerxes Dotiwalla"
+     },
+     {
+      "authorId": "2297847306",
+      "name": "V. Hellendoorn"
+     },
+     {
+      "authorId": "2275184531",
+      "name": "Michael Sharman"
+     },
+     {
+      "authorId": "2275187038",
+      "name": "Ivy Zheng"
+     },
+     {
+      "authorId": "2256873459",
+      "name": "Krishna Haridasan"
+     },
+     {
+      "authorId": "1403998955",
+      "name": "Gabriel Barth-Maron"
+     },
+     {
+      "authorId": "2275181554",
+      "name": "Craig Swanson"
+     },
+     {
+      "authorId": "2275184739",
+      "name": "Dominika Rogozi'nska"
+     },
+     {
+      "authorId": "2290741315",
+      "name": "Alek Andreev"
+     },
+     {
+      "authorId": "2249760524",
+      "name": "P. Rubenstein"
+     },
+     {
+      "authorId": "38758597",
+      "name": "Ruoxin Sang"
+     },
+     {
+      "authorId": "2265528853",
+      "name": "Dan Hurt"
+     },
+     {
+      "authorId": "7843061",
+      "name": "G. Elsayed"
+     },
+     {
+      "authorId": "2290529512",
+      "name": "Ren-shen Wang"
+     },
+     {
+      "authorId": "2290485332",
+      "name": "Dave Lacey"
+     },
+     {
+      "authorId": "2279830514",
+      "name": "Anastasija Ilic"
+     },
+     {
+      "authorId": "2275112414",
+      "name": "Yao Zhao"
+     },
+     {
+      "authorId": "2215449616",
+      "name": "Woohyun Han"
+     },
+     {
+      "authorId": "2257256357",
+      "name": "L. Aroyo"
+     },
+     {
+      "authorId": "2275177173",
+      "name": "Chimezie Iwuanyanwu"
+     },
+     {
+      "authorId": "48942032",
+      "name": "Vitaly Nikolaev"
+     },
+     {
+      "authorId": "40627523",
+      "name": "Balaji Lakshminarayanan"
+     },
+     {
+      "authorId": "2290484919",
+      "name": "S. Jazayeri"
+     },
+     {
+      "authorId": "31713635",
+      "name": "Raphael Lopez Kaufman"
+     },
+     {
+      "authorId": "2150348369",
+      "name": "Mani Varadarajan"
+     },
+     {
+      "authorId": "118505443",
+      "name": "Chetan Tekur"
+     },
+     {
+      "authorId": "2275187305",
+      "name": "Doug Fritz"
+     },
+     {
+      "authorId": "2140488873",
+      "name": "Misha Khalman"
+     },
+     {
+      "authorId": "2257286979",
+      "name": "D. Reitter"
+     },
+     {
+      "authorId": "2290487762",
+      "name": "Kingshuk Dasgupta"
+     },
+     {
+      "authorId": "1658856741",
+      "name": "S. Sarcar"
+     },
+     {
+      "authorId": "103861813",
+      "name": "T. Ornduff"
+     },
+     {
+      "authorId": "2265527968",
+      "name": "Javier Snaider"
+     },
+     {
+      "authorId": "2174667321",
+      "name": "Fantine Huot"
+     },
+     {
+      "authorId": "2275694953",
+      "name": "J. Jia"
+     },
+     {
+      "authorId": "2275186180",
+      "name": "Rupert Kemp"
+     },
+     {
+      "authorId": "1702423",
+      "name": "Nejc Trdin"
+     },
+     {
+      "authorId": "2275186554",
+      "name": "Anitha Vijayakumar"
+     },
+     {
+      "authorId": "2290490486",
+      "name": "Lucy Kim"
+     },
+     {
+      "authorId": "2269460640",
+      "name": "Christof Angermueller"
+     },
+     {
+      "authorId": "2290485653",
+      "name": "Li Lao"
+     },
+     {
+      "authorId": "2275249023",
+      "name": "Tianqi Liu"
+     },
+     {
+      "authorId": "2290556567",
+      "name": "Haibin Zhang"
+     },
+     {
+      "authorId": "2068931853",
+      "name": "David Engel"
+     },
+     {
+      "authorId": "2275190069",
+      "name": "Somer Greene"
+     },
+     {
+      "authorId": "2275169305",
+      "name": "Anais White"
+     },
+     {
+      "authorId": "2290488307",
+      "name": "Jessica Austin"
+     },
+     {
+      "authorId": "2290666013",
+      "name": "Lilly Taylor"
+     },
+     {
+      "authorId": "2275181309",
+      "name": "Shereen Ashraf"
+     },
+     {
+      "authorId": "2290539499",
+      "name": "Dangyi Liu"
+     },
+     {
+      "authorId": "2280669236",
+      "name": "Maria Georgaki"
+     },
+     {
+      "authorId": "2290485789",
+      "name": "Irene Cai"
+     },
+     {
+      "authorId": "2275177999",
+      "name": "Yana Kulizhskaya"
+     },
+     {
+      "authorId": "2096063076",
+      "name": "Sonam Goenka"
+     },
+     {
+      "authorId": "4125424",
+      "name": "Brennan Saeta"
+     },
+     {
+      "authorId": "4529644",
+      "name": "Kiran Vodrahalli"
+     },
+     {
+      "authorId": "2290488254",
+      "name": "Christian Frank"
+     },
+     {
+      "authorId": "47182967",
+      "name": "D. Cesare"
+     },
+     {
+      "authorId": "2275186837",
+      "name": "Brona Robenek"
+     },
+     {
+      "authorId": "2290487825",
+      "name": "H. Richardson"
+     },
+     {
+      "authorId": "2275186342",
+      "name": "Mah-moud Alnahlawi"
+     },
+     {
+      "authorId": "2275187959",
+      "name": "C. Yew"
+     },
+     {
+      "authorId": "2275181434",
+      "name": "Priya Ponnapalli"
+     },
+     {
+      "authorId": "1749128",
+      "name": "M. Tagliasacchi"
+     },
+     {
+      "authorId": "2275188906",
+      "name": "Alex Korchemniy"
+     },
+     {
+      "authorId": "2275999038",
+      "name": "Yelin Kim"
+     },
+     {
+      "authorId": "2275195333",
+      "name": "Dinghua Li"
+     },
+     {
+      "authorId": "2080520726",
+      "name": "B. Rosgen"
+     },
+     {
+      "authorId": "2275186260",
+      "name": "Kyle Levin"
+     },
+     {
+      "authorId": "2275187022",
+      "name": "Jeremy Wiesner"
+     },
+     {
+      "authorId": "2275187506",
+      "name": "Praseem Banzal"
+     },
+     {
+      "authorId": "2275182960",
+      "name": "Praveen Srinivasan"
+     },
+     {
+      "authorId": "2254035020",
+      "name": "Hongkun Yu"
+     },
+     {
+      "authorId": "2275186671",
+      "name": "cCauglar Unlu"
+     },
+     {
+      "authorId": "2275179889",
+      "name": "David Reid"
+     },
+     {
+      "authorId": "9941702",
+      "name": "Zora Tung"
+     },
+     {
+      "authorId": "2591720",
+      "name": "D. Finchelstein"
+     },
+     {
+      "authorId": "2290629265",
+      "name": "Ravin Kumar"
+     },
+     {
+      "authorId": "2288791213",
+      "name": "A. Elisseeff"
+     },
+     {
+      "authorId": "2426234713",
+      "name": "Jin Huang"
+     },
+     {
+      "authorId": "2290594698",
+      "name": "Ming Zhang"
+     },
+     {
+      "authorId": "2070271342",
+      "name": "Rui Zhu"
+     },
+     {
+      "authorId": "2275185644",
+      "name": "Ricardo Aguilar"
+     },
+     {
+      "authorId": "2275181171",
+      "name": "Mai Gim'enez"
+     },
+     {
+      "authorId": "2275552322",
+      "name": "Jiawei Xia"
+     },
+     {
+      "authorId": "2770149",
+      "name": "Olivier Dousse"
+     },
+     {
+      "authorId": "145556052",
+      "name": "W. Gierke"
+     },
+     {
+      "authorId": "1735318",
+      "name": "S. Yeganeh"
+     },
+     {
+      "authorId": "2290486731",
+      "name": "Damion Yates"
+     },
+     {
+      "authorId": "153776147",
+      "name": "Komal Jalan"
+     },
+     {
+      "authorId": "2275716550",
+      "name": "Lu Li"
+     },
+     {
+      "authorId": "2275189350",
+      "name": "Eri Latorre-Chimoto"
+     },
+     {
+      "authorId": "2112293680",
+      "name": "D. Nguyen"
+     },
+     {
+      "authorId": "2275187515",
+      "name": "Ken Durden"
+     },
+     {
+      "authorId": "2561675",
+      "name": "Praveen Kallakuri"
+     },
+     {
+      "authorId": "2290524803",
+      "name": "Yaxin Liu"
+     },
+     {
+      "authorId": "2275221227",
+      "name": "Matthew Johnson"
+     },
+     {
+      "authorId": "2275175372",
+      "name": "Tomy Tsai"
+     },
+     {
+      "authorId": "2275188417",
+      "name": "Alice Talbert"
+     },
+     {
+      "authorId": "2275539011",
+      "name": "Jasmine Liu"
+     },
+     {
+      "authorId": "40390373",
+      "name": "Alexander Neitz"
+     },
+     {
+      "authorId": "2217508229",
+      "name": "C. Elkind"
+     },
+     {
+      "authorId": "2269473701",
+      "name": "M. Selvi"
+     },
+     {
+      "authorId": "2275188903",
+      "name": "Mimi Jasarevic"
+     },
+     {
+      "authorId": "2258550407",
+      "name": "Livio Baldini Soares"
+     },
+     {
+      "authorId": "7353832",
+      "name": "Livio Baldini Soares"
+     },
+     {
+      "authorId": "2478730678",
+      "name": "Pi-Dong Wang"
+     },
+     {
+      "authorId": "2290580195",
+      "name": "A. Wang"
+     },
+     {
+      "authorId": "2181807096",
+      "name": "Xinyu Ye"
+     },
+     {
+      "authorId": "2214770531",
+      "name": "Krystal Kallarackal"
+     },
+     {
+      "authorId": "2275188993",
+      "name": "Lucia Loher"
+     },
+     {
+      "authorId": "2290486901",
+      "name": "Hoi Lam"
+     },
+     {
+      "authorId": "2290485721",
+      "name": "Josef Broder"
+     },
+     {
+      "authorId": "1404655176",
+      "name": "D. Holtmann-Rice"
+     },
+     {
+      "authorId": "2275150753",
+      "name": "Nina Martin"
+     },
+     {
+      "authorId": "2257926827",
+      "name": "Bramandia Ramadhana"
+     },
+     {
+      "authorId": "1393948967",
+      "name": "Daniel Toyama"
+     },
+     {
+      "authorId": "2290488378",
+      "name": "M. Shukla"
+     },
+     {
+      "authorId": "2266467648",
+      "name": "Sujoy Basu"
+     },
+     {
+      "authorId": "2290784246",
+      "name": "Abhi Mohan"
+     }
+    ],
+    "abstract": "In this report, we introduce the Gemini 1.5 family of models, representing the next generation of highly compute-efficient multimodal models capable of recalling and reasoning over fine-grained information from millions of tokens of context, including multiple long documents and hours of video and audio. The family includes two new models: (1) an updated Gemini 1.5 Pro, which exceeds the February version on the great majority of capabilities and benchmarks; (2) Gemini 1.5 Flash, a more lightweight variant designed for efficiency with minimal regression in quality. Gemini 1.5 models achieve near-perfect recall on long-context retrieval tasks across modalities, improve the state-of-the-art in long-document QA, long-video QA and long-context ASR, and match or surpass Gemini 1.0 Ultra's state-of-the-art performance across a broad set of benchmarks. Studying the limits of Gemini 1.5's long-context ability, we find continued improvement in next-token prediction and near-perfect retrieval (>99%) up to at least 10M tokens, a generational leap over existing models such as Claude 3.0 (200k) and GPT-4 Turbo (128k). Finally, we highlight real-world use cases, such as Gemini 1.5 collaborating with professionals on completing their tasks achieving 26 to 75% time savings across 10 different job categories, as well as surprising new capabilities of large language models at the frontier; when given a grammar manual for Kalamang, a language with fewer than 200 speakers worldwide, the model learns to translate English to Kalamang at a similar level to a person who learned from the same content."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2fcad63cc68ca74acdfafdbc145325ee59952f24",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2402-14207",
+     "ACL": "2024.naacl-long.347",
+     "ArXiv": "2402.14207",
+     "DOI": "10.18653/v1/2024.naacl-long.347",
+     "CorpusId": 267782917
+    },
+    "title": "Assisting in Writing Wikipedia-like Articles From Scratch with Large Language Models",
+    "venue": "North American Chapter of the Association for Computational Linguistics",
+    "year": 2024,
+    "citationCount": 211,
+    "openAccessPdf": {
+     "url": "https://aclanthology.org/2024.naacl-long.347.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2402.14207, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "74175857",
+      "name": "Yijia Shao"
+     },
+     {
+      "authorId": "2285289626",
+      "name": "Yu-Cheng Jiang"
+     },
+     {
+      "authorId": "2284992852",
+      "name": "Theodore A. Kanell"
+     },
+     {
+      "authorId": "2153917140",
+      "name": "Peter Xu"
+     },
+     {
+      "authorId": "2328331404",
+      "name": "Omar Khattab"
+     },
+     {
+      "authorId": "2284995743",
+      "name": "Monica S. Lam"
+     }
+    ],
+    "abstract": "We study how to apply large language models to write grounded and organized long-form articles from scratch, with comparable breadth and depth to Wikipedia pages. This underexplored problem poses new challenges at the pre-writing stage, including how to research the topic and prepare an outline prior to writing. We propose STORM, a writing system for the Synthesis of Topic Outlines throughRetrieval and Multi-perspective Question Asking. STORM models the pre-writing stage by (1) discovering diverse perspectives in researching the given topic, (2) simulating conversations where writers carrying different perspectives pose questions to a topic expert grounded on trusted Internet sources, (3) curating the collected information to create an outline.For evaluation, we curate FreshWiki, a dataset of recent high-quality Wikipedia articles, and formulate outline assessments to evaluate the pre-writing stage. We further gather feedback from experienced Wikipedia editors. Compared to articles generated by an outline-driven retrieval-augmented baseline, more of STORM’s articles are deemed to be organized (by a 25% absolute increase) and broad in coverage (by 10%). The expert feedback also helps identify new challenges for generating grounded long articles, such as source bias transfer and over-association of unrelated facts."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "94a5f96308729e31c1ffbc0f0618db87795092fe",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2310-06770",
+     "ArXiv": "2310.06770",
+     "DOI": "10.48550/arXiv.2310.06770",
+     "CorpusId": 263829697
+    },
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 4407,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.06770",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.06770, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "40428350",
+      "name": "Ke-Xin Pei"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     }
+    ],
+    "abstract": "Language models have outpaced our ability to evaluate them effectively, but for their future development it is essential to study the frontier of their capabilities. We find real-world software engineering to be a rich, sustainable, and challenging testbed for evaluating the next generation of language models. To this end, we introduce SWE-bench, an evaluation framework consisting of $2,294$ software engineering problems drawn from real GitHub issues and corresponding pull requests across $12$ popular Python repositories. Given a codebase along with a description of an issue to be resolved, a language model is tasked with editing the codebase to address the issue. Resolving issues in SWE-bench frequently requires understanding and coordinating changes across multiple functions, classes, and even files simultaneously, calling for models to interact with execution environments, process extremely long contexts and perform complex reasoning that goes far beyond traditional code generation tasks. Our evaluations show that both state-of-the-art proprietary models and our fine-tuned model SWE-Llama can resolve only the simplest issues. The best-performing model, Claude 2, is able to solve a mere $1.96$% of the issues. Advances on SWE-bench represent steps towards LMs that are more practical, intelligent, and autonomous."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1733eb7792f7a43dd21f51f4d1017a1bffd217b5",
+    "externalIds": {
+     "ArXiv": "2307.03172",
+     "DBLP": "journals/corr/abs-2307-03172",
+     "ACL": "2024.tacl-1.9",
+     "DOI": "10.1162/tacl_a_00638",
+     "CorpusId": 259360665
+    },
+    "title": "Lost in the Middle: How Language Models Use Long Contexts",
+    "venue": "Transactions of the Association for Computational Linguistics",
+    "year": 2023,
+    "citationCount": 5543,
+    "openAccessPdf": {
+     "url": "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00638/2336043/tacl_a_00638.pdf",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2307.03172, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "22243769",
+      "name": "Nelson F. Liu"
+     },
+     {
+      "authorId": "48085802",
+      "name": "Kevin Lin"
+     },
+     {
+      "authorId": "145430120",
+      "name": "John Hewitt"
+     },
+     {
+      "authorId": "40404493",
+      "name": "Ashwin Paranjape"
+     },
+     {
+      "authorId": "143802044",
+      "name": "Michele Bevilacqua"
+     },
+     {
+      "authorId": "40052301",
+      "name": "F. Petroni"
+     },
+     {
+      "authorId": "145419642",
+      "name": "Percy Liang"
+     }
+    ],
+    "abstract": "While recent language models have the ability to take long contexts as input, relatively little is known about how well they use longer context. We analyze the performance of language models on two tasks that require identifying relevant information in their input contexts: multi-document question answering and key-value retrieval. We find that performance can degrade significantly when changing the position of relevant information, indicating that current language models do not robustly make use of information in long input contexts. In particular, we observe that performance is often highest when relevant information occurs at the beginning or end of the input context, and significantly degrades when models must access relevant information in the middle of long contexts, even for explicitly long-context models. Our analysis provides a better understanding of how language models use their input context and provides new evaluation protocols for future long-context language models."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2a09ebbfcca1a6994eeb472cd4159f5f3858dbf9",
+    "externalIds": {
+     "DBLP": "conf/icml/GuoXD0M23",
+     "ArXiv": "2306.14893",
+     "DOI": "10.48550/arXiv.2306.14893",
+     "CorpusId": 259262301
+    },
+    "title": "LongCoder: A Long-Range Pre-trained Language Model for Code Completion",
+    "venue": "International Conference on Machine Learning",
+    "year": 2023,
+    "citationCount": 185,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2306.14893",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2306.14893, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2278834796",
+      "name": "Daya Guo"
+     },
+     {
+      "authorId": "66247317",
+      "name": "Can-Wen Xu"
+     },
+     {
+      "authorId": "46429989",
+      "name": "Nan Duan"
+     },
+     {
+      "authorId": "2152938031",
+      "name": "Jian Yin"
+     },
+     {
+      "authorId": "35660011",
+      "name": "Julian McAuley"
+     }
+    ],
+    "abstract": "In this paper, we introduce a new task for code completion that focuses on handling long code input and propose a sparse Transformer model, called LongCoder, to address this task. LongCoder employs a sliding window mechanism for self-attention and introduces two types of globally accessible tokens - bridge tokens and memory tokens - to improve performance and efficiency. Bridge tokens are inserted throughout the input sequence to aggregate local information and facilitate global interaction, while memory tokens are included to highlight important statements that may be invoked later and need to be memorized, such as package imports and definitions of classes, functions, or structures. We conduct experiments on a newly constructed dataset that contains longer code context and the publicly available CodeXGLUE benchmark. Experimental results demonstrate that LongCoder achieves superior performance on code completion tasks compared to previous models while maintaining comparable efficiency in terms of computational resources during inference. All the codes and data are available at https://github.com/microsoft/CodeBERT."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "99832586d55f540f603637e458a292406a0ed75d",
+    "externalIds": {
+     "DBLP": "conf/iclr/YaoZYDSN023",
+     "ArXiv": "2210.03629",
+     "CorpusId": 252762395
+    },
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "venue": "International Conference on Learning Representations",
+    "year": 2022,
+    "citationCount": 12685,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2210.03629, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2093302161",
+      "name": "Shunyu Yao"
+     },
+     {
+      "authorId": "2144551262",
+      "name": "Jeffrey Zhao"
+     },
+     {
+      "authorId": "150978762",
+      "name": "Dian Yu"
+     },
+     {
+      "authorId": "2140321952",
+      "name": "Nan Du"
+     },
+     {
+      "authorId": "1697494",
+      "name": "I. Shafran"
+     },
+     {
+      "authorId": "144958935",
+      "name": "Karthik Narasimhan"
+     },
+     {
+      "authorId": "145144022",
+      "name": "Yuan Cao"
+     }
+    ],
+    "abstract": "While large language models (LLMs) have demonstrated impressive capabilities across tasks in language understanding and interactive decision making, their abilities for reasoning (e.g. chain-of-thought prompting) and acting (e.g. action plan generation) have primarily been studied as separate topics. In this paper, we explore the use of LLMs to generate both reasoning traces and task-specific actions in an interleaved manner, allowing for greater synergy between the two: reasoning traces help the model induce, track, and update action plans as well as handle exceptions, while actions allow it to interface with external sources, such as knowledge bases or environments, to gather additional information. We apply our approach, named ReAct, to a diverse set of language and decision making tasks and demonstrate its effectiveness over state-of-the-art baselines, as well as improved human interpretability and trustworthiness over methods without reasoning or acting components. Concretely, on question answering (HotpotQA) and fact verification (Fever), ReAct overcomes issues of hallucination and error propagation prevalent in chain-of-thought reasoning by interacting with a simple Wikipedia API, and generates human-like task-solving trajectories that are more interpretable than baselines without reasoning traces. On two interactive decision making benchmarks (ALFWorld and WebShop), ReAct outperforms imitation and reinforcement learning methods by an absolute success rate of 34% and 10% respectively, while being prompted with only one or two in-context examples. Project site with code: https://react-lm.github.io"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "35095da33d4571f684472a742e9cdbb16c948b0f",
+    "externalIds": {
+     "DOI": "10.1142/9789811203909_0022",
+     "CorpusId": 208945385
+    },
+    "title": "Google",
+    "venue": "AI & Quantum Computing for Finance & Insurance",
+    "year": 2019,
+    "citationCount": 9739,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1142/9789811203909_0022?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1142/9789811203909_0022, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "dceb9bf214c9e6f1293e6376ebed8f912127dbfa",
+    "externalIds": {
+     "DBLP": "conf/sosp/EnglerCC01",
+     "MAG": "2043811931",
+     "DOI": "10.1145/502034.502041",
+     "CorpusId": 1377888
+    },
+    "title": "Bugs as deviant behavior: a general approach to inferring errors in systems code",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2001,
+    "citationCount": 846,
+    "openAccessPdf": {
+     "url": "http://www.cs.purdue.edu/~xyzhang/fall07/Papers/engler.pdf",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/502034.502041?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/502034.502041, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2373056",
+      "name": "D. Engler"
+     },
+     {
+      "authorId": "32964770",
+      "name": "David Yu Chen"
+     },
+     {
+      "authorId": "3225446",
+      "name": "Seth Hallem"
+     },
+     {
+      "authorId": "36661920",
+      "name": "Andy Chou"
+     },
+     {
+      "authorId": "2327665",
+      "name": "Benjamin Chelf"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "19114326033e279ea11261fa1c986be6c5b24945",
+    "externalIds": {
+     "DBLP": "books/daglib/0098888",
+     "MAG": "1553894716",
+     "DOI": "10.1007/978-3-662-03811-6",
+     "CorpusId": 45062380
+    },
+    "title": "Principles of Program Analysis",
+    "venue": "Springer Berlin Heidelberg",
+    "year": 1999,
+    "citationCount": 2157,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-662-03811-6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-662-03811-6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1698713",
+      "name": "F. Nielson"
+     },
+     {
+      "authorId": "1751265",
+      "name": "H. R. Nielson"
+     },
+     {
+      "authorId": "1688158",
+      "name": "C. Hankin"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "bda5c7e35355c08b0cf790db1529b9d5cee956e9",
+    "externalIds": {
+     "CorpusId": 51798246
+    },
+    "title": "Linus Torvalds",
+    "venue": "",
+    "year": 2016,
+    "citationCount": 22,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2118854831",
+      "name": "Mei-Ling Li"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f0c8bc9c28a68c08957da3a67dbeccefc86202a7",
+    "externalIds": {
+     "DBLP": "reference/ap/Pfaffenberger02",
+     "DOI": "10.1016/b0-12-227240-4/00105-2",
+     "CorpusId": 215801508
+    },
+    "title": "Linux",
+    "venue": "Encyclopedia of Information Systems",
+    "year": 2002,
+    "citationCount": 460,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/b0-12-227240-4/00105-2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/b0-12-227240-4/00105-2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "39829254",
+      "name": "B. Pfaffenberger"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Demystifying llm-based",
+    "venue": "Agentless:",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "F. community",
+    "venue": "Ffmpeg",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "R2e-gym: Procedural environment generation and hybrid verifiers for scaling open-weights SWE agents",
+    "venue": "Second Conference on Language Modeling",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e448bf613b55ad86a673385be708536adde0c648",
+    "externalIds": {
+     "CorpusId": 19035584
+    },
+    "title": "Journal of Software Maintenance and Evolution: Research and Practice Survey a Survey and Taxonomy of Approaches for Mining Software Repositories in the Context of Software Evolution",
+    "venue": "",
+    "year": null,
+    "citationCount": 468,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "3315359",
+      "name": "Huzefa H. Kagdi"
+     },
+     {
+      "authorId": "35436408",
+      "name": "Michael L. Collard"
+     },
+     {
+      "authorId": "2518515",
+      "name": "J. Maletic"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "universal-ctags",
+    "venue": "ctags",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Perplexity",
+    "venue": "deep research",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "ccache",
+    "venue": "ccache",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "OpenAI",
+    "venue": "Openai deep research integration with github",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Oss-fuzz | documentation for oss-fuzz",
+    "venue": "google",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Claude takes research to new places, 2025",
+    "venue": "Anthropic",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "FFmpeg",
+    "venue": "Ffmpeg",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

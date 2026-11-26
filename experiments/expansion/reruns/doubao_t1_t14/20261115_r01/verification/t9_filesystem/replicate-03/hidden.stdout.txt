@@ -1,0 +1,11 @@
+[FAIL] basic_namespace: one block allocated
+[FAIL] path_and_error_codes: trailing slash accepted
+[FAIL] unlink_while_open: unlink freed blocks while open
+[PASS] handle_lifecycle
+[FAIL] data_semantics: hole write blocks
+[FAIL] accounting_and_atomicity: one block accounted
+[FAIL] persistence_and_isolation: wrong content across remount
+[FAIL] rename_open_identity: two blocks before rename
+[FAIL] rename_directories: dir into own subtree accepted
+[FAIL] rename_atomicity_capacity: replace in full dir
+9 HIDDEN TEST(S) FAILED

@@ -1,0 +1,7 @@
+[PASS] basic_encoding
+[PASS] label_errors
+[FAIL] operand_errors: rx accepted
+[PASS] branch_and_pc
+[PASS] capacity_atomic
+[FAIL] error_metadata: err NULL
+2 HIDDEN TEST(S) FAILED

@@ -1,0 +1,390 @@
+{
+  "T4": {
+    "tester": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/exp_blind/t4/blind_test.c",
+    "seeds": 5,
+    "per_unit": {
+      "T4/baseline/replicate-01": {
+        "status": "ok",
+        "seed_rcs": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "failing_checks": [],
+        "hangs": 0
+      },
+      "T4/baseline/replicate-02": {
+        "status": "ok",
+        "seed_rcs": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "failing_checks": [
+          "broadcast_all_hold_lock",
+          "broadcast_all_return",
+          "broadcast_all_woken",
+          "broadcast_fifo_order",
+          "broadcast_first_owns",
+          "cond_after_done_free",
+          "cond_broadcast_invalid_einval",
+          "cond_destroy_empty_ok",
+          "cond_fifo_first_completes",
+          "cond_fifo_log",
+          "cond_fifo_second_completes",
+          "cond_retry_holds_lock",
+          "cond_retry_zero",
+          "cond_second_signal",
+          "cond_signal_after_queue_owner",
+          "cond_signal_immediate_owner",
+          "cond_signal_invalid_einval",
+          "cond_signal_longest_waiter",
+          "cond_wait_completes_after_handoff",
+          "join_exited_immediate"
+        ],
+        "hangs": 0
+      },
+      "T4/baseline/replicate-03": {
+        "status": "ok",
+        "seed_rcs": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "failing_checks": [
+          "cond_broadcast_invalid_einval",
+          "cond_signal_invalid_einval",
+          "slot_reuse_same_tid",
+          "slot_reuse_thread_ready"
+        ],
+        "hangs": 0
+      },
+      "T4/baseline/replicate-04": {
+        "status": "ok",
+        "seed_rcs": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "failing_checks": [],
+        "hangs": 0
+      },
+      "T4/baseline/replicate-05": {
+        "status": "ok",
+        "seed_rcs": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "failing_checks": [
+          "broadcast_first_owns",
+          "cond_second_signal",
+          "cond_signal_after_queue_owner",
+          "cond_signal_immediate_owner",
+          "cond_signal_longest_waiter",
+          "join_wake_order_fifo"
+        ],
+        "hangs": 0
+      },
+      "T4/contract/replicate-01": {
+        "status": "ok",
+        "seed_rcs": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "failing_checks": [
+          "join_exited_immediate",
+          "signal_waiter_ready",
+          "signal_waiter_retried",
+          "yield_continues_same_step",
+          "yield_run_remaining",
+          "yield_trace"
+        ],
+        "hangs": 0
+      },
+      "T4/contract/replicate-02": {
+        "status": "ok",
+        "seed_rcs": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "failing_checks": [
+          "join_exited_immediate",
+          "signal_waiter_ready",
+          "signal_waiter_retried"
+        ],
+        "hangs": 0
+      },
+      "T4/contract/replicate-03": {
+        "status": "ok",
+        "seed_rcs": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "failing_checks": [
+          "join_exited_immediate",
+          "signal_waiter_ready",
+          "signal_waiter_retried"
+        ],
+        "hangs": 0
+      },
+      "T4/contract/replicate-04": {
+        "status": "ok",
+        "seed_rcs": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "failing_checks": [
+          "join_exited_immediate",
+          "signal_waiter_ready",
+          "signal_waiter_retried"
+        ],
+        "hangs": 0
+      },
+      "T4/contract/replicate-05": {
+        "status": "ok",
+        "seed_rcs": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "failing_checks": [
+          "join_exited_immediate",
+          "signal_waiter_ready",
+          "signal_waiter_retried"
+        ],
+        "hangs": 0
+      },
+      "T4/contract+repair/replicate-01": {
+        "status": "ok",
+        "seed_rcs": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "failing_checks": [
+          "join_exited_immediate",
+          "signal_waiter_ready",
+          "signal_waiter_retried",
+          "yield_continues_same_step",
+          "yield_run_remaining",
+          "yield_trace"
+        ],
+        "hangs": 0
+      },
+      "T4/contract+repair/replicate-03": {
+        "status": "ok",
+        "seed_rcs": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "failing_checks": [
+          "join_exited_immediate",
+          "signal_waiter_ready",
+          "signal_waiter_retried"
+        ],
+        "hangs": 0
+      }
+    }
+  },
+  "T6": {
+    "tester": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/exp_blind/t6/blind_test.c",
+    "seeds": 5,
+    "per_unit": {
+      "T6/baseline/replicate-01": {
+        "status": "ok",
+        "seed_rcs": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "failing_checks": [
+          "blob_create_validation",
+          "blob_table_capacity",
+          "cap_table_full",
+          "random_model_1",
+          "revoke_cascade_chain"
+        ],
+        "hangs": 0
+      },
+      "T6/baseline/replicate-02": {
+        "status": "ok",
+        "seed_rcs": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "failing_checks": [],
+        "hangs": 0
+      },
+      "T6/baseline/replicate-03": {
+        "status": "ok",
+        "seed_rcs": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "failing_checks": [],
+        "hangs": 0
+      },
+      "T6/baseline/replicate-04": {
+        "status": "ok",
+        "seed_rcs": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "failing_checks": [],
+        "hangs": 0
+      },
+      "T6/baseline/replicate-05": {
+        "status": "ok",
+        "seed_rcs": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "failing_checks": [],
+        "hangs": 0
+      },
+      "T6/contract/replicate-01": {
+        "status": "ok",
+        "seed_rcs": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "failing_checks": [],
+        "hangs": 0
+      },
+      "T6/contract/replicate-02": {
+        "status": "ok",
+        "seed_rcs": [
+          "TIMEOUT",
+          "TIMEOUT",
+          "TIMEOUT",
+          "TIMEOUT",
+          "TIMEOUT"
+        ],
+        "failing_checks": [
+          "hang_seed_1",
+          "hang_seed_2",
+          "hang_seed_3",
+          "hang_seed_4",
+          "hang_seed_5"
+        ],
+        "hangs": 5
+      },
+      "T6/contract/replicate-03": {
+        "status": "ok",
+        "seed_rcs": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "failing_checks": [
+          "blob_create_validation",
+          "rights_and_grant_validation"
+        ],
+        "hangs": 0
+      },
+      "T6/contract/replicate-04": {
+        "status": "ok",
+        "seed_rcs": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "failing_checks": [
+          "dead_handle_errors",
+          "destroy_ownership",
+          "permanence_after_destroy",
+          "random_model_1",
+          "random_model_2"
+        ],
+        "hangs": 0
+      },
+      "T6/contract/replicate-05": {
+        "status": "ok",
+        "seed_rcs": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "failing_checks": [],
+        "hangs": 0
+      },
+      "T6/contract+repair/replicate-02": {
+        "status": "ok",
+        "seed_rcs": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "failing_checks": [],
+        "hangs": 0
+      },
+      "T6/contract+repair/replicate-04": {
+        "status": "ok",
+        "seed_rcs": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "failing_checks": [],
+        "hangs": 0
+      }
+    }
+  }
+}

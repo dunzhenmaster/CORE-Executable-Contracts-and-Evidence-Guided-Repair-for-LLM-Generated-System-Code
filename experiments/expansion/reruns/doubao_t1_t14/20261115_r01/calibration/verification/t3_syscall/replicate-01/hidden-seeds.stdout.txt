@@ -1,0 +1,199 @@
+===== seed 1 (exit 0) =====
+--- rng seed 1 ---
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 2 (exit 0) =====
+--- rng seed 2 ---
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 3 (exit 0) =====
+--- rng seed 3 ---
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 4 (exit 0) =====
+--- rng seed 4 ---
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 5 (exit 0) =====
+--- rng seed 5 ---
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 6 (exit 0) =====
+--- rng seed 6 ---
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 7 (exit 0) =====
+--- rng seed 7 ---
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 8 (exit 0) =====
+--- rng seed 8 ---
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 9 (exit 0) =====
+--- rng seed 9 ---
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 10 (exit 0) =====
+--- rng seed 10 ---
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 11 (exit 0) =====
+--- rng seed 11 ---
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 12 (exit 0) =====
+--- rng seed 12 ---
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 13 (exit 0) =====
+--- rng seed 13 ---
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 14 (exit 0) =====
+--- rng seed 14 ---
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 15 (exit 0) =====
+--- rng seed 15 ---
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 16 (exit 0) =====
+--- rng seed 16 ---
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 17 (exit 0) =====
+--- rng seed 17 ---
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 18 (exit 0) =====
+--- rng seed 18 ---
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 19 (exit 0) =====
+--- rng seed 19 ---
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 20 (exit 0) =====
+--- rng seed 20 ---
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED

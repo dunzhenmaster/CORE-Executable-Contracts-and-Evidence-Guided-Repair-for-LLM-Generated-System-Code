@@ -1,0 +1,30 @@
+AUDIT_FAIL align_valid: aligned_alloc returned NULL
+[FAIL] align_valid
+[PASS] align_invalid_pow2
+[PASS] align_invalid_word
+AUDIT_FAIL zero_malloc: malloc(0) must be NULL
+[FAIL] zero_malloc
+AUDIT_FAIL zero_realloc: realloc(NULL,0) must be NULL
+[FAIL] zero_realloc
+[PASS] free_null
+[PASS] realloc_null
+AUDIT_FAIL realloc_preserve: aligned_alloc failed
+[FAIL] realloc_preserve
+AUDIT_FAIL realloc_atomic: aligned_alloc failed
+[FAIL] realloc_atomic
+AUDIT_FAIL coalesce_orders: no coalesce when freeing b then c
+[FAIL] coalesce_orders
+AUDIT_FAIL coalesce_aligned: aligned allocations failed
+[FAIL] coalesce_aligned
+[PASS] oom_canary
+[PASS] init_reset
+[FAIL] random_1001: signal 11
+AUDIT_FAIL random_1002: overlapping usable ranges
+[FAIL] random_1002
+AUDIT_FAIL random_1003: live block content corrupted
+[FAIL] random_1003
+AUDIT_FAIL random_1007: overlapping usable ranges
+[FAIL] random_1007
+[FAIL] random_1009: signal 11
+12 AUDIT TEST(S) FAILED
+

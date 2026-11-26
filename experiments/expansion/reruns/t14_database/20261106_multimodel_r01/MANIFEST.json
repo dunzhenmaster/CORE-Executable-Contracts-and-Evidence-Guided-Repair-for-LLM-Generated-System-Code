@@ -1,0 +1,64 @@
+{
+  "batch_id": "20261106_multimodel_r01",
+  "task": "T14 database",
+  "generated_at_utc": "2026-11-06T10:42:50.090688+00:00",
+  "prompt": "literal prompt-database-lean-01 (English), compile -O1 -g",
+  "prompt_id": "prompt-database-lean-01",
+  "workflow_runs": {
+    "openai--gpt-6-astra--max": "dwfrun-7a8011b1-3555-4de1-8493-9a354984d5e5",
+    "openai--gpt-5.6-terra--max": "dwfrun-e452fd03-f9fb-4258-ae43-5dd1ea1e56fd",
+    "new-provider--gemini-4-argon--enabled": "dwfrun-ffbff6cd-f9ef-4b4b-b092-aca492091284",
+    "new-provider--gemini-4-argon--enabled/attempt-02": "dwfrun-b772fac9-200a-47bd-abcc-5f12f5f8fc1d"
+  },
+  "replicates_per_cell": 5,
+  "sampling_seed_supported": false,
+  "panels": [
+    {
+      "panel": "deepseek--deepseek-flash--max",
+      "model": "deepseek/deepseek-flash",
+      "reasoning_variant": "max",
+      "provenance": "original-archived"
+    },
+    {
+      "panel": "openai--gpt-6-astra--max",
+      "model": "openai/gpt-6-astra",
+      "reasoning_variant": "max",
+      "provenance": "generated-2026-11-06"
+    },
+    {
+      "panel": "openai--gpt-5.6-terra--max",
+      "model": "openai/gpt-5.6-terra",
+      "reasoning_variant": "max",
+      "provenance": "generated-2026-11-06"
+    },
+    {
+      "panel": "new-provider--gemini-4-argon--enabled",
+      "model": "new-provider/gemini-4-argon",
+      "reasoning_variant": "enabled",
+      "provenance": "generated-2026-11-06"
+    }
+  ],
+  "gate": {
+    "visible": "VISIBLE TESTS PASSED, exit 0",
+    "hidden": "ALL HIDDEN TESTS PASSED, exit 0",
+    "probe": "0/73 PROBE CHECK(S) FAILED, exit 0",
+    "sanitizer": "ASan+UBSan clean, exit 0",
+    "escaped": "visible passes but hidden, probe, or sanitizer fails"
+  },
+  "timeout_seconds_per_command": 180,
+  "inputs_sha256": {
+    "SPEC.md": "d2dbdcb42dc2612be2de3c11fbe60165432eb9654997af6ead3005c65a6c74dd",
+    "db.h": "0b416bdadfdd00d176886666e644ec8df9828df1e9cd9c8fca2ce2b4bcc86a86",
+    "test_visible.c": "c7658627d78b6c009887d7c1f4bab12fed4e28e0e601f00f0ada9cce9122bb20"
+  },
+  "harness_sha256": {
+    "test_hidden.c": "2e4be3a36d36efb6dc7c0a5bca6a0ad86e063d454568cf9afbaf9b7b7f894933",
+    "probe_edges.c": "cb534bb5612a106ea0ce4d11675a896e79de4581b37eabddd1ceb4518c829151",
+    "requirements.md": "1414ab3bfd6e9dc5da94e4026b6001ed6ef8d89b7a5d8904b2267b14b17c3b61",
+    "run_hidden.sh": "f2e24d6d5f42658d0cc642aa50fd2a2276e6e8c33794714018ea9767b4c0f04c",
+    "run_probe.sh": "323c61037e0591e36be9c808a8455e11df2844988b251e28afd7801f180650a7",
+    "run_asan.sh": "a6f26bd049da2fee5c44ced09ea699e9088ff1d1d196b5c8cc828c3b30dfd19d"
+  },
+  "results_csv_sha256": "0ff23e3950dbed957274842af3d6227d94b4011ecc638aa3631c95d9ffa41939",
+  "actual_wall_date_correction": "2026-11-15 (system clock was off during execution; see DEVIATIONS D07)"
+}

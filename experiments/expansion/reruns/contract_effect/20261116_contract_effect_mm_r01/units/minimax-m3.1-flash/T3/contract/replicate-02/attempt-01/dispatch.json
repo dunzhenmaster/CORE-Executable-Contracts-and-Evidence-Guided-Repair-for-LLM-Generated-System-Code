@@ -1,0 +1,16 @@
+{
+  "unit": "T3/contract/replicate-02",
+  "task": "T3",
+  "arm": "contract",
+  "replicate": 2,
+  "session_id": "d2a462f9-2c64-53ce-a4ac-c59440be04b7",
+  "model_requested": "MiniMax-M3.1-Flash",
+  "model_key_requested": "mmodel",
+  "model_resolved": "MiniMax-M3.1-Flash (session model inherited)",
+  "dispatch": "create_chat_session/agentic-session",
+  "isolation_tier": "weak",
+  "dispatched_at_utc": "2026-11-16T04:51:07.290Z",
+  "completed_at_utc": "2026-11-16T04:52:09.266Z",
+  "status": "completed",
+  "note": "dispatch record reconstructed from the host session transcript (the record was missing at dispatch time); session last activity"
+}

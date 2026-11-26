@@ -1,0 +1,4331 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.17722, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "KernelDiag: Agent-Based Root Cause Diagnosis for Kernel Crashes",
+  "authors": [
+   {
+    "authorId": "91913059",
+    "name": "Weijing Wang"
+   },
+   {
+    "authorId": "2140079210",
+    "name": "Zan Wang"
+   },
+   {
+    "authorId": "2315096340",
+    "name": "Dong Wang"
+   },
+   {
+    "authorId": "2042789614",
+    "name": "Hai-Chi Wang"
+   },
+   {
+    "authorId": "123878903",
+    "name": "Jun-Jie Chen"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "4a54075ee52fca7c372e2ba0b2b7eef73bc32e4d",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2511-00517",
+     "ArXiv": "2511.00517",
+     "DOI": "10.1145/3817606",
+     "CorpusId": 282739958
+    },
+    "title": "Issue-Oriented Agent-Based Framework for Automated Review Comment Generation",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2025,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2511.00517",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.00517, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2223145054",
+      "name": "Shuochuan Li"
+     },
+     {
+      "authorId": "2315096340",
+      "name": "Dong Wang"
+     },
+     {
+      "authorId": "2352093",
+      "name": "Patanamon Thongtanunam"
+     },
+     {
+      "authorId": "2140079210",
+      "name": "Zan Wang"
+     },
+     {
+      "authorId": "2389327573",
+      "name": "Jiuqiao Yu"
+     },
+     {
+      "authorId": "123878903",
+      "name": "Jun-Jie Chen"
+     }
+    ],
+    "abstract": "Code review (CR) is a crucial practice for ensuring software quality. Various automated review comment generation techniques have been proposed to streamline the labor-intensive process. However, existing approaches heavily rely on a single model to identify various issues within the code, limiting the model’s ability to handle the diverse, issue-specific nature of code changes and leading to non-informative comments, especially in complex scenarios such as bug fixes. To address these limitations, we propose RevAgent, a novel agent-based issue-oriented framework, decomposes the task into three stages: (1) Generation Stage, where five category-specific commentator agents analyze code changes from distinct issue perspectives and generate candidate comments; (2) Discrimination Stage, where a critic agent selects the most appropriate issue-comment pair; and (3) Training Stage, where all agents are fine-tuned on curated, category-specific data to enhance task specialization. Evaluation results show that RevAgent significantly outperforms state-of-the-art PLM- and LLM-based baselines, with improvements of 12.90%, 10.87%, 6.32%, and 8.57% on BLEU, ROUGE-L, METEOR, and SBERT, respectively. It also achieves relatively higher accuracy in issue-category identification, particularly for challenging scenarios. Human evaluations further validate the practicality of RevAgent in generating accurate, readable, and context-aware review comments. Moreover, RevAgent delivers a favorable trade-off between performance and efficiency."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9b5281075d812bd39887c18a50ddcb1a77f3b1f0",
+    "externalIds": {
+     "DBLP": "journals/tosem/ShuWMBK26",
+     "DOI": "10.1145/3759915",
+     "CorpusId": 280807203
+    },
+    "title": "An Empirical Study on Language Models for Generating Log Statements in Test Code",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2025,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3759915?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3759915, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2314832975",
+      "name": "Honglin Shu"
+     },
+     {
+      "authorId": "2282501282",
+      "name": "Dong Wang"
+     },
+     {
+      "authorId": "2079107343",
+      "name": "A. Mastropaolo"
+     },
+     {
+      "authorId": "2323370116",
+      "name": "Gabriele Bavota"
+     },
+     {
+      "authorId": "2314832312",
+      "name": "Yasutaka Kamei"
+     }
+    ],
+    "abstract": "Log statements play a critical role in modern software development, capturing essential run-time information necessary for software maintenance. Recently, new techniques have been developed to automate logging activities, allowing log statements to be injected into code by identifying specific code locations, selecting the appropriate log level, and generating meaningful log messages that describe the behavior being logged. Although automated logging in production code has attracted significant attention, little focus has been given to the injection of logs in test code. To fill this gap, we conduct an empirical study on 5,206,759 Java test methods collected from 6,405 GitHub projects to explore and disclose the effectiveness and limitations of Pre-Trained Language Models (PLMs) and Large Language Models (LLMs) for generating and injecting test log statements. Our findings demonstrate that general-purpose LLMs like GPT-3.5-Turbo, when properly instructed to inject logging statements in test methods, performs comparably to the best-performing PLMs on predicting log level. Additionally, GPT-3.5-Turbo substantially outperforms the best in PLMs on predicting log position, with a 33.97% improvement while also achieving superior performance in predicting log messages in terms of BLEU and ROUGE. This work takes the first step toward evaluating the capability of PLMs and LLMs to generate test log statement. To facilitate future research, we have open sourced all data and source code used in this work."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d712280b0d51ff648eb2091c619bc55a2e1164fa",
+    "externalIds": {
+     "DBLP": "journals/pacmse/XiaDDZ25",
+     "DOI": "10.1145/3715754",
+     "CorpusId": 277850376
+    },
+    "title": "Demystifying LLM-Based Software Engineering Agents",
+    "venue": "Proc. ACM Softw. Eng.",
+    "year": 2025,
+    "citationCount": 356,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3715754",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3715754?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3715754, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145349987",
+      "name": "Chun Xia"
+     },
+     {
+      "authorId": "2156356240",
+      "name": "Yin-Lin Deng"
+     },
+     {
+      "authorId": "2309178028",
+      "name": "S. Dunn"
+     },
+     {
+      "authorId": "2237429253",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Recent advancements in large language models (LLMs) have significantly advanced the automation of software development tasks, including code synthesis, program repair, and test generation. More recently, researchers and industry practitioners have developed various autonomous LLM agents to perform end-to-end software development tasks. These agents are equipped with the ability to use tools, run commands, observe feedback from the environment, and plan for future actions. However, the complexity of these agent-based approaches, together with the limited abilities of current LLMs, raises the following question: Do we really have to employ complex autonomous software agents? To attempt to answer this question, we build Agentless – an agentless approach to automatically resolve software development issues. Compared to the verbose and complex setup of agent-based approaches, Agentless employs a simplistic three-phase process of localization, repair, and patch validation, without letting the LLM decide future actions or operate with complex tools. Our results on the popular SWE-bench Lite benchmark show that surprisingly the simplistic Agentless is able to achieve both the highest performance (32.00%, 96 correct fixes) and low cost ($0.70) compared with all existing open-source software agents at the time of paper submission! Agentless also achieves more than 50% solve rate when using Claude 3.5 Sonnet on the new SWE-bench Verified benchmark. In fact, Agentless has already been adopted by OpenAI as the go-to approach to showcase the real-world coding performance of both GPT-4o and the new o1 models; more recently, Agentless has also been used by DeepSeek to evaluate their newest DeepSeek V3 and R1 models. Furthermore, we manually classified the problems in SWE-bench Lite and found problems with exact ground truth patches or insufficient/misleading issue descriptions. As such, we construct SWE-bench Lite-S by excluding such problematic issues to perform more rigorous evaluation and comparison. Our work highlights the currently overlooked potential of a simplistic, cost-effective technique in autonomous software development. We hope Agentless will help reset the baseline, starting point, and horizon for autonomous software agents, and inspire future work along this crucial direction. We have open-sourced Agentless at: https://github.com/OpenAutoCoder/Agentless"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "16dfb6f7e66f47f63a1e203d4c2e99adaca31f62",
+    "externalIds": {
+     "DBLP": "conf/acl/ZhouHHWWWPL26",
+     "ArXiv": "2505.19489",
+     "DOI": "10.18653/v1/2026.acl-long.862",
+     "CorpusId": 278905823
+    },
+    "title": "Taming System Complexity: Demystifying Software Engineering Agents in Diagnosing Linux Kernel Faults",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2025,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "https://aclanthology.org/2026.acl-long.862.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.19489, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2296659524",
+      "name": "Zhen-Hao Zhou"
+     },
+     {
+      "authorId": "2298400388",
+      "name": "Zhuo-Cheng Huang"
+     },
+     {
+      "authorId": "2510267152",
+      "name": "Yi-Ke He"
+     },
+     {
+      "authorId": "2348700362",
+      "name": "Chong Wang"
+     },
+     {
+      "authorId": "2363490068",
+      "name": "Jia-Jun Wang"
+     },
+     {
+      "authorId": "1390683122",
+      "name": "Yi-Jian Wu"
+     },
+     {
+      "authorId": "2326640942",
+      "name": "Xin Peng"
+     },
+     {
+      "authorId": "2265400203",
+      "name": "Yiling Lou"
+     }
+    ],
+    "abstract": "The Linux kernel is a critical system, serving as the foundation for numerous systems. Bugs in the Linux kernel can cause serious consequences, affecting billions of users. Fault localization (FL), which aims at identifying the buggy code elements in software, plays an essential role in software quality assurance. While recent LLM agents have achieved promising accuracy in FL on recent benchmarks like SWE-bench, it remains unclear how well these methods perform in the Linux kernel, where FL is much more challenging due to the large-scale code base, limited observability, and diverse impact factors. In this paper, we introduce LinuxFLBench, a FL benchmark constructed from real-world Linux kernel bugs. We conduct an empirical study to assess the performance of state-of-the-art LLM agents on the Linux kernel. Our initial results reveal that existing agents struggle with this task, achieving a best top-1 accuracy of only 41.6% at file level. To address this challenge, we propose LinuxFL$^+$, an enhancement framework designed to improve FL effectiveness of LLM agents for the Linux kernel. LinuxFL$^+$ substantially improves the FL accuracy of all studied agents (e.g., 7.2% - 11.2% accuracy increase) with minimal costs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f1f232b3a11b7fe7d3dd73e66be528614aa5361e",
+    "externalIds": {
+     "DBLP": "journals/ase/WangYWDZCW25",
+     "DOI": "10.1007/s10515-025-00522-8",
+     "CorpusId": 278623229
+    },
+    "title": "An empirical study of test case prioritization on the Linux Kernel",
+    "venue": "International Conference on Automated Software Engineering",
+    "year": 2025,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10515-025-00522-8?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10515-025-00522-8, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2042789614",
+      "name": "Hai-Chi Wang"
+     },
+     {
+      "authorId": "2805420",
+      "name": "Rui-Guo Yu"
+     },
+     {
+      "authorId": "2315096340",
+      "name": "Dong Wang"
+     },
+     {
+      "authorId": "2358781554",
+      "name": "Yiheng Du"
+     },
+     {
+      "authorId": "2340968",
+      "name": "Ying-Quan Zhao"
+     },
+     {
+      "authorId": "123878903",
+      "name": "Jun-Jie Chen"
+     },
+     {
+      "authorId": "2140079210",
+      "name": "Zan Wang"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f1ca7a5c7fcea6e9c7e4207d39e9c0be9515ad19",
+    "externalIds": {
+     "DBLP": "conf/icassp/ZhangJJWL025",
+     "DOI": "10.1109/ICASSP49660.2025.10888670",
+     "CorpusId": 276975213
+    },
+    "title": "ScalaLog: Scalable Log-Based Failure Diagnosis Using LLM",
+    "venue": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+    "year": 2025,
+    "citationCount": 36,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICASSP49660.2025.10888670?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICASSP49660.2025.10888670, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2306121651",
+      "name": "Lingzhe Zhang"
+     },
+     {
+      "authorId": "2242950960",
+      "name": "Tong Jia"
+     },
+     {
+      "authorId": "2305360009",
+      "name": "Mengxi Jia"
+     },
+     {
+      "authorId": "2156705217",
+      "name": "Yi-Fan Wu"
+     },
+     {
+      "authorId": "2305457095",
+      "name": "Hongyi Liu"
+     },
+     {
+      "authorId": "2243918738",
+      "name": "Ying Li"
+     }
+    ],
+    "abstract": "As Industrial Internet of Things (IIoT) software systems become increasingly complex, precise failure diagnosis has become both essential and challenging. Current log-based failure diagnosis methods lack scalability for different failure types. In IIoT software systems, the number of failure types is constantly growing, and retraining the model each time a new failure type is introduced is highly resource-intensive. Additionally, traditional log-based failure diagnosis models often require log parsing as a preliminary step, which can also be resource-consuming. To address these challenges, we propose a scalable log-based failure diagnosis method named ScalaLog. ScalaLog builds on RAG by utilizing LLM-based summarization to extract key log information, applying sample augmentation to increase the number of samples, and using CoT prompts to guide the LLM in failure diagnosis. Experiments on various public and real-world datasets demonstrate that ScalaLog significantly enhances failure diagnosis accuracy without the need for training or log parsing."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "96a9742a5eea8e1c42e3c2cf811286a45e426d2d",
+    "externalIds": {
+     "ArXiv": "2503.23051",
+     "DBLP": "conf/icse/0003W0JCYL25",
+     "DOI": "10.1109/ICSE55347.2025.00234",
+     "CorpusId": 277452340
+    },
+    "title": "COCA: Generative Root Cause Analysis for Distributed Systems with Code Knowledge",
+    "venue": "International Conference on Software Engineering",
+    "year": 2025,
+    "citationCount": 32,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2503.23051",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.23051, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2253862322",
+      "name": "Yi-Chen Li"
+     },
+     {
+      "authorId": "2353092768",
+      "name": "Yulun Wu"
+     },
+     {
+      "authorId": "2238920811",
+      "name": "Jinyang Liu"
+     },
+     {
+      "authorId": "2143104391",
+      "name": "Zhihan Jiang"
+     },
+     {
+      "authorId": "9220842",
+      "name": "Zhuangbin Chen"
+     },
+     {
+      "authorId": "2354348219",
+      "name": "Guang-Ba Yu"
+     },
+     {
+      "authorId": "145609003",
+      "name": "M. Lyu"
+     }
+    ],
+    "abstract": "Runtime failures are commonplace in modern distributed systems. When such issues arise, users often turn to platforms such as Github or JIRA to report them and request assistance. Automatically identifying the root cause of these failures is critical for ensuring high reliability and availability. However, prevailing automatic root cause analysis (RCA) approaches rely significantly on comprehensive runtime monitoring data, which is often not fully available in issue platforms. Recent methods leverage large language models (LLMs) to analyze issue reports, but their effectiveness is limited by incomplete or ambiguous user-provided information. To obtain more accurate and comprehensive RCA results, the core idea of this work is to extract additional diagnostic clues from code to supplement data-limited issue reports. Specifically, we propose COCA, a code knowledge enhanced root cause analysis approach for issue reports. Based on the data within issue reports, COCA intelligently extracts relevant code snippets and reconstructs execution paths, providing a comprehensive execution context for further RCA. Subsequently, COCA constructs a prompt combining historical issue reports along with profiled code knowledge, enabling the LLMs to generate detailed root cause summaries and localize responsible components. Our evaluation on datasets from five real-world distributed systems demonstrates that COCA significantly outperforms existing methods, achieving a $\\mathbf{2 8. 3 \\%}$ improvement in root cause localization and a 22.0 % improvement in root cause summarization. Furthermore, COCA's performance consistency across various LLMs underscores its robust generalizability."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ab1b9cc9b74292abbd932c51e5af2c7051c602d0",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2503-20263",
+     "ArXiv": "2503.20263",
+     "DOI": "10.1145/3696630.3728531",
+     "CorpusId": 277321642
+    },
+    "title": "L4: Diagnosing Large-scale LLM Training Failures via Automated Log Analysis",
+    "venue": "SIGSOFT FSE Companion",
+    "year": 2025,
+    "citationCount": 37,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2503.20263",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.20263, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2143104391",
+      "name": "Zhihan Jiang"
+     },
+     {
+      "authorId": "2254040845",
+      "name": "Jun-Jie Huang"
+     },
+     {
+      "authorId": "2354348219",
+      "name": "Guang-Ba Yu"
+     },
+     {
+      "authorId": "9220842",
+      "name": "Zhuangbin Chen"
+     },
+     {
+      "authorId": "2253862322",
+      "name": "Yi-Chen Li"
+     },
+     {
+      "authorId": "2222967440",
+      "name": "Ren-Yi Zhong"
+     },
+     {
+      "authorId": "2219751380",
+      "name": "Cong Feng"
+     },
+     {
+      "authorId": "2237113389",
+      "name": "Yongqiang Yang"
+     },
+     {
+      "authorId": "10686906",
+      "name": "Zengyin Yang"
+     },
+     {
+      "authorId": "145609003",
+      "name": "M. Lyu"
+     }
+    ],
+    "abstract": "As Large Language Models (LLMs) show their capabilities across various applications, training customized LLMs has become essential for modern enterprises. However, due to the complexity of LLM training, which requires massive computational resources and extensive training time, failures are inevitable during the training process. These failures result in considerable waste of resource and time, highlighting the critical need for effective and efficient failure diagnosis to reduce the cost of LLM training. In this paper, we present the first empirical study on the failure reports of 428 LLM training failures in our production Platform-X between May 2023 and April 2024. Our study reveals that hardware and user faults are the predominant root causes, and current diagnosis processes rely heavily on training logs. Unfortunately, existing log-based diagnostic methods fall short in handling LLM training logs. Considering the unique features of LLM training, we identify three distinct patterns of LLM training logs: cross-job, spatial, and temporal patterns. We then introduce our Log-based Large-scale LLM training failure diagnosis framework, L4, which can automatically extract failure-indicating information (i.e., log events, nodes, stages, and iterations) from extensive training logs, thereby reducing manual effort and facilitating failure recovery. Experimental results on real-world datasets show that L4 outperforms existing approaches in identifying failure-indicating logs and localizing faulty nodes. Furthermore, L4 has been applied in Platform-X and demonstrated its effectiveness in enabling accurate and efficient failure diagnosis."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "97b2ba5dc2e90b45a8d8a0aa9f3ec200fbf4e668",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2503-09089",
+     "ArXiv": "2503.09089",
+     "DOI": "10.48550/arXiv.2503.09089",
+     "CorpusId": 276937964
+    },
+    "title": "LocAgent: Graph-Guided LLM Agents for Code Localization",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2025,
+    "citationCount": 125,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.09089, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2223913607",
+      "name": "Zhaoling Chen"
+     },
+     {
+      "authorId": "2284051144",
+      "name": "Xiang-Ru Tang"
+     },
+     {
+      "authorId": "2266201919",
+      "name": "Gangda Deng"
+     },
+     {
+      "authorId": "2408941235",
+      "name": "Fang Wu"
+     },
+     {
+      "authorId": "2349736952",
+      "name": "Jialong Wu"
+     },
+     {
+      "authorId": "2349738306",
+      "name": "Zhiwei Jiang"
+     },
+     {
+      "authorId": "2349640766",
+      "name": "Viktor K. Prasanna"
+     },
+     {
+      "authorId": "2266838179",
+      "name": "Arman Cohan"
+     },
+     {
+      "authorId": "2349629533",
+      "name": "Xing-Yao Wang"
+     }
+    ],
+    "abstract": "Code localization--identifying precisely where in a codebase changes need to be made--is a fundamental yet challenging task in software maintenance. Existing approaches struggle to efficiently navigate complex codebases when identifying relevant code sections. The challenge lies in bridging natural language problem descriptions with the appropriate code elements, often requiring reasoning across hierarchical structures and multiple dependencies. We introduce LocAgent, a framework that addresses code localization through graph-based representation. By parsing codebases into directed heterogeneous graphs, LocAgent creates a lightweight representation that captures code structures (files, classes, functions) and their dependencies (imports, invocations, inheritance), enabling LLM agents to effectively search and locate relevant entities through powerful multi-hop reasoning. Experimental results on real-world benchmarks demonstrate that our approach significantly enhances accuracy in code localization. Notably, our method with the fine-tuned Qwen-2.5-Coder-Instruct-32B model achieves comparable results to SOTA proprietary models at greatly reduced cost (approximately 86% reduction), reaching up to 92.7% accuracy on file-level localization while improving downstream GitHub issue resolution success rates by 12% for multiple attempts (Pass@10). Our code is available at https://github.com/gersteinlab/LocAgent."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a7f1ff66bd58da658204e77d0a64eb6be12aeffc",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2501-15134",
+     "ArXiv": "2501.15134",
+     "DOI": "10.1145/3696630.3728552",
+     "CorpusId": 275921663
+    },
+    "title": "BitsAI-CR: Automated Code Review via LLM in Practice",
+    "venue": "SIGSOFT FSE Companion",
+    "year": 2025,
+    "citationCount": 51,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3696630.3728552",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2501.15134, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2343062251",
+      "name": "Tao Sun"
+     },
+     {
+      "authorId": "2342640639",
+      "name": "Jian Xu"
+     },
+     {
+      "authorId": "2342458071",
+      "name": "Yuanpeng Li"
+     },
+     {
+      "authorId": "2333570037",
+      "name": "Zhao-Dong Yan"
+     },
+     {
+      "authorId": "2342458484",
+      "name": "Ge Zhang"
+     },
+     {
+      "authorId": "2343703396",
+      "name": "Lintao Xie"
+     },
+     {
+      "authorId": "2342414542",
+      "name": "Lu Geng"
+     },
+     {
+      "authorId": "2339103686",
+      "name": "Zheng Wang"
+     },
+     {
+      "authorId": "2342625686",
+      "name": "Yueyan Chen"
+     },
+     {
+      "authorId": "2352081929",
+      "name": "Qin Lin"
+     },
+     {
+      "authorId": "2342413994",
+      "name": "Wenbo Duan"
+     },
+     {
+      "authorId": "2155086",
+      "name": "Kaixin Sui"
+     },
+     {
+      "authorId": "2373581861",
+      "name": "Yuanshuo Zhu"
+     }
+    ],
+    "abstract": "Code review remains a critical yet resource-intensive process in software development, particularly challenging in large-scale industrial environments. While Large Language Models (LLMs) show promise for automating code review, existing solutions face significant limitations in precision and practicality. This paper presents BitsAI-CR, an innovative framework that enhances code review through a two-stage approach combining RuleChecker for initial issue detection and ReviewFilter for precision verification. The system is built upon a comprehensive taxonomy of review rules and implements a data flywheel mechanism that enables continuous performance improvement through structured feedback and evaluation metrics. Our approach introduces an Outdated Rate metric that can reflect developers' actual adoption of review comments, enabling automated evaluation and systematic optimization at scale. Empirical evaluation demonstrates BitsAI-CR's effectiveness, achieving 75.0% precision in review comment generation. For the Go language which has predominant usage at ByteDance, we maintain an Outdated Rate of 26.7%. The system has been successfully deployed at ByteDance, serving over 12,000 Weekly Active Users (WAU). Our work provides valuable insights into the practical application of automated code review and offers a blueprint for organizations seeking to implement automated code reviews at scale."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2971eba254b03c06b33b40f4bf9364165212d88c",
+    "externalIds": {
+     "ArXiv": "2501.05176",
+     "DBLP": "journals/corr/abs-2501-05176",
+     "DOI": "10.48550/arXiv.2501.05176",
+     "CorpusId": 275405506
+    },
+    "title": "Deep Assessment of Code Review Generation Approaches: Beyond Lexical Similarity",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2501.05176, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2117865146",
+      "name": "Yan-Jie Jiang"
+     },
+     {
+      "authorId": "2289515052",
+      "name": "Hui Liu"
+     },
+     {
+      "authorId": "2326892309",
+      "name": "Tianyi Chen"
+     },
+     {
+      "authorId": "2326772461",
+      "name": "Fu Fan"
+     },
+     {
+      "authorId": "2296586424",
+      "name": "Chun-Hao Dong"
+     },
+     {
+      "authorId": "2339964234",
+      "name": "Kui Liu"
+     },
+     {
+      "authorId": "2156145837",
+      "name": "Lu Zhang"
+     }
+    ],
+    "abstract": "Code review is a standard practice for ensuring the quality of software projects, and recent research has focused extensively on automated code review. While significant advancements have been made in generating code reviews, the automated assessment of these reviews remains less explored, with existing approaches and metrics often proving inaccurate. Current metrics, such as BLEU, primarily rely on lexical similarity between generated and reference reviews. However, such metrics tend to underestimate reviews that articulate the expected issues in ways different from the references. In this paper, we explore how semantic similarity between generated and reference reviews can enhance the automated assessment of code reviews. We first present a benchmark called \\textit{GradedReviews}, which is constructed by collecting real-world code reviews from open-source projects, generating reviews using state-of-the-art approaches, and manually assessing their quality. We then evaluate existing metrics for code review assessment using this benchmark, revealing their limitations. To address these limitations, we propose two novel semantic-based approaches for assessing code reviews. The first approach involves converting both the generated review and its reference into digital vectors using a deep learning model and then measuring their semantic similarity through Cosine similarity. The second approach generates a prompt based on the generated review and its reference, submits this prompt to ChatGPT, and requests ChatGPT to rate the generated review according to explicitly defined criteria. Our evaluation on the \\textit{GradedReviews} benchmark indicates that the proposed semantic-based approaches significantly outperform existing state-of-the-art metrics in assessing generated code review, improving the correlation coefficient between the resulting scores and human scores from 0.22 to 0.47."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "724d5dbff1e5333f2b070c818dd15bd64d0bb964",
+    "externalIds": {
+     "ArXiv": "2412.18291",
+     "DBLP": "journals/corr/abs-2412-18291",
+     "DOI": "10.48550/arXiv.2412.18291",
+     "CorpusId": 274992759
+    },
+    "title": "DeepCRCEval: Revisiting the Evaluation of Code Review Comment Generation",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 22,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2412.18291, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2265047764",
+      "name": "Jun-Yi Lu"
+     },
+     {
+      "authorId": "2232971540",
+      "name": "Xiaojia Li"
+     },
+     {
+      "authorId": "2181811745",
+      "name": "Zi-Han Hua"
+     },
+     {
+      "authorId": "2226690684",
+      "name": "Lei Yu"
+     },
+     {
+      "authorId": "2337264084",
+      "name": "Shiqi Cheng"
+     },
+     {
+      "authorId": "2265091230",
+      "name": "Li Yang"
+     },
+     {
+      "authorId": "2265209223",
+      "name": "Feng-Jun Zhang"
+     },
+     {
+      "authorId": "2257034670",
+      "name": "Chun Zuo"
+     }
+    ],
+    "abstract": "Code review is a vital but demanding aspect of software development, generating significant interest in automating review comments. Traditional evaluation methods for these comments, primarily based on text similarity, face two major challenges: inconsistent reliability of human-authored comments in open-source projects and the weak correlation of text similarity with objectives like enhancing code quality and detecting defects. This study empirically analyzes benchmark comments using a novel set of criteria informed by prior research and developer interviews. We then similarly revisit the evaluation of existing methodologies. Our evaluation framework, DeepCRCEval, integrates human evaluators and Large Language Models (LLMs) for a comprehensive reassessment of current techniques based on the criteria set. Besides, we also introduce an innovative and efficient baseline, LLM-Reviewer, leveraging the few-shot learning capabilities of LLMs for a target-oriented comparison. Our research highlights the limitations of text similarity metrics, finding that less than 10% of benchmark comments are high quality for automation. In contrast, DeepCRCEval effectively distinguishes between high and low-quality comments, proving to be a more reliable evaluation mechanism. Incorporating LLM evaluators into DeepCRCEval significantly boosts efficiency, reducing time and cost by 88.78% and 90.32%, respectively. Furthermore, LLM-Reviewer demonstrates significant potential of focusing task real targets in comment generation."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "377ad366d1fa0c5abbd6500efb5ac20c2b1181f7",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2408-01760",
+     "ArXiv": "2408.01760",
+     "DOI": "10.1145/3650212.3680395",
+     "CorpusId": 271710138
+    },
+    "title": "Large Language Models for Equivalent Mutant Detection: How Far Are We?",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2024,
+    "citationCount": 46,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2408.01760",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2408.01760, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2249527087",
+      "name": "Zhao Tian"
+     },
+     {
+      "authorId": "2314832975",
+      "name": "Honglin Shu"
+     },
+     {
+      "authorId": "2315096340",
+      "name": "Dong Wang"
+     },
+     {
+      "authorId": "2314850430",
+      "name": "Xuejie Cao"
+     },
+     {
+      "authorId": "2314832312",
+      "name": "Yasutaka Kamei"
+     },
+     {
+      "authorId": "123878903",
+      "name": "Jun-Jie Chen"
+     }
+    ],
+    "abstract": "Mutation testing is vital for ensuring software quality. However, the presence of equivalent mutants is known to introduce redundant cost and bias issues, hindering the effectiveness of mutation testing in practical use. Although numerous equivalent mutant detection (EMD) techniques have been proposed, they exhibit limitations due to the scarcity of training data and challenges in generalizing to unseen mutants. Recently, large language models (LLMs) have been extensively adopted in various code-related tasks and have shown superior performance by more accurately capturing program semantics. Yet the performance of LLMs in equivalent mutant detection remains largely unclear. In this paper, we conduct an empirical study on 3,302 method-level Java mutant pairs to comprehensively investigate the effectiveness and efficiency of LLMs for equivalent mutant detection. Specifically, we assess the performance of LLMs compared to existing EMD techniques, examine the various strategies of LLMs, evaluate the orthogonality between EMD techniques, and measure the time overhead of training and inference. Our findings demonstrate that LLM-based techniques significantly outperform existing techniques (i.e., the average improvement of 35.69% in terms of F1-score), with the fine-tuned code embedding strategy being the most effective. Moreover, LLM-based techniques offer an excellent balance between cost (relatively low training and inference time) and effectiveness. Based on our findings, we further discuss the impact of model size and embedding quality, and provide several promising directions for future research. This work is the first to examine LLMs in equivalent mutant detection, affirming their effectiveness and efficiency."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8754b267a27c4d0510ac21778730eb5af893a898",
+    "externalIds": {
+     "ArXiv": "2407.02680",
+     "DBLP": "journals/corr/abs-2407-02680",
+     "DOI": "10.48550/arXiv.2407.02680",
+     "CorpusId": 270924334
+    },
+    "title": "KGym: A Platform and Dataset to Benchmark Large Language Models on Linux Kernel Crash Resolution",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 26,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.02680, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309870683",
+      "name": "Chenxi Huang"
+     },
+     {
+      "authorId": "2866615",
+      "name": "Franjo Ivancic"
+     },
+     {
+      "authorId": "2251299356",
+      "name": "Petros Maniatis"
+     },
+     {
+      "authorId": "2309480179",
+      "name": "Alex Mathai"
+     },
+     {
+      "authorId": "133639142",
+      "name": "A. Nogikh"
+     },
+     {
+      "authorId": "2258712674",
+      "name": "Baishakhi Ray"
+     },
+     {
+      "authorId": "2304513119",
+      "name": "Jun-Feng Yang"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) are consistently improving at increasingly realistic software engineering (SE) tasks. In real-world software stacks, significant SE effort is spent developing foundational system software like the Linux kernel. Unlike application-level software, a systems codebase like Linux is multilingual (low-level C/Assembly/Bash/Rust); gigantic (>20 million lines); critical (impacting billions of devices worldwide), and highly concurrent (involving complex multi-threading). To evaluate if ML models are useful while developing such large-scale systems-level software, we introduce kGym (a platform) and kBench (a dataset). The kGym platform provides a SE environment for large-scale experiments on the Linux kernel, including compiling and running kernels in parallel across several virtual machines, detecting operations and crashes, inspecting logs, and querying and patching the code base. We use kGym to facilitate evaluation on kBench, a crash resolution benchmark drawn from real-world Linux kernel bugs. An example bug in kBench contains crashing stack traces, a bug-reproducer file, a developer-written fix, and other associated data. To understand current performance, we conduct baseline experiments by prompting LLMs to resolve Linux kernel crashes. Our initial evaluations reveal that the best performing LLM achieves 0.72% and 5.38% in the unassisted and assisted (i.e., buggy files disclosed to the model) settings, respectively. These results highlight the need for further research to enhance model performance in SE tasks. Improving performance on kBench requires models to master new learning skills, including understanding the cause of crashes and repairing faults, writing memory-safe and hardware-aware code, and understanding concurrency. As a result, this work opens up multiple avenues of research at the intersection of machine learning and systems software."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7b1ce3e66e47fcfad22f8d59504b656762b1bc32",
+    "externalIds": {
+     "DBLP": "conf/kdd/ZhangJJLYW24",
+     "ArXiv": "2406.07976",
+     "DOI": "10.1145/3637528.3671725",
+     "CorpusId": 270391999
+    },
+    "title": "Multivariate Log-based Anomaly Detection for Distributed Database",
+    "venue": "Knowledge Discovery and Data Mining",
+    "year": 2024,
+    "citationCount": 35,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2406.07976",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.07976, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2306121651",
+      "name": "Lingzhe Zhang"
+     },
+     {
+      "authorId": "2056066951",
+      "name": "Tong Jia"
+     },
+     {
+      "authorId": "2305360009",
+      "name": "Mengxi Jia"
+     },
+     {
+      "authorId": "2243918738",
+      "name": "Ying Li"
+     },
+     {
+      "authorId": "2146265248",
+      "name": "Yong Yang"
+     },
+     {
+      "authorId": "2260608757",
+      "name": "Zhong-Hai Wu"
+     }
+    ],
+    "abstract": "Distributed databases are fundamental infrastructures of today's large-scale software systems such as cloud systems. Detecting anomalies in distributed databases is essential for maintaining software availability. Existing approaches, predominantly developed using Loghub-a comprehensive collection of log datasets from various systems-lack datasets specifically tailored to distributed databases, which exhibit unique anomalies. Additionally, there's a notable absence of datasets encompassing multi-anomaly, multi-node logs. Consequently, models built upon these datasets, primarily designed for standalone systems, are inadequate for distributed databases, and the prevalent method of deeming an entire cluster anomalous based on irregularities in a single node leads to a high false-positive rate. This paper addresses the unique anomalies and multivariate nature of logs in distributed databases. We expose the first open-sourced, comprehensive dataset with multivariate logs from distributed databases. Utilizing this dataset, we conduct an extensive study to identify multiple database anomalies and to assess the effectiveness of state-of-the-art anomaly detection using multivariate log data. Our findings reveal that relying solely on logs from a single node is insufficient for accurate anomaly detection on distributed database. Leveraging these insights, we propose MultiLog, an innovative multivariate log-based anomaly detection approach tailored for distributed databases. Our experiments, based on this novel dataset, demonstrate MultiLog's superiority, outperforming existing state-of-the-art methods by approximately 12%."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "203bf57f34e2e84e7dc9882f10142405cc63b462",
+    "externalIds": {
+     "DBLP": "conf/www/ZhengCHC24",
+     "DOI": "10.1145/3589334.3645442",
+     "CorpusId": 269707333
+    },
+    "title": "MULAN: Multi-modal Causal Structure Learning and Root Cause Analysis for Microservice Systems",
+    "venue": "The Web Conference",
+    "year": 2024,
+    "citationCount": 89,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3589334.3645442?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3589334.3645442, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "65990885",
+      "name": "Lecheng Zheng"
+     },
+     {
+      "authorId": "1766853",
+      "name": "Zhengzhang Chen"
+     },
+     {
+      "authorId": "2258335272",
+      "name": "Jingrui He"
+     },
+     {
+      "authorId": "2145225646",
+      "name": "Haifeng Chen"
+     }
+    ],
+    "abstract": "Effective root cause analysis (RCA) is vital for swiftly restoring services, minimizing losses, and ensuring the smooth operation and management of complex systems. Previous data-driven RCA methods, particularly those employing causal discovery techniques, have primarily focused on constructing dependency or causal graphs for backtracking the root causes. However, these methods often fall short as they rely solely on data from a single modality, thereby resulting in suboptimal solutions. In this work, we propose Mulan, a unified multi-modal causal structure learning method designed to identify root causes in microservice systems. We leverage a log-tailored language model to facilitate log representation learning, converting log sequences into time-series data. To explore intricate relationships across different modalities, we propose a contrastive learning-based approach to extract modality-invariant and modality-specific representations within a shared latent space. Additionally, we introduce a novel key performance indicator-aware attention mechanism for assessing modality reliability and co-learning a final causal graph. Finally, we employ random walk with restart to simulate system fault propagation and identify potential root causes. Extensive experiments on three real-world datasets validate the effectiveness of our proposed method."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1c3c531fc0fbe79f97f367ed3648de8467caeeaa",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2405-15793",
+     "ArXiv": "2405.15793",
+     "DOI": "10.48550/arXiv.2405.15793",
+     "CorpusId": 270063685
+    },
+    "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 2195,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.15793, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "71565033",
+      "name": "Kilian Adriano Lieret"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     }
+    ],
+    "abstract": "Language model (LM) agents are increasingly being used to automate complicated tasks in digital environments. Just as humans benefit from powerful software applications, such as integrated development environments, for complex tasks like software engineering, we posit that LM agents represent a new category of end users with their own needs and abilities, and would benefit from specially-built interfaces to the software they use. We investigate how interface design affects the performance of language model agents. As a result of this exploration, we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent's custom agent-computer interface (ACI) significantly enhances an agent's ability to create and edit code files, navigate entire repositories, and execute tests and other programs. We evaluate SWE-agent on SWE-bench and HumanEvalFix, achieving state-of-the-art performance on both with a pass@1 rate of 12.5% and 87.7%, respectively, far exceeding the previous state-of-the-art achieved with non-interactive LMs. Finally, we provide insight on how the design of the ACI can impact agents' behavior and performance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b47b70526b3faa65e0f63f9bf5a70284738dd6a8",
+    "externalIds": {
+     "ArXiv": "2403.04123",
+     "DBLP": "conf/sigsoft/RoyZBBLFR24",
+     "DOI": "10.1145/3663529.3663841",
+     "CorpusId": 268264576
+    },
+    "title": "Exploring LLM-Based Agents for Root Cause Analysis",
+    "venue": "SIGSOFT FSE Companion",
+    "year": 2024,
+    "citationCount": 181,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3663529.3663841",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.04123, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "133855884",
+      "name": "Devjeet Roy"
+     },
+     {
+      "authorId": "2048981220",
+      "name": "Xu-Chao Zhang"
+     },
+     {
+      "authorId": "2290181188",
+      "name": "Rashi Bhave"
+     },
+     {
+      "authorId": "2239106685",
+      "name": "Chetan Bansal"
+     },
+     {
+      "authorId": "1403267039",
+      "name": "P. Las-Casas"
+     },
+     {
+      "authorId": "2239106331",
+      "name": "Rodrigo Fonseca"
+     },
+     {
+      "authorId": "148121358",
+      "name": "S. Rajmohan"
+     }
+    ],
+    "abstract": "The growing complexity of cloud based software systems has resulted in incident management becoming an integral part of the software development lifecycle. Root cause analysis (RCA), a critical part of the incident management process, is a demanding task for on-call engineers, requiring deep domain knowledge and extensive experience with a team’s specific services. Automation of RCA can result in significant savings of time, and ease the burden of incident management on on-call engineers. Recently, researchers have utilized Large Language Models (LLMs) to perform RCA, and have demonstrated promising results. However, these approaches are not able to dynamically collect additional diagnostic information such as incident related logs, metrics or databases, severely restricting their ability to diagnose root causes. In this work, we explore the use of LLM based agents for RCA to address this limitation. We present a thorough empirical evaluation of a ReAct agent equipped with retrieval tools, on an out-of-distribution dataset of production incidents collected at a large IT corporation. Results show that ReAct performs competitively with strong retrieval and reasoning baselines, but with highly increased factual accuracy. We then extend this evaluation by incorporating discussions associated with incident reports as additional inputs for the models, which surprisingly does not yield significant performance improvements. Lastly, we conduct a case study with a team at Microsoft to equip the ReAct agent with tools that give it access to external diagnostic services that are used by the team for manual RCA. Our results show how agents can overcome the limitations of prior work, and practical considerations for implementing such a system in practice."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "394a5e01539336b54998b335466047333c27a6c5",
+    "externalIds": {
+     "DBLP": "journals/tse/TufanoDMCB24",
+     "ArXiv": "2401.05136",
+     "DOI": "10.1109/TSE.2023.3348172",
+     "CorpusId": 266737063
+    },
+    "title": "Code Review Automation: Strengths and Weaknesses of the State of the Art",
+    "venue": "IEEE Transactions on Software Engineering",
+    "year": 2024,
+    "citationCount": 71,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2401.05136",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2401.05136, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2045297541",
+      "name": "Rosalia Tufano"
+     },
+     {
+      "authorId": "2323370275",
+      "name": "Ozren Dabić"
+     },
+     {
+      "authorId": "2079107343",
+      "name": "A. Mastropaolo"
+     },
+     {
+      "authorId": "2053522686",
+      "name": "Matteo Ciniselli"
+     },
+     {
+      "authorId": "1801330",
+      "name": "G. Bavota"
+     }
+    ],
+    "abstract": "The automation of code review has been tackled by several researchers with the goal of reducing its cost. The adoption of deep learning in software engineering pushed the automation to new boundaries, with techniques <italic>imitating</italic> developers in generative tasks, such as commenting on a code change as a reviewer would do or addressing a reviewer's comment by modifying code. The performance of these techniques is usually assessed through quantitative metrics, <italic>e.g.,</italic> the percentage of instances in the test set for which correct predictions are generated, leaving many open questions on the techniques’ capabilities. For example, knowing that an approach is able to correctly address a reviewer's comment in 10% of cases is of little value without knowing what was asked by the reviewer: What if in all successful cases the code change required to address the comment was just the removal of an empty line? In this paper we aim at characterizing the cases in which three code review automation techniques tend to succeed or fail in the two above-described tasks. The study has a strong qualitative focus, with <inline-formula><tex-math notation=\"LaTeX\">$\\sim$</tex-math><alternatives><mml:math><mml:mo>∼</mml:mo></mml:math><inline-graphic xlink:href=\"bavota-ieq1-3348172.gif\"/></alternatives></inline-formula>105 man-hours of manual inspection invested in manually analyzing correct and wrong predictions generated by the three techniques, for a total of 2,291 inspected predictions. The output of this analysis are two taxonomies reporting, for each of the two tasks, the types of code changes on which the experimented techniques tend to succeed or to fail, pointing to areas for future work. A result of our manual analysis was also the identification of several issues in the datasets used to train and test the experimented techniques. Finally, we assess the importance of researching in techniques specialized for code review automation by comparing their performance with ChatGPT, a general purpose large language model, finding that ChatGPT struggles in commenting code as a human reviewer would do."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "84723aea6d1b22ca229939475dab842a42718037",
+    "externalIds": {
+     "DBLP": "conf/sigsoft/YuCLCLZ23",
+     "DOI": "10.1145/3611643.3616249",
+     "CorpusId": 261077608
+    },
+    "title": "Nezha: Interpretable Fine-Grained Root Causes Analysis for Microservices on Multi-modal Observability Data",
+    "venue": "ESEC/SIGSOFT FSE",
+    "year": 2023,
+    "citationCount": 195,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3611643.3616249?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3611643.3616249, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "152342692",
+      "name": "Guangba Yu"
+     },
+     {
+      "authorId": "49490237",
+      "name": "Pengfei Chen"
+     },
+     {
+      "authorId": "2192331109",
+      "name": "Yufeng Li"
+     },
+     {
+      "authorId": "2108377298",
+      "name": "Hongyang Chen"
+     },
+     {
+      "authorId": "2108750796",
+      "name": "Xiaoyun Li"
+     },
+     {
+      "authorId": "2268991434",
+      "name": "Zi-Bin Zheng"
+     }
+    ],
+    "abstract": "Root cause analysis (RCA) in large-scale microservice systems is a critical and challenging task. To understand and localize root causes of unexpected faults, modern observability tools collect and preserve multi-modal observability data, including metrics, traces, and logs. Since system faults may manifest as anomalies in different data sources, existing RCA approaches that rely on single-modal data are constrained in the granularity and interpretability of root causes. In this study, we present Nezha, an interpretable and fine-grained RCA approach that pinpoints root causes at the code region and resource type level by incorporative analysis of multi-modal data. Nezha transforms heterogeneous multi-modal data into a homogeneous event representation and extracts event patterns by constructing and mining event graphs. The core idea of Nezha is to compare event patterns in the fault-free phase with those in the fault-suffering phase to localize root causes in an interpretable way. Practical implementation and experimental evaluations on two microservice applications show that Nezha achieves a high top1 accuracy (89.77%) on average at the code region and resource type level and outperforms state-of-the-art approaches by a large margin. Two ablation studies further confirm the contributions of incorporating multi-modal data."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "80a5aec9d2a972a1c4b4ead082ff256dc1115efb",
+    "externalIds": {
+     "ArXiv": "2310.16340",
+     "DBLP": "conf/cikm/WangLZZWYF0W24",
+     "DOI": "10.1145/3627673.3680016",
+     "CorpusId": 264487299
+    },
+    "title": "RCAgent: Cloud Root Cause Analysis by Autonomous Agents with Tool-Augmented Large Language Models",
+    "venue": "International Conference on Information and Knowledge Management",
+    "year": 2023,
+    "citationCount": 174,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.16340",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.16340, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2261727502",
+      "name": "Zefan Wang"
+     },
+     {
+      "authorId": "2261894740",
+      "name": "Zichuan Liu"
+     },
+     {
+      "authorId": "2257101815",
+      "name": "Yingying Zhang"
+     },
+     {
+      "authorId": "2323781844",
+      "name": "Aoxiao Zhong"
+     },
+     {
+      "authorId": "2315940640",
+      "name": "Ji-Hong Wang"
+     },
+     {
+      "authorId": "2495136899",
+      "name": "Feng-Bin Yin"
+     },
+     {
+      "authorId": "2262197641",
+      "name": "Lunting Fan"
+     },
+     {
+      "authorId": "2272843262",
+      "name": "Ling-Fei Wu"
+     },
+     {
+      "authorId": "2242692407",
+      "name": "Qingsong Wen"
+     }
+    ],
+    "abstract": "Large language model (LLM) applications in cloud root cause analysis (RCA) have been actively explored recently. However, current methods are still reliant on manual workflow settings and do not unleash LLMs' decision-making and environment interaction capabilities. We present RCAgent, a tool-augmented LLM autonomous agent framework for practical and privacy-aware industrial RCA usage. Running on an internally deployed model rather than GPT families, RCAgent is capable of free-form data collection and comprehensive analysis with tools. Our framework combines a variety of enhancements, including a unique Self-Consistency for action trajectories, and a suite of methods for context management, stabilization, and importing domain knowledge. Our experiments show RCAgent's evident and consistent superiority over ReAct across all aspects of RCA--predicting root causes, solutions, evidence, and responsibilities--and tasks covered or uncovered by current rules, as validated by both automated metrics and human evaluations. Furthermore, RCAgent has already been integrated into the diagnosis and issue discovery workflow of the Real-time Compute Platform for Apache Flink of Alibaba Cloud."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "94a5f96308729e31c1ffbc0f0618db87795092fe",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2310-06770",
+     "ArXiv": "2310.06770",
+     "DOI": "10.48550/arXiv.2310.06770",
+     "CorpusId": 263829697
+    },
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 4407,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.06770",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.06770, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "40428350",
+      "name": "Ke-Xin Pei"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     }
+    ],
+    "abstract": "Language models have outpaced our ability to evaluate them effectively, but for their future development it is essential to study the frontier of their capabilities. We find real-world software engineering to be a rich, sustainable, and challenging testbed for evaluating the next generation of language models. To this end, we introduce SWE-bench, an evaluation framework consisting of $2,294$ software engineering problems drawn from real GitHub issues and corresponding pull requests across $12$ popular Python repositories. Given a codebase along with a description of an issue to be resolved, a language model is tasked with editing the codebase to address the issue. Resolving issues in SWE-bench frequently requires understanding and coordinating changes across multiple functions, classes, and even files simultaneously, calling for models to interact with execution environments, process extremely long contexts and perform complex reasoning that goes far beyond traditional code generation tasks. Our evaluations show that both state-of-the-art proprietary models and our fine-tuned model SWE-Llama can resolve only the simplest issues. The best-performing model, Claude 2, is able to solve a mere $1.96$% of the issues. Advances on SWE-bench represent steps towards LMs that are more practical, intelligent, and autonomous."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c1009bbd5fb97ff8b0c23c57354499ffb7f35091",
+    "externalIds": {
+     "DBLP": "journals/tsc/SuiZSXZLSGSZPYY23",
+     "DOI": "10.1109/TSC.2023.3293890",
+     "CorpusId": 259887434
+    },
+    "title": "LogKG: Log Failure Diagnosis Through Knowledge Graph",
+    "venue": "IEEE Transactions on Services Computing",
+    "year": 2023,
+    "citationCount": 59,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TSC.2023.3293890?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TSC.2023.3293890, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2145641804",
+      "name": "Yi-Cheng Sui"
+     },
+     {
+      "authorId": "2473835193",
+      "name": "Yu-Zhe Zhang"
+     },
+     {
+      "authorId": "2492100278",
+      "name": "Jian-Jun Sun"
+     },
+     {
+      "authorId": "2223482505",
+      "name": "Ting Xu"
+     },
+     {
+      "authorId": "2841424",
+      "name": "Sheng-Lin Zhang"
+     },
+     {
+      "authorId": "2208968112",
+      "name": "Zhengdan Li"
+     },
+     {
+      "authorId": "2116606497",
+      "name": "Yong-Qian Sun"
+     },
+     {
+      "authorId": "2090274910",
+      "name": "Fangrui Guo"
+     },
+     {
+      "authorId": "2223361505",
+      "name": "Junyu Shen"
+     },
+     {
+      "authorId": "2108353994",
+      "name": "Yu-Zhi Zhang"
+     },
+     {
+      "authorId": "1784745",
+      "name": "Dan Pei"
+     },
+     {
+      "authorId": "2355781306",
+      "name": "Xiao Yang"
+     },
+     {
+      "authorId": "2218346320",
+      "name": "Li Yu"
+     }
+    ],
+    "abstract": "Logs are one of the most valuable data to describe the running state of services. Failure diagnosis through logs is crucial for service reliability and security. The current automatic log failure diagnosis methods cannot fully use the multiple fields of logs, which fail to capture the relation between them. In this article, we propose LogKG, a new framework for diagnosing failures based on knowledge graphs (KG) of logs. LogKG fully extracts entities and relations from logs to mine multi-field information and their relations through the KG. To fully use the information represented by KG, we propose a failure-oriented log representation (FOLR) method to extract the failure-related patterns. Utilizing the OPTICS clustering method, LogKG aggregates historical failure cases, labels typical failure cases, and trains a failure diagnosis model to identify the root cause. We evaluate the effectiveness of LogKG on a real-world log dataset and a public log dataset, respectively, showing that it outperforms existing methods. With the deployment in a top-tier global Internet Service Provider (ISP), we demonstrate the performance and practicability of LogKG."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7060da08c261459dd733f70fc08db185238866f5",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2308-09324",
+     "ArXiv": "2308.09324",
+     "DOI": "10.1109/ASE56229.2023.00133",
+     "CorpusId": 261030322
+    },
+    "title": "AutoLog: A Log Sequence Synthesis Framework for Anomaly Detection",
+    "venue": "International Conference on Automated Software Engineering",
+    "year": 2023,
+    "citationCount": 22,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2308.09324",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2308.09324, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2036553451",
+      "name": "Yin-Tong Huo"
+     },
+     {
+      "authorId": null,
+      "name": "Yi-Chen Li"
+     },
+     {
+      "authorId": "2118478799",
+      "name": "Yu-Xin Su"
+     },
+     {
+      "authorId": "40532404",
+      "name": "Pin-Jia He"
+     },
+     {
+      "authorId": "2186215702",
+      "name": "Zi-Fan Xie"
+     },
+     {
+      "authorId": "145609003",
+      "name": "M. Lyu"
+     }
+    ],
+    "abstract": "The rapid progress of modern computing systems has led to a growing interest in informative run-time logs. Various log-based anomaly detection techniques have been proposed to ensure software reliability. However, their implementation in the industry has been limited due to the lack of high-quality public log resources as training datasets. While some log datasets are available for anomaly detection, they suffer from limitations in (1) comprehensiveness of log events; (2) scalability over diverse systems; and (3) flexibility of log utility. To address these limitations, we propose AUTOLOG, the first automated log generation methodology for anomaly detection. AUTOLOG uses program analysis to generate runtime log sequences without actually running the system. AUTOLOG starts with probing comprehensive logging statements associated with the call graphs of an application. Then, it constructs execution graphs for each method after pruning the call graphs to find log-related execution paths in a scalable manner. Finally, AUTOLOG propagates the anomaly label to each acquired execution path based on human knowledge. It generates flexible log sequences by walking along the log execution paths with controllable parameters. Experiments on 50 popular Java projects show that AUTOLOG acquires significantly more (9x-58x) log events than existing log datasets from the same system, and generates log messages much faster (15x) with a single machine than existing passive data collection approaches. AUTOLOG also provides hyper-parameters to adjust the data size, anomaly rate, and component indicator for simulating different real-world scenarios. We further demonstrate AUTOLOG's practicality by showing that AUTOLOG enables log-based anomaly detectors to achieve better performance (1.93%) compared to existing log datasets. We hope AUTOLOG can facilitate the benchmarking and adoption of automated log analysis techniques."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "47cae173d4618b32bf52f8b61b0a1051434d8b1f",
+    "externalIds": {
+     "DBLP": "conf/eurosys/ChenXMKGSCGFWZG24",
+     "ArXiv": "2305.15778",
+     "DOI": "10.1145/3627703.3629553",
+     "CorpusId": 258888104
+    },
+    "title": "Automatic Root Cause Analysis via Large Language Models for Cloud Incidents",
+    "venue": "European Conference on Computer Systems",
+    "year": 2023,
+    "citationCount": 326,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2305.15778",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2305.15778, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109326352",
+      "name": "Yinfang Chen"
+     },
+     {
+      "authorId": "2218558757",
+      "name": "Huaibing Xie"
+     },
+     {
+      "authorId": "3152770",
+      "name": "Ming-Hua Ma"
+     },
+     {
+      "authorId": "2110042497",
+      "name": "Yu Kang"
+     },
+     {
+      "authorId": "2218539059",
+      "name": "Xin Gao"
+     },
+     {
+      "authorId": "2218320160",
+      "name": "Liu Shi"
+     },
+     {
+      "authorId": null,
+      "name": "Yun-Jie Cao"
+     },
+     {
+      "authorId": "2208157057",
+      "name": "Xue-Dong Gao"
+     },
+     {
+      "authorId": "2218769443",
+      "name": "Hao Fan"
+     },
+     {
+      "authorId": "2143099423",
+      "name": "Ming Wen"
+     },
+     {
+      "authorId": "2072984554",
+      "name": "Jun Zeng"
+     },
+     {
+      "authorId": "3356725",
+      "name": "Supriyo Ghosh"
+     },
+     {
+      "authorId": "2048981220",
+      "name": "Xu-Chao Zhang"
+     },
+     {
+      "authorId": "2479012273",
+      "name": "Chao-Yun Zhang"
+     },
+     {
+      "authorId": "2793487",
+      "name": "Qingwei Lin"
+     },
+     {
+      "authorId": "148121358",
+      "name": "S. Rajmohan"
+     },
+     {
+      "authorId": "2109581369",
+      "name": "Dong-Mei Zhang"
+     },
+     {
+      "authorId": "2256600223",
+      "name": "Tian-Yin Xu"
+     }
+    ],
+    "abstract": "Ensuring the reliability and availability of cloud services necessitates efficient root cause analysis (RCA) for cloud incidents. Traditional RCA methods, which rely on manual investigations of data sources such as logs and traces, are often laborious, error-prone, and challenging for on-call engineers. In this paper, we introduce RCACopilot, an innovative on-call system empowered by the large language model for automating RCA of cloud incidents. RCACopilot matches incoming incidents to corresponding incident handlers based on their alert types, aggregates the critical runtime diagnostic information, predicts the incident's root cause category, and provides an explanatory narrative. We evaluate RCACopilot using a real-world dataset consisting of a year's worth of incidents from Microsoft. Our evaluation demonstrates that RCACopilot achieves RCA accuracy up to 0.766. Furthermore, the diagnostic information collection component of RCACopilot has been successfully in use at Microsoft for over four years."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d44534ff6cde13abf3bbc365e4fb10664e1a0372",
+    "externalIds": {
+     "DBLP": "conf/sp/HaoLZCZQS23",
+     "DOI": "10.1109/SP46215.2023.10179298",
+     "CorpusId": 259257950
+    },
+    "title": "SyzDescribe: Principled, Automated, Static Generation of Syscall Descriptions for Kernel Drivers",
+    "venue": "IEEE Symposium on Security and Privacy",
+    "year": 2023,
+    "citationCount": 42,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SP46215.2023.10179298?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SP46215.2023.10179298, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2274902740",
+      "name": "Yu Hao"
+     },
+     {
+      "authorId": "2108309652",
+      "name": "Guoren Li"
+     },
+     {
+      "authorId": "2153558850",
+      "name": "Xiaochen Zou"
+     },
+     {
+      "authorId": "2108921127",
+      "name": "Weiteng Chen"
+     },
+     {
+      "authorId": "2383237483",
+      "name": "Shitong Zhu"
+     },
+     {
+      "authorId": "2280138982",
+      "name": "Zhiyun Qian"
+     },
+     {
+      "authorId": "34651617",
+      "name": "A. A. Sani"
+     }
+    ],
+    "abstract": "Fuzz testing operating system kernels has been effective overall in recent years. For example, syzkaller manages to find thousands of bugs in the Linux kernel since 2017. One necessary component of syzkaller is a collection of syscall descriptions that are often provided by human experts. However, to our knowledge, current syscall descriptions are largely written manually, which is both time-consuming and error-prone. It is especially challenging considering that there are many kernel drivers (for new hardware devices and beyond) that are continuously being developed and evolving over time. In this paper, we present a principled solution for generating syscall descriptions for Linux kernel drivers. At its core, we summarize and model the key invariants or programming conventions, extracted from the \"contract\" between the core kernel and drivers. This allows us to understand programmatically how a kernel driver is initialized and how its associated interfaces are constructed. With this insight, we have developed a solution in a tool called SyzDescribe that has been tested for over hundreds of kernel drivers. We show that the syscall descriptions produced by SyzDescribe are competitive to manually-curated ones, and much better than prior work (i.e., DIFUZE and KSG). Finally, we analyze the gap between our descriptions and the ground truth and point to future improvement opportunities."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8973992dfa1d1f48cda483454b655163957ca199",
+    "externalIds": {
+     "DBLP": "conf/icse/ZengZXMQZCZZZGFRLZ23",
+     "DOI": "10.1109/ICSE-SEIP58684.2023.00029",
+     "CorpusId": 259836317
+    },
+    "title": "TraceArk: Towards Actionable Performance Anomaly Alerting for Online Service Systems",
+    "venue": "2023 IEEE/ACM 45th International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)",
+    "year": 2023,
+    "citationCount": 42,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSE-SEIP58684.2023.00029?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSE-SEIP58684.2023.00029, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1557363420",
+      "name": "Zhengran Zeng"
+     },
+     {
+      "authorId": "2108444948",
+      "name": "Yuqun Zhang"
+     },
+     {
+      "authorId": "2146647593",
+      "name": "Yong Xu"
+     },
+     {
+      "authorId": "3152770",
+      "name": "Ming-Hua Ma"
+     },
+     {
+      "authorId": "2007693904",
+      "name": "Bo Qiao"
+     },
+     {
+      "authorId": "2223107668",
+      "name": "Wentao Zou"
+     },
+     {
+      "authorId": "2152519987",
+      "name": "Qingjun Chen"
+     },
+     {
+      "authorId": "2223129479",
+      "name": "Meng Zhang"
+     },
+     {
+      "authorId": "2115462873",
+      "name": "Xu Zhang"
+     },
+     {
+      "authorId": "46702864",
+      "name": "Hong-Yu Zhang"
+     },
+     {
+      "authorId": "2208157057",
+      "name": "Xue-Dong Gao"
+     },
+     {
+      "authorId": "2218769443",
+      "name": "Hao Fan"
+     },
+     {
+      "authorId": "148121358",
+      "name": "S. Rajmohan"
+     },
+     {
+      "authorId": "2793487",
+      "name": "Qingwei Lin"
+     },
+     {
+      "authorId": "2109581369",
+      "name": "Dong-Mei Zhang"
+     }
+    ],
+    "abstract": "Performance anomaly alerting based on trace data plays an important role in assuring the quality of online service systems. However, engineers find that many anomalies reported by existing techniques are not of interest for them to take further actions. For a large scale online service with hundreds of different microservices, current methods either fire lots of false alarms by applying simple thresholds to temporal metrics (i.e., latency), or run complex end-to-end deep learning model with limited interpretability. Engineers often feel difficult to understand why anomalies are reported, which hinders the followup actions. In this paper, we propose an actionable anomaly alerting approach TraceArk. More specifically, we design an anomaly evaluation model by extracting service impact related anomalous features. A small amount of engineer experience (i.e., feedback) is also incorporated to learn the actionable anomaly alerting model. Comprehensive experiments on a real dataset of Microsoft Exchange service and an anomaly injection dataset collected from an open-source project demonstrate that TraceArk significantly outperforms the existing state-of-the-art approaches. The improvement in F1 is 50.47% and 20.34% on the two datasets, respectively. Furthermore, TraceArk has been running stably for four months in a real production environment and showing a 2.3x improvement in Precision over the previous approach. TraceArk also provides intrepretable alerting details for engineers to take further actions."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0285f64b03a1bff62200369a9a35cdddea41b281",
+    "externalIds": {
+     "DBLP": "conf/www/XieXCLJSWP23",
+     "DOI": "10.1145/3543507.3583215",
+     "CorpusId": 258333738
+    },
+    "title": "Unsupervised Anomaly Detection on Microservice Traces through Graph VAE",
+    "venue": "The Web Conference",
+    "year": 2023,
+    "citationCount": 56,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3543507.3583215",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3543507.3583215?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3543507.3583215, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "152306954",
+      "name": "Zhe Xie"
+     },
+     {
+      "authorId": "46485716",
+      "name": "Haowen Xu"
+     },
+     {
+      "authorId": "2397873",
+      "name": "Wenxiao Chen"
+     },
+     {
+      "authorId": "2007825016",
+      "name": "Wanxue Li"
+     },
+     {
+      "authorId": "2007797226",
+      "name": "Huai Jiang"
+     },
+     {
+      "authorId": "3151024",
+      "name": "Lang Su"
+     },
+     {
+      "authorId": "49528055",
+      "name": "Hanzhang Wang"
+     },
+     {
+      "authorId": "1784745",
+      "name": "Dan Pei"
+     }
+    ],
+    "abstract": "The microservice architecture is widely employed in large Internet systems. For each user request, a few of the microservices are called, and a trace is formed to record the tree-like call dependencies among microservices and the time consumption at each call node. Traces are useful in diagnosing system failures, but their complex structures make it difficult to model their patterns and detect their anomalies. In this paper, we propose a novel dual-variable graph variational autoencoder (VAE) for unsupervised anomaly detection on microservice traces. To reconstruct the time consumption of nodes, we propose a novel dispatching layer. We find that the inversion of negative log-likelihood (NLL) appears for some anomalous samples, which makes the anomaly score infeasible for anomaly detection. To address this, we point out that the NLL can be decomposed into KL-divergence and data entropy, whereas lower-dimensional anomalies can introduce an entropy gap with normal inputs. We propose three techniques to mitigate this entropy gap for trace anomaly detection: Bernoulli & Categorical Scaling, Node Count Normalization, and Gaussian Std-Limit. On five trace datasets from a top Internet company, our proposed TraceVAE achieves excellent F-scores."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "79b18588c7c9da24783f8957d82a8196ee65bda6",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2302-10512",
+     "ArXiv": "2302.10512",
+     "DOI": "10.1109/TSC.2023.3290018",
+     "CorpusId": 257050409
+    },
+    "title": "Robust Failure Diagnosis of Microservice System Through Multimodal Data",
+    "venue": "IEEE Transactions on Services Computing",
+    "year": 2023,
+    "citationCount": 137,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2302.10512",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2302.10512, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2841424",
+      "name": "Sheng-Lin Zhang"
+     },
+     {
+      "authorId": "2450948",
+      "name": "Peng-Xiang Jin"
+     },
+     {
+      "authorId": "2112304962",
+      "name": "Zihan Lin"
+     },
+     {
+      "authorId": "2116606497",
+      "name": "Yong-Qian Sun"
+     },
+     {
+      "authorId": "2296500297",
+      "name": "Bi-Cheng Zhang"
+     },
+     {
+      "authorId": "2147222341",
+      "name": "Sibo Xia"
+     },
+     {
+      "authorId": "2208968112",
+      "name": "Zhengdan Li"
+     },
+     {
+      "authorId": "2131627679",
+      "name": "Zhenyu Zhong"
+     },
+     {
+      "authorId": "3152770",
+      "name": "Ming-Hua Ma"
+     },
+     {
+      "authorId": "84497171",
+      "name": "W. Jin"
+     },
+     {
+      "authorId": "2209084384",
+      "name": "Dai Zhang"
+     },
+     {
+      "authorId": "2118933045",
+      "name": "Zhen-Yu Zhu"
+     },
+     {
+      "authorId": "1784745",
+      "name": "Dan Pei"
+     }
+    ],
+    "abstract": "Automatic failure diagnosis is crucial for large microservice systems. Currently, most failure diagnosis methods rely solely on single-modal data (i.e., using either metrics, logs, or traces). In this study, we conduct an empirical study using real-world failure cases to show that combining these sources of data (multimodal data) leads to a more accurate diagnosis. However, effectively representing these data and addressing imbalanced failures remain challenging. To tackle these issues, we propose DiagFusion, a robust failure diagnosis approach that uses multimodal data. It leverages embedding techniques and data augmentation to represent the multimodal data of service instances, combines deployment data and traces to build a dependency graph, and uses a graph neural network to localize the root cause instance and determine the failure type. Our evaluations using real-world datasets show that DiagFusion outperforms existing methods in terms of root cause instance localization (improving by 20.9% to 368%) and failure type determination (improving by 11.0% to 169%)."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "70a9d922b993df24d6a131c8410c5b24bbd00991",
+    "externalIds": {
+     "ArXiv": "2302.05092",
+     "DBLP": "conf/icse/LeeYCSL23",
+     "DOI": "10.1109/ICSE48619.2023.00150",
+     "CorpusId": 256808475
+    },
+    "title": "Eadro: An End-to-End Troubleshooting Framework for Microservices on Multi-source Data",
+    "venue": "International Conference on Software Engineering",
+    "year": 2023,
+    "citationCount": 145,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2302.05092",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2302.05092, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2198331971",
+      "name": "Cheryl Lee"
+     },
+     {
+      "authorId": "49876107",
+      "name": "Tianyi Yang"
+     },
+     {
+      "authorId": "9220842",
+      "name": "Zhuangbin Chen"
+     },
+     {
+      "authorId": "2118478799",
+      "name": "Yu-Xin Su"
+     },
+     {
+      "authorId": "1785083",
+      "name": "Michael R. Lyu"
+     }
+    ],
+    "abstract": "The complexity and dynamism of microservices pose significant challenges to system reliability, and thereby, automated troubleshooting is crucial. Effective root cause localization after anomaly detection is crucial for ensuring the reliability of microservice systems. However, two significant issues rest in existing approaches: (1) Microservices generate traces, system logs, and key performance indicators (KPIs), but existing approaches usually consider traces only, failing to understand the system fully as traces cannot depict all anomalies; (2) Troubleshooting microservices generally contains two main phases, i.e., anomaly detection and root cause localization. Existing studies regard these two phases as independent, ignoring their close correlation. Even worse, inaccurate detection results can deeply affect localization effectiveness. To overcome these limitations, we propose Eadro, the first end-to-end framework to integrate anomaly detection and root cause localization based on multi-source data for troubleshooting large-scale microservices. The key insights of Eadro are the anomaly manifestations on different data sources and the close connection between detection and localization. Thus, Eadro models intra-service behaviors and inter-service dependencies from traces, logs, and KPIs, all the while leveraging the shared knowledge of the two phases via multi-task learning. Experiments on two widely-used benchmark microservices demonstrate that Eadro outperforms state-of-the-art approaches by a large margin. The results also show the usefulness of integrating multi-source data. We also release our code and data to facilitate future research."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "fba0b0817dbc8200b41a1de22654b54b778a11e9",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2301-03797",
+     "ArXiv": "2301.03797",
+     "DOI": "10.1109/ICSE48619.2023.00149",
+     "CorpusId": 255569857
+    },
+    "title": "Recommending Root-Cause and Mitigation Steps for Cloud Incidents using Large Language Models",
+    "venue": "International Conference on Software Engineering",
+    "year": 2023,
+    "citationCount": 156,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2301.03797",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2301.03797, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3432275",
+      "name": "Toufique Ahmed"
+     },
+     {
+      "authorId": "3356725",
+      "name": "Supriyo Ghosh"
+     },
+     {
+      "authorId": "2239106685",
+      "name": "Chetan Bansal"
+     },
+     {
+      "authorId": "143609903",
+      "name": "Thomas Zimmermann"
+     },
+     {
+      "authorId": "2048981220",
+      "name": "Xu-Chao Zhang"
+     },
+     {
+      "authorId": "148121358",
+      "name": "S. Rajmohan"
+     }
+    ],
+    "abstract": "Incident management for cloud services is a complex process involving several steps and has a huge impact on both service health and developer productivity. On-call engineers require significant amount of domain knowledge and manual effort for root causing and mitigation of production incidents. Recent advances in artificial intelligence has resulted in state-of-the-art large language models like GPT-3.x (both GPT-3.0 and GPT-3.5), which have been used to solve a variety of problems ranging from question answering to text summarization. In this work, we do the first large-scale study to evaluate the effectiveness of these models for helping engineers root cause and mitigate production incidents. We do a rigorous study at Microsoft, on more than 40,000 incidents and compare several large language models in zero-shot, fine-tuned and multi-task setting using semantic and lexical metrics. Lastly, our human evaluation with actual incident owners show the efficacy and future potential of using artificial intelligence for resolving cloud incidents."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "99832586d55f540f603637e458a292406a0ed75d",
+    "externalIds": {
+     "DBLP": "conf/iclr/YaoZYDSN023",
+     "ArXiv": "2210.03629",
+     "CorpusId": 252762395
+    },
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "venue": "International Conference on Learning Representations",
+    "year": 2022,
+    "citationCount": 12685,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2210.03629, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2093302161",
+      "name": "Shunyu Yao"
+     },
+     {
+      "authorId": "2144551262",
+      "name": "Jeffrey Zhao"
+     },
+     {
+      "authorId": "150978762",
+      "name": "Dian Yu"
+     },
+     {
+      "authorId": "2140321952",
+      "name": "Nan Du"
+     },
+     {
+      "authorId": "1697494",
+      "name": "I. Shafran"
+     },
+     {
+      "authorId": "144958935",
+      "name": "Karthik Narasimhan"
+     },
+     {
+      "authorId": "145144022",
+      "name": "Yuan Cao"
+     }
+    ],
+    "abstract": "While large language models (LLMs) have demonstrated impressive capabilities across tasks in language understanding and interactive decision making, their abilities for reasoning (e.g. chain-of-thought prompting) and acting (e.g. action plan generation) have primarily been studied as separate topics. In this paper, we explore the use of LLMs to generate both reasoning traces and task-specific actions in an interleaved manner, allowing for greater synergy between the two: reasoning traces help the model induce, track, and update action plans as well as handle exceptions, while actions allow it to interface with external sources, such as knowledge bases or environments, to gather additional information. We apply our approach, named ReAct, to a diverse set of language and decision making tasks and demonstrate its effectiveness over state-of-the-art baselines, as well as improved human interpretability and trustworthiness over methods without reasoning or acting components. Concretely, on question answering (HotpotQA) and fact verification (Fever), ReAct overcomes issues of hallucination and error propagation prevalent in chain-of-thought reasoning by interacting with a simple Wikipedia API, and generates human-like task-solving trajectories that are more interpretable than baselines without reasoning traces. On two interactive decision making benchmarks (ALFWorld and WebShop), ReAct outperforms imitation and reinforcement learning methods by an absolute success rate of 34% and 10% respectively, while being prompted with only one or two in-context examples. Project site with code: https://react-lm.github.io"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "003c9e8749fc51577d219b968782a440832f0a03",
+    "externalIds": {
+     "ArXiv": "2209.02500",
+     "DBLP": "journals/jss/XinCZ23",
+     "DOI": "10.1016/j.jss.2023.111724",
+     "CorpusId": 252089795
+    },
+    "title": "CausalRCA: Causal Inference based Precise Fine-grained Root Cause Localization for Microservice Applications",
+    "venue": "Journal of Systems and Software",
+    "year": 2022,
+    "citationCount": 129,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1016/j.jss.2023.111724",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2209.02500, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "15603735",
+      "name": "Ruyue Xin"
+     },
+     {
+      "authorId": "2158503957",
+      "name": "Peng Chen"
+     },
+     {
+      "authorId": "2156163772",
+      "name": "Zhiming Zhao"
+     }
+    ],
+    "abstract": "Effectively localizing root causes of performance anomalies is crucial to enabling the rapid recovery and loss mitigation of microservice applications in the cloud. Depending on the granularity of the causes that can be localized, a service operator may take different actions, e.g., restarting or migrating services if only faulty services can be localized (namely, coarse-grained) or scaling resources if specific indicative metrics on the faulty service can be localized (namely, fine-grained). Prior research mainly focuses on coarse-grained faulty service localization, and there is now a growing interest in fine-grained root cause localization to identify faulty services and metrics. Causal inference (CI) based methods have gained popularity recently for root cause localization, but currently used CI methods have limitations, such as the linear causal relations assumption and strict data distribution requirements. To tackle these challenges, we propose a framework named CausalRCA to implement fine-grained, automated, and real-time root cause localization. The CausalRCA uses a gradient-based causal structure learning method to generate weighted causal graphs and a root cause inference method to localize root cause metrics. We conduct coarse- and fine-grained root cause localization to evaluate the localization performance of CausalRCA. Experimental results show that CausalRCA has significantly outperformed baseline methods in localization accuracy, e.g., the average AC@3 of the fine-grained root cause metric localization in the faulty service is 0.719, and the average increase is 10% compared with baseline methods. In addition, the average Avg@5 has improved by 9.43%."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "918c43d3062b0a661bf3668d695d0d1400b8c666",
+    "externalIds": {
+     "ArXiv": "2208.06640",
+     "DBLP": "journals/ese/PatelFHN22",
+     "DOI": "10.1007/s10664-022-10136-3",
+     "CorpusId": 251369849
+    },
+    "title": "The sense of logging in the Linux kernel",
+    "venue": "Empirical Software Engineering",
+    "year": 2022,
+    "citationCount": 15,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2208.06640",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2208.06640, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2113271509",
+      "name": "Keyur Patel"
+     },
+     {
+      "authorId": "7272333",
+      "name": "J. Faccin"
+     },
+     {
+      "authorId": "1398138642",
+      "name": "Abdelwahab Hamou-Lhadj"
+     },
+     {
+      "authorId": "144792000",
+      "name": "Ingrid Nunes"
+     }
+    ],
+    "abstract": "Logging plays a crucial role in software engineering because it is key to perform various tasks including debugging, performance analysis, and detection of anomalies. Despite the importance of log data, the practice of logging still suffers from the lack of common guidelines and best practices. Recent studies investigated logging in C/C++ and Java open-source systems. In this paper, we complement these studies by conducting the first empirical study on logging practices in the Linux kernel, one of the most elaborate open-source development projects in the computer industry. We analyze 22 Linux releases with a focus on three main aspects: the pervasiveness of logging in Linux, the types of changes made to logging statements, and the rationale behind these changes. Our findings show that logging code accounts for 3.73% of the total source code in the Linux kernel, distributed across 72.36% of Linux files. We also found that the distribution of logging statements across Linux subsystems and their components vary significantly with no apparent reasons, suggesting that developers use different criteria when logging. In addition, we observed a slow decrease in the use of logging—reduction of 9.27% between versions v4.3 and v5.3. The majority of changes in logging code are made to fix language issues, modify log levels, and upgrade logging code to use new logging libraries, with the overall goal of improving the precision and consistency of the log output. Many recommendations are derived from our findings such as the use of static analysis tools to detect log-related issues, the adoption of common writing styles to improve the quality of log messages, the development of conventions to guide developers when selecting log levels, the establishment of review sessions to review logging code, and so on. Our recommendations can serve as a basis for developing logging guidelines as well as better logging processes, tools, and techniques."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a4d304105a603a0cee2ade1a3053549484773e48",
+    "externalIds": {
+     "MAG": "3150838151",
+     "DBLP": "journals/tse/ChenCW22",
+     "DOI": "10.1109/TSE.2021.3071473",
+     "CorpusId": 234296255
+    },
+    "title": "Pathidea: Improving Information Retrieval-Based Bug Localization by Re-Constructing Execution Paths Using Logs",
+    "venue": "IEEE Transactions on Software Engineering",
+    "year": 2022,
+    "citationCount": 64,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TSE.2021.3071473?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TSE.2021.3071473, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "48162784",
+      "name": "An-Ran Chen"
+     },
+     {
+      "authorId": "50815221",
+      "name": "T. Chen"
+     },
+     {
+      "authorId": "1390898759",
+      "name": "Shaowei Wang"
+     }
+    ],
+    "abstract": "To assist developers with debugging and analyzing bug reports, researchers have proposed information retrieval-based bug localization (IRBL) approaches. IRBL approaches leverage the textual information in bug reports as queries to generate a ranked list of potential buggy files that may need further investigation. Although IRBL approaches have shown promising results, most prior research only leverages the textual information that is “visible” in bug reports, such as bug description or title. However, in addition to the textual description of the bug, developers also often attach logs in bug reports. Logs provide important information that can be used to re-construct the system execution paths when an issue happens and assist developers with debugging. In this paper, we propose an IRBL approach, Pathidea, which leverages logs in bug reports to re-construct execution paths and helps improve the results of bug localization. Pathidea uses static analysis to create a file-level call graph, and re-constructs the call paths from the reported logs. We evaluate Pathidea on eight open source systems, with a total of 1,273 bug reports that contain logs. We find that Pathidea achieves a high recall (up to 51.9 percent for Top@5). On average, Pathidea achieves an improvement that varies from 8 to 21 and 5 to 21 percent over BRTracer in terms of Mean Average Precision (MAP) and Mean Reciprocal Rank (MRR) across studied systems, respectively. Moreover, we find that the re-constructed execution paths can also complement other IRBL approaches by providing a 10 and 8 percent improvement in terms of MAP and MRR, respectively. Finally, we conduct a parameter sensitivity analysis and provide recommendations on setting the parameter values when applying Pathidea."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a9028987d109dc5e816470fda8e676f627fc8577",
+    "externalIds": {
+     "DBLP": "conf/sigsoft/LiZ0LWCNCZSWDDP22",
+     "ArXiv": "2207.09021",
+     "DOI": "10.1145/3540250.3549092",
+     "CorpusId": 250644400
+    },
+    "title": "Actionable and interpretable fault localization for recurring failures in online service systems",
+    "venue": "ESEC/SIGSOFT FSE",
+    "year": 2022,
+    "citationCount": 101,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3540250.3549092",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2207.09021, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109963271",
+      "name": "Zeyan Li"
+     },
+     {
+      "authorId": "38403381",
+      "name": "Nengwen Zhao"
+     },
+     {
+      "authorId": "2109037750",
+      "name": "Mingjie Li"
+     },
+     {
+      "authorId": "72440600",
+      "name": "Xianglin Lu"
+     },
+     {
+      "authorId": "2143591763",
+      "name": "Lixin Wang"
+     },
+     {
+      "authorId": "2390488936",
+      "name": "Dong Chang"
+     },
+     {
+      "authorId": "2816039",
+      "name": "Xiaohui Nie"
+     },
+     {
+      "authorId": "2177062848",
+      "name": "Li Cao"
+     },
+     {
+      "authorId": "1978123095",
+      "name": "Wenchi Zhang"
+     },
+     {
+      "authorId": "2155086",
+      "name": "Kaixin Sui"
+     },
+     {
+      "authorId": "2380409770",
+      "name": "Yan-Hua Wang"
+     },
+     {
+      "authorId": "2177125685",
+      "name": "Xu Du"
+     },
+     {
+      "authorId": "2320985303",
+      "name": "Guoqiang Duan"
+     },
+     {
+      "authorId": "1784745",
+      "name": "Dan Pei"
+     }
+    ],
+    "abstract": "Fault localization is challenging in an online service system due to its monitoring data's large volume and variety and complex dependencies across/within its components (e.g., services or databases). Furthermore, engineers require fault localization solutions to be actionable and interpretable, which existing research approaches cannot satisfy. Therefore, the common industry practice is that, for a specific online service system, its experienced engineers focus on localization for recurring failures based on the knowledge accumulated about the system and historical failures. More specifically, 1) they can identify the underlying root causes and take mitigation actions when pinpointing a group of indicative metrics on the faulty component; 2) their diagnosis knowledge is roughly based on how one failure might affect the components in the whole system. Although the above common practice is actionable and interpretable, it is largely manual, thus slow and sometimes inaccurate. In this paper, we aim to automate this practice through machine learning. That is, we propose an actionable and interpretable fault localization approach, DejaVu, for recurring failures in online service systems. For a specific online service system, DejaVu takes historical failures and dependencies in the system as input and trains a localization model offline; for an incoming failure, the trained model online recommends where the failure occurs (i.e., the faulty components) and which kind of failure occurs (i.e., the indicative group of metrics) (thus actionable), which are further interpreted both globally and locally (thus interpretable). Based on the evaluation on 601 failures from three production systems and one open-source benchmark, in less than one second, DejaVu can rank the ground truths at 1.66∼5.03-th among a long candidate list on average, outperforming baselines by 54.52%."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ea748dc9172d54cb4b428e48c47296bb7eb2a653",
+    "externalIds": {
+     "ArXiv": "2206.05871",
+     "DBLP": "conf/kdd/0005LYNZSP22",
+     "DOI": "10.1145/3534678.3539041",
+     "CorpusId": 249626404
+    },
+    "title": "Causal Inference-Based Root Cause Analysis for Online Service Systems with Intervention Recognition",
+    "venue": "Knowledge Discovery and Data Mining",
+    "year": 2022,
+    "citationCount": 167,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3534678.3539041",
+     "status": "HYBRID",
+     "license": "CCBYNC",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2206.05871, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109037750",
+      "name": "Mingjie Li"
+     },
+     {
+      "authorId": "2109963271",
+      "name": "Zeyan Li"
+     },
+     {
+      "authorId": "31197970",
+      "name": "Kanglin Yin"
+     },
+     {
+      "authorId": "2816039",
+      "name": "Xiaohui Nie"
+     },
+     {
+      "authorId": "1978123095",
+      "name": "Wenchi Zhang"
+     },
+     {
+      "authorId": "2155086",
+      "name": "Kaixin Sui"
+     },
+     {
+      "authorId": "1784745",
+      "name": "Dan Pei"
+     }
+    ],
+    "abstract": "Fault diagnosis is critical in many domains, as faults may lead to safety threats or economic losses. In the field of online service systems, operators rely on enormous monitoring data to detect and mitigate failures. Quickly recognizing a small set of root cause indicators for the underlying fault can save much time for failure mitigation. In this paper, we formulate the root cause analysis problem as a new causal inference task namedintervention recognition. We proposed a novel unsupervised causal inference-based method namedCausal Inference-based Root Cause Analysis (CIRCA). The core idea is a sufficient condition for a monitoring variable to be a root cause indicator,i.e., the change of probability distribution conditioned on the parents in the Causal Bayesian Network (CBN). Towards the application in online service systems, CIRCA constructs a graph among monitoring metrics based on the knowledge of system architecture and a set of causal assumptions. The simulation study illustrates the theoretical reliability of CIRCA. The performance on a real-world dataset further shows that CIRCA can improve the recall of the top-1 recommendation by 25% over the best baseline method."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1769cabaa775aaef849da67dfd4f9319fd7a26e5",
+    "externalIds": {
+     "DBLP": "conf/sp/LinCWMYXL22",
+     "DOI": "10.1109/sp46214.2022.9833683",
+     "CorpusId": 250164248
+    },
+    "title": "GREBE: Unveiling Exploitation Potential for Linux Kernel Bugs",
+    "venue": "IEEE Symposium on Security and Privacy",
+    "year": 2022,
+    "citationCount": 54,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/sp46214.2022.9833683?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/sp46214.2022.9833683, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2007540960",
+      "name": "Zhen-Peng Lin"
+     },
+     {
+      "authorId": "2642301",
+      "name": "Yueqi Chen"
+     },
+     {
+      "authorId": "2155399888",
+      "name": "Yuhang Wu"
+     },
+     {
+      "authorId": "3491260",
+      "name": "Dong-Liang Mu"
+     },
+     {
+      "authorId": "93384189",
+      "name": "Chen-Sheng Yu"
+     },
+     {
+      "authorId": "2152232566",
+      "name": "Xin-Yu Xing"
+     },
+     {
+      "authorId": "2154305549",
+      "name": "Kang Li"
+     }
+    ],
+    "abstract": "Nowadays, dynamic testing tools have significantly expedited the discovery of bugs in the Linux kernel. When unveiling kernel bugs, they automatically generate reports, specifying the errors the Linux encounters. The error in the report implies the possible exploitability of the corresponding kernel bug. As a result, many security analysts use the manifested error to infer a bug’s exploitability and thus prioritize their exploit development effort. However, using the error in the report, security researchers might underestimate a bug’s exploitability. The error exhibited in the report may depend upon how the bug is triggered. Through different paths or under different contexts, a bug may manifest various error behaviors implying very different exploitation potentials. This work proposes a new kernel fuzzing technique to explore all the possible error behaviors that a kernel bug might bring about. Unlike conventional kernel fuzzing techniques concentrating on kernel code coverage, our fuzzing technique is more directed towards the buggy code fragment. It introduces an object-driven kernel fuzzing technique to explore various contexts and paths to trigger the reported bug, making the bug manifest various error behaviors. With the newly demonstrated errors, security researchers could better infer a bug’s possible exploitability. To evaluate our proposed technique’s effectiveness, efficiency, and impact, we implement our fuzzing technique as a tool GREBE and apply it to 60 real-world Linux kernel bugs. On average, GREBE could manifest 2+ additional error behaviors for each of the kernel bugs. For 26 kernel bugs, GREBE discovers higher exploitation potential. We report to kernel vendors some of the bugs – the exploitability of which was wrongly assessed and the corresponding patch has not yet been carefully applied – resulting in their rapid patch adoption."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "382ba0c4452aab6ecdaf8a62d567bb3c4684e4f0",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2203-09509",
+     "ArXiv": "2203.09509",
+     "ACL": "2022.acl-long.234",
+     "DOI": "10.48550/arXiv.2203.09509",
+     "CorpusId": 247519233
+    },
+    "title": "ToxiGen: A Large-Scale Machine-Generated Dataset for Adversarial and Implicit Hate Speech Detection",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2022,
+    "citationCount": 683,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2203.09509",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2203.09509, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "32452740",
+      "name": "Thomas Hartvigsen"
+     },
+     {
+      "authorId": "119902504",
+      "name": "Saadia Gabriel"
+     },
+     {
+      "authorId": "2247662718",
+      "name": "Hamid Palangi"
+     },
+     {
+      "authorId": "2729164",
+      "name": "Maarten Sap"
+     },
+     {
+      "authorId": "2054540338",
+      "name": "Dipankar Ray"
+     },
+     {
+      "authorId": "1783184",
+      "name": "Ece Kamar"
+     }
+    ],
+    "abstract": "Toxic language detection systems often falsely flag text that contains minority group mentions as toxic, as those groups are often the targets of online hate. Such over-reliance on spurious correlations also causes systems to struggle with detecting implicitly toxic language.To help mitigate these issues, we create ToxiGen, a new large-scale and machine-generated dataset of 274k toxic and benign statements about 13 minority groups. We develop a demonstration-based prompting framework and an adversarial classifier-in-the-loop decoding method to generate subtly toxic and benign text with a massive pretrained language model. Controlling machine generation in this way allows ToxiGen to cover implicitly toxic text at a larger scale, and about more demographic groups, than previous resources of human-written text. We conduct a human evaluation on a challenging subset of ToxiGen and find that annotators struggle to distinguish machine-generated text from human-written language. We also find that 94.5% of toxic examples are labeled as hate speech by human annotators. Using three publicly-available datasets, we show that finetuning a toxicity classifier on our data improves its performance on human-written data substantially. We also demonstrate that ToxiGen can be used to fight machine-generated toxicity as finetuning improves the classifier significantly on our evaluation subset."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c1057e4e2b88c2f4f3d7c4517233c70efc231824",
+    "externalIds": {
+     "DBLP": "conf/ispa/HouJWLH21",
+     "DOI": "10.1109/ISPA-BDCloud-SocialCom-SustainCom52081.2021.00074",
+     "CorpusId": 245388192
+    },
+    "title": "Diagnosing Performance Issues in Microservices with Heterogeneous Data Source",
+    "venue": "2021 IEEE Intl Conf on Parallel & Distributed Processing with Applications, Big Data & Cloud Computing, Sustainable Computing & Communications, Social Computing & Networking (ISPA/BDCloud/SocialCom/SustainCom)",
+    "year": 2021,
+    "citationCount": 69,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISPA-BDCloud-SocialCom-SustainCom52081.2021.00074?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISPA-BDCloud-SocialCom-SustainCom52081.2021.00074, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2028960931",
+      "name": "Chuanjia Hou"
+     },
+     {
+      "authorId": "2056066951",
+      "name": "Tong Jia"
+     },
+     {
+      "authorId": "2108742056",
+      "name": "Yifan Wu"
+     },
+     {
+      "authorId": "2153643350",
+      "name": "Ying Li"
+     },
+     {
+      "authorId": "2146364553",
+      "name": "Jing Han"
+     }
+    ],
+    "abstract": "Microservices architecture is vulnerable to performance issues due to its highly fine-grained decomposition of an application. To diagnose performance issues in microservices, existing works utilize system metrics as the specific indicator and do a lot of heavy computation such as building service dependency graphs during the diagnosing process.To improve the effectiveness and efficiency of issue diagnosing, we propose PDiagnose, a practical approach using multiple data sources including metrics, logs and traces jointly to diagnose performance issues in microservices systems. Through combining lightweight unsupervised anomaly detection algorithms and vote-based issue localization strategy, PDiagnose is application-agnostic and can localize root cause indicators accurately. Our evaluation on two public-available datasets shows that PDiagnose can achieve an overall recall of 84.8%, outperforming the best baseline approach. Meanwhile, the diagnosis duration of PDiagnose is also promising."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9549ce191be2f4744f022f5bc48c6e0e56d1bb23",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2108-12901",
+     "ArXiv": "2108.12901",
+     "DOI": "10.26226/morressier.613b54401459512fce6a7cda",
+     "CorpusId": 237354107
+    },
+    "title": "BoostNSift: A Query Boosting and Code Sifting Technique for Method Level Bug Localization",
+    "venue": "IEEE Working Conference on Source Code Analysis and Manipulation",
+    "year": 2021,
+    "citationCount": 16,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2108.12901",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2108.12901, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2141789369",
+      "name": "A. Razzaq"
+     },
+     {
+      "authorId": "144383043",
+      "name": "J. Buckley"
+     },
+     {
+      "authorId": "144524942",
+      "name": "James Vincent Patten"
+     },
+     {
+      "authorId": "1934548",
+      "name": "M. Chochlov"
+     },
+     {
+      "authorId": "150029321",
+      "name": "A. Sai"
+     }
+    ],
+    "abstract": "Locating bugs is an important, but effort-intensive and time-consuming task, when dealing with large-scale systems. To address this, Information Retrieval (IR) techniques are increasingly being used to suggest potential buggy source code locations, for given bug reports. While IR techniques are very scalable, in practice their effectiveness in accurately localizing bugs in a software system remains low. Results of empirical studies suggest that the effectiveness of bug localization techniques can be augmented by the configuration of queries used to locate buggy code. However, in most IR-based bug localization techniques, presented by researchers, the impact of the queries’ configurations is not fully considered. In a similar vein, techniques consider all code elements as equally suspicious of being buggy while localizing bugs, but this is not always the case either.In this paper, we present a new method-level, information-retrieval-based bug localization technique called \"BoostNSift\". BoostNSift exploits the important information in queries by ‘boost’ing that information, and then ‘sift’s the identified code elements, based on a novel technique that emphasizes the code elements’ specific relatedness to a bug report over its generic relatedness to all bug reports. To evaluate the performance of BoostNSift, we employed a state-of-the-art empirical design that has been commonly used for evaluating file level IR-based bug localization techniques: 6851 bugs are selected from commonly used Eclipse, AspectJ, SWT, and ZXing benchmarks and made openly available for method-level analyses. The performance of BoostNSift is compared with the openly-available state-of-the-art IR-based BugLocator, BLUiR, and BLIA techniques. Experiments show that BoostNSift improves on BLUiR by up to 324%, on BugLocator by up to 297%, and on BLIA up to 120%, in terms of Mean Reciprocal Rank (MRR). Similar improvements are observed in terms of Mean Average Precision (MAP) and Top-N evaluation measures."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "23021ca0d8986a15f58d5646e71b69e53f7bf4ac",
+    "externalIds": {
+     "DBLP": "conf/iwqos/Li0JZWZWJYWCZNS21",
+     "DOI": "10.1109/IWQOS52092.2021.9521340",
+     "CorpusId": 237319563
+    },
+    "title": "Practical Root Cause Localization for Microservice Systems via Trace Analysis",
+    "venue": "International Workshop on Quality of Service",
+    "year": 2021,
+    "citationCount": 191,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IWQOS52092.2021.9521340?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IWQOS52092.2021.9521340, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109963271",
+      "name": "Zeyan Li"
+     },
+     {
+      "authorId": "123878903",
+      "name": "Jun-Jie Chen"
+     },
+     {
+      "authorId": "2067022941",
+      "name": "Rui Jiao"
+     },
+     {
+      "authorId": "38403381",
+      "name": "Nengwen Zhao"
+     },
+     {
+      "authorId": "2447651112",
+      "name": "Zhijie Wang"
+     },
+     {
+      "authorId": "2340367679",
+      "name": "Shuwei Zhang"
+     },
+     {
+      "authorId": "2431552212",
+      "name": "Yanjun Wu"
+     },
+     {
+      "authorId": "2294965394",
+      "name": "Long Jiang"
+     },
+     {
+      "authorId": "2148405785",
+      "name": "Leiqin Yan"
+     },
+     {
+      "authorId": "2462618629",
+      "name": "Zi-Kai Wang"
+     },
+     {
+      "authorId": "2022232183",
+      "name": "Zhekang Chen"
+     },
+     {
+      "authorId": "1978123095",
+      "name": "Wenchi Zhang"
+     },
+     {
+      "authorId": "2816039",
+      "name": "Xiaohui Nie"
+     },
+     {
+      "authorId": "2155086",
+      "name": "Kaixin Sui"
+     },
+     {
+      "authorId": "1784745",
+      "name": "Dan Pei"
+     }
+    ],
+    "abstract": "Microservice architecture is applied by an increasing number of systems because of its benefits on delivery, scalability, and autonomy. It is essential but challenging to localize root-cause microservices promptly when a fault occurs. Traces are helpful for root-cause microservice localization, and thus many recent approaches utilize them. However, these approaches are less practical due to relying on supervision or other unrealistic assumptions. To overcome their limitations, we propose a more practical root-cause microservice localization approach named TraceRCA. The key insight of TraceRCA is that a microservice with more abnormal and less normal traces passing through it is more likely to be the root cause. Based on it, TraceRCA is composed of trace anomaly detection, suspicious microservice set mining and microservice ranking. We conducted experiments on hundreds of injected faults in a widely-used open-source microservice benchmark and a production system. The results show that TraceRCA is effective in various situations. The top-1 accuracy of TraceRCA outperforms the state-of-the-art unsupervised approaches by 44.8%. Besides, TraceRCA is applied in a large commercial bank, and it helps operators localize root causes for real-world faults accurately and efficiently. We also share some lessons learned from our real-world deployment."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "144b9bc80570da1acf83bb6fb26dcbdbc229e217",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2105-12378",
+     "ArXiv": "2105.12378",
+     "DOI": "10.1145/3501297",
+     "CorpusId": 235195790
+    },
+    "title": "Anomaly Detection and Failure Root Cause Analysis in (Micro) Service-Based Cloud Applications: A Survey",
+    "venue": "ACM Computing Surveys",
+    "year": 2021,
+    "citationCount": 298,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2105.12378",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2105.12378, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2265546",
+      "name": "J. Soldani"
+     },
+     {
+      "authorId": "1787701",
+      "name": "Antonio Brogi"
+     }
+    ],
+    "abstract": "The proliferation of services and service interactions within microservices and cloud-native applications, makes it harder to detect failures and to identify their possible root causes, which is, on the other hand crucial to promptly recover and fix applications. Various techniques have been proposed to promptly detect failures based on their symptoms, viz., observing anomalous behaviour in one or more application services, as well as to analyse logs or monitored performance of such services to determine the possible root causes for observed anomalies. The objective of this survey is to provide a structured overview and qualitative analysis of currently available techniques for anomaly detection and root cause analysis in modern multi-service applications. Some open challenges and research directions stemming out from the analysis are also discussed."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "74a922ffa104f1a34016153453edbdccc25f7562",
+    "externalIds": {
+     "DOI": "10.1109/CloudIntelligence52565.2021.00015",
+     "CorpusId": 237445836
+    },
+    "title": "MicroDiag: Fine-grained Performance Diagnosis for Microservice Systems",
+    "venue": "2021 IEEE/ACM International Workshop on Cloud Intelligence (CloudIntelligence)",
+    "year": 2021,
+    "citationCount": 94,
+    "openAccessPdf": {
+     "url": "https://inria.hal.science/hal-03155797",
+     "status": "GREEN",
+     "license": "other-oa",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CloudIntelligence52565.2021.00015?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CloudIntelligence52565.2021.00015, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2112326408",
+      "name": "Li Wu"
+     },
+     {
+      "authorId": "2548512",
+      "name": "Johan Tordsson"
+     },
+     {
+      "authorId": "150139636",
+      "name": "Jasmin Bogatinovski"
+     },
+     {
+      "authorId": "1685517",
+      "name": "E. Elmroth"
+     },
+     {
+      "authorId": "144754478",
+      "name": "Odej Kao"
+     }
+    ],
+    "abstract": "Microservice architecture has emerged as a popular pattern for developing large-scale applications for its benefits of flexibility, scalability, and agility. However, the large number of services and complex dependencies make it difficult and time-consuming to diagnose performance issues. We propose Micro-Diag, an automated system to localize root causes of performance issues in microservice systems at a fine granularity, including not only locating the faulty component but also discovering detailed information for its abnormality. MicroDiag constructs a component dependency graph and performs causal inference on diverse anomaly symptoms to derive a metrics causality graph, which is used to infer root causes. Our experimental evaluation on a microservice benchmark running in a Kubernetes cluster shows that MicroDiag localizes root causes well, with 97% precision of the top 3 most likely root causes, outperforming state-of-the-art methods by at least 31.1%."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7d8af057590e4057990a3409e2231a31b922ae4c",
+    "externalIds": {
+     "DBLP": "conf/icse/LiuH0LZGLOW21",
+     "ArXiv": "2103.01782",
+     "DOI": "10.1109/ICSE-SEIP52600.2021.00043",
+     "CorpusId": 232092794
+    },
+    "title": "MicroHECL: High-Efficient Root Cause Localization in Large-Scale Microservice Systems",
+    "venue": "2021 IEEE/ACM 43rd International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)",
+    "year": 2021,
+    "citationCount": 220,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2103.01782",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2103.01782, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "122914303",
+      "name": "Dewei Liu"
+     },
+     {
+      "authorId": "2111837949",
+      "name": "Chuan He"
+     },
+     {
+      "authorId": "143621878",
+      "name": "Xin Peng"
+     },
+     {
+      "authorId": "1666645566",
+      "name": "F. Lin"
+     },
+     {
+      "authorId": "2200054354",
+      "name": "Chen-Xi Zhang"
+     },
+     {
+      "authorId": "2058166785",
+      "name": "Shengfang Gong"
+     },
+     {
+      "authorId": "2431127881",
+      "name": "Ziang Li"
+     },
+     {
+      "authorId": "2053683567",
+      "name": "Jiayu Ou"
+     },
+     {
+      "authorId": "2265757596",
+      "name": "Zhe-Shun Wu"
+     }
+    ],
+    "abstract": "Availability issues of industrial microservice systems (e.g., drop of successfully placed orders and processed transactions) directly affect the running of the business. These issues are usually caused by various types of service anomalies which propagate along service dependencies. Accurate and high-efficient root cause localization is thus a critical challenge for large-scale industrial microservice systems. Existing approaches use service dependency graph based analysis techniques to automatically locate root causes. However, these approaches are limited due to their inaccurate detection of service anomalies and inefficient traversing of service dependency graph. In this paper, we propose a high-efficient root cause localization approach for availability issues of microservice systems, called MicroHECL. Based on a dynamically constructed service call graph, MicroHECL analyzes possible anomaly propagation chains, and ranks candidate root causes based on correlation analysis. We combine machine learning and statistical methods and design customized models for the detection of different types of service anomalies (i.e., performance, reliability, traffic). To improve the efficiency, we adopt a pruning strategy to eliminate irrelevant service calls in anomaly propagation chain analysis. Experimental studies show that MicroHECL significantly outperforms two state-of-the-art baseline approaches in terms of both accuracy and efficiency. MicroHECL has been used in Alibaba and achieves a top-3 hit ratio of 68% with root cause localization time reduced from 30 minutes to 5 minutes."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "cf7b6c0b65520c3157ce09a2d979584abe514596",
+    "externalIds": {
+     "DBLP": "conf/icse/Li0N21a",
+     "ArXiv": "2103.00270",
+     "DOI": "10.1109/ICSE43902.2021.00067",
+     "CorpusId": 232075686
+    },
+    "title": "Fault Localization with Code Coverage Representation Learning",
+    "venue": "International Conference on Software Engineering",
+    "year": 2021,
+    "citationCount": 191,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2103.00270",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2103.00270, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "6299740",
+      "name": "Yi Li"
+     },
+     {
+      "authorId": "2145317386",
+      "name": "Shaohua Wang"
+     },
+     {
+      "authorId": "2327697",
+      "name": "T. Nguyen"
+     }
+    ],
+    "abstract": "In this paper, we propose DeepRL4FL, a deep learning fault localization (FL) approach that locates the buggy code at the statement and method levels by treating FL as an image pattern recognition problem. DeepRL4FL does so via novel code coverage representation learning (RL) and data dependencies RL for program statements. Those two types of RL on the dynamic information in a code coverage matrix are also combined with the code representation learning on the static information of the usual suspicious source code. This combination is inspired by crime scene investigation in which investigators analyze the crime scene (failed test cases and statements) and related persons (statements with dependencies), and at the same time, examine the usual suspects who have committed a similar crime in the past (similar buggy code in the training data). For the code coverage information, DeepRL4FL first orders the test cases and marks error-exhibiting code statements, expecting that a model can recognize the patterns discriminating between faulty and non-faulty statements/methods. For dependencies among statements, the suspiciousness of a statement is seen taking into account the data dependencies to other statements in execution and data flows, in addition to the statement by itself. Finally, the vector representations for code coverage matrix, data dependencies among statements, and source code are combined and used as the input of a classifier built from a Convolution Neural Network to detect buggy statements/methods. Our empirical evaluation shows that DeepRL4FL improves the top-1 results over the state-of-the-art statement-level FL baselines from 173.1% to 491.7%. It also improves the top-1 results over the existing method-level FL baselines from 15.0% to 206.3%."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f168f2ee8495b36db9c487ee035a7c3b5551f794",
+    "externalIds": {
+     "MAG": "3047881323",
+     "DBLP": "conf/sigsoft/ChenKLZZXZYSXDG20",
+     "DOI": "10.1145/3368089.3417055",
+     "CorpusId": 221792244
+    },
+    "title": "Towards intelligent incident management: why we need it and how we make it",
+    "venue": "ESEC/SIGSOFT FSE",
+    "year": 2020,
+    "citationCount": 126,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3368089.3417055?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3368089.3417055, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "9220842",
+      "name": "Zhuangbin Chen"
+     },
+     {
+      "authorId": "2110042497",
+      "name": "Yu Kang"
+     },
+     {
+      "authorId": "2007715136",
+      "name": "Li-Qun Li"
+     },
+     {
+      "authorId": "2115462873",
+      "name": "Xu Zhang"
+     },
+     {
+      "authorId": "46702864",
+      "name": "Hong-Yu Zhang"
+     },
+     {
+      "authorId": "47995190",
+      "name": "Hui Xu"
+     },
+     {
+      "authorId": "2286674092",
+      "name": "Yang-Fan Zhou"
+     },
+     {
+      "authorId": "2153205985",
+      "name": "Li Yang"
+     },
+     {
+      "authorId": "2007722055",
+      "name": "Jeffrey Sun"
+     },
+     {
+      "authorId": "1485339077",
+      "name": "Zhang-Wei Xu"
+     },
+     {
+      "authorId": "34402895",
+      "name": "Ying-Nong Dang"
+     },
+     {
+      "authorId": "2153408680",
+      "name": "Feng Gao"
+     },
+     {
+      "authorId": "2007757792",
+      "name": "Pu Zhao"
+     },
+     {
+      "authorId": "2007693904",
+      "name": "Bo Qiao"
+     },
+     {
+      "authorId": "2793487",
+      "name": "Qingwei Lin"
+     },
+     {
+      "authorId": "2109581369",
+      "name": "Dong-Mei Zhang"
+     },
+     {
+      "authorId": "1785083",
+      "name": "Michael R. Lyu"
+     }
+    ],
+    "abstract": "The management of cloud service incidents (unplanned interruptions or outages of a service/product) greatly affects customer satisfaction and business revenue. After years of efforts, cloud enterprises are able to solve most incidents automatically and timely. However, in practice, we still observe critical service incidents that occurred in an unexpected manner and orchestrated diagnosis workflow failed to mitigate them. In order to accelerate the understanding of unprecedented incidents and provide actionable recommendations, modern incident management system employs the strategy of AIOps (Artificial Intelligence for IT Operations). In this paper, to provide a broad view of industrial incident management and understand the modern incident management system, we conduct a comprehensive empirical study spanning over two years of incident management practices at Microsoft. Particularly, we identify two critical challenges (namely, incomplete service/resource dependencies and imprecise resource health assessment) and investigate the underlying reasons from the perspective of cloud system design and operations. We also present IcM BRAIN, our AIOps framework towards intelligent incident management, and show its practical benefits conveyed to the cloud services of Microsoft."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "cef430b1753da9c58ab858521f96af18cfbfcde5",
+    "externalIds": {
+     "MAG": "3099837301",
+     "DBLP": "conf/sigsoft/Guo0WLJDXS20",
+     "DOI": "10.1145/3368089.3417066",
+     "CorpusId": 226274204
+    },
+    "title": "Graph-based trace analysis for microservice architecture understanding and problem diagnosis",
+    "venue": "ESEC/SIGSOFT FSE",
+    "year": 2020,
+    "citationCount": 131,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3368089.3417066?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3368089.3417066, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2146371624",
+      "name": "Xiaofeng Guo"
+     },
+     {
+      "authorId": "143621878",
+      "name": "Xin Peng"
+     },
+     {
+      "authorId": "49528055",
+      "name": "Hanzhang Wang"
+     },
+     {
+      "authorId": "2007825016",
+      "name": "Wanxue Li"
+     },
+     {
+      "authorId": "2007797226",
+      "name": "Huai Jiang"
+     },
+     {
+      "authorId": "2056669504",
+      "name": "Dan Ding"
+     },
+     {
+      "authorId": "2144072272",
+      "name": "Tao Xie"
+     },
+     {
+      "authorId": "3151024",
+      "name": "Lang Su"
+     }
+    ],
+    "abstract": "Microservice systems are highly dynamic and complex. For such systems, operation engineers and developers highly rely on trace analysis to understand architectures and diagnose various problems such as service failures and quality degradation. However, the huge number of traces produced at runtime makes it challenging to capture the required information in real-time. To address the faced challenges, in this paper, we propose a graph-based microservice trace analysis approach GMTA for understanding architecture and diagnosing various problems. Built on a graph-based representation, GMTA includes efficient processing of traces produced on the fly. It abstracts traces into different paths and further groups them into business flows. To support various analytical applications, GMTA includes an efficient storage and access mechanism by combining a graph database and a real-time analytics database and using a carefully designed storage structure. Based on GMTA, we construct analytical applications for architecture understanding and problem diagnosis, these applications support various needs such as visualizing service dependencies, making architectural decisions, analyzing the changes of services behaviors, detecting performance issues, and locating root causes. GMTA has been implemented and deployed in eBay. An experimental study based on trace data produced by eBay demonstrates GMTA's effectiveness and efficiency for architecture understanding and problem diagnosis. Case studies conducted in eBay's monitoring team and Site Reliability Engineering (SRE) team further confirm GMTA's substantial benefits in industrial-scale microservice systems."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ed1cbc5f2760d7d2dda8bfb5fe6fb58a4ddf294a",
+    "externalIds": {
+     "MAG": "3083560262",
+     "DBLP": "journals/pvldb/MaYZWZJHLLQLCP20",
+     "DOI": "10.14778/3389133.3389136",
+     "CorpusId": 216561890
+    },
+    "title": "Diagnosing root causes of intermittent slow queries in cloud databases",
+    "venue": "Proceedings of the VLDB Endowment",
+    "year": 2020,
+    "citationCount": 136,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.14778/3389133.3389136?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.14778/3389133.3389136, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3152770",
+      "name": "Ming-Hua Ma"
+     },
+     {
+      "authorId": "2069534314",
+      "name": "Zheng Yin"
+     },
+     {
+      "authorId": "2841424",
+      "name": "Sheng-Lin Zhang"
+     },
+     {
+      "authorId": "50695586",
+      "name": "Sheng Wang"
+     },
+     {
+      "authorId": "2113919674",
+      "name": "Christopher Zheng"
+     },
+     {
+      "authorId": "153523578",
+      "name": "Xinhao Jiang"
+     },
+     {
+      "authorId": "2118878945",
+      "name": "Hanwen Hu"
+     },
+     {
+      "authorId": "143725173",
+      "name": "Cheng Luo"
+     },
+     {
+      "authorId": "2110507041",
+      "name": "Yilin Li"
+     },
+     {
+      "authorId": "1966531",
+      "name": "Nengjun Qiu"
+     },
+     {
+      "authorId": "2146324505",
+      "name": "Fei-Fei Li"
+     },
+     {
+      "authorId": "2118430355",
+      "name": "Changcheng Chen"
+     },
+     {
+      "authorId": "1784745",
+      "name": "Dan Pei"
+     }
+    ],
+    "abstract": "With the growing market of cloud databases, careful detection and elimination of slow queries are of great importance to service stability. Previous studies focus on optimizing the slow queries that result from internal reasons (e.g., poorly-written SQLs). In this work, we discover a different set of slow queries which might be more hazardous to database users than other slow queries. We name such queries Intermittent Slow Queries (iSQs), because they usually result from intermittent performance issues that are external (e.g., at database or machine levels). Diagnosing root causes of iSQs is a tough but very valuable task. This paper presents iSQUAD, Intermittent Slow QUery Anomaly Diagnoser, a framework that can diagnose the root causes of iSQs with a loose requirement for human intervention. Due to the complexity of this issue, a machine learning approach comes to light naturally to draw the interconnection between iSQs and root causes, but it faces challenges in terms of versatility, labeling overhead and interpretability. To tackle these challenges, we design four components, i.e., Anomaly Extraction, Dependency Cleansing, Type-Oriented Pattern Integration Clustering (TOPIC) and Bayesian Case Model. iSQUAD consists of an offline clustering & explanation stage and an online root cause diagnosis & update stage. DBAs need to label each iSQ cluster only once at the offline stage unless a new type of iSQs emerges at the online stage. Our evaluations on real-world datasets from Alibaba OLTP Database show that iSQUAD achieves an iSQ root cause diagnosis average F1-score of 80.4%, and outperforms existing diagnostic tools in terms of accuracy and efficiency."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "53893c046c5051fc93f9d19687ede348a80adbbd",
+    "externalIds": {
+     "MAG": "2980518752",
+     "DBLP": "journals/tse/WenCTWHHC21",
+     "DOI": "10.1109/tse.2019.2948158",
+     "CorpusId": 207784361
+    },
+    "title": "Historical Spectrum Based Fault Localization",
+    "venue": "IEEE Transactions on Software Engineering",
+    "year": 2019,
+    "citationCount": 106,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/tse.2019.2948158?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/tse.2019.2948158, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "38784613",
+      "name": "Ming Wen"
+     },
+     {
+      "authorId": "123878903",
+      "name": "Jun-Jie Chen"
+     },
+     {
+      "authorId": "1976722537",
+      "name": "Yong-Qiang Tian"
+     },
+     {
+      "authorId": "39766214",
+      "name": "Rong-Xin Wu"
+     },
+     {
+      "authorId": "145478119",
+      "name": "Dan Hao"
+     },
+     {
+      "authorId": "123443478",
+      "name": "Shi Han"
+     },
+     {
+      "authorId": "143608708",
+      "name": "Shing-Chi Cheung"
+     }
+    ],
+    "abstract": "Spectrum-based fault localization (SBFL) techniques are widely studied and have been evaluated to be effective in locating faults. Recent studies also showed that developers from industry value automated SBFL techniques. However, their effectiveness is still limited by two main reasons. First, the test coverage information leveraged to construct the spectrum does not reflect the root cause directly. Second, SBFL suffers from the tie issue so that the buggy code entities can not be well differentiated from non-buggy ones. To address these challenges, we propose to leverage the information of version histories in fault localization based on the following two intuitions. First, version histories record how bugs are introduced to software projects and this information reflects the root cause of bugs directly. Second, the evolution histories of code can help differentiate those suspicious code entities ranked in tie by SBFL. Our intuitions are also inspired by the observations on debugging practices from large open source projects and industry. Based on the intuitions, we propose a novel technique HSFL (historical spectrum based fault localization). Specifically, HSFL identifies bug-inducing commits from the version history in the first step. It then constructs historical spectrum (denoted as Histrum) based on bug-inducing commits, which is another dimension of spectrum orthogonal to the coverage based spectrum used in SBFL. HSFL finally ranks the suspicious code elements based on our proposed Histrum and the conventional spectrum. HSFL outperforms the state-of-the-art SBFL techniques significantly on the Defects4J benchmark. Specifically, it locates and ranks the buggy statement at Top-1 for 77.8 percent more bugs as compared with SBFL, and 33.9 percent more bugs at Top-5. Besides, for the metrics MAP and MRR, HSFL achieves an average improvement of 28.3 and 40.8 percent over all bugs, respectively. Moreover, HSFL can also outperform other six families of fault localization techniques, and our proposed Histrum model can be integrated with different families of techniques and boost their performance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6fbc0f7544fc9ca7cd29c9811c4cbf6acf5ab981",
+    "externalIds": {
+     "MAG": "2958754741",
+     "DBLP": "conf/issta/LiLZZ19",
+     "DOI": "10.1145/3293882.3330574",
+     "CorpusId": 195891657
+    },
+    "title": "DeepFL: integrating multiple fault diagnosis dimensions for deep fault localization",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2019,
+    "citationCount": 377,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3293882.3330574",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3293882.3330574?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3293882.3330574, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2118028691",
+      "name": "Xia Li"
+     },
+     {
+      "authorId": null,
+      "name": "Wei Li"
+     },
+     {
+      "authorId": "2108444948",
+      "name": "Yuqun Zhang"
+     },
+     {
+      "authorId": "2145398332",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Learning-based fault localization has been intensively studied recently. Prior studies have shown that traditional Learning-to-Rank techniques can help precisely diagnose fault locations using various dimensions of fault-diagnosis features, such as suspiciousness values computed by various off-the-shelf fault localization techniques. However, with the increasing dimensions of features considered by advanced fault localization techniques, it can be quite challenging for the traditional Learning-to-Rank algorithms to automatically identify effective existing/latent features. In this work, we propose DeepFL, a deep learning approach to automatically learn the most effective existing/latent features for precise fault localization. Although the approach is general, in this work, we collect various suspiciousness-value-based, fault-proneness-based and textual-similarity-based features from the fault localization, defect prediction and information retrieval areas, respectively. DeepFL has been studied on 395 real bugs from the widely used Defects4J benchmark. The experimental results show DeepFL can significantly outperform state-of-the-art TraPT/FLUCCS (e.g., localizing 50+ more faults within Top-1). We also investigate the impacts of deep model configurations (e.g., loss functions and epoch settings) and features. Furthermore, DeepFL is also surprisingly effective for cross-project prediction."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "79587250f7c0085f888b08c0a2f6d644ed8581a3",
+    "externalIds": {
+     "MAG": "2919796195",
+     "DBLP": "journals/infsof/ZhangL0L19",
+     "DOI": "10.1016/J.INFSOF.2019.03.001",
+     "CorpusId": 86517127
+    },
+    "title": "FineLocator: A novel approach to method-level fine-grained bug localization by query expansion",
+    "venue": "Information and Software Technology",
+    "year": 2019,
+    "citationCount": 61,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.INFSOF.2019.03.001?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.INFSOF.2019.03.001, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2155675728",
+      "name": "Wen Zhang"
+     },
+     {
+      "authorId": "2118273546",
+      "name": "Ziqiang Li"
+     },
+     {
+      "authorId": "40326638",
+      "name": "Qing Wang"
+     },
+     {
+      "authorId": "2116821641",
+      "name": "Juan Li"
+     }
+    ],
+    "abstract": "Abstract Context Bug localization, namely, to locate suspicious snippets from source code files for developers to fix the bug, is crucial for software quality assurance and software maintenance. Effective bug localization technique is desirable for software developers to reduce the effort involved in bug resolution. State-of-the-art bug localization techniques concentrate on file-level coarse-grained localization by lexical matching bug reports and source code files. However, this would bring about a heavy burden for developers to locate feasible code snippets to make change with the goal of fixing the bug. Objective This paper proposes a novel approach called FineLocator to method-level fine-grained bug localization by using semantic similarity, temporal proximity and call dependency for method expansion. Method Firstly, the bug reports and the methods of source code are represented by numeric vectors using word embedding (word2vec) and the TF-IDF method. Secondly, we propose three query expansion scores as semantic similarity score, temporal proximity score and call dependency score to address the representation sparseness problem caused by the short lengths of methods in the source code. Then, the representation of a method with short length is augmented by elements of its neighboring methods with query expansion. Thirdly, when a new bug report is incoming, FineLocator will retrieve the methods in source code by similarity ranking on the bug report and the augmented methods for bug localization. Results We collect bug repositories of ArgoUML, Maven, Kylin, Ant and AspectJ projects to investigate the performance of the proposed FineLocator approach. Experimental results demonstrate that the proposed FineLocator approach can improve the performances of method-level bug localization at average by 20%, 21% and 17% measured by Top-N indicator, MAP and MRR respectively, in comparison with state-of-the-art techniques. Conclusion This is the first paper to demonstrate how to make use of method expansion to address the representation sparseness problem for method-level fine-grained bug localization."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "44a332bca1d586d0ea7955933f658e08078e5426",
+    "externalIds": {
+     "MAG": "2951025064",
+     "ArXiv": "1803.09939",
+     "DBLP": "journals/tse/ZouLXEZ21",
+     "DOI": "10.1109/TSE.2019.2892102",
+     "CorpusId": 4401453
+    },
+    "title": "An Empirical Study of Fault Localization Families and Their Combinations",
+    "venue": "IEEE Transactions on Software Engineering",
+    "year": 2018,
+    "citationCount": 257,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/1803.09939",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1803.09939, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "36960400",
+      "name": "Daming Zou"
+     },
+     {
+      "authorId": "153413206",
+      "name": "Jingjing Liang"
+     },
+     {
+      "authorId": "3096536",
+      "name": "Yingfei Xiong"
+     },
+     {
+      "authorId": "6698059",
+      "name": "Michael D. Ernst"
+     },
+     {
+      "authorId": "144281339",
+      "name": "Lu Zhang"
+     }
+    ],
+    "abstract": "The performance of fault localization techniques is critical to their adoption in practice. This paper reports on an empirical study of a wide range of fault localization techniques on real-world faults. Different from previous studies, this paper (1) considers a wide range of techniques from different families, (2) combines different techniques, and (3) considers the execution time of different techniques. Our results reveal that a combined technique significantly outperforms any individual technique (200 percent increase in faults localized in Top 1), suggesting that combination may be a desirable way to apply fault localization techniques and that future techniques should also be evaluated in the combined setting. Our implementation is publicly available for evaluating and combining fault localization techniques."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e1a2c4cb9db7f84b051f123e197fd0899e61eec8",
+    "externalIds": {
+     "DBLP": "conf/icse/LinZLZC16",
+     "MAG": "2401686019",
+     "DOI": "10.1145/2889160.2889232",
+     "CorpusId": 10476185
+    },
+    "title": "Log Clustering Based Problem Identification for Online Service Systems",
+    "venue": "2016 IEEE/ACM 38th International Conference on Software Engineering Companion (ICSE-C)",
+    "year": 2016,
+    "citationCount": 553,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2889160.2889232?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2889160.2889232, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2793487",
+      "name": "Qingwei Lin"
+     },
+     {
+      "authorId": "46702864",
+      "name": "Hong-Yu Zhang"
+     },
+     {
+      "authorId": "4648762",
+      "name": "Jian-Guang Lou"
+     },
+     {
+      "authorId": "2153637326",
+      "name": "Yu Zhang"
+     },
+     {
+      "authorId": "2478868415",
+      "name": "Xuewei Chen"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "98e53e7b44608c07d7ae69807219084701f63ba3",
+    "externalIds": {
+     "DBLP": "conf/icsm/ZawawyKM10",
+     "MAG": "1998069884",
+     "DOI": "10.1109/ICSM.2010.5609556",
+     "CorpusId": 12935404
+    },
+    "title": "Log filtering and interpretation for root cause analysis",
+    "venue": "2010 IEEE International Conference on Software Maintenance",
+    "year": 2010,
+    "citationCount": 42,
+    "openAccessPdf": {
+     "url": "http://doi.org/10.1109/ICSM.2010.5609556",
+     "status": "GREEN",
+     "license": "other-oa",
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSM.2010.5609556?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSM.2010.5609556, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2327776",
+      "name": "Hamzeh Zawawy"
+     },
+     {
+      "authorId": "1722056",
+      "name": "K. Kontogiannis"
+     },
+     {
+      "authorId": "1750566",
+      "name": "J. Mylopoulos"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7e640729cca5a82c205bf95f346867097446838c",
+    "externalIds": {
+     "MAG": "1565746575",
+     "DBLP": "journals/jmlr/Demsar06",
+     "CorpusId": 7553535
+    },
+    "title": "Statistical Comparisons of Classifiers over Multiple Data Sets",
+    "venue": "Journal of machine learning research",
+    "year": 2006,
+    "citationCount": 13945,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2701105",
+      "name": "J. Demšar"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f4088fe7e0f70aff14cee09c5acb70851c332f12",
+    "externalIds": {
+     "MAG": "2102742419",
+     "DBLP": "journals/tse/AndrewsBLN06",
+     "DOI": "10.1109/TSE.2006.83",
+     "CorpusId": 7190661
+    },
+    "title": "Using Mutation Analysis for Assessing and Comparing Testing Coverage Criteria",
+    "venue": "IEEE Transactions on Software Engineering",
+    "year": 2006,
+    "citationCount": 512,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TSE.2006.83?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TSE.2006.83, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "48457639",
+      "name": "J. Andrews"
+     },
+     {
+      "authorId": "1722904",
+      "name": "L. Briand"
+     },
+     {
+      "authorId": "1689124",
+      "name": "Y. Labiche"
+     },
+     {
+      "authorId": "2336007",
+      "name": "A. Namin"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "60b05f32c32519a809f21642ef1eb3eaf3848008",
+    "externalIds": {
+     "MAG": "2154652894",
+     "ACL": "W04-1013",
+     "CorpusId": 964287
+    },
+    "title": "ROUGE: A Package for Automatic Evaluation of Summaries",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2004,
+    "citationCount": 22320,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://aclanthology.org/W04-1013, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1781574",
+      "name": "Chin-Yew Lin"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d7da009f457917aa381619facfa5ffae9329a6e9",
+    "externalIds": {
+     "DBLP": "conf/acl/PapineniRWZ02",
+     "ACL": "P02-1040",
+     "MAG": "2101105183",
+     "DOI": "10.3115/1073083.1073135",
+     "CorpusId": 11080756
+    },
+    "title": "Bleu: a Method for Automatic Evaluation of Machine Translation",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2002,
+    "citationCount": 35220,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://aclanthology.org/P02-1040, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3323275",
+      "name": "K. Papineni"
+     },
+     {
+      "authorId": "46924970",
+      "name": "Salim Roukos"
+     },
+     {
+      "authorId": "144582029",
+      "name": "T. Ward"
+     },
+     {
+      "authorId": "2587983",
+      "name": "Wei-Jing Zhu"
+     }
+    ],
+    "abstract": "Human evaluations of machine translation are extensive but expensive. Human evaluations can take months to finish and involve human labor that can not be reused. We propose a method of automatic machine translation evaluation that is quick, inexpensive, and language-independent, that correlates highly with human evaluation, and that has little marginal cost per run. We present this method as an automated understudy to skilled human judges which substitutes for them when there is need for quick or frequent evaluations."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8c05087764240e5926a45861bb3a73e9c2fe9142",
+    "externalIds": {
+     "MAG": "1978813754",
+     "DOI": "10.1037/0033-2909.114.3.494",
+     "CorpusId": 120113824
+    },
+    "title": "Dominance statistics: Ordinal analyses to answer ordinal questions.",
+    "venue": "",
+    "year": 1993,
+    "citationCount": 1660,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1037/0033-2909.114.3.494?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1037/0033-2909.114.3.494, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3755210",
+      "name": "N. Cliff"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6fcf3f1c5132e973655d4ab953d2687b225afa89",
+    "externalIds": {
+     "MAG": "2037789405",
+     "DOI": "10.1037/H0026256",
+     "CorpusId": 29694079
+    },
+    "title": "Weighted kappa: Nominal scale agreement provision for scaled disagreement or partial credit.",
+    "venue": "",
+    "year": 1968,
+    "citationCount": 9176,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1037/H0026256?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1037/H0026256, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145670758",
+      "name": "Jacob Cohen"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "60f788264e6278374be9dabd8e2a644cc65129b6",
+    "externalIds": {
+     "MAG": "1972978214",
+     "DOI": "10.1214/AOMS/1177730491",
+     "CorpusId": 14328772
+    },
+    "title": "On a Test of Whether one of Two Random Variables is Stochastically Larger than the Other",
+    "venue": "",
+    "year": 1947,
+    "citationCount": 15157,
+    "openAccessPdf": {
+     "url": "https://projecteuclid.org/journals/annals-of-mathematical-statistics/volume-18/issue-1/On-a-Test-of-Whether-one-of-Two-Random-Variables/10.1214/aoms/1177730491.pdf",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1214/AOMS/1177730491?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1214/AOMS/1177730491, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "35255969",
+      "name": "H. B. Mann"
+     },
+     {
+      "authorId": "66730865",
+      "name": "D. Whitney"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "59d823fc9877f8d448ac4c2d90e38051026e3201",
+    "externalIds": {
+     "MAG": "1857789879",
+     "DOI": "10.1007/978-1-4612-4380-9_16",
+     "CorpusId": 53662922
+    },
+    "title": "Individual Comparisons by Ranking Methods",
+    "venue": "",
+    "year": 1945,
+    "citationCount": 18390,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-1-4612-4380-9_16?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-1-4612-4380-9_16, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "16957113",
+      "name": "F. Wilcoxon"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9c992cf836736f1aab28a0f295c0f13fd73d534a",
+    "externalIds": {
+     "DBLP": "journals/tifs/LiKWLWSWWMW25",
+     "DOI": "10.1109/TIFS.2025.3562704",
+     "CorpusId": 278015058
+    },
+    "title": "Yesterday Once MorE: Facilitating Linux Kernel Bug Reproduction via Reverse Fuzzing",
+    "venue": "IEEE Transactions on Information Forensics and Security",
+    "year": 2025,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TIFS.2025.3562704?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TIFS.2025.3562704, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2340808071",
+      "name": "Xing-Wei Li"
+     },
+     {
+      "authorId": "2109898352",
+      "name": "Yan Kang"
+     },
+     {
+      "authorId": "2293653018",
+      "name": "Cheng-Gang Wu"
+     },
+     {
+      "authorId": "2357019893",
+      "name": "Dan-Jun Liu"
+     },
+     {
+      "authorId": "2340930161",
+      "name": "Jiming Wang"
+     },
+     {
+      "authorId": "2312335609",
+      "name": "Yue Sun"
+     },
+     {
+      "authorId": "48551776",
+      "name": "Ze-Hui Wu"
+     },
+     {
+      "authorId": "2108700830",
+      "name": "Yun-Chao Wang"
+     },
+     {
+      "authorId": "2113552710",
+      "name": "Rong-Kuan Ma"
+     },
+     {
+      "authorId": "2267876307",
+      "name": "Qiang Wei"
+     }
+    ],
+    "abstract": "The Linux kernel remains vulnerable to numerous bugs, with approximately 65% detected by Syzkaller lacking Proof-of-Concept (PoC), hampering risk mitigation efforts. These bugs, termed irreproducible kernel bugs, highlight the challenge of statefulness issue-related irreproducibility in kernel fuzzing, which is an open research without definitive solutions. Our investigation reveals that suboptimal seed quality distribution in fuzzing is the root obstacle preventing effective tracking of the states leading to crashes. Inspired by this insight, we introduce Reverse Fuzzing (<inline-formula> <tex-math notation=\"LaTeX\">$\\text{RF}$ </tex-math></inline-formula>), an innovative approach that infers hard-to-reach states by continuously reverse-oriented deriving from subsequently encountered bridge states to increase reproduction probability. <inline-formula> <tex-math notation=\"LaTeX\">$\\text{RF}$ </tex-math></inline-formula> differentiates between the “trigger” seed, which directly causes crashes, and “activator” seeds, which establish the necessary preconditions, prioritizing exploration around <bold>trigger</bold> while simultaneously regenerating and maintaining <bold>activators</bold> during fuzzing, which effectively facilitate restructuring such elusive states from “yesterday”. We implement <inline-formula> <tex-math notation=\"LaTeX\">$\\text{YOME}$ </tex-math></inline-formula>, a prototype leveraging <inline-formula> <tex-math notation=\"LaTeX\">$\\text{RF}$ </tex-math></inline-formula> to strike a balance between fuzzing efficiency and effectiveness through customized scheduling and mutation strategies, armed with a refinement mechanism to improve seed quality distribution. Our evaluations validate that <inline-formula> <tex-math notation=\"LaTeX\">$\\text{YOME}$ </tex-math></inline-formula> reproduces 110% more bugs than previous kernel fuzzers and demonstrate its practicality in real-world scenarios. <inline-formula> <tex-math notation=\"LaTeX\">$\\text{YOME}$ </tex-math></inline-formula> generated 125 PoCs (30.1% of the total) and uncovered 23 unique bugs, with 40 confirmed and 5 assigned CVEs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9c0bd7b3ce3660a72e50f19b1fe4ee3034317aa6",
+    "externalIds": {
+     "DBLP": "conf/iclr/XuZZHZLPHZ025",
+     "CorpusId": 278497745
+    },
+    "title": "OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?",
+    "venue": "International Conference on Learning Representations",
+    "year": 2025,
+    "citationCount": 95,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2186630124",
+      "name": "Junjielong Xu"
+     },
+     {
+      "authorId": "2286512964",
+      "name": "Qinan Zhang"
+     },
+     {
+      "authorId": "2069512691",
+      "name": "Zhiqing Zhong"
+     },
+     {
+      "authorId": "2268726648",
+      "name": "Shilin He"
+     },
+     {
+      "authorId": "2479012273",
+      "name": "Chao-Yun Zhang"
+     },
+     {
+      "authorId": "2303522901",
+      "name": "Qing-Wei Lin"
+     },
+     {
+      "authorId": "2360307510",
+      "name": "Dan Pei"
+     },
+     {
+      "authorId": "2360641513",
+      "name": "Pin-Jia He"
+     },
+     {
+      "authorId": "2307618254",
+      "name": "Dong-Mei Zhang"
+     },
+     {
+      "authorId": "2279711828",
+      "name": "Qi Zhang"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5b6fdb2aea424d02c141da81d62b04d739d62b96",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2412-19437",
+     "CorpusId": 275118643
+    },
+    "title": "DeepSeek-V3 Technical Report",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 4267,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2307073216",
+      "name": "DeepSeek-AI"
+     },
+     {
+      "authorId": "2278677183",
+      "name": "A. Liu"
+     },
+     {
+      "authorId": "2337688451",
+      "name": "B. Feng"
+     },
+     {
+      "authorId": "2337687235",
+      "name": "Bing Xue"
+     },
+     {
+      "authorId": "2244285627",
+      "name": "Bing-Li Wang"
+     },
+     {
+      "authorId": "2337844023",
+      "name": "Bochao Wu"
+     },
+     {
+      "authorId": "2337772642",
+      "name": "Cheng-Da Lu"
+     },
+     {
+      "authorId": "2278389597",
+      "name": "Cheng-Gang Zhao"
+     },
+     {
+      "authorId": "2278221484",
+      "name": "C. Deng"
+     },
+     {
+      "authorId": "2337705874",
+      "name": "Chen-Yu Zhang"
+     },
+     {
+      "authorId": "2278217940",
+      "name": "C. Ruan"
+     },
+     {
+      "authorId": "2307085654",
+      "name": "Da-Mai Dai"
+     },
+     {
+      "authorId": "2278834796",
+      "name": "Daya Guo"
+     },
+     {
+      "authorId": "2278404250",
+      "name": "De-Jian Yang"
+     },
+     {
+      "authorId": "2274200088",
+      "name": "De-Li Chen"
+     },
+     {
+      "authorId": "2325992470",
+      "name": "Dong-Li Ji"
+     },
+     {
+      "authorId": "2278218944",
+      "name": "Erhang Li"
+     },
+     {
+      "authorId": "2278589731",
+      "name": "Fangyun Lin"
+     },
+     {
+      "authorId": "2337687526",
+      "name": "Fucong Dai"
+     },
+     {
+      "authorId": "2278218736",
+      "name": "Fuli Luo"
+     },
+     {
+      "authorId": "2278219957",
+      "name": "Guangbo Hao"
+     },
+     {
+      "authorId": "2478630732",
+      "name": "Guan-Ting Chen"
+     },
+     {
+      "authorId": "2437626409",
+      "name": "Guowei Li"
+     },
+     {
+      "authorId": "2337801868",
+      "name": "H. Zhang"
+     },
+     {
+      "authorId": "2287769900",
+      "name": "Han Bao"
+     },
+     {
+      "authorId": "2278643857",
+      "name": "Han-Wei Xu"
+     },
+     {
+      "authorId": "2316174862",
+      "name": "Hao-Cheng Wang"
+     },
+     {
+      "authorId": "2281020111",
+      "name": "Hao-Wei Zhang"
+     },
+     {
+      "authorId": "2278486342",
+      "name": "Honghui Ding"
+     },
+     {
+      "authorId": "2238628841",
+      "name": "Huajian Xin"
+     },
+     {
+      "authorId": "2278395340",
+      "name": "Hua-Zuo Gao"
+     },
+     {
+      "authorId": "2338017035",
+      "name": "Hui Li"
+     },
+     {
+      "authorId": "2305476903",
+      "name": "Hui Qu"
+     },
+     {
+      "authorId": "2504271144",
+      "name": "J. Cai"
+     },
+     {
+      "authorId": "2337771119",
+      "name": "Jian Liang"
+     },
+     {
+      "authorId": "2278226003",
+      "name": "Jianzhong Guo"
+     },
+     {
+      "authorId": "2332054265",
+      "name": "J. Ni"
+     },
+     {
+      "authorId": "2278337977",
+      "name": "Jia-Shi Li"
+     },
+     {
+      "authorId": "2187553093",
+      "name": "Jiawei Wang"
+     },
+     {
+      "authorId": "2337786826",
+      "name": "Jin Chen"
+     },
+     {
+      "authorId": "2337776990",
+      "name": "Jing-Chang Chen"
+     },
+     {
+      "authorId": "2337749769",
+      "name": "Jing-Yang Yuan"
+     },
+     {
+      "authorId": "2278355944",
+      "name": "Jun-Jie Qiu"
+     },
+     {
+      "authorId": "2337836211",
+      "name": "Jun-Long Li"
+     },
+     {
+      "authorId": "2258088582",
+      "name": "Jun-Mei Song"
+     },
+     {
+      "authorId": "2278218552",
+      "name": "Kai Dong"
+     },
+     {
+      "authorId": "2335579723",
+      "name": "Kai Hu"
+     },
+     {
+      "authorId": "2278218724",
+      "name": "Kaige Gao"
+     },
+     {
+      "authorId": "2278219877",
+      "name": "Kang Guan"
+     },
+     {
+      "authorId": "2307742866",
+      "name": "Kexin Huang"
+     },
+     {
+      "authorId": "2329319668",
+      "name": "Kuai Yu"
+     },
+     {
+      "authorId": "2337705401",
+      "name": "Le-An Wang"
+     },
+     {
+      "authorId": "2278256170",
+      "name": "Lecong Zhang"
+     },
+     {
+      "authorId": "2337753846",
+      "name": "Lei Xu"
+     },
+     {
+      "authorId": "2337787680",
+      "name": "Leyi Xia"
+     },
+     {
+      "authorId": "2330538675",
+      "name": "Liang Zhao"
+     },
+     {
+      "authorId": "15068726",
+      "name": "Li-Tong Wang"
+     },
+     {
+      "authorId": "2278257096",
+      "name": "Li-Yue Zhang"
+     },
+     {
+      "authorId": "2338070273",
+      "name": "Meng Li"
+     },
+     {
+      "authorId": "2337775620",
+      "name": "Miaojun Wang"
+     },
+     {
+      "authorId": "1680884",
+      "name": "Ming-Chuan Zhang"
+     },
+     {
+      "authorId": "2337708168",
+      "name": "Ming-Hua Zhang"
+     },
+     {
+      "authorId": "2322096554",
+      "name": "Minghui Tang"
+     },
+     {
+      "authorId": "49141009",
+      "name": "Ming-Ming Li"
+     },
+     {
+      "authorId": "2337686905",
+      "name": "Ning Tian"
+     },
+     {
+      "authorId": "2485004212",
+      "name": "Pan-Pan Huang"
+     },
+     {
+      "authorId": "2330130435",
+      "name": "Pei-Yi Wang"
+     },
+     {
+      "authorId": "2333052802",
+      "name": "Peng Zhang"
+     },
+     {
+      "authorId": "2198632851",
+      "name": "Qiancheng Wang"
+     },
+     {
+      "authorId": "2152203384",
+      "name": "Qi-Hao Zhu"
+     },
+     {
+      "authorId": "2307394725",
+      "name": "Qinyu Chen"
+     },
+     {
+      "authorId": "2278218583",
+      "name": "Qiushi Du"
+     },
+     {
+      "authorId": "2337764886",
+      "name": "R. J. Chen"
+     },
+     {
+      "authorId": "2337687334",
+      "name": "R. Jin"
+     },
+     {
+      "authorId": "2278218130",
+      "name": "Ruiqi Ge"
+     },
+     {
+      "authorId": "2337774448",
+      "name": "Rui-Song Zhang"
+     },
+     {
+      "authorId": "2337687339",
+      "name": "Ruizhe Pan"
+     },
+     {
+      "authorId": "2337768965",
+      "name": "Runji Wang"
+     },
+     {
+      "authorId": "2274917091",
+      "name": "Runxin Xu"
+     },
+     {
+      "authorId": "2337775212",
+      "name": "Ruoyu Zhang"
+     },
+     {
+      "authorId": "2288751385",
+      "name": "Ru-Yi Chen"
+     },
+     {
+      "authorId": "2337775628",
+      "name": "S. Li"
+     },
+     {
+      "authorId": "2278389939",
+      "name": "Shanghao Lu"
+     },
+     {
+      "authorId": "2278397391",
+      "name": "Shang-Yan Zhou"
+     },
+     {
+      "authorId": "2278219833",
+      "name": "Shanhuang Chen"
+     },
+     {
+      "authorId": "2190930607",
+      "name": "Shao-Ping Wu"
+     },
+     {
+      "authorId": "2317259871",
+      "name": "Shengfeng Ye"
+     },
+     {
+      "authorId": "2278830967",
+      "name": "Shi-Rong Ma"
+     },
+     {
+      "authorId": "2330054226",
+      "name": "Shiyu Wang"
+     },
+     {
+      "authorId": "2301799594",
+      "name": "Shuang Zhou"
+     },
+     {
+      "authorId": "2278408463",
+      "name": "Shuiping Yu"
+     },
+     {
+      "authorId": "2278398119",
+      "name": "Shun-Feng Zhou"
+     },
+     {
+      "authorId": "2337787780",
+      "name": "Shuting Pan"
+     },
+     {
+      "authorId": "2337757182",
+      "name": "T. Wang"
+     },
+     {
+      "authorId": "2066197984",
+      "name": "Tao Yun"
+     },
+     {
+      "authorId": "2278220142",
+      "name": "Tian Pei"
+     },
+     {
+      "authorId": "2340400824",
+      "name": "T. Sun"
+     },
+     {
+      "authorId": "2337790804",
+      "name": "W. Xiao"
+     },
+     {
+      "authorId": "2279051415",
+      "name": "Wang-Ding Zeng"
+     },
+     {
+      "authorId": "2257129965",
+      "name": "Wanjia Zhao"
+     },
+     {
+      "authorId": "2316966121",
+      "name": "Wei An"
+     },
+     {
+      "authorId": "2326440587",
+      "name": "Wen Liu"
+     },
+     {
+      "authorId": "2278618633",
+      "name": "W. Liang"
+     },
+     {
+      "authorId": "2377426032",
+      "name": "Wen-Jun Gao"
+     },
+     {
+      "authorId": "2328783207",
+      "name": "Wen-xuan Yu"
+     },
+     {
+      "authorId": "2266140993",
+      "name": "Wentao Zhang"
+     },
+     {
+      "authorId": "2337776625",
+      "name": "X. Q. Li"
+     },
+     {
+      "authorId": "2149112346",
+      "name": "Xiang-Yu Jin"
+     },
+     {
+      "authorId": "2337777409",
+      "name": "Xianzu Wang"
+     },
+     {
+      "authorId": "2289212464",
+      "name": "Xiaoling Bi"
+     },
+     {
+      "authorId": "2257346982",
+      "name": "Xiaodong Liu"
+     },
+     {
+      "authorId": "2337844470",
+      "name": "Xiao-Han Wang"
+     },
+     {
+      "authorId": "2262432943",
+      "name": "Xiaojin Shen"
+     },
+     {
+      "authorId": "2326444644",
+      "name": "Xiao-Kang Chen"
+     },
+     {
+      "authorId": "2327287516",
+      "name": "Xiaokang Zhang"
+     },
+     {
+      "authorId": "2337775973",
+      "name": "Xiaosha Chen"
+     },
+     {
+      "authorId": "2278218185",
+      "name": "X. Nie"
+     },
+     {
+      "authorId": "2316956218",
+      "name": "Xiaowen Sun"
+     },
+     {
+      "authorId": "2299743807",
+      "name": "Xiaoxiang Wang"
+     },
+     {
+      "authorId": "2193630544",
+      "name": "Xin Cheng"
+     },
+     {
+      "authorId": "2336338617",
+      "name": "Xin Liu"
+     },
+     {
+      "authorId": "2239599436",
+      "name": "Xin Xie"
+     },
+     {
+      "authorId": "46521757",
+      "name": "Xing-Chao Liu"
+     },
+     {
+      "authorId": "2279159169",
+      "name": "Xing-Kai Yu"
+     },
+     {
+      "authorId": "2337774374",
+      "name": "Xinnan Song"
+     },
+     {
+      "authorId": "2337688042",
+      "name": "Xinxia Shan"
+     },
+     {
+      "authorId": "2334871182",
+      "name": "Xinyi Zhou"
+     },
+     {
+      "authorId": "2312345351",
+      "name": "Xin-Yu Yang"
+     },
+     {
+      "authorId": "2337738744",
+      "name": "Xin-Yuan Li"
+     },
+     {
+      "authorId": "2278247813",
+      "name": "Xuecheng Su"
+     },
+     {
+      "authorId": "2337776686",
+      "name": "Xuheng Lin"
+     },
+     {
+      "authorId": "2278599324",
+      "name": "Y. K. Li"
+     },
+     {
+      "authorId": "2337725217",
+      "name": "Y. Q. Wang"
+     },
+     {
+      "authorId": "2300136230",
+      "name": "Y. Wei"
+     },
+     {
+      "authorId": "2337840145",
+      "name": "Y. X. Zhu"
+     },
+     {
+      "authorId": "2338171554",
+      "name": "Yang Zhang"
+     },
+     {
+      "authorId": "2324603956",
+      "name": "Yan-Hong Xu"
+     },
+     {
+      "authorId": "2145438541",
+      "name": "Yan-Ping Huang"
+     },
+     {
+      "authorId": "2278381130",
+      "name": "Yao Li"
+     },
+     {
+      "authorId": "2278398317",
+      "name": "Yao Zhao"
+     },
+     {
+      "authorId": "2278377738",
+      "name": "Yao-Feng Sun"
+     },
+     {
+      "authorId": "2278381130",
+      "name": "Yao Li"
+     },
+     {
+      "authorId": "2278432120",
+      "name": "Yao-Hui Wang"
+     },
+     {
+      "authorId": "2338182791",
+      "name": "Yi Yu"
+     },
+     {
+      "authorId": "2279900058",
+      "name": "Yi Zheng"
+     },
+     {
+      "authorId": "2337243026",
+      "name": "Yichao Zhang"
+     },
+     {
+      "authorId": "2337801571",
+      "name": "Yifan Shi"
+     },
+     {
+      "authorId": "2308644697",
+      "name": "Yi Xiong"
+     },
+     {
+      "authorId": "2317034993",
+      "name": "Ying He"
+     },
+     {
+      "authorId": "2337979045",
+      "name": "Ying Tang"
+     },
+     {
+      "authorId": "2278218072",
+      "name": "Y. Piao"
+     },
+     {
+      "authorId": "2330376936",
+      "name": "Yi-Song Wang"
+     },
+     {
+      "authorId": "2316968504",
+      "name": "Yi-Xuan Tan"
+     },
+     {
+      "authorId": "2251440674",
+      "name": "Yi-Bing Ma"
+     },
+     {
+      "authorId": "2278393359",
+      "name": "Yiyuan Liu"
+     },
+     {
+      "authorId": "2317130708",
+      "name": "Yong-Qiang Guo"
+     },
+     {
+      "authorId": "2335511292",
+      "name": "Yu Wu"
+     },
+     {
+      "authorId": "2337687328",
+      "name": "Y. Ou"
+     },
+     {
+      "authorId": "2291197888",
+      "name": "Yu-Chen Zhu"
+     },
+     {
+      "authorId": "2337765075",
+      "name": "Yuduan Wang"
+     },
+     {
+      "authorId": "2338990074",
+      "name": "Yue Gong"
+     },
+     {
+      "authorId": "2278317444",
+      "name": "Yuheng Zou"
+     },
+     {
+      "authorId": "2337718186",
+      "name": "Yujia He"
+     },
+     {
+      "authorId": "2337687962",
+      "name": "Yukun Zha"
+     },
+     {
+      "authorId": "2326446831",
+      "name": "Yun-Fan Xiong"
+     },
+     {
+      "authorId": "2318919239",
+      "name": "Yun-Xiang Ma"
+     },
+     {
+      "authorId": "2337777710",
+      "name": "Yuting Yan"
+     },
+     {
+      "authorId": "2324528328",
+      "name": "Yu-Wei Luo"
+     },
+     {
+      "authorId": "2054452755",
+      "name": "Yu-Mei You"
+     },
+     {
+      "authorId": "2337142726",
+      "name": "Yuxuan Liu"
+     },
+     {
+      "authorId": "2337775637",
+      "name": "Yuyang Zhou"
+     },
+     {
+      "authorId": "2316170048",
+      "name": "Z. Wu"
+     },
+     {
+      "authorId": "2503845265",
+      "name": "Z. Ren"
+     },
+     {
+      "authorId": "2484207935",
+      "name": "Zehui Ren"
+     },
+     {
+      "authorId": "2278218357",
+      "name": "Zhangli Sha"
+     },
+     {
+      "authorId": "2278223920",
+      "name": "Zhe Fu"
+     },
+     {
+      "authorId": "2337940131",
+      "name": "Zhe-An Xu"
+     },
+     {
+      "authorId": "2337821867",
+      "name": "Zhen Huang"
+     },
+     {
+      "authorId": "2329999671",
+      "name": "Zhen Zhang"
+     },
+     {
+      "authorId": "2279107352",
+      "name": "Zhen-Da Xie"
+     },
+     {
+      "authorId": "2485087197",
+      "name": "Zhengyan Zhang"
+     },
+     {
+      "authorId": "2278220653",
+      "name": "Zhewen Hao"
+     },
+     {
+      "authorId": "1797090",
+      "name": "Zhibin Gou"
+     },
+     {
+      "authorId": "2337695745",
+      "name": "Zhicheng Ma"
+     },
+     {
+      "authorId": "2337768819",
+      "name": "Zhi-Gang Yan"
+     },
+     {
+      "authorId": "144485528",
+      "name": "Zhihong Shao"
+     },
+     {
+      "authorId": "2284986197",
+      "name": "Zhi-Peng Xu"
+     },
+     {
+      "authorId": "2326514370",
+      "name": "Zhi-Yu Wu"
+     },
+     {
+      "authorId": "2337972848",
+      "name": "Zhongyu Zhang"
+     },
+     {
+      "authorId": "2309773899",
+      "name": "Zhuo-Shu Li"
+     },
+     {
+      "authorId": "2307422404",
+      "name": "Zihui Gu"
+     },
+     {
+      "authorId": "2337838091",
+      "name": "Zi-jia Zhu"
+     },
+     {
+      "authorId": "2117942065",
+      "name": "Zijun Liu"
+     },
+     {
+      "authorId": "2405604733",
+      "name": "Zi-Long Li"
+     },
+     {
+      "authorId": "2279107375",
+      "name": "Zi-Wei Xie"
+     },
+     {
+      "authorId": "2271718109",
+      "name": "Ziyang Song"
+     },
+     {
+      "authorId": "2337771690",
+      "name": "Zi-Yi Gao"
+     },
+     {
+      "authorId": "2327000291",
+      "name": "Zi-Zheng Pan"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2e8f3e8d27ada518f5df3d55461f2071e0d33a73",
+    "externalIds": {
+     "DBLP": "conf/acl/ParfenovaDP24",
+     "DOI": "10.18653/v1/2024.acl-srw.17",
+     "CorpusId": 272804134
+    },
+    "title": "Automating Qualitative Data Analysis with Large Language Models",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2024,
+    "citationCount": 11,
+    "openAccessPdf": {
+     "url": "https://aclanthology.org/2024.acl-srw.17.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.18653/v1/2024.acl-srw.17?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18653/v1/2024.acl-srw.17, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2322304810",
+      "name": "Angelina Parfenova"
+     },
+     {
+      "authorId": "2322299383",
+      "name": "Alexander Denzler"
+     },
+     {
+      "authorId": "2265600809",
+      "name": "J. Alan Pfeffer"
+     }
+    ],
+    "abstract": ","
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“syzkaller: an unsupervised coverage-guided kernel fuzzer,”",
+    "venue": ":/",
+    "year": 2015,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "25075e27b0df6f2be5a8c519171bdabd1c3ed817",
+    "externalIds": {
+     "MAG": "2153222072",
+     "DOI": "10.4135/9781071878781",
+     "CorpusId": 62392461
+    },
+    "title": "Content Analysis: An Introduction to Its Methodology",
+    "venue": "",
+    "year": 1980,
+    "citationCount": 34621,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.4135/9781071878781?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4135/9781071878781, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3230602",
+      "name": "K. Krippendorff"
+     }
+    ],
+    "abstract": "History Conceptual Foundations Uses and Kinds of Inference The Logic of Content Analysis Designs Unitizing Sampling Recording Data Languages Constructs for Inference Analytical Techniques The Use of Computers Reliability Validity A Practical Guide"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b0ebbcf713b3ddf3f94325bc58dc39ff76fdc412",
+    "externalIds": {
+     "MAG": "2121044470",
+     "DOI": "10.2307/4615733",
+     "CorpusId": 122415379
+    },
+    "title": "A Simple Sequentially Rejective Multiple Test Procedure",
+    "venue": "",
+    "year": 1979,
+    "citationCount": 26372,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/4615733?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/4615733, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "9889241",
+      "name": "S. Holm"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d7c38286734419b52de4262c9802ebdfcf4b9447",
+    "externalIds": {
+     "CorpusId": 6853229
+    },
+    "title": "Ieee Transactions on Software Engineering an Analysis and Survey of the Development of Mutation Testing",
+    "venue": "",
+    "year": null,
+    "citationCount": 1957,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "145401173",
+      "name": "Yue Jia"
+     },
+     {
+      "authorId": "145836176",
+      "name": "M. Harman"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "The Linux Kernel Organization",
+    "venue": "www.kernel.org/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“KernelDiag-Artifact,”",
+    "venue": "github",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“Linux kernel surpasses 40 million lines of code,”",
+    "venue": "www.stackscale.com/blog/ linux-kernel-surpasses-40-million-lines-code",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“Information retrieval-based techniques for software fault localization,”",
+    "venue": "Handbook of Software Fault Localization: Foundations and Advances",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

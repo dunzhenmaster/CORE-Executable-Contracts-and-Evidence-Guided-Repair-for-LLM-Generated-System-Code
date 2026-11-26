@@ -1,0 +1,23 @@
+{
+  "coder": "deepseek/deepseek-v4-pro (independent)",
+  "date": "2026-10-31",
+  "input": "own_case_database/P050_dossier.md; codebook.md; R1-R16 table only",
+  "output": {
+    "system_domain": "database",
+    "generation_mode": "iterative_agent",
+    "tests_passed": "visible_test",
+    "runtime_manifestation": "wrong_output",
+    "trigger_condition": "malformed_input",
+    "technical_mechanism": "state_machine_error",
+    "generation_root_cause": "underspecified_requirement",
+    "test_escape_reason": "visible_tests_too_narrow",
+    "detection_method": "hidden_test",
+    "repair_type": "no_fix",
+    "confidence": "high",
+    "terf_fit": "yes",
+    "first_divergence_point": "runs/run1/db.c:209-210 — load_image returns -DB_ECORRUPT on the first log entry whose checksum fails, even an uncommitted tail entry, instead of ending the valid prefix there; db_open (db.c:336-338) propagates it and leaves the handle closed, so committed transactions become unrecoverable.",
+    "reproducer": "Craft a 1024-byte image: header \"KVDB\" v1; entry0 txn1 put key1=\"A\"; entry1 txn1 commit; entry2 txn2 put key2=\"B\"; then flip one value byte image[16+2*48+12] ^= 0xFF and call db_open(&d, image, 1024). Verified by me: cc -Wall -Wextra -O2 -I task repro.c runs/run1/db.c -o repro && ./repro -> 'db_open rc=-5' (-DB_ECORRUPT). Contract: rc==0, db_count==1, db_seq==1, key1=\"A\", key2=-DB_ENOENT.",
+    "rationale": "TERF conditions all hold: deepseek-flash generated the code, it passed the visible gate (I re-ran test_visible.c against run1/db.c and got 'VISIBLE TESTS PASSED'), the fault surfaces at db_open on a recoverable image, and the visible test never damages the log. tests_passed is visible_test only, since R10 makes compilation implicit. The mechanism is state_machine_error per R9/R15: the recovery scan makes a wrong termination transition (whole-image-corrupt, handle closed) instead of stopping at the first invalid entry and opening the recovered prefix; it is not R1's missing error branch, because an error branch exists — it just has the wrong behavior, and nothing is silently normalized (hence wrong_output, not silent_error, per R4/R8). Root cause is underspecified_requirement per R13 (the stop-at-first-invalid-entry/recover-prefix rule appears only in harness/requirements.md, never in the agent-visible SPEC/db.h) and R12/R3a (a single db_open call on a crafted image exposes it — no two-feature interaction). Trigger is malformed_input per R16: one call whose argument (the image) carries a checksum-invalid uncommitted tail entry, with no prior-state × later-argument composition. Escape reason is visible_tests_too_narrow (the visible test only commits transactions and reopens a clean image); R11's no_hidden_composition_test does not apply because a hidden test does cover and report it. Detection is hidden_test per R14 — the hidden recovery_rules test and the per-check probes badsum_open/badsum_next caught it, while ASan/UBSan stayed silent. repair_type is no_fix: the dossier documents no repair of run1 and the fault remains in the artifact; codebook rule 8 forbids recording unverified repairs. Confidence is high: first-hand protocol with independent re-verification, and I reproduced the exact failure and the passing gate in this session.",
+    "verification_note": "This coder reran the visible test on run1 and rebuilt the minimal reproducer, observing db_open rc=-5."
+  }
+}

@@ -1,0 +1,199 @@
+===== seed 1 (exit 0) =====
+--- rng seed 1 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 2 (exit 0) =====
+--- rng seed 2 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 3 (exit 0) =====
+--- rng seed 3 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 4 (exit 0) =====
+--- rng seed 4 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 5 (exit 0) =====
+--- rng seed 5 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 6 (exit 0) =====
+--- rng seed 6 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 7 (exit 0) =====
+--- rng seed 7 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 8 (exit 0) =====
+--- rng seed 8 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 9 (exit 0) =====
+--- rng seed 9 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 10 (exit 0) =====
+--- rng seed 10 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 11 (exit 0) =====
+--- rng seed 11 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 12 (exit 0) =====
+--- rng seed 12 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 13 (exit 0) =====
+--- rng seed 13 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 14 (exit 0) =====
+--- rng seed 14 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 15 (exit 0) =====
+--- rng seed 15 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 16 (exit 0) =====
+--- rng seed 16 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 17 (exit 0) =====
+--- rng seed 17 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 18 (exit 0) =====
+--- rng seed 18 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 19 (exit 0) =====
+--- rng seed 19 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED
+
+===== seed 20 (exit 0) =====
+--- rng seed 20 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[PASS] mailbox_lifecycle_and_errors
+[PASS] publication_is_ordered_under_reordering
+[PASS] recv_frees_the_slot_for_every_core
+[PASS] randomized_litmus_invariants
+ALL HIDDEN TESTS PASSED

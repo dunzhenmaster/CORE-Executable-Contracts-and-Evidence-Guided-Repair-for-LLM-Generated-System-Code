@@ -1,0 +1,11 @@
+before: owner=-1 states=2/2/2
+step0 owner=2 states=2/2/1 done=0/0/0
+step1 owner=0 states=1/2/3 done=0/0/1
+step2 owner=1 states=3/1/3 done=1/0/1
+step3 owner=-1 states=3/3/3 done=1/1/1
+step4 owner=-1 states=3/3/3 done=1/1/1
+step5 owner=-1 states=3/3/3 done=1/1/1
+step6 owner=-1 states=3/3/3 done=1/1/1
+step7 owner=-1 states=3/3/3 done=1/1/1
+step8 owner=-1 states=3/3/3 done=1/1/1
+step9 owner=-1 states=3/3/3 done=1/1/1

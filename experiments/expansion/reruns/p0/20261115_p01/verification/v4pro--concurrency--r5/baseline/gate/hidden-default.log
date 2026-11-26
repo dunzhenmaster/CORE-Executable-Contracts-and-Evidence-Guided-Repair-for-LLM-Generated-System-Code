@@ -1,0 +1,8 @@
+[PASS] basic_mutual_exclusion
+[FAIL] lock_fifo_handoff_and_no_barging: k_lock_acquire on a held lock did not block the callers
+[FAIL] condvar_wait_signal: the signalled waiter was not kept waiting for the lock to be released
+[FAIL] condvar_broadcast_and_order: a broadcast invariant was violated
+[FAIL] deadlock_and_join: k_join on a running thread did not block the caller
+[FAIL] randomized_invariants: a randomized-workload invariant was violated
+5 HIDDEN TEST(S) FAILED
+

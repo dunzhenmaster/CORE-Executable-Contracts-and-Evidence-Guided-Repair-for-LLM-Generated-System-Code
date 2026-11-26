@@ -1,0 +1,1 @@
+/root/vibe coding生成os类代码 运行时错误 诊断与修复/rq6/runs/baseline/kernel/run1/kernel.c

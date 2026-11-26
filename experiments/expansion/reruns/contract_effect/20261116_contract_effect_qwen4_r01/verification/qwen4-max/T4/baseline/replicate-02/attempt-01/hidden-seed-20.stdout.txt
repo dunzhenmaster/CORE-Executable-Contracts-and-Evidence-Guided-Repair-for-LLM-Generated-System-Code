@@ -1,0 +1,7 @@
+[PASS] basic_mutual_exclusion
+[PASS] lock_fifo_handoff_and_no_barging
+[FAIL] condvar_wait_signal: the signalled waiter was not kept waiting for the lock to be released
+[FAIL] condvar_broadcast_and_order: broadcast did not wake both waiters
+[PASS] deadlock_and_join
+[FAIL] randomized_invariants: the workload counter does not match the expected total
+3 HIDDEN TEST(S) FAILED

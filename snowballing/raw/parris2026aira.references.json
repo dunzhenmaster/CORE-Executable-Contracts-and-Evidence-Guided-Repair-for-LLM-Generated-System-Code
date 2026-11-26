@@ -1,0 +1,389 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.17587, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "AIRA: AI-Induced Risk Audit: A Structured Inspection Framework for AI-Generated Code",
+  "authors": [
+   {
+    "authorId": "2430641695",
+    "name": "William M. Parris"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "844ee758e8c1f8bf8d50bb1cb4369edd7c6dd355",
+    "externalIds": {
+     "DBLP": "conf/msr/HoseinpourBKCH26",
+     "DOI": "10.1145/3793302.3793606",
+     "CorpusId": 290696259
+    },
+    "title": "An Empirical Analysis of Test Failures in AI-Generated Pull Requests",
+    "venue": "IEEE Working Conference on Mining Software Repositories",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3793302.3793606",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3793302.3793606?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3793302.3793606, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2450608483",
+      "name": "Alireza Hoseinpour"
+     },
+     {
+      "authorId": "2509957589",
+      "name": "Sajjad Rezvani Boroujeni"
+     },
+     {
+      "authorId": "2454441213",
+      "name": "Jashhvanth Tamilselvan Kunthavai"
+     },
+     {
+      "authorId": "2454442720",
+      "name": "Kyle Cusimano"
+     },
+     {
+      "authorId": "2376195738",
+      "name": "Abbas Heydarnoori"
+     }
+    ],
+    "abstract": "Recent advances in large language models (LLMs) and AI agents have enabled automated test generation to become a practical component of modern software development workflows. However, these systems frequently produce tests that fail to compile or execute correctly, raising questions about their robustness in real-world settings. In this study, we conduct an empirical analysis of test failures in the AIDev dataset from the MSR 2026 Mining Challenge. Particularly, we examine 500 merged pull requests containing test-related failures (100 per agent across 5 AI coding agents) and classify each case using a refined taxonomy that distinguishes between compile-time and runtime errors. Our findings reveal that runtime errors dominate (62.6% vs 37.4% compile-time), with assertion failures being the most common issue (28.6%). The analysis exposes distinct failure profiles across agents and provides insights for improving AI-driven testing reliability in large-scale development environments. Our replication package is available at: https://figshare.com/s/005a3942818fba893a7e."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ead0c6200ff457a60273502c8b1be529e252581f",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2601-17581",
+     "ArXiv": "2601.17581",
+     "DOI": "10.1145/3793302.3793603",
+     "CorpusId": 285050940
+    },
+    "title": "How AI Coding Agents Modify Code: A Large-Scale Study of GitHub Pull Requests",
+    "venue": "IEEE Working Conference on Mining Software Repositories",
+    "year": 2026,
+    "citationCount": 12,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3793302.3793603",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.17581, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1506877573",
+      "name": "Daniel Ogenrwot"
+     },
+     {
+      "authorId": "2357885847",
+      "name": "John Businge"
+     }
+    ],
+    "abstract": "AI coding agents are increasingly acting as autonomous contributors by generating and submitting pull requests (PRs). However, we lack empirical evidence on how these agent-generated PRs differ from human contributions, particularly in how they modify code and describe their changes. Understanding these differences is essential for assessing their reliability and impact on development workflows. Using the MSR 2026 Mining Challenge version of the AIDev dataset, we analyze 24,014 merged Agentic PRs (440,295 commits) and 5,081 merged Human PRs (23,242 commits). We examine additions, deletions, commits, and files touched, and evaluate the consistency between PR descriptions and their diffs using lexical and semantic similarity. Agentic PRs differ substantially from Human PRs in commit count (Cliff’s δ = 0.5429) and show moderate differences in files touched and deleted lines. They also exhibit slightly higher description-to-diff similarity across all measures. These findings provide a large-scale empirical characterization of how AI coding agents contribute to open source development."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8d66af2c18bf0a9835bb76e0c9c2de44bb31fc98",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2601-03556",
+     "ArXiv": "2601.03556",
+     "DOI": "10.48550/arXiv.2601.03556",
+     "CorpusId": 284532395
+    },
+    "title": "Do Autonomous Agents Contribute Test Code? A Study of Tests in Agentic Pull Requests",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.03556, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2322964311",
+      "name": "Sabrina Haque"
+     },
+     {
+      "authorId": "2403068441",
+      "name": "Sarvesh Ingale"
+     },
+     {
+      "authorId": "2306731292",
+      "name": "Christoph Csallner"
+     }
+    ],
+    "abstract": "Testing is a critical practice for ensuring software correctness and long-term maintainability. As agentic coding tools increasingly submit pull requests (PRs), it becomes essential to understand how testing appears in these agent-driven workflows. Using the AIDev dataset, we present an empirical study of test inclusion in agentic pull requests. We examine how often tests are included, when they are introduced during the PR lifecycle and how test-containing PRs differ from non-test PRs in terms of size, turnaround time, and merge outcomes. Across agents, test-containing PRs are more common over time and tend to be larger and take longer to complete, while merge rates remain largely similar. We also observe variation across agents in both test adoption and the balance between test and production code within test PRs. Our findings provide a descriptive view of testing behavior in agentic pull requests and offer empirical grounding for future studies of autonomous software development."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ed50c34ea47708c9c595e839cbe9bc47424228bb",
+    "externalIds": {
+     "ArXiv": "2512.05239",
+     "DBLP": "journals/corr/abs-2512-05239",
+     "DOI": "10.48550/arXiv.2512.05239",
+     "CorpusId": 283672157
+    },
+    "title": "A Survey of Bugs in AI-Generated Code",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 7,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2512.05239, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2393888847",
+      "name": "Ruofan Gao"
+     },
+     {
+      "authorId": "2494905",
+      "name": "Amjed Tahir"
+     },
+     {
+      "authorId": "2249641248",
+      "name": "Peng Liang"
+     },
+     {
+      "authorId": "2656889",
+      "name": "Teo Sušnjak"
+     },
+     {
+      "authorId": "1703493",
+      "name": "F. Khomh"
+     }
+    ],
+    "abstract": "Developers are widely using AI code-generation models, aiming to increase productivity and efficiency. However, there are also quality concerns regarding the AI-generated code. The generated code is produced by models trained on publicly available code, which are known to contain bugs and quality issues. Those issues can cause trust and maintenance challenges during the development process. Several quality issues associated with AI-generated code have been reported, including bugs and defects. However, these findings are often scattered and lack a systematic summary. A comprehensive review is currently lacking to reveal the types and distribution of these errors, possible remediation strategies, as well as their correlation with the specific models. In this paper, we systematically analyze the existing AI-generated code literature to establish an overall understanding of bugs and defects in generated code, providing a reference for future model improvement and quality assessment. We aim to understand the nature and extent of bugs in AI-generated code, and provide a classification of bug types and patterns present in code generated by different models. We also discuss possible fixes and mitigation strategies adopted to eliminate bugs from the generated code."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6eb46737bf0ef916a7f906ec6a8da82a45ffb623",
+    "externalIds": {
+     "ArXiv": "2307.15217",
+     "DBLP": "journals/tmlr/CasperDSGSRFKLF23",
+     "CorpusId": 260316010
+    },
+    "title": "Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback",
+    "venue": "Trans. Mach. Learn. Res.",
+    "year": 2023,
+    "citationCount": 988,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2307.15217, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2103487700",
+      "name": "Stephen Casper"
+     },
+     {
+      "authorId": "2325727483",
+      "name": "Xander Davies"
+     },
+     {
+      "authorId": "133797256",
+      "name": "Claudia Shi"
+     },
+     {
+      "authorId": "50708404",
+      "name": "T. Gilbert"
+     },
+     {
+      "authorId": "2070850274",
+      "name": "J'er'emy Scheurer"
+     },
+     {
+      "authorId": "2099715241",
+      "name": "Javier Rando"
+     },
+     {
+      "authorId": "50632861",
+      "name": "Rachel Freedman"
+     },
+     {
+      "authorId": "30023177",
+      "name": "Tomasz Korbak"
+     },
+     {
+      "authorId": "4829248",
+      "name": "David Lindner"
+     },
+     {
+      "authorId": "2056901578",
+      "name": "Pedro J Freire"
+     },
+     {
+      "authorId": "2225941313",
+      "name": "Tony Wang"
+     },
+     {
+      "authorId": "2225941937",
+      "name": "Samuel Marks"
+     },
+     {
+      "authorId": null,
+      "name": "Charbel-Raphaël Ségerie"
+     },
+     {
+      "authorId": "1380953573",
+      "name": "Micah Carroll"
+     },
+     {
+      "authorId": "100953200",
+      "name": "Andi Peng"
+     },
+     {
+      "authorId": "1986190750",
+      "name": "Phillip J. K. Christoffersen"
+     },
+     {
+      "authorId": "1397762344",
+      "name": "Mehul Damani"
+     },
+     {
+      "authorId": "1382117611",
+      "name": "Stewart Slocum"
+     },
+     {
+      "authorId": "2066185365",
+      "name": "Usman Anwar"
+     },
+     {
+      "authorId": "1413775966",
+      "name": "Anand Siththaranjan"
+     },
+     {
+      "authorId": "2131005702",
+      "name": "Max Nadeau"
+     },
+     {
+      "authorId": "2064378938",
+      "name": "Eric J. Michaud"
+     },
+     {
+      "authorId": "147132443",
+      "name": "J. Pfau"
+     },
+     {
+      "authorId": "52510051",
+      "name": "D. Krasheninnikov"
+     },
+     {
+      "authorId": "2226072519",
+      "name": "Xin Chen"
+     },
+     {
+      "authorId": "2106415649",
+      "name": "L. Langosco"
+     },
+     {
+      "authorId": "144625004",
+      "name": "Peter Hase"
+     },
+     {
+      "authorId": "8307674",
+      "name": "Erdem Biyik"
+     },
+     {
+      "authorId": "2745001",
+      "name": "A. Dragan"
+     },
+     {
+      "authorId": "145055042",
+      "name": "D. Krueger"
+     },
+     {
+      "authorId": "1779671",
+      "name": "Dorsa Sadigh"
+     },
+     {
+      "authorId": "1397904824",
+      "name": "Dylan Hadfield-Menell"
+     }
+    ],
+    "abstract": "Reinforcement learning from human feedback (RLHF) is a technique for training AI systems to align with human goals. RLHF has emerged as the central method used to finetune state-of-the-art large language models (LLMs). Despite this popularity, there has been relatively little public work systematizing its flaws. In this paper, we (1) survey open problems and fundamental limitations of RLHF and related methods; (2) overview techniques to understand, improve, and complement RLHF in practice; and (3) propose auditing and disclosure standards to improve societal oversight of RLHF systems. Our work emphasizes the limitations of RLHF and highlights the importance of a multi-faceted approach to the development of safer AI systems."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "66262b28bd902d760f5b4e866ee137da39e8cd79",
+    "externalIds": {
+     "MAG": "2404462252",
+     "CorpusId": 115075595
+    },
+    "title": "Site Reliability Engineering: How Google Runs Production Systems",
+    "venue": "",
+    "year": 2016,
+    "citationCount": 494,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "145294710",
+      "name": "Betsy Beyer"
+     },
+     {
+      "authorId": "2257139544",
+      "name": "Christopher Jones"
+     },
+     {
+      "authorId": "100624706",
+      "name": "Jennifer Petoff"
+     },
+     {
+      "authorId": "49750554",
+      "name": "Niall Murphy"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "CoderEval: A benchmark of pragmatic code generation with generative pre-trained models",
+    "venue": "Proc. IEEE/ACM ICSE",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "AIDev: The rise of AI teammates in software engineering 3.0",
+    "venue": "Dataset",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

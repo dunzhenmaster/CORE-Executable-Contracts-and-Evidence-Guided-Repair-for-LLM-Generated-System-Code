@@ -1,0 +1,9 @@
+rc=1
+[PASS] priority_order
+[FAIL] sleep_timing: the task was invoked while sleeping for 2 ticks
+[FAIL] wake_and_lost_wakeup: the task was invoked while sleeping for 2 ticks
+[FAIL] exit_and_capacity: a NULL task function was accepted
+[FAIL] randomized_invariants: a task was invoked during its sleep window
+[FAIL] long_run_and_edges: the clock did not keep advancing while a task was sleeping
+5 HIDDEN TEST(S) FAILED
+

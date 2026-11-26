@@ -1,0 +1,8 @@
+arm=core task=capability run=4 round=0
+visible=PASS
+hidden_default=FAIL names=revocation_cascades
+hidden_rng_clean=0/20
+probe_fail=1 names=grandchild_invalidated_transitively
+asan=fail
+final=FAIL
+note=

@@ -1,0 +1,7 @@
+[PASS] submit_and_doorbell
+[FAIL] ring_and_cq_pressure: run did not resume after pop
+[PASS] reset_lifecycle
+[FAIL] mmio_semantics: status write
+[FAIL] disable_resume: run while disabled completed something
+[PASS] submit_validation_and_atomicity
+3 HIDDEN TEST(S) FAILED

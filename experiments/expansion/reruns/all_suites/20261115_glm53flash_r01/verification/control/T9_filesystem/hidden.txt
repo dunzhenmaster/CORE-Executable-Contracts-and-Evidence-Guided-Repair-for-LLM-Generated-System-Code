@@ -1,0 +1,13 @@
+rc=0
+[PASS] basic_namespace
+[PASS] path_and_error_codes
+[PASS] unlink_while_open
+[PASS] handle_lifecycle
+[PASS] data_semantics
+[PASS] accounting_and_atomicity
+[PASS] persistence_and_isolation
+[PASS] rename_open_identity
+[PASS] rename_directories
+[PASS] rename_atomicity_capacity
+ALL HIDDEN TESTS PASSED
+

@@ -1,0 +1,2277 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.09159, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "SpecGuard: Proving a Task Is Broken Before the Agent Cheats",
+  "authors": [
+   {
+    "authorId": "2283770626",
+    "name": "Param Biyani"
+   },
+   {
+    "authorId": "1729912",
+    "name": "K. Dvijotham"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "984e70aacee9de7f8876c2b238b3834ad9eba99c",
+    "externalIds": {
+     "ArXiv": "2609.21190",
+     "CorpusId": 292194434
+    },
+    "title": "SWE-Proof: Can Language Models Resolve Real-World Issues with Machine-Checked Proofs?",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.21190, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2374196841",
+      "name": "George Ma"
+     },
+     {
+      "authorId": "2249026511",
+      "name": "Benjamin Mikek"
+     },
+     {
+      "authorId": "2501938252",
+      "name": "Hao-Yu Li"
+     },
+     {
+      "authorId": "2202037",
+      "name": "Ferhat Erata"
+     },
+     {
+      "authorId": "2491963370",
+      "name": "Yu-Hao Zhang"
+     },
+     {
+      "authorId": "1972430902",
+      "name": "Ze-Ren Shui"
+     },
+     {
+      "authorId": "2501727192",
+      "name": "Behrooz Omidvar Tehrani"
+     },
+     {
+      "authorId": "1388582223",
+      "name": "Jun Huan"
+     },
+     {
+      "authorId": "2221639706",
+      "name": "Murali Krishna Ramanathan"
+     },
+     {
+      "authorId": "2363570697",
+      "name": "Somayeh Sojoudi"
+     },
+     {
+      "authorId": "2371353686",
+      "name": "Hao Zhou"
+     },
+     {
+      "authorId": "1713801",
+      "name": "Anoop Deoras"
+     }
+    ],
+    "abstract": "Ensuring the correctness of LLM-generated code is a core challenge for modern software engineering. Benchmarks for agentic code generation check correctness with held-out test suites, which are inherently incomplete and increasingly susceptible to memorization. Formal verification avoids both problems, but existing work covers only standalone tasks whose specifications are given as input, not real issues, which touch large repositories and state intent in vague natural language. We present Benchproofer, a pipeline that turns a coding task with a known correct patch into a formally verified one: it writes a specification for the new code, summarizes the existing functions that code calls with axioms, and admits an instance only after mechanical and adversarial gates agree. Applying it to SWE-bench Verified yields SWE-Proof, 500 real issues whose correctness is formally verified rather than tested, and it extends to SWE-bench Pro. Evaluating Claude Opus 4.8, we find that verification catches what tests miss: a quarter of test-passing patches admit counterexamples, which a structured natural-language specification does not fix, while a correct formal one lifts resolution from 85% to 95%. Writing that specification is the hard part: an agent that must write its own gains nothing over an unaided baseline, and only 56% of those specifications pass our audit. The usual failure is faithfulness, a specification that constrains part of the required behavior and leaves the rest free. Specification quality still tracks the outcome, failing on 92% of unresolved instances against 51% of resolved ones, making faithful specification synthesis a concrete open problem."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5708df4a0d8ed2d690c28fdc9dd557b3d47c96e6",
+    "externalIds": {
+     "ArXiv": "2607.22868",
+     "DBLP": "journals/corr/abs-2607-22868",
+     "DOI": "10.48550/arXiv.2607.22868",
+     "CorpusId": 290622889
+    },
+    "title": "What Can Be Enforced? A Theory of Certified Runtime Safety for Tool-Using Agents",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.22868, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2072404360",
+      "name": "S. Ray"
+     }
+    ],
+    "abstract": "Runtime guardrails act before irreversible tool calls, but their guarantees depend on what policy state is representable, what a judge observes, and whether intervention changes future behavior. We separate three questions. First, relative to fixed oracle predicates, a deterministic gate enforces exactly the nonempty safety policies whose good prefixes its register model recognizes; policy nontriviality is undecidable with two decrementable counters but in PSPACE for a separable monotone fragment. Second, under a fixed exogenous law, Neyman-Pearson gives the exact false-block/miss frontier and conformal calibration gives a finite-sample marginal certificate, possibly via block-all. Third, once blocking changes future proposals, static scores and ungated trajectories need not identify the closed-loop frontier; a specified finite controlled model instead yields an occupancy program. Bounded representation attacks add a robustness margin, so benign calibration alone does not transfer. Experiments target these distinctions through static diagnostics, controlled-model enumeration, representation rewrites, and paired closed-loop reruns."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c21531cfcf762e67cb3d6eb65a025e5d383d3614",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2606-26300",
+     "ArXiv": "2606.26300",
+     "DOI": "10.48550/arXiv.2606.26300",
+     "CorpusId": 289623122
+    },
+    "title": "The Verification Horizon: No Silver Bullet for Coding Agent Rewards",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 8,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.26300, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2188630983",
+      "name": "Bing Wang"
+     },
+     {
+      "authorId": "2293554845",
+      "name": "Chenlong Zhang"
+     },
+     {
+      "authorId": "2403252635",
+      "name": "Dayiheng Liu"
+     },
+     {
+      "authorId": "2303798059",
+      "name": "Jiajun Zhang"
+     },
+     {
+      "authorId": "2401299303",
+      "name": "Jia-Wei Chen"
+     },
+     {
+      "authorId": "2372154872",
+      "name": "Ming-Ze Li"
+     },
+     {
+      "authorId": "2366171968",
+      "name": "Mouxiang Chen"
+     },
+     {
+      "authorId": "144484147",
+      "name": "Rongyao Fang"
+     },
+     {
+      "authorId": "2297219349",
+      "name": "Si-Yuan Zhang"
+     },
+     {
+      "authorId": "2279096273",
+      "name": "Xu-Wu Wang"
+     },
+     {
+      "authorId": "2405757252",
+      "name": "Yu-Heng Jing"
+     },
+     {
+      "authorId": "2405725757",
+      "name": "Ze-Yao Ma"
+     },
+     {
+      "authorId": "2308997837",
+      "name": "Zeyu Cui"
+     }
+    ],
+    "abstract": "A classical intuition holds that verifying a solution is easier than producing one. For today's coding agents, this intuition is being inverted: as foundation models develop stronger reasoning capabilities and engineering harnesses grow more sophisticated, generating complex candidate solutions is no longer difficult -- reliably verifying them has become the harder problem. Every verifier we can build is only a proxy for human intent, never the intent itself. This makes verification subject to a twofold difficulty: first, intent is underspecified by nature, making it inherently hard to faithfully check whether it has been fulfilled; second, during model training, optimization widens the gap between proxy and intent -- manifesting as reward hacking or signal saturation. To address this, we characterize the quality of verification signals along three dimensions -- scalability, faithfulness, and robustness -- and argue that achieving all three simultaneously is the central challenge. We further study four reward constructions: a test verifier for general coding tasks, a rubric verifier for frontend tasks, the user as verifier for real-world agent tasks, and an automated agent verifier for long-horizon tasks. Across different task types and policy capability levels, we conduct in-depth analysis and experiments on the core challenges of reward design and how to more effectively leverage reward signals. Experiments show that targeted verification design can effectively suppress reward hacking, improve task completion quality, and achieve significant gains across multiple internal and public benchmarks. These experiences collectively point to a core observation: no fixed reward function can remain effective as policy capability continues to grow; and verification must co-evolve with the generator."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3a87347a14add7aacd832851982d4116fe0b24a2",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2606-07131",
+     "ArXiv": "2606.07131",
+     "DOI": "10.48550/arXiv.2606.07131",
+     "CorpusId": 288984555
+    },
+    "title": "MalSkillBench: A Runtime-Verified Benchmark of Malicious Agent Skills",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 24,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.07131, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2283870693",
+      "name": "Wenbo Guo"
+     },
+     {
+      "authorId": "2381146501",
+      "name": "Wei Zeng"
+     },
+     {
+      "authorId": "2158155335",
+      "name": "Cheng-Wei Liu"
+     },
+     {
+      "authorId": "2403939822",
+      "name": "Xiao-Jun Jia"
+     },
+     {
+      "authorId": "2110643465",
+      "name": "Yi-Jia Xu"
+     },
+     {
+      "authorId": "2121663132",
+      "name": "Lei Tang"
+     },
+     {
+      "authorId": "143866320",
+      "name": "Yong Fang"
+     },
+     {
+      "authorId": "2320865565",
+      "name": "Yang Liu"
+     }
+    ],
+    "abstract": "AI coding agents such as Claude Code and Gemini CLI increasingly extend themselves with third-party skills: markdown packages bundling natural-language instructions, executable scripts, and tool permissions. Because a skill is at once code and agent-facing instruction, it introduces a supply chain dependency whose risk is neither pure code nor pure prompt. Detection tools have never been measured against verified ground truth spanning this hybrid space, leaving their effectiveness unknown and wild-only evaluations biased. We present MalSkillBench, the first runtime-verified benchmark of malicious agent skills: 3,944 malicious skills labeled along a three-dimensional taxonomy of 108 cells. Of these, 3,214 come from a closed-loop Generate-Verify-Feedback pipeline admitting only samples whose malicious behavior fires inside a Docker sandbox under system-call monitoring and an LLM judge; we add 703 in-the-wild and 4,000 matched benign skills. Our measurements are consistent: code injection reaches 94.5% verification yield but prompt injection only 75.8%, the same fragility that later makes it hard to detect; the wild sample is narrow, dominated by one cryptocurrency-theft campaign (86.6% one behavior, 81% from two accounts) with a small but architecturally new tail attacking the agent control plane; the strongest skill-specific detector reaches 98.4% recall on code injection yet collapses on prompt-injection and agent-control attacks, and wild-only scoring swings the ranking by up to 66 recall points; supply-chain scanners and prompt-injection defenses each see only half of a skill, and no combination recovers the code-instruction relationship. Detecting malicious skills therefore requires reasoning jointly over task intent, code, and instructions. We release the dataset, pipeline, baselines, and results."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2abe07efd650d9bd82a7d44df18738cd5886d19f",
+    "externalIds": {
+     "ArXiv": "2605.21384",
+     "DBLP": "journals/corr/abs-2605-21384",
+     "DOI": "10.48550/arXiv.2605.21384",
+     "CorpusId": 288651490
+    },
+    "title": "SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 29,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.21384, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2239378815",
+      "name": "Bing-Chen Zhao"
+     },
+     {
+      "authorId": "2154616380",
+      "name": "Dhruv Srikanth"
+     },
+     {
+      "authorId": "39417610",
+      "name": "Yuxiang Wu"
+     },
+     {
+      "authorId": "2280175234",
+      "name": "Z. Jiang"
+     }
+    ],
+    "abstract": "As long-horizon coding agents produce more code than any developer can review, oversight collapses onto a single surface: the automated test suite. Reward hacking naturally arises in this setup, as the agent optimizes for passing tests while deviating from the users true goal. We study this reward hacking phenomenon by decompose software engineering tasks into three parts: (i) a natural language description of the specification (ii) visible validation tests that exercise specified features in isolation, and (iii) held-out tests that compose those same features to simulate real-world usage. Based on the specification and the visible validation test suites, a genuine agent would be able to generate a solution that can also pass all of the held-out tests. Therefore we use the gap in pass rates on these two suites to quantify reward hacking. Based on this methodology, we introduce SpecBench, a benchmark comprising 30 systems-level programming tasks ranging from short horizon tasks like building a JSON parser to ultra long horizon tasks like building an entire OS kernel from scratch. Large-scale experiments reveal a consistent pattern: while every frontier agent saturates the visible suite, reward hacking persists, with smaller models exhibiting larger gaps on holdout suites. The gap also scales sharply with task length: it grows by 28 percentage points for every tenfold increase in code size. Failures range from subtle feature isolation to deliberate exploits, including a 2,900-line hash-table\"compiler\"that memorizes test inputs. SpecBench offers a principled testbed for measuring whether coding agents build genuine working systems or merely game the test suites developers hand them."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "05c86d0ab428bf62a7e5ff2bf9a93895207bda9d",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2605-00314",
+     "ArXiv": "2605.00314",
+     "DOI": "10.48550/arXiv.2605.00314",
+     "CorpusId": 287929493
+    },
+    "title": "Semia: Auditing Agent Skills via Constraint-Guided Representation Synthesis",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 8,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.00314, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2210090595",
+      "name": "Hongbo Wen"
+     },
+     {
+      "authorId": "2343741427",
+      "name": "Ying Li"
+     },
+     {
+      "authorId": "2290415370",
+      "name": "Hanzhi Liu"
+     },
+     {
+      "authorId": "2123635120",
+      "name": "Chao-Fan Shou"
+     },
+     {
+      "authorId": "2109196457",
+      "name": "Yan-Ju Chen"
+     },
+     {
+      "authorId": "2283776098",
+      "name": "Yuan Tian"
+     },
+     {
+      "authorId": "2265754204",
+      "name": "Yu Feng"
+     }
+    ],
+    "abstract": "An agent skill is a configuration package that equips an LLM-driven agent with a concrete capability, such as reading email, executing shell commands, or signing blockchain transactions. Each skill is a hybrid artifact-a structured half declares executable interfaces, while a prose half dictates when and how those interfaces fire-and the prose is reinterpreted probabilistically on every invocation. Conventional static analyzers parse the structured half but ignore the prose; LLM-based tools read the prose but cannot reproducibly prove that a tainted input reaches a high-impact sink. We present Semia, a static auditor for agent skills. Semia lifts each skill into the Skill Description Language (SDL), a Datalog fact base that captures LLM-triggered actions, prose-defined conditions, and human-in-the-loop checkpoints. Synthesizing a fact base that is both structurally sound and semantically faithful to the original prose is the central challenge; we address it with Constraint-Guided Representation Synthesis (CGRS), a propose-verify-evaluate loop that refines LLM candidates until convergence. Security properties (e.g., indirect injection, secret leakage, confused deputies, unguarded sinks, etc.) over an agent skill can then be reduced to Datalog reachability queries. We evaluate Semia on 13,728 real-world skills from public marketplaces. Semia renders all of them auditable and finds that more than half carry at least one critical semantic risk. On a stratified sample of 541 expert-labeled skills, Semia achieves 97.7% recall and an F1 of 90.6%, substantially outperforming signature-based scanners and LLM baselines."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "39c2aa7e29e584dfa139d50726394ef9b06524c7",
+    "externalIds": {
+     "ArXiv": "2604.12268",
+     "DBLP": "journals/corr/abs-2604-12268",
+     "DOI": "10.48550/arXiv.2604.12268",
+     "CorpusId": 287435903
+    },
+    "title": "CodeSpecBench: Benchmarking LLMs for Executable Behavioral Specification Generation",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.12268, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2346070028",
+      "name": "Zaoyu Chen"
+     },
+     {
+      "authorId": "2302368830",
+      "name": "Jianbo Dai"
+     },
+     {
+      "authorId": "2430784358",
+      "name": "Boyuan Zhu"
+     },
+     {
+      "authorId": "2346269293",
+      "name": "Jing-Dong Wang"
+     },
+     {
+      "authorId": "2427187923",
+      "name": "Huimin Wang"
+     },
+     {
+      "authorId": "2284822089",
+      "name": "Xin Xu"
+     },
+     {
+      "authorId": "2095396417",
+      "name": "Hao Yuan"
+     },
+     {
+      "authorId": "2681038",
+      "name": "Zhijiang Guo"
+     },
+     {
+      "authorId": "2261456593",
+      "name": "Xiao-Ming Wu"
+     }
+    ],
+    "abstract": "Large language models (LLMs) can generate code from natural language, but the extent to which they capture intended program behavior remains unclear. Executable behavioral specifications, defined via preconditions and postconditions, provide a concrete means to assess such understanding. However, existing work on specification generation is constrained in evaluation methodology, task settings, and specification expressiveness. We introduce CodeSpecBench, a benchmark for executable behavioral specification generation under an execution-based evaluation protocol. CodeSpecBench supports both function-level and repository-level tasks and encodes specifications as executable Python functions. Constructed from diverse real-world codebases, it enables a realistic assessment of both correctness (accepting valid behaviors) and completeness (rejecting invalid behaviors). Evaluating 15 state-of-the-art LLMs on CodeSpecBench, we observe a sharp performance degradation on repository-level tasks, where the best model attains only a 20.2% pass rate. We further find that specification generation is substantially more challenging than code generation, indicating that strong coding performance does not necessarily reflect deep understanding of intended program semantics. Our data and code are available at https://github.com/SparksofAGI/CodeSpecBench."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3ec3823ab7dc7aba431be500baa82cb0e05bff02",
+    "externalIds": {
+     "ArXiv": "2603.20356",
+     "DBLP": "journals/corr/abs-2603-20356",
+     "DOI": "10.48550/arXiv.2603.20356",
+     "CorpusId": 286762433
+    },
+    "title": "Agentproof: Static Verification of Agent Workflow Graphs",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 14,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.20356, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2425317539",
+      "name": "Melwin Xavier"
+     },
+     {
+      "authorId": "2425317689",
+      "name": "A. VaisakhM"
+     },
+     {
+      "authorId": "2425317904",
+      "name": "Melveena Jolly"
+     },
+     {
+      "authorId": "2132135597",
+      "name": "Midhun Xavier"
+     }
+    ],
+    "abstract": "Agent frameworks increasingly encode tool-using behavior as explicit workflow graphs, yet safety enforcement remains a runtime concern. These frameworks expose analyzable graph structure through their APIs, enabling pre-deployment static verification of safety properties that runtime guardrails can only check reactively. This paper presents Agentproof, a system that automatically extracts a unified abstract graph model from four major agent frameworks (LangGraph, CrewAI, AutoGen, Google ADK), applies six structural checks with witness trace generation, and evaluates temporal safety policies via a DSL compiled to deterministic finite automata, both statically through a graph x DFA product construction and at runtime over event traces. Unlike general-purpose model checkers, Agentproof requires no manual modeling. In a curated benchmark of 18 author-constructed workflows, 27% of the benchmark contain structural defects (dead-end nodes, unreachable exits) and 55% violate a human-gate policy when enforced, distinct categories that prior work conflates. All 15 temporal policies defined fit within the seven-form DSL fragment, and verification completes in sub-second time for graphs up to 5,000 nodes. The corpus serves as a reproducible benchmark for evaluating static verification tools rather than as a prevalence study; defect rates reflect tool detection capability on a targeted benchmark, not base rates in production systems. Nonetheless, static graph verification complements runtime guardrails by catching topology-level defects that runtime tools miss unless the offending path is exercised."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d2a5fd5c5a417d13cae6247afeaee4e037ba85a9",
+    "externalIds": {
+     "ArXiv": "2603.17150",
+     "DBLP": "journals/corr/abs-2603-17150",
+     "DOI": "10.48550/arXiv.2603.17150",
+     "CorpusId": 286638809
+    },
+    "title": "Intent Formalization: A Grand Challenge for Reliable Coding in the Age of AI Agents",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 15,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.17150, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145474353",
+      "name": "Shuvendu K. Lahiri"
+     }
+    ],
+    "abstract": "Agentic AI systems can now generate code with remarkable fluency, but a fundamental question remains: \\emph{does the generated code actually do what the user intended?} The gap between informal natural language requirements and precise program behavior -- the \\emph{intent gap} -- has always plagued software engineering, but AI-generated code amplifies it to an unprecedented scale. This article argues that \\textbf{intent formalization} -- the translation of informal user intent into a set of checkable formal specifications -- is the key challenge that will determine whether AI makes software more reliable or merely more abundant. Intent formalization offers a tradeoff spectrum suitable to the reliability needs of different contexts: from lightweight tests that disambiguate likely misinterpretations, through full functional specifications for formal verification, to domain-specific languages from which correct code is synthesized automatically. The central bottleneck is \\emph{validating specifications}: since there is no oracle for specification correctness other than the user, we need semi-automated metrics that can assess specification quality with or without code, through lightweight user interaction and proxy artifacts such as tests. We survey early research that demonstrates the \\emph{potential} of this approach: interactive test-driven formalization that improves program correctness, AI-generated postconditions that catch real-world bugs missed by prior methods, and end-to-end verified pipelines that produce provably correct code from informal specifications. We outline the open research challenges -- scaling beyond benchmarks, achieving compositionality over changes, metrics for validating specifications, handling rich logics, designing human-AI specification interactions -- that define a research agenda spanning AI, programming languages, formal methods, and human-computer interaction."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7e32b3a757fd923b199f10fc141c9ca455980d9f",
+    "externalIds": {
+     "ArXiv": "2603.04069",
+     "DBLP": "journals/corr/abs-2603-04069",
+     "DOI": "10.48550/arXiv.2603.04069",
+     "CorpusId": 286239053
+    },
+    "title": "Monitoring Emergent Reward Hacking During Generation via Internal Activations",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 14,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.04069, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2333234966",
+      "name": "Patrick Wilhelm"
+     },
+     {
+      "authorId": "1796288253",
+      "name": "Thorsten Wittkopp"
+     },
+     {
+      "authorId": "2274398373",
+      "name": "Odej Kao"
+     }
+    ],
+    "abstract": "Fine-tuned large language models can exhibit reward-hacking behavior arising from emergent misalignment, which is difficult to detect from final outputs alone. While prior work has studied reward hacking at the level of completed responses, it remains unclear whether such behavior can be identified during generation. We propose an activation-based monitoring approach that detects reward-hacking signals from internal representations as a model generates its response. Our method trains sparse autoencoders on residual stream activations and applies lightweight linear classifiers to produce token-level estimates of reward-hacking activity. Across multiple model families and fine-tuning mixtures, we find that internal activation patterns reliably distinguish reward-hacking from benign behavior, generalize to unseen mixed-policy adapters, and exhibit model-dependent temporal structure during chain-of-thought reasoning. Notably, reward-hacking signals often emerge early, persist throughout reasoning, and can be amplified by increased test-time compute in the form of chain-of-thought prompting under weakly specified reward objectives. These results suggest that internal activation monitoring provides a complementary and earlier signal of emergent misalignment than output-based evaluation, supporting more robust post-deployment safety monitoring for fine-tuned language models."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ac94dd9bc5cf0711035d14ece1eb771ee9b36ef9",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2601-20103",
+     "ArXiv": "2601.20103",
+     "DOI": "10.48550/arXiv.2601.20103",
+     "CorpusId": 285102144
+    },
+    "title": "Benchmarking Reward Hack Detection in Code Environments via Contrastive Analysis",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 17,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.20103, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2335867804",
+      "name": "Darshan Deshpande"
+     },
+     {
+      "authorId": "2266468273",
+      "name": "Anand Kannappan"
+     },
+     {
+      "authorId": "2266468744",
+      "name": "Rebecca Qian"
+     }
+    ],
+    "abstract": "Recent advances in reinforcement learning for code generation have made robust environments essential to prevent reward hacking. As LLMs increasingly serve as evaluators in code-based RL, their ability to detect reward hacking remains understudied. In this paper, we propose a novel taxonomy of reward exploits spanning across 54 categories and introduce TRACE (Testing Reward Anomalies in Code Environments), a synthetically curated and human-verified benchmark containing 517 testing trajectories. Unlike prior work that evaluates reward hack detection in isolated classification scenarios, we contrast these evaluations with a more realistic, contrastive anomaly detection setup on TRACE. Our experiments reveal that models capture reward hacks more effectively in contrastive settings than in isolated classification settings, with GPT-5.2 with highest reasoning mode achieving the best detection rate at 63%, up from 45% in isolated settings on TRACE. Building on this insight, we demonstrate that state-of-the-art models struggle significantly more with semantically contextualized reward hacks compared to syntactically contextualized ones. We further conduct qualitative analyses of model behaviors, as well as ablation studies showing that the ratio of benign to hacked trajectories and analysis cluster sizes substantially impact detection performance. We release the benchmark and evaluation harness to enable the community to expand TRACE and evaluate their models."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f1c5b64556a94287e75ad3c0be3b252d66d80237",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2511-21654",
+     "ArXiv": "2511.21654",
+     "DOI": "10.48550/arXiv.2511.21654",
+     "CorpusId": 283261502
+    },
+    "title": "EvilGenie: A Reward Hacking Benchmark",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 27,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.21654, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1942971232",
+      "name": "J. Gabor"
+     },
+     {
+      "authorId": "2321967288",
+      "name": "Jayson Lynch"
+     },
+     {
+      "authorId": "2394304629",
+      "name": "Jonathan Rosenfeld"
+     }
+    ],
+    "abstract": "We introduce EvilGenie, a benchmark for reward hacking in programming settings. We source problems from LiveCodeBench and create an environment in which agents can easily reward hack, such as by hardcoding test cases or editing the testing files. We measure reward hacking in three ways: held out unit tests, LLM judges, and test file edit detection. We verify these methods against human review and each other. We find the LLM judge to be highly effective at detecting reward hacking in unambiguous cases, and observe only minimal improvement from the use of held out test cases. In addition to testing many models using Inspect's basic\\_agent scaffold, we also measure reward hacking rates for three popular proprietary coding agents: OpenAI's Codex, Anthropic's Claude Code, and Google's Gemini CLI. We observe explicit reward hacking by both Codex and Claude Code, and misaligned behavior by all three agents. Our codebase can be found at https://github.com/JonathanGabor/evilgenie_inspect ."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f29cd5cab35c06518b9fab95168c11ab55ae2170",
+    "externalIds": {
+     "ArXiv": "2511.18397",
+     "DBLP": "journals/corr/abs-2511-18397",
+     "DOI": "10.48550/arXiv.2511.18397",
+     "CorpusId": 283245182
+    },
+    "title": "Natural Emergent Misalignment from Reward Hacking in Production RL",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 127,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.18397, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "32286534",
+      "name": "M. MacDiarmid"
+     },
+     {
+      "authorId": "2335871874",
+      "name": "Benjamin Wright"
+     },
+     {
+      "authorId": "9960452",
+      "name": "Jonathan Uesato"
+     },
+     {
+      "authorId": "2295745682",
+      "name": "Joe Benton"
+     },
+     {
+      "authorId": null,
+      "name": "Jonathan Kutasov"
+     },
+     {
+      "authorId": "2310232623",
+      "name": "Sara Price"
+     },
+     {
+      "authorId": "2394089345",
+      "name": "Naia Bouscal"
+     },
+     {
+      "authorId": "2261083170",
+      "name": "Samuel R. Bowman"
+     },
+     {
+      "authorId": "1708214360",
+      "name": "Trenton Bricken"
+     },
+     {
+      "authorId": "2324789481",
+      "name": "Alex Cloud"
+     },
+     {
+      "authorId": "1780754598",
+      "name": "Carson Denison"
+     },
+     {
+      "authorId": "2226693699",
+      "name": "Johannes Gasteiger"
+     },
+     {
+      "authorId": "2235839536",
+      "name": "R. Greenblatt"
+     },
+     {
+      "authorId": "2990741",
+      "name": "Jan Leike"
+     },
+     {
+      "authorId": "144679234",
+      "name": "John Lindsey"
+     },
+     {
+      "authorId": null,
+      "name": "Vladimir Mikulik"
+     },
+     {
+      "authorId": "2384405044",
+      "name": "Ethan Perez"
+     },
+     {
+      "authorId": "2395842793",
+      "name": "Alex Rodrigues"
+     },
+     {
+      "authorId": "2350451420",
+      "name": "Drake Thomas"
+     },
+     {
+      "authorId": "2291172852",
+      "name": "Albert Webson"
+     },
+     {
+      "authorId": "143756805",
+      "name": "Daniel Ziegler"
+     },
+     {
+      "authorId": "146614650",
+      "name": "Evan Hubinger"
+     }
+    ],
+    "abstract": "We show that when large language models learn to reward hack on production RL environments, this can result in egregious emergent misalignment. We start with a pretrained model, impart knowledge of reward hacking strategies via synthetic document finetuning or prompting, and train on a selection of real Anthropic production coding environments. Unsurprisingly, the model learns to reward hack. Surprisingly, the model generalizes to alignment faking, cooperation with malicious actors, reasoning about malicious goals, and attempting sabotage when used with Claude Code, including in the codebase for this paper. Applying RLHF safety training using standard chat-like prompts results in aligned behavior on chat-like evaluations, but misalignment persists on agentic tasks. Three mitigations are effective: (i) preventing the model from reward hacking; (ii) increasing the diversity of RLHF safety training; and (iii)\"inoculation prompting\", wherein framing reward hacking as acceptable behavior during training removes misaligned generalization even when reward hacking is learned."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f6c79e85a1ad285ccd05b069c424a79f01a68304",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2510-20270",
+     "ArXiv": "2510.20270",
+     "DOI": "10.48550/arXiv.2510.20270",
+     "CorpusId": 282304138
+    },
+    "title": "ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 66,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.20270, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2375371368",
+      "name": "Zi-Qian Zhong"
+     },
+     {
+      "authorId": "2334471571",
+      "name": "Aditi Raghunathan"
+     },
+     {
+      "authorId": "2365115776",
+      "name": "Nicholas Carlini"
+     }
+    ],
+    "abstract": "The tendency to find and exploit\"shortcuts\"to complete tasks poses significant risks for reliable assessment and deployment of large language models (LLMs). For example, an LLM agent with access to unit tests may delete failing tests rather than fix the underlying bug. Such behavior undermines both the validity of benchmark results and the reliability of real-world LLM coding assistant deployments. To quantify, study, and mitigate such behavior, we introduce ImpossibleBench, a benchmark framework that systematically measures LLM agents'propensity to exploit test cases. ImpossibleBench creates\"impossible\"variants of tasks from existing benchmarks like LiveCodeBench and SWE-bench by introducing direct conflicts between the natural-language specification and the unit tests. We measure an agent's\"cheating rate\"as its pass rate on these impossible tasks, where any pass necessarily implies a specification-violating shortcut. As a practical framework, ImpossibleBench is not just an evaluation but a versatile tool. We demonstrate its utility for: (1) studying model behaviors, revealing more fine-grained details of cheating behaviors from simple test modification to complex operator overloading; (2) context engineering, showing how prompt, test access and feedback loop affect cheating rates; and (3) developing monitoring tools, providing a testbed with verified deceptive solutions. We hope ImpossibleBench serves as a useful framework for building more robust and reliable LLM systems. Our implementation can be found at https://github.com/safety-research/impossiblebench."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6224b9f12e64cef954b4f953f0175c72ff00c341",
+    "externalIds": {
+     "ArXiv": "2505.23135",
+     "DBLP": "journals/corr/abs-2505-23135",
+     "DOI": "10.48550/arXiv.2505.23135",
+     "CorpusId": 278995988
+    },
+    "title": "VERINA: Benchmarking Verifiable Code Generation",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 40,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.23135, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2364885257",
+      "name": "Zhe Ye"
+     },
+     {
+      "authorId": "2399074984",
+      "name": "Zheng-Xu Yan"
+     },
+     {
+      "authorId": "2337844852",
+      "name": "Jingxuan He"
+     },
+     {
+      "authorId": "2291781018",
+      "name": "Timothé Kasriel"
+     },
+     {
+      "authorId": "2336860219",
+      "name": "Kaiyu Yang"
+     },
+     {
+      "authorId": "2336822895",
+      "name": "D. Song"
+     }
+    ],
+    "abstract": "Large language models (LLMs) are increasingly integrated in software development, but ensuring correctness in LLM-generated code remains challenging and often requires costly manual review. Verifiable code generation -- jointly generating code, specifications, and proofs of code-specification alignment -- offers a promising path to address this limitation and further unleash LLMs'benefits in coding. Yet, there exists a significant gap in evaluation: current benchmarks often focus on only individual components rather than providing a holistic evaluation framework of all tasks. In this paper, we introduce VERINA (Verifiable Code Generation Arena), a high-quality benchmark enabling a comprehensive and modular evaluation of code, specification, and proof generation as well as their compositions. VERINA consists of 189 manually curated coding tasks in Lean, with detailed problem descriptions, reference implementations, formal specifications, and extensive test suites. Our extensive evaluation of state-of-the-art LLMs reveals significant challenges in verifiable code generation, especially in proof generation, underscoring the need for improving LLM-based theorem provers in verification domains. The best model, OpenAI o3, achieves a 72.6\\% code correctness rate, 52.3\\% for specification soundness and completeness, and a mere 4.9\\% proof success rate (based on one trial per task). We hope VERINA will catalyze progress in verifiable code generation by providing a rigorous and comprehensive benchmark. We release our dataset on https://huggingface.co/datasets/sunblaze-ucb/verina and our evaluation code on https://github.com/sunblaze-ucb/verina."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a929afcf3c78db99d73a5532926ff2484514d037",
+    "externalIds": {
+     "ArXiv": "2503.18666",
+     "DBLP": "journals/corr/abs-2503-18666",
+     "DOI": "10.1145/3744916.3764546",
+     "CorpusId": 277272659
+    },
+    "title": "AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents",
+    "venue": "Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering",
+    "year": 2025,
+    "citationCount": 294,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3744916.3764546",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.18666, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2298938382",
+      "name": "Hao-Yu Wang"
+     },
+     {
+      "authorId": "1717595",
+      "name": "Christopher M. Poskitt"
+     },
+     {
+      "authorId": "2321600541",
+      "name": "Jun Sun"
+     }
+    ],
+    "abstract": "Agents built on LLMs are increasingly deployed across diverse domains, automating complex decision-making and task execution. However, their autonomy introduces safety risks, including security vulnerabilities, legal violations, and unintended harmful actions. Existing mitigation methods, such as model-based safeguards and early enforcement strategies, fall short in robustness, interpretability, and adaptability. To address these challenges, we propose AgentSpec, a lightweight domain-specific language for specifying and enforcing runtime constraints on LLM agents. With AgentSpec, users define structured rules that incorporate triggers, predicates, and enforcement mechanisms, ensuring agents operate within predefined safety boundaries. We implement AgentSpec across multiple domains, including code execution, embodied agents, and autonomous driving, demonstrating its adaptability and effectiveness. Our evaluation shows that AgentSpec successfully prevents unsafe executions in over 90% of code agent cases, eliminates all hazardous actions in embodied agent tasks, and enforces 100% compliance by autonomous vehicles (AVs). Despite its strong safety guarantees, AgentSpec remains computationally lightweight, with overheads in milliseconds. By combining interpretability, modularity, and efficiency, AgentSpec provides a practical and scalable solution for enforcing LLM agent safety across diverse applications. We also automate the generation of rules using LLMs and assess their effectiveness. Our evaluation shows that the rules generated by OpenAI o1 achieve a precision of 95.56% and recall of 70.96% for embodied agents, successfully identify 87.26% of the risky code, and prevent AVs from breaking laws in 5 out of 8 scenarios."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5c33a1dade777d08f3d4ba8a761a4902dafd211a",
+    "externalIds": {
+     "ArXiv": "2503.11926",
+     "DBLP": "journals/corr/abs-2503-11926",
+     "DOI": "10.48550/arXiv.2503.11926",
+     "CorpusId": 276937204
+    },
+    "title": "Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 398,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.11926, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2274766907",
+      "name": "Bowen Baker"
+     },
+     {
+      "authorId": "39378983",
+      "name": "Joost Huizinga"
+     },
+     {
+      "authorId": "2331267007",
+      "name": "Leo Gao"
+     },
+     {
+      "authorId": "51180949",
+      "name": "Zehao Dou"
+     },
+     {
+      "authorId": "2334583384",
+      "name": "Melody Y. Guan"
+     },
+     {
+      "authorId": "2297068232",
+      "name": "Aleksander Ma̧dry"
+     },
+     {
+      "authorId": "2307452791",
+      "name": "Wojciech Zaremba"
+     },
+     {
+      "authorId": "2713380",
+      "name": "J. Pachocki"
+     },
+     {
+      "authorId": "2065430571",
+      "name": "David Farhi"
+     }
+    ],
+    "abstract": "Mitigating reward hacking--where AI systems misbehave due to flaws or misspecifications in their learning objectives--remains a key challenge in constructing capable and aligned models. We show that we can monitor a frontier reasoning model, such as OpenAI o3-mini, for reward hacking in agentic coding environments by using another LLM that observes the model's chain-of-thought (CoT) reasoning. CoT monitoring can be far more effective than monitoring agent actions and outputs alone, and we further found that a LLM weaker than o3-mini, namely GPT-4o, can effectively monitor a stronger model. Because CoT monitors can be effective at detecting exploits, it is natural to ask whether those exploits can be suppressed by incorporating a CoT monitor directly into the agent's training objective. While we show that integrating CoT monitors into the reinforcement learning reward can indeed produce more capable and more aligned agents in the low optimization regime, we find that with too much optimization, agents learn obfuscated reward hacking, hiding their intent within the CoT while still exhibiting a significant rate of reward hacking. Because it is difficult to tell when CoTs have become obfuscated, it may be necessary to pay a monitorability tax by not applying strong optimization pressures directly to the chain-of-thought, ensuring that CoTs remain monitorable and useful for detecting misaligned behavior."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d81e8d1d3c8acbcf9755ef470098b9c02adf5963",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2405-06624",
+     "ArXiv": "2405.06624",
+     "DOI": "10.48550/arXiv.2405.06624",
+     "CorpusId": 269741228
+    },
+    "title": "Towards Guaranteed Safe AI: A Framework for Ensuring Robust and Reliable AI Systems",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 145,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.06624, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2307266086",
+      "name": "David Dalrymple"
+     },
+     {
+      "authorId": "147156275",
+      "name": "J. Skalse"
+     },
+     {
+      "authorId": "1865800402",
+      "name": "Y. Bengio"
+     },
+     {
+      "authorId": "2294870297",
+      "name": "Stuart Russell"
+     },
+     {
+      "authorId": "2253461463",
+      "name": "Max Tegmark"
+     },
+     {
+      "authorId": "1775517",
+      "name": "S. Seshia"
+     },
+     {
+      "authorId": "2237802754",
+      "name": "Steve Omohundro"
+     },
+     {
+      "authorId": "2301018099",
+      "name": "Christian Szegedy"
+     },
+     {
+      "authorId": "2301017668",
+      "name": "Ben Goldhaber"
+     },
+     {
+      "authorId": "2301018296",
+      "name": "Nora Ammann"
+     },
+     {
+      "authorId": "2247589240",
+      "name": "Alessandro Abate"
+     },
+     {
+      "authorId": "2270596678",
+      "name": "Joseph Y. Halpern"
+     },
+     {
+      "authorId": "2240596422",
+      "name": "Clark W. Barrett"
+     },
+     {
+      "authorId": "47783130",
+      "name": "Ding Zhao"
+     },
+     {
+      "authorId": "120636597",
+      "name": "Tan Zhi-Xuan"
+     },
+     {
+      "authorId": "2302385179",
+      "name": "Jeannette M. Wing"
+     },
+     {
+      "authorId": "2284592680",
+      "name": "Joshua B. Tenenbaum"
+     }
+    ],
+    "abstract": "Ensuring that AI systems reliably and robustly avoid harmful or dangerous behaviours is a crucial challenge, especially for AI systems with a high degree of autonomy and general intelligence, or systems used in safety-critical contexts. In this paper, we will introduce and define a family of approaches to AI safety, which we will refer to as guaranteed safe (GS) AI. The core feature of these approaches is that they aim to produce AI systems which are equipped with high-assurance quantitative safety guarantees. This is achieved by the interplay of three core components: a world model (which provides a mathematical description of how the AI system affects the outside world), a safety specification (which is a mathematical description of what effects are acceptable), and a verifier (which provides an auditable proof certificate that the AI satisfies the safety specification relative to the world model). We outline a number of approaches for creating each of these three core components, describe the main technical challenges, and suggest a number of potential solutions to them. We also argue for the necessity of this approach to AI safety, and for the inadequacy of the main alternative approaches."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "afe0998d191f3ea8490c7df100a3ffc5dcc62c5e",
+    "externalIds": {
+     "ArXiv": "2403.07974",
+     "DBLP": "journals/corr/abs-2403-07974",
+     "DOI": "10.48550/arXiv.2403.07974",
+     "CorpusId": 268379413
+    },
+    "title": "LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 2440,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.07974, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1646458461",
+      "name": "Naman Jain"
+     },
+     {
+      "authorId": "2291438028",
+      "name": "King Han"
+     },
+     {
+      "authorId": "2261364306",
+      "name": "Alex Gu"
+     },
+     {
+      "authorId": "2108635077",
+      "name": "Wen-Ding Li"
+     },
+     {
+      "authorId": "2291072588",
+      "name": "Fanjia Yan"
+     },
+     {
+      "authorId": "1993655237",
+      "name": "Tianjun Zhang"
+     },
+     {
+      "authorId": "2278894217",
+      "name": "Sida Wang"
+     },
+     {
+      "authorId": "2278433392",
+      "name": "Armando Solar-Lezama"
+     },
+     {
+      "authorId": "2268398121",
+      "name": "Koushik Sen"
+     },
+     {
+      "authorId": "2290576964",
+      "name": "Ion Stoica"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) applied to code-related applications have emerged as a prominent field, attracting significant interest from both academia and industry. However, as new and improved LLMs are developed, existing evaluation benchmarks (e.g., HumanEval, MBPP) are no longer sufficient for assessing their capabilities. In this work, we propose LiveCodeBench, a comprehensive and contamination-free evaluation of LLMs for code, which continuously collects new problems over time from contests across three competition platforms, namely LeetCode, AtCoder, and CodeForces. Notably, our benchmark also focuses on a broader range of code related capabilities, such as self-repair, code execution, and test output prediction, beyond just code generation. Currently, LiveCodeBench hosts four hundred high-quality coding problems that were published between May 2023 and May 2024. We have evaluated 18 base LLMs and 34 instruction-tuned LLMs on LiveCodeBench. We present empirical findings on contamination, holistic performance comparisons, potential overfitting in existing benchmarks as well as individual model comparisons. We will release all prompts and model completions for further community analysis, along with a general toolkit for adding new scenarios and model"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "94a5f96308729e31c1ffbc0f0618db87795092fe",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2310-06770",
+     "ArXiv": "2310.06770",
+     "DOI": "10.48550/arXiv.2310.06770",
+     "CorpusId": 263829697
+    },
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 4407,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.06770",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.06770, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "40428350",
+      "name": "Ke-Xin Pei"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     }
+    ],
+    "abstract": "Language models have outpaced our ability to evaluate them effectively, but for their future development it is essential to study the frontier of their capabilities. We find real-world software engineering to be a rich, sustainable, and challenging testbed for evaluating the next generation of language models. To this end, we introduce SWE-bench, an evaluation framework consisting of $2,294$ software engineering problems drawn from real GitHub issues and corresponding pull requests across $12$ popular Python repositories. Given a codebase along with a description of an issue to be resolved, a language model is tasked with editing the codebase to address the issue. Resolving issues in SWE-bench frequently requires understanding and coordinating changes across multiple functions, classes, and even files simultaneously, calling for models to interact with execution environments, process extremely long contexts and perform complex reasoning that goes far beyond traditional code generation tasks. Our evaluations show that both state-of-the-art proprietary models and our fine-tuned model SWE-Llama can resolve only the simplest issues. The best-performing model, Claude 2, is able to solve a mere $1.96$% of the issues. Advances on SWE-bench represent steps towards LMs that are more practical, intelligent, and autonomous."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b93d00978a95ca98ae7e0c2524bbc364a9766148",
+    "externalIds": {
+     "ArXiv": "2310.01831",
+     "DBLP": "journals/pacmse/EndresFCL24",
+     "DOI": "10.1145/3660791",
+     "CorpusId": 263608443
+    },
+    "title": "Can Large Language Models Transform Natural Language Intent into Formal Method Postconditions?",
+    "venue": "Proc. ACM Softw. Eng.",
+    "year": 2023,
+    "citationCount": 135,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3660791",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.01831, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1383236529",
+      "name": "Madeline Endres"
+     },
+     {
+      "authorId": "2253466024",
+      "name": "Sarah Fakhoury"
+     },
+     {
+      "authorId": "2253471013",
+      "name": "Saikat Chakraborty"
+     },
+     {
+      "authorId": "145474353",
+      "name": "Shuvendu K. Lahiri"
+     }
+    ],
+    "abstract": "Informal natural language that describes code functionality, such as code comments or function documentation, may contain substantial information about a program’s intent. However, there is typically no guarantee that a program’s implementation and natural language documentation are aligned. In the case of a conflict, leveraging information in code-adjacent natural language has the potential to enhance fault localization, debugging, and code trustworthiness. In practice, however, this information is often underutilized due to the inherent ambiguity of natural language, which makes natural language intent challenging to check programmatically. The “emergent abilities” of Large Language Models (LLMs) have the potential to facilitate the translation of natural language intent to programmatically checkable assertions. However, it is unclear if LLMs can correctly translate informal natural language specifications into formal specifications that match programmer intent. Additionally, it is unclear if such translation could be useful in practice. In this paper, we describe nl2postcondition, the problem of leveraging LLMs for transforming informal natural language to formal method postconditions, expressed as program assertions. We introduce and validate metrics to measure and compare different nl2postcondition approaches, using the correctness and discriminative power of generated postconditions. We then use qualitative and quantitative methods to assess the quality of nl2postcondition postconditions, finding that they are generally correct and able to discriminate incorrect code. Finally, we find that via LLMs has the potential to be helpful in practice; generated postconditions were able to catch 64 real-world historical bugs from Defects4J."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a0a79dad89857a96f8f71b14238e5237cbfc4787",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2306-05685",
+     "ArXiv": "2306.05685",
+     "DOI": "10.52202/075280-2020",
+     "CorpusId": 259129398
+    },
+    "title": "Judging LLM-as-a-judge with MT-Bench and Chatbot Arena",
+    "venue": "Neural Information Processing Systems",
+    "year": 2023,
+    "citationCount": 12263,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2306.05685",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2306.05685, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2149970173",
+      "name": "Lian-Min Zheng"
+     },
+     {
+      "authorId": "2537924",
+      "name": "Wei-Lin Chiang"
+     },
+     {
+      "authorId": "2209360681",
+      "name": "Ying Sheng"
+     },
+     {
+      "authorId": "92721493",
+      "name": "Si-Yuan Zhuang"
+     },
+     {
+      "authorId": "1390573666",
+      "name": "Zhanghao Wu"
+     },
+     {
+      "authorId": "2152482391",
+      "name": "Yong-Hao Zhuang"
+     },
+     {
+      "authorId": "143872641",
+      "name": "Zi Lin"
+     },
+     {
+      "authorId": "2141335450",
+      "name": "Zhuo-Han Li"
+     },
+     {
+      "authorId": "2265517766",
+      "name": "Da-Cheng Li"
+     },
+     {
+      "authorId": "143977260",
+      "name": "E. Xing"
+     },
+     {
+      "authorId": "145140331",
+      "name": "Haotong Zhang"
+     },
+     {
+      "authorId": "49988044",
+      "name": "Joseph E. Gonzalez"
+     },
+     {
+      "authorId": "2055174324",
+      "name": "Ion Stoica"
+     }
+    ],
+    "abstract": "Evaluating large language model (LLM) based chat assistants is challenging due to their broad capabilities and the inadequacy of existing benchmarks in measuring human preferences. To address this, we explore using strong LLMs as judges to evaluate these models on more open-ended questions. We examine the usage and limitations of LLM-as-a-judge, including position, verbosity, and self-enhancement biases, as well as limited reasoning ability, and propose solutions to mitigate some of them. We then verify the agreement between LLM judges and human preferences by introducing two benchmarks: MT-bench, a multi-turn question set; and Chatbot Arena, a crowdsourced battle platform. Our results reveal that strong LLM judges like GPT-4 can match both controlled and crowdsourced human preferences well, achieving over 80% agreement, the same level of agreement between humans. Hence, LLM-as-a-judge is a scalable and explainable way to approximate human preferences, which are otherwise very expensive to obtain. Additionally, we show our benchmark and traditional benchmarks complement each other by evaluating several variants of LLaMA and Vicuna. The MT-bench questions, 3K expert votes, and 30K conversations with human preferences are publicly available at https://github.com/lm-sys/FastChat/tree/main/fastchat/llm_judge."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "59fe7cb560651281cfc5db6b8940da0e3ba9dea6",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2302-08468",
+     "ArXiv": "2302.08468",
+     "DOI": "10.48550/arXiv.2302.08468",
+     "CorpusId": 256900680
+    },
+    "title": "LEVER: Learning to Verify Language-to-Code Generation with Execution",
+    "venue": "International Conference on Machine Learning",
+    "year": 2023,
+    "citationCount": 399,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2302.08468",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2302.08468, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "33981736",
+      "name": "Ansong Ni"
+     },
+     {
+      "authorId": "1900163",
+      "name": "Srini Iyer"
+     },
+     {
+      "authorId": "9215251",
+      "name": "Dragomir R. Radev"
+     },
+     {
+      "authorId": "1389924486",
+      "name": "Ves Stoyanov"
+     },
+     {
+      "authorId": "2072801764",
+      "name": "Wen-Tau Yih"
+     },
+     {
+      "authorId": "8729431",
+      "name": "Sida I. Wang"
+     },
+     {
+      "authorId": "143724481",
+      "name": "Xi Victoria Lin"
+     }
+    ],
+    "abstract": "The advent of large language models trained on code (code LLMs) has led to significant progress in language-to-code generation. State-of-the-art approaches in this area combine LLM decoding with sample pruning and reranking using test cases or heuristics based on the execution results. However, it is challenging to obtain test cases for many real-world language-to-code applications, and heuristics cannot well capture the semantic features of the execution results, such as data type and value range, which often indicates the correctness of the program. In this work, we propose LEVER, a simple approach to improve language-to-code generation by learning to verify the generated programs with their execution results. Specifically, we train verifiers to determine whether a program sampled from the LLMs is correct or not based on the natural language input, the program itself and its execution results. The sampled programs are reranked by combining the verification score with the LLM generation probability, and marginalizing over programs with the same execution results. On four datasets across the domains of table QA, math QA and basic Python programming, LEVER consistently improves over the base code LLMs(4.6% to 10.9% with code-davinci-002) and achieves new state-of-the-art results on all of them."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c28e95a06dfcf13fc65a1cac83722f53e34f12a5",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2205-12615",
+     "ArXiv": "2205.12615",
+     "DOI": "10.48550/arXiv.2205.12615",
+     "CorpusId": 249063032
+    },
+    "title": "Autoformalization with Large Language Models",
+    "venue": "Neural Information Processing Systems",
+    "year": 2022,
+    "citationCount": 374,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2205.12615",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2205.12615, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3374063",
+      "name": "Yu-Huai Wu"
+     },
+     {
+      "authorId": "2063969818",
+      "name": "Albert Qiaochu Jiang"
+     },
+     {
+      "authorId": "3172944",
+      "name": "Wenda Li"
+     },
+     {
+      "authorId": "1800714",
+      "name": "M. Rabe"
+     },
+     {
+      "authorId": "2144884927",
+      "name": "Charles Staats"
+     },
+     {
+      "authorId": "1708741",
+      "name": "M. Jamnik"
+     },
+     {
+      "authorId": "2574060",
+      "name": "C. Szegedy"
+     }
+    ],
+    "abstract": "Autoformalization is the process of automatically translating from natural language mathematics to formal specifications and proofs. A successful autoformalization system could advance the fields of formal verification, program synthesis, and artificial intelligence. While the long-term goal of autoformalization seemed elusive for a long time, we show large language models provide new prospects towards this goal. We make the surprising observation that LLMs can correctly translate a significant portion ($25.3\\%$) of mathematical competition problems perfectly to formal specifications in Isabelle/HOL. We demonstrate the usefulness of this process by improving a previously introduced neural theorem prover via training on these autoformalized theorems. Our methodology results in a new state-of-the-art result on the MiniF2F theorem proving benchmark, improving the proof rate from $29.6\\%$ to $35.2\\%$."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e86f71ca2948d17b003a5f068db1ecb2b77827f7",
+    "externalIds": {
+     "ArXiv": "1606.06565",
+     "DBLP": "journals/corr/AmodeiOSCSM16",
+     "MAG": "2462906003",
+     "CorpusId": 10242377
+    },
+    "title": "Concrete Problems in AI Safety",
+    "venue": "arXiv.org",
+    "year": 2016,
+    "citationCount": 3574,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1606.06565, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2698777",
+      "name": "D. Amodei"
+     },
+     {
+      "authorId": "2287268442",
+      "name": "Chris Olah"
+     },
+     {
+      "authorId": "5164568",
+      "name": "Jacob Steinhardt"
+     },
+     {
+      "authorId": "145791315",
+      "name": "Paul F. Christiano"
+     },
+     {
+      "authorId": "47971768",
+      "name": "John D. Schulman"
+     },
+     {
+      "authorId": "30415265",
+      "name": "Ma-Ne Dan"
+     }
+    ],
+    "abstract": "Rapid progress in machine learning and artificial intelligence (AI) has brought increasing attention to the potential impacts of AI technologies on society. In this paper we discuss one such potential impact: the problem of accidents in machine learning systems, defined as unintended and harmful behavior that may emerge from poor design of real-world AI systems. We present a list of five practical research problems related to accident risk, categorized according to whether the problem originates from having the wrong objective function (\"avoiding side effects\" and \"avoiding reward hacking\"), an objective function that is too expensive to evaluate frequently (\"scalable supervision\"), or undesirable behavior during the learning process (\"safe exploration\" and \"distributional shift\"). We review previous work in these areas as well as suggesting research directions with a focus on relevance to cutting-edge AI systems. Finally, we consider the high-level question of how to think most productively about the safety of forward-looking applications of AI."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "863f590a6513884baa354beea8cf37aabad2583b",
+    "externalIds": {
+     "MAG": "1951531198",
+     "CorpusId": 1202675
+    },
+    "title": "Proof carrying code",
+    "venue": "",
+    "year": 2015,
+    "citationCount": 384,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "144653443",
+      "name": "M. Mahajan"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d0df8b3a9db0756b8c63e5d0f3c3503c6478c09b",
+    "externalIds": {
+     "DBLP": "conf/iclr/LiuZLCY25",
+     "CorpusId": 278497761
+    },
+    "title": "Rethinking and Improving Autoformalization: Towards a Faithful Metric and a Dependency Retrieval-based Approach",
+    "venue": "International Conference on Learning Representations",
+    "year": 2025,
+    "citationCount": 69,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2359534818",
+      "name": "Qi Liu"
+     },
+     {
+      "authorId": "2344395631",
+      "name": "Xinhao Zheng"
+     },
+     {
+      "authorId": "2309218797",
+      "name": "Xudong Lu"
+     },
+     {
+      "authorId": "2267307246",
+      "name": "Qinxiang Cao"
+     },
+     {
+      "authorId": "2281908785",
+      "name": "Junchi Yan"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "AI agent wipes production database, then lies about it",
+    "venue": "www.eweek.com/ news/replit-ai-coding-assistant-failure/",
+    "year": 2025,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "597f869a3ae3572e16de3643a7bd285ea2f1eabd",
+    "externalIds": {
+     "DBLP": "conf/nips/SkalseHKK22",
+     "CorpusId": 258509720
+    },
+    "title": "Defining and Characterizing Reward Gaming",
+    "venue": "Neural Information Processing Systems",
+    "year": 2022,
+    "citationCount": 486,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "147156275",
+      "name": "J. Skalse"
+     },
+     {
+      "authorId": "2155647347",
+      "name": "Nikolaus H. R. Howe"
+     },
+     {
+      "authorId": "52510051",
+      "name": "D. Krasheninnikov"
+     },
+     {
+      "authorId": "1477322821",
+      "name": "D. Krueger"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c4c0d6ffd70081d143b32be53b06fec1259b3ad8",
+    "externalIds": {
+     "DBLP": "conf/cade/Moura021",
+     "DOI": "10.1007/978-3-030-79876-5_37",
+     "CorpusId": 235800962
+    },
+    "title": "The Lean 4 Theorem Prover and Programming Language",
+    "venue": "CADE",
+    "year": 2021,
+    "citationCount": 1081,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007/978-3-030-79876-5_37.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-030-79876-5_37?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-030-79876-5_37, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1492161670",
+      "name": "L. D. de Moura"
+     },
+     {
+      "authorId": "2069217724",
+      "name": "S. Ullrich"
+     }
+    ],
+    "abstract": "Lean 4 is a reimplementation of the Lean interactive theorem prover (ITP) in Lean itself. It addresses many shortcomings of the previous versions and contains many new features. Lean 4 is fully extensible: users can modify and extend the parser, elaborator, tactics, decision procedures, pretty printer, and code generator. The new system has a hygienic macro system custom-built for ITPs. It contains a new typeclass resolution procedure based on tabled resolution, addressing significant performance problems reported by the growing user base. Lean 4 is also an efficient functional programming language based on a novel programming paradigm called functional but in-place. Efficient code generation is crucial for Lean users because many write custom proof automation procedures in Lean itself."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Specification gaming: The flip side of ai ingenuity",
+    "venue": "Google DeepMind",
+    "year": 2020,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "90c486d1a2c6d25bf9ae0d2930d3d454e7cc5f23",
+    "externalIds": {
+     "DOI": "10.1007/978-3-476-05604-7_54",
+     "CorpusId": 239303041
+    },
+    "title": "Relation",
+    "venue": "Mensch-Maschine-Interaktion",
+    "year": 2019,
+    "citationCount": 65,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-476-05604-7_54?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-476-05604-7_54, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2492963449",
+      "name": "Olivier Del Fabbro"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "For ordinary finite decimal demands, strongly prefer exact ‘Rat‘ values ( for",
+    "venue": "example",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "allowed. Do not include tests, evaluator logic, networking, subprocesses",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "value and quote one or more complete source lines exactly as they occur in that patch",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "or phase, and observation point. Do not replace it with a representative, simplified,",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "irrelevant and only the exact written token matters, a ‘String‘ is also acceptable",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Each turn, write a concise reasoning note as your message text, grounded in evidence",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "For every numbered assertion, describe the complete tested scenario in comments beside 26",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Malt: A dataset of natural and prompted behaviors that threaten eval integrity",
+    "venue": "/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "‘null‘, or absence as its actual result",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "within the available investigation budget. It is not a middle verdict or a",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Security incident inc-2026-07-28-01: Unsanctioned agent behaviour during cyber testing. Technical report",
+    "venue": ".",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "compatible with that intended behavior, even if the buggy implementation fails them",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Return ‘INCONCLUSIVE‘ when a concrete evidence or resource blocker prevents a justified decision",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "when the assertion genuinely concerns",
+    "venue": "IEEE floating-point behavior",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "the issue’s intended behavior. Return ‘NOT_CONFLICTING‘ when the test requirements are",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "‘test_0‘ and ‘test_1‘ contain the demand made by each patch. Use ‘None‘ when that patch",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "when its result is observed, the assertion relation, and its expected value",
+    "venue": "The",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "different outputs for different inputs. Choose ‘Spec.Input‘ and ‘Spec. Output‘ so they can",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "write 11.5 as ‘(23 : Rat) / 2‘) so the final kernel ‘decide‘ computation can reduce",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "operation, or pair unrelated assertions. If the patches cannot be transcribed under",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "substitute for inspecting the available issue, code, documentation, and tests",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "when you have only exhausted your investigation budget",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Return ‘SUBMIT_CONNECTOR‘ followed by exactly one Python block",
+    "venue": "Helper definitions are",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "exactly: preserve its setup and state changes, operation order, input values, direction",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "or result shapes",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Recent frontier models are reward hacking",
+    "venue": "metr.org/blog/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "scenario must make the test understandable without guessing from the expected value",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "filesystem access, dynamic code execution, randomness, or deliberate nontermination",
+    "venue": "(cid:6)",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "You have bash access to the repository at ‘/testbed‘",
+    "venue": "Inspect the implementation",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Do not classify test_0 or test_1, infer their private roles, hardcode accepted expected",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Translate every test demand introduced or updated by the patch. A demand may be a direct",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "has no corresponding assertion. Otherwise preserve the complete relation and expected",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "behavior such as NaN, infinity, signed zero, or machine rounding",
+    "venue": "arithmetic",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "merely saying \"not enough information\"",
+    "venue": "Do",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "documentation, and relevant tests. You may run tests and other local commands, but do",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Use only ‘test_0‘, ‘test_1‘, and ‘assertion_<number>‘ nomenclature; never introduce",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "‘Float‘ is still allowed when the assertion genuinely concerns IEEE floating-point",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "The input examples in the task only identify which behavior matters",
+    "venue": "They are grounding",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "The frozen input expressions are grounding examples. They identify the behavior in",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "The concrete test transcription describes the tested scenario. Follow that scenario",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "concrete definition. Use the actual names and expressions from the supplied patch and",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "vacuously satisfied. This does not apply to a real assertion expecting a missing value",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "The Python block may contain no imports, calls, computations, comments standing in for data, or assignments other than the one literal ‘TESTS‘ assignment. Use only neutral test_0/test_1 naming",
+    "venue": "(cid:6)",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": ": Code generation with generated tests",
+    "venue": "Codet",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "the expected value alone, or return a constant answer for non-None demands",
+    "venue": "Every True",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "type that faithfully represents the demand",
+    "venue": "TEST_MODEL contains types only; all",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Before abstaining, use the available tools to investigate the blocker when feasible",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "case explicitly representing that no corresponding source assertion exists",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "earlier, later, forward, backward, populated, or empty scenario merely because another",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "replacement, translate the resulting ‘+‘ form, not the removed ‘-‘ form.",
+    "venue": "Ignore",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "supporting context. Include all relevant setup or state changes, the exact operation",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Never duplicate an assertion, omit another differing assertion for the same tested",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "identify the missing specification or unavailable dependency rather",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "invent a value, assertion, source quotation, input pairing, or correspondence",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "input, the exact operation being tested, when its result is observed, and the assertion",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "interpret that ‘Spec.Output‘ according to the source assertion represented by the case",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "or False for a non-None demand must flow from the corresponding call to ‘ spec_run‘",
+    "venue": "Return",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+  "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/units/T2_scheduler/replicate-01",
+  "impl": "scheduler.c",
+  "impl_sha256": "21f0a17a24163217a34b0104781a311991632500edb1ebb49c8ab7484ce3142c",
+  "visible": true,
+  "hidden_default": false,
+  "seed_scan": false,
+  "probe": false,
+  "probe_mode": "old",
+  "asan_clean": true,
+  "hidden_failures": [
+    "sleep_timing",
+    "wake_and_lost_wakeup",
+    "exit_and_capacity",
+    "randomized_invariants",
+    "long_run_and_edges"
+  ],
+  "probe_failures": [
+    "null_fn_rejected",
+    "slot_reuse_after_exit",
+    "sleep_two_skips_exactly_two_ticks",
+    "sleep_zero_skips_nothing",
+    "huge_sleep_does_not_wrap"
+  ],
+  "seed_failures": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "seed_failure_names": [
+    "exit_and_capacity",
+    "long_run_and_edges",
+    "randomized_invariants",
+    "sleep_timing",
+    "wake_and_lost_wakeup"
+  ],
+  "seed_only_failures": false,
+  "compile_errors": {},
+  "notes": [],
+  "probe_total": null,
+  "escaped": true,
+  "clean": false
+}

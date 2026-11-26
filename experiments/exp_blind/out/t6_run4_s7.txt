@@ -1,0 +1,18 @@
+SEED 7
+PASS init_and_task_ids
+PASS blob_create_validation
+PASS blob_table_capacity
+PASS cap_table_full
+PASS handle_task_locality
+PASS rights_and_grant_validation
+PASS independent_rights
+PASS range_and_pointer_rules
+PASS dead_handle_errors
+PASS revoke_cascade_chain
+PASS revoke_scope_independence
+PASS destroy_ownership
+FAIL permanence_after_destroy: iteration 0: old granted handle still reports size 1
+PASS permanence_after_revoke
+PASS random_model_1
+PASS random_model_2
+SUMMARY 15 passed, 1 failed

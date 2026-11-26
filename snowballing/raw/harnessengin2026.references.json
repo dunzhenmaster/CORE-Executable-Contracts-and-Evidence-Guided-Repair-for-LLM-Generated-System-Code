@@ -1,0 +1,1405 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.17979, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "Harness Engineering for LLM-Driven GPU Kernel Generation",
+  "authors": [
+   {
+    "authorId": "2488514845",
+    "name": "Yue Shui"
+   },
+   {
+    "authorId": "2449449320",
+    "name": "Chenyu Ma"
+   },
+   {
+    "authorId": "2367747099",
+    "name": "Hang Xu"
+   },
+   {
+    "authorId": "2075385935",
+    "name": "Shengzhao Wen"
+   },
+   {
+    "authorId": "2346272879",
+    "name": "Yan-Peng Wang"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "4ebf7b14de2bf1f18acfe0f4a9d4dc1b3379eb04",
+    "externalIds": {
+     "ArXiv": "2603.24517",
+     "DBLP": "journals/corr/abs-2603-24517",
+     "DOI": "10.48550/arXiv.2603.24517",
+     "CorpusId": 286775839
+    },
+    "title": "AVO: Agentic Variation Operators for Autonomous Evolutionary Search",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 26,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.24517, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2296952760",
+      "name": "Terry Chen"
+     },
+     {
+      "authorId": "2189592928",
+      "name": "Zhi-Fan Ye"
+     },
+     {
+      "authorId": "2357004954",
+      "name": "Bing Xu"
+     },
+     {
+      "authorId": "3060913",
+      "name": "Zihao Ye"
+     },
+     {
+      "authorId": "2121670386",
+      "name": "Timothy Liu"
+     },
+     {
+      "authorId": "2082362471",
+      "name": "A. Hassani"
+     },
+     {
+      "authorId": "2344967069",
+      "name": "Tianqi Chen"
+     },
+     {
+      "authorId": "2061072508",
+      "name": "Andrew Kerr"
+     },
+     {
+      "authorId": "2357490650",
+      "name": "Haicheng Wu"
+     },
+     {
+      "authorId": "2296991490",
+      "name": "Yangyifan Xu"
+     },
+     {
+      "authorId": "2255730929",
+      "name": "Yujie Chen"
+     },
+     {
+      "authorId": "2336273197",
+      "name": "Han-Feng Chen"
+     },
+     {
+      "authorId": "2356859525",
+      "name": "Aditya Kane"
+     },
+     {
+      "authorId": "1761911",
+      "name": "Ronny Krashinsky"
+     },
+     {
+      "authorId": "2269736504",
+      "name": "Mingying Liu"
+     },
+     {
+      "authorId": "50654241",
+      "name": "Vinod Grover"
+     },
+     {
+      "authorId": "2262445189",
+      "name": "Luis Ceze"
+     },
+     {
+      "authorId": "3043190",
+      "name": "Roger A. Bringmann"
+     },
+     {
+      "authorId": "2066786849",
+      "name": "J. Tran"
+     },
+     {
+      "authorId": "2300195507",
+      "name": "Wei Liu"
+     },
+     {
+      "authorId": "41019396",
+      "name": "Fung Xie"
+     },
+     {
+      "authorId": "2355706922",
+      "name": "M.F. Lightstone"
+     },
+     {
+      "authorId": "2290372879",
+      "name": "Humphrey Shi"
+     }
+    ],
+    "abstract": "Agentic Variation Operators (AVO) are a new family of evolutionary variation operators that replace the fixed mutation, crossover, and hand-designed heuristics of classical evolutionary search with autonomous coding agents. Rather than confining a language model to candidate generation within a prescribed pipeline, AVO instantiates variation as a self-directed agent loop that can consult the current lineage, a domain-specific knowledge base, and execution feedback to propose, repair, critique, and verify implementation edits. We evaluate AVO on attention, among the most aggressively optimized kernel targets in AI, on NVIDIA Blackwell (B200) GPUs. Over 7 days of continuous autonomous evolution on multi-head attention, AVO discovers kernels that outperform cuDNN by up to 3.5% and FlashAttention-4 by up to 10.5% across the evaluated configurations. The discovered optimizations transfer readily to grouped-query attention, requiring only 30 minutes of additional autonomous adaptation and yielding gains of up to 7.0% over cuDNN and 9.3% over FlashAttention-4. Together, these results show that agentic variation operators move beyond prior LLM-in-the-loop evolutionary pipelines by elevating the agent from candidate generator to variation operator, and can discover performance-critical micro-architectural optimizations that produce kernels surpassing state-of-the-art expert-engineered attention implementations on today's most advanced GPU hardware."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5a158535ba2c1f54128c9878928a52732aebc5fe",
+    "externalIds": {
+     "ArXiv": "2603.21331",
+     "DBLP": "journals/corr/abs-2603-21331",
+     "DOI": "10.48550/arXiv.2603.21331",
+     "CorpusId": 286765611
+    },
+    "title": "AutoKernel: Autonomous GPU Kernel Optimization via Iterative Agent-Driven Search",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 23,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.21331, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2423869519",
+      "name": "Jaber Jaber"
+     },
+     {
+      "authorId": "2333125991",
+      "name": "Osama Jaber"
+     }
+    ],
+    "abstract": "Writing high-performance GPU kernels is among the most labor-intensive tasks in machine learning systems engineering. We present AutoKernel, an open-source framework that applies an autonomous agent loop to GPU kernel optimization for arbitrary PyTorch models. Given a model, AutoKernel profiles it to identify computational bottlenecks, ranks them by Amdahl's law impact, and iteratively refines Triton or CUDA C++ kernel implementations through hundreds of experiments without human intervention. A five-stage correctness harness covering smoke tests, shape sweeps, numerical stability, determinism verification, and edge-case coverage ensures every candidate kernel is validated before any speedup is recorded. The system comprises over 9,000 lines of Python, 18 starter kernel implementations across two backends, a six-tier optimization playbook, and integration with the KernelBench benchmark suite. AutoKernel covers nine kernel types spanning the dominant operations in modern transformer architectures. On an NVIDIA H100, our Triton kernels outperform both PyTorch eager and torch.compile (max-autotune) on the majority of tested configurations: 5.29x over eager on RMSNorm, 2.82x on softmax, and 2.21x on cross-entropy, while beating torch.compile by 2.83x, 3.44x, and 2.94x respectively. In community deployment, an AutoKernel-optimized kernel achieved first place on the vectorsum_v2 B200 leaderboard. The full system is available at https://github.com/RightNow-AI/autokernel."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "744b6e4d174af1f92ee7021c578beb429485ea94",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2601-15727",
+     "ArXiv": "2601.15727",
+     "DOI": "10.48550/arXiv.2601.15727",
+     "CorpusId": 284935540
+    },
+    "title": "Towards Automated Kernel Generation in the Era of LLMs",
+    "venue": "Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence",
+    "year": 2026,
+    "citationCount": 14,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.15727, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309729944",
+      "name": "Yang Yu"
+     },
+     {
+      "authorId": "91239987",
+      "name": "Pei-Yu Zang"
+     },
+     {
+      "authorId": "2400074398",
+      "name": "C. Tsai"
+     },
+     {
+      "authorId": "2248113896",
+      "name": "Haiming Wu"
+     },
+     {
+      "authorId": "2334828017",
+      "name": "Yixin Shen"
+     },
+     {
+      "authorId": "2175969702",
+      "name": "Jia-Ling Zhang"
+     },
+     {
+      "authorId": "2326986067",
+      "name": "Haoyu Wang"
+     },
+     {
+      "authorId": "2344573178",
+      "name": "Zhi-You Xiao"
+     },
+     {
+      "authorId": "2308095942",
+      "name": "Jing-Ze Shi"
+     },
+     {
+      "authorId": "2406146540",
+      "name": "Yuyu Luo"
+     },
+     {
+      "authorId": "2240768525",
+      "name": "Wen-Tao Zhang"
+     },
+     {
+      "authorId": "2330078882",
+      "name": "Chun-Lei Men"
+     },
+     {
+      "authorId": "2407200314",
+      "name": "Guang Liu"
+     },
+     {
+      "authorId": "2316009746",
+      "name": "Yong-Hua Lin"
+     }
+    ],
+    "abstract": "The performance of modern AI systems is fundamentally constrained by the quality of their underlying GPU kernels, which translate high-level algorithmic semantics into low-level hardware operations. Achieving near-optimal kernels requires expert-level understanding of hardware architectures and programming models, making kernel engineering a critical but notoriously time-consuming and non-scalable process. Recent advances in large language models and LLM-based agents have opened new possibilities for automating kernel generation and optimization. LLMs are well-suited to compress expert-level kernel knowledge that is difficult to formalize, while agentic systems further enable scalable optimization by casting kernel development as an iterative, feedback-driven loop. Rapid progress has been made in this area. However, the field remains fragmented and lacks a systematic perspective for LLM-driven kernel generation. This survey addresses this gap by providing a structured overview of existing approaches, spanning LLM-based approaches and agentic optimization workflows, and systematically organizing the datasets and benchmarks that underpin learning and evaluation in this domain. Moreover, key open challenges and future research directions are further outlined, aiming to establish a comprehensive reference for the next generation of automated kernel optimization. To keep track of this field, we maintain an open-source GitHub repository at https://github.com/flagos-ai/awesome-LLM-driven-kernel-generation."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "645723b529122e6e68cc6a094d9e0a144b495957",
+    "externalIds": {
+     "ArXiv": "2601.00227",
+     "DBLP": "journals/corr/abs-2601-00227",
+     "DOI": "10.48550/arXiv.2601.00227",
+     "CorpusId": 284475841
+    },
+    "title": "FlashInfer-Bench: Building the Virtuous Cycle for AI-driven LLM Systems",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 29,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.00227, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2402608769",
+      "name": "Shanli Xing"
+     },
+     {
+      "authorId": "2336741526",
+      "name": "Yiyan Zhai"
+     },
+     {
+      "authorId": "2402608934",
+      "name": "Alexander Jiang"
+     },
+     {
+      "authorId": "2331885042",
+      "name": "Yi-Xin Dong"
+     },
+     {
+      "authorId": "2265597269",
+      "name": "Yong Wu"
+     },
+     {
+      "authorId": "3060913",
+      "name": "Zihao Ye"
+     },
+     {
+      "authorId": "2296709915",
+      "name": "Charlie F. Ruan"
+     },
+     {
+      "authorId": "2387861175",
+      "name": "Yingyi Huang"
+     },
+     {
+      "authorId": "2342359502",
+      "name": "Yineng Zhang"
+     },
+     {
+      "authorId": "2273793944",
+      "name": "Liangsheng Yin"
+     },
+     {
+      "authorId": "2402607985",
+      "name": "Aksara Bayyapu"
+     },
+     {
+      "authorId": "2262445189",
+      "name": "Luis Ceze"
+     },
+     {
+      "authorId": "2257252152",
+      "name": "Tian-Qi Chen"
+     }
+    ],
+    "abstract": "Recent advances show that large language models (LLMs) can act as autonomous agents capable of generating GPU kernels, but integrating these AI-generated kernels into real-world inference systems remains challenging. FlashInfer-Bench addresses this gap by establishing a standardized, closed-loop framework that connects kernel generation, benchmarking, and deployment. At its core, FlashInfer Trace provides a unified schema describing kernel definitions, workloads, implementations, and evaluations, enabling consistent communication between agents and systems. Built on real serving traces, FlashInfer-Bench includes a curated dataset, a robust correctness- and performance-aware benchmarking framework, a public leaderboard to track LLM agents'GPU programming capabilities, and a dynamic substitution mechanism (apply()) that seamlessly injects the best-performing kernels into production LLM engines such as SGLang and vLLM. Using FlashInfer-Bench, we further evaluate the performance and limitations of LLM agents, compare the trade-offs among different GPU programming languages, and provide insights for future agent design. FlashInfer-Bench thus establishes a practical, reproducible pathway for continuously improving AI-generated kernels and deploying them into large-scale LLM inference."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "07b408f9914248d1e09f6e7d74bc0f049f4e73ea",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2512-24077",
+     "ArXiv": "2512.24077",
+     "DOI": "10.48550/arXiv.2512.24077",
+     "CorpusId": 284351394
+    },
+    "title": "LoongFlow: Directed Evolutionary Search via a Cognitive Plan-Execute-Summarize Paradigm",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 22,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2512.24077, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2401829441",
+      "name": "Chun-Hui Wan"
+     },
+     {
+      "authorId": "2242507175",
+      "name": "X. Dai"
+     },
+     {
+      "authorId": "2366253324",
+      "name": "Zhuo Wang"
+     },
+     {
+      "authorId": "2448263547",
+      "name": "Ming-Lei Li"
+     },
+     {
+      "authorId": "2399225699",
+      "name": "Yan-Peng Wang"
+     },
+     {
+      "authorId": "1840978357",
+      "name": "Yinan Mao"
+     },
+     {
+      "authorId": "2387893901",
+      "name": "Yushi Lan"
+     },
+     {
+      "authorId": "2399782014",
+      "name": "Zhi-Wen Xiao"
+     }
+    ],
+    "abstract": "The transition from static Large Language Models (LLMs) to self-improving agents is hindered by the lack of structured reasoning in traditional evolutionary approaches. Existing methods often struggle with premature convergence and inefficient exploration in high-dimensional code spaces. To address these challenges, we introduce LoongFlow, a self-evolving agent framework that achieves state-of-the-art solution quality with significantly reduced computational costs. Unlike\"blind\"mutation operators, LoongFlow integrates LLMs into a cognitive\"Plan-Execute-Summarize\"(PES) paradigm, effectively mapping the evolutionary search to a reasoning-heavy process. To sustain long-term architectural coherence, we incorporate a hybrid evolutionary memory system. By synergizing Multi-Island models with MAP-Elites and adaptive Boltzmann selection, this system theoretically balances the exploration-exploitation trade-off, maintaining diverse behavioral niches to prevent optimization stagnation. We instantiate LoongFlow with a General Agent for algorithmic discovery and an ML Agent for pipeline optimization. Extensive evaluations on the AlphaEvolve benchmark and Kaggle competitions demonstrate that LoongFlow outperforms leading baselines (e.g., OpenEvolve, ShinkaEvolve) by up to 60% in evolutionary efficiency while discovering superior solutions. LoongFlow marks a substantial step forward in autonomous scientific discovery, enabling the generation of expert-level solutions with reduced computational overhead."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1dc2281d4df5bd34f66aeb10e5b4741a27e23a9a",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2512-02556",
+     "ArXiv": "2512.02556",
+     "DOI": "10.48550/arXiv.2512.02556",
+     "CorpusId": 283448719
+    },
+    "title": "DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 826,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2512.02556, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2307073216",
+      "name": "DeepSeek-AI"
+     }
+    ],
+    "abstract": "We introduce DeepSeek-V3.2, a model that harmonizes high computational efficiency with superior reasoning and agent performance. The key technical breakthroughs of DeepSeek-V3.2 are as follows: (1) DeepSeek Sparse Attention (DSA): We introduce DSA, an efficient attention mechanism that substantially reduces computational complexity while preserving model performance in long-context scenarios. (2) Scalable Reinforcement Learning Framework: By implementing a robust reinforcement learning protocol and scaling post-training compute, DeepSeek-V3.2 performs comparably to GPT-5. Notably, our high-compute variant, DeepSeek-V3.2-Speciale, surpasses GPT-5 and exhibits reasoning proficiency on par with Gemini-3.0-Pro, achieving gold-medal performance in both the 2025 International Mathematical Olympiad (IMO) and the International Olympiad in Informatics (IOI). (3) Large-Scale Agentic Task Synthesis Pipeline: To integrate reasoning into tool-use scenarios, we developed a novel synthesis pipeline that systematically generates training data at scale. This methodology facilitates scalable agentic post-training, yielding substantial improvements in generalization and instruction-following robustness within complex, interactive environments."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "58bccfcd425a9d45ce96c3b3e21c33e290b1ee2d",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2509-19349",
+     "ArXiv": "2509.19349",
+     "DOI": "10.48550/arXiv.2509.19349",
+     "CorpusId": 281505810
+    },
+    "title": "ShinkaEvolve: Towards Open-Ended And Sample-Efficient Program Evolution",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 188,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.19349, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2360001605",
+      "name": "R. Lange"
+     },
+     {
+      "authorId": "2348739505",
+      "name": "Yuki Imajuku"
+     },
+     {
+      "authorId": "2326294214",
+      "name": "Edoardo Cetin"
+     }
+    ],
+    "abstract": "We introduce ShinkaEvolve: a new open-source framework leveraging large language models (LLMs) to advance scientific discovery with state-of-the-art performance and unprecedented efficiency. Recent advances in scaling inference time compute of LLMs have enabled significant progress in generalized scientific discovery. These approaches rely on evolutionary agentic harnesses that leverage LLMs as mutation operators to generate candidate solutions. However, current code evolution methods suffer from critical limitations: they are sample inefficient, requiring thousands of samples to identify effective solutions, and remain closed-source, hindering broad adoption and extension. ShinkaEvolve addresses these limitations, introducing three key innovations: a parent sampling technique balancing exploration and exploitation, code novelty rejection-sampling for efficient search space exploration, and a bandit-based LLM ensemble selection strategy. We evaluate ShinkaEvolve across diverse tasks, demonstrating consistent improvements in sample efficiency and solution quality. ShinkaEvolve discovers a new state-of-the-art circle packing solution using only 150 samples, designs high-performing agentic harnesses for AIME mathematical reasoning tasks, identifies improvements to ALE-Bench competitive programming solutions, and discovers novel mixture-of-expert load balancing loss functions that illuminate the space of optimization strategies. Our results demonstrate that ShinkaEvolve achieves broad applicability with exceptional sample efficiency. By providing open-source accessibility and cost-efficiency, this work democratizes open-ended discovery across diverse computational problems."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ed32e5bb11a9e5e2f03ea805782e8670a6e10efd",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2506-13131",
+     "ArXiv": "2506.13131",
+     "DOI": "10.48550/arXiv.2506.13131",
+     "CorpusId": 278658695
+    },
+    "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 1051,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.13131, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2274227521",
+      "name": "Alexander Novikov"
+     },
+     {
+      "authorId": "123629146",
+      "name": "Ngân Vu"
+     },
+     {
+      "authorId": "41022419",
+      "name": "Marvin Eisenberger"
+     },
+     {
+      "authorId": "2274228249",
+      "name": "Emilien Dupont"
+     },
+     {
+      "authorId": "2268826600",
+      "name": "Po-Sen Huang"
+     },
+     {
+      "authorId": "2333642957",
+      "name": "Adam Zsolt Wagner"
+     },
+     {
+      "authorId": "74346544",
+      "name": "S. Shirobokov"
+     },
+     {
+      "authorId": "93972621",
+      "name": "B. Kozlovskii"
+     },
+     {
+      "authorId": "2274226620",
+      "name": "Francisco J. R. Ruiz"
+     },
+     {
+      "authorId": "2265579036",
+      "name": "Abbas Mehrabian"
+     },
+     {
+      "authorId": "2275617322",
+      "name": "M. P. Kumar"
+     },
+     {
+      "authorId": "2268761249",
+      "name": "Abigail See"
+     },
+     {
+      "authorId": "2248225759",
+      "name": "Swarat Chaudhuri"
+     },
+     {
+      "authorId": "2256999012",
+      "name": "George Holland"
+     },
+     {
+      "authorId": "2257008027",
+      "name": "A. Davies"
+     },
+     {
+      "authorId": "2388416",
+      "name": "S. Nowozin"
+     },
+     {
+      "authorId": "143967473",
+      "name": "Pushmeet Kohli"
+     },
+     {
+      "authorId": "2265578914",
+      "name": "Matej Balog"
+     }
+    ],
+    "abstract": "In this white paper, we present AlphaEvolve, an evolutionary coding agent that substantially enhances capabilities of state-of-the-art LLMs on highly challenging tasks such as tackling open scientific problems or optimizing critical pieces of computational infrastructure. AlphaEvolve orchestrates an autonomous pipeline of LLMs, whose task is to improve an algorithm by making direct changes to the code. Using an evolutionary approach, continuously receiving feedback from one or more evaluators, AlphaEvolve iteratively improves the algorithm, potentially leading to new scientific and practical discoveries. We demonstrate the broad applicability of this approach by applying it to a number of important computational problems. When applied to optimizing critical components of large-scale computational stacks at Google, AlphaEvolve developed a more efficient scheduling algorithm for data centers, found a functionally equivalent simplification in the circuit design of hardware accelerators, and accelerated the training of the LLM underpinning AlphaEvolve itself. Furthermore, AlphaEvolve discovered novel, provably correct algorithms that surpass state-of-the-art solutions on a spectrum of problems in mathematics and computer science, significantly expanding the scope of prior automated discovery methods (Romera-Paredes et al., 2023). Notably, AlphaEvolve developed a search algorithm that found a procedure to multiply two $4 \\times 4$ complex-valued matrices using $48$ scalar multiplications; offering the first improvement, after 56 years, over Strassen's algorithm in this setting. We believe AlphaEvolve and coding agents like it can have a significant impact in improving solutions of problems across many areas of science and computation."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ffea1f0412dfa8149535dbfc3ca0e94e629afad7",
+    "externalIds": {
+     "DBLP": "conf/icml/Ouyang0AZHRM25",
+     "ArXiv": "2502.10517",
+     "DOI": "10.48550/arXiv.2502.10517",
+     "CorpusId": 276408165
+    },
+    "title": "KernelBench: Can LLMs Write Efficient GPU Kernels?",
+    "venue": "International Conference on Machine Learning",
+    "year": 2025,
+    "citationCount": 275,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.10517, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2345816364",
+      "name": "Anne Ouyang"
+     },
+     {
+      "authorId": "2345859822",
+      "name": "Simon Guo"
+     },
+     {
+      "authorId": "2259924225",
+      "name": "Simran Arora"
+     },
+     {
+      "authorId": "2324917699",
+      "name": "Alex L. Zhang"
+     },
+     {
+      "authorId": "2345878831",
+      "name": "William Hu"
+     },
+     {
+      "authorId": "2313917068",
+      "name": "Christopher Ré"
+     },
+     {
+      "authorId": "1861312",
+      "name": "Azalia Mirhoseini"
+     }
+    ],
+    "abstract": "Efficient GPU kernels are crucial for building performant machine learning architectures, but writing them is a time-consuming challenge that requires significant expertise; therefore, we explore using language models (LMs) to automate kernel generation. We introduce KernelBench, an open-source framework for evaluating LMs' ability to write fast and correct kernels on a suite of 250 carefully selected PyTorch ML workloads. KernelBench represents a real-world engineering environment and making progress on the introduced benchmark directly translates to faster practical kernels. We introduce a new evaluation metric fast_p, which measures the percentage of generated kernels that are functionally correct and offer a speedup greater than an adjustable threshold p over baseline. Our experiments across various state-of-the-art models and test-time methods show that frontier reasoning models perform the best out of the box but still fall short overall, matching the PyTorch baseline in less than 20% of the cases. While we show that results can improve by leveraging execution and profiling feedback during iterative refinement, KernelBench remains a challenging benchmark, with its difficulty increasing as we raise speedup threshold p."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e712675e7d7c85ad9d95f2b7d16de4e2b57399d0",
+    "externalIds": {
+     "DBLP": "conf/mlsys/00010LLZW0KGKC25",
+     "ArXiv": "2501.01005",
+     "DOI": "10.48550/arXiv.2501.01005",
+     "CorpusId": 275212819
+    },
+    "title": "FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving",
+    "venue": "Conference on Machine Learning and Systems",
+    "year": 2025,
+    "citationCount": 376,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2501.01005, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3060913",
+      "name": "Zihao Ye"
+     },
+     {
+      "authorId": "2146071876",
+      "name": "Lequn Chen"
+     },
+     {
+      "authorId": "2166785389",
+      "name": "Ruihang Lai"
+     },
+     {
+      "authorId": "35992009",
+      "name": "Wuwei Lin"
+     },
+     {
+      "authorId": "2342359502",
+      "name": "Yineng Zhang"
+     },
+     {
+      "authorId": "2316890428",
+      "name": "Stephanie Wang"
+     },
+     {
+      "authorId": "2257252152",
+      "name": "Tian-Qi Chen"
+     },
+     {
+      "authorId": "3178312",
+      "name": "Baris Kasikci"
+     },
+     {
+      "authorId": "50654241",
+      "name": "Vinod Grover"
+     },
+     {
+      "authorId": "2257173539",
+      "name": "Arvind Krishnamurthy"
+     },
+     {
+      "authorId": "2262445189",
+      "name": "Luis Ceze"
+     }
+    ],
+    "abstract": "Transformers, driven by attention mechanisms, form the foundation of large language models (LLMs). As these models scale up, efficient GPU attention kernels become essential for high-throughput and low-latency inference. Diverse LLM applications demand flexible and high-performance attention solutions. We present FlashInfer: a customizable and efficient attention engine for LLM serving. FlashInfer tackles KV-cache storage heterogeneity using block-sparse format and composable formats to optimize memory access and reduce redundancy. It also offers a customizable attention template, enabling adaptation to various settings through Just-In-Time (JIT) compilation. Additionally, FlashInfer's load-balanced scheduling algorithm adjusts to dynamism of user requests while maintaining compatibility with CUDAGraph which requires static configuration. FlashInfer have been integrated into leading LLM serving frameworks like SGLang, vLLM and MLC-Engine. Comprehensive kernel-level and end-to-end evaluations demonstrate FlashInfer's ability to significantly boost kernel performance across diverse inference scenarios: compared to state-of-the-art LLM serving solutions, FlashInfer achieve 29-69% inter-token-latency reduction compared to compiler backends for LLM serving benchmark, 28-30% latency reduction for long-context inference, and 13-17% speedup for LLM serving with parallel generation."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "968ea1c7f681592ce6b0830eac0b7fda8db71792",
+    "externalIds": {
+     "DBLP": "conf/iclr/YangKH25",
+     "ArXiv": "2412.06464",
+     "DOI": "10.48550/arXiv.2412.06464",
+     "CorpusId": 274598177
+    },
+    "title": "Gated Delta Networks: Improving Mamba2 with Delta Rule",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 595,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2412.06464, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2327294933",
+      "name": "Song-Lin Yang"
+     },
+     {
+      "authorId": "2248128248",
+      "name": "Jan Kautz"
+     },
+     {
+      "authorId": "31374559",
+      "name": "Ali Hatamizadeh"
+     }
+    ],
+    "abstract": "Linear Transformers have gained attention as efficient alternatives to standard Transformers, but their performance in retrieval and long-context tasks has been limited. To address these limitations, recent work has explored two distinct mechanisms: gating for adaptive memory control and the delta update rule for precise memory modifications. We observe that these mechanisms are complementary: gating enables rapid memory erasure while the delta rule facilitates targeted updates. Building on this insight, we introduce the gated delta rule and develop a parallel training algorithm optimized for modern hardware. Our proposed architecture, Gated DeltaNet, consistently surpasses existing models like Mamba2 and DeltaNet across multiple benchmarks, including language modeling, common-sense reasoning, in-context retrieval, length extrapolation, and long-context understanding. We further enhance performance by developing hybrid architectures that combine Gated DeltaNet layers with sliding window attention or Mamba2 layers, achieving both improved training efficiency and superior task performance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1c3c531fc0fbe79f97f367ed3648de8467caeeaa",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2405-15793",
+     "ArXiv": "2405.15793",
+     "DOI": "10.48550/arXiv.2405.15793",
+     "CorpusId": 270063685
+    },
+    "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 2195,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.15793, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "71565033",
+      "name": "Kilian Adriano Lieret"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     }
+    ],
+    "abstract": "Language model (LM) agents are increasingly being used to automate complicated tasks in digital environments. Just as humans benefit from powerful software applications, such as integrated development environments, for complex tasks like software engineering, we posit that LM agents represent a new category of end users with their own needs and abilities, and would benefit from specially-built interfaces to the software they use. We investigate how interface design affects the performance of language model agents. As a result of this exploration, we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent's custom agent-computer interface (ACI) significantly enhances an agent's ability to create and edit code files, navigate entire repositories, and execute tests and other programs. We evaluate SWE-agent on SWE-bench and HumanEvalFix, achieving state-of-the-art performance on both with a pass@1 rate of 12.5% and 87.7%, respectively, far exceeding the previous state-of-the-art achieved with non-interactive LMs. Finally, we provide insight on how the design of the ACI can impact agents' behavior and performance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "16d6e1ed1cf72212f6154644f3aa59d18bc95fda",
+    "externalIds": {
+     "ArXiv": "2401.06066",
+     "DBLP": "conf/acl/DaiDZXGCLZYWXLH24",
+     "DOI": "10.48550/arXiv.2401.06066",
+     "CorpusId": 266933338
+    },
+    "title": "DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2024,
+    "citationCount": 1216,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2401.06066, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "10780897",
+      "name": "Damai Dai"
+     },
+     {
+      "authorId": "2278221484",
+      "name": "C. Deng"
+     },
+     {
+      "authorId": "2278389597",
+      "name": "Cheng-Gang Zhao"
+     },
+     {
+      "authorId": "2504003216",
+      "name": "R.-X. Xu"
+     },
+     {
+      "authorId": "2278395340",
+      "name": "Hua-Zuo Gao"
+     },
+     {
+      "authorId": "2274200088",
+      "name": "De-Li Chen"
+     },
+     {
+      "authorId": "2278337977",
+      "name": "Jia-Shi Li"
+     },
+     {
+      "authorId": "2279051415",
+      "name": "Wang-Ding Zeng"
+     },
+     {
+      "authorId": "2279159169",
+      "name": "Xing-Kai Yu"
+     },
+     {
+      "authorId": "49176273",
+      "name": "Yu Wu"
+     },
+     {
+      "authorId": "2279107352",
+      "name": "Zhen-Da Xie"
+     },
+     {
+      "authorId": "2504330431",
+      "name": "Y.-K. Li"
+     },
+     {
+      "authorId": "2485004212",
+      "name": "Pan-Pan Huang"
+     },
+     {
+      "authorId": "2278218736",
+      "name": "Fuli Luo"
+     },
+     {
+      "authorId": "2278217940",
+      "name": "C. Ruan"
+     },
+     {
+      "authorId": "3335836",
+      "name": "Zhi-Fang Sui"
+     },
+     {
+      "authorId": "2278618633",
+      "name": "W. Liang"
+     }
+    ],
+    "abstract": "In the era of large language models, Mixture-of-Experts (MoE) is a promising architecture for managing computational costs when scaling up model parameters. However, conventional MoE architectures like GShard, which activate the top-$K$ out of $N$ experts, face challenges in ensuring expert specialization, i.e. each expert acquires non-overlapping and focused knowledge. In response, we propose the DeepSeekMoE architecture towards ultimate expert specialization. It involves two principal strategies: (1) finely segmenting the experts into $mN$ ones and activating $mK$ from them, allowing for a more flexible combination of activated experts; (2) isolating $K_s$ experts as shared ones, aiming at capturing common knowledge and mitigating redundancy in routed experts. Starting from a modest scale with 2B parameters, we demonstrate that DeepSeekMoE 2B achieves comparable performance with GShard 2.9B, which has 1.5 times the expert parameters and computation. In addition, DeepSeekMoE 2B nearly approaches the performance of its dense counterpart with the same number of total parameters, which set the upper bound of MoE models. Subsequently, we scale up DeepSeekMoE to 16B parameters and show that it achieves comparable performance with LLaMA2 7B, with only about 40% of computations. Further, our preliminary efforts to scale up DeepSeekMoE to 145B parameters consistently validate its substantial advantages over the GShard architecture, and show its performance comparable with DeepSeek 67B, using only 28.5% (maybe even 18.2%) of computations."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "eb95c327260725498404eb43ec370d419b8d92c7",
+    "externalIds": {
+     "DBLP": "conf/nips/ZhengYXS0YCKSGB24",
+     "ArXiv": "2312.07104",
+     "DOI": "10.52202/079017-2000",
+     "CorpusId": 266174771
+    },
+    "title": "SGLang: Efficient Execution of Structured Language Model Programs",
+    "venue": "Neural Information Processing Systems",
+    "year": 2023,
+    "citationCount": 1658,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2312.07104",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2312.07104, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2149970173",
+      "name": "Lian-Min Zheng"
+     },
+     {
+      "authorId": "2273793944",
+      "name": "Liangsheng Yin"
+     },
+     {
+      "authorId": "2273723676",
+      "name": "Zhiqiang Xie"
+     },
+     {
+      "authorId": "2262463672",
+      "name": "Chu-Yue Sun"
+     },
+     {
+      "authorId": "2118578950",
+      "name": "Jeff Huang"
+     },
+     {
+      "authorId": "17813719",
+      "name": "C. Yu"
+     },
+     {
+      "authorId": "2265490669",
+      "name": "Shiyi Cao"
+     },
+     {
+      "authorId": "2285635652",
+      "name": "Christoforos E. Kozyrakis"
+     },
+     {
+      "authorId": "2055174324",
+      "name": "Ion Stoica"
+     },
+     {
+      "authorId": "2254681613",
+      "name": "Joseph E. Gonzalez"
+     },
+     {
+      "authorId": "2262214357",
+      "name": "Clark W. Barrett"
+     },
+     {
+      "authorId": "2262215507",
+      "name": "Ying Sheng"
+     }
+    ],
+    "abstract": "Large language models (LLMs) are increasingly used for complex tasks that require multiple generation calls, advanced prompting techniques, control flow, and structured inputs/outputs. However, efficient systems are lacking for programming and executing these applications. We introduce SGLang, a system for efficient execution of complex language model programs. SGLang consists of a frontend language and a runtime. The frontend simplifies programming with primitives for generation and parallelism control. The runtime accelerates execution with novel optimizations like RadixAttention for KV cache reuse and compressed finite state machines for faster structured output decoding. Experiments show that SGLang achieves up to 6.4x higher throughput compared to state-of-the-art inference systems on various large language and multi-modal models on tasks including agent control, logical reasoning, few-shot learning benchmarks, JSON decoding, retrieval-augmented generation pipelines, and multi-turn chat. The code is publicly available at https://github.com/sgl-project/sglang"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "83b90f4a0ae4cc214eb3cc140ccfef9cd99fac05",
+    "externalIds": {
+     "DBLP": "conf/sosp/KwonLZ0ZY0ZS23",
+     "ArXiv": "2309.06180",
+     "DOI": "10.1145/3600006.3613165",
+     "CorpusId": 261697361
+    },
+    "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2023,
+    "citationCount": 9204,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3600006.3613165",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2309.06180, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2239096468",
+      "name": "Woosuk Kwon"
+     },
+     {
+      "authorId": "2141335450",
+      "name": "Zhuo-Han Li"
+     },
+     {
+      "authorId": "92721493",
+      "name": "Si-Yuan Zhuang"
+     },
+     {
+      "authorId": "2209360681",
+      "name": "Ying Sheng"
+     },
+     {
+      "authorId": "2149970173",
+      "name": "Lian-Min Zheng"
+     },
+     {
+      "authorId": "17813719",
+      "name": "C. Yu"
+     },
+     {
+      "authorId": "49988044",
+      "name": "Joseph E. Gonzalez"
+     },
+     {
+      "authorId": "145140331",
+      "name": "Haotong Zhang"
+     },
+     {
+      "authorId": "2055174324",
+      "name": "Ion Stoica"
+     }
+    ],
+    "abstract": "High throughput serving of large language models (LLMs) requires batching sufficiently many requests at a time. However, existing systems struggle because the key-value cache (KV cache) memory for each request is huge and grows and shrinks dynamically. When managed inefficiently, this memory can be significantly wasted by fragmentation and redundant duplication, limiting the batch size. To address this problem, we propose PagedAttention, an attention algorithm inspired by the classical virtual memory and paging techniques in operating systems. On top of it, we build vLLM, an LLM serving system that achieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV cache within and across requests to further reduce memory usage. Our evaluations show that vLLM improves the throughput of popular LLMs by 2--4× with the same level of latency compared to the state-of-the-art systems, such as FasterTransformer and Orca. The improvement is more pronounced with longer sequences, larger models, and more complex decoding algorithms. vLLM's source code is publicly available at https://github.com/vllm-project/vllm."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0671fd553dd670a4e820553a974bc48040ba0819",
+    "externalIds": {
+     "DBLP": "conf/nips/ShinnCGNY23",
+     "ArXiv": "2303.11366",
+     "DOI": "10.52202/075280-0377",
+     "CorpusId": 258833055
+    },
+    "title": "Reflexion: language agents with verbal reinforcement learning",
+    "venue": "Neural Information Processing Systems",
+    "year": 2023,
+    "citationCount": 6125,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2303.11366",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.11366, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2212367248",
+      "name": "Noah Shinn"
+     },
+     {
+      "authorId": "2197063831",
+      "name": "Federico Cassano"
+     },
+     {
+      "authorId": "2325948166",
+      "name": "Edward Berman"
+     },
+     {
+      "authorId": "2162047785",
+      "name": "A. Gopinath"
+     },
+     {
+      "authorId": "144958935",
+      "name": "Karthik Narasimhan"
+     },
+     {
+      "authorId": "47188964",
+      "name": "Shunyu Yao"
+     }
+    ],
+    "abstract": "Large language models (LLMs) have been increasingly used to interact with external environments (e.g., games, compilers, APIs) as goal-driven agents. However, it remains challenging for these language agents to quickly and efficiently learn from trial-and-error as traditional reinforcement learning methods require extensive training samples and expensive model fine-tuning. We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback. Concretely, Reflexion agents verbally reflect on task feedback signals, then maintain their own reflective text in an episodic memory buffer to induce better decision-making in subsequent trials. Reflexion is flexible enough to incorporate various types (scalar values or free-form language) and sources (external or internally simulated) of feedback signals, and obtains significant improvements over a baseline agent across diverse tasks (sequential decision-making, coding, language reasoning). For example, Reflexion achieves a 91% pass@1 accuracy on the HumanEval coding benchmark, surpassing the previous state-of-the-art GPT-4 that achieves 80%. We also conduct ablation and analysis studies using different feedback signals, feedback incorporation methods, and agent types, and provide insights into how they affect performance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "99832586d55f540f603637e458a292406a0ed75d",
+    "externalIds": {
+     "DBLP": "conf/iclr/YaoZYDSN023",
+     "ArXiv": "2210.03629",
+     "CorpusId": 252762395
+    },
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "venue": "International Conference on Learning Representations",
+    "year": 2022,
+    "citationCount": 12685,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2210.03629, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2093302161",
+      "name": "Shunyu Yao"
+     },
+     {
+      "authorId": "2144551262",
+      "name": "Jeffrey Zhao"
+     },
+     {
+      "authorId": "150978762",
+      "name": "Dian Yu"
+     },
+     {
+      "authorId": "2140321952",
+      "name": "Nan Du"
+     },
+     {
+      "authorId": "1697494",
+      "name": "I. Shafran"
+     },
+     {
+      "authorId": "144958935",
+      "name": "Karthik Narasimhan"
+     },
+     {
+      "authorId": "145144022",
+      "name": "Yuan Cao"
+     }
+    ],
+    "abstract": "While large language models (LLMs) have demonstrated impressive capabilities across tasks in language understanding and interactive decision making, their abilities for reasoning (e.g. chain-of-thought prompting) and acting (e.g. action plan generation) have primarily been studied as separate topics. In this paper, we explore the use of LLMs to generate both reasoning traces and task-specific actions in an interleaved manner, allowing for greater synergy between the two: reasoning traces help the model induce, track, and update action plans as well as handle exceptions, while actions allow it to interface with external sources, such as knowledge bases or environments, to gather additional information. We apply our approach, named ReAct, to a diverse set of language and decision making tasks and demonstrate its effectiveness over state-of-the-art baselines, as well as improved human interpretability and trustworthiness over methods without reasoning or acting components. Concretely, on question answering (HotpotQA) and fact verification (Fever), ReAct overcomes issues of hallucination and error propagation prevalent in chain-of-thought reasoning by interacting with a simple Wikipedia API, and generates human-like task-solving trajectories that are more interpretable than baselines without reasoning traces. On two interactive decision making benchmarks (ALFWorld and WebShop), ReAct outperforms imitation and reinforcement learning methods by an absolute success rate of 34% and 10% respectively, while being prompted with only one or two in-context examples. Project site with code: https://react-lm.github.io"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "442ab95eb9cfbc03bb17a27b52313b5d25eaa738",
+    "externalIds": {
+     "DBLP": "journals/nature/FawziBHHRB0RSSS22",
+     "PubMedCentral": "9534758",
+     "DOI": "10.1038/s41586-022-05172-4",
+     "CorpusId": 252717185,
+     "PubMed": "36198780"
+    },
+    "title": "Discovering faster matrix multiplication algorithms with reinforcement learning",
+    "venue": "Nature",
+    "year": 2022,
+    "citationCount": 773,
+    "openAccessPdf": {
+     "url": "https://www.nature.com/articles/s41586-022-05172-4.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC9534758, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "33054064",
+      "name": "Alhussein Fawzi"
+     },
+     {
+      "authorId": "1956459",
+      "name": "M. Balog"
+     },
+     {
+      "authorId": "1885349",
+      "name": "A. Huang"
+     },
+     {
+      "authorId": "2067208983",
+      "name": "T. Hubert"
+     },
+     {
+      "authorId": "1403031665",
+      "name": "B. Romera-Paredes"
+     },
+     {
+      "authorId": "39393520",
+      "name": "Mohammadamin Barekatain"
+     },
+     {
+      "authorId": "2050212830",
+      "name": "Alexander Novikov"
+     },
+     {
+      "authorId": "2274226620",
+      "name": "Francisco J. R. Ruiz"
+     },
+     {
+      "authorId": "4337102",
+      "name": "J. Schrittwieser"
+     },
+     {
+      "authorId": "2186989355",
+      "name": "Grzegorz Swirszcz"
+     },
+     {
+      "authorId": "145824029",
+      "name": "David Silver"
+     },
+     {
+      "authorId": "48987704",
+      "name": "D. Hassabis"
+     },
+     {
+      "authorId": "143967473",
+      "name": "Pushmeet Kohli"
+     }
+    ],
+    "abstract": "Improving the efficiency of algorithms for fundamental computations can have a widespread impact, as it can affect the overall speed of a large amount of computations. Matrix multiplication is one such primitive task, occurring in many systems—from neural networks to scientific computing routines. The automatic discovery of algorithms using machine learning offers the prospect of reaching beyond human intuition and outperforming the current best human-designed algorithms. However, automating the algorithm discovery procedure is intricate, as the space of possible algorithms is enormous. Here we report a deep reinforcement learning approach based on AlphaZero1 for discovering efficient and provably correct algorithms for the multiplication of arbitrary matrices. Our agent, AlphaTensor, is trained to play a single-player game where the objective is finding tensor decompositions within a finite factor space. AlphaTensor discovered algorithms that outperform the state-of-the-art complexity for many matrix sizes. Particularly relevant is the case of 4 × 4 matrices in a finite field, where AlphaTensor’s algorithm improves on Strassen’s two-level algorithm for the first time, to our knowledge, since its discovery 50 years ago2. We further showcase the flexibility of AlphaTensor through different use-cases: algorithms with state-of-the-art complexity for structured matrix multiplication and improved practical efficiency by optimizing matrix multiplication for runtime on specific hardware. Our results highlight AlphaTensor’s ability to accelerate the process of algorithmic discovery on a range of problems, and to optimize for different criteria. A reinforcement learning approach based on AlphaZero is used to discover efficient and provably correct algorithms for matrix multiplication, finding faster algorithms for a variety of matrix sizes."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "87c5b281fa43e6f27191b20a8dd694eda1126336",
+    "externalIds": {
+     "ArXiv": "2205.14135",
+     "DBLP": "journals/corr/abs-2205-14135",
+     "DOI": "10.52202/068431-1189",
+     "CorpusId": 249151871
+    },
+    "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "venue": "Neural Information Processing Systems",
+    "year": 2022,
+    "citationCount": 5607,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2205.14135",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2205.14135, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "24593911",
+      "name": "Tri Dao"
+     },
+     {
+      "authorId": "49577833",
+      "name": "Daniel Y. Fu"
+     },
+     {
+      "authorId": "2490652",
+      "name": "Stefano Ermon"
+     },
+     {
+      "authorId": "1755572",
+      "name": "A. Rudra"
+     },
+     {
+      "authorId": "2061444681",
+      "name": "Christopher Ré"
+     }
+    ],
+    "abstract": "Transformers are slow and memory-hungry on long sequences, since the time and memory complexity of self-attention are quadratic in sequence length. Approximate attention methods have attempted to address this problem by trading off model quality to reduce the compute complexity, but often do not achieve wall-clock speedup. We argue that a missing principle is making attention algorithms IO-aware -- accounting for reads and writes between levels of GPU memory. We propose FlashAttention, an IO-aware exact attention algorithm that uses tiling to reduce the number of memory reads/writes between GPU high bandwidth memory (HBM) and GPU on-chip SRAM. We analyze the IO complexity of FlashAttention, showing that it requires fewer HBM accesses than standard attention, and is optimal for a range of SRAM sizes. We also extend FlashAttention to block-sparse attention, yielding an approximate attention algorithm that is faster than any existing approximate attention method. FlashAttention trains Transformers faster than existing baselines: 15% end-to-end wall-clock speedup on BERT-large (seq. length 512) compared to the MLPerf 1.1 training speed record, 3$\\times$ speedup on GPT-2 (seq. length 1K), and 2.4$\\times$ speedup on long-range arena (seq. length 1K-4K). FlashAttention and block-sparse FlashAttention enable longer context in Transformers, yielding higher quality models (0.7 better perplexity on GPT-2 and 6.4 points of lift on long-document classification) and entirely new capabilities: the first Transformers to achieve better-than-chance performance on the Path-X challenge (seq. length 16K, 61.4% accuracy) and Path-256 (seq. length 64K, 63.1% accuracy)."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "661d142c23cb2a3207d5f1ba2ac7ff61f2d4fb2f",
+    "externalIds": {
+     "MAG": "2954698171",
+     "DBLP": "conf/pldi/TilletKC19",
+     "DOI": "10.1145/3315508.3329973",
+     "CorpusId": 184488182
+    },
+    "title": "Triton: an intermediate language and compiler for tiled neural network computations",
+    "venue": "MAPL@PLDI",
+    "year": 2019,
+    "citationCount": 1004,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3315508.3329973?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3315508.3329973, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2365256215",
+      "name": "Philippe Tillet"
+     },
+     {
+      "authorId": "2105859614",
+      "name": "Hsiang-Tsung Kung"
+     },
+     {
+      "authorId": "2042941",
+      "name": "David D. Cox"
+     }
+    ],
+    "abstract": "The validation and deployment of novel research ideas in the field of Deep Learning is often limited by the availability of efficient compute kernels for certain basic primitives. In particular, operations that cannot leverage existing vendor libraries (e.g., cuBLAS, cuDNN) are at risk of facing poor device utilization unless custom implementations are written by experts – usually at the expense of portability. For this reason, the development of new programming abstractions for specifying custom Deep Learning workloads at a minimal performance cost has become crucial. We present Triton, a language and compiler centered around the concept of tile, i.e., statically shaped multi-dimensional sub-arrays. Our approach revolves around (1) a C-based language and an LLVM-based intermediate representation (IR) for expressing tensor programs in terms of operations on parametric tile variables and (2) a set of novel tile-level optimization passes for compiling these programs into efficient GPU code. We demonstrate how Triton can be used to build portable implementations of matrix multiplication and convolution kernels on par with hand-tuned vendor libraries (cuBLAS / cuDNN), or for efficiently implementing recent research ideas such as shift convolutions."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "80587b6eff43b5e3b539fe2770d3f85f52f055d7",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2512-23236",
+     "DOI": "10.48550/arXiv.2512.23236",
+     "CorpusId": 284313792
+    },
+    "title": "KernelEvolve: Scaling Agentic Kernel Coding for Heterogeneous AI Accelerators at Meta",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 45,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.48550/arXiv.2512.23236?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.48550/arXiv.2512.23236, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2408663023",
+      "name": "KernelEvolve Team"
+     },
+     {
+      "authorId": "2293100044",
+      "name": "Meta Platforms"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Anthropic",
+    "venue": "Anthropic News",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Harness engineering: Leveraging Codex in an agent-first world",
+    "venue": "OpenAI Blog",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "DeepGEMM: Clean and efficient FP8 GEMM kernels with fine-grained scaling",
+    "venue": "GitHub",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "CUTLASS: CUDA templates and Python DSLs for high-performance linear algebra",
+    "venue": "github",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "OpenEvolve: An open-source evolutionary coding agent",
+    "venue": "GitHub repository",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "code skills",
+    "venue": "Claude",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Harness design for long-running application development",
+    "venue": "Anthropic Engineering Blog",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Introducing GPT-5.3-Codex",
+    "venue": "OpenAI",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "FlashInfer Contest",
+    "venue": "MLSys 2026 Competition",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "mlsys26-flashinfer-solution-gated-delta-net",
+    "venue": "GitHub",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

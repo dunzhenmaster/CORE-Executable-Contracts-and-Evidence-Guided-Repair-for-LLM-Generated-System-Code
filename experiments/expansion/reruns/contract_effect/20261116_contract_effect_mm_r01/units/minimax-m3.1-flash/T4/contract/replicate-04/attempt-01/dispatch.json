@@ -1,0 +1,16 @@
+{
+  "unit": "T4/contract/replicate-04",
+  "task": "T4",
+  "arm": "contract",
+  "replicate": 4,
+  "session_id": "59ab491a-1d52-55ab-a1ac-c468a39ced68",
+  "model_requested": "MiniMax-M3.1-Flash",
+  "model_key_requested": "mmodel",
+  "model_resolved": "MiniMax-M3.1-Flash (session model inherited)",
+  "dispatch": "create_chat_session/agentic-session",
+  "isolation_tier": "weak",
+  "dispatched_at_utc": "2026-11-16T05:06:29.526267+00:00",
+  "completed_at_utc": "2026-11-16T05:19:25.757261+00:00",
+  "status": "completed",
+  "note": "self-report VISIBLE TESTS PASSED"
+}

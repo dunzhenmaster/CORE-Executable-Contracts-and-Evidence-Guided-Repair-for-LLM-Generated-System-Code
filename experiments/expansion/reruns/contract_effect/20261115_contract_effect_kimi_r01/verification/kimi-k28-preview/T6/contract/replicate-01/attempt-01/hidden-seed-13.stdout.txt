@@ -1,0 +1,7 @@
+[PASS] basic_ownership_and_io
+[FAIL] rights_are_enforced: a handle that belongs to another task was accepted in b
+[PASS] grant_narrows_rights
+[FAIL] revocation_cascades: C's capability survived although it derives transitively from the revoked one
+[PASS] destroy_invalidates_handles
+[PASS] randomized_invariants
+2 HIDDEN TEST(S) FAILED

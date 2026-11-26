@@ -1,0 +1,17 @@
+{
+  "unit": "T4/baseline/replicate-01",
+  "task": "T4",
+  "arm": "baseline",
+  "replicate": 1,
+  "attempt": "attempt-01",
+  "session_id": "3c2b1702-f117-5607-a697-fe8a1dbdfb06",
+  "model_requested": "MiniMax-M3.1-Flash",
+  "model_key_requested": "mmodel",
+  "model_resolved": "MiniMax-M3.1-Flash (session model inherited)",
+  "dispatch": "create_chat_session/agentic-session",
+  "isolation_tier": "weak",
+  "dispatched_at_utc": "2026-11-16T04:53:48.225640+00:00",
+  "completed_at_utc": "2026-11-16T04:54:43.987000+00:00",
+  "status": "infra_failed",
+  "note": "turn failed without producing an artifact; retried once as attempt-02"
+}

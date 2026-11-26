@@ -1,0 +1,2665 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.04195, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "AutoPatch: Multi-Agent Framework for Patching Real-World CVE Vulnerabilities",
+  "authors": [
+   {
+    "authorId": "2161062003",
+    "name": "Minjae Seo"
+   },
+   {
+    "authorId": "2264714744",
+    "name": "Wonwoo Choi"
+   },
+   {
+    "authorId": "2183396594",
+    "name": "Myoungsung You"
+   },
+   {
+    "authorId": "2237979847",
+    "name": "Seungwon Shin"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "d64229d0c72c9b7950ebc1e5440ffdee168047b3",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2502-07049",
+     "ArXiv": "2502.07049",
+     "DOI": "10.1145/3769082",
+     "CorpusId": 276258857
+    },
+    "title": "LLMs in Software Security: A Survey of Vulnerability Detection Techniques and Insights",
+    "venue": "ACM Computing Surveys",
+    "year": 2025,
+    "citationCount": 158,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3769082",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.07049, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2330189593",
+      "name": "Ze Sheng"
+     },
+     {
+      "authorId": "2344951086",
+      "name": "Zhi-Cheng Chen"
+     },
+     {
+      "authorId": "2346499237",
+      "name": "Shuning Gu"
+     },
+     {
+      "authorId": "2344872155",
+      "name": "He-Qing Huang"
+     },
+     {
+      "authorId": "2314552644",
+      "name": "Guo-Fei Gu"
+     },
+     {
+      "authorId": "2314608711",
+      "name": "Jeff Huang"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) are emerging as transformative tools for software vulnerability detection. Traditional methods, including static and dynamic analysis, face limitations in efficiency, false-positive rates, and scalability with modern software complexity. Through code structure analysis, pattern identification, and repair suggestion generation, LLMs demonstrate a novel approach to vulnerability mitigation. This survey examines LLMs in vulnerability detection, analyzing problem formulation, model selection, application methodologies, datasets, and evaluation metrics. We investigate current research challenges, emphasizing cross-language detection, multimodal integration, and repository-level analysis. Based on our findings, we propose solutions addressing dataset scalability, model interpretability, and low-resource scenarios. Our contributions include: (1) a systematic analysis of LLM applications in vulnerability detection; (2) a unified framework examining patterns and variations across studies; and (3) identification of key challenges and research directions. This work advances the understanding of LLM-based vulnerability detection. The latest findings are maintained at https://github.com/OwenSanzas/LLM-For-Vulnerability-Detection"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6bad752dbe01735f85b8046f783647ef8895da2c",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2502-04350",
+     "ArXiv": "2502.04350",
+     "DOI": "10.48550/arXiv.2502.04350",
+     "CorpusId": 276235411
+    },
+    "title": "CodeSteer: Symbolic-Augmented Language Models via Code/Text Guidance",
+    "venue": "International Conference on Machine Learning",
+    "year": 2025,
+    "citationCount": 16,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.04350, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2384315235",
+      "name": "Yong-Chao Chen"
+     },
+     {
+      "authorId": "2284286521",
+      "name": "Yi-Lun Hao"
+     },
+     {
+      "authorId": "2344743136",
+      "name": "Yueying Liu"
+     },
+     {
+      "authorId": "2284065005",
+      "name": "Yang Zhang"
+     },
+     {
+      "authorId": "2247943361",
+      "name": "Chu-Chu Fan"
+     }
+    ],
+    "abstract": "Existing methods fail to effectively steer Large Language Models (LLMs) between textual reasoning and code generation, leaving symbolic computing capabilities underutilized. We introduce CodeSteer, an effective method for guiding LLM code/text generation. We construct a comprehensive benchmark SymBench comprising 37 symbolic tasks with adjustable complexity and also synthesize datasets of 12k multi-turn guidance/generation trajectories and 5.5k guidance comparison pairs. We fine-tune the Llama-3-8B model with a newly designed multi-turn supervised fine-tuning (SFT) and direct preference optimization (DPO). The resulting model, CodeSteerLLM, augmented with the proposed symbolic and self-answer checkers, effectively guides the code/text generation of larger models. Augmenting GPT-4o with CodeSteer raises its average performance score from 53.3 to 86.4, even outperforming the existing best LLM OpenAI o1 (82.7), o1-preview (74.8), and DeepSeek R1 (76.8) across all 37 tasks (28 seen, 9 unseen). Trained for GPT-4o, CodeSteer demonstrates superior generalizability, providing an average 41.8 performance boost on Claude, Mistral, and GPT-3.5. CodeSteer-guided LLMs fully harness symbolic computing to maintain strong performance on highly complex tasks. Models, Datasets, and Codes are available at https://github.com/yongchao98/CodeSteer-v1.0 and https://huggingface.co/yongchao98."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2eed1fad9bbf887d4395de40f20144c4fafefd7f",
+    "externalIds": {
+     "ArXiv": "2501.12948",
+     "PubMedCentral": "12443585",
+     "DBLP": "journals/nature/GuoYZSWZXZMBZY025",
+     "DOI": "10.1038/s41586-025-09422-z",
+     "CorpusId": 275789950,
+     "PubMed": "40962978"
+    },
+    "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
+    "venue": "Nature",
+    "year": 2025,
+    "citationCount": 5897,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2501.12948, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2307073216",
+      "name": "DeepSeek-AI"
+     },
+     {
+      "authorId": "2278834796",
+      "name": "Daya Guo"
+     },
+     {
+      "authorId": "2278404250",
+      "name": "De-Jian Yang"
+     },
+     {
+      "authorId": "2281020111",
+      "name": "Hao-Wei Zhang"
+     },
+     {
+      "authorId": "2258088582",
+      "name": "Jun-Mei Song"
+     },
+     {
+      "authorId": "2337775212",
+      "name": "Ruoyu Zhang"
+     },
+     {
+      "authorId": "2274917091",
+      "name": "Runxin Xu"
+     },
+     {
+      "authorId": "2152203384",
+      "name": "Qi-Hao Zhu"
+     },
+     {
+      "authorId": "2278830967",
+      "name": "Shi-Rong Ma"
+     },
+     {
+      "authorId": "2330130435",
+      "name": "Pei-Yi Wang"
+     },
+     {
+      "authorId": "2289212464",
+      "name": "Xiaoling Bi"
+     },
+     {
+      "authorId": "2327287516",
+      "name": "Xiaokang Zhang"
+     },
+     {
+      "authorId": "2279159169",
+      "name": "Xing-Kai Yu"
+     },
+     {
+      "authorId": "2335511292",
+      "name": "Yu Wu"
+     },
+     {
+      "authorId": "2316170048",
+      "name": "Z. Wu"
+     },
+     {
+      "authorId": "1797090",
+      "name": "Zhibin Gou"
+     },
+     {
+      "authorId": "144485528",
+      "name": "Zhihong Shao"
+     },
+     {
+      "authorId": "2309773899",
+      "name": "Zhuo-Shu Li"
+     },
+     {
+      "authorId": "2337771690",
+      "name": "Zi-Yi Gao"
+     },
+     {
+      "authorId": "2278677183",
+      "name": "A. Liu"
+     },
+     {
+      "authorId": "2337687235",
+      "name": "Bing Xue"
+     },
+     {
+      "authorId": "2244285627",
+      "name": "Bing-Li Wang"
+     },
+     {
+      "authorId": "2337844023",
+      "name": "Bochao Wu"
+     },
+     {
+      "authorId": "2337688451",
+      "name": "B. Feng"
+     },
+     {
+      "authorId": "2337772642",
+      "name": "Cheng-Da Lu"
+     },
+     {
+      "authorId": "2278389597",
+      "name": "Cheng-Gang Zhao"
+     },
+     {
+      "authorId": "2278221484",
+      "name": "C. Deng"
+     },
+     {
+      "authorId": "2337705874",
+      "name": "Chen-Yu Zhang"
+     },
+     {
+      "authorId": "2278217940",
+      "name": "C. Ruan"
+     },
+     {
+      "authorId": "2307085654",
+      "name": "Da-Mai Dai"
+     },
+     {
+      "authorId": "2274200088",
+      "name": "De-Li Chen"
+     },
+     {
+      "authorId": "2325992470",
+      "name": "Dong-Li Ji"
+     },
+     {
+      "authorId": "2278218944",
+      "name": "Erhang Li"
+     },
+     {
+      "authorId": "2278589731",
+      "name": "Fangyun Lin"
+     },
+     {
+      "authorId": "2337687526",
+      "name": "Fucong Dai"
+     },
+     {
+      "authorId": "2278218736",
+      "name": "Fuli Luo"
+     },
+     {
+      "authorId": "2278219957",
+      "name": "Guangbo Hao"
+     },
+     {
+      "authorId": "2478630732",
+      "name": "Guan-Ting Chen"
+     },
+     {
+      "authorId": "2437626409",
+      "name": "Guowei Li"
+     },
+     {
+      "authorId": "2337801868",
+      "name": "H. Zhang"
+     },
+     {
+      "authorId": "2287769900",
+      "name": "Han Bao"
+     },
+     {
+      "authorId": "2278643857",
+      "name": "Han-Wei Xu"
+     },
+     {
+      "authorId": "2316174862",
+      "name": "Hao-Cheng Wang"
+     },
+     {
+      "authorId": "2278486342",
+      "name": "Honghui Ding"
+     },
+     {
+      "authorId": "2238628841",
+      "name": "Huajian Xin"
+     },
+     {
+      "authorId": "2278395340",
+      "name": "Hua-Zuo Gao"
+     },
+     {
+      "authorId": "2305476903",
+      "name": "Hui Qu"
+     },
+     {
+      "authorId": "2338017035",
+      "name": "Hui Li"
+     },
+     {
+      "authorId": "2278226003",
+      "name": "Jianzhong Guo"
+     },
+     {
+      "authorId": "2278337977",
+      "name": "Jia-Shi Li"
+     },
+     {
+      "authorId": "2130162840",
+      "name": "Jia-Wei Wang"
+     },
+     {
+      "authorId": "2337776990",
+      "name": "Jing-Chang Chen"
+     },
+     {
+      "authorId": "2337749769",
+      "name": "Jing-Yang Yuan"
+     },
+     {
+      "authorId": "2278355944",
+      "name": "Jun-Jie Qiu"
+     },
+     {
+      "authorId": "2337836211",
+      "name": "Jun-Long Li"
+     },
+     {
+      "authorId": "2504271144",
+      "name": "J. Cai"
+     },
+     {
+      "authorId": "2332054265",
+      "name": "J. Ni"
+     },
+     {
+      "authorId": "2337771119",
+      "name": "Jian Liang"
+     },
+     {
+      "authorId": "2337786826",
+      "name": "Jin Chen"
+     },
+     {
+      "authorId": "2278218552",
+      "name": "Kai Dong"
+     },
+     {
+      "authorId": "2335579723",
+      "name": "Kai Hu"
+     },
+     {
+      "authorId": "2278218724",
+      "name": "Kaige Gao"
+     },
+     {
+      "authorId": "2278219877",
+      "name": "Kang Guan"
+     },
+     {
+      "authorId": "2307742866",
+      "name": "Kexin Huang"
+     },
+     {
+      "authorId": "2329319668",
+      "name": "Kuai Yu"
+     },
+     {
+      "authorId": "2337705401",
+      "name": "Le-An Wang"
+     },
+     {
+      "authorId": "2278256170",
+      "name": "Lecong Zhang"
+     },
+     {
+      "authorId": "2330538675",
+      "name": "Liang Zhao"
+     },
+     {
+      "authorId": "15068726",
+      "name": "Li-Tong Wang"
+     },
+     {
+      "authorId": "2278257096",
+      "name": "Li-Yue Zhang"
+     },
+     {
+      "authorId": "2337753846",
+      "name": "Lei Xu"
+     },
+     {
+      "authorId": "2337787680",
+      "name": "Leyi Xia"
+     },
+     {
+      "authorId": "1680884",
+      "name": "Ming-Chuan Zhang"
+     },
+     {
+      "authorId": "2337708168",
+      "name": "Ming-Hua Zhang"
+     },
+     {
+      "authorId": "2312099468",
+      "name": "M. Tang"
+     },
+     {
+      "authorId": "2338070273",
+      "name": "Meng Li"
+     },
+     {
+      "authorId": "2337775620",
+      "name": "Miaojun Wang"
+     },
+     {
+      "authorId": "49141009",
+      "name": "Ming-Ming Li"
+     },
+     {
+      "authorId": "2337686905",
+      "name": "Ning Tian"
+     },
+     {
+      "authorId": "2485004212",
+      "name": "Pan-Pan Huang"
+     },
+     {
+      "authorId": "2333052802",
+      "name": "Peng Zhang"
+     },
+     {
+      "authorId": "2198632851",
+      "name": "Qiancheng Wang"
+     },
+     {
+      "authorId": "2307394725",
+      "name": "Qinyu Chen"
+     },
+     {
+      "authorId": "2278218583",
+      "name": "Qiushi Du"
+     },
+     {
+      "authorId": "2278218130",
+      "name": "Ruiqi Ge"
+     },
+     {
+      "authorId": "2337774448",
+      "name": "Rui-Song Zhang"
+     },
+     {
+      "authorId": "2337687339",
+      "name": "Ruizhe Pan"
+     },
+     {
+      "authorId": "2337768965",
+      "name": "Runji Wang"
+     },
+     {
+      "authorId": "2337764886",
+      "name": "R. J. Chen"
+     },
+     {
+      "authorId": "2337687334",
+      "name": "R. Jin"
+     },
+     {
+      "authorId": "2288751385",
+      "name": "Ru-Yi Chen"
+     },
+     {
+      "authorId": "2278389939",
+      "name": "Shanghao Lu"
+     },
+     {
+      "authorId": "2278397391",
+      "name": "Shang-Yan Zhou"
+     },
+     {
+      "authorId": "2278219833",
+      "name": "Shanhuang Chen"
+     },
+     {
+      "authorId": "2317259871",
+      "name": "Shengfeng Ye"
+     },
+     {
+      "authorId": "2330054226",
+      "name": "Shiyu Wang"
+     },
+     {
+      "authorId": "2278408463",
+      "name": "Shuiping Yu"
+     },
+     {
+      "authorId": "2278398119",
+      "name": "Shun-Feng Zhou"
+     },
+     {
+      "authorId": "2337787780",
+      "name": "Shuting Pan"
+     },
+     {
+      "authorId": "2337775628",
+      "name": "S. Li"
+     },
+     {
+      "authorId": "2301799594",
+      "name": "Shuang Zhou"
+     },
+     {
+      "authorId": "2157824681",
+      "name": "Shao-Kang Wu"
+     },
+     {
+      "authorId": "2066197984",
+      "name": "Tao Yun"
+     },
+     {
+      "authorId": "2278220142",
+      "name": "Tian Pei"
+     },
+     {
+      "authorId": "2340400824",
+      "name": "T. Sun"
+     },
+     {
+      "authorId": "2337757182",
+      "name": "T. Wang"
+     },
+     {
+      "authorId": "2279051415",
+      "name": "Wang-Ding Zeng"
+     },
+     {
+      "authorId": "2257129965",
+      "name": "Wanjia Zhao"
+     },
+     {
+      "authorId": "2326440587",
+      "name": "Wen Liu"
+     },
+     {
+      "authorId": "2278618633",
+      "name": "W. Liang"
+     },
+     {
+      "authorId": "2377426032",
+      "name": "Wen-Jun Gao"
+     },
+     {
+      "authorId": "2298210246",
+      "name": "Wen-Xia Yu"
+     },
+     {
+      "authorId": "2341325349",
+      "name": "Wentao Zhang"
+     },
+     {
+      "authorId": "2337790804",
+      "name": "W. Xiao"
+     },
+     {
+      "authorId": "2316966121",
+      "name": "Wei An"
+     },
+     {
+      "authorId": "2257346982",
+      "name": "Xiaodong Liu"
+     },
+     {
+      "authorId": "2337844470",
+      "name": "Xiao-Han Wang"
+     },
+     {
+      "authorId": "2326444644",
+      "name": "Xiao-Kang Chen"
+     },
+     {
+      "authorId": "2278218185",
+      "name": "X. Nie"
+     },
+     {
+      "authorId": "2193630544",
+      "name": "Xin Cheng"
+     },
+     {
+      "authorId": "2336338617",
+      "name": "Xin Liu"
+     },
+     {
+      "authorId": "2239599436",
+      "name": "Xin Xie"
+     },
+     {
+      "authorId": "46521757",
+      "name": "Xing-Chao Liu"
+     },
+     {
+      "authorId": "2312345351",
+      "name": "Xin-Yu Yang"
+     },
+     {
+      "authorId": "2337738744",
+      "name": "Xin-Yuan Li"
+     },
+     {
+      "authorId": "2278247813",
+      "name": "Xuecheng Su"
+     },
+     {
+      "authorId": "2337776686",
+      "name": "Xuheng Lin"
+     },
+     {
+      "authorId": "2337776625",
+      "name": "X. Q. Li"
+     },
+     {
+      "authorId": "2149112346",
+      "name": "Xiang-Yu Jin"
+     },
+     {
+      "authorId": "2262432943",
+      "name": "Xiaojin Shen"
+     },
+     {
+      "authorId": "2337775973",
+      "name": "Xiaosha Chen"
+     },
+     {
+      "authorId": "2316956218",
+      "name": "Xiaowen Sun"
+     },
+     {
+      "authorId": "2299743807",
+      "name": "Xiaoxiang Wang"
+     },
+     {
+      "authorId": "2337774374",
+      "name": "Xinnan Song"
+     },
+     {
+      "authorId": "2334871182",
+      "name": "Xinyi Zhou"
+     },
+     {
+      "authorId": "2337777409",
+      "name": "Xianzu Wang"
+     },
+     {
+      "authorId": "2337688042",
+      "name": "Xinxia Shan"
+     },
+     {
+      "authorId": "2278599324",
+      "name": "Y. K. Li"
+     },
+     {
+      "authorId": "2337725217",
+      "name": "Y. Q. Wang"
+     },
+     {
+      "authorId": "2300136230",
+      "name": "Y. Wei"
+     },
+     {
+      "authorId": "2338171554",
+      "name": "Yang Zhang"
+     },
+     {
+      "authorId": "2324603956",
+      "name": "Yan-Hong Xu"
+     },
+     {
+      "authorId": "2278381130",
+      "name": "Yao Li"
+     },
+     {
+      "authorId": "2278398317",
+      "name": "Yao Zhao"
+     },
+     {
+      "authorId": "2278377738",
+      "name": "Yao-Feng Sun"
+     },
+     {
+      "authorId": "2278432120",
+      "name": "Yao-Hui Wang"
+     },
+     {
+      "authorId": "2338182791",
+      "name": "Yi Yu"
+     },
+     {
+      "authorId": "2337243026",
+      "name": "Yichao Zhang"
+     },
+     {
+      "authorId": "2337801571",
+      "name": "Yifan Shi"
+     },
+     {
+      "authorId": "2308644697",
+      "name": "Yi Xiong"
+     },
+     {
+      "authorId": "2317034993",
+      "name": "Ying He"
+     },
+     {
+      "authorId": "2278218072",
+      "name": "Y. Piao"
+     },
+     {
+      "authorId": "2330376936",
+      "name": "Yi-Song Wang"
+     },
+     {
+      "authorId": "2316968504",
+      "name": "Yi-Xuan Tan"
+     },
+     {
+      "authorId": "2342237203",
+      "name": "Yi-Yang Ma"
+     },
+     {
+      "authorId": "2278393359",
+      "name": "Yiyuan Liu"
+     },
+     {
+      "authorId": "2317130708",
+      "name": "Yong-Qiang Guo"
+     },
+     {
+      "authorId": "2337687328",
+      "name": "Y. Ou"
+     },
+     {
+      "authorId": "2337765075",
+      "name": "Yuduan Wang"
+     },
+     {
+      "authorId": "2338990074",
+      "name": "Yue Gong"
+     },
+     {
+      "authorId": "2300352188",
+      "name": "Yu-Jing Zou"
+     },
+     {
+      "authorId": "2337718186",
+      "name": "Yujia He"
+     },
+     {
+      "authorId": "2326446831",
+      "name": "Yun-Fan Xiong"
+     },
+     {
+      "authorId": "2324528328",
+      "name": "Yu-Wei Luo"
+     },
+     {
+      "authorId": "2054452755",
+      "name": "Yu-Mei You"
+     },
+     {
+      "authorId": "2337142726",
+      "name": "Yuxuan Liu"
+     },
+     {
+      "authorId": "2337775637",
+      "name": "Yuyang Zhou"
+     },
+     {
+      "authorId": "2337840145",
+      "name": "Y. X. Zhu"
+     },
+     {
+      "authorId": "2145438541",
+      "name": "Yan-Ping Huang"
+     },
+     {
+      "authorId": "2278381130",
+      "name": "Yao Li"
+     },
+     {
+      "authorId": "2279900058",
+      "name": "Yi Zheng"
+     },
+     {
+      "authorId": "2291197888",
+      "name": "Yu-Chen Zhu"
+     },
+     {
+      "authorId": "2318919239",
+      "name": "Yun-Xiang Ma"
+     },
+     {
+      "authorId": "2337979045",
+      "name": "Ying Tang"
+     },
+     {
+      "authorId": "2337687962",
+      "name": "Yukun Zha"
+     },
+     {
+      "authorId": "2337777710",
+      "name": "Yuting Yan"
+     },
+     {
+      "authorId": "2503845265",
+      "name": "Z. Ren"
+     },
+     {
+      "authorId": "2484207935",
+      "name": "Zehui Ren"
+     },
+     {
+      "authorId": "2278218357",
+      "name": "Zhangli Sha"
+     },
+     {
+      "authorId": "2278223920",
+      "name": "Zhe Fu"
+     },
+     {
+      "authorId": "2337940131",
+      "name": "Zhe-An Xu"
+     },
+     {
+      "authorId": "2279107352",
+      "name": "Zhen-Da Xie"
+     },
+     {
+      "authorId": "2485087197",
+      "name": "Zhengyan Zhang"
+     },
+     {
+      "authorId": "2278220653",
+      "name": "Zhewen Hao"
+     },
+     {
+      "authorId": "2337695745",
+      "name": "Zhicheng Ma"
+     },
+     {
+      "authorId": "2337768819",
+      "name": "Zhi-Gang Yan"
+     },
+     {
+      "authorId": "2326514370",
+      "name": "Zhi-Yu Wu"
+     },
+     {
+      "authorId": "2307422404",
+      "name": "Zihui Gu"
+     },
+     {
+      "authorId": "2337838091",
+      "name": "Zi-jia Zhu"
+     },
+     {
+      "authorId": "2117942065",
+      "name": "Zijun Liu"
+     },
+     {
+      "authorId": "2405604733",
+      "name": "Zi-Long Li"
+     },
+     {
+      "authorId": "2279107375",
+      "name": "Zi-Wei Xie"
+     },
+     {
+      "authorId": "2271718109",
+      "name": "Ziyang Song"
+     },
+     {
+      "authorId": "2327000291",
+      "name": "Zi-Zheng Pan"
+     },
+     {
+      "authorId": "2337821867",
+      "name": "Zhen Huang"
+     },
+     {
+      "authorId": "2284986197",
+      "name": "Zhi-Peng Xu"
+     },
+     {
+      "authorId": "2337972848",
+      "name": "Zhongyu Zhang"
+     },
+     {
+      "authorId": "2329999671",
+      "name": "Zhen Zhang"
+     }
+    ],
+    "abstract": "General reasoning represents a long-standing and formidable challenge in artificial intelligence (AI). Recent breakthroughs, exemplified by large language models (LLMs)1,2 and chain-of-thought (CoT) prompting3, have achieved considerable success on foundational reasoning tasks. However, this success is heavily contingent on extensive human-annotated demonstrations and the capabilities of models are still insufficient for more complex problems. Here we show that the reasoning abilities of LLMs can be incentivized through pure reinforcement learning (RL), obviating the need for human-labelled reasoning trajectories. The proposed RL framework facilitates the emergent development of advanced reasoning patterns, such as self-reflection, verification and dynamic strategy adaptation. Consequently, the trained model achieves superior performance on verifiable tasks such as mathematics, coding competitions and STEM fields, surpassing its counterparts trained through conventional supervised learning on human demonstrations. Moreover, the emergent reasoning patterns exhibited by these large-scale models can be systematically used to guide and enhance the reasoning capabilities of smaller models. A new artificial intelligence model, DeepSeek-R1, is introduced, demonstrating that the reasoning abilities of large language models can be incentivized through pure reinforcement learning, removing the need for human-annotated demonstrations."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0afc8bcf4c487fd3383713fb579a666bef99d1f2",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2411-06493",
+     "ArXiv": "2411.06493",
+     "DOI": "10.48550/arXiv.2411.06493",
+     "CorpusId": 273963671
+    },
+    "title": "LProtector: An LLM-driven Vulnerability Detection System",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 34,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2411.06493, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2330189593",
+      "name": "Ze Sheng"
+     },
+     {
+      "authorId": "2330219955",
+      "name": "Fenghua Wu"
+     },
+     {
+      "authorId": "2330175824",
+      "name": "Xiangwu Zuo"
+     },
+     {
+      "authorId": "2331030314",
+      "name": "Chao Li"
+     },
+     {
+      "authorId": "2331448272",
+      "name": "Yuxin Qiao"
+     },
+     {
+      "authorId": "2488572233",
+      "name": "Lei Hang"
+     }
+    ],
+    "abstract": "This paper presents LProtector, an automated vulnerability detection system for C/C++ codebases driven by the large language model (LLM) GPT-4o and Retrieval-Augmented Generation (RAG). As software complexity grows, traditional methods face challenges in detecting vulnerabilities effectively. LProtector leverages GPT-4o's powerful code comprehension and generation capabilities to perform binary classification and identify vulnerabilities within target codebases. We conducted experiments on the Big-Vul dataset, showing that LProtector outperforms two state-of-the-art baselines in terms of F1 score, demonstrating the potential of integrating LLMs with vulnerability detection."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e030579856972e91e37819736046fc01575200d2",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2409-15361",
+     "ArXiv": "2409.15361",
+     "DOI": "10.48550/arXiv.2409.15361",
+     "CorpusId": 272831775
+    },
+    "title": "Multitask Mayhem: Unveiling and Mitigating Safety Gaps in LLMs Fine-tuning",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 10,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2409.15361, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2322499764",
+      "name": "Essa Jan"
+     },
+     {
+      "authorId": "40868702",
+      "name": "Nouar Aldahoul"
+     },
+     {
+      "authorId": "2322680636",
+      "name": "Moiz Ali"
+     },
+     {
+      "authorId": "2322501794",
+      "name": "Faizan Ahmad"
+     },
+     {
+      "authorId": "1685939",
+      "name": "Fareed Zaffar"
+     },
+     {
+      "authorId": "1749350",
+      "name": "Yasir Zaki"
+     }
+    ],
+    "abstract": "Recent breakthroughs in Large Language Models (LLMs) have led to their adoption across a wide range of tasks, ranging from code generation to machine translation and sentiment analysis, etc. Red teaming/Safety alignment efforts show that fine-tuning models on benign (non-harmful) data could compromise safety. However, it remains unclear to what extent this phenomenon is influenced by different variables, including fine-tuning task, model calibrations, etc. This paper explores the task-wise safety degradation due to fine-tuning on downstream tasks such as summarization, code generation, translation, and classification across various calibration. Our results reveal that: 1) Fine-tuning LLMs for code generation and translation leads to the highest degradation in safety guardrails. 2) LLMs generally have weaker guardrails for translation and classification, with 73-92% of harmful prompts answered, across baseline and other calibrations, falling into one of two concern categories. 3) Current solutions, including guards and safety tuning datasets, lack cross-task robustness. To address these issues, we developed a new multitask safety dataset effectively reducing attack success rates across a range of tasks without compromising the model's overall helpfulness. Our work underscores the need for generalized alignment measures to ensure safer and more robust models."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a4362c3656aa892bd39e7100c1f0b89536709eb6",
+    "externalIds": {
+     "DBLP": "conf/issta/Yin00LZ024",
+     "ArXiv": "2407.20898",
+     "DOI": "10.1145/3650212.3680359",
+     "CorpusId": 271544086
+    },
+    "title": "ThinkRepair: Self-Directed Automated Program Repair",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2024,
+    "citationCount": 123,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2407.20898",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.20898, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2202556931",
+      "name": "Xin Yin"
+     },
+     {
+      "authorId": "2294574801",
+      "name": "Chao Ni"
+     },
+     {
+      "authorId": "2298901331",
+      "name": "Shao-Hua Wang"
+     },
+     {
+      "authorId": "2293350478",
+      "name": "Zhen-Hao Li"
+     },
+     {
+      "authorId": "2313886920",
+      "name": "Limin Zeng"
+     },
+     {
+      "authorId": "2265717851",
+      "name": "Xiaohu Yang"
+     }
+    ],
+    "abstract": "Though many approaches have been proposed for Automated Program Repair (APR) and indeed achieved remarkable performance, they still have limitations in fixing bugs that require analyzing and reasoning about the logic of the buggy program. Recently, large language models (LLMs) instructed by prompt engineering have attracted much attention for their powerful ability to address many kinds of tasks including bug-fixing. However, the quality of the prompt will highly affect the ability of LLMs and manually constructing high-quality prompts is a costly endeavor. To address this limitation, we propose a self-directed LLM-based automated program repair, ThinkRepair, with two main phases: collection phase and fixing phase. The former phase automatically collects various chains of thoughts that constitute pre-fixed knowledge by instructing LLMs with the Chain-of-Thought (CoT) prompt. The latter phase targets fixing a bug by first selecting examples for few-shot learning and second automatically interacting with LLMs, optionally appending with feedback of testing information. Evaluations on two widely studied datasets (Defects4J and QuixBugs) by comparing ThinkRepair with 12 SOTA APRs indicate the priority of ThinkRepair in fixing bugs. Notably, ThinkRepair fixes 98 bugs and improves baselines by 27%∼344.4% on Defects4J V1.2. On Defects4J V2.0, ThinkRepair fixes 12∼65 more bugs than the SOTA APRs. Additionally, ThinkRepair also makes a considerable improvement on QuixBugs (31 for Java and 21 for Python at most)."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "176793264b4344a598d301dcfb8d43e13f323ef0",
+    "externalIds": {
+     "ArXiv": "2406.11147",
+     "DBLP": "journals/corr/abs-2406-11147",
+     "DOI": "10.1145/3797277",
+     "CorpusId": 270560978
+    },
+    "title": "vul-rag: Enhancing LLM-based Vulnerability Detection via Knowledge-level RAG",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2024,
+    "citationCount": 183,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3797277",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.11147, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2133930029",
+      "name": "Xue-Ying Du"
+     },
+     {
+      "authorId": "2070793918",
+      "name": "G. Zheng"
+     },
+     {
+      "authorId": "2296494155",
+      "name": "Kai-Xin Wang"
+     },
+     {
+      "authorId": "2367781670",
+      "name": "Yi Zou"
+     },
+     {
+      "authorId": "2353558781",
+      "name": "Yu-Jia Wang"
+     },
+     {
+      "authorId": "2307018188",
+      "name": "Wen-Tai Deng"
+     },
+     {
+      "authorId": "2296601233",
+      "name": "Jia-Yi Feng"
+     },
+     {
+      "authorId": "2007711208",
+      "name": "Ming-Wei Liu"
+     },
+     {
+      "authorId": "144943089",
+      "name": "Bi-Huan Chen"
+     },
+     {
+      "authorId": "2216694669",
+      "name": "Xin Peng"
+     },
+     {
+      "authorId": "2258302296",
+      "name": "Tao Ma"
+     },
+     {
+      "authorId": "2265400203",
+      "name": "Yiling Lou"
+     }
+    ],
+    "abstract": "Although LLMs have shown promising potential in vulnerability detection, this study reveals their limitations in distinguishing between vulnerable and similar-but-benign patched code (only 0.06–0.14 accuracy). It shows that LLMs struggle to capture the root causes of vulnerabilities during vulnerability detection. To address this challenge, we propose enhancing LLMs with multi-dimensional vulnerability knowledge distilled from historical vulnerabilities and fixes. We design a novel knowledge-level Retrieval-Augmented Generation framework Vul-RAG, which improves LLMs with an accuracy increase of 16–24% in identifying vulnerable and patched code. Additionally, vulnerability knowledge generated by Vul-RAG can further (1) serve as high-quality explanations to improve manual detection accuracy (from 60% to 77%), and (2) detect 10 previously-unknown bugs in the recent Linux kernel release with six assigned CVEs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2797cbda8c845504119b62ee25deb1500ec2dfaf",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2406-11931",
+     "ArXiv": "2406.11931",
+     "DOI": "10.48550/arXiv.2406.11931",
+     "CorpusId": 270562723
+    },
+    "title": "DeepSeek-Coder-V2: Breaking the Barrier of Closed-Source Models in Code Intelligence",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 519,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.11931, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2307073216",
+      "name": "DeepSeek-AI"
+     },
+     {
+      "authorId": "2152203384",
+      "name": "Qi-Hao Zhu"
+     },
+     {
+      "authorId": "2278834796",
+      "name": "Daya Guo"
+     },
+     {
+      "authorId": "144485528",
+      "name": "Zhihong Shao"
+     },
+     {
+      "authorId": "2278404250",
+      "name": "De-Jian Yang"
+     },
+     {
+      "authorId": "2289796300",
+      "name": "Pei-Yi Wang"
+     },
+     {
+      "authorId": "1748844142",
+      "name": "Run-Xin Xu"
+     },
+     {
+      "authorId": "2276752202",
+      "name": "Y. Wu"
+     },
+     {
+      "authorId": "2307219221",
+      "name": "Yu-Kun Li"
+     },
+     {
+      "authorId": "2278395340",
+      "name": "Hua-Zuo Gao"
+     },
+     {
+      "authorId": "2278830967",
+      "name": "Shi-Rong Ma"
+     },
+     {
+      "authorId": "2279051415",
+      "name": "Wang-Ding Zeng"
+     },
+     {
+      "authorId": "2281036475",
+      "name": "Xiao Bi"
+     },
+     {
+      "authorId": "2307422404",
+      "name": "Zihui Gu"
+     },
+     {
+      "authorId": "2278643857",
+      "name": "Han-Wei Xu"
+     },
+     {
+      "authorId": "2307085654",
+      "name": "Da-Mai Dai"
+     },
+     {
+      "authorId": "2278218552",
+      "name": "Kai Dong"
+     },
+     {
+      "authorId": "2278257096",
+      "name": "Li-Yue Zhang"
+     },
+     {
+      "authorId": "2278218072",
+      "name": "Y. Piao"
+     },
+     {
+      "authorId": "1797090",
+      "name": "Zhibin Gou"
+     },
+     {
+      "authorId": "2279107352",
+      "name": "Zhen-Da Xie"
+     },
+     {
+      "authorId": "2278220653",
+      "name": "Zhewen Hao"
+     },
+     {
+      "authorId": "2244285627",
+      "name": "Bing-Li Wang"
+     },
+     {
+      "authorId": "2258088582",
+      "name": "Jun-Mei Song"
+     },
+     {
+      "authorId": "2274200088",
+      "name": "De-Li Chen"
+     },
+     {
+      "authorId": "2239599436",
+      "name": "Xin Xie"
+     },
+     {
+      "authorId": "2278219877",
+      "name": "Kang Guan"
+     },
+     {
+      "authorId": "2054452755",
+      "name": "Yu-Mei You"
+     },
+     {
+      "authorId": "2278677183",
+      "name": "A. Liu"
+     },
+     {
+      "authorId": "2278218583",
+      "name": "Qiushi Du"
+     },
+     {
+      "authorId": "2377426032",
+      "name": "Wen-Jun Gao"
+     },
+     {
+      "authorId": "2307222549",
+      "name": "Xuan Lu"
+     },
+     {
+      "authorId": "2307394725",
+      "name": "Qinyu Chen"
+     },
+     {
+      "authorId": "2278432120",
+      "name": "Yao-Hui Wang"
+     },
+     {
+      "authorId": "2278221484",
+      "name": "C. Deng"
+     },
+     {
+      "authorId": "2278337977",
+      "name": "Jia-Shi Li"
+     },
+     {
+      "authorId": "2278389597",
+      "name": "Cheng-Gang Zhao"
+     },
+     {
+      "authorId": "2278217940",
+      "name": "C. Ruan"
+     },
+     {
+      "authorId": "2278218736",
+      "name": "Fuli Luo"
+     },
+     {
+      "authorId": "2278618633",
+      "name": "W. Liang"
+     }
+    ],
+    "abstract": "We present DeepSeek-Coder-V2, an open-source Mixture-of-Experts (MoE) code language model that achieves performance comparable to GPT4-Turbo in code-specific tasks. Specifically, DeepSeek-Coder-V2 is further pre-trained from an intermediate checkpoint of DeepSeek-V2 with additional 6 trillion tokens. Through this continued pre-training, DeepSeek-Coder-V2 substantially enhances the coding and mathematical reasoning capabilities of DeepSeek-V2, while maintaining comparable performance in general language tasks. Compared to DeepSeek-Coder-33B, DeepSeek-Coder-V2 demonstrates significant advancements in various aspects of code-related tasks, as well as reasoning and general capabilities. Additionally, DeepSeek-Coder-V2 expands its support for programming languages from 86 to 338, while extending the context length from 16K to 128K. In standard benchmark evaluations, DeepSeek-Coder-V2 achieves superior performance compared to closed-source models such as GPT4-Turbo, Claude 3 Opus, and Gemini 1.5 Pro in coding and math benchmarks."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8f2613adff48de69d988857e08a14d899f540978",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2406-07595",
+     "ArXiv": "2406.07595",
+     "DOI": "10.48550/arXiv.2406.07595",
+     "CorpusId": 270392070
+    },
+    "title": "VulDetectBench: Evaluating the Deep Capability of Vulnerability Detection with Large Language Models",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 30,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.07595, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2379811092",
+      "name": "Yu Liu"
+     },
+     {
+      "authorId": "2359208881",
+      "name": "Lang Gao"
+     },
+     {
+      "authorId": "2320126331",
+      "name": "Ming-Xin Yang"
+     },
+     {
+      "authorId": "2305915273",
+      "name": "Yu Xie"
+     },
+     {
+      "authorId": "2306090385",
+      "name": "Ping Chen"
+     },
+     {
+      "authorId": "2275116857",
+      "name": "Xiao-Jin Zhang"
+     },
+     {
+      "authorId": "2305352675",
+      "name": "Wei Chen"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) have training corpora containing large amounts of program code, greatly improving the model's code comprehension and generation capabilities. However, sound comprehensive research on detecting program vulnerabilities, a more specific task related to code, and evaluating the performance of LLMs in this more specialized scenario is still lacking. To address common challenges in vulnerability analysis, our study introduces a new benchmark, VulDetectBench, specifically designed to assess the vulnerability detection capabilities of LLMs. The benchmark comprehensively evaluates LLM's ability to identify, classify, and locate vulnerabilities through five tasks of increasing difficulty. We evaluate the performance of 17 models (both open- and closed-source) and find that while existing models can achieve over 80% accuracy on tasks related to vulnerability identification and classification, they still fall short on specific, more detailed vulnerability analysis tasks, with less than 30% accuracy, making it difficult to provide valuable auxiliary information for professional vulnerability mining. Our benchmark effectively evaluates the capabilities of various LLMs at different levels in the specific task of vulnerability detection, providing a foundation for future research and improvements in this critical area of code security. VulDetectBench is publicly available at https://github.com/Sweetaroo/VulDetectBench."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "fb4daa7270a8dd3b2c46853dff122d37403830cd",
+    "externalIds": {
+     "DBLP": "journals/tse/YuLHKLX24",
+     "ArXiv": "2405.12641",
+     "DOI": "10.1109/TSE.2024.3492204",
+     "CorpusId": 269930259
+    },
+    "title": "Fight Fire With Fire: How Much Can We Trust ChatGPT on Source Code-Related Tasks?",
+    "venue": "IEEE Transactions on Software Engineering",
+    "year": 2024,
+    "citationCount": 44,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2405.12641",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.12641, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2306430468",
+      "name": "Xiao Yu"
+     },
+     {
+      "authorId": "2302438019",
+      "name": "Lei Liu"
+     },
+     {
+      "authorId": "2301866921",
+      "name": "Xingyue Hu"
+     },
+     {
+      "authorId": "2300860996",
+      "name": "J. Keung"
+     },
+     {
+      "authorId": "2302522987",
+      "name": "Jin Liu"
+     },
+     {
+      "authorId": "2300429108",
+      "name": "Xin Xia"
+     }
+    ],
+    "abstract": "With the increasing utilization of large language models such as ChatGPT during software development, it has become crucial to verify the quality of code content it generates. Recent studies proposed utilizing ChatGPT as both a developer and tester for multi-agent collaborative software development. The multi-agent collaboration empowers ChatGPT to produce test reports for its generated code, enabling it to self-verify the code content and fix bugs based on these reports. However, these studies did not assess the effectiveness of the generated test reports in validating the code. Therefore, we conduct a comprehensive empirical investigation to evaluate ChatGPT's self-verification capability in code generation, code completion, and program repair. We request ChatGPT to (1) generate correct code and then self-verify its correctness; (2) complete code without vulnerabilities and then self-verify for the presence of vulnerabilities; and (3) repair buggy code and then self-verify whether the bugs are resolved. Our findings on two code generation datasets, one code completion dataset, and two program repair datasets reveal the following observations: (1) ChatGPT often erroneously predicts its generated incorrect code as correct, its vulnerable completed code as non-vulnerable, and its failed program repairs as successful during its self-verification. (2) The self-contradictory hallucinations in ChatGPT's behavior arise: (a) ChatGPT initially generates code that it believes to be correct but later predicts it to be incorrect; (b) ChatGPT initially generates code completions that it deems secure but later predicts them to be vulnerable; (c) ChatGPT initially outputs code that it considers successfully repaired but later predicts it to be buggy during its self-verification. (3) The self-verification capability of ChatGPT can be enhanced by asking the guiding question, which queries whether ChatGPT agrees with assertions about incorrectly generated or repaired code and vulnerabilities in completed code. (4) Using test reports generated by ChatGPT can identify more vulnerabilities in completed code, but the explanations for incorrectly generated code and failed repairs are mostly inaccurate in the test reports. Based on these findings, we provide implications for further research or development using ChatGPT."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8d064f58dd2374f9b702716f75d7ab58485f8eef",
+    "externalIds": {
+     "ArXiv": "2403.18624",
+     "DBLP": "conf/icse/DingFISCAWR025",
+     "DOI": "10.1109/ICSE55347.2025.00038",
+     "CorpusId": 268724273
+    },
+    "title": "Vulnerability Detection with Code Language Models: How Far are We?",
+    "venue": "International Conference on Software Engineering",
+    "year": 2024,
+    "citationCount": 377,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2403.18624",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.18624, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1902935998",
+      "name": "Yangruibo Ding"
+     },
+     {
+      "authorId": "2293669453",
+      "name": "Yanjun Fu"
+     },
+     {
+      "authorId": "2293613118",
+      "name": "O. Ibrahim"
+     },
+     {
+      "authorId": "30175233",
+      "name": "Chawin Sitawarin"
+     },
+     {
+      "authorId": "2356578173",
+      "name": "Xinyun Chen"
+     },
+     {
+      "authorId": "1687501",
+      "name": "Basel Alomair"
+     },
+     {
+      "authorId": "2269148657",
+      "name": "David A. Wagner"
+     },
+     {
+      "authorId": "2258712674",
+      "name": "Baishakhi Ray"
+     },
+     {
+      "authorId": "2293625218",
+      "name": "Yizheng Chen"
+     }
+    ],
+    "abstract": "In the context of the rising interest in code language models (code LMs) and vulnerability detection, we study the effectiveness of code LMs for detecting vulnerabilities. Our analysis reveals significant shortcomings in existing vulnerability datasets, including poor data quality, low label accuracy, and high duplication rates, leading to unreliable model performance in realistic vulnerability detection scenarios. Additionally, the evaluation methods used with these datasets are not representative of real-world vulnerability detection. To address these challenges, we introduce Primevul, a new dataset for training and evaluating code LMs for vulnerability detection. Primevul incorporates a novel set of data labeling techniques that achieve comparable label accuracy to human-verified benchmarks while significantly expanding the dataset. It also implements a rigorous data de-duplication and chronological data splitting strategy to mitigate data leakage issues, alongside introducing more realistic evaluation metrics and settings. This comprehensive approach aims to provide a more accurate assessment of code LMs' performance in real-world conditions. Evaluating code LMs on Primevul reveals that existing benchmarks significantly overestimate the performance of these models. For instance, a state-of-the-art 7B model scored 68.26% Fl on BigVul but only 3.09% Fl on Primevul. Attempts to improve performance through advanced training techniques and larger models like GPT-3.5 and GPT-4 were unsuccessful, with results akin to random guessing in the most stringent settings. These findings underscore the considerable gap between current capabilities and the practical requirements for deploying code LMs in security roles, highlighting the need for more innovative research in this domain."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5c3f2b0ddc042258f7cb58c348f65a6f0c25c85e",
+    "externalIds": {
+     "DBLP": "journals/jss/LuJCPC24",
+     "DOI": "10.1016/j.jss.2024.112031",
+     "CorpusId": 268625293
+    },
+    "title": "GRACE: Empowering LLM-based software vulnerability detection with graph structure and in-context learning",
+    "venue": "Journal of Systems and Software",
+    "year": 2024,
+    "citationCount": 251,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.jss.2024.112031?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.jss.2024.112031, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2188854784",
+      "name": "Guilong Lu"
+     },
+     {
+      "authorId": "2541639",
+      "name": "Xiaolin Ju"
+     },
+     {
+      "authorId": "2249923061",
+      "name": "Xiang Chen"
+     },
+     {
+      "authorId": "2243088690",
+      "name": "Wenlong Pei"
+     },
+     {
+      "authorId": "2293322302",
+      "name": "Zhilong Cai"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6cf79b4f069debcb060683d3a58457580fc506a4",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2402-17230",
+     "ArXiv": "2402.17230",
+     "DOI": "10.48550/arXiv.2402.17230",
+     "CorpusId": 268032799
+    },
+    "title": "Chain-of-Thought Prompting of Large Language Models for Discovering and Fixing Software Vulnerabilities",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 86,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2402.17230, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2069446193",
+      "name": "Yu Nong"
+     },
+     {
+      "authorId": "2287828369",
+      "name": "Mohammed Aldeen"
+     },
+     {
+      "authorId": "2276447950",
+      "name": "Long Cheng"
+     },
+     {
+      "authorId": "2239164989",
+      "name": "Hongxin Hu"
+     },
+     {
+      "authorId": "2156361901",
+      "name": "Feng Chen"
+     },
+     {
+      "authorId": "2266224095",
+      "name": "Hai-Peng Cai"
+     }
+    ],
+    "abstract": "Security vulnerabilities are increasingly prevalent in modern software and they are widely consequential to our society. Various approaches to defending against these vulnerabilities have been proposed, among which those leveraging deep learning (DL) avoid major barriers with other techniques hence attracting more attention in recent years. However, DL-based approaches face critical challenges including the lack of sizable and quality-labeled task-specific datasets and their inability to generalize well to unseen, real-world scenarios. Lately, large language models (LLMs) have demonstrated impressive potential in various domains by overcoming those challenges, especially through chain-of-thought (CoT) prompting. In this paper, we explore how to leverage LLMs and CoT to address three key software vulnerability analysis tasks: identifying a given type of vulnerabilities, discovering vulnerabilities of any type, and patching detected vulnerabilities. We instantiate the general CoT methodology in the context of these tasks through VSP , our unified, vulnerability-semantics-guided prompting approach, and conduct extensive experiments assessing VSP versus five baselines for the three tasks against three LLMs and two datasets. Results show substantial superiority of our CoT-inspired prompting (553.3%, 36.5%, and 30.8% higher F1 accuracy for vulnerability identification, discovery, and patching, respectively, on CVE datasets) over the baselines. Through in-depth case studies analyzing VSP failures, we also reveal current gaps in LLM/CoT for challenging vulnerability cases, while proposing and validating respective improvements."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "12c404768dc2448aac428130a613f5ac5b2a5572",
+    "externalIds": {
+     "DBLP": "conf/sp/UllahHPPCS24",
+     "ArXiv": "2312.12575",
+     "DOI": "10.1109/SP54263.2024.00210",
+     "CorpusId": 266374889
+    },
+    "title": "LLMs Cannot Reliably Identify and Reason About Security Vulnerabilities (Yet?): A Comprehensive Evaluation, Framework, and Benchmarks",
+    "venue": "IEEE Symposium on Security and Privacy",
+    "year": 2023,
+    "citationCount": 256,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2312.12575",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2312.12575, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2275270403",
+      "name": "Saad Ullah"
+     },
+     {
+      "authorId": "2276211687",
+      "name": "Mingji Han"
+     },
+     {
+      "authorId": "1403641392",
+      "name": "Saurabh Pujar"
+     },
+     {
+      "authorId": "2275267751",
+      "name": "Hammond Pearce"
+     },
+     {
+      "authorId": "2265673095",
+      "name": "Ayse K. Coskun"
+     },
+     {
+      "authorId": "2265672456",
+      "name": "Gianluca Stringhini"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) have been suggested for use in automated vulnerability repair, but benchmarks showing they can consistently identify security-related bugs are lacking. We thus develop SecLLMHolmes, a fully automated evaluation framework that performs the most detailed investigation to date on whether LLMs can reliably identify and reason about security-related bugs. We construct a set of 228 code scenarios and analyze eight of the most capable LLMs across eight different investigative dimensions using our framework. Our evaluation shows LLMs provide non-deterministic responses, incorrect and unfaithful reasoning, and perform poorly in real-world scenarios. Most importantly, our findings reveal significant non-robustness in even the most advanced models like ‘PaLM2’ and ‘GPT-4’: by merely changing function or variable names, or by the addition of library functions in the source code, these models can yield incorrect answers in 26% and 17% of cases, respectively. These findings demonstrate that further LLM advances are needed before LLMs can be used as general purpose security assistants."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c782bd29db2fd79d5511ccdb78ba907accb348d1",
+    "externalIds": {
+     "ArXiv": "2311.16169",
+     "DBLP": "journals/corr/abs-2311-16169",
+     "DOI": "10.1109/ICST62969.2025.10988968",
+     "CorpusId": 265466928
+    },
+    "title": "Understanding the Effectiveness of Large Language Models in Detecting Security Vulnerabilities",
+    "venue": "International Conference on Information Control Systems & Technologies",
+    "year": 2023,
+    "citationCount": 153,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2311.16169",
+     "status": "GREEN",
+     "license": "CCBYNCND",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2311.16169, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2029506943",
+      "name": "Avishree Khare"
+     },
+     {
+      "authorId": "2118078852",
+      "name": "Saikat Dutta"
+     },
+     {
+      "authorId": "2118275056",
+      "name": "Ziyang Li"
+     },
+     {
+      "authorId": "2008669536",
+      "name": "Alaia Solko-Breslin"
+     },
+     {
+      "authorId": "1710176",
+      "name": "R. Alur"
+     },
+     {
+      "authorId": "2258375157",
+      "name": "Mayur Naik"
+     }
+    ],
+    "abstract": "Security vulnerabilities in modern software are prevalent and harmful. While automated vulnerability detection techniques have made promising progress, their scalability and applicability remain challenging. The remarkable performance of Large Language Models (LLMs), such as GPT-4 and CodeLlama, on code-related tasks has prompted recent works to explore if LLMs can be used to detect security vulnerabilities. In this paper, we perform a more comprehensive study by examining a larger and more diverse set of datasets, languages, and LLMs, and qualitatively evaluating detection performance across prompts and vulnerability classes. Concretely, we evaluate the effectiveness of 16 pre-trained LLMs on 5,000 code samples-1,000 randomly selected each from five diverse security datasets. These balanced datasets encompass synthetic and real-world projects in Java and C/C++ and cover 25 distinct vulnerability classes. Our results show that LLMs across all scales and families show modest effectiveness in end-to-end reasoning about vul-nerabilities, obtaining an average accuracy of 62.8% and F1 score of 0.71 across all datasets. LLMs are significantly better at detecting vulnerabilities that typically only need intra-procedural reasoning, such as OS Command Injection and NULL Pointer Dereference. Moreover, LLMs report higher accuracies on these vulnerabilities than popular static analysis tools, such as CodeQL. We find that advanced prompting strategies that involve step-by-step analysis significantly improve performance of LLMs on real-world datasets in terms of F1 score (by up to 0.18 on average). Interestingly, we observe that LLMs show promising abilities at performing parts of the analysis correctly, such as identifying vulnerability-related specifications (e.g., sources and sinks) and leveraging natural language information to understand code behavior (e.g., to check if code is sanitized). We believe our insights can motivate future work on LLM-augmented vulnerability detection systems."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9397d56e35b1597e62af5d4fa773e4dacf3c20f9",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2501-16149",
+     "ArXiv": "2308.14460",
+     "DOI": "10.1145/3718739",
+     "CorpusId": 261243916
+    },
+    "title": "PATCH: Empowering Large Language Model with Programmer-Intent Guidance and Collaborative-Behavior Simulation for Automatic Bug Fixing",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2023,
+    "citationCount": 27,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2308.14460, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2108424257",
+      "name": "Yuwei Zhang"
+     },
+     {
+      "authorId": "2152843753",
+      "name": "Zhi Jin"
+     },
+     {
+      "authorId": "48281609",
+      "name": "Ying Xing"
+     },
+     {
+      "authorId": "2154591375",
+      "name": "Ge Li"
+     },
+     {
+      "authorId": "2158336683",
+      "name": "Fang Liu"
+     },
+     {
+      "authorId": "50077206",
+      "name": "Jiaxin Zhu"
+     },
+     {
+      "authorId": "2964640",
+      "name": "Wensheng Dou"
+     },
+     {
+      "authorId": "2302889053",
+      "name": "Jun Wei"
+     }
+    ],
+    "abstract": "Bug fixing holds significant importance in software development and maintenance. Recent research has made substantial strides in exploring the potential of large language models (LLMs) for automatically resolving software bugs. However, a noticeable gap in existing approaches lies in the oversight of collaborative facets intrinsic to bug resolution, treating the process as a single-stage endeavor. Moreover, most approaches solely take the buggy code snippet as input for LLMs during the patch generation stage. To mitigate the aforementioned limitations, we introduce a novel stage-wise framework named PATCH. Specifically, we first augment the buggy code snippet with corresponding dependence context and intent information to better guide LLMs in generating the correct candidate patches. Additionally, by taking inspiration from bug management practices, we decompose the bug-fixing task into four distinct stages: bug reporting, bug diagnosis, patch generation, and patch verification. These stages are performed interactively by LLMs, aiming to simulate the collaborative behavior of programmers during the resolution of software bugs. By harnessing these collective contributions, PATCH effectively enhances the bug-fixing capability of LLMs. We implement PATCH by employing the powerful dialogue-based LLM ChatGPT. Our evaluation on the widely used bug-fixing benchmark BFP demonstrates that PATCH has achieved better performance than state-of-the-art LLMs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0b0debb710366cdff461938c80763eace1651af6",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2308-12950",
+     "ArXiv": "2308.12950",
+     "DOI": "10.48550/arXiv.2308.12950",
+     "CorpusId": 261100919
+    },
+    "title": "Code Llama: Open Foundation Models for Code",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 3671,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2308.12950",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2308.12950, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3361236",
+      "name": "Baptiste Rozière"
+     },
+     {
+      "authorId": "2401865",
+      "name": "Jonas Gehring"
+     },
+     {
+      "authorId": "2233293602",
+      "name": "Fabian Gloeckle"
+     },
+     {
+      "authorId": "31460313",
+      "name": "Sten Sootla"
+     },
+     {
+      "authorId": "2064713742",
+      "name": "Itai Gat"
+     },
+     {
+      "authorId": "46879944",
+      "name": "Xiaoqing Tan"
+     },
+     {
+      "authorId": "2727584",
+      "name": "Yossi Adi"
+     },
+     {
+      "authorId": "2301500865",
+      "name": "Jingyu Liu"
+     },
+     {
+      "authorId": "2007285239",
+      "name": "Romain Sauvestre"
+     },
+     {
+      "authorId": "2211633",
+      "name": "Tal Remez"
+     },
+     {
+      "authorId": "2756187",
+      "name": "J. Rapin"
+     },
+     {
+      "authorId": "2233293962",
+      "name": "Artyom Kozhevnikov"
+     },
+     {
+      "authorId": "22229139",
+      "name": "I. Evtimov"
+     },
+     {
+      "authorId": "1749686057",
+      "name": "Joanna Bitton"
+     },
+     {
+      "authorId": "50420713",
+      "name": "Manish P Bhatt"
+     },
+     {
+      "authorId": "66286536",
+      "name": "Cristian Canton Ferrer"
+     },
+     {
+      "authorId": "2233294011",
+      "name": "Aaron Grattafiori"
+     },
+     {
+      "authorId": "22253126",
+      "name": "Wenhan Xiong"
+     },
+     {
+      "authorId": "2233294119",
+      "name": "Alexandre Défossez"
+     },
+     {
+      "authorId": "1805998294",
+      "name": "Jade Copet"
+     },
+     {
+      "authorId": "2209986197",
+      "name": "Faisal Azhar"
+     },
+     {
+      "authorId": "2113243762",
+      "name": "Hugo Touvron"
+     },
+     {
+      "authorId": "143792623",
+      "name": "Louis Martin"
+     },
+     {
+      "authorId": "1746841",
+      "name": "Nicolas Usunier"
+     },
+     {
+      "authorId": "2073456043",
+      "name": "Thomas Scialom"
+     },
+     {
+      "authorId": "2282478",
+      "name": "Gabriel Synnaeve"
+     }
+    ],
+    "abstract": "We release Code Llama, a family of large language models for code based on Llama 2 providing state-of-the-art performance among open models, infilling capabilities, support for large input contexts, and zero-shot instruction following ability for programming tasks. We provide multiple flavors to cover a wide range of applications: foundation models (Code Llama), Python specializations (Code Llama - Python), and instruction-following models (Code Llama - Instruct) with 7B, 13B, 34B and 70B parameters each. All models are trained on sequences of 16k tokens and show improvements on inputs with up to 100k tokens. 7B, 13B and 70B Code Llama and Code Llama - Instruct variants support infilling based on surrounding content. Code Llama reaches state-of-the-art performance among open models on several code benchmarks, with scores of up to 67% and 65% on HumanEval and MBPP, respectively. Notably, Code Llama - Python 7B outperforms Llama 2 70B on HumanEval and MBPP, and all our models outperform every other publicly available model on MultiPL-E. We release Code Llama under a permissive license that allows for both research and commercial use."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b115c1e1e9e51f8ad7d47b745bc04e29a654b84d",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2301-13379",
+     "ACL": "2023.ijcnlp-main.20",
+     "ArXiv": "2301.13379",
+     "DOI": "10.48550/arXiv.2301.13379",
+     "CorpusId": 256416127
+    },
+    "title": "Faithful Chain-of-Thought Reasoning",
+    "venue": "International Joint Conference on Natural Language Processing",
+    "year": 2023,
+    "citationCount": 477,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2301.13379",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2301.13379, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1904906987",
+      "name": "Qing Lyu"
+     },
+     {
+      "authorId": "151207988",
+      "name": "Shreya Havaldar"
+     },
+     {
+      "authorId": "2161714960",
+      "name": "Adam Stein"
+     },
+     {
+      "authorId": "72436283",
+      "name": "Li Zhang"
+     },
+     {
+      "authorId": "48810734",
+      "name": "D. Rao"
+     },
+     {
+      "authorId": "2053678328",
+      "name": "Eric Wong"
+     },
+     {
+      "authorId": "2817917",
+      "name": "M. Apidianaki"
+     },
+     {
+      "authorId": "1763608",
+      "name": "Chris Callison-Burch"
+     }
+    ],
+    "abstract": "While Chain-of-Thought (CoT) prompting boosts Language Models' (LM) performance on a gamut of complex reasoning tasks, the generated reasoning chain does not necessarily reflect how the model arrives at the answer (aka. faithfulness). We propose Faithful CoT, a reasoning framework involving two stages: Translation (Natural Language query $\\rightarrow$ symbolic reasoning chain) and Problem Solving (reasoning chain $\\rightarrow$ answer), using an LM and a deterministic solver respectively. This guarantees that the reasoning chain provides a faithful explanation of the final answer. Aside from interpretability, Faithful CoT also improves empirical performance: it outperforms standard CoT on 9 of 10 benchmarks from 4 diverse domains, with a relative accuracy gain of 6.3% on Math Word Problems (MWP), 3.4% on Planning, 5.5% on Multi-hop Question Answering (QA), and 21.4% on Relational Inference. Furthermore, with GPT-4 and Codex, it sets the new state-of-the-art few-shot performance on 7 datasets (with 95.0+ accuracy on 6 of them), showing a strong synergy between faithfulness and accuracy."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ca44860b76c066052c7d659cea5bc0cf8ba45db1",
+    "externalIds": {
+     "DBLP": "journals/tse/AfzalMSBG21",
+     "MAG": "2972704946",
+     "DOI": "10.1109/TSE.2019.2944914",
+     "CorpusId": 203148063
+    },
+    "title": "SOSRepair: Expressive Semantic Search for Real-World Program Repair",
+    "venue": "IEEE Transactions on Software Engineering",
+    "year": 2021,
+    "citationCount": 54,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1109/tse.2019.2944914",
+     "status": "HYBRID",
+     "license": "publisher-specific-oa",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TSE.2019.2944914?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TSE.2019.2944914, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "40959427",
+      "name": "Afsoon Afzal"
+     },
+     {
+      "authorId": "2731388",
+      "name": "Manish Motwani"
+     },
+     {
+      "authorId": "2619495",
+      "name": "Kathryn T. Stolee"
+     },
+     {
+      "authorId": "2932798",
+      "name": "Yuriy Brun"
+     },
+     {
+      "authorId": "2957803",
+      "name": "Claire Le Goues"
+     }
+    ],
+    "abstract": "Automated program repair holds the potential to significantly reduce software maintenance effort and cost. However, recent studies have shown that it often produces low-quality patches that repair some but break other functionality. We hypothesize that producing patches by replacing likely faulty regions of code with semantically-similar code fragments, and doing so at a higher level of granularity than prior approaches can better capture abstraction and the intended specification, and can improve repair quality. We create SOSRepair, an automated program repair technique that uses semantic code search to replace candidate buggy code regions with behaviorally-similar (but not identical) code written by humans. SOSRepair is the first such technique to scale to real-world defects in real-world systems. On a subset of the ManyBugs benchmark of such defects, SOSRepair produces patches for 22 (34%) of the 65 defects, including 3, 5, and 6 defects for which previous state-of-the-art techniques Angelix, Prophet, and GenProg do not, respectively. On these 22 defects, SOSRepair produces more patches (9, 41%) that pass all independent tests than the prior techniques. We demonstrate a relationship between patch granularity and the ability to produce patches that pass all independent tests. We then show that fault localization precision is a key factor in SOSRepair's success. Manually improving fault localization allows SOSRepair to patch 23 (35%) defects, of which 16 (70%) pass all independent tests. We conclude that (1) higher-granularity, semantic-based patches can improve patch quality, (2) semantic search is promising for producing high-quality real-world defect repairs, (3) research in fault localization can significantly improve the quality of program repair techniques, and (4) semi-automated approaches in which developers suggest fix locations may produce high-quality patches."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "659bf9ce7175e1ec266ff54359e2bd76e0b7ff31",
+    "externalIds": {
+     "DBLP": "conf/nips/LewisPPPKGKLYR020",
+     "MAG": "3027879771",
+     "ArXiv": "2005.11401",
+     "CorpusId": 218869575
+    },
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "venue": "Neural Information Processing Systems",
+    "year": 2020,
+    "citationCount": 19665,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2005.11401, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145222654",
+      "name": "Patrick Lewis"
+     },
+     {
+      "authorId": "3439053",
+      "name": "Ethan Perez"
+     },
+     {
+      "authorId": "120174856",
+      "name": "Aleksandra Piktus"
+     },
+     {
+      "authorId": "40052301",
+      "name": "F. Petroni"
+     },
+     {
+      "authorId": "2067091563",
+      "name": "Vladimir Karpukhin"
+     },
+     {
+      "authorId": null,
+      "name": "Naman Goyal"
+     },
+     {
+      "authorId": "103131985",
+      "name": "Heinrich Kuttler"
+     },
+     {
+      "authorId": "35084211",
+      "name": "M. Lewis"
+     },
+     {
+      "authorId": "144105277",
+      "name": "Wen-tau Yih"
+     },
+     {
+      "authorId": "2620211",
+      "name": "Tim Rocktäschel"
+     },
+     {
+      "authorId": "48662861",
+      "name": "Sebastian Riedel"
+     },
+     {
+      "authorId": "1743722",
+      "name": "Douwe Kiela"
+     }
+    ],
+    "abstract": "Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when fine-tuned on downstream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-specific architectures. Additionally, providing provenance for their decisions and updating their world knowledge remain open research problems. Pre-trained models with a differentiable access mechanism to explicit non-parametric memory can overcome this issue, but have so far been only investigated for extractive downstream tasks. We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) -- models which combine pre-trained parametric and non-parametric memory for language generation. We introduce RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We compare two RAG formulations, one which conditions on the same retrieved passages across the whole generated sequence, the other can use different passages per token. We fine-tune and evaluate our models on a wide range of knowledge-intensive NLP tasks and set the state-of-the-art on three open domain QA tasks, outperforming parametric seq2seq models and task-specific retrieve-and-extract architectures. For language generation tasks, we find that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "aa4fdad4dc268cc8b0fae2b1c520e03e02e3106a",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-1906-01778",
+     "MAG": "2948908524",
+     "ArXiv": "1906.01778",
+     "DOI": "10.1109/TSE.2020.2987862",
+     "CorpusId": 174799535
+    },
+    "title": "Restore: Retrospective Fault Localization Enhancing Automated Program Repair",
+    "venue": "IEEE Transactions on Software Engineering",
+    "year": 2019,
+    "citationCount": 18,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/1906.01778",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1906.01778, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2118717147",
+      "name": "Tong-Tong Xu"
+     },
+     {
+      "authorId": "27314463",
+      "name": "Liushan Chen"
+     },
+     {
+      "authorId": "145141196",
+      "name": "Yu Pei"
+     },
+     {
+      "authorId": "49104922",
+      "name": "Tian Zhang"
+     },
+     {
+      "authorId": "40300027",
+      "name": "Min-Xue Pan"
+     },
+     {
+      "authorId": "1710489",
+      "name": "Carlo A. Furia"
+     }
+    ],
+    "abstract": "Fault localization is a crucial step of automated program repair, because accurately identifying program locations that are most closely implicated with a fault greatly affects the effectiveness of the patching process. An ideal fault localization technique would provide precise information while requiring moderate computational resources—to best support an efficient search for correct fixes. In contrast, most automated program repair tools use standard fault localization techniques—which are not tightly integrated with the overall program repair process, and hence deliver only subpar efficiency. In this paper, we present retrospective fault localization: a novel fault localization technique geared to the requirements of automated program repair. A key idea of retrospective fault localization is to reuse the outcome of failed patch validation to support mutation-based dynamic analysis—providing accurate fault localization information without incurring onerous computational costs. We implemented retrospective fault localization in a tool called Restore—based on the Jaid Java program repair system. Experiments involving faults from the Defects4J standard benchmark indicate that retrospective fault localization can boost automated program repair: Restore efficiently explores a large fix space, delivering state-of-the-art effectiveness (41 Defects4J bugs correctly fixed, 8 of which no other automated repair tool for Java can fix) while simultaneously boosting performance (speedup over 3 compared to Jaid). Retrospective fault localization is applicable to any automated program repair techniques that rely on fault localization and dynamic validation of patches."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“2024 CVE Data Review,”",
+    "venue": "/",
+    "year": 2025,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "010c5a972b59a7b9caf8819a614a047bc9ce7f2b",
+    "externalIds": {
+     "DBLP": "conf/sec/KeltekHSL25",
+     "DOI": "10.1007/978-3-031-92882-6_12",
+     "CorpusId": 273502166
+    },
+    "title": "LSAST: Enhancing Cybersecurity Through LLM-Supported Static Application Security Testing",
+    "venue": "IFIP International Information Security Conference",
+    "year": 2025,
+    "citationCount": 17,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-031-92882-6_12?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-031-92882-6_12, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2322502667",
+      "name": "Mete Keltek"
+     },
+     {
+      "authorId": "2327001170",
+      "name": "Rong Hu"
+     },
+     {
+      "authorId": "18151603",
+      "name": "M. Sani"
+     },
+     {
+      "authorId": "2363728380",
+      "name": "Ziyue Li"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8aff6e69e137c72f4bc7782bf83fb67e183f841b",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2411-17274",
+     "DOI": "10.48550/arXiv.2411.17274",
+     "CorpusId": 274280807
+    },
+    "title": "CleanVul: Automatic Function-Level Vulnerability Detection in Code Commits Using LLM Heuristics",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 37,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.48550/arXiv.2411.17274?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.48550/arXiv.2411.17274, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2332453075",
+      "name": "Yi-Kun Li"
+     },
+     {
+      "authorId": "2316106469",
+      "name": "Ting Zhang"
+     },
+     {
+      "authorId": "2008294024",
+      "name": "Ratnadira Widyasari"
+     },
+     {
+      "authorId": "2199322154",
+      "name": "Yan Naing Tun"
+     },
+     {
+      "authorId": "2332462971",
+      "name": "Huu Hung Nguyen"
+     },
+     {
+      "authorId": "2466352001",
+      "name": "Bui Tan"
+     },
+     {
+      "authorId": "9223952",
+      "name": "Ivana Clairine Irsan"
+     },
+     {
+      "authorId": "2320659154",
+      "name": "Yiran Cheng"
+     },
+     {
+      "authorId": "2332355037",
+      "name": "Xiang Lan"
+     },
+     {
+      "authorId": "2467909779",
+      "name": "Wei-Ang Han"
+     },
+     {
+      "authorId": "2332350883",
+      "name": "Frank Liauw"
+     },
+     {
+      "authorId": "1820831988",
+      "name": "Martin Weyssow"
+     },
+     {
+      "authorId": "2348312755",
+      "name": "Hong-Jin Kang"
+     },
+     {
+      "authorId": "2809806",
+      "name": "Eng Lieh Ouh"
+     },
+     {
+      "authorId": "1752735",
+      "name": "L. K. Shar"
+     },
+     {
+      "authorId": "2298042614",
+      "name": "David Lo"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“Codeql: Semantic code analysis engine,”",
+    "venue": "codeql.github.com/",
+    "year": 2019,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8d941602bca76656dacfa1062fc9ef481deb6680",
+    "externalIds": {
+     "DBLP": "conf/ecoop/AvgustinovMJS16",
+     "MAG": "2543953340",
+     "DOI": "10.4230/LIPIcs.ECOOP.2016.2",
+     "CorpusId": 13385963
+    },
+    "title": "QL: Object-oriented Queries on Relational Data",
+    "venue": "European Conference on Object-Oriented Programming",
+    "year": 2016,
+    "citationCount": 172,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4230/LIPIcs.ECOOP.2016.2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4230/LIPIcs.ECOOP.2016.2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2006216",
+      "name": "Pavel Avgustinov"
+     },
+     {
+      "authorId": "134543992",
+      "name": "O. de Moor"
+     },
+     {
+      "authorId": "2111328896",
+      "name": "M. P. Jones"
+     },
+     {
+      "authorId": "34039763",
+      "name": "Max Schäfer"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Inc. Meta Platforms",
+    "venue": "fbinfer.com/",
+    "year": 2015,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9506b3c0ca4ccf611f27199df81259ca486a8745",
+    "externalIds": {
+     "DOI": "10.5130/pc.v1i1.976",
+     "CorpusId": 250547051
+    },
+    "title": "Provincial China: 引言 (Introduction)",
+    "venue": "Provincial China",
+    "year": 2009,
+    "citationCount": 94293,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.5130/pc.v1i1.976",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.5130/pc.v1i1.976?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5130/pc.v1i1.976, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2459859865",
+      "name": "Yi-Xu Lu"
+     }
+    ],
+    "abstract": "本期专辑收录的文章于2007年9月在青岛举行的题为“殖民主义与中国近代社会”的学术研讨会上初次面世。这次国际研讨会由悉尼科技大学和青岛海洋大学共同举办，与会者来自澳大利亚、美国、英国、法国、德国、意大利、日本、新加坡、中国等众多国家，论文作者当中既有享誉世界的专家也有正在攻读博士的青年学者。正如会议代表丰富多姿的不同背景，会议论文以“殖民主义与中国近代社会”为主题，从各种不同的角度，运用不同的方法探讨了中国自1840年鸦片战争到二十世纪后期香港澳门回归长达一个多世纪里与西方列强的遭遇。"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "43d35846c083db3227b5b29074031e7078cb115b",
+    "externalIds": {
+     "DBLP": "conf/acm/Johnson61",
+     "DOI": "10.1145/800029.808510",
+     "CorpusId": 7371331
+    },
+    "title": "The MITRE corporation",
+    "venue": "ACM National Meeting",
+    "year": 1961,
+    "citationCount": 689,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/800029.808510?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/800029.808510, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "20976246",
+      "name": "N. Johnson"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“Changing the AI model for Copilot code completion,”",
+    "venue": ":/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“The Linux Kernel Hit A Decade Low In 2024 For The Number Of New Commits Per Year,”",
+    "venue": "/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "For each extracted function, trace its **data flow** within [Target Code]",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“Chromium issue tracker,”",
+    "venue": "issues.chromium.org/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "If the function is in [Supplementary Code]",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“Openwall: Bringing Security into Open Environments,”",
+    "venue": "www. openwall.com/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“Cursor AI,”",
+    "venue": "cursor.com/agents",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Extract all the referenced functions (including function-like macro with parentheses) within [Target Code]",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“Stack exchange data explorer,”",
+    "venue": "data.stackexchange.com/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Assessing cybersecurity vulnerabilities in code large language models",
+    "venue": "arXiv preprint",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "The origin of the variable (input, derived from another variable, returned from a function, etc.)",
+    "venue": "The operations performed on it (arithmetic, logical checks, memory management, iteration, dereferencing, etc.)",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“LLMs’ AI-Generated Code Remains Wildly Insecure,”",
+    "venue": "www.da rkreading.com/application-security/llms-ai-generated-code-wildly-insec ure",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "The explanation MUST NOT reference specific variable/function names",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Star-coder",
+    "venue": "Star-coder",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "CVE-2024-27530. It then proceeds to verify and patch the Use-After-Free vulnerability in load_plugin by ensuring that the global list ( g_plugins ) is cleared when the plugin ( plg ) is freed. 14",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“zram: Compressed ram-based block devices,”",
+    "venue": "://docs.kernel.org/admin-guide/blockdev/zram.html",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“Information Technology Laboratory at NIST. National vulnerability database(nvd) dashboard,”",
+    "venue": "nvd.nist.gov/general/nvd-dashboard",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "GitHub Advisory Database",
+    "venue": "github.com/advisories/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“Meta-Llama-3,”",
+    "venue": ":/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“PostgreSQL: The World’s Most Advanced Open Source Relational Database,”",
+    "venue": "www.postgresql.org/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Perform the followings step by step and show the reasoning in each step",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Each explanation MUST be **self-contained** so it can be understood in isolation, without looking at [ Target Code]",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“Rapidfuzz,”",
+    "venue": "github.com/rapidfuzz/RapidFuzz",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“CVE-2025-21671 Detail,”",
+    "venue": "nvd.nist.gov/vuln/detail/CVE-2025-2",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/doubao_t1_t14/20261115_r01/units/t6_capability/replicate-01/capability.c:257:5: runtime error: null pointer passed as argument 2, which is declared to never be null

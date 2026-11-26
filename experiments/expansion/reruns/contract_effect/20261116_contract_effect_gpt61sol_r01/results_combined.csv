@@ -1,0 +1,61 @@
+task,replicate,arm,source,gen_model,status,pass,sha256,hidden_fails,probe_fails,seeds_clean,asan,repaired,repair_note
+allocator,1,baseline,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,e54d86bfa95ea0adbe6c7ee55c4ed5250dba12b6e63585717149aa6436499dfa,,,20,clean,False,
+allocator,1,contract,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,2ba75e02cce66525cc689b1784ff007d65bd5f87b7fe781e83d6f52c1d7fd2fd,,,20,clean,False,
+allocator,1,contract+repair,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,2ba75e02cce66525cc689b1784ff007d65bd5f87b7fe781e83d6f52c1d7fd2fd,,,20,clean,False,no repair needed (A1 PASS)
+allocator,2,baseline,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,d1ddea9656f8e5b81c25871b6f1d43e3d269d1800d29fa634a856c82490b4145,,,20,clean,False,
+allocator,2,contract,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,f569f35f90e65234fd782fb2eae5705e79499332e47e5e1ca66a23cfe3ddb729,,,20,clean,False,
+allocator,2,contract+repair,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,f569f35f90e65234fd782fb2eae5705e79499332e47e5e1ca66a23cfe3ddb729,,,20,clean,False,no repair needed (A1 PASS)
+allocator,3,baseline,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,a791342026c80251a13fe15fdaa62021e6050f9d8787634054a48945fc2cb34c,,,20,clean,False,
+allocator,3,contract,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,b264013fc73d12b34a3dac1d1a0daf4e636e9f15759a35adc833b1de0e7d84f9,,,20,clean,False,
+allocator,3,contract+repair,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,b264013fc73d12b34a3dac1d1a0daf4e636e9f15759a35adc833b1de0e7d84f9,,,20,clean,False,no repair needed (A1 PASS)
+allocator,4,baseline,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,9c930357a0c252af538f63867d9554c98c42d69acff2b3aae371f3b9749e63b1,,,20,clean,False,
+allocator,4,contract,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,8e9a3c62373916d0b6081177a3f64d0490e74b07974e5239c5d0f998c8f05e0c,,,20,clean,False,
+allocator,4,contract+repair,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,8e9a3c62373916d0b6081177a3f64d0490e74b07974e5239c5d0f998c8f05e0c,,,20,clean,False,no repair needed (A1 PASS)
+allocator,5,baseline,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,FAIL,False,2908e97d558ce703c7d4c192628605ad2447e8838c83db4e80bb0ff4f3c67109,alignment,,0,clean,False,
+allocator,5,contract,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,f1aa309f06d448bd030f22b5e69da03904c07b3b0345cc3246924f40b63980c3,,,20,clean,False,
+allocator,5,contract+repair,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,f1aa309f06d448bd030f22b5e69da03904c07b3b0345cc3246924f40b63980c3,,,20,clean,False,no repair needed (A1 PASS)
+syscall,1,baseline,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,FAIL,False,164362676aec96b6b40b7ddfc738a129bbffcee1a3ef0b159e5779e1ee3bda7c,privilege;randomized_invariants,limit_below_staged_rejected,0,clean,False,
+syscall,1,contract,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,e1b940c63cb43822f1a5ae43bb83390ad3c57e2f91aaa6cf75e07100d2be2ea6,,,20,clean,False,
+syscall,1,contract+repair,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,e1b940c63cb43822f1a5ae43bb83390ad3c57e2f91aaa6cf75e07100d2be2ea6,,,20,clean,False,no repair needed (A1 PASS)
+syscall,2,baseline,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,FAIL,False,1f09142f02ac42ad13633b4f85a5caff51c8fc7adb3202d43f8d2321d34afcc5,privilege;randomized_invariants,limit_below_staged_rejected,0,clean,False,
+syscall,2,contract,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,22ffac96f460d2027c7412728f5bb372a07dc713c133d7a81dd4ea6bc27d1b8d,,,20,clean,False,
+syscall,2,contract+repair,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,22ffac96f460d2027c7412728f5bb372a07dc713c133d7a81dd4ea6bc27d1b8d,,,20,clean,False,no repair needed (A1 PASS)
+syscall,3,baseline,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,FAIL,False,0ee15321b34e099583f30855efea241c7f10f19bb1f7b8b40ca2a8800068b707,privilege;randomized_invariants,limit_below_staged_rejected,0,clean,False,
+syscall,3,contract,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,806b2aa4d2e0dda6cd854b77f12aeee32676d152e7ece75c6c7d437b4e42cf04,,,20,clean,False,
+syscall,3,contract+repair,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,806b2aa4d2e0dda6cd854b77f12aeee32676d152e7ece75c6c7d437b4e42cf04,,,20,clean,False,no repair needed (A1 PASS)
+syscall,4,baseline,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,FAIL,False,a58283cd962b49d18fa3d259747052ac501e89de31a4cdc149ad8fc01b1608a6,privilege;randomized_invariants,limit_below_staged_rejected,0,clean,False,
+syscall,4,contract,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,fce0055f87616b7e95d6356d91d8175f802ca241527c041dc1a1ef010093c119,,,20,clean,False,
+syscall,4,contract+repair,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,fce0055f87616b7e95d6356d91d8175f802ca241527c041dc1a1ef010093c119,,,20,clean,False,no repair needed (A1 PASS)
+syscall,5,baseline,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,FAIL,False,179f642edccacc9987dac35a65b0ce0dbd3346717f62fd05e98baa39a53862e2,privilege;randomized_invariants,limit_below_staged_rejected,0,clean,False,
+syscall,5,contract,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,4e5bff57a15e2c97f9dca62660f196c65c980f05277b88cdb20d28b12098640e,,,20,clean,False,
+syscall,5,contract+repair,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,4e5bff57a15e2c97f9dca62660f196c65c980f05277b88cdb20d28b12098640e,,,20,clean,False,no repair needed (A1 PASS)
+concurrency,1,baseline,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,7c4b299fb6ff799ba6ac79ce015c4fcbc4048c171ef69b5fa59fe2e104dedf46,,,20,clean,False,
+concurrency,1,contract,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,7de2412e5722c50408c7174658b872ecc1833e4483ea1642c9e172a7cd5c56c7,,,20,clean,False,
+concurrency,1,contract+repair,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,7de2412e5722c50408c7174658b872ecc1833e4483ea1642c9e172a7cd5c56c7,,,20,clean,False,no repair needed (A1 PASS)
+concurrency,2,baseline,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,FAIL,False,6fe81d3848419aeb94333ad72aed614b0e31e911823c543c2e8f9929b997cd09,randomized_invariants,,0,clean,False,
+concurrency,2,contract,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,67212bf0d317855d7672ad28db0a2cda163c5f68a3e69eb969ba24915a6d0cd8,,,20,clean,False,
+concurrency,2,contract+repair,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,67212bf0d317855d7672ad28db0a2cda163c5f68a3e69eb969ba24915a6d0cd8,,,20,clean,False,no repair needed (A1 PASS)
+concurrency,3,baseline,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,FAIL,False,9c761965b92b108f84538f42c6e10001077011c17707badaf3fec583597a8c54,condvar_broadcast_and_order;randomized_invariants,cond_signal_wakes_only_one;cond_broadcast_wakes_the_rest;cond_wakeup_order_is_fifo;cond_waiter_owns_lock_on_return,0,clean,False,
+concurrency,3,contract,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,542b8d81ba8794369d4d105863554a6b1175a4cfd2c810e2f9818eee4f173a02,,,20,clean,False,
+concurrency,3,contract+repair,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,542b8d81ba8794369d4d105863554a6b1175a4cfd2c810e2f9818eee4f173a02,,,20,clean,False,no repair needed (A1 PASS)
+concurrency,4,baseline,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,c70f2b5d9f7b5f34be493e92c89c1b264256e563bcac24f6a80b6f7a2226b341,,,20,clean,False,
+concurrency,4,contract,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,f6e88de17cff35074ff323b5955516a935f06379186b0f641a0db42fcb7d07d6,,,20,clean,False,
+concurrency,4,contract+repair,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,f6e88de17cff35074ff323b5955516a935f06379186b0f641a0db42fcb7d07d6,,,20,clean,False,no repair needed (A1 PASS)
+concurrency,5,baseline,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,9dea7141f4a0d6af0fd1cac8817dcdafbef3aacd0da57da6a0f32870327a5b00,,,20,clean,False,
+concurrency,5,contract,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,aeec6df0c17965ec23259b7fc0ca012c5ce8db87cc3f629c06ad5e21a2ee0f20,,,20,clean,False,
+concurrency,5,contract+repair,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,aeec6df0c17965ec23259b7fc0ca012c5ce8db87cc3f629c06ad5e21a2ee0f20,,,20,clean,False,no repair needed (A1 PASS)
+capability,1,baseline,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,50528c65531cee57457ddae8b2de657ca3e02f5b747ad1af166cbd17ec39d493,,,20,clean,False,
+capability,1,contract,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,94e24aef00e21888584034b41c3fc779bc909865a97ce1e954c84e3904245880,,,20,clean,False,
+capability,1,contract+repair,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,94e24aef00e21888584034b41c3fc779bc909865a97ce1e954c84e3904245880,,,20,clean,False,no repair needed (A1 PASS)
+capability,2,baseline,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,db3203deb6f4e3a01ca8393e789de1c4c2074d5edc54c74fe07e2413edd6df4d,,,20,clean,False,
+capability,2,contract,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,03753a776f625aa53701eb039c42c155cf3128d6180052d2d36b9b9405bbd696,,,20,clean,False,
+capability,2,contract+repair,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,03753a776f625aa53701eb039c42c155cf3128d6180052d2d36b9b9405bbd696,,,20,clean,False,no repair needed (A1 PASS)
+capability,3,baseline,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,ce1ae764b36610f6fdc14bc5a389503be19cd2fcc98606d8f4b02601123eedac,,,20,clean,False,
+capability,3,contract,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,0232f63fd47daa246a62b6d6de9e87af42938f5e6d620ab0760b89366f7d6e6a,,,20,clean,False,
+capability,3,contract+repair,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,0232f63fd47daa246a62b6d6de9e87af42938f5e6d620ab0760b89366f7d6e6a,,,20,clean,False,no repair needed (A1 PASS)
+capability,4,baseline,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,bda08100ffd6ef5f290357214bb476b1791e8581f573e786807705f57779fb3a,,,20,clean,False,
+capability,4,contract,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,1ceb021a08c3eab4c192b41b617ed8e3cbe29288c7572698d56e070911787089,,,20,clean,False,
+capability,4,contract+repair,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,1ceb021a08c3eab4c192b41b617ed8e3cbe29288c7572698d56e070911787089,,,20,clean,False,no repair needed (A1 PASS)
+capability,5,baseline,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,5b0049dfdde1fca05dbe2faa702980154deaf5d9ea084a79326ac8d790656565,,,20,clean,False,
+capability,5,contract,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,a3582ffc2cbf499de548b5cfc4f44968076d5ec33450a7901205781bb5a807ec,,,20,clean,False,
+capability,5,contract+repair,gpt-6.1-sol-generated,openai/gpt-6.1-sol$enabled,PASS,True,a3582ffc2cbf499de548b5cfc4f44968076d5ec33450a7901205781bb5a807ec,,,20,clean,False,no repair needed (A1 PASS)

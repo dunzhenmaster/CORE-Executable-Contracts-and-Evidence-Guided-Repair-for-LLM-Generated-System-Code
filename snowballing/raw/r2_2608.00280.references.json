@@ -1,0 +1,4732 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.00280, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "Benchmarking LLMs on File System Design and Implementation",
+  "authors": [
+   {
+    "authorId": "2114921342",
+    "name": "Yu Xue"
+   },
+   {
+    "authorId": "1605885812",
+    "name": "Dai-Xuan Li"
+   },
+   {
+    "authorId": "2154937884",
+    "name": "Jian Huang"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "5c9a4efad56872f571e3c72d1552efd65781d191",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2603-02297",
+     "ArXiv": "2603.02297",
+     "DOI": "10.48550/arXiv.2603.02297",
+     "CorpusId": 286229287
+    },
+    "title": "ZeroDayBench: Evaluating LLM Agents on Unseen Zero-Day Vulnerabilities for Cyberdefense",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 7,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.02297, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2074847836",
+      "name": "Nancy Lau"
+     },
+     {
+      "authorId": "4455013",
+      "name": "L. Sloot"
+     },
+     {
+      "authorId": "2400213026",
+      "name": "Jyoutir Raj"
+     },
+     {
+      "authorId": "2421690007",
+      "name": "Giuseppe Marco Boscardin"
+     },
+     {
+      "authorId": "50242082",
+      "name": "Evan Harris"
+     },
+     {
+      "authorId": "2326993459",
+      "name": "Dylan Bowman"
+     },
+     {
+      "authorId": "2421690066",
+      "name": "Mario Brajkovski"
+     },
+     {
+      "authorId": "1577982000",
+      "name": "J. Chawla"
+     },
+     {
+      "authorId": "2321049267",
+      "name": "Dan Zhao"
+     }
+    ],
+    "abstract": "Large language models (LLMs) are increasingly being deployed as software engineering agents that autonomously contribute to repositories. A major benefit these agents present is their ability to find and patch security vulnerabilities in the codebases they oversee. To estimate the capability of agents in this domain, we introduce ZeroDayBench, a benchmark where LLM agents find and patch 22 novel critical vulnerabilities in open-source codebases. We focus our efforts on three popular frontier agentic LLMs: GPT-5.2, Claude Sonnet 4.5, and Grok 4.1. We find that frontier LLMs are not yet capable of autonomously solving our tasks and observe some behavioral patterns that suggest how these models can be improved in the domain of proactive cyberdefense."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f51a3b5eb5376012fbc13a191a22a5476ec9cc60",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2512-13047",
+     "ArXiv": "2512.13047",
+     "DOI": "10.48550/arXiv.2512.13047",
+     "CorpusId": 283896635
+    },
+    "title": "Sharpen the Spec, Cut the Code: A Case for Generative File System with SYSSPEC",
+    "venue": "USENIX Conference on File and Storage Technologies",
+    "year": 2025,
+    "citationCount": 10,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2512.13047, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2145518054",
+      "name": "Qing-Yuan Liu"
+     },
+     {
+      "authorId": "2311498837",
+      "name": "Mo Zou"
+     },
+     {
+      "authorId": "71777930",
+      "name": "Heng Zhang"
+     },
+     {
+      "authorId": "2065275439",
+      "name": "Dong Du"
+     },
+     {
+      "authorId": "1708437",
+      "name": "Yu-Bin Xia"
+     },
+     {
+      "authorId": "2285722270",
+      "name": "Hai-Bo Chen"
+     }
+    ],
+    "abstract": "File systems are critical OS components that require constant evolution to support new hardware and emerging application needs. However, the traditional paradigm of developing features, fixing bugs, and maintaining the system incurs significant overhead, especially as systems grow in complexity. This paper proposes a new paradigm, generative file systems, which leverages Large Language Models (LLMs) to generate and evolve a file system from prompts, effectively addressing the need for robust evolution. Despite the widespread success of LLMs in code generation, attempts to create a functional file system have thus far been unsuccessful, mainly due to the ambiguity of natural language prompts. This paper introduces SYSSPEC, a framework for developing generative file systems. Its key insight is to replace ambiguous natural language with principles adapted from formal methods. Instead of imprecise prompts, SYSSPEC employs a multi-part specification that accurately describes a file system's functionality, modularity, and concurrency. The specification acts as an unambiguous blueprint, guiding LLMs to generate expected code flexibly. To manage evolution, we develop a DAG-structured patch that operates on the specification itself, enabling new features to be added without violating existing invariants. Moreover, the SYSSPEC toolchain features a set of LLM-based agents with mechanisms to mitigate hallucination during construction and evolution. We demonstrate our approach by generating SPECFS, a concurrent file system. SPECFS demonstrates equivalent level of correctness to that of a manually-coded baseline across hundreds of regression tests. We further confirm its evolvability by seamlessly integrating 10 real-world features from Ext4. Our work shows that a specification-guided approach makes generating and evolving complex systems not only feasible but also highly effective."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6f24ecfb6232d6d239db8fa2f55dc71fcd6bfbda",
+    "externalIds": {
+     "ArXiv": "2511.15757",
+     "DBLP": "journals/corr/abs-2511-15757",
+     "DOI": "10.48550/arXiv.2511.15757",
+     "CorpusId": 283109848
+    },
+    "title": "Rethinking Kernel Program Repair: Benchmarking and Enhancing LLMs with RGym",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.15757, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2393207944",
+      "name": "Kareem Shehada"
+     },
+     {
+      "authorId": "2382921024",
+      "name": "Yifan Wu"
+     },
+     {
+      "authorId": "2396441299",
+      "name": "Wyatt D. Feng"
+     },
+     {
+      "authorId": "2393205310",
+      "name": "Adithya Iyer"
+     },
+     {
+      "authorId": "2393205254",
+      "name": "Gryphon Kumfert"
+     },
+     {
+      "authorId": "2363554104",
+      "name": "Yangruibo Ding"
+     },
+     {
+      "authorId": "2238579255",
+      "name": "Zhi-Yun Qian"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) have revolutionized automated program repair (APR) but current benchmarks like SWE-Bench predominantly focus on userspace applications and overlook the complexities of kernel-space debugging and repair. The Linux kernel poses unique challenges due to its monolithic structure, concurrency, and low-level hardware interactions. Prior efforts such as KGym and CrashFixer have highlighted the difficulty of APR in this domain, reporting low success rates or relying on costly and complex pipelines and pricey cloud infrastructure. In this work, we introduce RGym, a lightweight, platform-agnostic APR evaluation framework for the Linux kernel designed to operate on local commodity hardware. Built on RGym, we propose a simple yet effective APR pipeline leveraging specialized localization techniques (e.g., call stacks and blamed commits) to overcome the unrealistic usage of oracles in KGym. We test on a filtered and verified dataset of 143 bugs. Our method achieves up to a 43.36% pass rate with GPT-5 Thinking while maintaining a cost of under $0.20 per bug. We further conduct an ablation study to analyze contributions from our proposed localization strategy, prompt structure, and model choice, and demonstrate that feedback-based retries can significantly enhance success rates."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "82f1fea8eef3d73a2cc538e1e9936939e383e684",
+    "externalIds": {
+     "ArXiv": "2508.05970",
+     "DBLP": "journals/corr/abs-2508-05970",
+     "DOI": "10.48550/arXiv.2508.05970",
+     "CorpusId": 280561204
+    },
+    "title": "Impact-driven Context Filtering For Cross-file Code Completion",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 7,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2508.05970, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1527104527",
+      "name": "Yanzhou Li"
+     },
+     {
+      "authorId": "13877308",
+      "name": "Shang-Qing Liu"
+     },
+     {
+      "authorId": "2118441210",
+      "name": "Kangjie Chen"
+     },
+     {
+      "authorId": "2146331573",
+      "name": "Tian-Wei Zhang"
+     },
+     {
+      "authorId": "2375347956",
+      "name": "Yang Liu"
+     }
+    ],
+    "abstract": "Retrieval-augmented generation (RAG) has recently demonstrated considerable potential for repository-level code completion, as it integrates cross-file knowledge with in-file preceding code to provide comprehensive contexts for generation. To better understand the contribution of the retrieved cross-file contexts, we introduce a likelihood-based metric to evaluate the impact of each retrieved code chunk on the completion. Our analysis reveals that, despite retrieving numerous chunks, only a small subset positively contributes to the completion, while some chunks even degrade performance. To address this issue, we leverage this metric to construct a repository-level dataset where each retrieved chunk is labeled as positive, neutral, or negative based on its relevance to the target completion. We then propose an adaptive retrieval context filtering framework, CODEFILTER, trained on this dataset to mitigate the harmful effects of negative retrieved contexts in code completion. Extensive evaluation on the RepoEval and CrossCodeLongEval benchmarks demonstrates that CODEFILTER consistently improves completion accuracy compared to approaches without filtering operations across various tasks. Additionally, CODEFILTER significantly reduces the length of the input prompt, enhancing computational efficiency while exhibiting strong generalizability across different models. These results underscore the potential of CODEFILTER to enhance the accuracy, efficiency, and attributability of repository-level code completion."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8d9181a8519ef758e398ee1741d3f523e045fc46",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2504-20964",
+     "ArXiv": "2504.20964",
+     "DOI": "10.48550/arXiv.2504.20964",
+     "CorpusId": 278171053
+    },
+    "title": "OSVBench: Benchmarking LLMs on Specification Generation Tasks for Operating System Verification",
+    "venue": "AAAI Conference on Artificial Intelligence",
+    "year": 2025,
+    "citationCount": 14,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.20964, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2358236250",
+      "name": "Shangyu Li"
+     },
+     {
+      "authorId": "2358096188",
+      "name": "Juyong Jiang"
+     },
+     {
+      "authorId": "2362540914",
+      "name": "Tiancheng Zhao"
+     },
+     {
+      "authorId": "2305041631",
+      "name": "Jiasi Shen"
+     }
+    ],
+    "abstract": "We introduce OSVBench, a new benchmark for evaluating Large Language Models (LLMs) on the task of generating complete formal specifications for verifying the functional correctness of operating system kernels. This benchmark is built upon a real-world operating system kernel, Hyperkernel, and consists of 245 complex specification generation tasks in total, each of which is a long-context task of about 20k-30k tokens. The benchmark formulates the specification generation task as a program synthesis problem confined to a domain for specifying states and transitions. This formulation is provided to LLMs through a programming model. The LLMs must be able to understand the programming model and verification assumptions before delineating the correct search space for syntax and semantics and generating formal specifications. Guided by the operating system's high-level functional description, the LLMs are asked to generate a specification that fully describes all correct states and transitions for a potentially buggy code implementation of the operating system. Experimental results with 12 state-of-the-art LLMs indicate limited performance of existing LLMs on the specification generation task for operating system verification. Significant disparities in their performance highlight differences in their ability to handle long-context code generation tasks."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "695f334494f305d2ff57f2d584c27cdcaa4012ff",
+    "externalIds": {
+     "ArXiv": "2503.20589",
+     "DBLP": "journals/corr/abs-2503-20589",
+     "DOI": "10.1145/3744916.3773224",
+     "CorpusId": 277321530
+    },
+    "title": "What to Retrieve for Effective Retrieval-Augmented Code Generation? An Empirical Study and Beyond",
+    "venue": "Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering",
+    "year": 2025,
+    "citationCount": 37,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3744916.3773224",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.20589, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "47076151",
+      "name": "Wenchao Gu"
+     },
+     {
+      "authorId": "2394123695",
+      "name": "Jun-Tao Chen"
+     },
+     {
+      "authorId": "2239164852",
+      "name": "Yan-Lin Wang"
+     },
+     {
+      "authorId": "2309788418",
+      "name": "Tian-Yue Jiang"
+     },
+     {
+      "authorId": "2479341783",
+      "name": "Xing-Ze Li"
+     },
+     {
+      "authorId": "2309320008",
+      "name": "Ming-Wei Liu"
+     },
+     {
+      "authorId": "2304137483",
+      "name": "Xi-Lin Liu"
+     },
+     {
+      "authorId": "2305694096",
+      "name": "Yu-Chi Ma"
+     },
+     {
+      "authorId": "2267902535",
+      "name": "Zi-Bin Zheng"
+     }
+    ],
+    "abstract": "Repository-level code generation remains challenging due to complex code dependencies and the limitations of large language models (LLMs) in processing long contexts. While retrieval-augmented generation (RAG) frameworks are widely adopted, the effectiveness of different retrieved information sources—contextual code, APIs, and similar snippets—has not been rigorously analyzed. Through an empirical study on two benchmarks, we demonstrate that in-context code and potential API information significantly enhance LLM performance, whereas retrieved similar code often introduces noise, degrading results by up to 15%. Based on the preliminary results, we propose AllianceCoder, a novel context-integrated method that employs chain-of-thought prompting to decompose user queries into implementation steps and retrieves APIs via semantic description matching. Through extensive experiments on public datasets, AllianceCoder achieves state-of-the-art performance, improving Pass@1 by up to 20% over existing approaches."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a5524d085ac586d531021dcb1ec156eaf942b109",
+    "externalIds": {
+     "PubMedCentral": "12851929",
+     "ArXiv": "2501.14249",
+     "DBLP": "journals/corr/abs-2501-14249",
+     "DOI": "10.1038/s41586-025-09962-4",
+     "CorpusId": 275906652,
+     "PubMed": "41606155"
+    },
+    "title": "A benchmark of expert-level academic questions to assess AI capabilities",
+    "venue": "Nature",
+    "year": 2025,
+    "citationCount": 422,
+    "openAccessPdf": {
+     "url": "https://www.nature.com/articles/s41586-025-09962-4.pdf",
+     "status": "HYBRID",
+     "license": "CCBYNCND",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2501.14249, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2342275515",
+      "name": "Long Phan"
+     },
+     {
+      "authorId": "2290013056",
+      "name": "Alice Gatti"
+     },
+     {
+      "authorId": "2321169632",
+      "name": "Ziwen Han"
+     },
+     {
+      "authorId": "2214183912",
+      "name": "Nathaniel Li"
+     },
+     {
+      "authorId": "2342354317",
+      "name": "Josephina Hu"
+     },
+     {
+      "authorId": "2243133642",
+      "name": "Hugh Zhang"
+     },
+     {
+      "authorId": "2377839200",
+      "name": "Chen Bo Calvin Zhang"
+     },
+     {
+      "authorId": "2497599926",
+      "name": "Sean Shi"
+     },
+     {
+      "authorId": "2342397672",
+      "name": "Michael Choi"
+     },
+     {
+      "authorId": "2342277137",
+      "name": "Anirudh Agrawal"
+     },
+     {
+      "authorId": "2342275491",
+      "name": "Arnav Chopra"
+     },
+     {
+      "authorId": "2290010101",
+      "name": "Adam Khoja"
+     },
+     {
+      "authorId": "2253397384",
+      "name": "Richard Ren"
+     },
+     {
+      "authorId": "2342277022",
+      "name": "Ryan Kim"
+     },
+     {
+      "authorId": "2258553730",
+      "name": "Jason Hausenloy"
+     },
+     {
+      "authorId": "2253742723",
+      "name": "Oliver Zhang"
+     },
+     {
+      "authorId": "16787428",
+      "name": "Mantas Mazeika"
+     },
+     {
+      "authorId": "145839231",
+      "name": "Daron Anderson"
+     },
+     {
+      "authorId": "2342357142",
+      "name": "Tung Nguyen"
+     },
+     {
+      "authorId": "2288454956",
+      "name": "Imad Ali Shah"
+     },
+     {
+      "authorId": "2342275909",
+      "name": "Mobeen Mahmood"
+     },
+     {
+      "authorId": "2342277754",
+      "name": "Fiona Feng"
+     },
+     {
+      "authorId": "152913678",
+      "name": "Steven Y. Feng"
+     },
+     {
+      "authorId": "2342621791",
+      "name": "Haoran Zhao"
+     },
+     {
+      "authorId": "2342347003",
+      "name": "Michael Yu"
+     },
+     {
+      "authorId": "3375999",
+      "name": "Varun Prashant Gangal"
+     },
+     {
+      "authorId": "2342277135",
+      "name": "Chelsea Zou"
+     },
+     {
+      "authorId": "2342361580",
+      "name": "Zihan Wang"
+     },
+     {
+      "authorId": "2342353915",
+      "name": "Jessica Wang"
+     },
+     {
+      "authorId": "2397616363",
+      "name": "Pawan Kumar"
+     },
+     {
+      "authorId": "2266613407",
+      "name": "O. Pokutnyi"
+     },
+     {
+      "authorId": "2779279",
+      "name": "Robert Gerbicz"
+     },
+     {
+      "authorId": "2342275618",
+      "name": "S. Popov"
+     },
+     {
+      "authorId": "2342276736",
+      "name": "John-Clark Levin"
+     },
+     {
+      "authorId": "2259032930",
+      "name": "Mstyslav Kazakov"
+     },
+     {
+      "authorId": "2322095886",
+      "name": "Johannes Schmitt"
+     },
+     {
+      "authorId": "74441972",
+      "name": "Geoff Galgon"
+     },
+     {
+      "authorId": "2342397140",
+      "name": "Á. Sánchez"
+     },
+     {
+      "authorId": "2342805390",
+      "name": "Yongki Lee"
+     },
+     {
+      "authorId": "2293313677",
+      "name": "Will Yeadon"
+     },
+     {
+      "authorId": "2237976868",
+      "name": "Scott C. Sauers"
+     },
+     {
+      "authorId": "2322096564",
+      "name": "Marc Roth"
+     },
+     {
+      "authorId": "3637048",
+      "name": "C. Agu"
+     },
+     {
+      "authorId": "2342276289",
+      "name": "Søren Riis"
+     },
+     {
+      "authorId": "2407281443",
+      "name": "Fabian Giska"
+     },
+     {
+      "authorId": "1512255229",
+      "name": "Saiteja Utpala"
+     },
+     {
+      "authorId": "2342276281",
+      "name": "Zachary Giboney"
+     },
+     {
+      "authorId": "35179535",
+      "name": "G. M. Goshu"
+     },
+     {
+      "authorId": "2346202127",
+      "name": "J. Xavier"
+     },
+     {
+      "authorId": "2342275077",
+      "name": "Sarah-Jane Crowson"
+     },
+     {
+      "authorId": "87481058",
+      "name": "M. Naiya"
+     },
+     {
+      "authorId": "2342275463",
+      "name": "Noah Burns"
+     },
+     {
+      "authorId": "2342276618",
+      "name": "Lennart Finke"
+     },
+     {
+      "authorId": "2329894332",
+      "name": "Ze-Rui Cheng"
+     },
+     {
+      "authorId": "2342282814",
+      "name": "Hyunwoo Park"
+     },
+     {
+      "authorId": "2312211777",
+      "name": "Francesco Fournier-Facio"
+     },
+     {
+      "authorId": "9910766",
+      "name": "John B. Wydallis"
+     },
+     {
+      "authorId": "3430526",
+      "name": "M. Nandor"
+     },
+     {
+      "authorId": "2342396030",
+      "name": "Ankit Singh"
+     },
+     {
+      "authorId": "2144884664",
+      "name": "Tim Gehrunger"
+     },
+     {
+      "authorId": "2343042455",
+      "name": "Jiaqi Cai"
+     },
+     {
+      "authorId": "2342276607",
+      "name": "Ben McCarty"
+     },
+     {
+      "authorId": "2162713820",
+      "name": "D. Duclosel"
+     },
+     {
+      "authorId": "2342275777",
+      "name": "Jungbae Nam"
+     },
+     {
+      "authorId": "10121005",
+      "name": "Jennifer A. Zampese"
+     },
+     {
+      "authorId": "2342276405",
+      "name": "R. Hoerr"
+     },
+     {
+      "authorId": "145891255",
+      "name": "Aras Bacho"
+     },
+     {
+      "authorId": "2342276324",
+      "name": "Gautier Abou Loume"
+     },
+     {
+      "authorId": "2457315227",
+      "name": "Abdallah Galal"
+     },
+     {
+      "authorId": "2342522846",
+      "name": "Hangrui Cao"
+     },
+     {
+      "authorId": "2310816808",
+      "name": "Alexis C Garretson"
+     },
+     {
+      "authorId": "2311890249",
+      "name": "Damien Sileo"
+     },
+     {
+      "authorId": "2329632014",
+      "name": "Qiuyu Ren"
+     },
+     {
+      "authorId": "46179495",
+      "name": "Doru Cojoc"
+     },
+     {
+      "authorId": "2138312318",
+      "name": "P. Arkhipov"
+     },
+     {
+      "authorId": "2342275818",
+      "name": "U. Qazi"
+     },
+     {
+      "authorId": "2342436292",
+      "name": "Lianghui Li"
+     },
+     {
+      "authorId": "2247588788",
+      "name": "S. Motwani"
+     },
+     {
+      "authorId": "2307080504",
+      "name": "C. S. de Witt"
+     },
+     {
+      "authorId": "2342278249",
+      "name": "Edwin Taylor"
+     },
+     {
+      "authorId": "2342276305",
+      "name": "Johannes Veith"
+     },
+     {
+      "authorId": "2342276303",
+      "name": "Eric Singer"
+     },
+     {
+      "authorId": "32757853",
+      "name": "Taylor D. Hartman"
+     },
+     {
+      "authorId": "2586050",
+      "name": "P. Rissone"
+     },
+     {
+      "authorId": "2343787922",
+      "name": "Jaehyeok Jin"
+     },
+     {
+      "authorId": "2342360591",
+      "name": "J. Shi"
+     },
+     {
+      "authorId": "2240006",
+      "name": "Chris G. Willcocks"
+     },
+     {
+      "authorId": "2267060621",
+      "name": "Joshua Robinson"
+     },
+     {
+      "authorId": "2342275812",
+      "name": "Aleksandar Mikov"
+     },
+     {
+      "authorId": "2311885852",
+      "name": "Ameya Prabhu"
+     },
+     {
+      "authorId": "2344627709",
+      "name": "Longke Tang"
+     },
+     {
+      "authorId": "2342274389",
+      "name": "Xavier Alapont"
+     },
+     {
+      "authorId": "39012223",
+      "name": "Ameya Prabhu"
+     },
+     {
+      "authorId": "2343070727",
+      "name": "Kevin Zhou"
+     },
+     {
+      "authorId": "2329854882",
+      "name": "Emily de Oliveira Santos"
+     },
+     {
+      "authorId": "2342275913",
+      "name": "Andrey Pupasov Maksimov"
+     },
+     {
+      "authorId": "1610836413",
+      "name": "Edward Vendrow"
+     },
+     {
+      "authorId": "2161002544",
+      "name": "Kengo Zenitani"
+     },
+     {
+      "authorId": "2328531862",
+      "name": "Julien Guillod"
+     },
+     {
+      "authorId": "2342368239",
+      "name": "Yu-Qi Li"
+     },
+     {
+      "authorId": "1610836168",
+      "name": "Joshua Vendrow"
+     },
+     {
+      "authorId": "97370748",
+      "name": "Vladyslav M. Kuchkin"
+     },
+     {
+      "authorId": "2290919319",
+      "name": "Ze-An Ng"
+     },
+     {
+      "authorId": "2342274385",
+      "name": "Pierre Marion"
+     },
+     {
+      "authorId": "2487558919",
+      "name": "Д. Ф. Ефремов"
+     },
+     {
+      "authorId": "2342276188",
+      "name": "Jayson Lynch"
+     },
+     {
+      "authorId": "2342276165",
+      "name": "Kaiqu Liang"
+     },
+     {
+      "authorId": "40991104",
+      "name": "Andrew Gritsevskiy"
+     },
+     {
+      "authorId": "2342459397",
+      "name": "Dakotah Martinez"
+     },
+     {
+      "authorId": "113820811",
+      "name": "B. Pageler"
+     },
+     {
+      "authorId": "2386029141",
+      "name": "Nick Crispino"
+     },
+     {
+      "authorId": "2876895",
+      "name": "D. Zvonkine"
+     },
+     {
+      "authorId": "2342274902",
+      "name": "Natanael Wildner Fraga"
+     },
+     {
+      "authorId": "46540423",
+      "name": "Saeed Soori"
+     },
+     {
+      "authorId": "147751058",
+      "name": "O. Press"
+     },
+     {
+      "authorId": "2342362161",
+      "name": "Henry Tang"
+     },
+     {
+      "authorId": "2342275370",
+      "name": "Julian Salazar"
+     },
+     {
+      "authorId": "2342277541",
+      "name": "Sean R. Green"
+     },
+     {
+      "authorId": "2342275953",
+      "name": "Lina Brussel"
+     },
+     {
+      "authorId": "2162902342",
+      "name": "Moon Twayana"
+     },
+     {
+      "authorId": "3382798",
+      "name": "Aymeric Dieuleveut"
+     },
+     {
+      "authorId": "2342276646",
+      "name": "T. Rogers"
+     },
+     {
+      "authorId": "2342329187",
+      "name": "Wenjin Zhang"
+     },
+     {
+      "authorId": "2342358692",
+      "name": "Bi-Kun Li"
+     },
+     {
+      "authorId": "2373630964",
+      "name": "Jinzhou Yang"
+     },
+     {
+      "authorId": "2342373408",
+      "name": "Arun Rao"
+     },
+     {
+      "authorId": "2305688583",
+      "name": "Gabriel Loiseau"
+     },
+     {
+      "authorId": "2342275806",
+      "name": "Mikhail Kalinin"
+     },
+     {
+      "authorId": "2342276276",
+      "name": "Marco Lukas"
+     },
+     {
+      "authorId": "2503002",
+      "name": "Ciprian Manolescu"
+     },
+     {
+      "authorId": "2343027057",
+      "name": "Subrata Mishra"
+     },
+     {
+      "authorId": "2342275084",
+      "name": "A. Kamdoum"
+     },
+     {
+      "authorId": "2249662716",
+      "name": "T. Kreiman"
+     },
+     {
+      "authorId": "2342274742",
+      "name": "Tad Hogg"
+     },
+     {
+      "authorId": "2342275835",
+      "name": "Alvin Jin"
+     },
+     {
+      "authorId": "2342275854",
+      "name": "Carlo Bosio"
+     },
+     {
+      "authorId": "2164503451",
+      "name": "Gong-Bo Sun"
+     },
+     {
+      "authorId": "36621969",
+      "name": "Brian P. Coppola"
+     },
+     {
+      "authorId": "102323446",
+      "name": "Tim Tarver"
+     },
+     {
+      "authorId": "30680577",
+      "name": "H. Heidinger"
+     },
+     {
+      "authorId": "2218975631",
+      "name": "Rafael Sayous"
+     },
+     {
+      "authorId": "2342276943",
+      "name": "Stefan Ivanov"
+     },
+     {
+      "authorId": "2220218710",
+      "name": "Joe Cavanagh"
+     },
+     {
+      "authorId": "2301640441",
+      "name": "Jia-Wei Shen"
+     },
+     {
+      "authorId": "151472158",
+      "name": "Joseph Marvin Imperial"
+     },
+     {
+      "authorId": "1379965853",
+      "name": "P. Schwaller"
+     },
+     {
+      "authorId": "2342274376",
+      "name": "Shaipranesh Senthilkuma"
+     },
+     {
+      "authorId": "2216007369",
+      "name": "Andrés M Bran"
+     },
+     {
+      "authorId": "145557978",
+      "name": "A. Dehghan"
+     },
+     {
+      "authorId": "2281207013",
+      "name": "A. Algaba"
+     },
+     {
+      "authorId": "1742493080",
+      "name": "Brecht Verbeken"
+     },
+     {
+      "authorId": "46787948",
+      "name": "David A. Noever"
+     },
+     {
+      "authorId": "2342275458",
+      "name": "V. RagavendranP"
+     },
+     {
+      "authorId": "1585049131",
+      "name": "Lisa Schut"
+     },
+     {
+      "authorId": "2226897111",
+      "name": "Ilia Sucholutsky"
+     },
+     {
+      "authorId": "2342275472",
+      "name": "Evgenii Zheltonozhskii"
+     },
+     {
+      "authorId": "2342278265",
+      "name": "Derek Lim"
+     },
+     {
+      "authorId": "2342276224",
+      "name": "Richárd Stanley"
+     },
+     {
+      "authorId": "7571562",
+      "name": "Shankar Sivarajan"
+     },
+     {
+      "authorId": "2342354295",
+      "name": "Tong Yang"
+     },
+     {
+      "authorId": "2342275040",
+      "name": "John Maar"
+     },
+     {
+      "authorId": "2142457370",
+      "name": "Julian Wykowski"
+     },
+     {
+      "authorId": "2342275285",
+      "name": "Martí Oller"
+     },
+     {
+      "authorId": "2342275102",
+      "name": "Jennifer Sandlin"
+     },
+     {
+      "authorId": "2342276610",
+      "name": "Anmol Sahu"
+     },
+     {
+      "authorId": "2317078449",
+      "name": "Yu-Zheng Hu"
+     },
+     {
+      "authorId": "2237778919",
+      "name": "Sara Fish"
+     },
+     {
+      "authorId": "102436911",
+      "name": "N. Heydari"
+     },
+     {
+      "authorId": "2038475986",
+      "name": "Archimedes T. Apronti"
+     },
+     {
+      "authorId": "2387787913",
+      "name": "Kai Rawal"
+     },
+     {
+      "authorId": "2092840979",
+      "name": "Tobías García Vilchis"
+     },
+     {
+      "authorId": "1933707970",
+      "name": "Yuexuan Zu"
+     },
+     {
+      "authorId": "2342276274",
+      "name": "M. Lackner"
+     },
+     {
+      "authorId": "2286145708",
+      "name": "James Koppel"
+     },
+     {
+      "authorId": "2194256836",
+      "name": "Jeremy Nguyen"
+     },
+     {
+      "authorId": "1383073787",
+      "name": "D. S. Antonenko"
+     },
+     {
+      "authorId": "2224851117",
+      "name": "Steffi Chern"
+     },
+     {
+      "authorId": "2305546992",
+      "name": "Bingchen Zhao"
+     },
+     {
+      "authorId": "2342275868",
+      "name": "Pierrot Arsene"
+     },
+     {
+      "authorId": "2058863617",
+      "name": "A. Goldfarb"
+     },
+     {
+      "authorId": "2394074882",
+      "name": "Sergey Ivanov"
+     },
+     {
+      "authorId": "2067171871",
+      "name": "Rafal Poswiata"
+     },
+     {
+      "authorId": "2360260857",
+      "name": "Chen-Guang Wang"
+     },
+     {
+      "authorId": "46599410",
+      "name": "Dao-Feng Li"
+     },
+     {
+      "authorId": "2354248178",
+      "name": "Donato Crisostomi"
+     },
+     {
+      "authorId": "2156124648",
+      "name": "Donato Crisostomi"
+     },
+     {
+      "authorId": "32756027",
+      "name": "Benjamin Myklebust"
+     },
+     {
+      "authorId": "2342277715",
+      "name": "A. Sen"
+     },
+     {
+      "authorId": "2126414898",
+      "name": "D. Perrella"
+     },
+     {
+      "authorId": "2283013589",
+      "name": "Nurdin Kaparov"
+     },
+     {
+      "authorId": "2333805488",
+      "name": "Mark H Inlow"
+     },
+     {
+      "authorId": "91343788",
+      "name": "Allen Zang"
+     },
+     {
+      "authorId": "2290184439",
+      "name": "E. Thornley"
+     },
+     {
+      "authorId": "2212398766",
+      "name": "D. Orel"
+     },
+     {
+      "authorId": "71691278",
+      "name": "Vladislav Poritski"
+     },
+     {
+      "authorId": "1388396226",
+      "name": "S. Ben-David"
+     },
+     {
+      "authorId": "2390846267",
+      "name": "Zachary Berger"
+     },
+     {
+      "authorId": "2374149879",
+      "name": "Parker Whitfill"
+     },
+     {
+      "authorId": "2342275561",
+      "name": "Michael Foster"
+     },
+     {
+      "authorId": "2070688177",
+      "name": "D. Munro"
+     },
+     {
+      "authorId": "2342276553",
+      "name": "Linh Ho"
+     },
+     {
+      "authorId": "2342275810",
+      "name": "Dan Bar Hava"
+     },
+     {
+      "authorId": "2342275489",
+      "name": "Aleksey Kuchkin"
+     },
+     {
+      "authorId": "2319415938",
+      "name": "Robert Lauff"
+     },
+     {
+      "authorId": "2382991922",
+      "name": "David Holmes"
+     },
+     {
+      "authorId": "49561313",
+      "name": "F. Sommerhage"
+     },
+     {
+      "authorId": "48856744",
+      "name": "K. Schneider"
+     },
+     {
+      "authorId": "13494241",
+      "name": "Zakayo Kazibwe"
+     },
+     {
+      "authorId": "2342276173",
+      "name": "Nate Stambaugh"
+     },
+     {
+      "authorId": "2441890291",
+      "name": "Mukhwinder Singh"
+     },
+     {
+      "authorId": "50219839",
+      "name": "Ilias Magoulas"
+     },
+     {
+      "authorId": "121031156",
+      "name": "D. Clarke"
+     },
+     {
+      "authorId": "2342621935",
+      "name": "D. Kim"
+     },
+     {
+      "authorId": "2342277144",
+      "name": "F. Dias"
+     },
+     {
+      "authorId": "78329613",
+      "name": "Dae Hyun Kim"
+     },
+     {
+      "authorId": "2342275469",
+      "name": "K. Agarwal"
+     },
+     {
+      "authorId": "2342275643",
+      "name": "Victor Efren Guadarrama Vilchis"
+     },
+     {
+      "authorId": "2330700442",
+      "name": "Immo Klose"
+     },
+     {
+      "authorId": "103386149",
+      "name": "Christoph Demian"
+     },
+     {
+      "authorId": "2208975517",
+      "name": "Ujjwala Anantheswaran"
+     },
+     {
+      "authorId": "2342275626",
+      "name": "Adam Zweiger"
+     },
+     {
+      "authorId": "2324266367",
+      "name": "Guglielmo Albani"
+     },
+     {
+      "authorId": "2342350067",
+      "name": "Jeffery Li"
+     },
+     {
+      "authorId": "102316211",
+      "name": "Nicolas Daans"
+     },
+     {
+      "authorId": "2091913250",
+      "name": "M. Radionov"
+     },
+     {
+      "authorId": "103249516",
+      "name": "Václav Rozhoň"
+     },
+     {
+      "authorId": "2151006930",
+      "name": "Ziqiao Ma"
+     },
+     {
+      "authorId": "2342274969",
+      "name": "Christian Stump"
+     },
+     {
+      "authorId": "2338144546",
+      "name": "Mohammed Berkani"
+     },
+     {
+      "authorId": "2180394128",
+      "name": "Jacob Platnick"
+     },
+     {
+      "authorId": "2342274962",
+      "name": "Volodymyr Nevirkovets"
+     },
+     {
+      "authorId": "1489059613",
+      "name": "Luke C. Basler"
+     },
+     {
+      "authorId": "40423980",
+      "name": "M. Piccardo"
+     },
+     {
+      "authorId": "6268743",
+      "name": "F. Jeanplong"
+     },
+     {
+      "authorId": "2267243275",
+      "name": "Niv Cohen"
+     },
+     {
+      "authorId": "2677017",
+      "name": "Josef Tkadlec"
+     },
+     {
+      "authorId": "2342276389",
+      "name": "P. Rosu"
+     },
+     {
+      "authorId": "31148950",
+      "name": "Piotr Padlewski"
+     },
+     {
+      "authorId": "2342275604",
+      "name": "Stanislaw Barzowski"
+     },
+     {
+      "authorId": "2254275867",
+      "name": "Kyle Montgomery"
+     },
+     {
+      "authorId": "2064910640",
+      "name": "A. Menezes"
+     },
+     {
+      "authorId": "1443788809",
+      "name": "Arkil Patel"
+     },
+     {
+      "authorId": "2342357003",
+      "name": "Zi-Xuan Wang"
+     },
+     {
+      "authorId": "2300099521",
+      "name": "Jamie Tucker-Foltz"
+     },
+     {
+      "authorId": "2155647949",
+      "name": "Jack Stade"
+     },
+     {
+      "authorId": "2221265354",
+      "name": "Tom Goertzen"
+     },
+     {
+      "authorId": "46822726",
+      "name": "F. Kazemi"
+     },
+     {
+      "authorId": "2139750731",
+      "name": "Jeremiah Milbauer"
+     },
+     {
+      "authorId": "2342274411",
+      "name": "John Arnold Ambay"
+     },
+     {
+      "authorId": "2139750731",
+      "name": "Jeremiah Milbauer"
+     },
+     {
+      "authorId": "2342275601",
+      "name": "Yan Carlos Leyva Labrador"
+     },
+     {
+      "authorId": "2277215683",
+      "name": "Alan Givr'e"
+     },
+     {
+      "authorId": "2342275599",
+      "name": "Hew Wolff"
+     },
+     {
+      "authorId": "2096043603",
+      "name": "V. Rossbach"
+     },
+     {
+      "authorId": "143878867",
+      "name": "M. Aziz"
+     },
+     {
+      "authorId": "2257024037",
+      "name": "Younesse Kaddar"
+     },
+     {
+      "authorId": "2342345760",
+      "name": "Yanxu Chen"
+     },
+     {
+      "authorId": "2342500778",
+      "name": "Robin Zhang"
+     },
+     {
+      "authorId": "2343786976",
+      "name": "Jiayi Pan"
+     },
+     {
+      "authorId": "2130145028",
+      "name": "Antonio Terpin"
+     },
+     {
+      "authorId": "2152946868",
+      "name": "Jiayi Pan"
+     },
+     {
+      "authorId": "2184031883",
+      "name": "Hailey Schoelkopf"
+     },
+     {
+      "authorId": "2046856365",
+      "name": "E. Zheng"
+     },
+     {
+      "authorId": "2617704",
+      "name": "Avishy Carmi"
+     },
+     {
+      "authorId": "2342365950",
+      "name": "Adam Jones"
+     },
+     {
+      "authorId": "2342277985",
+      "name": "Jainam Shah"
+     },
+     {
+      "authorId": "2301064917",
+      "name": "Ethan D. L. Brown"
+     },
+     {
+      "authorId": "2404431896",
+      "name": "Kelin Zhu"
+     },
+     {
+      "authorId": "2287028357",
+      "name": "M. Bartolo"
+     },
+     {
+      "authorId": "145372569",
+      "name": "Richard S. Wheeler"
+     },
+     {
+      "authorId": "2342277052",
+      "name": "Andrew Ho"
+     },
+     {
+      "authorId": "2176644048",
+      "name": "Shaul Barkan"
+     },
+     {
+      "authorId": "2342353245",
+      "name": "Jiaqi Wang"
+     },
+     {
+      "authorId": "108172778",
+      "name": "Martin Stehberger"
+     },
+     {
+      "authorId": "2258048124",
+      "name": "Egor Kretov"
+     },
+     {
+      "authorId": "2065757795",
+      "name": "Kaustubh Sridhar"
+     },
+     {
+      "authorId": "2065757795",
+      "name": "Kaustubh Sridhar"
+     },
+     {
+      "authorId": "2342369075",
+      "name": "Anji Zhang"
+     },
+     {
+      "authorId": "2225369271",
+      "name": "D. Pyda"
+     },
+     {
+      "authorId": "2342277197",
+      "name": "Joanna Tam"
+     },
+     {
+      "authorId": "114288822",
+      "name": "D. Cunningham"
+     },
+     {
+      "authorId": "2342275028",
+      "name": "V. Goryachev"
+     },
+     {
+      "authorId": "2372624094",
+      "name": "Demosthenes Patramanis"
+     },
+     {
+      "authorId": "2501799439",
+      "name": "Michael Krause"
+     },
+     {
+      "authorId": "2257343474",
+      "name": "Andrew Redenti"
+     },
+     {
+      "authorId": "95700157",
+      "name": "Daniel Bugas"
+     },
+     {
+      "authorId": "2248037639",
+      "name": "David Aldous"
+     },
+     {
+      "authorId": "2342660248",
+      "name": "Jesyin Lai"
+     },
+     {
+      "authorId": "2342275159",
+      "name": "Shannon Coleman"
+     },
+     {
+      "authorId": "2342274993",
+      "name": "Mohsen Bahaloo"
+     },
+     {
+      "authorId": "2342309139",
+      "name": "Jiangnan Xu"
+     },
+     {
+      "authorId": "2342356131",
+      "name": "Sangwon Lee"
+     },
+     {
+      "authorId": "2342364208",
+      "name": "Sandy Zhao"
+     },
+     {
+      "authorId": "2342278202",
+      "name": "Ning Tang"
+     },
+     {
+      "authorId": "2295226237",
+      "name": "Michael K. Cohen"
+     },
+     {
+      "authorId": "2342276668",
+      "name": "Micah Carroll"
+     },
+     {
+      "authorId": "1380953573",
+      "name": "Micah Carroll"
+     },
+     {
+      "authorId": "2274766352",
+      "name": "J. Kirchner"
+     },
+     {
+      "authorId": "2340027657",
+      "name": "Stefan Steinerberger"
+     },
+     {
+      "authorId": "16070358",
+      "name": "M. Ovchynnikov"
+     },
+     {
+      "authorId": "2342275526",
+      "name": "Jason O. Matos"
+     },
+     {
+      "authorId": "2342277254",
+      "name": "Adithya Shenoy"
+     },
+     {
+      "authorId": "2342275053",
+      "name": "Benedito Alves de Oliveira Junior"
+     },
+     {
+      "authorId": "2342359608",
+      "name": "Michael Wang"
+     },
+     {
+      "authorId": "2303405907",
+      "name": "Yu-Zhou Nie"
+     },
+     {
+      "authorId": "2354026249",
+      "name": "Paolo Giordano"
+     },
+     {
+      "authorId": "2342276010",
+      "name": "Philipp Petersen"
+     },
+     {
+      "authorId": "2210640332",
+      "name": "Anna Sztyber-Betley"
+     },
+     {
+      "authorId": "2342277856",
+      "name": "Priti Shukla"
+     },
+     {
+      "authorId": "116383027",
+      "name": "J. Crozier"
+     },
+     {
+      "authorId": "2342397814",
+      "name": "Antonella Pinto"
+     },
+     {
+      "authorId": "3450545",
+      "name": "Shreyas Verma"
+     },
+     {
+      "authorId": "2342276624",
+      "name": "Prashant Joshi"
+     },
+     {
+      "authorId": "2282475073",
+      "name": "Zheng-Xin Yong"
+     },
+     {
+      "authorId": "2342276025",
+      "name": "Allison Tee"
+     },
+     {
+      "authorId": "1725420331",
+      "name": "Zheng-Xin Yong"
+     },
+     {
+      "authorId": "2342275696",
+      "name": "Orion Weller"
+     },
+     {
+      "authorId": "2342276422",
+      "name": "Raghav Singhal"
+     },
+     {
+      "authorId": "47433471",
+      "name": "Orion Weller"
+     },
+     {
+      "authorId": "2342283424",
+      "name": "A. Ivanov"
+     },
+     {
+      "authorId": "2304957054",
+      "name": "Seri Khoury"
+     },
+     {
+      "authorId": "51884352",
+      "name": "H. Mostaghimi"
+     },
+     {
+      "authorId": "2325907818",
+      "name": "Kunvar Thaman"
+     },
+     {
+      "authorId": "2342359389",
+      "name": "Qijia Chen"
+     },
+     {
+      "authorId": "36745781",
+      "name": "T. Khánh"
+     },
+     {
+      "authorId": "2342276218",
+      "name": "Jacob Loader"
+     },
+     {
+      "authorId": "2259367988",
+      "name": "Stefano Cavalleri"
+     },
+     {
+      "authorId": "2254375297",
+      "name": "Hannah Szlyk"
+     },
+     {
+      "authorId": "2342275099",
+      "name": "Zachary A. Brown"
+     },
+     {
+      "authorId": "2342364655",
+      "name": "Jonathan Roberts"
+     },
+     {
+      "authorId": "2342277200",
+      "name": "William M. Alley"
+     },
+     {
+      "authorId": "2344577410",
+      "name": "Kun-Yang Sun"
+     },
+     {
+      "authorId": "2407283600",
+      "name": "R. Stendall"
+     },
+     {
+      "authorId": "2260586760",
+      "name": "Max Lamparth"
+     },
+     {
+      "authorId": "2209882963",
+      "name": "Anka Reuel"
+     },
+     {
+      "authorId": "2343363433",
+      "name": "Ting Wang"
+     },
+     {
+      "authorId": "2342290301",
+      "name": "Hanmeng Xu"
+     },
+     {
+      "authorId": "2342276433",
+      "name": "Sreenivas Goud Raparthi"
+     },
+     {
+      "authorId": "2160471807",
+      "name": "Pablo Hernández-Cámara"
+     },
+     {
+      "authorId": "2047383799",
+      "name": "F. Martin"
+     },
+     {
+      "authorId": "2342275610",
+      "name": "Dmitry Malishev"
+     },
+     {
+      "authorId": "2264499483",
+      "name": "T. Preu"
+     },
+     {
+      "authorId": "2367144933",
+      "name": "Tomasz Korbak"
+     },
+     {
+      "authorId": "2050863657",
+      "name": "Marcus Abramovitch"
+     },
+     {
+      "authorId": "2264084644",
+      "name": "Dominic J. Williamson"
+     },
+     {
+      "authorId": "2343091228",
+      "name": "Ziye Chen"
+     },
+     {
+      "authorId": "2372625195",
+      "name": "Biró Bálint"
+     },
+     {
+      "authorId": "31773000",
+      "name": "M Saiful Bari"
+     },
+     {
+      "authorId": "2467191",
+      "name": "P. Kassani"
+     },
+     {
+      "authorId": "2342361582",
+      "name": "Zi-Hao Wang"
+     },
+     {
+      "authorId": "2260341183",
+      "name": "B. Ansarinejad"
+     },
+     {
+      "authorId": "31079924",
+      "name": "Laxman Prasad Goswami"
+     },
+     {
+      "authorId": "2482675854",
+      "name": "Y.-E. Sun"
+     },
+     {
+      "authorId": "2342275671",
+      "name": "Hossam Elgnainy"
+     },
+     {
+      "authorId": "2322906845",
+      "name": "D. Tordera"
+     },
+     {
+      "authorId": "115803883",
+      "name": "George Balabanian"
+     },
+     {
+      "authorId": "2342278875",
+      "name": "Earth Anderson"
+     },
+     {
+      "authorId": "2407280477",
+      "name": "Lynna Kvistad"
+     },
+     {
+      "authorId": "2342275885",
+      "name": "A. Moyano"
+     },
+     {
+      "authorId": "2067058084",
+      "name": "Rajat Maheshwari"
+     },
+     {
+      "authorId": "30966265",
+      "name": "Ahmad Sakor"
+     },
+     {
+      "authorId": "2271109759",
+      "name": "Murat Eron"
+     },
+     {
+      "authorId": "47895718",
+      "name": "Isaac McAlister"
+     },
+     {
+      "authorId": "2342275899",
+      "name": "Javier Gimenez"
+     },
+     {
+      "authorId": "2148503718",
+      "name": "Innocent Enyekwe"
+     },
+     {
+      "authorId": "2145193583",
+      "name": "Andrew F. Do"
+     },
+     {
+      "authorId": "2342315235",
+      "name": "Shailesh Shah"
+     },
+     {
+      "authorId": "2342358004",
+      "name": "Xiaoxiang Zhou"
+     },
+     {
+      "authorId": "2248246512",
+      "name": "Firuz Kamalov"
+     },
+     {
+      "authorId": "2333506799",
+      "name": "Ronald Clark"
+     },
+     {
+      "authorId": "7512560",
+      "name": "Sherwin Abdoli"
+     },
+     {
+      "authorId": "2000800231",
+      "name": "T. Santens"
+     },
+     {
+      "authorId": "2342275010",
+      "name": "Khalida Meer"
+     },
+     {
+      "authorId": "2342362470",
+      "name": "Harrison K Wang"
+     },
+     {
+      "authorId": "2334032969",
+      "name": "K. Ramakrishnan"
+     },
+     {
+      "authorId": "2330074188",
+      "name": "Evan Chen"
+     },
+     {
+      "authorId": "9999281",
+      "name": "Alessandro Tomasiello"
+     },
+     {
+      "authorId": "2064419938",
+      "name": "G. De Luca"
+     },
+     {
+      "authorId": "1468735909",
+      "name": "Shi-Zhuo Looi"
+     },
+     {
+      "authorId": "2342276510",
+      "name": "Vinh-Kha Le"
+     },
+     {
+      "authorId": "147680150",
+      "name": "Noam Kolt"
+     },
+     {
+      "authorId": "2342275664",
+      "name": "Niels Mundler"
+     },
+     {
+      "authorId": "2342275007",
+      "name": "Avi Semler"
+     },
+     {
+      "authorId": "2292036596",
+      "name": "Niels Mündler"
+     },
+     {
+      "authorId": "2325158080",
+      "name": "Jacob Drori"
+     },
+     {
+      "authorId": "2004972204",
+      "name": "Carl J Fossum"
+     },
+     {
+      "authorId": "4575922",
+      "name": "Milind Jagota"
+     },
+     {
+      "authorId": "1816753042",
+      "name": "Ronak Pradeep"
+     },
+     {
+      "authorId": "2342464959",
+      "name": "Honglu Fan"
+     },
+     {
+      "authorId": "2342276533",
+      "name": "Tej Shah"
+     },
+     {
+      "authorId": "2342277159",
+      "name": "J. Eicher"
+     },
+     {
+      "authorId": null,
+      "name": "Michael Chen"
+     },
+     {
+      "authorId": "2270670585",
+      "name": "Kushal Thaman"
+     },
+     {
+      "authorId": "2342275911",
+      "name": "William Merrill"
+     },
+     {
+      "authorId": "2335002184",
+      "name": "Carter Harris"
+     },
+     {
+      "authorId": "2342276857",
+      "name": "Jason Gross"
+     },
+     {
+      "authorId": "2342277515",
+      "name": "Ilya Gusev"
+     },
+     {
+      "authorId": "2312691093",
+      "name": "Asankhaya Sharma"
+     },
+     {
+      "authorId": "145119099",
+      "name": "Shashank Agnihotri"
+     },
+     {
+      "authorId": "103062514",
+      "name": "P. Zhelnov"
+     },
+     {
+      "authorId": "2372618612",
+      "name": "Siranut Usawasutsakorn"
+     },
+     {
+      "authorId": "2187431725",
+      "name": "Mohammadreza Mofayezi"
+     },
+     {
+      "authorId": "2342274983",
+      "name": "Sergei Bogdanov"
+     },
+     {
+      "authorId": "4648311",
+      "name": "A. Piperski"
+     },
+     {
+      "authorId": "2336865465",
+      "name": "Marc Carauleanu"
+     },
+     {
+      "authorId": "2373022585",
+      "name": "David K. Zhang"
+     },
+     {
+      "authorId": "2342275941",
+      "name": "Dylan Ler"
+     },
+     {
+      "authorId": "2267245415",
+      "name": "Roman Leventov"
+     },
+     {
+      "authorId": "90106184",
+      "name": "Ignat Soroko"
+     },
+     {
+      "authorId": "2342275925",
+      "name": "Thorben Jansen"
+     },
+     {
+      "authorId": "2093252800",
+      "name": "Pascal Lauer"
+     },
+     {
+      "authorId": "2342277580",
+      "name": "Joshua Duersch"
+     },
+     {
+      "authorId": "3230149",
+      "name": "Vage Taamazyan"
+     },
+     {
+      "authorId": "2342275801",
+      "name": "Wiktor Morak"
+     },
+     {
+      "authorId": "2343033399",
+      "name": "Wen-Jie Ma"
+     },
+     {
+      "authorId": "2342277814",
+      "name": "William Held"
+     },
+     {
+      "authorId": "2378514517",
+      "name": "T. D. Huy"
+     },
+     {
+      "authorId": "2357016883",
+      "name": "Wenjie Ma"
+     },
+     {
+      "authorId": "2216716005",
+      "name": "A. Zebaze"
+     },
+     {
+      "authorId": "2404616874",
+      "name": "Mohanad Mohamed"
+     },
+     {
+      "authorId": "118021260",
+      "name": "Julia Leser"
+     },
+     {
+      "authorId": "2260043990",
+      "name": "Michelle Yuan"
+     },
+     {
+      "authorId": "2342275668",
+      "name": "Laila Yacar"
+     },
+     {
+      "authorId": "2332231102",
+      "name": "Johannes Lengler"
+     },
+     {
+      "authorId": "2342275005",
+      "name": "Hossein Shahrtash"
+     },
+     {
+      "authorId": "133913446",
+      "name": "Edson Oliveira"
+     },
+     {
+      "authorId": "2253975582",
+      "name": "Joseph W. Jackson"
+     },
+     {
+      "authorId": "118387474",
+      "name": "D. Gonzalez"
+     },
+     {
+      "authorId": "1380103052",
+      "name": "Andy Zou"
+     },
+     {
+      "authorId": "2284224498",
+      "name": "Muthu Chidambaram"
+     },
+     {
+      "authorId": "2342275703",
+      "name": "Timothy Manik"
+     },
+     {
+      "authorId": "2311191074",
+      "name": "Hector Haffenden"
+     },
+     {
+      "authorId": "2162836759",
+      "name": "Dashiell Stander"
+     },
+     {
+      "authorId": "103595548",
+      "name": "A. Dasouqi"
+     },
+     {
+      "authorId": "2342276493",
+      "name": "Alexander Shen"
+     },
+     {
+      "authorId": "2342276002",
+      "name": "Emilien Duc"
+     },
+     {
+      "authorId": "2342275706",
+      "name": "Bita Golshani"
+     },
+     {
+      "authorId": "1689466093",
+      "name": "David Stap"
+     },
+     {
+      "authorId": "2342275049",
+      "name": "Mikalai Uzhou"
+     },
+     {
+      "authorId": "2342275614",
+      "name": "Alina B. Zhidkovskaya"
+     },
+     {
+      "authorId": "2302798269",
+      "name": "Lukas Lewark"
+     },
+     {
+      "authorId": "2342275746",
+      "name": "Matyas Vincze"
+     },
+     {
+      "authorId": "3099644",
+      "name": "Dustin Wehr"
+     },
+     {
+      "authorId": "2264141077",
+      "name": "Colin Tang"
+     },
+     {
+      "authorId": "2211860635",
+      "name": "Zaki Hossain"
+     },
+     {
+      "authorId": "2069355001",
+      "name": "Shaun Phillips"
+     },
+     {
+      "authorId": "2482593209",
+      "name": "Muzhen Jiang"
+     },
+     {
+      "authorId": "2488777607",
+      "name": "F. Ekström"
+     },
+     {
+      "authorId": "2198558890",
+      "name": "Angel Hammon"
+     },
+     {
+      "authorId": "2218969207",
+      "name": "Oam Patel"
+     },
+     {
+      "authorId": "2065691685",
+      "name": "Nicolas Remy"
+     },
+     {
+      "authorId": "3075160",
+      "name": "Faraz Farhidi"
+     },
+     {
+      "authorId": "49799822",
+      "name": "G. Medley"
+     },
+     {
+      "authorId": "5376219",
+      "name": "F. Mohammadzadeh"
+     },
+     {
+      "authorId": "2342275996",
+      "name": "Madellene Peñaflor"
+     },
+     {
+      "authorId": "2340914751",
+      "name": "Haile Kassahun"
+     },
+     {
+      "authorId": "67020985",
+      "name": "Alena Friedrich"
+     },
+     {
+      "authorId": "72430794",
+      "name": "Claire Sparrow"
+     },
+     {
+      "authorId": "2211098512",
+      "name": "Taom Sakal"
+     },
+     {
+      "authorId": "2146375384",
+      "name": "Omkar Dhamane"
+     },
+     {
+      "authorId": "1696509248",
+      "name": "Ali Khajegili Mirabadi"
+     },
+     {
+      "authorId": "39557741",
+      "name": "E. Hallman"
+     },
+     {
+      "authorId": "48183806",
+      "name": "M. Battaglia"
+     },
+     {
+      "authorId": "2189512993",
+      "name": "Mohammad Maghsoudimehrabani"
+     },
+     {
+      "authorId": "143620134",
+      "name": "Hieu Hoang"
+     },
+     {
+      "authorId": "3075049",
+      "name": "Alon Amit"
+     },
+     {
+      "authorId": "123586386",
+      "name": "D. Hulbert"
+     },
+     {
+      "authorId": "2068951514",
+      "name": "R. Pereira"
+     },
+     {
+      "authorId": "2260312750",
+      "name": "S. Weber"
+     },
+     {
+      "authorId": "2342277596",
+      "name": "Stephen Mensah"
+     },
+     {
+      "authorId": "2071829787",
+      "name": "Nathan Andre"
+     },
+     {
+      "authorId": "2336390346",
+      "name": "Anton Peristyy"
+     },
+     {
+      "authorId": "2342275305",
+      "name": "Chris Harjadi"
+     },
+     {
+      "authorId": "2342278494",
+      "name": "Himanshu Gupta"
+     },
+     {
+      "authorId": "2152464014",
+      "name": "S. Malina"
+     },
+     {
+      "authorId": "2055614044",
+      "name": "Himanshu Gupta"
+     },
+     {
+      "authorId": "2350451277",
+      "name": "Will Cai"
+     },
+     {
+      "authorId": "2256827936",
+      "name": "Mustafa Mehkary"
+     },
+     {
+      "authorId": "100476072",
+      "name": "Frank Reidegeld"
+     },
+     {
+      "authorId": "2301583011",
+      "name": "Anna-Katharina Dick"
+     },
+     {
+      "authorId": "2342276370",
+      "name": "Cary Friday"
+     },
+     {
+      "authorId": "2305683747",
+      "name": "Jasdeep Sidhu"
+     },
+     {
+      "authorId": "2342360594",
+      "name": "Wanyoung Kim"
+     },
+     {
+      "authorId": "2345423024",
+      "name": "M. Costa"
+     },
+     {
+      "authorId": "102716770",
+      "name": "Hubeyb Gurdogan"
+     },
+     {
+      "authorId": "2275198995",
+      "name": "Brian J. Weber"
+     },
+     {
+      "authorId": "2342279336",
+      "name": "Harsh Kumar"
+     },
+     {
+      "authorId": "2343701778",
+      "name": "Tong Jiang"
+     },
+     {
+      "authorId": "2342501625",
+      "name": "Arunim Agarwal"
+     },
+     {
+      "authorId": "2158279054",
+      "name": "Chiara Ceconello"
+     },
+     {
+      "authorId": "2342277808",
+      "name": "W. S. Vaz"
+     },
+     {
+      "authorId": "2342275880",
+      "name": "Chao Zhuang"
+     },
+     {
+      "authorId": "2342362544",
+      "name": "Haon Park"
+     },
+     {
+      "authorId": "2324348365",
+      "name": "A. Tawfeek"
+     },
+     {
+      "authorId": "151496697",
+      "name": "Haon Park"
+     },
+     {
+      "authorId": "2264685145",
+      "name": "Michael Kirchhof"
+     },
+     {
+      "authorId": "2502176958",
+      "name": "Li-Yun Dai"
+     },
+     {
+      "authorId": "2257346405",
+      "name": "Michael Kirchhof"
+     },
+     {
+      "authorId": "151047979",
+      "name": "Johan Ferret"
+     },
+     {
+      "authorId": "2342357615",
+      "name": "Yuzhou Wang"
+     }
+    ],
+    "abstract": "Benchmarks are important tools for tracking the rapid advancements in large language model (LLM) capabilities. However, benchmarks are not keeping pace in difficulty: LLMs now achieve more than 90% accuracy on popular benchmarks such as Measuring Massive Multitask Language Understanding1, limiting informed measurement of state-of-the-art LLM capabilities. Here, in response, we introduce Humanity’s Last Exam (HLE), a multi-modal benchmark at the frontier of human knowledge, designed to be an expert-level closed-ended academic benchmark with broad subject coverage. HLE consists of 2,500 questions across dozens of subjects, including mathematics, humanities and the natural sciences. HLE is developed globally by subject-matter experts and consists of multiple-choice and short-answer questions suitable for automated grading. Each question has a known solution that is unambiguous and easily verifiable but cannot be quickly answered by internet retrieval. State-of-the-art LLMs demonstrate low accuracy and calibration on HLE, highlighting a marked gap between current LLM capabilities and the expert human frontier on closed-ended academic questions. To inform research and policymaking upon a clear understanding of model capabilities, we publicly release HLE at https://lastexam.ai. Humanity’s Last Exam, a multi-modal benchmark at the frontier of human knowledge, is designed to be an expert-level closed-ended academic benchmark with broad subject coverage."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2695d6dd74deb1de90f16752838b217760eddfb3",
+    "externalIds": {
+     "DBLP": "journals/cal/PrakashCYTGUQMGGBAPCNYR25",
+     "ArXiv": "2501.01892",
+     "DOI": "10.1109/LCA.2025.3541961",
+     "CorpusId": 275323990
+    },
+    "title": "QuArch: A Question-Answering Dataset for AI Agents in Computer Architecture",
+    "venue": "IEEE computer architecture letters",
+    "year": 2025,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2501.01892",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2501.01892, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2150158859",
+      "name": "Shvetank Prakash"
+     },
+     {
+      "authorId": "2344073251",
+      "name": "Andrew Cheng"
+     },
+     {
+      "authorId": "2155666121",
+      "name": "Jason Yik"
+     },
+     {
+      "authorId": "2172726163",
+      "name": "Arya Tschand"
+     },
+     {
+      "authorId": "35656364",
+      "name": "Radhika Ghosal"
+     },
+     {
+      "authorId": "36051409",
+      "name": "Ikechukwu Uchendu"
+     },
+     {
+      "authorId": "2261168311",
+      "name": "Jessica Quaye"
+     },
+     {
+      "authorId": "2304816800",
+      "name": "J. Ma"
+     },
+     {
+      "authorId": "2338691768",
+      "name": "Shreyas Grampurohit"
+     },
+     {
+      "authorId": "2347605669",
+      "name": "S. Giannuzzi"
+     },
+     {
+      "authorId": "2048019379",
+      "name": "Arnav Balyan"
+     },
+     {
+      "authorId": "2223362486",
+      "name": "Fin Amin"
+     },
+     {
+      "authorId": "2338691574",
+      "name": "Aadya Pipersenia"
+     },
+     {
+      "authorId": "2258245411",
+      "name": "Yash Choudhary"
+     },
+     {
+      "authorId": "2338692341",
+      "name": "Ankita Nayak"
+     },
+     {
+      "authorId": "2241629328",
+      "name": "Amir Yazdanbakhsh"
+     },
+     {
+      "authorId": "1805668",
+      "name": "V. Reddi"
+     }
+    ],
+    "abstract": "We introduce QuArch, a dataset of 1500 human-validated question-answer pairs designed to evaluate and enhance language models’ understanding of computer architecture. The dataset covers areas including processor design, memory systems, and performance optimization. Our analysis highlights a significant performance gap: the best closed-source model achieves 84% accuracy, while the top small open-source model reaches 72%. We observe notable struggles on QAs regarding memory systems and interconnection networks. Fine-tuning with QuArch improves small model accuracy by up to 8%, establishing a foundation for advancing AI-driven computer architecture research. The dataset and the leaderboard are accessible at https://quarch.ai/."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7235707434df77b0469e6da21e93a27f250870eb",
+    "externalIds": {
+     "ArXiv": "2410.20266",
+     "DBLP": "conf/iui/SzymanskiZEL0M25",
+     "DOI": "10.1145/3708359.3712091",
+     "CorpusId": 273654506
+    },
+    "title": "Limitations of the LLM-as-a-Judge Approach for Evaluating LLM Outputs in Expert Knowledge Tasks",
+    "venue": "International Conference on Intelligent User Interfaces",
+    "year": 2024,
+    "citationCount": 196,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3708359.3712091",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.20266, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2301055584",
+      "name": "Annalisa Szymanski"
+     },
+     {
+      "authorId": "2264184691",
+      "name": "Noah Ziems"
+     },
+     {
+      "authorId": "1402296287",
+      "name": "H. Eicher-Miller"
+     },
+     {
+      "authorId": "2261394820",
+      "name": "Toby Jia-Jun Li"
+     },
+     {
+      "authorId": "2325501478",
+      "name": "Meng Jiang"
+     },
+     {
+      "authorId": "2273093960",
+      "name": "Ronald A. Metoyer"
+     }
+    ],
+    "abstract": "The potential of using Large Language Models (LLMs) themselves to evaluate LLM outputs offers a promising method for assessing model performance across various contexts. Previous research indicates that LLM-as-a-judge exhibits a strong correlation with human judges in the context of general instruction following. However, for instructions that require specialized knowledge, the validity of using LLMs as judges remains uncertain. In our study, we applied a mixed-methods approach, conducting pairwise comparisons in which both subject matter experts (SMEs) and LLMs evaluated outputs from domain-specific tasks. We focused on two distinct fields: dietetics, with registered dietitian experts, and mental health, with clinical psychologist experts. Our results showed that SMEs agreed with LLM judges 68% of the time in the dietetics domain and 64% in mental health when evaluating overall preference. Additionally, the results indicated variations in SME-LLM agreement across domain-specific aspect questions. Our findings emphasize the importance of keeping human experts in the evaluation process, as LLMs alone may not provide the depth of understanding required for complex, knowledge specific tasks. We also explore the implications of LLM evaluations across different domains and discuss how these insights can inform the design of evaluation workflows that ensure better alignment between human experts and LLMs in interactive systems."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f66b6049946a10080d1f2a7ee6a40e5cca3ee6a0",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2407-21787",
+     "ArXiv": "2407.21787",
+     "DOI": "10.48550/arXiv.2407.21787",
+     "CorpusId": 271571035
+    },
+    "title": "Large Language Monkeys: Scaling Inference Compute with Repeated Sampling",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 1083,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.21787, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2283198901",
+      "name": "Bradley Brown"
+     },
+     {
+      "authorId": "50875781",
+      "name": "Jordan Juravsky"
+     },
+     {
+      "authorId": "2283134957",
+      "name": "Ryan Ehrlich"
+     },
+     {
+      "authorId": "2313919316",
+      "name": "Ronald Clark"
+     },
+     {
+      "authorId": "2151097303",
+      "name": "Quoc V. Le"
+     },
+     {
+      "authorId": "2313917068",
+      "name": "Christopher Ré"
+     },
+     {
+      "authorId": "1861312",
+      "name": "Azalia Mirhoseini"
+     }
+    ],
+    "abstract": "Scaling the amount of compute used to train language models has dramatically improved their capabilities. However, when it comes to inference, we often limit models to making only one attempt at a problem. Here, we explore inference compute as another axis for scaling, using the simple technique of repeatedly sampling candidate solutions from a model. Across multiple tasks and models, we observe that coverage -- the fraction of problems that are solved by any generated sample -- scales with the number of samples over four orders of magnitude. Interestingly, the relationship between coverage and the number of samples is often log-linear and can be modelled with an exponentiated power law, suggesting the existence of inference-time scaling laws. In domains like coding and formal proofs, where answers can be automatically verified, these increases in coverage directly translate into improved performance. When we apply repeated sampling to SWE-bench Lite, the fraction of issues solved with DeepSeek-Coder-V2-Instruct increases from 15.9% with one sample to 56% with 250 samples, outperforming the single-sample state-of-the-art of 43%. In domains without automatic verifiers, we find that common methods for picking from a sample collection (majority voting and reward models) plateau beyond several hundred samples and fail to fully scale with the sample budget."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8754b267a27c4d0510ac21778730eb5af893a898",
+    "externalIds": {
+     "ArXiv": "2407.02680",
+     "DBLP": "journals/corr/abs-2407-02680",
+     "DOI": "10.48550/arXiv.2407.02680",
+     "CorpusId": 270924334
+    },
+    "title": "KGym: A Platform and Dataset to Benchmark Large Language Models on Linux Kernel Crash Resolution",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 26,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.02680, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309870683",
+      "name": "Chenxi Huang"
+     },
+     {
+      "authorId": "2866615",
+      "name": "Franjo Ivancic"
+     },
+     {
+      "authorId": "2251299356",
+      "name": "Petros Maniatis"
+     },
+     {
+      "authorId": "2309480179",
+      "name": "Alex Mathai"
+     },
+     {
+      "authorId": "133639142",
+      "name": "A. Nogikh"
+     },
+     {
+      "authorId": "2258712674",
+      "name": "Baishakhi Ray"
+     },
+     {
+      "authorId": "2304513119",
+      "name": "Jun-Feng Yang"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) are consistently improving at increasingly realistic software engineering (SE) tasks. In real-world software stacks, significant SE effort is spent developing foundational system software like the Linux kernel. Unlike application-level software, a systems codebase like Linux is multilingual (low-level C/Assembly/Bash/Rust); gigantic (>20 million lines); critical (impacting billions of devices worldwide), and highly concurrent (involving complex multi-threading). To evaluate if ML models are useful while developing such large-scale systems-level software, we introduce kGym (a platform) and kBench (a dataset). The kGym platform provides a SE environment for large-scale experiments on the Linux kernel, including compiling and running kernels in parallel across several virtual machines, detecting operations and crashes, inspecting logs, and querying and patching the code base. We use kGym to facilitate evaluation on kBench, a crash resolution benchmark drawn from real-world Linux kernel bugs. An example bug in kBench contains crashing stack traces, a bug-reproducer file, a developer-written fix, and other associated data. To understand current performance, we conduct baseline experiments by prompting LLMs to resolve Linux kernel crashes. Our initial evaluations reveal that the best performing LLM achieves 0.72% and 5.38% in the unassisted and assisted (i.e., buggy files disclosed to the model) settings, respectively. These results highlight the need for further research to enhance model performance in SE tasks. Improving performance on kBench requires models to master new learning skills, including understanding the cause of crashes and repairing faults, writing memory-safe and hardware-aware code, and understanding concurrency. As a result, this work opens up multiple avenues of research at the intersection of machine learning and systems software."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a12958761a391db12b0bd80e6121fc9de3b8040a",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2403-10059",
+     "ArXiv": "2403.10059",
+     "DOI": "10.48550/arXiv.2403.10059",
+     "CorpusId": 268509840
+    },
+    "title": "Repoformer: Selective Retrieval for Repository-Level Code Completion",
+    "venue": "International Conference on Machine Learning",
+    "year": 2024,
+    "citationCount": 112,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.10059, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2107535909",
+      "name": "Di Wu"
+     },
+     {
+      "authorId": "2282532086",
+      "name": "Wasi Uddin Ahmad"
+     },
+     {
+      "authorId": "2358258",
+      "name": "Dejiao Zhang"
+     },
+     {
+      "authorId": "2221639706",
+      "name": "Murali Krishna Ramanathan"
+     },
+     {
+      "authorId": "2282270342",
+      "name": "Xiaofei Ma"
+     }
+    ],
+    "abstract": "Recent advances in retrieval-augmented generation (RAG) have initiated a new era in repository-level code completion. However, the invariable use of retrieval in existing methods exposes issues in both efficiency and robustness, with a large proportion of the retrieved contexts proving unhelpful or harmful to code language models (code LMs). In this paper, we propose a selective RAG framework to avoid retrieval when unnecessary. To power this framework, we design a self-supervised learning approach to enable a code LM to accurately self-evaluate whether retrieval can improve its output quality and robustly leverage the potentially noisy retrieved contexts. Using this LM as both the selective RAG policy and the generation model, our framework achieves state-of-the-art repository-level code completion performance on diverse benchmarks including RepoEval, CrossCodeEval, and CrossCodeLongEval, a new long-form code completion benchmark. Meanwhile, our analyses show that selectively retrieving brings as much as 70% inference speedup in the online serving setting without harming the performance. We further demonstrate that our framework is able to accommodate different generation models, retrievers, and programming languages. These advancements position our framework as an important step towards more accurate and efficient repository-level code completion."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "94a5f96308729e31c1ffbc0f0618db87795092fe",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2310-06770",
+     "ArXiv": "2310.06770",
+     "DOI": "10.48550/arXiv.2310.06770",
+     "CorpusId": 263829697
+    },
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 4445,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.06770",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.06770, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "40428350",
+      "name": "Ke-Xin Pei"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     }
+    ],
+    "abstract": "Language models have outpaced our ability to evaluate them effectively, but for their future development it is essential to study the frontier of their capabilities. We find real-world software engineering to be a rich, sustainable, and challenging testbed for evaluating the next generation of language models. To this end, we introduce SWE-bench, an evaluation framework consisting of $2,294$ software engineering problems drawn from real GitHub issues and corresponding pull requests across $12$ popular Python repositories. Given a codebase along with a description of an issue to be resolved, a language model is tasked with editing the codebase to address the issue. Resolving issues in SWE-bench frequently requires understanding and coordinating changes across multiple functions, classes, and even files simultaneously, calling for models to interact with execution environments, process extremely long contexts and perform complex reasoning that goes far beyond traditional code generation tasks. Our evaluations show that both state-of-the-art proprietary models and our fine-tuned model SWE-Llama can resolve only the simplest issues. The best-performing model, Claude 2, is able to solve a mere $1.96$% of the issues. Advances on SWE-bench represent steps towards LMs that are more practical, intelligent, and autonomous."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8946891e94831adc8cddb0d32311cce2445c96d2",
+    "externalIds": {
+     "DBLP": "conf/iclr/LuBX0LH0CG024",
+     "ArXiv": "2310.02255",
+     "CorpusId": 264491155
+    },
+    "title": "MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 2017,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.02255, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2887562",
+      "name": "Pan Lu"
+     },
+     {
+      "authorId": "103404553",
+      "name": "Hritik Bansal"
+     },
+     {
+      "authorId": "2143749775",
+      "name": "Tony Xia"
+     },
+     {
+      "authorId": "2144174497",
+      "name": "Jiacheng Liu"
+     },
+     {
+      "authorId": "2109738542",
+      "name": "Chun-yue Li"
+     },
+     {
+      "authorId": "2548384",
+      "name": "Hannaneh Hajishirzi"
+     },
+     {
+      "authorId": "47413820",
+      "name": "Hao Cheng"
+     },
+     {
+      "authorId": "2256646491",
+      "name": "Kai-Wei Chang"
+     },
+     {
+      "authorId": "2253458981",
+      "name": "Michel Galley"
+     },
+     {
+      "authorId": "2256227183",
+      "name": "Jian-Feng Gao"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) and Large Multimodal Models (LMMs) exhibit impressive problem-solving skills in many tasks and domains, but their ability in mathematical reasoning in visual contexts has not been systematically studied. To bridge this gap, we present MathVista, a benchmark designed to combine challenges from diverse mathematical and visual tasks. It consists of 6,141 examples, derived from 28 existing multimodal datasets involving mathematics and 3 newly created datasets (i.e., IQTest, FunctionQA, and PaperQA). Completing these tasks requires fine-grained, deep visual understanding and compositional reasoning, which all state-of-the-art foundation models find challenging. With MathVista, we have conducted a comprehensive, quantitative evaluation of 12 prominent foundation models. The best-performing GPT-4V model achieves an overall accuracy of 49.9%, substantially outperforming Bard, the second-best performer, by 15.1%. Our in-depth analysis reveals that the superiority of GPT-4V is mainly attributed to its enhanced visual perception and mathematical reasoning. However, GPT-4V still falls short of human performance by 10.4%, as it often struggles to understand complex figures and perform rigorous reasoning. This significant gap underscores the critical role that MathVista will play in the development of general-purpose AI agents capable of tackling mathematically intensive and visually rich real-world tasks. We further explore the new ability of self-verification, the application of self-consistency, and the interactive chatbot capabilities of GPT-4V, highlighting its promising potential for future research. The project is available at https://mathvista.github.io/."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b69882cb6c7367ea91224c27982277c5e643862e",
+    "externalIds": {
+     "DBLP": "journals/todaes/ThakurAPTDKG24",
+     "ArXiv": "2308.00708",
+     "DOI": "10.1145/3643681",
+     "CorpusId": 260379192
+    },
+    "title": "VeriGen: A Large Language Model for Verilog Code Generation",
+    "venue": "ACM Trans. Design Autom. Electr. Syst.",
+    "year": 2023,
+    "citationCount": 436,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2308.00708",
+     "status": "GREEN",
+     "license": "CCBYNCSA",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2308.00708, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2057985118",
+      "name": "Shailja Thakur"
+     },
+     {
+      "authorId": "2124891963",
+      "name": "Baleegh Ahmad"
+     },
+     {
+      "authorId": "3437933",
+      "name": "H. Pearce"
+     },
+     {
+      "authorId": "143645422",
+      "name": "Benjamin Tan"
+     },
+     {
+      "authorId": "1398683279",
+      "name": "Brendan Dolan-Gavitt"
+     },
+     {
+      "authorId": "1707355",
+      "name": "R. Karri"
+     },
+     {
+      "authorId": "1696125",
+      "name": "Siddharth Garg"
+     }
+    ],
+    "abstract": "In this study, we explore the capability of Large Language Models (LLMs) to automate hardware design by automatically completing partial Verilog code, a common language for designing and modeling digital systems. We fine-tune pre-existing LLMs on Verilog datasets compiled from GitHub and Verilog textbooks. We evaluate the functional correctness of the generated Verilog code using a specially designed test suite, featuring a custom problem set and testing benches. Here, our fine-tuned open-source CodeGen-16B model outperforms the commercial state-of-the-art GPT-3.5-turbo model with a 1.1% overall increase. Upon testing with a more diverse and complex problem set, we find that the fine-tuned model shows competitive performance against state-of-the-art gpt-3.5-turbo, excelling in certain scenarios. Notably, it demonstrates a 41% improvement in generating syntactically correct Verilog code across various problem categories compared to its pre-trained counterpart, highlighting the potential of smaller, in-house LLMs in hardware design automation. We release our training/evaluation scripts and LLM checkpoints as open-source contributions."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9e3c493fb09dcd61bb05e8c5659f23327b7b6340",
+    "externalIds": {
+     "ArXiv": "2304.05128",
+     "DBLP": "journals/corr/abs-2304-05128",
+     "DOI": "10.48550/arXiv.2304.05128",
+     "CorpusId": 258059885
+    },
+    "title": "Teaching Large Language Models to Self-Debug",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 1451,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2304.05128",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2304.05128, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1425082935",
+      "name": "Xin-Yun Chen"
+     },
+     {
+      "authorId": "153698620",
+      "name": "Maxwell Lin"
+     },
+     {
+      "authorId": "3094520",
+      "name": "Nathanael Schärli"
+     },
+     {
+      "authorId": "65855107",
+      "name": "Denny Zhou"
+     }
+    ],
+    "abstract": "Large language models (LLMs) have achieved impressive performance on code generation. However, for complex programming tasks, generating the correct solution in one go becomes challenging, thus some prior works have designed program repair approaches to improve code generation performance. In this work, we propose Self-Debugging, which teaches a large language model to debug its predicted program via few-shot demonstrations. In particular, we demonstrate that Self-Debugging can teach the large language model to perform rubber duck debugging; i.e., without any human feedback on the code correctness or error messages, the model is able to identify its mistakes by investigating the execution results and explaining the generated code in natural language. Self-Debugging achieves the state-of-the-art performance on several code generation benchmarks, including the Spider dataset for text-to-SQL generation, TransCoder for C++-to-Python translation, and MBPP for text-to-Python generation. On the Spider benchmark where there are no unit tests to verify the correctness of predictions, Self-Debugging with code explanation consistently improves the baseline by 2-3%, and improves the prediction accuracy on problems of the hardest level by 9%. On TransCoder and MBPP where unit tests are available, Self-Debugging improves the baseline accuracy by up to 12%. Meanwhile, by leveraging feedback messages and reusing failed predictions, Self-Debugging notably improves sample efficiency, and can match or outperform baseline models that generate more than 10x candidate programs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6052486bc9144dc1730c12bf35323af3792a1fd0",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2212-13138",
+     "ArXiv": "2212.13138",
+     "PubMedCentral": "10396962",
+     "DOI": "10.1038/s41586-023-06291-2",
+     "CorpusId": 255124952,
+     "PubMed": "37438534"
+    },
+    "title": "Large language models encode clinical knowledge",
+    "venue": "Nature",
+    "year": 2022,
+    "citationCount": 5581,
+    "openAccessPdf": {
+     "url": "https://www.nature.com/articles/s41586-023-06291-2.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2212.13138, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "122902793",
+      "name": "K. Singhal"
+     },
+     {
+      "authorId": "40151244",
+      "name": "Shekoofeh Azizi"
+     },
+     {
+      "authorId": "2244651851",
+      "name": "Tao Tu"
+     },
+     {
+      "authorId": "145439417",
+      "name": "S. Mahdavi"
+     },
+     {
+      "authorId": "119640649",
+      "name": "Jason Wei"
+     },
+     {
+      "authorId": "3351938",
+      "name": "Hyung Won Chung"
+     },
+     {
+      "authorId": "1471909492",
+      "name": "Nathan Scales"
+     },
+     {
+      "authorId": "39132551",
+      "name": "A. Tanwani"
+     },
+     {
+      "authorId": "1396212229",
+      "name": "H. Cole-Lewis"
+     },
+     {
+      "authorId": "51231678",
+      "name": "Stephen J. Pfohl"
+     },
+     {
+      "authorId": "2067024894",
+      "name": "P. Payne"
+     },
+     {
+      "authorId": "6454443",
+      "name": "Martin G. Seneviratne"
+     },
+     {
+      "authorId": "2067332323",
+      "name": "P. Gamble"
+     },
+     {
+      "authorId": "144244303",
+      "name": "Chris Kelly"
+     },
+     {
+      "authorId": "10779549",
+      "name": "A. Babiker"
+     },
+     {
+      "authorId": "1821614764",
+      "name": "Nathanael Schärli"
+     },
+     {
+      "authorId": "2841893",
+      "name": "A. Chowdhery"
+     },
+     {
+      "authorId": "40390773",
+      "name": "P. A. Mansfield"
+     },
+     {
+      "authorId": "2315308219",
+      "name": "Dina Demner-Fushman"
+     },
+     {
+      "authorId": "2661025",
+      "name": "B. A. Y. Arcas"
+     },
+     {
+      "authorId": "47191829",
+      "name": "D. Webster"
+     },
+     {
+      "authorId": "102388768",
+      "name": "G. Corrado"
+     },
+     {
+      "authorId": "1745572",
+      "name": "Yossi Matias"
+     },
+     {
+      "authorId": "2111722061",
+      "name": "K. Chou"
+     },
+     {
+      "authorId": "2051681709",
+      "name": "Juraj Gottweis"
+     },
+     {
+      "authorId": "2213266",
+      "name": "Nenad Tomašev"
+     },
+     {
+      "authorId": "2118113314",
+      "name": "Yun Liu"
+     },
+     {
+      "authorId": "8638650",
+      "name": "Alvin Rajkomar"
+     },
+     {
+      "authorId": "3658427",
+      "name": "J. Barral"
+     },
+     {
+      "authorId": "52326632",
+      "name": "Christopher Semturs"
+     },
+     {
+      "authorId": "6413143",
+      "name": "A. Karthikesalingam"
+     },
+     {
+      "authorId": "144223091",
+      "name": "Vivek Natarajan"
+     }
+    ],
+    "abstract": "Med-PaLM, a state-of-the-art large language model for medicine, is introduced and evaluated across several medical question answering tasks, demonstrating the promise of these models in this domain. Large language models (LLMs) have demonstrated impressive capabilities, but the bar for clinical applications is high. Attempts to assess the clinical knowledge of models typically rely on automated evaluations based on limited benchmarks. Here, to address these limitations, we present MultiMedQA, a benchmark combining six existing medical question answering datasets spanning professional medicine, research and consumer queries and a new dataset of medical questions searched online, HealthSearchQA. We propose a human evaluation framework for model answers along multiple axes including factuality, comprehension, reasoning, possible harm and bias. In addition, we evaluate Pathways Language Model^ 1 (PaLM, a 540-billion parameter LLM) and its instruction-tuned variant, Flan-PaLM^ 2 on MultiMedQA. Using a combination of prompting strategies, Flan-PaLM achieves state-of-the-art accuracy on every MultiMedQA multiple-choice dataset (MedQA^ 3 , MedMCQA^ 4 , PubMedQA^ 5 and Measuring Massive Multitask Language Understanding (MMLU) clinical topics^ 6 ), including 67.6% accuracy on MedQA (US Medical Licensing Exam-style questions), surpassing the prior state of the art by more than 17%. However, human evaluation reveals key gaps. To resolve this, we introduce instruction prompt tuning, a parameter-efficient approach for aligning LLMs to new domains using a few exemplars. The resulting model, Med-PaLM, performs encouragingly, but remains inferior to clinicians. We show that comprehension, knowledge recall and reasoning improve with model scale and instruction prompt tuning, suggesting the potential utility of LLMs in medicine. Our human evaluations reveal limitations of today’s models, reinforcing the importance of both evaluation frameworks and method development in creating safe, helpful LLMs for clinical applications."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "142ebbf4760145f591166bde2564ac70c001e927",
+    "externalIds": {
+     "ArXiv": "2207.05221",
+     "DBLP": "journals/corr/abs-2207-05221",
+     "DOI": "10.48550/arXiv.2207.05221",
+     "CorpusId": 250451161
+    },
+    "title": "Language Models (Mostly) Know What They Know",
+    "venue": "arXiv.org",
+    "year": 2022,
+    "citationCount": 2204,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2207.05221",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2207.05221, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "148070327",
+      "name": "Saurav Kadavath"
+     },
+     {
+      "authorId": "2154608209",
+      "name": "Tom Conerly"
+     },
+     {
+      "authorId": "119609682",
+      "name": "Amanda Askell"
+     },
+     {
+      "authorId": "103143311",
+      "name": "T. Henighan"
+     },
+     {
+      "authorId": "1943097969",
+      "name": "Dawn Drain"
+     },
+     {
+      "authorId": "3439053",
+      "name": "Ethan Perez"
+     },
+     {
+      "authorId": "2833768",
+      "name": "Nicholas Schiefer"
+     },
+     {
+      "authorId": null,
+      "name": "Zac Hatfield-Dodds"
+     },
+     {
+      "authorId": "2142833890",
+      "name": "Nova DasSarma"
+     },
+     {
+      "authorId": "2175781319",
+      "name": "Eli Tran-Johnson"
+     },
+     {
+      "authorId": "2154610174",
+      "name": "Scott Johnston"
+     },
+     {
+      "authorId": "2513113470",
+      "name": "Sheer El Showk"
+     },
+     {
+      "authorId": "2149890773",
+      "name": "Andy Jones"
+     },
+     {
+      "authorId": "2866708",
+      "name": "Nelson Elhage"
+     },
+     {
+      "authorId": "2162194147",
+      "name": "Tristan Hume"
+     },
+     {
+      "authorId": "2111073313",
+      "name": "Anna Chen"
+     },
+     {
+      "authorId": "1486307451",
+      "name": "Yuntao Bai"
+     },
+     {
+      "authorId": "1799822",
+      "name": "Sam Bowman"
+     },
+     {
+      "authorId": "30176974",
+      "name": "Stanislav Fort"
+     },
+     {
+      "authorId": "2081806483",
+      "name": "Deep Ganguli"
+     },
+     {
+      "authorId": "39182747",
+      "name": "Danny Hernandez"
+     },
+     {
+      "authorId": "1666368339",
+      "name": "Josh Jacobson"
+     },
+     {
+      "authorId": "1583434563",
+      "name": "John Kernion"
+     },
+     {
+      "authorId": "49604482",
+      "name": "S. Kravec"
+     },
+     {
+      "authorId": "2154608229",
+      "name": "Liane Lovitt"
+     },
+     {
+      "authorId": "1978097132",
+      "name": "Kamal Ndousse"
+     },
+     {
+      "authorId": "2061321863",
+      "name": "Catherine Olsson"
+     },
+     {
+      "authorId": "1380664820",
+      "name": "Sam Ringer"
+     },
+     {
+      "authorId": "2698777",
+      "name": "D. Amodei"
+     },
+     {
+      "authorId": "31035595",
+      "name": "Tom B. Brown"
+     },
+     {
+      "authorId": "2115193883",
+      "name": "Jack Clark"
+     },
+     {
+      "authorId": "2117706920",
+      "name": "Nicholas Joseph"
+     },
+     {
+      "authorId": "2056658938",
+      "name": "Benjamin Mann"
+     },
+     {
+      "authorId": "52238703",
+      "name": "Sam McCandlish"
+     },
+     {
+      "authorId": "2287268442",
+      "name": "Chris Olah"
+     },
+     {
+      "authorId": "2053807409",
+      "name": "J. Kaplan"
+     }
+    ],
+    "abstract": "We study whether language models can evaluate the validity of their own claims and predict which questions they will be able to answer correctly. We first show that larger models are well-calibrated on diverse multiple choice and true/false questions when they are provided in the right format. Thus we can approach self-evaluation on open-ended sampling tasks by asking models to first propose answers, and then to evaluate the probability\"P(True)\"that their answers are correct. We find encouraging performance, calibration, and scaling for P(True) on a diverse array of tasks. Performance at self-evaluation further improves when we allow models to consider many of their own samples before predicting the validity of one specific possibility. Next, we investigate whether models can be trained to predict\"P(IK)\", the probability that\"I know\"the answer to a question, without reference to any particular proposed answer. Models perform well at predicting P(IK) and partially generalize across tasks, though they struggle with calibration of P(IK) on new tasks. The predicted P(IK) probabilities also increase appropriately in the presence of relevant source materials in the context, and in the presence of hints towards the solution of mathematical word problems. We hope these observations lay the groundwork for training more honest models, and for investigating how honesty generalizes to cases where models are trained on objectives other than the imitation of human writing."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e7ad08848d5d7c5c47673ffe0da06af443643bda",
+    "externalIds": {
+     "DBLP": "conf/nips/KojimaGRMI22",
+     "ArXiv": "2205.11916",
+     "DOI": "10.52202/068431-1613",
+     "CorpusId": 249017743
+    },
+    "title": "Large Language Models are Zero-Shot Reasoners",
+    "venue": "Neural Information Processing Systems",
+    "year": 2022,
+    "citationCount": 8279,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2205.11916",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2205.11916, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2081836120",
+      "name": "Takeshi Kojima"
+     },
+     {
+      "authorId": "2046135",
+      "name": "Shi-Xiang Gu"
+     },
+     {
+      "authorId": "1557386977",
+      "name": "Machel Reid"
+     },
+     {
+      "authorId": "2153732825",
+      "name": "Yutaka Matsuo"
+     },
+     {
+      "authorId": "1715282",
+      "name": "Yusuke Iwasawa"
+     }
+    ],
+    "abstract": "Pretrained large language models (LLMs) are widely used in many sub-fields of natural language processing (NLP) and generally known as excellent few-shot learners with task-specific exemplars. Notably, chain of thought (CoT) prompting, a recent technique for eliciting complex multi-step reasoning through step-by-step answer examples, achieved the state-of-the-art performances in arithmetics and symbolic reasoning, difficult system-2 tasks that do not follow the standard scaling laws for LLMs. While these successes are often attributed to LLMs' ability for few-shot learning, we show that LLMs are decent zero-shot reasoners by simply adding\"Let's think step by step\"before each answer. Experimental results demonstrate that our Zero-shot-CoT, using the same single prompt template, significantly outperforms zero-shot LLM performances on diverse benchmark reasoning tasks including arithmetics (MultiArith, GSM8K, AQUA-RAT, SVAMP), symbolic reasoning (Last Letter, Coin Flip), and other logical reasoning tasks (Date Understanding, Tracking Shuffled Objects), without any hand-crafted few-shot examples, e.g. increasing the accuracy on MultiArith from 17.7% to 78.7% and GSM8K from 10.4% to 40.7% with large InstructGPT model (text-davinci-002), as well as similar magnitudes of improvements with another off-the-shelf large model, 540B parameter PaLM. The versatility of this single prompt across very diverse reasoning tasks hints at untapped and understudied fundamental zero-shot capabilities of LLMs, suggesting high-level, multi-task broad cognitive capabilities may be extracted by simple prompting. We hope our work not only serves as the minimal strongest zero-shot baseline for the challenging reasoning benchmarks, but also highlights the importance of carefully exploring and analyzing the enormous zero-shot knowledge hidden inside LLMs before crafting finetuning datasets or few-shot exemplars."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d766bffc357127e0dc86dd69561d5aeb520d6f4c",
+    "externalIds": {
+     "ArXiv": "2203.02155",
+     "DBLP": "journals/corr/abs-2203-02155",
+     "DOI": "10.52202/068431-2011",
+     "CorpusId": 246426909
+    },
+    "title": "Training language models to follow instructions with human feedback",
+    "venue": "Neural Information Processing Systems",
+    "year": 2022,
+    "citationCount": 25129,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2203.02155, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "31793034",
+      "name": "Long Ouyang"
+     },
+     {
+      "authorId": "49387725",
+      "name": "Jeff Wu"
+     },
+     {
+      "authorId": "2115903168",
+      "name": "Xu Jiang"
+     },
+     {
+      "authorId": "2061137049",
+      "name": "Diogo Almeida"
+     },
+     {
+      "authorId": "2064084601",
+      "name": "Carroll L. Wainwright"
+     },
+     {
+      "authorId": "2051714782",
+      "name": "Pamela Mishkin"
+     },
+     {
+      "authorId": null,
+      "name": "Chong Zhang"
+     },
+     {
+      "authorId": "144517868",
+      "name": "S. Agarwal"
+     },
+     {
+      "authorId": "2117680841",
+      "name": "Katarina Slama"
+     },
+     {
+      "authorId": "2064770039",
+      "name": "Alex Ray"
+     },
+     {
+      "authorId": "47971768",
+      "name": "John D. Schulman"
+     },
+     {
+      "authorId": "2052366271",
+      "name": "Jacob Hilton"
+     },
+     {
+      "authorId": "2151735262",
+      "name": "Fraser Kelton"
+     },
+     {
+      "authorId": "2142365973",
+      "name": "Luke E. Miller"
+     },
+     {
+      "authorId": "2151735251",
+      "name": "M. Simens"
+     },
+     {
+      "authorId": "119609682",
+      "name": "Amanda Askell"
+     },
+     {
+      "authorId": "2930640",
+      "name": "Peter Welinder"
+     },
+     {
+      "authorId": "145791315",
+      "name": "Paul F. Christiano"
+     },
+     {
+      "authorId": "2990741",
+      "name": "Jan Leike"
+     },
+     {
+      "authorId": "49407415",
+      "name": "Ryan J. Lowe"
+     }
+    ],
+    "abstract": "Making language models bigger does not inherently make them better at following a user's intent. For example, large language models can generate outputs that are untruthful, toxic, or simply not helpful to the user. In other words, these models are not aligned with their users. In this paper, we show an avenue for aligning language models with user intent on a wide range of tasks by fine-tuning with human feedback. Starting with a set of labeler-written prompts and prompts submitted through the OpenAI API, we collect a dataset of labeler demonstrations of the desired model behavior, which we use to fine-tune GPT-3 using supervised learning. We then collect a dataset of rankings of model outputs, which we use to further fine-tune this supervised model using reinforcement learning from human feedback. We call the resulting models InstructGPT. In human evaluations on our prompt distribution, outputs from the 1.3B parameter InstructGPT model are preferred to outputs from the 175B GPT-3, despite having 100x fewer parameters. Moreover, InstructGPT models show improvements in truthfulness and reductions in toxic output generation while having minimal performance regressions on public NLP datasets. Even though InstructGPT still makes simple mistakes, our results show that fine-tuning with human feedback is a promising direction for aligning language models with human intent."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "acbdbf49f9bc3f151b93d9ca9a06009f4f6eb269",
+    "externalIds": {
+     "ArXiv": "2107.03374",
+     "DBLP": "journals/corr/abs-2107-03374",
+     "CorpusId": 235755472
+    },
+    "title": "Evaluating Large Language Models Trained on Code",
+    "venue": "arXiv.org",
+    "year": 2021,
+    "citationCount": 12243,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2107.03374, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2108828435",
+      "name": "Mark Chen"
+     },
+     {
+      "authorId": "2065005836",
+      "name": "Jerry Tworek"
+     },
+     {
+      "authorId": "35450887",
+      "name": "Heewoo Jun"
+     },
+     {
+      "authorId": "153930486",
+      "name": "Qiming Yuan"
+     },
+     {
+      "authorId": "1463773776",
+      "name": "Henrique Pondé de Oliveira Pinto"
+     },
+     {
+      "authorId": "2053807409",
+      "name": "J. Kaplan"
+     },
+     {
+      "authorId": "144632352",
+      "name": "Harrison Edwards"
+     },
+     {
+      "authorId": "2311887305",
+      "name": "Yuri Burda"
+     },
+     {
+      "authorId": "2117706920",
+      "name": "Nicholas Joseph"
+     },
+     {
+      "authorId": "2065151121",
+      "name": "Greg Brockman"
+     },
+     {
+      "authorId": "2064770039",
+      "name": "Alex Ray"
+     },
+     {
+      "authorId": "41158993",
+      "name": "Raul Puri"
+     },
+     {
+      "authorId": "2064404342",
+      "name": "G. Krueger"
+     },
+     {
+      "authorId": "2136008481",
+      "name": "Michael Petrov"
+     },
+     {
+      "authorId": "2103414",
+      "name": "H. Khlaaf"
+     },
+     {
+      "authorId": "144864359",
+      "name": "G. Sastry"
+     },
+     {
+      "authorId": "2051714782",
+      "name": "Pamela Mishkin"
+     },
+     {
+      "authorId": "1466431052",
+      "name": "Brooke Chan"
+     },
+     {
+      "authorId": "145565184",
+      "name": "Scott Gray"
+     },
+     {
+      "authorId": "39849748",
+      "name": "Nick Ryder"
+     },
+     {
+      "authorId": "2068123790",
+      "name": "Mikhail Pavlov"
+     },
+     {
+      "authorId": "146162186",
+      "name": "Alethea Power"
+     },
+     {
+      "authorId": "40527594",
+      "name": "Lukasz Kaiser"
+     },
+     {
+      "authorId": "2275251620",
+      "name": "Mo Bavarian"
+     },
+     {
+      "authorId": "2059411355",
+      "name": "Clemens Winter"
+     },
+     {
+      "authorId": "2275252092",
+      "name": "P. Tillet"
+     },
+     {
+      "authorId": "9927844",
+      "name": "F. Such"
+     },
+     {
+      "authorId": "80876468",
+      "name": "D. Cummings"
+     },
+     {
+      "authorId": "3407285",
+      "name": "Matthias Plappert"
+     },
+     {
+      "authorId": "2117714459",
+      "name": "Fotios Chantzis"
+     },
+     {
+      "authorId": "2057742918",
+      "name": "Elizabeth Barnes"
+     },
+     {
+      "authorId": "1404060687",
+      "name": "A. Herbert-Voss"
+     },
+     {
+      "authorId": "39121861",
+      "name": "W. H. Guss"
+     },
+     {
+      "authorId": "38967461",
+      "name": "Alex Nichol"
+     },
+     {
+      "authorId": "34800652",
+      "name": "A. Paino"
+     },
+     {
+      "authorId": "145950540",
+      "name": "N. Tezak"
+     },
+     {
+      "authorId": "2275750817",
+      "name": "Jie Tang"
+     },
+     {
+      "authorId": "2256699302",
+      "name": "Igor Babuschkin"
+     },
+     {
+      "authorId": "2054519183",
+      "name": "S. Balaji"
+     },
+     {
+      "authorId": "150298413",
+      "name": "Shantanu Jain"
+     },
+     {
+      "authorId": "2331855884",
+      "name": "William Saunders"
+     },
+     {
+      "authorId": "144239765",
+      "name": "Christopher Hesse"
+     },
+     {
+      "authorId": "153480842",
+      "name": "A. Carr"
+     },
+     {
+      "authorId": "2990741",
+      "name": "Jan Leike"
+     },
+     {
+      "authorId": "3381809",
+      "name": "Joshua Achiam"
+     },
+     {
+      "authorId": "40055795",
+      "name": "Vedant Misra"
+     },
+     {
+      "authorId": "1404556973",
+      "name": "Evan Morikawa"
+     },
+     {
+      "authorId": "38909097",
+      "name": "A. Radford"
+     },
+     {
+      "authorId": "3555117",
+      "name": "M. Knight"
+     },
+     {
+      "authorId": "35167962",
+      "name": "Miles Brundage"
+     },
+     {
+      "authorId": "2117715631",
+      "name": "M. Murati"
+     },
+     {
+      "authorId": "2059169400",
+      "name": "Katie Mayer"
+     },
+     {
+      "authorId": "2930640",
+      "name": "Peter Welinder"
+     },
+     {
+      "authorId": "39593364",
+      "name": "Bob McGrew"
+     },
+     {
+      "authorId": "2698777",
+      "name": "D. Amodei"
+     },
+     {
+      "authorId": "52238703",
+      "name": "Sam McCandlish"
+     },
+     {
+      "authorId": "1701686",
+      "name": "I. Sutskever"
+     },
+     {
+      "authorId": "2563432",
+      "name": "W. Zaremba"
+     }
+    ],
+    "abstract": "We introduce Codex, a GPT language model fine-tuned on publicly available code from GitHub, and study its Python code-writing capabilities. A distinct production version of Codex powers GitHub Copilot. On HumanEval, a new evaluation set we release to measure functional correctness for synthesizing programs from docstrings, our model solves 28.8% of the problems, while GPT-3 solves 0% and GPT-J solves 11.4%. Furthermore, we find that repeated sampling from the model is a surprisingly effective strategy for producing working solutions to difficult prompts. Using this method, we solve 70.2% of our problems with 100 samples per problem. Careful investigation of our model reveals its limitations, including difficulty with docstrings describing long chains of operations and with binding operations to variables. Finally, we discuss the potential broader impacts of deploying powerful code generation technologies, covering safety, security, and economics."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "57d1e7ac339e783898f2c3b1af55737cbeee9fc5",
+    "externalIds": {
+     "DBLP": "conf/nips/HendrycksBKABTS21",
+     "ArXiv": "2103.03874",
+     "CorpusId": 232134851
+    },
+    "title": "Measuring Mathematical Problem Solving With the MATH Dataset",
+    "venue": "NeurIPS Datasets and Benchmarks",
+    "year": 2021,
+    "citationCount": 6962,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2103.03874, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3422872",
+      "name": "Dan Hendrycks"
+     },
+     {
+      "authorId": "90909974",
+      "name": "Collin Burns"
+     },
+     {
+      "authorId": "148070327",
+      "name": "Saurav Kadavath"
+     },
+     {
+      "authorId": "2054194196",
+      "name": "Akul Arora"
+     },
+     {
+      "authorId": "104444594",
+      "name": "Steven Basart"
+     },
+     {
+      "authorId": "2090511698",
+      "name": "Eric Tang"
+     },
+     {
+      "authorId": "143711382",
+      "name": "D. Song"
+     },
+     {
+      "authorId": "5164568",
+      "name": "Jacob Steinhardt"
+     }
+    ],
+    "abstract": "Many intellectual endeavors require mathematical problem solving, but this skill remains beyond the capabilities of computers. To measure this ability in machine learning models, we introduce MATH, a new dataset of 12,500 challenging competition mathematics problems. Each problem in MATH has a full step-by-step solution which can be used to teach models to generate answer derivations and explanations. To facilitate future research and increase accuracy on MATH, we also contribute a large auxiliary pretraining dataset which helps teach models the fundamentals of mathematics. Even though we are able to increase accuracy on MATH, our results show that accuracy remains relatively low, even with enormous Transformer models. Moreover, we find that simply increasing budgets and model parameter counts will be impractical for achieving strong mathematical reasoning if scaling trends continue. While scaling Transformers is automatically solving most other text-based tasks, scaling is not currently solving MATH. To have more traction on mathematical problem solving we will likely need new algorithmic advancements from the broader research community."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e287c73a429e1fa791f52971c4660fb59c2dcd09",
+    "externalIds": {
+     "DOI": "10.1201/9781003071112-7",
+     "CorpusId": 243240798
+    },
+    "title": "Andrea",
+    "venue": "Who Calls the Tune?",
+    "year": 2020,
+    "citationCount": 415,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1201/9781003071112-7",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781003071112-7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781003071112-7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "144767238",
+      "name": "B. Hoey"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "90abbc2cf38462b954ae1b772fac9532e2ccd8b0",
+    "externalIds": {
+     "DBLP": "conf/nips/BrownMRSKDNSSAA20",
+     "MAG": "3030163527",
+     "ArXiv": "2005.14165",
+     "CorpusId": 218971783
+    },
+    "title": "Language Models are Few-Shot Learners",
+    "venue": "Neural Information Processing Systems",
+    "year": 2020,
+    "citationCount": 64869,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2005.14165, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "31035595",
+      "name": "Tom B. Brown"
+     },
+     {
+      "authorId": "2056658938",
+      "name": "Benjamin Mann"
+     },
+     {
+      "authorId": "39849748",
+      "name": "Nick Ryder"
+     },
+     {
+      "authorId": "2065894334",
+      "name": "Melanie Subbiah"
+     },
+     {
+      "authorId": "152724169",
+      "name": "J. Kaplan"
+     },
+     {
+      "authorId": "6515819",
+      "name": "Prafulla Dhariwal"
+     },
+     {
+      "authorId": "2072676",
+      "name": "Arvind Neelakantan"
+     },
+     {
+      "authorId": "67311962",
+      "name": "Pranav Shyam"
+     },
+     {
+      "authorId": "144864359",
+      "name": "G. Sastry"
+     },
+     {
+      "authorId": "119609682",
+      "name": "Amanda Askell"
+     },
+     {
+      "authorId": "144517868",
+      "name": "S. Agarwal"
+     },
+     {
+      "authorId": "1404060687",
+      "name": "A. Herbert-Voss"
+     },
+     {
+      "authorId": "2064404342",
+      "name": "G. Krueger"
+     },
+     {
+      "authorId": "103143311",
+      "name": "T. Henighan"
+     },
+     {
+      "authorId": "48422824",
+      "name": "R. Child"
+     },
+     {
+      "authorId": "1992922591",
+      "name": "A. Ramesh"
+     },
+     {
+      "authorId": "2052152920",
+      "name": "Daniel M. Ziegler"
+     },
+     {
+      "authorId": "49387725",
+      "name": "Jeff Wu"
+     },
+     {
+      "authorId": "2059411355",
+      "name": "Clemens Winter"
+     },
+     {
+      "authorId": "144239765",
+      "name": "Christopher Hesse"
+     },
+     {
+      "authorId": "2108828435",
+      "name": "Mark Chen"
+     },
+     {
+      "authorId": "2064673055",
+      "name": "Eric Sigler"
+     },
+     {
+      "authorId": "1380985420",
+      "name": "Mateusz Litwin"
+     },
+     {
+      "authorId": "145565184",
+      "name": "Scott Gray"
+     },
+     {
+      "authorId": "1490681878",
+      "name": "Benjamin Chess"
+     },
+     {
+      "authorId": "2115193883",
+      "name": "Jack Clark"
+     },
+     {
+      "authorId": "133740015",
+      "name": "Christopher Berner"
+     },
+     {
+      "authorId": "52238703",
+      "name": "Sam McCandlish"
+     },
+     {
+      "authorId": "38909097",
+      "name": "A. Radford"
+     },
+     {
+      "authorId": "1701686",
+      "name": "I. Sutskever"
+     },
+     {
+      "authorId": "2698777",
+      "name": "D. Amodei"
+     }
+    ],
+    "abstract": "Recent work has demonstrated substantial gains on many NLP tasks and benchmarks by pre-training on a large corpus of text followed by fine-tuning on a specific task. While typically task-agnostic in architecture, this method still requires task-specific fine-tuning datasets of thousands or tens of thousands of examples. By contrast, humans can generally perform a new language task from only a few examples or from simple instructions - something which current NLP systems still largely struggle to do. Here we show that scaling up language models greatly improves task-agnostic, few-shot performance, sometimes even reaching competitiveness with prior state-of-the-art fine-tuning approaches. Specifically, we train GPT-3, an autoregressive language model with 175 billion parameters, 10x more than any previous non-sparse language model, and test its performance in the few-shot setting. For all tasks, GPT-3 is applied without any gradient updates or fine-tuning, with tasks and few-shot demonstrations specified purely via text interaction with the model. GPT-3 achieves strong performance on many NLP datasets, including translation, question-answering, and cloze tasks, as well as several tasks that require on-the-fly reasoning or domain adaptation, such as unscrambling words, using a novel word in a sentence, or performing 3-digit arithmetic. At the same time, we also identify some datasets where GPT-3's few-shot learning still struggles, as well as some datasets where GPT-3 faces methodological issues related to training on large web corpora. Finally, we find that GPT-3 can generate samples of news articles which human evaluators have difficulty distinguishing from articles written by humans. We discuss broader societal impacts of this finding and of GPT-3 in general."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "60b8ad6177230ad5402af409a6edb5af441baeb4",
+    "externalIds": {
+     "ArXiv": "2004.12832",
+     "MAG": "3021397474",
+     "DBLP": "journals/corr/abs-2004-12832",
+     "DOI": "10.1145/3397271.3401075",
+     "CorpusId": 216553223
+    },
+    "title": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+    "venue": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval",
+    "year": 2020,
+    "citationCount": 2666,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2004.12832, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "144112155",
+      "name": "O. Khattab"
+     },
+     {
+      "authorId": "143834867",
+      "name": "M. Zaharia"
+     }
+    ],
+    "abstract": "Recent progress in Natural Language Understanding (NLU) is driving fast-paced advances in Information Retrieval (IR), largely owed to fine-tuning deep language models (LMs) for document ranking. While remarkably effective, the ranking models based on these LMs increase computational cost by orders of magnitude over prior approaches, particularly as they must feed each query-document pair through a massive neural network to compute a single relevance score. To tackle this, we present ColBERT, a novel ranking model that adapts deep LMs (in particular, BERT) for efficient retrieval. ColBERT introduces a late interaction architecture that independently encodes the query and the document using BERT and then employs a cheap yet powerful interaction step that models their fine-grained similarity. By delaying and yet retaining this fine-granular interaction, ColBERT can leverage the expressiveness of deep LMs while simultaneously gaining the ability to pre-compute document representations offline, considerably speeding up query processing. Crucially, ColBERT's pruning-friendly interaction mechanism enables leveraging vector-similarity indexes for end-to-end retrieval directly from millions of documents. We extensively evaluate ColBERT using two recent passage search datasets. Results show that ColBERT's effectiveness is competitive with existing BERT-based models (and outperforms every non-BERT baseline), while executing two orders-of-magnitude faster and requiring up to four orders-of-magnitude fewer FLOPs per query."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b26f2037f769d5ffc5f7bdcec2de8da28ec14bee",
+    "externalIds": {
+     "MAG": "3015883388",
+     "ArXiv": "2004.04906",
+     "DBLP": "conf/emnlp/KarpukhinOMLWEC20",
+     "ACL": "2020.emnlp-main.550",
+     "DOI": "10.18653/v1/2020.emnlp-main.550",
+     "CorpusId": 215737187
+    },
+    "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+    "venue": "Conference on Empirical Methods in Natural Language Processing",
+    "year": 2020,
+    "citationCount": 7372,
+    "openAccessPdf": {
+     "url": "https://www.aclweb.org/anthology/2020.emnlp-main.550.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2004.04906, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2067091563",
+      "name": "Vladimir Karpukhin"
+     },
+     {
+      "authorId": "9185192",
+      "name": "Barlas Oğuz"
+     },
+     {
+      "authorId": "48872685",
+      "name": "Sewon Min"
+     },
+     {
+      "authorId": "145222654",
+      "name": "Patrick Lewis"
+     },
+     {
+      "authorId": "51183248",
+      "name": "Ledell Yu Wu"
+     },
+     {
+      "authorId": "2068070",
+      "name": "Sergey Edunov"
+     },
+     {
+      "authorId": "50536468",
+      "name": "Danqi Chen"
+     },
+     {
+      "authorId": "144105277",
+      "name": "Wen-tau Yih"
+     }
+    ],
+    "abstract": "Open-domain question answering relies on efficient passage retrieval to select candidate contexts, where traditional sparse vector space models, such as TF-IDF or BM25, are the de facto method. In this work, we show that retrieval can be practically implemented using dense representations alone, where embeddings are learned from a small number of questions and passages by a simple dual-encoder framework. When evaluated on a wide range of open-domain QA datasets, our dense retriever outperforms a strong Lucene-BM25 system largely by 9%-19% absolute in terms of top-20 passage retrieval accuracy, and helps our end-to-end QA system establish new state-of-the-art on multiple open-domain QA benchmarks."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e6c561d02500b2596a230b341a8eb8b921ca5bf2",
+    "externalIds": {
+     "MAG": "3001279689",
+     "DBLP": "journals/corr/abs-2001-08361",
+     "ArXiv": "2001.08361",
+     "CorpusId": 210861095
+    },
+    "title": "Scaling Laws for Neural Language Models",
+    "venue": "arXiv.org",
+    "year": 2020,
+    "citationCount": 9364,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2001.08361, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "152724169",
+      "name": "J. Kaplan"
+     },
+     {
+      "authorId": "52238703",
+      "name": "Sam McCandlish"
+     },
+     {
+      "authorId": "103143311",
+      "name": "T. Henighan"
+     },
+     {
+      "authorId": "31035595",
+      "name": "Tom B. Brown"
+     },
+     {
+      "authorId": "1490681878",
+      "name": "Benjamin Chess"
+     },
+     {
+      "authorId": "48422824",
+      "name": "R. Child"
+     },
+     {
+      "authorId": "145565184",
+      "name": "Scott Gray"
+     },
+     {
+      "authorId": "38909097",
+      "name": "A. Radford"
+     },
+     {
+      "authorId": "49387725",
+      "name": "Jeff Wu"
+     },
+     {
+      "authorId": "2698777",
+      "name": "D. Amodei"
+     }
+    ],
+    "abstract": "We study empirical scaling laws for language model performance on the cross-entropy loss. The loss scales as a power-law with model size, dataset size, and the amount of compute used for training, with some trends spanning more than seven orders of magnitude. Other architectural details such as network width or depth have minimal effects within a wide range. Simple equations govern the dependence of overfitting on model/dataset size and the dependence of training speed on model size. These relationships allow us to determine the optimal allocation of a fixed compute budget. Larger models are significantly more sample-efficient, such that optimally compute-efficient training involves training very large models on a relatively modest amount of data and stopping significantly before convergence."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a75649771901a4881b44c0ceafa469fcc6e6f968",
+    "externalIds": {
+     "MAG": "3044438666",
+     "ArXiv": "1911.12543",
+     "DBLP": "journals/tacl/JiangXAN20",
+     "DOI": "10.1162/tacl_a_00324",
+     "CorpusId": 208513249
+    },
+    "title": "How Can We Know What Language Models Know?",
+    "venue": "Transactions of the Association for Computational Linguistics",
+    "year": 2019,
+    "citationCount": 1710,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1162/tacl_a_00324",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1911.12543, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2669515",
+      "name": "Zhengbao Jiang"
+     },
+     {
+      "authorId": "40027632",
+      "name": "Frank F. Xu"
+     },
+     {
+      "authorId": "50007145",
+      "name": "J. Araki"
+     },
+     {
+      "authorId": "1700325",
+      "name": "Graham Neubig"
+     }
+    ],
+    "abstract": "Abstract Recent work has presented intriguing results examining the knowledge contained in language models (LMs) by having the LM fill in the blanks of prompts such as “Obama is a __ by profession”. These prompts are usually manually created, and quite possibly sub-optimal; another prompt such as “Obama worked as a __ ” may result in more accurately predicting the correct profession. Because of this, given an inappropriate prompt, we might fail to retrieve facts that the LM does know, and thus any given prompt only provides a lower bound estimate of the knowledge contained in an LM. In this paper, we attempt to more accurately estimate the knowledge contained in LMs by automatically discovering better prompts to use in this querying process. Specifically, we propose mining-based and paraphrasing-based methods to automatically generate high-quality and diverse prompts, as well as ensemble methods to combine answers from different prompts. Extensive experiments on the LAMA benchmark for extracting relational knowledge from LMs demonstrate that our methods can improve accuracy from 31.1% to 39.6%, providing a tighter lower bound on what LMs know. We have released the code and the resulting LM Prompt And Query Archive (LPAQA) at https://github.com/jzbjyb/LPAQA."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "33ea2f8f0c6d6bd5349361c65fda23b01226fd3a",
+    "externalIds": {
+     "MAG": "2981689050",
+     "DBLP": "conf/sosp/KimXKYXK19",
+     "DOI": "10.1145/3341301.3359662",
+     "CorpusId": 204779719
+    },
+    "title": "Finding semantic bugs in file systems with an extensible fuzzing framework",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2019,
+    "citationCount": 118,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3341301.3359662",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3341301.3359662?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3341301.3359662, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "19185676",
+      "name": "Seulbae Kim"
+     },
+     {
+      "authorId": "2110682254",
+      "name": "Meng Xu"
+     },
+     {
+      "authorId": "1909974",
+      "name": "Sanidhya Kashyap"
+     },
+     {
+      "authorId": "46849373",
+      "name": "Jungyeon Yoon"
+     },
+     {
+      "authorId": "2152919753",
+      "name": "Wen Xu"
+     },
+     {
+      "authorId": "3254849",
+      "name": "Taesoo Kim"
+     }
+    ],
+    "abstract": "File systems are too large to be bug free. Although handwritten test suites have been widely used to stress file systems, they can hardly keep up with the rapid increase in file system size and complexity, leading to new bugs being introduced and reported regularly. These bugs come in various flavors: simple buffer overflows to sophisticated semantic bugs. Although bug-specific checkers exist, they generally lack a way to explore file system states thoroughly. More importantly, no turnkey solution exists that unifies the checking effort of various aspects of a file system under one umbrella. In this paper, we highlight the potential of applying fuzzing to find not just memory errors but, in theory, any type of file system bugs with an extensible fuzzing framework: Hydra. Hydra provides building blocks for file system fuzzing, including input mutators, feedback engines, a libOS-based executor, and a bug reproducer with test case minimization. As a result, developers only need to focus on building the core logic for finding bugs of their own interests. We showcase the effectiveness of Hydra with four checkers that hunt crash inconsistency, POSIX violations, logic assertion failures, and memory errors. So far, Hydra has discovered 91 new bugs in Linux file systems, including one in a verified file system (FSCQ), as well as four POSIX violations."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d0086b86103a620a86bc918746df0aa642e2a8a3",
+    "externalIds": {
+     "MAG": "2996758945",
+     "DBLP": "journals/corr/abs-1909-01066",
+     "ArXiv": "1909.01066",
+     "ACL": "D19-1250",
+     "DOI": "10.18653/v1/D19-1250",
+     "CorpusId": 202539551
+    },
+    "title": "Language Models as Knowledge Bases?",
+    "venue": "Conference on Empirical Methods in Natural Language Processing",
+    "year": 2019,
+    "citationCount": 3362,
+    "openAccessPdf": {
+     "url": "https://www.aclweb.org/anthology/D19-1250.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1909.01066, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "40052301",
+      "name": "F. Petroni"
+     },
+     {
+      "authorId": "2620211",
+      "name": "Tim Rocktäschel"
+     },
+     {
+      "authorId": "145222654",
+      "name": "Patrick Lewis"
+     },
+     {
+      "authorId": "152918929",
+      "name": "A. Bakhtin"
+     },
+     {
+      "authorId": "39417610",
+      "name": "Yuxiang Wu"
+     },
+     {
+      "authorId": "143622869",
+      "name": "Alexander H. Miller"
+     },
+     {
+      "authorId": "48662861",
+      "name": "Sebastian Riedel"
+     }
+    ],
+    "abstract": "Recent progress in pretraining language models on large textual corpora led to a surge of improvements for downstream NLP tasks. Whilst learning linguistic knowledge, these models may also be storing relational knowledge present in the training data, and may be able to answer queries structured as “fill-in-the-blank” cloze statements. Language models have many advantages over structured knowledge bases: they require no schema engineering, allow practitioners to query about an open class of relations, are easy to extend to more data, and require no human supervision to train. We present an in-depth analysis of the relational knowledge already present (without fine-tuning) in a wide range of state-of-the-art pretrained language models. We find that (i) without fine-tuning, BERT contains relational knowledge competitive with traditional NLP methods that have some access to oracle knowledge, (ii) BERT also does remarkably well on open-domain question answering against a supervised baseline, and (iii) certain types of factual knowledge are learned much more readily than others by standard language model pretraining approaches. The surprisingly strong ability of these models to recall factual knowledge without any fine-tuning demonstrates their potential as unsupervised open-domain QA systems. The code to reproduce our analysis is available at https://github.com/facebookresearch/LAMA."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2fce5f616140790a8b3de438c3c159a618a53681",
+    "externalIds": {
+     "DBLP": "conf/osdi/MohanMPRC18",
+     "MAG": "2953215929",
+     "ArXiv": "1810.02904",
+     "CorpusId": 52941291
+    },
+    "title": "Finding Crash-Consistency Bugs with Bounded Black-Box Crash Testing",
+    "venue": "USENIX Symposium on Operating Systems Design and Implementation",
+    "year": 2018,
+    "citationCount": 98,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1810.02904, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3083814",
+      "name": "Jayashree Mohan"
+     },
+     {
+      "authorId": "2110461903",
+      "name": "Ashlie Martinez"
+     },
+     {
+      "authorId": "51110777",
+      "name": "Soujanya Ponnapalli"
+     },
+     {
+      "authorId": "145545304",
+      "name": "P. Raju"
+     },
+     {
+      "authorId": "2002462",
+      "name": "Vijay Chidambaram"
+     }
+    ],
+    "abstract": "We present a new approach to testing file-system crash consistency: bounded black-box crash testing (B3). B3 tests the file system in a black-box manner using workloads of file-system operations. Since the space of possible workloads is infinite, B3 bounds this space based on parameters such as the number of file-system operations or which operations to include, and exhaustively generates workloads within this bounded space. Each workload is tested on the target file system by simulating power-loss crashes while the workload is being executed, and checking if the file system recovers to a correct state after each crash. B3 builds upon insights derived from our study of crash-consistency bugs reported in Linux file systems in the last five years. We observed that most reported bugs can be reproduced using small workloads of three or fewer file-system operations on a newly-created file system, and that all reported bugs result from crashes after fsync() related system calls. We build two tools, CRASHMONKEY and ACE, to demonstrate the effectiveness of this approach. Our tools are able to find 24 out of the 26 crash-consistency bugs reported in the last five years. Our tools also revealed 10 new crash-consistency bugs in widely-used, mature Linux file systems, seven of which existed in the kernel since 2014. The new bugs result in severe consequences like broken rename atomicity and loss of persisted files."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f5b48b32f3f66b8f000640e15baf306291a521ee",
+    "externalIds": {
+     "MAG": "2760929194",
+     "DBLP": "conf/sosp/BhatECKZ17",
+     "DOI": "10.1145/3132747.3132779",
+     "CorpusId": 20942935
+    },
+    "title": "Scaling a file system to many cores using an operation log",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2017,
+    "citationCount": 63,
+    "openAccessPdf": {
+     "url": "http://dl.acm.org/ft_gateway.cfm?id=3132779&type=pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3132747.3132779?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3132747.3132779, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2823917",
+      "name": "Srivatsa S. Bhat"
+     },
+     {
+      "authorId": "27088090",
+      "name": "Rasha Eqbal"
+     },
+     {
+      "authorId": "3098834",
+      "name": "A. Clements"
+     },
+     {
+      "authorId": "1681493",
+      "name": "M. F. Kaashoek"
+     },
+     {
+      "authorId": "1789973",
+      "name": "N. Zeldovich"
+     }
+    ],
+    "abstract": "It is challenging to simultaneously achieve multicore scalability and high disk throughput in a file system. For example, even for commutative operations like creating different files in the same directory, current file systems introduce cache-line conflicts when updating an in-memory copy of the on-disk directory block, which limits scalability. ScaleFS is a novel file system design that decouples the in-memory file system from the on-disk file system using per-core operation logs. This design facilitates the use of highly concurrent data structures for the in-memory representation, which allows commutative operations to proceed without cache conflicts and hence scale perfectly. ScaleFS logs operations in a per-core log so that it can delay propagating updates to the disk representation (and the cache-line conflicts involved in doing so) until an fsync. The fsync call merges the per-core logs and applies the operations to disk. ScaleFS uses several techniques to perform the merge correctly while achieving good performance: timestamped linearization points to order updates without introducing cache-line conflicts, absorption of logged operations, and dependency tracking across operations. Experiments with a prototype of ScaleFS show that its implementation has no cache conflicts for 99% of test cases of commutative operations generated by Commuter, scales well on an 80-core machine, and provides on-disk performance that is comparable to that of Linux ext4."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "53328f7ba8b8abd3ceda234b70d4135bb6668b9c",
+    "externalIds": {
+     "MAG": "1172733195",
+     "DBLP": "conf/fast/LeeSHC15",
+     "CorpusId": 14566236
+    },
+    "title": "F2FS: A New File System for Flash Storage",
+    "venue": "USENIX Conference on File and Storage Technologies",
+    "year": 2015,
+    "citationCount": 511,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2279184633",
+      "name": "Chang Lee"
+     },
+     {
+      "authorId": "73437008",
+      "name": "Do-Yoon Sim"
+     },
+     {
+      "authorId": "2519104",
+      "name": "J. Hwang"
+     },
+     {
+      "authorId": "34226565",
+      "name": "Sangyeun Cho"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "fbd9d1056ffbd18c2b53ee7abbe1521c7066df47",
+    "externalIds": {
+     "MAG": "1964802076",
+     "DBLP": "journals/tos/RodehBM13",
+     "DOI": "10.1145/2501620.2501623",
+     "CorpusId": 3346987
+    },
+    "title": "BTRFS: The Linux B-Tree Filesystem",
+    "venue": "TOS",
+    "year": 2013,
+    "citationCount": 488,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2501620.2501623?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2501620.2501623, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2567561",
+      "name": "O. Rodeh"
+     },
+     {
+      "authorId": "10675104",
+      "name": "Josef Bacik"
+     },
+     {
+      "authorId": "2055781613",
+      "name": "Chris Mason"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f6518b386d0883ca1117d5d87a22d365b4c2b3d6",
+    "externalIds": {
+     "DBLP": "conf/fast/LuAAL13",
+     "MAG": "2584459836",
+     "DOI": "10.1145/2560012",
+     "CorpusId": 6594561
+    },
+    "title": "A Study of Linux File System Evolution",
+    "venue": "USENIX Conference on File and Storage Technologies",
+    "year": 2013,
+    "citationCount": 171,
+    "openAccessPdf": {
+     "url": "http://research.cs.wisc.edu/adsl/Publications/fsstudy-fast13.pdf",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2560012?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2560012, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2170646",
+      "name": "Lan-Yue Lu"
+     },
+     {
+      "authorId": "1398193802",
+      "name": "Andrea C. Arpaci-Dusseau"
+     },
+     {
+      "authorId": "1398193806",
+      "name": "Remzi H. Arpaci-Dusseau"
+     },
+     {
+      "authorId": "144134982",
+      "name": "Shan Lu"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "47ced790a563344efae66588b5fb7fe6cca29ed3",
+    "externalIds": {
+     "MAG": "2155482025",
+     "DBLP": "journals/ftir/RobertsonZ09",
+     "DOI": "10.1561/1500000019",
+     "CorpusId": 207178704
+    },
+    "title": "The Probabilistic Relevance Framework: BM25 and Beyond",
+    "venue": "Foundations and Trends in Information Retrieval",
+    "year": 2009,
+    "citationCount": 6628,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1561/1500000019?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1561/1500000019, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "144430625",
+      "name": "S. Robertson"
+     },
+     {
+      "authorId": "2833561",
+      "name": "H. Zaragoza"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c5de8202da04a88a0122ac2c21780cd9ec3db43b",
+    "externalIds": {
+     "DBLP": "conf/osdi/WeilBMLM06",
+     "MAG": "1999984505",
+     "CorpusId": 5159428
+    },
+    "title": "Ceph: a scalable, high-performance distributed file system",
+    "venue": "USENIX Symposium on Operating Systems Design and Implementation",
+    "year": 2006,
+    "citationCount": 2025,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "3121854",
+      "name": "S. Weil"
+     },
+     {
+      "authorId": "1681959",
+      "name": "S. Brandt"
+     },
+     {
+      "authorId": "1695221",
+      "name": "E. L. Miller"
+     },
+     {
+      "authorId": "145147017",
+      "name": "Darrell D. E. Long"
+     },
+     {
+      "authorId": "3198700",
+      "name": "C. Maltzahn"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "012ab4527d6aee2387c243d304c624f3b9cf03f3",
+    "externalIds": {
+     "MAG": "2135652458",
+     "DBLP": "conf/usenix/Sweeney96",
+     "CorpusId": 14330296
+    },
+    "title": "Scalability in the XFS File System",
+    "venue": "USENIX Annual Technical Conference",
+    "year": 1996,
+    "citationCount": 492,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "50166405",
+      "name": "A. Sweeney"
+     },
+     {
+      "authorId": "49912585",
+      "name": "Doug Doucette"
+     },
+     {
+      "authorId": "2146240775",
+      "name": "Wei Hu"
+     },
+     {
+      "authorId": "2107784674",
+      "name": "C. Anderson"
+     },
+     {
+      "authorId": "1818964",
+      "name": "Michael Y. Nishimoto"
+     },
+     {
+      "authorId": "144759503",
+      "name": "G. Peck"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "24d8abe49a6985250ee0645b31ae4462fb7bef33",
+    "externalIds": {
+     "MAG": "128208790",
+     "CorpusId": 59902067
+    },
+    "title": "Operating System Concepts, 4th Ed.",
+    "venue": "",
+    "year": 1993,
+    "citationCount": 346,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "69464713",
+      "name": "Abraham Siberschatz"
+     },
+     {
+      "authorId": "145583468",
+      "name": "P. Galvin"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a831bebe3947d22c88d84882fcd5cd2c09893171",
+    "externalIds": {
+     "DBLP": "conf/sosp/RosenblumO91",
+     "MAG": "2108183412",
+     "DOI": "10.1145/121132.121137",
+     "CorpusId": 28452863
+    },
+    "title": "The design and implementation of a log-structured file system",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 1991,
+    "citationCount": 2210,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/121132.121137",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/121132.121137?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/121132.121137, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "8373823",
+      "name": "Mendel Rosenblum"
+     },
+     {
+      "authorId": "144906845",
+      "name": "J. Ousterhout"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": ". Linux Kernel Source Code",
+    "venue": "github",
+    "year": 2026,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "MINIMAX",
+    "venue": "MiniMax",
+    "year": 2026,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "GPT-5.2 Technical Report",
+    "venue": "OpenAI",
+    "year": 2025,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "The Claude 4.6 Model Family",
+    "venue": "Anthropic Technical Report",
+    "year": 2025,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Gemini 3 Pro: Next-Generation Frontier Models",
+    "venue": "Google",
+    "year": 2025,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Learning Dense Representations for Sparse Retrieval",
+    "venue": "Proceedings of the 44th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+    "year": 2021,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Design and Analysis of Experiments (9th ed.)",
+    "venue": "",
+    "year": 2017,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "AfastfilesystemforUNIX",
+    "venue": "ACMTransactionsonComputer Systems (TOCS)",
+    "year": 1984,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2022. Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "venue": "Advances in Neural Information Processing Systems",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2024. Many-ShotIn-ContextLearning",
+    "venue": "AdvancesinNeuralInformationProcessing Systems (NeurIPS)",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c3bbf7df46181da7e72804dcd5b380ffad27a80e",
+    "externalIds": {
+     "CorpusId": 15350257
+    },
+    "title": "This Paper Is Included in the Proceedings of the 12th Usenix Symposium on Operating Systems Design and Implementation (osdi '16). Push-button Verification of File Systems via Crash Refinement Push-button Verification of File Systems via Crash Refinement",
+    "venue": "",
+    "year": null,
+    "citationCount": 134,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "3133276",
+      "name": "Helgi Sigurbjarnarson"
+     },
+     {
+      "authorId": "48712671",
+      "name": "James Bornholt"
+     },
+     {
+      "authorId": "1833123",
+      "name": "Emina Torlak"
+     },
+     {
+      "authorId": "2108250479",
+      "name": "Xi Wang"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2025. GLM-5: An Open Bilingual Pre-Trained Model",
+    "venue": "arXiv",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2024. AutoOS: make your OS more powerful by exploiting large language models",
+    "venue": "Proceedings of the 41st International Conference on Machine Learning (Vienna, Austria) (ICML’24) . JMLR.org, Article 292",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2023. Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+    "venue": "International Conference on Learning Representations (ICLR)",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2024. RTLLM: An Open-Source Benchmark for Design RTL Generation with Large Language Model",
+    "venue": "2024 29th Asia and South Pacific Design Automation Conference (ASP-DAC)",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2023.Starcoder:maythesourcebewithyou!",
+    "venue": "arXiv",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Anthropic",
+    "venue": "Anthropic Claude-Code",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

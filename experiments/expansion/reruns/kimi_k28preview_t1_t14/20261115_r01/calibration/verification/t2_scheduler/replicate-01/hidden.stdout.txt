@@ -1,0 +1,7 @@
+[PASS] priority_order
+[PASS] sleep_timing
+[PASS] wake_and_lost_wakeup
+[PASS] exit_and_capacity
+[PASS] randomized_invariants
+[PASS] long_run_and_edges
+ALL HIDDEN TESTS PASSED

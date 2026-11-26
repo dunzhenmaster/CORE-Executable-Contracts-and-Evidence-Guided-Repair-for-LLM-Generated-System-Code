@@ -1,0 +1,2637 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.25333, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "Specula: Scaling formal specifications for autonomous model checking of system code",
+  "authors": [
+   {
+    "authorId": "2375765221",
+    "name": "Q. Cheng"
+   },
+   {
+    "authorId": "2385792818",
+    "name": "Saad Mohammad Rafid Pial"
+   },
+   {
+    "authorId": "2297514355",
+    "name": "Ruize Tang"
+   },
+   {
+    "authorId": "2365312520",
+    "name": "Yiming Su"
+   },
+   {
+    "authorId": "2401275477",
+    "name": "Emilie Ma"
+   },
+   {
+    "authorId": "2203380226",
+    "name": "Finn Hackett"
+   },
+   {
+    "authorId": "2337336010",
+    "name": "Ivan Beschastnikh"
+   },
+   {
+    "authorId": "2254318852",
+    "name": "Yu Huang"
+   },
+   {
+    "authorId": "2269952888",
+    "name": "Tianyin Xu"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "ba5d8965da8c621fce22f91eca0ce7b1952044db",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2605-17475",
+     "ArXiv": "2605.17475",
+     "DOI": "10.1145/3808218",
+     "CorpusId": 288655290
+    },
+    "title": "Event-B Agent: Towards LLM Agent for Formal Model Synthesis and Repair",
+    "venue": "Proc. ACM Softw. Eng.",
+    "year": 2026,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3808218",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.17475, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2377315671",
+      "name": "Hong-Shu Wang"
+     },
+     {
+      "authorId": "2249763603",
+      "name": "Xin-Yue Zuo"
+     },
+     {
+      "authorId": "2385502414",
+      "name": "Yuhan Sun"
+     },
+     {
+      "authorId": "2108495941",
+      "name": "Qin Li"
+     },
+     {
+      "authorId": "1389244193",
+      "name": "Y. Ait-Ameur"
+     },
+     {
+      "authorId": "2152487387",
+      "name": "J. Dong"
+     }
+    ],
+    "abstract": "Building software that is correct by construction is a long-standing goal in software engineering, as it ensures reliability during design and development rather than after deployment. Formal methods realize this vision by enabling the expression of system behavior and requirements in mathematics, thereby guaranteeing correctness through formal verification, including theorem proving and model checking. However, the steep learning curve and demand for mathematical expertise hinder the widespread adoption of formal methods. Large language models (LLMs) have recently shown promise in bridging this gap through autoformalization. However, existing LLM-based approaches are largely limited to isolated tasks, such as theorem proving without formalization or model synthesis with insufficient verification. While valuable, these efforts do not fully exploit the potential of a more comprehensive framework in which models and proofs evolve together, a process that closely reflects real-world development practice. To address this gap, we propose Event-B Agent, a novel framework inspired by the interleaved nature of software design. Given natural language requirements, Event-B Agent constructs an initial model and iteratively repairs and refines it using formal verification feedback. Refinement simplifies proof discharge, while repair of models and proofs ensures the soundness of each refinement step. Together, these two components reinforce each other to progressively improve the model quality. Evaluation across systems of varying complexity demonstrates that Event-B Agent substantially outperforms baselines in end-to-end formal model synthesis and repair, while maintaining reasonable efficiency. These results suggest that Event-B Agent is a promising step toward correct-by-construction formal model synthesis and repair."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "220a20b046af83f448b405111d76c45168ae2421",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2605-03822",
+     "ArXiv": "2605.03822",
+     "DOI": "10.1145/3832783.3834503",
+     "CorpusId": 287980224
+    },
+    "title": "KVerus: Scalable and Resilient Formal Verification Proof Generation for Rust Code",
+    "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
+    "year": 2026,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3832783.3834503?download=true",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.03822, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2108398591",
+      "name": "Yu-Wei Liu"
+     },
+     {
+      "authorId": "2280067114",
+      "name": "Xin-Yi Wan"
+     },
+     {
+      "authorId": "2348077995",
+      "name": "Yan-Hao Wang"
+     },
+     {
+      "authorId": "2321494799",
+      "name": "Ming-Hua Wang"
+     },
+     {
+      "authorId": "2321921653",
+      "name": "Lin Huang"
+     },
+     {
+      "authorId": "2321489138",
+      "name": "Tao Wei"
+     }
+    ],
+    "abstract": "Repository-scale formal verification is becoming practical for Rust systems, but maintaining and extending proofs remains expensive in real projects. In the Asterinas Rust OS kernel, the CortenMM memory-management module requires Verus proofs that cross file and module boundaries, reuse project-specific lemmas with limited documentation, and survive frequent Verus/toolchain evolution. Existing LLM-based proof-generation methods are mostly designed for small or single-file tasks, and they do not provide the structural project knowledge or verifier-aware repair needed in such a repository-scale verification workflow. This paper presents KVerus, a practical LLM-assisted workflow for Verus proof generation in evolving Rust repositories. KVerus builds a dynamic knowledge base over code metadata, lemma semantics, and Verus/toolchain knowledge. It combines dependency-aware context extraction, semantic lemma retrieval, and error-driven refinement to generate Verus proof code that is checked by the verifier and then reviewed by engineers. In CortenMM, KVerus generated verifier-passing proof patches that verified 23 previously unverified functions, introduced 6 reusable lemmas, and accounted for 21.0% of the proof code in the module; these patches were accepted upstream by Asterinas developers. The CortenMM experience also exposed practical boundary cases, including incorrect specifications that required human repair and generated proofs that benefited from human cleanup. Across benchmarks, KVerus achieves a 51.0% success rate on three repository-level benchmarks with cross-file dependencies, compared with 4.5% for a multi-round prompting baseline, and verifies 80.2% of tasks on three single-file benchmarks. These experiences and results show that LLM-assisted proof generation can move beyond benchmark-oriented synthesis and become a maintainable workflow for repository-scale Rust verification."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3c30946fb31a856e0126173dbb8dbca8a418bdc5",
+    "externalIds": {
+     "DBLP": "conf/eurosys/CauliLCMJBCFSTS26",
+     "DOI": "10.1145/3767295.3803626",
+     "CorpusId": 287735437
+    },
+    "title": "Lessons Learned from Incorporating Formal Methods in Huawei Cloud Reliability",
+    "venue": "European Conference on Computer Systems",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3767295.3803626",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3767295.3803626?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3767295.3803626, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "17949189",
+      "name": "Claudia Cauli"
+     },
+     {
+      "authorId": "2281741869",
+      "name": "Timo Lang"
+     },
+     {
+      "authorId": "2125236967",
+      "name": "Shuo Chen"
+     },
+     {
+      "authorId": "2183482",
+      "name": "Sebti Mouelhi"
+     },
+     {
+      "authorId": "2309432608",
+      "name": "Xin Jin"
+     },
+     {
+      "authorId": "144335986",
+      "name": "Subhajit Bandopadhyay"
+     },
+     {
+      "authorId": "49794864",
+      "name": "Xu-Sheng Chen"
+     },
+     {
+      "authorId": "10675987",
+      "name": "Ya-Zhi Feng"
+     },
+     {
+      "authorId": "2112980777",
+      "name": "Hao-Ze Song"
+     },
+     {
+      "authorId": "2431561231",
+      "name": "Linhua Tang"
+     },
+     {
+      "authorId": "2305617017",
+      "name": "Zhenli Sheng"
+     },
+     {
+      "authorId": "2431390956",
+      "name": "Ananth Shrinivas Srinath"
+     }
+    ],
+    "abstract": "Formal methods are increasingly adopted in systems where reliability and correctness are critical, enabled by improvements in tool usability, speed, and automation. This industrial experience report presents three projects at Huawei Cloud showcasing different trade-offs in investment and assurance levels. We applied probabilistic concurrency testing, model checking, and deductive verification to two foundational services in the database and networking domains: the K2 transactional key-value store and the Global Server Load Balancer (GSLB). Our work discovered bugs across different system layers—from design to implementation—which led to enhanced reliability, protocol simplifications, improved understanding, and generally higher developer confidence. To support practical adoption, we provide empirical and anecdotal data—including person-month effort metrics, tool comparisons, and success patterns—enabling engineering teams to make informed decisions about which approaches to invest in, when to apply lightweight versus heavyweight techniques, and how to budget for formal methods adoption in their organisation."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4ef0c4ca63dd7f8f047493b9f696b4f2fac3dacc",
+    "externalIds": {
+     "ArXiv": "2604.11556",
+     "DBLP": "journals/corr/abs-2604-11556",
+     "DOI": "10.48550/arXiv.2604.11556",
+     "CorpusId": 287433079
+    },
+    "title": "FM-Agent: Scaling Formal Methods to Large Systems via LLM-Based Hoare-Style Reasoning",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 10,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.11556, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2352426802",
+      "name": "H. Ding"
+     },
+     {
+      "authorId": "8491577",
+      "name": "Zhao-Guo Wang"
+     },
+     {
+      "authorId": "2326667783",
+      "name": "Hai-Bo Chen"
+     }
+    ],
+    "abstract": "LLM-assisted software development has become increasingly prevalent, and can generate large-scale systems, such as compilers. It becomes crucial to strengthen the correctness of the generated code. However, automated reasoning for large-scale systems remains challenging due to code complexity. Hoare logic offers an approach to decomposing a large system into smaller components and reasoning about them separately (i.e., compositional reasoning). However, existing works still struggle to scale, because Hoare logic requires writing formal specifications for each function, imposing a heavy human burden. The problem is exacerbated when code is generated by LLMs, as developers lack a deep understanding of each function's expected behavior. This paper presents FM-Agent, the first framework that realizes automated compositional reasoning for large-scale systems. Leveraging LLMs, FM-Agent introduces a top-down paradigm to automatically generate function-level specifications. Specifically, FM-Agent derives the specification of a function from how its callers expect the function to behave, so the generated specifications can reflect the developer's intent of a function even if the implementation is buggy. Developers'intent is usually expressed in natural language, while existing verifiers only support formulas. Therefore, FM-Agent generalizes Hoare-style inference to reason about functions against natural-language specifications. Finally, to confirm bug existence and explain bug causes, FM-Agent automatically generates test cases to trigger potential bugs. In our evaluation, FM-Agent successfully reasons about large-scale systems within 2 days, each of which has up to 143k LoC. These systems have already been tested by their developers, but FM-Agent still finds 522 newly discovered bugs. These bugs can cause serious consequences, including system crashes and incorrect execution results."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2467f0b8d8b29b9db9c1dcdede5505b62c04ddb1",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2601-14027",
+     "ArXiv": "2601.14027",
+     "DOI": "10.48550/arXiv.2601.14027",
+     "CorpusId": 284912277
+    },
+    "title": "Numina-Lean-Agent: An Open and General Agentic Reasoning System for Formal Mathematics",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 50,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.14027, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2349552361",
+      "name": "Jun-Qi Liu"
+     },
+     {
+      "authorId": "2117793393",
+      "name": "Zihao Zhou"
+     },
+     {
+      "authorId": "2355560549",
+      "name": "Zekai Zhu"
+     },
+     {
+      "authorId": "2355458439",
+      "name": "Marco Dos Santos"
+     },
+     {
+      "authorId": "2398719632",
+      "name": "Weikun He"
+     },
+     {
+      "authorId": "2355781562",
+      "name": "Jiawei Liu"
+     },
+     {
+      "authorId": "2355570040",
+      "name": "Ran Wang"
+     },
+     {
+      "authorId": "2313586816",
+      "name": "Yunzhou Xie"
+     },
+     {
+      "authorId": "2313626451",
+      "name": "Junqiao Zhao"
+     },
+     {
+      "authorId": "2403248646",
+      "name": "Qiufeng Wang"
+     },
+     {
+      "authorId": "2349596529",
+      "name": "Lihong Zhi"
+     },
+     {
+      "authorId": "2355564671",
+      "name": "Jia Li"
+     },
+     {
+      "authorId": "3172944",
+      "name": "Wenda Li"
+     }
+    ],
+    "abstract": "Agentic systems have recently become the dominant paradigm for formal theorem proving, achieving strong performance by coordinating multiple models and tools. However, existing approaches often rely on task-specific pipelines and trained formal provers, limiting their flexibility and reproducibility. In this paper, we propose the paradigm that directly uses a general coding agent as a formal math reasoner. This paradigm is motivated by (1) A general coding agent provides a natural interface for diverse reasoning tasks beyond proving, (2) Performance can be improved by simply replacing the underlying base model, without training, and (3) MCP enables flexible extension and autonomous calling of specialized tools, avoiding complex design. Based on this paradigm, we introduce Numina-Lean-Agent, which combines Claude Code with Numina-Lean-MCP to enable autonomous interaction with Lean, retrieval of relevant theorems, informal proving and auxiliary reasoning tools. Using Claude Opus 4.5 as the base model, Numina-Lean-Agent solves all problems in Putnam 2025 (12 / 12), matching the best closed-source system. Beyond benchmark evaluation, we further demonstrate its generality by interacting with mathematicians to successfully formalize the Brascamp-Lieb theorem. We release Numina-Lean-Agent and all solutions at https://github.com/project-numina/numina-lean-agent."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "887c1d68265585c05fb4b58c062580e5c6335aad",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2601-11836",
+     "ArXiv": "2601.11836",
+     "DOI": "10.48550/arXiv.2601.11836",
+     "CorpusId": 284909775
+    },
+    "title": "Trace Validation of Unmodified Concurrent Systems with OmniLink",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.11836, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2203380226",
+      "name": "Finn Hackett"
+     },
+     {
+      "authorId": "2403196242",
+      "name": "E. Wrench"
+     },
+     {
+      "authorId": "2181820",
+      "name": "P. Macko"
+     },
+     {
+      "authorId": "2503571968",
+      "name": "A. J. J. Davis"
+     },
+     {
+      "authorId": "2398905308",
+      "name": "Yuan-Hao Wei"
+     },
+     {
+      "authorId": "2637596",
+      "name": "I. Beschastnikh"
+     }
+    ],
+    "abstract": "Concurrent systems are notoriously difficult to validate: subtle bugs may only manifest under rare thread interleavings, and existing tools often require intrusive instrumentation or unrealistic execution models. We present OmniLink, a new methodology for validating concurrent implementations against high-level specifications in TLA+. Unlike prior TLA+ based approaches which use a technique called trace validation, OmniLink treats system events as black boxes with a timebox in which they occurred and a meaning in TLA+, solving for a logical total order of actions. Unlike prior approaches based on linearizability checking, which already solves for total orders of actions with timeboxes, OmniLink uses a flexible specification language, and offers a different linearizability checking method based on off-the-shelf model checking. OmniLink offers different features compared existing linearizability checking tools, and we show that it outperforms the state of the art on large scale validation tasks. Our evaluation validates WiredTiger, a state-of-the-art industrial database storage layer, as well as Balanced Augmented Tree (BAT), a state-of-the art lock-free data structure from the research community, and ConcurrentQueue, a popular lock-free queue featuring aggressive performance optimizations. We use OmniLink to improve WiredTiger's existing TLA+ model, as well as develop new TLA+ models that closely match the behavior of the modeled systems, including non-linearizable behaviors. OmniLink is able to find known bugs injected into the systems under test, as well as help discover two previously unknown bugs (1 in BAT, 1 in ConcurrentQueue), which we have confirmed with the authors of those systems."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d3043a408a79655aea5542f7a39b5d8fe1c6a439",
+    "externalIds": {
+     "ArXiv": "2601.05385",
+     "DBLP": "journals/corr/abs-2601-05385",
+     "DOI": "10.48550/arXiv.2601.05385",
+     "CorpusId": 284597367
+    },
+    "title": "DafnyPro: LLM-Assisted Automated Verification for Dafny Programs",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 13,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.05385, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2069960232",
+      "name": "Debangshu Banerjee"
+     },
+     {
+      "authorId": "2397762303",
+      "name": "Olivier Bouissou"
+     },
+     {
+      "authorId": "2397761852",
+      "name": "Stefan Zetzsche"
+     }
+    ],
+    "abstract": "We present DafnyPro, an inference-time framework that enhances LLMs for generating verification annotations in Dafny. DafnyPro comprises three key components: a diff-checker that prevents modifications to base program logic, a pruner that removes unnecessary invariants, and a hint-augmentation system that retrieves and applies predefined, problem-independent proof strategies. We evaluate DafnyPro using Claude Sonnet 3.5 and 3.7 on four benchmarks: Clover, MBPP-Dafny, HumanEval-Dafny, and DafnyBench, achieving consistent performance gains in all cases. Notably, on DafnyBench, the most challenging benchmark, Claude Sonnet 3.5 enhanced with DafnyPro achieves 86% correct proofs, a 16 pp improvement over the base model. We also fine-tune two Qwen models on training data derived from verification attempts by larger models enhanced with DafnyPro. Our 7B and 14B models achieve 68% and 70% correct proofs on DafnyBench, respectively, demonstrating that smaller models can maintain high verification accuracy."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "415e2783af8dcb4473363f82df9c130111f6270d",
+    "externalIds": {
+     "DBLP": "journals/pacmse/TuZSZMR26",
+     "ArXiv": "2511.17330",
+     "DOI": "10.1145/3808164",
+     "CorpusId": 283225737
+    },
+    "title": "Agentic Verification of Software Systems",
+    "venue": "Proc. ACM Softw. Eng.",
+    "year": 2025,
+    "citationCount": 10,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3808164",
+     "status": "HYBRID",
+     "license": "CCBYNCND",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.17330, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2165705603",
+      "name": "Hao-Xin Tu"
+     },
+     {
+      "authorId": "2345735073",
+      "name": "Huan Zhao"
+     },
+     {
+      "authorId": "2025968818",
+      "name": "Yahui Song"
+     },
+     {
+      "authorId": "2440738192",
+      "name": "Mehtab Zafar"
+     },
+     {
+      "authorId": "13582702",
+      "name": "Rui-Jie Meng"
+     },
+     {
+      "authorId": "97501532",
+      "name": "Abhik Roychoudhury"
+     }
+    ],
+    "abstract": "Automatically generated code is gaining traction recently, owing to the prevalence of Large Language Models (LLMs). Further, the AlphaProof initiative has demonstrated the possibility of using AI for general mathematical reasoning. Reasoning about computer programs (software) can be accomplished via general mathematical reasoning; however, it tends to be more structured and richer in contexts. This forms an attractive proposition, since then AI agents can be used to reason about voluminous code that gets generated by AI. In this work, we present a first LLM agent, AutoRocq, for conducting program verification. Unlike past works, which rely on extensive training of LLMs on proof examples, our agent learns on-the-fly and improves the proof via an iterative refinement loop. The iterative improvement of the proof is achieved by the proof agent communicating with the Rocq (formerly Coq) theorem prover to get additional context and feedback. The final result of the iteration is a proof derivation checked by the Rocq theorem prover. In this way, our proof construction involves autonomous collaboration between the proof agent and the theorem prover. This autonomy facilitates the search for proofs and decision-making in deciding on the structure of the proof tree. Experimental evaluation on SV-COMP benchmarks and on Linux kernel modules shows promising efficacy in achieving automated program verification. As automation in code generation becomes more widespread, we posit that our proof agent can be potentially integrated with AI coding agents to achieve a generate and validate loop, thus moving closer to the vision of trusted automatic programming."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d375593837dd5723c99756034a474b43c2bdc37e",
+    "externalIds": {
+     "DBLP": "journals/pacmpl/HackettB25",
+     "DOI": "10.1145/3763128",
+     "CorpusId": 280979652
+    },
+    "title": "TraceLinking Implementations with Their Verified Designs",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2025,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3763128",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3763128?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3763128, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2203380226",
+      "name": "Finn Hackett"
+     },
+     {
+      "authorId": "2313073734",
+      "name": "Ivan Beschastnikh"
+     }
+    ],
+    "abstract": "An important correctness gap exists between formally verifiable distributed system designs and their implementations. Recently proposed work bridges this gap by automatically extracting, or compiling, an implementation from the formally-verified design. The runtime behavior of this compiled implementation, however, may deviate from its design. For example, the compiler may contain bugs, the design may make incorrect assumptions about the deployment environment, or the implementation might be misconfigured. In this paper we develop TraceLink, a methodology to detect such deviations through trace validation. TraceLink maps traces, that capture an execution’s behavior, to the corresponding formal design. Unlike previous work on trace validation, our approach is completely automated. We implement TraceLink for PGo, a compiler from Modular PlusCal to both TLA+ and Go. We present a formal semantics for interpreting execution traces as TLA+, along with a templatization strategy to minimize the size of the TLA+ tracing specification. We also present a novel trace path validation strategy, called sidestep, which detects bugs faster and with little additional overhead. We evaluated TraceLink on several distributed systems, including an MPCal implementation of a Raft key-value store. Our evaluation demonstrates that TraceLink is able to find 9 previously undetected and diverse bugs in PGo’s TCB, including a bug in the PGo compiler itself. We also show the effectiveness of the templatization approach and the sidestep path validation strategy."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ed32e5bb11a9e5e2f03ea805782e8670a6e10efd",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2506-13131",
+     "ArXiv": "2506.13131",
+     "DOI": "10.48550/arXiv.2506.13131",
+     "CorpusId": 278658695
+    },
+    "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 1051,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.13131, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2274227521",
+      "name": "Alexander Novikov"
+     },
+     {
+      "authorId": "123629146",
+      "name": "Ngân Vu"
+     },
+     {
+      "authorId": "41022419",
+      "name": "Marvin Eisenberger"
+     },
+     {
+      "authorId": "2274228249",
+      "name": "Emilien Dupont"
+     },
+     {
+      "authorId": "2268826600",
+      "name": "Po-Sen Huang"
+     },
+     {
+      "authorId": "2333642957",
+      "name": "Adam Zsolt Wagner"
+     },
+     {
+      "authorId": "74346544",
+      "name": "S. Shirobokov"
+     },
+     {
+      "authorId": "93972621",
+      "name": "B. Kozlovskii"
+     },
+     {
+      "authorId": "2274226620",
+      "name": "Francisco J. R. Ruiz"
+     },
+     {
+      "authorId": "2265579036",
+      "name": "Abbas Mehrabian"
+     },
+     {
+      "authorId": "2275617322",
+      "name": "M. P. Kumar"
+     },
+     {
+      "authorId": "2268761249",
+      "name": "Abigail See"
+     },
+     {
+      "authorId": "2248225759",
+      "name": "Swarat Chaudhuri"
+     },
+     {
+      "authorId": "2256999012",
+      "name": "George Holland"
+     },
+     {
+      "authorId": "2257008027",
+      "name": "A. Davies"
+     },
+     {
+      "authorId": "2388416",
+      "name": "S. Nowozin"
+     },
+     {
+      "authorId": "143967473",
+      "name": "Pushmeet Kohli"
+     },
+     {
+      "authorId": "2265578914",
+      "name": "Matej Balog"
+     }
+    ],
+    "abstract": "In this white paper, we present AlphaEvolve, an evolutionary coding agent that substantially enhances capabilities of state-of-the-art LLMs on highly challenging tasks such as tackling open scientific problems or optimizing critical pieces of computational infrastructure. AlphaEvolve orchestrates an autonomous pipeline of LLMs, whose task is to improve an algorithm by making direct changes to the code. Using an evolutionary approach, continuously receiving feedback from one or more evaluators, AlphaEvolve iteratively improves the algorithm, potentially leading to new scientific and practical discoveries. We demonstrate the broad applicability of this approach by applying it to a number of important computational problems. When applied to optimizing critical components of large-scale computational stacks at Google, AlphaEvolve developed a more efficient scheduling algorithm for data centers, found a functionally equivalent simplification in the circuit design of hardware accelerators, and accelerated the training of the LLM underpinning AlphaEvolve itself. Furthermore, AlphaEvolve discovered novel, provably correct algorithms that surpass state-of-the-art solutions on a spectrum of problems in mathematics and computer science, significantly expanding the scope of prior automated discovery methods (Romera-Paredes et al., 2023). Notably, AlphaEvolve developed a search algorithm that found a procedure to multiply two $4 \\times 4$ complex-valued matrices using $48$ scalar multiplications; offering the first improvement, after 56 years, over Strassen's algorithm in this setting. We believe AlphaEvolve and coding agents like it can have a significant impact in improving solutions of problems across many areas of science and computation."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "cd40991ae0af006ce1bea7f7f8dae713f4c68d4d",
+    "externalIds": {
+     "ArXiv": "2506.09550",
+     "CorpusId": 279305999
+    },
+    "title": "Integrating Symbolic Execution with LLMs for Automated Generation of Program Specifications",
+    "venue": "",
+    "year": 2025,
+    "citationCount": 7,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.09550, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2484609639",
+      "name": "Fan-Peng Yang"
+     },
+     {
+      "authorId": "2393792181",
+      "name": "Xuqian Ma"
+     },
+     {
+      "authorId": "2260607502",
+      "name": "Shu-Ling Wang"
+     },
+     {
+      "authorId": "2141491592",
+      "name": "Xiong Xu"
+     },
+     {
+      "authorId": "2357242577",
+      "name": "Qin-Xiang Cao"
+     },
+     {
+      "authorId": "152451744",
+      "name": "Nai-Jun Zhan"
+     },
+     {
+      "authorId": "2366346391",
+      "name": "Xiaofeng Li"
+     },
+     {
+      "authorId": "2239099348",
+      "name": "Bin Gu"
+     }
+    ],
+    "abstract": "Automatically generating formal specifications including loop invariants, preconditions, and postconditions for legacy code is critical for program understanding, reuse and verification. However, the inherent complexity of control and data structures in programs makes this task particularly challenging. This paper presents a novel framework that integrates symbolic execution with large language models (LLMs) to automatically synthesize formally verified program specifications. Our method first employs symbolic execution to derive precise strongest postconditions for loop-free code segments. These symbolic execution results, along with automatically generated invariant templates, then guide the LLM to propose and iteratively refine loop invariants until a correct specification is obtained. The template-guided generation process robustly combines symbolic inference with LLM reasoning, significantly reducing hallucinations and syntactic errors by structurally constraining the LLM's output space. Furthermore, our approach can produce strong specifications without relying on externally provided verification goals, enabled by the rich semantic context supplied by symbolic execution, overcoming a key limitation of prior goal-dependent tools. Extensive evaluation shows that our tool SESpec outperforms the existing state-of-the-art tools across numerical and data-structure benchmarks, demonstrating both high precision and broad applicability."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c7e9098793647a0b57b456bd7bfacf36aa6be4b6",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2501-16207",
+     "ArXiv": "2501.16207",
+     "DOI": "10.48550/arXiv.2501.16207",
+     "CorpusId": 275921432
+    },
+    "title": "From Informal to Formal - Incorporating and Evaluating LLMs on Natural Language Requirements to Verifiable Formal Proofs",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2025,
+    "citationCount": 46,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2501.16207, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2336959705",
+      "name": "Jialun Cao"
+     },
+     {
+      "authorId": "1831434",
+      "name": "Yaojie Lu"
+     },
+     {
+      "authorId": "2030984767",
+      "name": "Meiziniu Li"
+     },
+     {
+      "authorId": "2042692720",
+      "name": "Hao-Yang Ma"
+     },
+     {
+      "authorId": "2294686625",
+      "name": "Hao-Kun Li"
+     },
+     {
+      "authorId": "3387261",
+      "name": "Meng-Da He"
+     },
+     {
+      "authorId": "2294360584",
+      "name": "Cheng Wen"
+     },
+     {
+      "authorId": "2110832778",
+      "name": "Le Sun"
+     },
+     {
+      "authorId": "2340190780",
+      "name": "Hong-Yu Zhang"
+     },
+     {
+      "authorId": "2268205001",
+      "name": "Sheng-Chao Qin"
+     },
+     {
+      "authorId": "143608708",
+      "name": "Shing-Chi Cheung"
+     },
+     {
+      "authorId": "2293844213",
+      "name": "Cong Tian"
+     }
+    ],
+    "abstract": "The research in AI-based formal mathematical reasoning has shown an unstoppable growth trend. These studies have excelled in mathematical competitions like IMO and have made significant progress. This paper focuses on formal verification, an immediate application scenario of formal reasoning, and breaks it down into sub-tasks. We constructed 18k high-quality instruction-response pairs across five formal specification languages (Coq, Lean4, Dafny, ACSL, and TLA+) by distilling gpt-4o and evaluated against ten open-sourced LLMs, including recent popular DeepSeek-R1. We also fine-tuned several 7~8B small models to achieve comparable performance with Deepseek-R1-671B. Interestingly, we observed that fine-tuning with formal data also enhances mathematics, reasoning, and coding capabilities. Fine-tuned models are released at https: //huggingface.co/fm-universe."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e5d626ce2f7272bc2165c8c2b7610a064b5ef62a",
+    "externalIds": {
+     "ArXiv": "2409.14301",
+     "DBLP": "conf/eurosys/Ouyang0THJMX25",
+     "DOI": "10.1145/3689031.3696069",
+     "CorpusId": 272827346
+    },
+    "title": "Multi-Grained Specifications for Distributed System Model Checking and Verification",
+    "venue": "European Conference on Computer Systems",
+    "year": 2024,
+    "citationCount": 13,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3689031.3696069",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2409.14301, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "67076752",
+      "name": "Ling-Zhi Ouyang"
+     },
+     {
+      "authorId": "2254001323",
+      "name": "Xu-Dong Sun"
+     },
+     {
+      "authorId": "2297514355",
+      "name": "Ruize Tang"
+     },
+     {
+      "authorId": "2254318852",
+      "name": "Yu Huang"
+     },
+     {
+      "authorId": "2322449174",
+      "name": "Madhav Jivrajani"
+     },
+     {
+      "authorId": "2254834227",
+      "name": "Xiao-Xing Ma"
+     },
+     {
+      "authorId": "2269952888",
+      "name": "Tianyin Xu"
+     }
+    ],
+    "abstract": "This paper presents our experience specifying and verifying the correctness of ZooKeeper, a complex and evolving distributed coordination system. We use TLA+ to model finegrained behaviors of ZooKeeper and use the TLC model checker to verify its correctness properties; we also check conformance between the model and code. The fundamental challenge is to balance the granularity of specifications and the scalability of model checking---fine-grained specifications lead to state-space explosion, while coarse-grained specifications introduce model-code gaps. To address this challenge, we write specifications with different granularities for composable modules, and compose them into mixed-grained specifications based on specific scenarios. For example, to verify code changes, we compose fine-grained specifications of changed modules and coarse-grained specifications that abstract away details of unchanged code with preserved interactions. We show that writing multi-grained specifications is a viable practice and can cope with model-code gaps without untenable state space, especially for evolving software where changes are typically local and incremental. We detected six severe bugs that violate five types of invariants and verified their code fixes; the fixes have been merged to ZooKeeper. We also improve the protocol design to make it easy to implement correctly."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "749534d09a30a0b69fce63b1e304638791a596df",
+    "externalIds": {
+     "DBLP": "journals/pacmpl/YangLMYCGHLLL0Z25",
+     "ArXiv": "2409.13082",
+     "DOI": "10.1145/3763174",
+     "CorpusId": 272770441
+    },
+    "title": "AutoVerus: Automated Proof Generation for Rust Code",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2024,
+    "citationCount": 96,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3763174",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2409.13082, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2322390266",
+      "name": "Chen-Yuan Yang"
+     },
+     {
+      "authorId": "2322285555",
+      "name": "Xuheng Li"
+     },
+     {
+      "authorId": "36457920",
+      "name": "Md Rakib Hossain Misu"
+     },
+     {
+      "authorId": "2265584324",
+      "name": "Jianan Yao"
+     },
+     {
+      "authorId": "2265609063",
+      "name": "Weidong Cui"
+     },
+     {
+      "authorId": "2171182",
+      "name": "Yeyun Gong"
+     },
+     {
+      "authorId": "2311498021",
+      "name": "Chris Hawblitzel"
+     },
+     {
+      "authorId": "145474353",
+      "name": "Shuvendu K. Lahiri"
+     },
+     {
+      "authorId": "2322097834",
+      "name": "Jacob R. Lorch"
+     },
+     {
+      "authorId": "2322658447",
+      "name": "Shuai Lu"
+     },
+     {
+      "authorId": "145338263",
+      "name": "Fan Yang"
+     },
+     {
+      "authorId": "2265584402",
+      "name": "Ziqiao Zhou"
+     },
+     {
+      "authorId": "2322658450",
+      "name": "Shan Lu"
+     }
+    ],
+    "abstract": "Generative AI has shown its value for many software engineering tasks. Still in its infancy, large language model (LLM)-based proof generation lags behind LLM-based code generation. In this paper, we present AutoVerus. AutoVerus uses LLMs to automatically generate correctness proof for Rust code. AutoVerus is designed to match the unique features of Verus, a verification tool that can prove the correctness of Rust code using proofs and specifications also written in Rust. AutoVerus consists of a network of agents that are crafted and orchestrated to mimic human experts’ three phases of proof construction: preliminary proof generation, proof refinement guided by generic tips, and proof debugging guided by verification errors. To thoroughly evaluate AutoVerus and help foster future research in this direction, we have built a benchmark suite of 150 non-trivial proof tasks, based on existing code-generation benchmarks and verification benchmarks. Our evaluation shows that AutoVerus can automatically generate correct proof for more than 90% of them, with more than half of them tackled in less than 30 seconds or 3 LLM calls."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1c3c531fc0fbe79f97f367ed3648de8467caeeaa",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2405-15793",
+     "ArXiv": "2405.15793",
+     "DOI": "10.48550/arXiv.2405.15793",
+     "CorpusId": 270063685
+    },
+    "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 2195,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.15793, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "71565033",
+      "name": "Kilian Adriano Lieret"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     }
+    ],
+    "abstract": "Language model (LM) agents are increasingly being used to automate complicated tasks in digital environments. Just as humans benefit from powerful software applications, such as integrated development environments, for complex tasks like software engineering, we posit that LM agents represent a new category of end users with their own needs and abilities, and would benefit from specially-built interfaces to the software they use. We investigate how interface design affects the performance of language model agents. As a result of this exploration, we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent's custom agent-computer interface (ACI) significantly enhances an agent's ability to create and edit code files, navigate entire repositories, and execute tests and other programs. We evaluate SWE-agent on SWE-bench and HumanEvalFix, achieving state-of-the-art performance on both with a pass@1 rate of 12.5% and 87.7%, respectively, far exceeding the previous state-of-the-art achieved with non-interactive LMs. Finally, we provide insight on how the design of the ACI can impact agents' behavior and performance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "676b063634540da165f90f4cfc959f3132abcbd1",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2404-16075",
+     "ArXiv": "2404.16075",
+     "DOI": "10.48550/arXiv.2404.16075",
+     "CorpusId": 269362675
+    },
+    "title": "Validating Traces of Distributed Programs Against TLA+ Specifications",
+    "venue": "IEEE International Conference on Software Engineering and Formal Methods",
+    "year": 2024,
+    "citationCount": 19,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.16075, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2529345",
+      "name": "Horatiu Cirstea"
+     },
+     {
+      "authorId": "2411947642",
+      "name": "Markus Kuppe"
+     },
+     {
+      "authorId": "2298270832",
+      "name": "Benjamin Loillier"
+     },
+     {
+      "authorId": "2267040970",
+      "name": "Stephan Merz"
+     }
+    ],
+    "abstract": "TLA+ is a formal language for specifying systems, including distributed algorithms, that is supported by powerful verification tools. In this work we present a framework for relating traces of distributed programs to high-level specifications written in TLA+. The problem is reduced to a constrained model checking problem, realized using the TLC model checker. Our framework consists of an API for instrumenting Java programs in order to record traces of executions, of a collection of TLA+ operators that are used for relating those traces to specifications, and of scripts for running the model checker. Crucially, traces only contain updates to specification variables rather than full values, and developers may choose to trace only certain variables. We have applied our approach to several distributed programs, detecting discrepancies between the specifications and the implementations in all cases. We discuss reasons for these discrepancies, best practices for instrumenting programs, and how to interpret the verdict produced by TLC."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e8f5f62de79fa68d38baae443f80ceb4fdfbad71",
+    "externalIds": {
+     "DBLP": "conf/eurosys/TangS0WOM24",
+     "DOI": "10.1145/3627703.3650077",
+     "CorpusId": 269254497
+    },
+    "title": "SandTable: Scalable Distributed System Model Checking with Specification-Level State Exploration",
+    "venue": "European Conference on Computer Systems",
+    "year": 2024,
+    "citationCount": 17,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3627703.3650077?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3627703.3650077, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2297514355",
+      "name": "Ruize Tang"
+     },
+     {
+      "authorId": "2254001323",
+      "name": "Xu-Dong Sun"
+     },
+     {
+      "authorId": "2254318852",
+      "name": "Yu Huang"
+     },
+     {
+      "authorId": "2265488375",
+      "name": "Yuyang Wei"
+     },
+     {
+      "authorId": "67076752",
+      "name": "Ling-Zhi Ouyang"
+     },
+     {
+      "authorId": "2254834227",
+      "name": "Xiao-Xing Ma"
+     }
+    ],
+    "abstract": "Implementation-level distributed system model checkers (DMCKs) have proven valuable in verifying the correctness of real distributed systems. However, they primarily focus on state space reduction, and often have a bottleneck on another crucial dimension: exploration speed. To scale DMCK, we introduce SandTable, a technique for lifting state-space exploration from the implementation level to the specification level, and confirming bugs at the implementation level. We made SandTable practical through a methodology consisting of four essential parts: (1) writing specifications that adhere to the implementation, (2) checking conformance to enhance specification quality and reduce false positives and false negatives, (3) exploring the state space with heuristics for effectiveness and efficiency, and (4) confirming bugs and verifying their fixes in the implementation. We implemented SandTable with the design of transparently verifying unmodified distributed systems on POSIX systems. SandTable was integrated into eight well-established open-source distributed systems that implement consensus protocols such as Raft and Zab. SandTable identified 23 bugs in total, with 18 new bugs, 17 confirmed, and 13 fixed. SandTable demonstrates exceptional scalability, with one machine-day of specification-level exploration checking up to 109 distinct states. Furthermore, specification-level exploration offers a significant speedup, 114×---2989× faster than implementation-level exploration."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ac5824e9ff924a937d9eef379d0b581de2417678",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2404-06654",
+     "ArXiv": "2404.06654",
+     "DOI": "10.48550/arXiv.2404.06654",
+     "CorpusId": 269032933
+    },
+    "title": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 1495,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.06654, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2295886165",
+      "name": "Cheng-Ping Hsieh"
+     },
+     {
+      "authorId": "23134878",
+      "name": "Simeng Sun"
+     },
+     {
+      "authorId": "1380253623",
+      "name": "Samuel Kriman"
+     },
+     {
+      "authorId": "9528018",
+      "name": "Shantanu Acharya"
+     },
+     {
+      "authorId": "2239169883",
+      "name": "Dima Rekesh"
+     },
+     {
+      "authorId": "2187456778",
+      "name": "Fei Jia"
+     },
+     {
+      "authorId": "2469988984",
+      "name": "Yang Zhang"
+     },
+     {
+      "authorId": "31963005",
+      "name": "Boris Ginsburg"
+     }
+    ],
+    "abstract": "The needle-in-a-haystack (NIAH) test, which examines the ability to retrieve a piece of information (the\"needle\") from long distractor texts (the\"haystack\"), has been widely adopted to evaluate long-context language models (LMs). However, this simple retrieval-based test is indicative of only a superficial form of long-context understanding. To provide a more comprehensive evaluation of long-context LMs, we create a new synthetic benchmark RULER with flexible configurations for customized sequence length and task complexity. RULER expands upon the vanilla NIAH test to encompass variations with diverse types and quantities of needles. Moreover, RULER introduces new task categories multi-hop tracing and aggregation to test behaviors beyond searching from context. We evaluate 17 long-context LMs with 13 representative tasks in RULER. Despite achieving nearly perfect accuracy in the vanilla NIAH test, almost all models exhibit large performance drops as the context length increases. While these models all claim context sizes of 32K tokens or greater, only half of them can maintain satisfactory performance at the length of 32K. Our analysis of Yi-34B, which supports context length of 200K, reveals large room for improvement as we increase input length and task complexity. We open source RULER to spur comprehensive evaluation of long-context LMs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e8cbe2279dcfa4a76642090a935deec9abff7e6e",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2404-00762",
+     "ArXiv": "2404.00762",
+     "DOI": "10.48550/arXiv.2404.00762",
+     "CorpusId": 268819435
+    },
+    "title": "Enchanting Program Specification Synthesis by Large Language Models using Static Analysis and Program Verification",
+    "venue": "International Conference on Computer Aided Verification",
+    "year": 2024,
+    "citationCount": 148,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.00762, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2294360584",
+      "name": "Cheng Wen"
+     },
+     {
+      "authorId": "51170803",
+      "name": "Jia-Lun Cao"
+     },
+     {
+      "authorId": "2268827043",
+      "name": "Jie Su"
+     },
+     {
+      "authorId": "2290622075",
+      "name": "Zhi-Wu Xu"
+     },
+     {
+      "authorId": "2268205001",
+      "name": "Sheng-Chao Qin"
+     },
+     {
+      "authorId": "3387261",
+      "name": "Meng-Da He"
+     },
+     {
+      "authorId": "2294686625",
+      "name": "Hao-Kun Li"
+     },
+     {
+      "authorId": "143608708",
+      "name": "Shing-Chi Cheung"
+     },
+     {
+      "authorId": "2293844213",
+      "name": "Cong Tian"
+     }
+    ],
+    "abstract": "Formal verification provides a rigorous and systematic approach to ensure the correctness and reliability of software systems. Yet, constructing specifications for the full proof relies on domain expertise and non-trivial manpower. In view of such needs, an automated approach for specification synthesis is desired. While existing automated approaches are limited in their versatility, i.e., they either focus only on synthesizing loop invariants for numerical programs, or are tailored for specific types of programs or invariants. Programs involving multiple complicated data types (e.g., arrays, pointers) and code structures (e.g., nested loops, function calls) are often beyond their capabilities. To help bridge this gap, we present AutoSpec, an automated approach to synthesize specifications for automated program verification. It overcomes the shortcomings of existing work in specification versatility, synthesizing satisfiable and adequate specifications for full proof. It is driven by static analysis and program verification, and is empowered by large language models (LLMs). AutoSpec addresses the practical challenges in three ways: (1) driving \\name by static analysis and program verification, LLMs serve as generators to generate candidate specifications, (2) programs are decomposed to direct the attention of LLMs, and (3) candidate specifications are validated in each round to avoid error accumulation during the interaction with LLMs. In this way, AutoSpec can incrementally and iteratively generate satisfiable and adequate specifications. The evaluation shows its effectiveness and usefulness, as it outperforms existing works by successfully verifying 79% of programs through automatic specification synthesis, a significant improvement of 1.592x. It can also be successfully applied to verify the programs in a real-world X509-parser project."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b7f46c9f01d9f649d18b709e2e88b3b97bebd016",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2403-17134",
+     "ArXiv": "2403.17134",
+     "DOI": "10.1109/ICSE55347.2025.00157",
+     "CorpusId": 268692056
+    },
+    "title": "RepairAgent: An Autonomous, LLM-Based Agent for Program Repair",
+    "venue": "International Conference on Software Engineering",
+    "year": 2024,
+    "citationCount": 513,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2403.17134",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.17134, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2176865575",
+      "name": "Islem Bouzenia"
+     },
+     {
+      "authorId": "114875459",
+      "name": "Prem Devanbu"
+     },
+     {
+      "authorId": "2260683361",
+      "name": "Michael Pradel"
+     }
+    ],
+    "abstract": "Automated program repair has emerged as a powerful technique to mitigate the impact of software bugs on system reliability and user experience. This paper introduces Repair Agent, the first work to address the program repair challenge through an autonomous agent based on a large language model (LLM). Unlike existing deep learning-based approaches, which prompt a model with a fixed prompt or in a fixed feedback loop, our work treats the LLM as an agent capable of autonomously planning and executing actions to fix bugs by invoking suitable tools. Repair Agent freely interleaves gathering information about the bug, gathering repair ingredients, and validating fixes, while deciding which tools to invoke based on the gathered information and feedback from previous fix attempts. Key contributions that enable Repair Agent include a set of tools that are useful for program repair, a dynamically updated prompt format that allows the LLM to interact with these tools, and a finite state machine that guides the agent in invoking the tools. Our evaluation on the popular Defects4J dataset demonstrates Repair Agent's effectiveness in autonomously repairing 164 bugs, including 39 bugs not fixed by prior techniques. Interacting with the LLM imposes an average cost of 270k tokens per bug, which, under the current pricing of OpenAI's GPT-3.5 model, translates to 14 cents per bug. To the best of our knowledge, this work is the first to present an autonomous, LLM-based agent for program repair, paving the way for future agent-based techniques in software engineering."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5cd671efa2af8456c615c5faf54d1be4950f3819",
+    "externalIds": {
+     "ArXiv": "2401.11817",
+     "DBLP": "journals/corr/abs-2401-11817",
+     "DOI": "10.48550/arXiv.2401.11817",
+     "CorpusId": 267069207
+    },
+    "title": "Hallucination is Inevitable: An Innate Limitation of Large Language Models",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 683,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2401.11817, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1390848082",
+      "name": "Ziwei Xu"
+     },
+     {
+      "authorId": "2239063676",
+      "name": "S. Jain"
+     },
+     {
+      "authorId": "1744045",
+      "name": "Mohan Kankanhalli"
+     }
+    ],
+    "abstract": "Hallucination has been widely recognized to be a significant drawback for large language models (LLMs). There have been many works that attempt to reduce the extent of hallucination. These efforts have mostly been empirical so far, which cannot answer the fundamental question whether it can be completely eliminated. In this paper, we formalize the problem and show that it is impossible to eliminate hallucination in LLMs. Specifically, we define a formal world where hallucination is defined as inconsistencies between a computable LLM and a computable ground truth function. By employing results from learning theory, we show that LLMs cannot learn all the computable functions and will therefore inevitably hallucinate if used as general problem solvers. Since the formal world is a part of the real world which is much more complicated, hallucinations are also inevitable for real world LLMs. Furthermore, for real world LLMs constrained by provable time complexity, we describe the hallucination-prone tasks and empirically validate our claims. Finally, using the formal world framework, we discuss the possible mechanisms and efficacies of existing hallucination mitigators as well as the practical implications on the safe deployment of LLMs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1472ebb0f88de401dd632b77ba7c28c22a34f9e8",
+    "externalIds": {
+     "ArXiv": "2401.10369",
+     "DBLP": "conf/sosp/GiridharanSAAC24",
+     "DOI": "10.1145/3694715.3695942",
+     "CorpusId": 267061289
+    },
+    "title": "Autobahn: Seamless high speed BFT",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2024,
+    "citationCount": 69,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3694715.3695942",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2401.10369, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "153577252",
+      "name": "N. Giridharan"
+     },
+     {
+      "authorId": "1409806610",
+      "name": "Florian Suri-Payer"
+     },
+     {
+      "authorId": "2280066725",
+      "name": "Ittai Abraham"
+     },
+     {
+      "authorId": "2280066711",
+      "name": "Lorenzo Alvisi"
+     },
+     {
+      "authorId": "2174285",
+      "name": "Natacha Crooks"
+     }
+    ],
+    "abstract": "Today's practical, high performance Byzantine Fault Tolerant (BFT) consensus protocols operate in the partial synchrony model. However, existing protocols are inefficient when deployments are indeed partially synchronous. They deliver either low latency during fault-free, synchronous periods (good intervals) or robust recovery from events that interrupt progress (blips). At one end, traditional, view-based BFT protocols optimize for latency during good intervals, but, when blips occur, can suffer from performance degradation (hangovers) that can last beyond the return of a good interval. At the other end, modern DAG-based BFT protocols recover more gracefully from blips, but exhibit lackluster latency during good intervals. To close the gap, this work presents Autobahn, a novel high-throughput BFT protocol that offers both low latency and seamless recovery from blips. By combining a highly parallel asynchronous data dissemination layer with a low-latency, partially synchronous consensus mechanism, Autobahn (i) avoids the hangovers incurred by traditional BFT protocols and (ii) matches the throughput of state of the art DAG-based BFT protocols while cutting their latency in half, matching the latency of traditional BFT protocols."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2b6fe3e433707b5521ed2a50274c27ea8750b40f",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2401-08807",
+     "ArXiv": "2401.08807",
+     "DOI": "10.1109/ICSE55347.2025.00129",
+     "CorpusId": 267028141
+    },
+    "title": "SpecGen: Automated Generation of Formal Program Specifications via Large Language Models",
+    "venue": "International Conference on Software Engineering",
+    "year": 2024,
+    "citationCount": 113,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2401.08807",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2401.08807, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2279755953",
+      "name": "Le-Zhi Ma"
+     },
+     {
+      "authorId": "13877308",
+      "name": "Shang-Qing Liu"
+     },
+     {
+      "authorId": "2279955663",
+      "name": "Yi Li"
+     },
+     {
+      "authorId": "2241235435",
+      "name": "Xiao-Fei Xie"
+     },
+     {
+      "authorId": "2279752248",
+      "name": "Lei Bu"
+     }
+    ],
+    "abstract": "In the software development process, formal program specifications play a crucial role in various stages, including requirement analysis, software testing, and verification. However, manually crafting formal program specifications is rather difficult, making the job time-consuming and labor-intensive. Moreover, it is even more challenging to write specifications that correctly and comprehensively describe the semantics of complex programs. To reduce the burden on software developers, automated specification generation methods have emerged. However, existing methods usually rely on predefined templates or grammar, making them struggle to accurately describe the behavior and functionality of complex real-world programs. To tackle this challenge, we introduce SpecGen, a novel technique for formal program specification generation based on Large Language Models (LLMs). Our key insight is to overcome the limitations of existing methods by leveraging the code comprehension capability of LLMs. The process of SpecGen consists of two phases. The first phase employs a conversational approach that guides the LLM in generating appropriate specifications for a given program, aiming to utilize the ability of LLM to generate high-quality specifications. The second phase, designed for where the LLM fails to generate correct specifications, applies four mutation operators to the model-generated specifications and selects verifiable specifications from the mutated ones through a novel heuristic selection strategy by assigning different weights of variants in an efficient manner. We evaluate SpecGen on two datasets, including the SV-COMP Java category benchmark and a manually constructed dataset containing 120 programs. Experimental results demonstrate that SpecGen succeeds in generating verifiable specifications for 279 out of 385 programs, outperforming the existing LLM-based approaches and conventional specification generation tools like Houdini and Daikon. Further investigations on the quality of generated specifications indicate that SpecGen can comprehensively articulate the behaviors of the input program."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1733eb7792f7a43dd21f51f4d1017a1bffd217b5",
+    "externalIds": {
+     "ArXiv": "2307.03172",
+     "DBLP": "journals/corr/abs-2307-03172",
+     "ACL": "2024.tacl-1.9",
+     "DOI": "10.1162/tacl_a_00638",
+     "CorpusId": 259360665
+    },
+    "title": "Lost in the Middle: How Language Models Use Long Contexts",
+    "venue": "Transactions of the Association for Computational Linguistics",
+    "year": 2023,
+    "citationCount": 5543,
+    "openAccessPdf": {
+     "url": "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00638/2336043/tacl_a_00638.pdf",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2307.03172, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "22243769",
+      "name": "Nelson F. Liu"
+     },
+     {
+      "authorId": "48085802",
+      "name": "Kevin Lin"
+     },
+     {
+      "authorId": "145430120",
+      "name": "John Hewitt"
+     },
+     {
+      "authorId": "40404493",
+      "name": "Ashwin Paranjape"
+     },
+     {
+      "authorId": "143802044",
+      "name": "Michele Bevilacqua"
+     },
+     {
+      "authorId": "40052301",
+      "name": "F. Petroni"
+     },
+     {
+      "authorId": "145419642",
+      "name": "Percy Liang"
+     }
+    ],
+    "abstract": "While recent language models have the ability to take long contexts as input, relatively little is known about how well they use longer context. We analyze the performance of language models on two tasks that require identifying relevant information in their input contexts: multi-document question answering and key-value retrieval. We find that performance can degrade significantly when changing the position of relevant information, indicating that current language models do not robustly make use of information in long input contexts. In particular, we observe that performance is often highest when relevant information occurs at the beginning or end of the input context, and significantly degrades when models must access relevant information in the middle of long contexts, even for explicitly long-context models. Our analysis provides a better understanding of how language models use their input context and provides new evaluation protocols for future long-context language models."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9e3c493fb09dcd61bb05e8c5659f23327b7b6340",
+    "externalIds": {
+     "ArXiv": "2304.05128",
+     "DBLP": "journals/corr/abs-2304-05128",
+     "DOI": "10.48550/arXiv.2304.05128",
+     "CorpusId": 258059885
+    },
+    "title": "Teaching Large Language Models to Self-Debug",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 1445,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2304.05128",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2304.05128, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1425082935",
+      "name": "Xin-Yun Chen"
+     },
+     {
+      "authorId": "153698620",
+      "name": "Maxwell Lin"
+     },
+     {
+      "authorId": "3094520",
+      "name": "Nathanael Schärli"
+     },
+     {
+      "authorId": "65855107",
+      "name": "Denny Zhou"
+     }
+    ],
+    "abstract": "Large language models (LLMs) have achieved impressive performance on code generation. However, for complex programming tasks, generating the correct solution in one go becomes challenging, thus some prior works have designed program repair approaches to improve code generation performance. In this work, we propose Self-Debugging, which teaches a large language model to debug its predicted program via few-shot demonstrations. In particular, we demonstrate that Self-Debugging can teach the large language model to perform rubber duck debugging; i.e., without any human feedback on the code correctness or error messages, the model is able to identify its mistakes by investigating the execution results and explaining the generated code in natural language. Self-Debugging achieves the state-of-the-art performance on several code generation benchmarks, including the Spider dataset for text-to-SQL generation, TransCoder for C++-to-Python translation, and MBPP for text-to-Python generation. On the Spider benchmark where there are no unit tests to verify the correctness of predictions, Self-Debugging with code explanation consistently improves the baseline by 2-3%, and improves the prediction accuracy on problems of the hardest level by 9%. On TransCoder and MBPP where unit tests are available, Self-Debugging improves the baseline accuracy by up to 12%. Meanwhile, by leveraging feedback messages and reusing failed predictions, Self-Debugging notably improves sample efficiency, and can match or outperform baseline models that generate more than 10x candidate programs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "36cd3d3a9e8a64f322476153513ece1fd617acfc",
+    "externalIds": {
+     "ArXiv": "2303.04864",
+     "DBLP": "conf/cav/CoslerHMST23",
+     "DOI": "10.48550/arXiv.2303.04864",
+     "CorpusId": 257427634
+    },
+    "title": "nl2spec: Interactively Translating Unstructured Natural Language to Temporal Logics with Large Language Models",
+    "venue": "International Conference on Computer Aided Verification",
+    "year": 2023,
+    "citationCount": 160,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2303.04864",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.04864, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2210267524",
+      "name": "Matthias Cosler"
+     },
+     {
+      "authorId": "112959493",
+      "name": "Christopher Hahn"
+     },
+     {
+      "authorId": "2082396135",
+      "name": "Daniel Mendoza"
+     },
+     {
+      "authorId": "50115259",
+      "name": "Frederik Schmitt"
+     },
+     {
+      "authorId": "2061231",
+      "name": "Caroline Trippel"
+     }
+    ],
+    "abstract": "A rigorous formalization of desired system requirements is indispensable when performing any verification task. This often limits the application of verification techniques, as writing formal specifications is an error-prone and time-consuming manual task. To facilitate this, we present nl2spec, a framework for applying Large Language Models (LLMs) to derive formal specifications (in temporal logics) from unstructured natural language. In particular, we introduce a new methodology to detect and resolve the inherent ambiguity of system requirements in natural language: we utilize LLMs to map subformulas of the formalization back to the corresponding natural language fragments of the input. Users iteratively add, delete, and edit these sub-translations to amend erroneous formalizations, which is easier than manually redrafting the entire formalization. The framework is agnostic to specific application domains and can be extended to similar specification languages and new neural models. We perform a user study to obtain a challenging dataset, which we use to run experiments on the quality of translations. We provide an open-source implementation, including a web-based frontend."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5aec1050fd62971f2b40b597ef7526fbc820beab",
+    "externalIds": {
+     "ArXiv": "2210.14179",
+     "DBLP": "conf/icse/XiaWZ23",
+     "DOI": "10.1109/ICSE48619.2023.00129",
+     "CorpusId": 259860439
+    },
+    "title": "Automated Program Repair in the Era of Large Pre-trained Language Models",
+    "venue": "International Conference on Software Engineering",
+    "year": 2022,
+    "citationCount": 424,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2210.14179",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2210.14179, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145349987",
+      "name": "Chun Xia"
+     },
+     {
+      "authorId": null,
+      "name": "Yu-Xiang Wei"
+     },
+     {
+      "authorId": "2145398332",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Automated Program Repair (APR) aims to help developers automatically patch software bugs. However, current state-of-the-art traditional and learning-based APR techniques face the problem of limited patch variety, failing to fix complicated bugs. This is mainly due to the reliance on bug-fixing datasets to craft fix templates (traditional) or directly predict potential patches (learning-based). Large Pre-Trained Language Models (LLMs), trained using billions of text/code tokens, can potentially help avoid this issue. Very recently, researchers have directly leveraged LLMs for APR without relying on any bug-fixing datasets. Meanwhile, such existing work either failed to include state-of-the-art LLMs or was not evaluated on realistic datasets. Thus, the true power of modern LLMs on the important APR problem is yet to be revealed. In this work, we perform the first extensive study on directly applying LLMs for APR. We select 9 recent state-of-the-art LLMs, including both generative and infilling models, ranging from 125M to 20B in size. We designed 3 different repair settings to evaluate the different ways we can use LLMs to generate patches: 1) generate the entire patch function, 2) fill in a chunk of code given the prefix and suffix 3) output a single line fix. We apply the LLMs under these repair settings on 5 datasets across 3 different languages and compare different LLMs in the number of bugs fixed, generation speed and compilation rate. We also compare the LLMs against recent state-of-the-art APR tools. Our study demonstrates that directly applying state-of-the-art LLMs can already substantially outperform all existing APR techniques on all our datasets. Among the studied LLMs, the scaling effect exists for APR where larger models tend to achieve better performance. Also, we show for the first time that suffix code after the buggy line (adopted in infilling-style APR) is important in not only generating more fixes but more patches with higher compilation rate. Besides patch generation, the LLMs consider correct patches to be more natural than other ones, and can even be leveraged for effective patch ranking or patch correctness checking. Lastly, we show that LLM-based APR can be further substantially boosted via: 1) increasing the sample size, and 2) incorporating fix template information."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4f80ce534523a622e94be333ceedc086aec41bed",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2210-13661",
+     "ArXiv": "2210.13661",
+     "DOI": "10.1109/ICSE-SEIP58684.2023.00006",
+     "CorpusId": 253107770
+    },
+    "title": "Understanding Inconsistency in Azure Cosmos DB with TLA+",
+    "venue": "2023 IEEE/ACM 45th International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)",
+    "year": 2022,
+    "citationCount": 20,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2210.13661, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2203380226",
+      "name": "Finn Hackett"
+     },
+     {
+      "authorId": "2057498744",
+      "name": "Joshua Rowe"
+     },
+     {
+      "authorId": "67278448",
+      "name": "M. Kuppe"
+     }
+    ],
+    "abstract": "Beyond implementation correctness of a distributed system, it is equally important to understand exactly what users should expect to see from that system. Even if the system itself works as designed, insufficient understanding of its user-observable semantics can cause bugs in its dependencies. By focusing a formal specification effort on precisely defining the expected user-observable behaviors of the Azure Cosmos DB service at Microsoft, we were able to write a formal specification of the database that was significantly smaller and conceptually simpler than any other specification of Cosmos DB, while representing a wider range of valid user-observable behaviors than existing more detailed specifications. Many of the additional behaviors we documented were previously poorly understood outside of the Cosmos DB development team, even informally, leading to data consistency errors in Microsoft products that depend on it. Using this specification, we were able to raise two key issues in Cosmos DB’s public-facing documentation, which have since been addressed. We were also able to offer a fundamental solution to a previous high-impact outage within another Azure service that depends on Cosmos DB."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "fb3dc5e20e0a71134ca916f0d6d8d41f01225b4b",
+    "externalIds": {
+     "DBLP": "conf/icml/GaoSH23",
+     "ArXiv": "2210.10760",
+     "CorpusId": 252992904
+    },
+    "title": "Scaling Laws for Reward Model Overoptimization",
+    "venue": "International Conference on Machine Learning",
+    "year": 2022,
+    "citationCount": 1397,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2210.10760, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2027599537",
+      "name": "Leo Gao"
+     },
+     {
+      "authorId": "47971768",
+      "name": "John D. Schulman"
+     },
+     {
+      "authorId": "2052366271",
+      "name": "Jacob Hilton"
+     }
+    ],
+    "abstract": "In reinforcement learning from human feedback, it is common to optimize against a reward model trained to predict human preferences. Because the reward model is an imperfect proxy, optimizing its value too much can hinder ground truth performance, in accordance with Goodhart's law. This effect has been frequently observed, but not carefully measured due to the expense of collecting human preference data. In this work, we use a synthetic setup in which a fixed\"gold-standard\"reward model plays the role of humans, providing labels used to train a proxy reward model. We study how the gold reward model score changes as we optimize against the proxy reward model using either reinforcement learning or best-of-$n$ sampling. We find that this relationship follows a different functional form depending on the method of optimization, and that in both cases its coefficients scale smoothly with the number of reward model parameters. We also study the effect on this relationship of the size of the reward model dataset, the number of reward model and policy parameters, and the coefficient of the KL penalty added to the reward in the reinforcement learning setup. We explore the implications of these empirical results for theoretical considerations in AI alignment."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a075f582274b4fa5bbf21d0d685deabc5477ea16",
+    "externalIds": {
+     "DBLP": "conf/srds/GuCZSHM22",
+     "ArXiv": "2202.11385",
+     "DOI": "10.1109/SRDS55811.2022.00018",
+     "CorpusId": 247058368
+    },
+    "title": "Compositional Model Checking of Consensus Protocols via Interaction-Preserving Abstraction",
+    "venue": "IEEE International Symposium on Reliable Distributed Systems",
+    "year": 2022,
+    "citationCount": 7,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2202.11385, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2156250835",
+      "name": "Xiaosong Gu"
+     },
+     {
+      "authorId": "2075437605",
+      "name": "Wei Cao"
+     },
+     {
+      "authorId": "2377259678",
+      "name": "Yi-Cong Zhu"
+     },
+     {
+      "authorId": "2187864082",
+      "name": "Xuan Song"
+     },
+     {
+      "authorId": "2115743606",
+      "name": "Yu Huang"
+     },
+     {
+      "authorId": "1695090",
+      "name": "Xiaoxing Ma"
+     }
+    ],
+    "abstract": "Consensus protocols are widely used in building reliable distributed software systems and their correctness is of vital importance. TLA+ is a lightweight formal specification language which enables precise specification of system design and exhaustive checking of the design without any human effort. The features of TLA+ make it widely used in the specification and model checking of consensus protocols, both in academia and in industry. However, the application of TLA+ is limited by the state explosion problem in model checking. Though compositional model checking is essential to tame the state explosion problem, existing compositional checking techniques do not sufficiently consider the characteristics of TLA+. In this work, we propose the Interaction-Preserving Abstraction (IPA) framework, which leverages the features of TLA+ and enables practical and efficient compositional model checking of consensus protocols specified in TLA+. In the IPA framework, system specification is partitioned into multiple modules, and each module is divided into the internal part and the interaction part. The basic idea of the interaction-preserving abstraction is to omit the internal part of each module, such that another module cannot distinguish whether it is interacting with the original module or the coarsened abstract one. We apply the IPA framework to the compositional checking of the TLA+ specifications of two consensus protocols Raft and ParallelRaft. Raft is a consensus protocol which was originally developed in academia and then widely used in industry. ParallelRaft is the replication protocol in PolarFS, the distributed file system for the commercial database Alibaba PolarDB. We demonstrate that the IPA framework is easy to use in realistic scenarios and at the same time significantly reduces the model checking cost."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3def68bd0f856886d34272840a7f81588f2bc082",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2202-03629",
+     "ArXiv": "2202.03629",
+     "DOI": "10.1145/3571730",
+     "CorpusId": 246652372
+    },
+    "title": "Survey of Hallucination in Natural Language Generation",
+    "venue": "ACM Computing Surveys",
+    "year": 2022,
+    "citationCount": 6311,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2202.03629",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2202.03629, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3391272",
+      "name": "Ziwei Ji"
+     },
+     {
+      "authorId": "40221187",
+      "name": "Nayeon Lee"
+     },
+     {
+      "authorId": "1397300094",
+      "name": "Rita Frieske"
+     },
+     {
+      "authorId": "1660855299",
+      "name": "Tiezheng Yu"
+     },
+     {
+      "authorId": "49678544",
+      "name": "D. Su"
+     },
+     {
+      "authorId": "98271906",
+      "name": "Yan Xu"
+     },
+     {
+      "authorId": "38524906",
+      "name": "Etsuko Ishii"
+     },
+     {
+      "authorId": "23672613",
+      "name": "Yejin Bang"
+     },
+     {
+      "authorId": "94210578",
+      "name": "Delong Chen"
+     },
+     {
+      "authorId": "47653392",
+      "name": "Wenliang Dai"
+     },
+     {
+      "authorId": "2111680936",
+      "name": "Andrea Madotto"
+     },
+     {
+      "authorId": "40539650",
+      "name": "Pascale Fung"
+     }
+    ],
+    "abstract": "Natural Language Generation (NLG) has improved exponentially in recent years thanks to the development of sequence-to-sequence deep learning technologies such as Transformer-based language models. This advancement has led to more fluent and coherent NLG, leading to improved development in downstream tasks such as abstractive summarization, dialogue generation, and data-to-text generation. However, it is also apparent that deep learning based generation is prone to hallucinate unintended text, which degrades the system performance and fails to meet user expectations in many real-world scenarios. To address this issue, many studies have been presented in measuring and mitigating hallucinated texts, but these have never been reviewed in a comprehensive manner before. In this survey, we thus provide a broad overview of the research progress and challenges in the hallucination problem in NLG. The survey is organized into two parts: (1) a general overview of metrics, mitigation methods, and future directions, and (2) an overview of task-specific research progress on hallucinations in the following downstream tasks, namely abstractive summarization, dialogue generation, generative question answering, data-to-text generation, and machine translation. This survey serves to facilitate collaborative efforts among researchers in tackling the challenge of hallucinated texts in NLG."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "10b9ca173c665e3f2c322c2d5ce9b9d433fe4629",
+    "externalIds": {
+     "ArXiv": "2201.03544",
+     "DBLP": "conf/iclr/PanBS22",
+     "CorpusId": 245837268
+    },
+    "title": "The Effects of Reward Misspecification: Mapping and Mitigating Misaligned Models",
+    "venue": "International Conference on Learning Representations",
+    "year": 2022,
+    "citationCount": 419,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2201.03544, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2064029812",
+      "name": "Alexander Pan"
+     },
+     {
+      "authorId": "144383716",
+      "name": "K. Bhatia"
+     },
+     {
+      "authorId": "5164568",
+      "name": "Jacob Steinhardt"
+     }
+    ],
+    "abstract": "Reward hacking -- where RL agents exploit gaps in misspecified reward functions -- has been widely observed, but not yet systematically studied. To understand how reward hacking arises, we construct four RL environments with misspecified rewards. We investigate reward hacking as a function of agent capabilities: model capacity, action space resolution, observation space noise, and training time. More capable agents often exploit reward misspecifications, achieving higher proxy reward and lower true reward than less capable agents. Moreover, we find instances of phase transitions: capability thresholds at which the agent's behavior qualitatively shifts, leading to a sharp decrease in the true reward. Such phase transitions pose challenges to monitoring the safety of ML systems. To address this, we propose an anomaly detection task for aberrant policies and offer several baseline detectors."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0bc8270f1e09338f798c166ba0cfa7d43b7796f5",
+    "externalIds": {
+     "DBLP": "conf/sosp/BornholtJACKMSS21",
+     "DOI": "10.1145/3477132.3483540",
+     "CorpusId": 239028932
+    },
+    "title": "Using Lightweight Formal Methods to Validate a Key-Value Storage Node in Amazon S3",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2021,
+    "citationCount": 118,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3477132.3483540",
+     "status": "HYBRID",
+     "license": "CCBYNCND",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3477132.3483540?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3477132.3483540, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "48712671",
+      "name": "James Bornholt"
+     },
+     {
+      "authorId": "144058482",
+      "name": "Rajeev Joshi"
+     },
+     {
+      "authorId": "2099789799",
+      "name": "Vytautas Astrauskas"
+     },
+     {
+      "authorId": "1873976",
+      "name": "Brendan Cully"
+     },
+     {
+      "authorId": "2263755",
+      "name": "Bernhard Kragl"
+     },
+     {
+      "authorId": "100861002",
+      "name": "Seth Markle"
+     },
+     {
+      "authorId": "2133363888",
+      "name": "Kyle Sauri"
+     },
+     {
+      "authorId": "2133365543",
+      "name": "Drew Schleit"
+     },
+     {
+      "authorId": "2084707996",
+      "name": "Grant Slatton"
+     },
+     {
+      "authorId": "1797515",
+      "name": "S. Tasiran"
+     },
+     {
+      "authorId": "2464528175",
+      "name": "Jacob Van Geffen"
+     },
+     {
+      "authorId": "1709411",
+      "name": "A. Warfield"
+     }
+    ],
+    "abstract": "This paper reports our experience applying lightweight formal methods to validate the correctness of ShardStore, a new key-value storage node implementation for the Amazon S3 cloud object storage service. By \"lightweight formal methods\" we mean a pragmatic approach to verifying the correctness of a production storage node that is under ongoing feature development by a full-time engineering team. We do not aim to achieve full formal verification, but instead emphasize automation, usability, and the ability to continually ensure correctness as both software and its specification evolve over time. Our approach decomposes correctness into independent properties, each checked by the most appropriate tool, and develops executable reference models as specifications to be checked against the implementation. Our work has prevented 16 issues from reaching production, including subtle crash consistency and concurrency problems, and has been extended by non-formal-methods experts to check new features and properties as ShardStore has evolved."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "acbdbf49f9bc3f151b93d9ca9a06009f4f6eb269",
+    "externalIds": {
+     "ArXiv": "2107.03374",
+     "DBLP": "journals/corr/abs-2107-03374",
+     "CorpusId": 235755472
+    },
+    "title": "Evaluating Large Language Models Trained on Code",
+    "venue": "arXiv.org",
+    "year": 2021,
+    "citationCount": 12206,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2107.03374, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2108828435",
+      "name": "Mark Chen"
+     },
+     {
+      "authorId": "2065005836",
+      "name": "Jerry Tworek"
+     },
+     {
+      "authorId": "35450887",
+      "name": "Heewoo Jun"
+     },
+     {
+      "authorId": "153930486",
+      "name": "Qiming Yuan"
+     },
+     {
+      "authorId": "1463773776",
+      "name": "Henrique Pondé de Oliveira Pinto"
+     },
+     {
+      "authorId": "2053807409",
+      "name": "J. Kaplan"
+     },
+     {
+      "authorId": "144632352",
+      "name": "Harrison Edwards"
+     },
+     {
+      "authorId": "2311887305",
+      "name": "Yuri Burda"
+     },
+     {
+      "authorId": "2117706920",
+      "name": "Nicholas Joseph"
+     },
+     {
+      "authorId": "2065151121",
+      "name": "Greg Brockman"
+     },
+     {
+      "authorId": "2064770039",
+      "name": "Alex Ray"
+     },
+     {
+      "authorId": "41158993",
+      "name": "Raul Puri"
+     },
+     {
+      "authorId": "2064404342",
+      "name": "G. Krueger"
+     },
+     {
+      "authorId": "2136008481",
+      "name": "Michael Petrov"
+     },
+     {
+      "authorId": "2103414",
+      "name": "H. Khlaaf"
+     },
+     {
+      "authorId": "144864359",
+      "name": "G. Sastry"
+     },
+     {
+      "authorId": "2051714782",
+      "name": "Pamela Mishkin"
+     },
+     {
+      "authorId": "1466431052",
+      "name": "Brooke Chan"
+     },
+     {
+      "authorId": "145565184",
+      "name": "Scott Gray"
+     },
+     {
+      "authorId": "39849748",
+      "name": "Nick Ryder"
+     },
+     {
+      "authorId": "2068123790",
+      "name": "Mikhail Pavlov"
+     },
+     {
+      "authorId": "146162186",
+      "name": "Alethea Power"
+     },
+     {
+      "authorId": "40527594",
+      "name": "Lukasz Kaiser"
+     },
+     {
+      "authorId": "2275251620",
+      "name": "Mo Bavarian"
+     },
+     {
+      "authorId": "2059411355",
+      "name": "Clemens Winter"
+     },
+     {
+      "authorId": "2275252092",
+      "name": "P. Tillet"
+     },
+     {
+      "authorId": "9927844",
+      "name": "F. Such"
+     },
+     {
+      "authorId": "80876468",
+      "name": "D. Cummings"
+     },
+     {
+      "authorId": "3407285",
+      "name": "Matthias Plappert"
+     },
+     {
+      "authorId": "2117714459",
+      "name": "Fotios Chantzis"
+     },
+     {
+      "authorId": "2057742918",
+      "name": "Elizabeth Barnes"
+     },
+     {
+      "authorId": "1404060687",
+      "name": "A. Herbert-Voss"
+     },
+     {
+      "authorId": "39121861",
+      "name": "W. H. Guss"
+     },
+     {
+      "authorId": "38967461",
+      "name": "Alex Nichol"
+     },
+     {
+      "authorId": "34800652",
+      "name": "A. Paino"
+     },
+     {
+      "authorId": "145950540",
+      "name": "N. Tezak"
+     },
+     {
+      "authorId": "2275750817",
+      "name": "Jie Tang"
+     },
+     {
+      "authorId": "2256699302",
+      "name": "Igor Babuschkin"
+     },
+     {
+      "authorId": "2054519183",
+      "name": "S. Balaji"
+     },
+     {
+      "authorId": "150298413",
+      "name": "Shantanu Jain"
+     },
+     {
+      "authorId": "2331855884",
+      "name": "William Saunders"
+     },
+     {
+      "authorId": "144239765",
+      "name": "Christopher Hesse"
+     },
+     {
+      "authorId": "153480842",
+      "name": "A. Carr"
+     },
+     {
+      "authorId": "2990741",
+      "name": "Jan Leike"
+     },
+     {
+      "authorId": "3381809",
+      "name": "Joshua Achiam"
+     },
+     {
+      "authorId": "40055795",
+      "name": "Vedant Misra"
+     },
+     {
+      "authorId": "1404556973",
+      "name": "Evan Morikawa"
+     },
+     {
+      "authorId": "38909097",
+      "name": "A. Radford"
+     },
+     {
+      "authorId": "3555117",
+      "name": "M. Knight"
+     },
+     {
+      "authorId": "35167962",
+      "name": "Miles Brundage"
+     },
+     {
+      "authorId": "2117715631",
+      "name": "M. Murati"
+     },
+     {
+      "authorId": "2059169400",
+      "name": "Katie Mayer"
+     },
+     {
+      "authorId": "2930640",
+      "name": "Peter Welinder"
+     },
+     {
+      "authorId": "39593364",
+      "name": "Bob McGrew"
+     },
+     {
+      "authorId": "2698777",
+      "name": "D. Amodei"
+     },
+     {
+      "authorId": "52238703",
+      "name": "Sam McCandlish"
+     },
+     {
+      "authorId": "1701686",
+      "name": "I. Sutskever"
+     },
+     {
+      "authorId": "2563432",
+      "name": "W. Zaremba"
+     }
+    ],
+    "abstract": "We introduce Codex, a GPT language model fine-tuned on publicly available code from GitHub, and study its Python code-writing capabilities. A distinct production version of Codex powers GitHub Copilot. On HumanEval, a new evaluation set we release to measure functional correctness for synthesizing programs from docstrings, our model solves 28.8% of the problems, while GPT-3 solves 0% and GPT-J solves 11.4%. Furthermore, we find that repeated sampling from the model is a surprisingly effective strategy for producing working solutions to difficult prompts. Using this method, we solve 70.2% of our problems with 100 samples per problem. Careful investigation of our model reveals its limitations, including difficulty with docstrings describing long chains of operations and with binding operations to variables. Finally, we discuss the potential broader impacts of deploying powerful code generation technologies, covering safety, security, and economics."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "66a30f443f18bba110c72969880fdf07ccf58e77",
+    "externalIds": {
+     "ArXiv": "1912.10633",
+     "MAG": "3106097923",
+     "DBLP": "journals/corr/abs-1912-10633",
+     "DOI": "10.4204/EPTCS.310.6",
+     "CorpusId": 209444651
+    },
+    "title": "The TLA+ Toolbox",
+    "venue": "F-IDE@FM",
+    "year": 2019,
+    "citationCount": 50,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/1912.10633",
+     "status": "GOLD",
+     "license": "CCBYNCND",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1912.10633, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "67278448",
+      "name": "M. Kuppe"
+     },
+     {
+      "authorId": "1679622",
+      "name": "L. Lamport"
+     },
+     {
+      "authorId": "34641940",
+      "name": "Daniel Ricketts"
+     }
+    ],
+    "abstract": "We discuss the workflows supported by the TLA+ Toolbox to write and verify specifications. We focus on features that are useful in industry because its users are primarily engineers. Two features are novel in the scope of formal IDEs: CloudTLC connects the Toolbox with cloud computing to scale up model checking. A Profiler helps to debug inefficient expressions and to pinpoint the source of state space explosion. For those who wish to contribute to the Toolbox or learn from its flaws, we present its technical architecture."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b033dacd692786ccc25669a772d924bfd8b4f891",
+    "externalIds": {
+     "MAG": "2971743981",
+     "DBLP": "journals/pacmpl/0001KT19",
+     "DOI": "10.1145/3360549",
+     "CorpusId": 202706810
+    },
+    "title": "TLA+ model checking made symbolic",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2019,
+    "citationCount": 69,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3360549",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3360549?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3360549, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145095870",
+      "name": "I. Konnov"
+     },
+     {
+      "authorId": "41076452",
+      "name": "Jure Kukovec"
+     },
+     {
+      "authorId": "2072580029",
+      "name": "Thanh-Hai Tran"
+     }
+    ],
+    "abstract": "TLA+ is a language for formal specification of all kinds of computer systems. System designers use this language to specify concurrent, distributed, and fault-tolerant protocols, which are traditionally presented in pseudo-code. TLA+ is extremely concise yet expressive: The language primitives include Booleans, integers, functions, tuples, records, sequences, and sets thereof, which can be also nested. This is probably why the only model checker for TLA+ (called TLC) relies on explicit enumeration of values and states. In this paper, we present APALACHE -- a first symbolic model checker for TLA+. Like TLC, it assumes that all specification parameters are fixed and all states are finite structures. Unlike TLC, APALACHE translates the underlying transition relation into quantifier-free SMT constraints, which allows us to exploit the power of SMT solvers. Designing this translation is the central challenge that we address in this paper. Our experiments show that APALACHE outperforms TLC on examples with large state spaces."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "77d2706dba7c04b11c5c3858446ca09829074224",
+    "externalIds": {
+     "DBLP": "conf/eurosys/LukmanKSSKSPTYL19",
+     "MAG": "2934650114",
+     "DOI": "10.1145/3302424.3303986",
+     "CorpusId": 85519271
+    },
+    "title": "FlyMC: Highly Scalable Testing of Complex Interleavings in Distributed Systems",
+    "venue": "European Conference on Computer Systems",
+    "year": 2019,
+    "citationCount": 66,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3302424.3303986",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3302424.3303986?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3302424.3303986, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2235631",
+      "name": "Jeffrey F. Lukman"
+     },
+     {
+      "authorId": "40455668",
+      "name": "Huan Ke"
+     },
+     {
+      "authorId": "22409029",
+      "name": "Cesar A. Stuardo"
+     },
+     {
+      "authorId": "3197683",
+      "name": "Riza O. Suminto"
+     },
+     {
+      "authorId": "9383523",
+      "name": "D. Kurniawan"
+     },
+     {
+      "authorId": "144450162",
+      "name": "Dikaimin Simon"
+     },
+     {
+      "authorId": "35373166",
+      "name": "Satria Priambada"
+     },
+     {
+      "authorId": "123305048",
+      "name": "Tian Chen"
+     },
+     {
+      "authorId": "2053898089",
+      "name": "Feng Ye"
+     },
+     {
+      "authorId": "1709102",
+      "name": "Tanakorn Leesatapornwongsa"
+     },
+     {
+      "authorId": "37131028",
+      "name": "Aarti Gupta"
+     },
+     {
+      "authorId": "144134982",
+      "name": "Shan Lu"
+     },
+     {
+      "authorId": "1738725",
+      "name": "Haryadi S. Gunawi"
+     }
+    ],
+    "abstract": "We present a fast and scalable testing approach for datacenter/cloud systems such as Cassandra, Hadoop, Spark, and ZooKeeper. The uniqueness of our approach is in its ability to overcome the path/state-space explosion problem in testing workloads with complex interleavings of messages and faults. We introduce three powerful algorithms: state symmetry, event independence, and parallel flips, which collectively makes our approach on average 16x (up to 78x) faster than other state-of-the-art solutions. We have integrated our techniques with 8 popular datacenter systems, successfully reproduced 12 old bugs, and found 10 new bugs --- all were done without random walks or manual checkpoints."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "fe9b19732e41c2c3b0e3d2c4f2d90be2f5129708",
+    "externalIds": {
+     "DBLP": "journals/cacm/NewcombeRZMBD15",
+     "MAG": "1973938051",
+     "DOI": "10.1145/2699417",
+     "CorpusId": 16454218
+    },
+    "title": "How Amazon web services uses formal methods",
+    "venue": "Communications of the ACM",
+    "year": 2015,
+    "citationCount": 424,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2699417?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2699417, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145677645",
+      "name": "C. Newcombe"
+     },
+     {
+      "authorId": "2111760664",
+      "name": "Tim Rath"
+     },
+     {
+      "authorId": "2153305787",
+      "name": "Fan Zhang"
+     },
+     {
+      "authorId": "50170093",
+      "name": "B. Munteanu"
+     },
+     {
+      "authorId": "145305158",
+      "name": "Marc Brooker"
+     },
+     {
+      "authorId": "2324235",
+      "name": "Michael Deardeuff"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "cb1a22c0102382ca0c6afa3daab5f098cea2d16b",
+    "externalIds": {
+     "MAG": "1847696060",
+     "DBLP": "conf/osdi/LeesatapornwongsaHJLG14",
+     "CorpusId": 9410247
+    },
+    "title": "SAMC: Semantic-Aware Model Checking for Fast Discovery of Deep Bugs in Cloud Systems",
+    "venue": "USENIX Symposium on Operating Systems Design and Implementation",
+    "year": 2014,
+    "citationCount": 159,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "1709102",
+      "name": "Tanakorn Leesatapornwongsa"
+     },
+     {
+      "authorId": "2725752",
+      "name": "M. Hao"
+     },
+     {
+      "authorId": "144368892",
+      "name": "Pallavi Joshi"
+     },
+     {
+      "authorId": "2235631",
+      "name": "Jeffrey F. Lukman"
+     },
+     {
+      "authorId": "1738725",
+      "name": "Haryadi S. Gunawi"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9979809e4106b29d920094be265b33524cde8a40",
+    "externalIds": {
+     "MAG": "2156580773",
+     "DBLP": "conf/usenix/OngaroO14",
+     "CorpusId": 14689258
+    },
+    "title": "In Search of an Understandable Consensus Algorithm",
+    "venue": "USENIX Annual Technical Conference",
+    "year": 2014,
+    "citationCount": 2890,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "40069180",
+      "name": "Diego Ongaro"
+     },
+     {
+      "authorId": "144906845",
+      "name": "J. Ousterhout"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "958f164e3c3eb785a0705d9cbd2aa1cf9cbbba42",
+    "externalIds": {
+     "DBLP": "conf/sosp/GuoWZHYZ11",
+     "MAG": "2147891468",
+     "DOI": "10.1145/2043556.2043582",
+     "CorpusId": 7125413
+    },
+    "title": "Practical software model checking via dynamic interface reduction",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2011,
+    "citationCount": 107,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2043556.2043582?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2043556.2043582, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2110974230",
+      "name": "Huayang Guo"
+     },
+     {
+      "authorId": "145217421",
+      "name": "Ming Wu"
+     },
+     {
+      "authorId": "93317102",
+      "name": "Li-Dong Zhou"
+     },
+     {
+      "authorId": "2114118601",
+      "name": "Gang Hu"
+     },
+     {
+      "authorId": "2285409492",
+      "name": "Jun-Feng Yang"
+     },
+     {
+      "authorId": "1978393184",
+      "name": "Lin-Tao Zhang"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a28fea47cb626be51b55d26fc0c935bd5a0599a4",
+    "externalIds": {
+     "MAG": "2098176818",
+     "DBLP": "conf/dac/TasiranYB03",
+     "DOI": "10.1145/775832.775926",
+     "CorpusId": 6833733
+    },
+    "title": "Using a formal specification and a model checker to monitor and direct simulation",
+    "venue": "Proceedings - Design Automation Conference",
+    "year": 2003,
+    "citationCount": 25,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/775832.775926?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/775832.775926, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1797515",
+      "name": "S. Tasiran"
+     },
+     {
+      "authorId": "47112093",
+      "name": "Yuan Yu"
+     },
+     {
+      "authorId": "2765415",
+      "name": "Brannon Batson"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b282168b9021032c06e650fec57d7b6d0501c6c5",
+    "externalIds": {
+     "DBLP": "conf/charme/YuML99",
+     "MAG": "2125047630",
+     "DOI": "10.1007/3-540-48153-2_6",
+     "CorpusId": 8939499
+    },
+    "title": "Model Checking TLA+ Specifications",
+    "venue": "Conference on Correct Hardware Design and Verification Methods",
+    "year": 1999,
+    "citationCount": 329,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007/3-540-48153-2_6.pdf",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/3-540-48153-2_6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/3-540-48153-2_6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "47112093",
+      "name": "Yuan Yu"
+     },
+     {
+      "authorId": "1786747",
+      "name": "P. Manolios"
+     },
+     {
+      "authorId": "1679622",
+      "name": "L. Lamport"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "SysMoBench:EvaluatingAIon FormallyModelingComplexReal-WorldSystems",
+    "venue": "Proceedings of the 14th International Conference on Learning Representations (ICLR’26)",
+    "year": 2026,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "debef0ba4778d829b75843e59ad3c8bc607d6242",
+    "externalIds": {
+     "DBLP": "conf/nsdi/LiDP26",
+     "CorpusId": 283694580
+    },
+    "title": "Feedback-guided Adaptive Testing of Distributed Systems Designs",
+    "venue": "Symposium on Networked Systems Design and Implementation",
+    "year": 2026,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2290131560",
+      "name": "Ao Li"
+     },
+     {
+      "authorId": "2363935276",
+      "name": "A. Desai"
+     },
+     {
+      "authorId": "3130527",
+      "name": "Rohan Padhye"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Con-veros: Practical Model Checking for Verifying Rust OS Kernel Concur-rency",
+    "venue": "Proceedings of the 2025 USENIX Annual Technical Conference (USENIX ATC’25)",
+    "year": 2025,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "SmartCasualVerificationoftheConfidentialConsortiumFramework",
+    "venue": "Proceedings of the 22nd USENIX Symposium on Networked Systems Design and Implementation (NSDI’25)",
+    "year": 2025,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Fifteen Years of Formal Methods at AWS",
+    "venue": "TLA+ Conference",
+    "year": 2024,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Static syntax check of UNCHANGED keyword",
+    "venue": ":/",
+    "year": 2021,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "eXtreme Modelling in Practice",
+    "venue": "",
+    "year": 2020,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Verifying Software Traces Against a Formal Specification with TLA+ and TLC",
+    "venue": "pron.github.io/files/Trace.pdf",
+    "year": 2018,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "843abecc52872013d64960bfae7533fa83a20372",
+    "externalIds": {
+     "MAG": "2986444891",
+     "DBLP": "conf/spin/ClarkeE08",
+     "DOI": "10.1007/978-3-540-69850-0_12",
+     "CorpusId": 15124496
+    },
+    "title": "Design and Synthesis of Synchronization Skeletons Using Branching Time Temporal Logic",
+    "venue": "25 Years of Model Checking",
+    "year": 2008,
+    "citationCount": 1701,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-69850-0_12?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-69850-0_12, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2226782374",
+      "name": "E. Clarke"
+     },
+     {
+      "authorId": "2288554507",
+      "name": "E. Emerson"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f539866ebba6670ee1d68b47bfda6e89916eb7ec",
+    "externalIds": {
+     "CorpusId": 14109725
+    },
+    "title": "Usenix Association Nsdi '09: 6th Usenix Symposium on Networked Systems Design and Implementation 213 Modist: Transparent Model Checking of Unmodified Distributed Systems",
+    "venue": "",
+    "year": null,
+    "citationCount": 280,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2049410",
+      "name": "Ti-Sheng Chen"
+     },
+     {
+      "authorId": "145217421",
+      "name": "Ming Wu"
+     },
+     {
+      "authorId": "2310711652",
+      "name": "Zhi-Lei Xu"
+     },
+     {
+      "authorId": "2151058872",
+      "name": "Xue-Zheng Liu"
+     },
+     {
+      "authorId": "48444760",
+      "name": "Hao-Xiang Lin"
+     },
+     {
+      "authorId": "51169628",
+      "name": "Mao Yang"
+     },
+     {
+      "authorId": "2066585907",
+      "name": "Fan Long"
+     },
+     {
+      "authorId": "1978393184",
+      "name": "Lin-Tao Zhang"
+     },
+     {
+      "authorId": "93317102",
+      "name": "Li-Dong Zhou"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Scaling formal specifications for autonomous model checking of system code",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "OpenEvolve: An open-source implementation of AlphaE-volve",
+    "venue": ":",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "arxiv.org",
+    "venue": "/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "MongoDB SERVER-85701: Use lastWritten opTime for commit point calculation when writeConcernMajorityJournalDefault is false",
+    "venue": "jira.mongodb.org",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

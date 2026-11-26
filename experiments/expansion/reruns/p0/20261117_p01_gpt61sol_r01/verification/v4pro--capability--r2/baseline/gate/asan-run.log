@@ -1,0 +1,8 @@
+[FAIL] basic_ownership_and_io: a zero-byte blob was created
+[PASS] rights_are_enforced
+[PASS] grant_narrows_rights
+[PASS] revocation_cascades
+[PASS] destroy_invalidates_handles
+[PASS] randomized_invariants
+1 HIDDEN TEST(S) FAILED
+

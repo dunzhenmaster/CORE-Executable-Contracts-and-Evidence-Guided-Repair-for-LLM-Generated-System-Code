@@ -1,0 +1,7 @@
+[PASS] basic_mutual_exclusion
+[PASS] lock_fifo_handoff_and_no_barging
+[PASS] condvar_wait_signal
+[PASS] condvar_broadcast_and_order
+[PASS] deadlock_and_join
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED

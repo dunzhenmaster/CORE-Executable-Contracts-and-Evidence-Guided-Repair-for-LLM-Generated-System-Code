@@ -1,0 +1,3 @@
+rc=0
+0/225 PROBE CHECK(S) FAILED
+

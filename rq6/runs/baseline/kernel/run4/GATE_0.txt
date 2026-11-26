@@ -1,0 +1,8 @@
+arm=baseline task=kernel run=4 round=0
+visible=PASS
+hidden_default=FAIL names=condvar_wait_signal
+hidden_rng_clean=0/20
+probe_fail=0 names=
+asan=fail
+final=FAIL
+note=

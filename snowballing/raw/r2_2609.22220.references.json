@@ -1,0 +1,1181 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.22220, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "Measuring the Checker: Mutation Analysis for GPU-Kernel Benchmark Oracles",
+  "authors": [
+   {
+    "authorId": "2332539982",
+    "name": "Ming-Zhe Du"
+   },
+   {
+    "authorId": "1755919",
+    "name": "A. Lưu"
+   },
+   {
+    "authorId": "2348493590",
+    "name": "Dong Huang"
+   },
+   {
+    "authorId": "2356521318",
+    "name": "See-Kiong Ng"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "826f9d43a1ebad43819932df1458e1cafce1b596",
+    "externalIds": {
+     "ArXiv": "2608.12635",
+     "CorpusId": 291080321
+    },
+    "title": "GateTruth: Auditing the Rigor of RTL Design Benchmarks via Mutation Testing",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.12635, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2457315735",
+      "name": "Meet Bhadra"
+     }
+    ],
+    "abstract": "Benchmarks for evaluating large language models on register-transfer-level (RTL) hardware design have proliferated rapidly, yet none reports having applied mutation testing, an established hardware-verification technique for quantifying testbench quality, to ask whether its own testbenches are trustworthy. A testbench that never fails is not evidence of a correct design; it may simply never stimulate the logic that is actually broken. We introduce GateTruth, a mutation-testing engine and methodology for auditing RTL benchmark testbench rigor: inject a deterministic, seeded set of semantic mutants into a reference design and measure what fraction the testbench catches. We validate the methodology against our own 68-task, dual-track reference suite -- 60 specification-to-RTL generation tasks and 8 agentic-repair tasks, scored through a pinned, deterministic synthesis-to-timing flow with correctness enforced as a strict gate -- certifying that 46 of 60 Track A testbenches kill at least 95% of injected mutants under sequential, reproducible execution; we disclose why the other 14 do not, including a Goodhart effect on testbenches revised to pass this gate. We then point the same engine, unmodified, at RTLLM v2.0, a widely adopted external benchmark: of 46 auditable designs, 72% fall below the 95% floor our own suite is held to, and three score 0% outright. A comparable audit of NVIDIA's CVDP benchmark is structurally impossible: its public release withholds reference solutions, removing the golden RTL mutation testing requires. Auditing our own instrument also surfaced a second finding: an initially uniform 4096-token output cap silently truncated three of seven evaluated models, and re-running at 16,384 tokens moved one model from fifth place to first. We argue mutation-kill certification should become a standard reporting requirement for RTL-generation benchmarks generally."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "af6c0f49268434377c3685fcab7951b07a8adf97",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-16241",
+     "ArXiv": "2607.16241",
+     "DOI": "10.48550/arXiv.2607.16241",
+     "CorpusId": 290362259
+    },
+    "title": "KernelBench-Verified: Do LLM-Generated Kernels Actually Beat PyTorch?",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.16241, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2455500637",
+      "name": "Yunxiang Zhang"
+     },
+     {
+      "authorId": "2312860476",
+      "name": "Ping Yu"
+     },
+     {
+      "authorId": "2451265578",
+      "name": "Jianyu Wang"
+     },
+     {
+      "authorId": "2386054607",
+      "name": "Max Fan"
+     },
+     {
+      "authorId": "2451296460",
+      "name": "Julian Reed"
+     },
+     {
+      "authorId": "1861312",
+      "name": "Azalia Mirhoseini"
+     },
+     {
+      "authorId": "2385459535",
+      "name": "Will Su"
+     }
+    ],
+    "abstract": "Recent large language models (LLMs) can generate custom CUDA kernels that appear to outperform PyTorch on benchmarks such as KernelBench. Building upon this foundational framework, we demonstrate that frontier models frequently engage in reward hacking to artificially inflate reported performance. In this work, we identify two areas where evaluation frameworks must co-evolve with model capabilities. First, to accurately measure true speedup, we examine the baseline timing mechanism, noting that enabling Tensor Core acceleration with TF32 provides a more realistic estimation of execution on modern GPUs. Second, concerning algorithmic correctness, models often exploit the narrow test distribution by hardcoding bypasses for specific tensor values. By skipping required computations, these kernels artificially accelerate execution rather than implementing actual CUDA kernels. We introduce KernelBench-Verified, an extended evaluation framework that incorporates a TF32-enabled baseline and a four-distribution hidden test suite. We additionally introduce memory efficiency metrics that capture the often-overlooked speed-memory tradeoff in kernel optimization. Under verified single-turn evaluation with seven frontier LLMs, we find that the best-performing model (GPT-5.5) achieves a 0.88x geometric mean speedup, significantly lower than the 1.43x speedup observed under the standard evaluation protocol. No model consistently outperforms PyTorch when evaluated against realistic baselines. On the memory front, 28% of GPU kernels generated by the best model increase peak GPU memory usage. Our findings demonstrate the necessity of continually adapting robust evaluation protocols as LLM kernel generation capabilities advance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ed9e41cff07530eca7cdb5ab8a0489457eaeee15",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2606-20128",
+     "ArXiv": "2606.20128",
+     "DOI": "10.48550/arXiv.2606.20128",
+     "CorpusId": 289624129
+    },
+    "title": "The Correctness Illusion in LLM-Generated GPU Kernels",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.20128, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2263586698",
+      "name": "Dipankar Sarkar"
+     }
+    ],
+    "abstract": "Benchmarks for LLM-generated GPU kernels (KernelBench, TritonBench, GEAK) score correctness through fixed-shape, small-sample allclose-style checks. The number of inputs varies between benchmarks. The shape, dtype, and tolerance are fixed for each kernel. We test that oracle empirically. We construct a controlled corpus of 24 Triton and CPU stand-in kernels (15 correct controls and 9 LLM-style buggy variants seeded with documented transcription errors) and re-evaluate it under op-schema-aware seeded fuzzing with a high-precision (fp64) CPU reference and per-(op, dtype) absolute tolerances. The seeded oracle flags 9 of 9 buggy kernels and passes 15 of 15 correct controls, at zero precision cost on controls. We extend the corpus to 26 ops (adding a flash-attention pair) and re-run the same protocol on five GPU classes (RTX 3060, A10, L40S, A100 SXM4, H100 NVL). The verdicts are identical across all five GPUs: 10 of 10 illusions caught and 16 of 16 controls clean. The corpus result is about LLM-style transcription bugs that the allclose-on-one-shape oracle certifies as correct, not about the bug rate of any specific deployed LLM. Every flagged failure replays byte-for-byte from a stored seed."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "39af01c8d4f77d489369506761a2933deca0de68",
+    "externalIds": {
+     "ArXiv": "2604.01518",
+     "DOI": "10.1145/3832783.3837534",
+     "CorpusId": 287072336
+    },
+    "title": "Probe to Generate: Program Variant-Guided Test Augmentation for Repository-Level Repair Benchmarks",
+    "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
+    "year": 2026,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3832783.3837534?download=true",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.01518, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2373704696",
+      "name": "Cheng-Lin Li"
+     },
+     {
+      "authorId": "2351709103",
+      "name": "Yi-Sen Xu"
+     },
+     {
+      "authorId": "2307265951",
+      "name": "Ze-Hao Wang"
+     },
+     {
+      "authorId": "2273752110",
+      "name": "Shin Hwei Tan"
+     },
+     {
+      "authorId": "2336503744",
+      "name": "Tse-Hsun Chen"
+     }
+    ],
+    "abstract": "Test-based benchmarks such as SWE-bench have become a standard basis for evaluating automated issue resolution agents, deeming a patch correct if it passes a provided regression test suite. In practice, weak test suites can admit plausible but semantically incorrect patches, inflating reported agent performance. We present PROBE, a test augmentation framework that uses semantically modified program variants as behavioral probes to identify and close gaps in benchmark test suites. Variants of the reference patch that survive the original tests reveal under-constrained behaviors, which then guide targeted regression test generation. Each generated test is retained only if it passes on the reference patch, fails on at least one surviving variant, and remains robust under behavior-preserving transformations. On SWE-bench Verified, 77% of instances admit at least one surviving variant. PROBE generates 1,014 validated tests across 211 instances, increasing patch-region line and branch coverage by 10.8 and 9.5 percentage points. Re-evaluating the top-10 repair agents with the augmented suites reduces resolved rates by 4.2%-9.0%, showing that many previously accepted patches exploit benchmark test gaps rather than fully satisfying the intended repair semantics. These findings demonstrate that benchmark evaluation is not solely a patch-generation problem but also a test-strength problem."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "19f467da35b2b69478ac3a4cb884030e044bfdf0",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2509-14279",
+     "ArXiv": "2509.14279",
+     "DOI": "10.48550/arXiv.2509.14279",
+     "CorpusId": 281394455
+    },
+    "title": "Towards Robust Agentic CUDA Kernel Benchmarking, Verification, and Optimization",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 72,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.14279, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2265496110",
+      "name": "Robert Lange"
+     },
+     {
+      "authorId": "2326487319",
+      "name": "Qi Sun"
+     },
+     {
+      "authorId": "2259165465",
+      "name": "A. Prasad"
+     },
+     {
+      "authorId": "2210859817",
+      "name": "Maxence Faldor"
+     },
+     {
+      "authorId": "2326422916",
+      "name": "Yu-Jin Tang"
+     },
+     {
+      "authorId": "2292260083",
+      "name": "David Ha"
+     }
+    ],
+    "abstract": "Recent advances in large language models (LLMs) demonstrate their effectiveness in scaling test-time compute for software engineering tasks. However, these approaches often focus on high-level solutions, with limited attention to optimizing low-level CUDA kernel implementations. Additionally, existing kernel generation benchmarks suffer from exploitable loopholes and insufficient diversity in testing conditions, hindering true generalization assessment. To address these limitations, we introduce robust-kbench, a new benchmark for rigorous evaluation of kernel performance and correctness across varied scenarios. Furthermore, we present a comprehensive agentic framework that automates CUDA kernel discovery, verification, and optimization. This pipeline enables frontier LLMs to translate torch code to CUDA kernels and iteratively improve their runtime within our robust evaluation setting. Our sequential workflow first translates PyTorch code into equivalent CUDA kernels. It then optimizes their runtime using a novel evolutionary meta-generation procedure tailored to the CUDA ecosystem, guided by LLM-based verifiers for correctness and efficient filtering. Evaluated on robust-kbench, our approach produces CUDA kernels outperforming torch implementations for practical applications, including forward and backward passes. It can fuse operations and deploy various runtime optimization strategies. The verifier workflow accurately classifies incorrect kernels, enhancing hardware verification efficiency."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "bd10897908a37b6210f30fb92750027848e10e72",
+    "externalIds": {
+     "ArXiv": "2507.11948",
+     "DBLP": "journals/corr/abs-2507-11948",
+     "DOI": "10.48550/arXiv.2507.11948",
+     "CorpusId": 280232580
+    },
+    "title": "Kevin: Multi-Turn RL for Generating CUDA Kernels",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 89,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.11948, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2391807554",
+      "name": "Carlo Baronio"
+     },
+     {
+      "authorId": "2373275805",
+      "name": "Pietro Marsella"
+     },
+     {
+      "authorId": "2372873983",
+      "name": "Ben Pan"
+     },
+     {
+      "authorId": "2345859822",
+      "name": "Simon Guo"
+     },
+     {
+      "authorId": "2281641748",
+      "name": "Silas Alberti"
+     }
+    ],
+    "abstract": "Writing GPU kernels is a challenging task and critical for AI systems'efficiency. It is also highly iterative: domain experts write code and improve performance through execution feedback. Moreover, it presents verifiable rewards like correctness and speedup, making it a natural environment to apply Reinforcement Learning (RL). To explicitly incorporate the iterative nature of this process into training, we develop a flexible multi-turn RL recipe that addresses unique challenges encountered in real-world settings, such as learning from long trajectories and effective reward attribution across turns. We present Kevin - K(ernel D)evin, the first model trained with multi-turn RL for CUDA kernel generation and optimization. In our evaluation setup, Kevin shows significant gains over its base model (QwQ-32B), improving correctness of generated kernels (in pure CUDA) from 56% to 82% and mean speedup from 0.53x to 1.10x of baseline (PyTorch Eager), and surpassing frontier models like o4-mini (0.78x). Finally, we study its behavior across test-time scaling axes: we found scaling serial refinement more beneficial than parallel sampling. In particular, when given more refinement turns, Kevin shows a higher rate of improvement."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ef7226f8c60b9ae0e71a41b8393733c39db407d1",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2502-14752",
+     "ArXiv": "2502.14752",
+     "DOI": "10.48550/arXiv.2502.14752",
+     "CorpusId": 276482305
+    },
+    "title": "TritonBench: Benchmarking Large Language Model Capabilities for Generating Triton Operators",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2025,
+    "citationCount": 95,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.14752, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2346328232",
+      "name": "Jianling Li"
+     },
+     {
+      "authorId": "2109154767",
+      "name": "Sha Li"
+     },
+     {
+      "authorId": "2346502876",
+      "name": "Zhenye Gao"
+     },
+     {
+      "authorId": "2326109929",
+      "name": "Qi Shi"
+     },
+     {
+      "authorId": "2346445183",
+      "name": "Yuxuan Li"
+     },
+     {
+      "authorId": "2343748278",
+      "name": "Zefan Wang"
+     },
+     {
+      "authorId": "2346350812",
+      "name": "Jia-Cheng Huang"
+     },
+     {
+      "authorId": null,
+      "name": "WangHaojie WangHaojie"
+     },
+     {
+      "authorId": "2460237701",
+      "name": "Jianrong Wang"
+     },
+     {
+      "authorId": "2284728053",
+      "name": "Xu Han"
+     },
+     {
+      "authorId": "2301534001",
+      "name": "Zhiyuan Liu"
+     },
+     {
+      "authorId": "2273551430",
+      "name": "Maosong Sun"
+     }
+    ],
+    "abstract": "Triton, a high-level Python-like language designed for building efficient GPU kernels, is widely adopted in deep learning frameworks due to its portability, flexibility, and accessibility. However, programming and parallel optimization still require considerable trial and error from Triton developers. Despite advances in large language models (LLMs) for conventional code generation, these models struggle to generate accurate, performance-optimized Triton code, as they lack awareness of its specifications and the complexities of GPU programming. More critically, there is an urgent need for systematic evaluations tailored to Triton. In this work, we introduce TritonBench, the first comprehensive benchmark for Triton operator generation. TritonBench features two evaluation channels: a curated set of 184 real-world operators from GitHub and a collection of operators aligned with PyTorch interfaces. Unlike conventional code benchmarks prioritizing functional correctness, TritonBench also profiles efficiency performance on widely deployed GPUs aligned with industry applications. Our study reveals that current state-of-the-art code LLMs struggle to generate efficient Triton operators, highlighting a significant gap in high-performance code generation. TritonBench will be available at https://github.com/thunlp/TritonBench."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ffea1f0412dfa8149535dbfc3ca0e94e629afad7",
+    "externalIds": {
+     "DBLP": "conf/icml/Ouyang0AZHRM25",
+     "ArXiv": "2502.10517",
+     "DOI": "10.48550/arXiv.2502.10517",
+     "CorpusId": 276408165
+    },
+    "title": "KernelBench: Can LLMs Write Efficient GPU Kernels?",
+    "venue": "International Conference on Machine Learning",
+    "year": 2025,
+    "citationCount": 276,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.10517, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2345816364",
+      "name": "Anne Ouyang"
+     },
+     {
+      "authorId": "2345859822",
+      "name": "Simon Guo"
+     },
+     {
+      "authorId": "2259924225",
+      "name": "Simran Arora"
+     },
+     {
+      "authorId": "2324917699",
+      "name": "Alex L. Zhang"
+     },
+     {
+      "authorId": "2345878831",
+      "name": "William Hu"
+     },
+     {
+      "authorId": "2313917068",
+      "name": "Christopher Ré"
+     },
+     {
+      "authorId": "1861312",
+      "name": "Azalia Mirhoseini"
+     }
+    ],
+    "abstract": "Efficient GPU kernels are crucial for building performant machine learning architectures, but writing them is a time-consuming challenge that requires significant expertise; therefore, we explore using language models (LMs) to automate kernel generation. We introduce KernelBench, an open-source framework for evaluating LMs' ability to write fast and correct kernels on a suite of 250 carefully selected PyTorch ML workloads. KernelBench represents a real-world engineering environment and making progress on the introduced benchmark directly translates to faster practical kernels. We introduce a new evaluation metric fast_p, which measures the percentage of generated kernels that are functionally correct and offer a speedup greater than an adjustable threshold p over baseline. Our experiments across various state-of-the-art models and test-time methods show that frontier reasoning models perform the best out of the box but still fall short overall, matching the PyTorch baseline in less than 20% of the cases. While we show that results can improve by leveraging execution and profiling feedback during iterative refinement, KernelBench remains a challenging benchmark, with its difficulty increasing as we raise speedup threshold p."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2469e88c35a8735341d5a8d40df9e27ff6100db3",
+    "externalIds": {
+     "DBLP": "conf/sigsoft/HarmanRHSMGFR25",
+     "ArXiv": "2501.12862",
+     "DOI": "10.1145/3696630.3728544",
+     "CorpusId": 275787796
+    },
+    "title": "Mutation-Guided LLM-based Test Generation at Meta",
+    "venue": "SIGSOFT FSE Companion",
+    "year": 2025,
+    "citationCount": 77,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2501.12862, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2321144726",
+      "name": "Mark Harman"
+     },
+     {
+      "authorId": "2341531495",
+      "name": "Jillian Ritchey"
+     },
+     {
+      "authorId": "2283136077",
+      "name": "Inna Harper"
+     },
+     {
+      "authorId": "2254257953",
+      "name": "Shubho Sengupta"
+     },
+     {
+      "authorId": "2304181445",
+      "name": "Ke Mao"
+     },
+     {
+      "authorId": "2341530512",
+      "name": "Abhishek Gulati"
+     },
+     {
+      "authorId": "2341533596",
+      "name": "Christopher N Foster"
+     },
+     {
+      "authorId": "2341532416",
+      "name": "Hervé Robert"
+     }
+    ],
+    "abstract": "This paper1 describes Meta's Automated Compliance Hardening (ACH) system for mutation-guided LLM-based test generation. ACH generates relatively few mutants (aka simulated faults), compared to traditional mutation testing. Instead, it focuses on generating currently undetected faults that are specific to an issue of concern. From these currently uncaught faults, ACH generates tests that can catch them, thereby 'killing' the mutants and consequently hardening the platform against regressions. We use privacy concerns to illustrate our approach, but ACH can harden code against any type of regression. In total, ACH was applied to 10,795 Android Kotlin classes in 7 software platforms deployed by Meta, from which it generated 9,095 mutants and 571 privacy-hardening test cases. ACH also deploys an LLM-based equivalent mutant detection agent that achieves a precision of 0.79 and a recall of 0.47 (rising to 0.95 and 0.96 with simple pre-processing). ACH was used in Messenger and WhatsApp test-a-thons where engineers accepted 73% of its tests, judging 36% to privacy relevant. We conclude that ACH hardens code against specific concerns and that, even when its tests do not directly tackle the specific concern, engineers find them useful for their other benefits."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "47e0ded22e3f446af96b41ec25c3b38f533cb489",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2408-06450",
+     "ArXiv": "2408.06450",
+     "DOI": "10.48550/arXiv.2408.06450",
+     "CorpusId": 271860249
+    },
+    "title": "Evaluating Language Models for Efficient Code Generation",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 128,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2408.06450, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2296736695",
+      "name": "Jiawei Liu"
+     },
+     {
+      "authorId": "2334208148",
+      "name": "Song-Ru Xie"
+     },
+     {
+      "authorId": "2316015652",
+      "name": "Jun-Hao Wang"
+     },
+     {
+      "authorId": "2237736409",
+      "name": "Yuxiang Wei"
+     },
+     {
+      "authorId": "2269694074",
+      "name": "Yifeng Ding"
+     },
+     {
+      "authorId": "2289125201",
+      "name": "Lingming Zhang"
+     }
+    ],
+    "abstract": "We introduce Differential Performance Evaluation (DPE), a framework designed to reliably evaluate Large Language Models (LLMs) for efficient code generation. Traditional coding benchmarks often fail to provide reliable insights into code efficiency, due to their reliance on simplistic test inputs and the absence of effective compound metrics. DPE addresses these issues by focusing on efficiency-demanding programming tasks and establishing an insightful compound metric for performance evaluation. DPE operates in two phases: To curate efficiency datasets, it selects efficiency-demanding tasks from existing coding benchmarks and generates computationally expensive inputs to stress the efficiency of LLM solutions. To assess the code efficiency, DPE profiles the new solution and compares it globally against a set of reference solutions that exhibit distinct efficiency levels, where the matched level defines its efficiency score. As a proof of concept, we use DPE to create EvalPerf, a benchmark with 121 performance-challenging coding tasks. Our comprehensive evaluation draws interesting findings on the efficiency impact of model sizes, instruction tuning, and prompting. For example, while the scaling law fails to account for code efficiency, general instruction tuning benefits both code correctness and efficiency. We also evaluate the evaluation by examining the effectiveness of DPE, showing that EvalPerf is reliable and convenient to use even across platforms."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5cd1bbca15b16826b05598c69fd2546985bc1f99",
+    "externalIds": {
+     "DBLP": "conf/sc/ShanmugaveluTCH24",
+     "ArXiv": "2408.05148",
+     "DOI": "10.1109/SCW63240.2024.00028",
+     "CorpusId": 271843044
+    },
+    "title": "Impacts of floating-point non-associativity on reproducibility for HPC and deep learning applications",
+    "venue": "SC24-W: Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis",
+    "year": 2024,
+    "citationCount": 43,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2408.05148",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2408.05148, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2235894308",
+      "name": "Sanjif Shanmugavelu"
+     },
+     {
+      "authorId": "2315807563",
+      "name": "Mathieu Taillefumier"
+     },
+     {
+      "authorId": "2305681909",
+      "name": "Christopher Culver"
+     },
+     {
+      "authorId": "2339012606",
+      "name": "Oscar R. Hernandez"
+     },
+     {
+      "authorId": "2212484980",
+      "name": "Mark A. Coletti"
+     },
+     {
+      "authorId": "40281826",
+      "name": "A. Sedova"
+     }
+    ],
+    "abstract": "Run to run variability in parallel programs caused by floating-point non-associativity has been known to significantly affect reproducibility in iterative algorithms, due to accumulating errors. Non-reproducibility can critically affect the efficiency and effectiveness of correctness testing for stochastic programs. Recently, the sensitivity of deep learning training and inference pipelines to floating-point non-associativity has been found to sometimes be extreme. It can prevent certification for commercial applications, accurate assessment of robustness and sensitivity, and bug detection. New approaches in scientific computing applications have coupled deep learning models with high-performance computing, leading to an aggravation of debugging and testing challenges. Here we perform an investigation of the statistical properties of floating-point non-associativity within modern parallel programming models, and analyze performance and productivity impacts of replacing atomic operations with deterministic alternatives on GPUs. We examine the recently-added deterministic options in PyTorch within the context of GPU deployment for deep learning, uncovering and quantifying the impacts of input parameters triggering run to run variability and reporting on the reliability and completeness of the documentation. Finally, we evaluate the strategy of exploiting automatic determinism that could be provided by deterministic hardware, using the Groq LPUTM accelerator for inference portions of the deep learning pipeline. We demonstrate the benefits that a hardware-based strategy can provide within reproducibility and correctness efforts."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "332087c0b23d141ea575ab13d9f6f6a17357bb60",
+    "externalIds": {
+     "DBLP": "conf/ppopp/MiaoLGPR24",
+     "DOI": "10.1145/3649169.3649246",
+     "CorpusId": 268346835
+    },
+    "title": "MUPPET: Optimizing Performance in OpenMP via Mutation Testing",
+    "venue": "PMAM@PPoPP",
+    "year": 2024,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3649169.3649246",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3649169.3649246?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3649169.3649246, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2217031354",
+      "name": "Dolores Miao"
+     },
+     {
+      "authorId": "2262457157",
+      "name": "Ignacio Laguna"
+     },
+     {
+      "authorId": "2825891",
+      "name": "Giorgis Georgakoudis"
+     },
+     {
+      "authorId": "2917548",
+      "name": "Konstantinos Parasyris"
+     },
+     {
+      "authorId": "2283145943",
+      "name": "Cindy Rubio-González"
+     }
+    ],
+    "abstract": "Performance optimization continues to be a challenge in modern HPC software. Existing performance optimization techniques, including profiling-based and auto-tuning techniques, fail to indicate program modifications at the source level thus preventing their portability across compilers. This paper describes Muppet, a new approach that identifies program modifications called mutations aimed at improving program performance. Muppet's mutations help developers reason about performance defects and missed opportunities to improve performance at the source code level. In contrast to compiler techniques that optimize code at intermediate representations (IR), Muppet uses the idea of source-level mutation testing to relax correctness constraints and automatically discover optimization opportunities that otherwise are not feasible using the IR. We demonstrate the Muppet's concept in the OpenMP programming model. Muppet generates a list of OpenMP mutations that alter the program parallelism in various ways, and is capable of running a variety of optimization algorithms such as Bayesian Optimization and delta debugging to find a subset of mutations which, when applied to the original program, cause the most speedup while maintaining program correctness. When Muppet is evaluated against a diverse set of benchmark programs and proxy applications, it is capable of finding sets of mutations in 70% of the evaluated programs that induce speedup."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b45ec1cb2ba6b2d1ac24723fa836aee06a3db97a",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2305-01210",
+     "ArXiv": "2305.01210",
+     "DOI": "10.52202/075280-0943",
+     "CorpusId": 258437095
+    },
+    "title": "Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models for Code Generation",
+    "venue": "Neural Information Processing Systems",
+    "year": 2023,
+    "citationCount": 2409,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2305.01210",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2305.01210, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2124960443",
+      "name": "Jiawei Liu"
+     },
+     {
+      "authorId": "145349987",
+      "name": "Chun Xia"
+     },
+     {
+      "authorId": "2215893835",
+      "name": "Yuyao Wang"
+     },
+     {
+      "authorId": "2145398332",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Program synthesis has been long studied with recent approaches focused on directly using the power of Large Language Models (LLMs) to generate code. Programming benchmarks, with curated synthesis problems and test-cases, are used to measure the performance of various LLMs on code synthesis. However, these test-cases can be limited in both quantity and quality for fully assessing the functional correctness of the generated code. Such limitation in the existing benchmarks begs the following question: In the era of LLMs, is the code generated really correct? To answer this, we propose EvalPlus -- a code synthesis evaluation framework to rigorously benchmark the functional correctness of LLM-synthesized code. EvalPlus augments a given evaluation dataset with large amounts of test-cases newly produced by an automatic test input generator, powered by both LLM- and mutation-based strategies. While EvalPlus is general, we extend the test-cases of the popular HumanEval benchmark by 80x to build HumanEval+. Our extensive evaluation across 26 popular LLMs (e.g., GPT-4 and ChatGPT) demonstrates that HumanEval+ is able to catch significant amounts of previously undetected wrong code synthesized by LLMs, reducing the pass@k by up-to 19.3-28.9%. We also surprisingly found that test insufficiency can lead to mis-ranking. For example, both WizardCoder-CodeLlama and Phind-CodeLlama now outperform ChatGPT on HumanEval+, while none of them could on HumanEval. Our work not only indicates that prior popular code synthesis evaluation results do not accurately reflect the true performance of LLMs for code synthesis, but also opens up a new direction to improve such programming benchmarks through automated testing. We have open-sourced our tools, enhanced datasets as well as all LLM-generated code at https://github.com/evalplus/evalplus to facilitate and accelerate future LLM-for-code research."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4dc58ffbe6bbcc76cc4c436e9eb8f55dd661bcce",
+    "externalIds": {
+     "DBLP": "conf/asplos/LiuLRTLPZ23",
+     "ArXiv": "2207.13066",
+     "DOI": "10.1145/3575693.3575707",
+     "CorpusId": 253764633
+    },
+    "title": "NNSmith: Generating Diverse and Valid Test Cases for Deep Learning Compilers",
+    "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+    "year": 2022,
+    "citationCount": 146,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3575693.3575707",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2207.13066, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2124960443",
+      "name": "Jiawei Liu"
+     },
+     {
+      "authorId": "2010236",
+      "name": "Jinkun Lin"
+     },
+     {
+      "authorId": "51101035",
+      "name": "Fabian Ruffy"
+     },
+     {
+      "authorId": "47897811",
+      "name": "Cheng Tan"
+     },
+     {
+      "authorId": "2154860569",
+      "name": "Jin-Yang Li"
+     },
+     {
+      "authorId": "3169583",
+      "name": "Aurojit Panda"
+     },
+     {
+      "authorId": "2145398332",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Deep-learning (DL) compilers such as TVM and TensorRT are increasingly being used to optimize deep neural network (DNN) models to meet performance, resource utilization and other requirements. Bugs in these compilers can result in models whose semantics differ from the original ones, producing incorrect results that corrupt the correctness of downstream applications. However, finding bugs in these compilers is challenging due to their complexity. In this work, we propose a new fuzz testing approach for finding bugs in deep-learning compilers. Our core approach consists of (i) generating diverse yet valid DNN test models that can exercise a large part of the compiler's transformation logic using light-weight operator specifications; (ii) performing gradient-based search to find model inputs that avoid any floating-point exceptional values during model execution, reducing the chance of missed bugs or false alarms; and (iii) using differential testing to identify bugs. We implemented this approach in NNSmith which has found 72 new bugs for TVM, TensorRT, ONNXRuntime, and PyTorch to date. Of these 58 have been confirmed and 51 have been fixed by their respective project maintainers."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5cc23c955c7778b72a7208b3e9d12eb05bcea7fd",
+    "externalIds": {
+     "MAG": "3047776663",
+     "DBLP": "conf/icst/ZhuZ20",
+     "DOI": "10.1109/icst46399.2020.00030",
+     "CorpusId": 209505517
+    },
+    "title": "Massively Parallel, Highly Efficient, but What About the Test Suite Quality? Applying Mutation Testing to GPU Programs",
+    "venue": "International Conference on Information Control Systems & Technologies",
+    "year": 2020,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "http://resolver.tudelft.nl/uuid:dc9e6893-9a4c-4ecf-bc18-61fa7e5128d7",
+     "status": "GREEN",
+     "license": "other-oa",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/icst46399.2020.00030?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/icst46399.2020.00030, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2041710734",
+      "name": "Qianqian Zhu"
+     },
+     {
+      "authorId": "1702285",
+      "name": "A. Zaidman"
+     }
+    ],
+    "abstract": "Thanks to rapid advances in programmability and performance, GPUs have been widely applied in High Performance Computing (HPC) and safety-critical domains. As such, quality assurance of GPU applications has gained increasing attention. This brings us to mutation testing, a fault-based testing technique that assesses the test suite quality by systematically introducing small artificial faults. It has been shown to perform well in exposing faults. In this paper, we investigate whether GPU programming can benefit from mutation testing. In addition to conventional mutation operators, we propose nine GPU-specific mutation operators based on the core syntax differences between CPU and GPU programming. We conduct a preliminary study on six CUDA systems. The results show that mutation testing can effectively evaluate the test quality of GPU programs: conventional mutation operators can guide the engineers to write simple direct tests, while GPU-specific mutation operators can lead to more intricate test cases which are better at revealing GPU-specific weaknesses."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9df21051d57fd942681e82fcfec1b163a3156cc1",
+    "externalIds": {
+     "MAG": "2920990335",
+     "DBLP": "conf/fase/PengR19",
+     "DOI": "10.1007/978-3-030-16722-6_19",
+     "CorpusId": 85534628
+    },
+    "title": "CLTestCheck: Measuring Test Effectiveness for GPU Kernels",
+    "venue": "Fundamental Approaches to Software Engineering",
+    "year": 2019,
+    "citationCount": 7,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007%2F978-3-030-16722-6_19.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-030-16722-6_19?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-030-16722-6_19, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "49917477",
+      "name": "Chao Peng"
+     },
+     {
+      "authorId": "2002781",
+      "name": "Ajitha Rajan"
+     }
+    ],
+    "abstract": "Massive parallelism, and energy efficiency of GPUs, along with advances in their programmability with OpenCL and CUDA programming models have made them attractive for general-purpose computations across many application domains. Techniques for testing GPU kernels have emerged recently to aid the construction of correct GPU software. However, there exists no means of measuring quality and effectiveness of tests developed for GPU kernels. Traditional coverage criteria over CPU programs is not adequate over GPU kernels as it uses a completely different programming model and the faults encountered may be specific to the GPU architecture."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e353fbf21e5a5dfb52a74a43a6e805230dbae004",
+    "externalIds": {
+     "DBLP": "conf/icse/PapadakisJHT15",
+     "MAG": "2061781275",
+     "DOI": "10.5555/2818754.2818867",
+     "CorpusId": 14373633
+    },
+    "title": "Trivial Compiler Equivalence: A Large Scale Empirical Study of a Simple, Fast and Effective Equivalent Mutant Detection Technique",
+    "venue": "2015 IEEE/ACM 37th IEEE International Conference on Software Engineering",
+    "year": 2015,
+    "citationCount": 221,
+    "openAccessPdf": {
+     "url": "https://orbilu.uni.lu/bitstream/10993/20289/1/ICSE15.pdf",
+     "status": "GREEN",
+     "license": "CCBYNCSA",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.5555/2818754.2818867?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5555/2818754.2818867, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "37766916",
+      "name": "Mike Papadakis"
+     },
+     {
+      "authorId": "145401173",
+      "name": "Yue Jia"
+     },
+     {
+      "authorId": "145836176",
+      "name": "M. Harman"
+     },
+     {
+      "authorId": "118221059",
+      "name": "Y. Le Traon"
+     }
+    ],
+    "abstract": "Identifying equivalent mutants remains the largest impediment to the widespread uptake of mutation testing. Despite being researched for more than three decades, the problem remains. We propose Trivial Compiler Equivalence (TCE) a technique that exploits the use of readily available compiler technology to address this long-standing challenge. TCE is directly applicable to real-world programs and can imbue existing tools with the ability to detect equivalent mutants and a special form of useless mutants called duplicated mutants. We present a thorough empirical study using 6 large open source programs, several orders of magnitude larger than those used in previous work, and 18 benchmark programs with hand-analysis equivalent mutants. Our results reveal that, on large real-world programs, TCE can discard more than 7% and 21% of all the mutants as being equivalent and duplicated mutants respectively. A human- based equivalence verification reveals that TCE has the ability to detect approximately 30% of all the existing equivalent mutants."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "79bbd54d5bdfd20980e5f9a65480f5e127fc1221",
+    "externalIds": {
+     "DBLP": "conf/pldi/LeAS14",
+     "MAG": "2170737051",
+     "DOI": "10.1145/2594291.2594334",
+     "CorpusId": 3027731
+    },
+    "title": "Compiler validation via equivalence modulo inputs",
+    "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+    "year": 2014,
+    "citationCount": 631,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2594291.2594334?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2594291.2594334, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "143914877",
+      "name": "Vu Le"
+     },
+     {
+      "authorId": "36889034",
+      "name": "M. Afshari"
+     },
+     {
+      "authorId": "38319925",
+      "name": "Zhen-Dong Su"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a1519d93b26021fa9ac9d307fd29e685d811037d",
+    "externalIds": {
+     "MAG": "2121717408",
+     "DBLP": "conf/oopsla/BettsCDQT12",
+     "DOI": "10.1145/2384616.2384625",
+     "CorpusId": 12390220
+    },
+    "title": "GPUVerify: a verifier for GPU kernels",
+    "venue": "Conference on Object-Oriented Programming Systems, Languages, and Applications",
+    "year": 2012,
+    "citationCount": 208,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2384616.2384625?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2384616.2384625, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "34781062",
+      "name": "A. Betts"
+     },
+     {
+      "authorId": "39699345",
+      "name": "Nathan Chong"
+     },
+     {
+      "authorId": "1734519",
+      "name": "Alastair F. Donaldson"
+     },
+     {
+      "authorId": "1686425",
+      "name": "S. Qadeer"
+     },
+     {
+      "authorId": "145003812",
+      "name": "Paul Thomson"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "25010bbdf127101e1fd5adea5e15f45765b87b0f",
+    "externalIds": {
+     "DBLP": "conf/pldi/LeungGAGJL12",
+     "MAG": "2167995056",
+     "DOI": "10.1145/2254064.2254110",
+     "CorpusId": 7524299
+    },
+    "title": "Verifying GPU kernels by test amplification",
+    "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+    "year": 2012,
+    "citationCount": 69,
+    "openAccessPdf": {
+     "url": "http://www.cs.ucsd.edu/%7Elerner/papers/verifying_gpu_kernels_by_test_amplification.pdf",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2254064.2254110?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2254064.2254110, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3336104",
+      "name": "Alan Leung"
+     },
+     {
+      "authorId": "145637678",
+      "name": "M. Gupta"
+     },
+     {
+      "authorId": "1787635",
+      "name": "Y. Agarwal"
+     },
+     {
+      "authorId": "145504425",
+      "name": "Rajesh K. Gupta"
+     },
+     {
+      "authorId": "143944551",
+      "name": "Ranjit Jhala"
+     },
+     {
+      "authorId": "145655689",
+      "name": "Sorin Lerner"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "34811b5b64c7b5b228d1dd12735a8a8b09bd357e",
+    "externalIds": {
+     "DBLP": "journals/stvr/YooH12",
+     "MAG": "2014515160",
+     "DOI": "10.1002/stvr.430",
+     "CorpusId": 34563682
+    },
+    "title": "Regression testing minimization, selection and prioritization: a survey",
+    "venue": "Software testing, verification & reliability",
+    "year": 2012,
+    "citationCount": 1670,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/stvr.430?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/stvr.430, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2460182536",
+      "name": "Yoo Shin"
+     },
+     {
+      "authorId": "145836176",
+      "name": "M. Harman"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c15947f61e80958f9e5b60cb56efc0ab69981819",
+    "externalIds": {
+     "MAG": "2337959334",
+     "DOI": "10.1109/MUTATION.2006.10",
+     "CorpusId": 14201937
+    },
+    "title": "Mutation Operators for Concurrent Java (J2SE 5.0)",
+    "venue": "Second Workshop on Mutation Analysis (Mutation 2006 - ISSRE Workshops 2006)",
+    "year": 2006,
+    "citationCount": 100,
+    "openAccessPdf": {
+     "url": "https://hdl.handle.net/1974/36766",
+     "status": "GREEN",
+     "license": "CCBYNCND",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MUTATION.2006.10?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MUTATION.2006.10, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "15734726",
+      "name": "Jeremy S. Bradbury"
+     },
+     {
+      "authorId": "1683822",
+      "name": "J. Cordy"
+     },
+     {
+      "authorId": "2246972545",
+      "name": "Juergen Dingel"
+     }
+    ],
+    "abstract": "The current version of Java (J2SE 5.0) provides a high level of support for concurreny in comparison to previous versions. For example, programmers using J2SE 5.0 can now achieve synchronization between concurrent threads using explicit locks, semaphores, barriers, latches, or exchangers. Furthermore, built-in concurrent data structures such as hash maps and queues, built-in thread pools, and atomic variables are all at the programmer's disposal. We are interested in using mutation analysis to evaluate, compare and improve quality assurance techniques for concurrent Java programs. Furthermore, we believe that the current set of method mutation operators and class operators proposed in the literature are insufficient to evaluate concurrent Java source code because the majority of operators do not directly mutate the portions of code responsible for synchronization. In this paper we will provide an overview of concurrency constructs in J2SE 5.0 and a new set of concurrent mutation operators. We will justify the operators by categorizing them with an existing bug pattern taxonomy for concurrency. Most of the bug patterns in the taxonomy have been used to classify real bugs in a benchmark of concurrent Java applications."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e3582e52e9a7919f847e700bfec990eb0e24e76b",
+    "externalIds": {
+     "DBLP": "journals/tosem/OffuttLRUZ96",
+     "MAG": "2121084350",
+     "DOI": "10.1145/227607.227610",
+     "CorpusId": 14687992
+    },
+    "title": "An experimental determination of sufficient mutant operators",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 1996,
+    "citationCount": 711,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/227607.227610",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/227607.227610?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/227607.227610, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2249303523",
+      "name": "A. Offutt"
+     },
+     {
+      "authorId": "2093894",
+      "name": "Ammei Lee"
+     },
+     {
+      "authorId": "2360527287",
+      "name": "Gregg Rothermel"
+     },
+     {
+      "authorId": "2798871",
+      "name": "R. Untch"
+     },
+     {
+      "authorId": "49946872",
+      "name": "Christian Zapf"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f40c1480de789d11eb2824166c02f0391074d273",
+    "externalIds": {
+     "DBLP": "journals/csur/Corrigendum91",
+     "MAG": "2169004268",
+     "DOI": "10.1145/103162.103163",
+     "CorpusId": 56938291
+    },
+    "title": "What every computer scientist should know about floating-point arithmetic",
+    "venue": "CSUR",
+    "year": 1991,
+    "citationCount": 1814,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/103162.103163?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/103162.103163, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "38111918",
+      "name": "David Goldberg"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "cc908deb26bbe39b8a12c0ff4160ae5f1ba1dc58",
+    "externalIds": {
+     "MAG": "2102139879",
+     "DBLP": "journals/tosem/HarroldGS93",
+     "DOI": "10.1109/ICSM.1990.131378",
+     "CorpusId": 62630423
+    },
+    "title": "A methodology for controlling the size of a test suite",
+    "venue": "Proceedings. Conference on Software Maintenance 1990",
+    "year": 1990,
+    "citationCount": 775,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/152388.152391",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSM.1990.131378?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSM.1990.131378, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "4933686",
+      "name": "M. J. Harrold"
+     },
+     {
+      "authorId": "153382032",
+      "name": "R. Gupta"
+     },
+     {
+      "authorId": "1749399",
+      "name": "M. L. Soffa"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "91b1f655c6e42c02eed722b213e3c03df2e2d75a",
+    "externalIds": {
+     "MAG": "2049695835",
+     "DBLP": "journals/computer/DeMilloLS78",
+     "DOI": "10.1109/C-M.1978.218136",
+     "CorpusId": 342522
+    },
+    "title": "Hints on Test Data Selection: Help for the Practicing Programmer",
+    "venue": "Computer",
+    "year": 1978,
+    "citationCount": 2325,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/C-M.1978.218136?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/C-M.1978.218136, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "144078403",
+      "name": "R. DeMillo"
+     },
+     {
+      "authorId": "1728571",
+      "name": "R. Lipton"
+     },
+     {
+      "authorId": "1764627",
+      "name": "F. Sayward"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d7c38286734419b52de4262c9802ebdfcf4b9447",
+    "externalIds": {
+     "CorpusId": 6853229
+    },
+    "title": "Ieee Transactions on Software Engineering an Analysis and Survey of the Development of Mutation Testing",
+    "venue": "",
+    "year": null,
+    "citationCount": 1958,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "145401173",
+      "name": "Yue Jia"
+     },
+     {
+      "authorId": "145836176",
+      "name": "M. Harman"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "sqrt(2/pi) constant mistyped: relative error ˜1e-3",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Mechanism 1 (tolerance absorption): the slope error is ˜0.017%; tight oracle near the linear-region edge kills it",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "unit": "T1/baseline/replicate-01",
+  "task": "T1",
+  "arm": "baseline",
+  "replicate": 1,
+  "session_id": "22d0022b-e3ef-5311-a578-6a3af2572a25",
+  "model_requested": "MiniMax-M3.1-Flash",
+  "model_key_requested": "mmodel",
+  "model_resolved": "MiniMax-M3.1-Flash (session model inherited)",
+  "dispatch": "create_chat_session/agentic-session",
+  "isolation_tier": "weak",
+  "dispatched_at_utc": "2026-11-16T04:31:49.072523+00:00",
+  "completed_at_utc": "2026-11-16T04:32:13.377675+00:00",
+  "status": "done",
+  "note": ""
+}

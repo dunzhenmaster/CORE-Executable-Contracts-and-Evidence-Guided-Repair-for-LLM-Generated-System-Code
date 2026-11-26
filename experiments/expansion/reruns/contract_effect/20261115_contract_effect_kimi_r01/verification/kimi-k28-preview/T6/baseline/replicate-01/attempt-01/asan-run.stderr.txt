@@ -1,0 +1,1 @@
+/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261115_contract_effect_kimi_r01/units/kimi-k28-preview/T6/baseline/replicate-01/attempt-01/capability.c:224:17: runtime error: load of null pointer of type 'const unsigned char'

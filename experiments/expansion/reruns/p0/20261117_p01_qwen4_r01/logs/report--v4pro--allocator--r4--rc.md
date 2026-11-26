@@ -1,0 +1,1 @@
+The stress run moved to background again (ASan makes the per-op full-pool verification slow). It will notify on completion; seeds 1–2 already passed the identical checks at higher op counts, so this is confirmation across the remaining seeds. I'll finalize once it completes.

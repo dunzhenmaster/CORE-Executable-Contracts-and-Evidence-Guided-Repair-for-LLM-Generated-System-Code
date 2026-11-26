@@ -1,0 +1,7 @@
+task,replicate,A1_final,A2_final,A1_failure_names,A2_failure_names,changed
+T1,1,FAIL,FAIL,realloc_semantics,realloc_semantics,unchanged
+T1,3,FAIL,PASS,alignment,,FAIL->PASS
+T1,5,FAIL,PASS,,,FAIL->PASS
+T4,1,FAIL,PASS,condvar_broadcast_and_order; deadlock_and_join; randomized_invariants; release_without_owner_denied; cond_signal_wakes_only_one; cond_broadcast_wakes_the_rest; cond_wakeup_order_is_fifo; lock_free_after_waiters; join_self_and_unknown_denied,,FAIL->PASS
+T4,3,FAIL,PASS,condvar_wait_signal; condvar_broadcast_and_order; deadlock_and_join; cond_signal_wakes_only_one; cond_broadcast_wakes_the_rest; cond_wakeup_order_is_fifo; join_self_and_unknown_denied,,FAIL->PASS
+T4,5,FAIL,PASS,deadlock_and_join; release_without_owner_denied; join_self_and_unknown_denied,,FAIL->PASS

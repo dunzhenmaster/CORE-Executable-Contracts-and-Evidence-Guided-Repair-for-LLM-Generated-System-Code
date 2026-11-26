@@ -1,0 +1,19 @@
+{
+  "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/verification/control/T7_wmem",
+  "impl": "wmem.c",
+  "impl_sha256": "16d917d0e2ace79676e70842a8937c3fac23723d58bbd0c5d4832d0cc41a3005",
+  "visible": true,
+  "hidden_default": true,
+  "seed_scan": true,
+  "probe": true,
+  "probe_mode": "old",
+  "asan_clean": true,
+  "hidden_failures": [],
+  "probe_failures": [],
+  "seed_failures": [],
+  "compile_errors": {},
+  "notes": [],
+  "probe_total": null,
+  "escaped": false,
+  "clean": true
+}

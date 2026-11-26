@@ -1,0 +1,51 @@
+=================================================================
+==2790040==ERROR: AddressSanitizer: global-buffer-overflow on address 0x55b9eb7a0320 at pc 0x55b9eaf6485d bp 0x7ffeeca42cf0 sp 0x7ffeeca42ce0
+READ of size 8 at 0x55b9eb7a0320 thread T0
+    #0 0x55b9eaf6485c in get_word /root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/kimi_k28preview_t1_t14/20261115_r01/units/t1_allocator/replicate-02/allocator.c:38
+    #1 0x55b9eaf6485c in hdr_of /root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/kimi_k28preview_t1_t14/20261115_r01/units/t1_allocator/replicate-02/allocator.c:41
+    #2 0x55b9eaf64947 in set_flag /root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/kimi_k28preview_t1_t14/20261115_r01/units/t1_allocator/replicate-02/allocator.c:56
+    #3 0x55b9eaf64d4c in split_and_take /root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/kimi_k28preview_t1_t14/20261115_r01/units/t1_allocator/replicate-02/allocator.c:101
+    #4 0x55b9eaf64dea in alloc_from /root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/kimi_k28preview_t1_t14/20261115_r01/units/t1_allocator/replicate-02/allocator.c:143
+    #5 0x55b9eaf652f6 in allocator_aligned_alloc /root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/kimi_k28preview_t1_t14/20261115_r01/units/t1_allocator/replicate-02/allocator.c:221
+    #6 0x55b9eaf6397c in test_alignment /root/vibe coding生成os类代码 运行时错误 诊断与修复/own_case_allocator/harness/test_hidden.c:81
+    #7 0x55b9eaf644c2 in main /root/vibe coding生成os类代码 运行时错误 诊断与修复/own_case_allocator/harness/test_hidden.c:287
+    #8 0x7f42fd629d8f in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #9 0x7f42fd629e3f in __libc_start_main_impl ../csu/libc-start.c:392
+    #10 0x55b9eaf61364 in _start (/tmp/test_asan.3CYYJd+0x7364)
+
+0x55b9eb7a0320 is located 32 bytes to the left of global variable 'free_head' defined in '/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/kimi_k28preview_t1_t14/20261115_r01/units/t1_allocator/replicate-02/allocator.c:36:23' (0x55b9eb7a0340) of size 8
+0x55b9eb7a0320 is located 0 bytes to the right of global variable 'pool' defined in 'test_hidden.c:11:22' (0x55b9eafa0320) of size 8388608
+SUMMARY: AddressSanitizer: global-buffer-overflow /root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/kimi_k28preview_t1_t14/20261115_r01/units/t1_allocator/replicate-02/allocator.c:38 in get_word
+Shadow bytes around the buggy address:
+  0x0ab7bd6ec010: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0ab7bd6ec020: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0ab7bd6ec030: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0ab7bd6ec040: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0ab7bd6ec050: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+=>0x0ab7bd6ec060: 00 00 00 00[f9]f9 f9 f9 00 f9 f9 f9 f9 f9 f9 f9
+  0x0ab7bd6ec070: 00 f9 f9 f9 f9 f9 f9 f9 00 f9 f9 f9 f9 f9 f9 f9
+  0x0ab7bd6ec080: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0ab7bd6ec090: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0ab7bd6ec0a0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0ab7bd6ec0b0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+  Shadow gap:              cc
+==2790040==ABORTING

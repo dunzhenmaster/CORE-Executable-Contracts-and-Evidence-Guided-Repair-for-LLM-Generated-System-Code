@@ -1,0 +1,4 @@
+===== seed 1 (exit 139) =====
+--- rng seed 1 ---
+timeout: the monitored command dumped core
+/root/vibe coding生成os类代码 运行时错误 诊断与修复/own_case_capability/harness/run_hidden.sh: line 19: 2759084 Segmentation fault      timeout 120 "$bin" "$s"

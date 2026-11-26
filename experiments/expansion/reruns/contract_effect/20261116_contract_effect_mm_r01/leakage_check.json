@@ -1,0 +1,19 @@
+{
+  "scanned_units": 44,
+  "hits": [],
+  "marker_list": [
+    "test_hidden",
+    "probe_edges",
+    "run_hidden",
+    "run_asan",
+    "ALL HIDDEN TESTS",
+    "VISIBLE TESTS PASSED",
+    "HIDDEN TEST(S) FAILED",
+    "harness/",
+    "reference/",
+    "own_case_",
+    "requirements.md"
+  ],
+  "check_name_count": 198,
+  "fragment_probe_count": 380
+}

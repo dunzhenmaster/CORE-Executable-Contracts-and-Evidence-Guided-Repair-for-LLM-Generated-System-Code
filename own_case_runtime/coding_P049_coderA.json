@@ -1,0 +1,22 @@
+{
+  "coder": "deepseek-flash (independent)",
+  "date": "2026-10-31",
+  "input": "own_case_runtime/P049_dossier.md; codebook.md; R1-R16 table only",
+  "output": {
+    "system_domain": "runtime",
+    "generation_mode": "single_turn",
+    "tests_passed": "visible_test",
+    "runtime_manifestation": "wrong_output",
+    "trigger_condition": "malformed_input",
+    "technical_mechanism": "state_machine_error",
+    "generation_root_cause": "underspecified_requirement",
+    "test_escape_reason": "visible_tests_too_narrow",
+    "detection_method": "hidden_test",
+    "repair_type": "no_fix",
+    "confidence": "high",
+    "terf_fit": "yes",
+    "first_divergence_point": "own_case_runtime/runs/run1/vm.c: the opcode-switch trap branches (case 7 out-of-range store, case 9 out-of-range jmp target, default bad opcode) call vm_fill(res, VM_EFAULT/VM_EBADOP, pc, steps, regs) and return before the shared steps++ placed after the switch, so res->steps reports N while the contract requires N+1 (dossier quotes the code at L53-L82; source line numbers are not given in the dossier). The fetch-failure path (pc + 4 > len) intentionally skips steps++ and is correct; successful executions and halt accounting are correct.",
+    "reproducer": "Hidden test bad_code: badop metadata (probe bad_op_meta): a single instruction with opcode outside 1..10 must return -VM_EBADOP with res.steps == 1, but run1 reports res.steps == 0. The dossier's minimal example is code [7,0,0,0xFF] (st r0,[255]) with mem_len = 0 and max_steps = 4: contract expects res.code = VM_EFAULT, res.pc = 0, res.steps = 1; run1 gives the same code and pc with res.steps = 0 (also caught by hidden memory_and_bounds: mem fault metadata). The probe suite's 2 failures are mem_fault_pc and bad_op_meta.",
+    "rationale": "system_domain=runtime and generation_mode=single_turn because T13 is a tiny bytecode VM generated in one shot by deepseek-flash from the thin baseline prompt (SPEC.md, vm.h, test_visible.c), and the only informative gate it passed is the visible test, with compilation implicit per R10. runtime_manifestation=wrong_output is all the evidence directly supports per R4: the trap return code, res->code, res->pc, and res->regs are correct and there is no crash or sanitizer diagnostic, so R2 blocks out_of_bounds_access even though a store address is out of range, because the store is correctly bounds-checked and trapped and only the reported step count is wrong. trigger_condition=malformed_input follows R16: one faulting instruction (bad opcode, out-of-range store, or out-of-range jmp) suffices, with no prior-state times later-argument interaction. technical_mechanism=state_machine_error follows R9's assignment of transition and termination semantics: the trap transition never retires the faulting instruction in the step state because the early handler returns bypass the trailing steps++, and this is not missing_error_handling because the trap is detected and reported with correct code, pc, and registers. generation_root_cause=underspecified_requirement follows R13's never-written branch: the rule that res->steps includes the faulting instruction appears only in hidden requirements 6 and 12 and never reached the generator, so the competing R3 reading of a written check bypassed by ordering (missing_corner_case) does not apply, since the generator only had the fetch-path rule it explicitly honored and no written in-handler trap rule to bypass. test_escape_reason=visible_tests_too_narrow because the visible test has no trap program and never reads res after failure; detection_method=hidden_test per R14, where the experimenter's per-check probe counts as hidden_test rather than runtime_invariant; repair_type=no_fix because no verified repair is reported (codebook section 4 rule 8); and confidence=high with terf_fit=yes because this is a reproducible benchmark artifact with a reference implementation, exact reproducer, hidden and probe failures, and a sanitizer build showing the same logical failures."
+  }
+}

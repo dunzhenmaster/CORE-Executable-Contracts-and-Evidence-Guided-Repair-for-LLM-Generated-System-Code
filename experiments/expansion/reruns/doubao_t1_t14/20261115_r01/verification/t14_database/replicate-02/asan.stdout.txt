@@ -1,0 +1,7 @@
+[PASS] commit_and_reopen
+[PASS] staging_and_rollback
+[PASS] commit_atomicity
+[FAIL] recovery_rules: open crafted
+[FAIL] api_and_bounds: double open
+[PASS] metadata_and_delete
+2 HIDDEN TEST(S) FAILED

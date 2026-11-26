@@ -1,0 +1,5 @@
+wrote /root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261115_contract_effect_glm53flash_r01/results_A2.csv
+task        arm             rep visible   hidden    seeds  probe     asan        final   
+allocator   contract+repair 4   PASS      PASS      20/20  n/a       clean       PASS    
+allocator   contract+repair 5   PASS      PASS      20/20  n/a       clean       PASS    
+concurrency contract+repair 3   PASS      FAIL      0/20   PASS      clean       FAIL    

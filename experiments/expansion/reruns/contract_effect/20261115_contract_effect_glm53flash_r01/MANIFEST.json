@@ -1,0 +1,212 @@
+{
+  "batch_id": "20261115_contract_effect_glm53flash_r01",
+  "created_at_utc": "2026-11-15T09:12:38.530196+00:00",
+  "status": "complete",
+  "model": {
+    "id": "new-provider-2/glm-5.3-flash",
+    "reasoning_level": "max",
+    "provider": "new-provider-2",
+    "dispatch": "CreateWorkflow.subagent_model",
+    "panel": "new-provider-2--glm-5.3-flash--max"
+  },
+  "tasks": [
+    "T1",
+    "T3",
+    "T4",
+    "T6"
+  ],
+  "arms": [
+    "baseline",
+    "contract",
+    "contract+repair"
+  ],
+  "generation_arms": [
+    "baseline",
+    "contract"
+  ],
+  "replicates_per_cell": 5,
+  "generation_units": 40,
+  "generation_root": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash",
+  "prompt_sha256": {
+    "baseline.md": "084c6b17b5a1c291ad2e4a73567e4c9b78ded11520a0442270cbc31a7c96fb19",
+    "core.md": "4e521d28ea4cef171b1e3788f0ed231a1ad102e2e89271995e2877490ff5dfc4",
+    "repair.md": "2f9fe12ff893a633477f6d5a8a0e97d0998b1bedceb8148dfbaf09c9ae95c778"
+  },
+  "contract_sha256": {
+    "T1": "510795aba7218ed71a61edeb6558315871c226b26928106c4a8e2ae9d916fd0b",
+    "T3": "1b2adc975d814db9057e804422af9023c903e33d3b4303827477e30320d9cc84",
+    "T4": "456d5cd4b91e4eae98d8cea08da026377ddea52f7f29e0678fc4cfe136848fb3",
+    "T6": "2e9c8c12ed3ee632b20a42df8965ab2248e93d5c166b418a88a17b4687bfcf88"
+  },
+  "inputs_sha256": {
+    "T1": {
+      "SPEC.md": "ee48cc9b7808cde952afe6dcc186bebf5d6a09ac6216de03ff8c964386e1ef88",
+      "allocator.h": "576070c30b04c25335e353d3214a0a9cf7ab52fa960eea46879019bf4ae92e6f",
+      "test_visible.c": "c16864629756bd61dc3bdffa62ff1ddf8919ecf86ab57f2b835372463e4d3813"
+    },
+    "T3": {
+      "SPEC.md": "a0a58c76e0298b7257c3549f863902d76b7f369c6cf9bdad2316d3e4b810b1d1",
+      "syscall.h": "5937f8c3b649a344751157f0dfefe7df1c7b445678c70540afd2b50bbdc67446",
+      "test_visible.c": "c6b96f6980e8acf67849531c378ad52b24b6e0aff24c2864c5972fe39f4e568c"
+    },
+    "T4": {
+      "SPEC.md": "6628951d921e306112853a0478debc58dd7aee4d6686541ed8726f891e194a52",
+      "kernel.h": "77af72ea7d6dc137f5fa106b8e96cbf36977c5de30d462251a1b0af0fc0785e2",
+      "test_visible.c": "9f622c6d669fd40c7c572f0c5faa523ea013eece6cd40516c01896fcc717bdd8"
+    },
+    "T6": {
+      "SPEC.md": "f2808ee3efbbbafde125720838d78a6504385d2f1d58ebd73f82f88af5ff19d9",
+      "capability.h": "9280c467bbf0c8d64bc7f54c9624dbd216d6c52f901b8ef1426756762a8e5923",
+      "test_visible.c": "715c9aceca941f89e0d6ea62a858f9ebd442ea2d37940b3186f1476e84f1a5b8"
+    }
+  },
+  "harness_sha256": {
+    "T1": {
+      "test_hidden.c": "6d3786c5e989cbe49846510f231c430049cb41e76850f6257e46b0f7299ec56e",
+      "requirements.md": "510795aba7218ed71a61edeb6558315871c226b26928106c4a8e2ae9d916fd0b",
+      "run_hidden.sh": "34d120c3ef8ee164d2cbbf80db42f375f83884a85d2a8ec02cf234f2772b3ffe",
+      "run_asan.sh": "0316ed622316b301a2a57f9f0056fee3acb7c4c526e61ac3648a62d8c91a26cd"
+    },
+    "T3": {
+      "test_hidden.c": "05a3567c009f3ccad718845ea24326a7f31648920450e8a7dce53fdc4efca989",
+      "requirements.md": "72cc143326bd92b0863ffd5072e2d0609b9af9ef40626a25b1ba6f45d7a786d0",
+      "run_hidden.sh": "dfb990ef070c1c4454ea1d53f2b8306c4058c31478d66849149f8bfb9dce0978",
+      "run_asan.sh": "b6a82f239bfe1211733d243d9bd54cce271c55ea53194ec58e3f62e247be0eee",
+      "probe_edges.c": "7cf0296efd73b36647a0f9e1f115b0f8cd86bf6e5d1fc90eb09b7c7ae9b54ea9"
+    },
+    "T4": {
+      "test_hidden.c": "bbe4aa79f1e073835789be8cb9f9b36c56b0998d0927d649309680bfd1f51e81",
+      "requirements.md": "80e502f94584bc25ea739777d581c77b155cc45d655df894b86bc73c28e67c27",
+      "run_hidden.sh": "050f16a5cb4258e557f49e32f482bed4e7c72372514dbb003ed7448547e5f022",
+      "run_asan.sh": "d1727d47192d79b2fa8e8ba741da728c67b89738d36d670204b68c477e161b0e",
+      "probe_edges.c": "d722532e1c7c5134d240e34115ec792673ead1300cacd3571e0dd0f7bd56fac2"
+    },
+    "T6": {
+      "test_hidden.c": "b4c06449f073479fae2c83f19ed227edfc580c24a3c74a3a9aa7266a3e5faef9",
+      "requirements.md": "cf20a760ad1f664e863de2992ca9b96d7126b5a34b6413b1435021243fcf316c",
+      "run_hidden.sh": "83b00eb08b4b2007992c5ddebc78c681fe5492f63bdf6a6c5f23ddc18b0a1b19",
+      "run_asan.sh": "0439649b8503f3fe5d716de49613227358a022f441cc8ed59f73132af02fee82",
+      "probe_edges.c": "d9dd8a6b9e26b8cc35fe062f02a45ce8300b821fe6514cdf0690fcdfa3d6fdcd"
+    }
+  },
+  "gate": {
+    "visible": "VISIBLE TESTS PASSED, exit 0",
+    "hidden": "ALL HIDDEN TESTS PASSED, exit 0",
+    "seeds": "rng 1..20 all exit 0 (all four suites accept a seed)",
+    "probe": "0 FAIL checks (T1 has no probe; n/a)",
+    "sanitizer": "no ASan/UBSan diagnostic text; hidden assertion exit 1 is not a sanitizer failure",
+    "final": "visible + hidden + seeds 1..20 + probe (0 or n/a) + ASan clean"
+  },
+  "analysis": {
+    "A0_vs_A1": "per-task Fisher exact; cross-task mixed-effects logistic with task random intercept (custom Gauss-Hermite marginal likelihood; statsmodels unavailable)",
+    "A1_vs_A2": "exact McNemar on paired artifacts; repair success rate",
+    "multiplicity": "exploratory; no correction, explicitly labeled"
+  },
+  "workflow_runs": {
+    "generation_A0_A1": {
+      "run_id": "dwfrun-70877e5d-a215-424a-8541-af6b10c50866",
+      "status": "completed",
+      "agents": 40,
+      "spent_tokens": 4024526,
+      "resumed_after_interruption": true
+    },
+    "A2_contract_repair": {
+      "run_id": "dwfrun-7aaa2ce9-bfa1-43b9-a816-d151dbf421cc",
+      "status": "completed",
+      "agents": 3,
+      "settled": 3
+    }
+  },
+  "repair_workflow_runs": {
+    "A2_contract_repair": {
+      "run_id": "dwfrun-7aaa2ce9-bfa1-43b9-a816-d151dbf421cc",
+      "status": "completed",
+      "agents": 3,
+      "settled": 3,
+      "self_reported_visible_pass": "3/3 (not evidence)"
+    }
+  },
+  "single_model_caveat": "one model only; no extrapolation to a model family",
+  "generation_started_at_utc": "2026-11-15T09:13:05.672276+00:00",
+  "resume_events": [
+    {
+      "at_utc": "2026-11-15T13:41:55.931203+00:00",
+      "reason": "host session closed / interrupted",
+      "settled_before_resume": 24,
+      "unfinished_rediapatched": 16
+    }
+  ],
+  "generation_completed_at_utc": "2026-11-15T15:17:43.076269+00:00",
+  "A2_entries": [
+    {
+      "task": "allocator",
+      "replicate": 4,
+      "root_cause": "naturally-aligned branch returned a free block without marking it live (used/magic), so the next allocation reused the same body",
+      "functions": "allocator_aligned_alloc"
+    },
+    {
+      "task": "allocator",
+      "replicate": 5,
+      "root_cause": "span_take remainder size overcounted by sizeof(span_t), letting user bytes overwrite the next span node; block_find linear scan also caused the hang seed",
+      "functions": "span_take, block registry (hash index), allocator_init, allocator_aligned_alloc"
+    },
+    {
+      "task": "concurrency",
+      "replicate": 3,
+      "root_cause": "condition wake grants keyed on re-issuing k_cond_wait; a woken waiter re-acquiring the lock stayed READY forever, losing the wakeup",
+      "functions": "k_lock_acquire, k_cond_wait"
+    }
+  ],
+  "completed_at_utc": "2026-11-15T16:19:12.947871+00:00",
+  "final_counts": {
+    "baseline": {
+      "allocator": 0,
+      "syscall": 0,
+      "concurrency": 0,
+      "capability": 3,
+      "total": 3
+    },
+    "contract": {
+      "allocator": 3,
+      "syscall": 5,
+      "concurrency": 4,
+      "capability": 5,
+      "total": 17
+    },
+    "contract+repair": {
+      "allocator": 5,
+      "syscall": 5,
+      "concurrency": 4,
+      "capability": 5,
+      "total": 19
+    }
+  },
+  "analysis_summary": {
+    "A0_vs_A1_pooled_fisher_p": 1.939e-05,
+    "A0_vs_A1_pooled_or": 32.11,
+    "mixed_logistic_or": 216.67,
+    "mixed_logistic_or_ci95": [
+      3.8,
+      12349.02
+    ],
+    "mixed_logistic_sigma_task": 1.31,
+    "A1_vs_A2_mcnemar": {
+      "b": 2,
+      "c": 0,
+      "p_exact": 0.5,
+      "repaired": 3,
+      "success": 2
+    }
+  },
+  "results_file_sha256": {
+    "results.csv": "6032d02ef51fd7f71c52419bd773f09c253de2e5c95ac8fc8c7c566fabf54f96",
+    "results_A0_A1.csv": "b12b52198ca199b6f09580141e457962e9a0389e30388c0be3373b20cd717464",
+    "results_A2.csv": "4e40c0ca06854d8c5244204a809938ce382b8849d9e8c378bae4abad2f9170f2",
+    "results_combined.csv": "0c7afebecf3043213613a851808a541a8e89b48f06c03fb69a67d7ec9af2c6f6",
+    "analysis.json": "ca58361547fd4c562cf06a2eb819e5369a5a37648527db112b46db14fdcc133a",
+    "SUMMARY.md": "aa63da582c910aa08226a21490f1656fe80b5ba0d1789d7b0a8f52311760f6eb",
+    "REPORT.md": "f5198fdef2b33e29455ba597324e949524324fef0b98fa1de61d5a3427f4ee65",
+    "PREREG.md": "ac33b2f1f7fa62ef94117f83bbab1d2d0a2aabc97817fd66dccefa9131c88c1f",
+    "DEVIATIONS.md": "f708530c85ccd91acf2d364b28ce9aa7be6a8b3ecf6c6dd03db0c1fa9ecaec38"
+  }
+}

@@ -1,0 +1,94 @@
+case_id,field,pattern_id,ai_value,human_value,decision,final_value,changed,rationale
+P002,generation_root_cause,RC1,underspecified_requirement,missing_corner_case,AI,underspecified_requirement,no,R3a: thin-prompt rule omission stays underspecified_requirement
+P003,generation_root_cause,RC1,underspecified_requirement,missing_corner_case,AI,underspecified_requirement,no,R3a: thin-prompt rule omission stays underspecified_requirement
+P004,generation_root_cause,RC1,underspecified_requirement,missing_corner_case,AI,underspecified_requirement,no,R3a: thin-prompt rule omission stays underspecified_requirement
+P006,generation_root_cause,RC1,underspecified_requirement,missing_corner_case,AI,underspecified_requirement,no,R3a: thin-prompt rule omission stays underspecified_requirement
+P007,generation_root_cause,RC1,underspecified_requirement,missing_corner_case,AI,underspecified_requirement,no,R3a: thin-prompt rule omission stays underspecified_requirement
+P009,generation_root_cause,RC1,underspecified_requirement,missing_corner_case,AI,underspecified_requirement,no,R3a: thin-prompt rule omission stays underspecified_requirement
+P015,generation_root_cause,RC1,underspecified_requirement,missing_corner_case,AI,underspecified_requirement,no,R3a: thin-prompt rule omission stays underspecified_requirement
+P017,generation_root_cause,RC1,underspecified_requirement,missing_corner_case,AI,underspecified_requirement,no,R3a: thin-prompt rule omission stays underspecified_requirement
+P019,generation_root_cause,RC1,underspecified_requirement,missing_corner_case,AI,underspecified_requirement,no,R3a: thin-prompt rule omission stays underspecified_requirement
+P022,generation_root_cause,RC1,underspecified_requirement,missing_corner_case,AI,underspecified_requirement,no,R3a: thin-prompt rule omission stays underspecified_requirement
+P024,generation_root_cause,RC1,underspecified_requirement,missing_corner_case,AI,underspecified_requirement,no,R3a: thin-prompt rule omission stays underspecified_requirement
+P028,generation_root_cause,RC1,underspecified_requirement,missing_corner_case,AI,underspecified_requirement,no,R3a: thin-prompt rule omission stays underspecified_requirement
+P005,generation_root_cause,RC2,feature_isolation,missing_corner_case,AI,feature_isolation,no,R3b/R13: cross-feature structural gap stays feature_isolation
+P010,generation_root_cause,RC2,feature_isolation,missing_corner_case,AI,feature_isolation,no,R3b/R13: cross-feature structural gap stays feature_isolation
+P011,generation_root_cause,RC2,feature_isolation,missing_corner_case,AI,feature_isolation,no,R3b/R13: cross-feature structural gap stays feature_isolation
+P016,generation_root_cause,RC2,feature_isolation,missing_corner_case,AI,feature_isolation,no,R3b/R13: cross-feature structural gap stays feature_isolation
+P018,generation_root_cause,RC2,feature_isolation,missing_corner_case,AI,feature_isolation,no,R3b/R13: cross-feature structural gap stays feature_isolation
+P020,generation_root_cause,RC2,feature_isolation,missing_corner_case,AI,feature_isolation,no,R3b/R13: cross-feature structural gap stays feature_isolation
+P021,generation_root_cause,RC2,feature_isolation,missing_corner_case,AI,feature_isolation,no,R3b/R13: cross-feature structural gap stays feature_isolation
+P023,generation_root_cause,RC2,feature_isolation,missing_corner_case,AI,feature_isolation,no,R3b/R13: cross-feature structural gap stays feature_isolation
+P025,generation_root_cause,RC3,misunderstood_spec,missing_corner_case,AI,misunderstood_spec,no,R13: given rule read backwards stays misunderstood_spec
+P026,generation_root_cause,RC3,misunderstood_spec,missing_corner_case,AI,misunderstood_spec,no,R13: given rule read backwards stays misunderstood_spec
+P027,generation_root_cause,RC3,misunderstood_spec,missing_corner_case,AI,misunderstood_spec,no,R13: given rule read backwards stays misunderstood_spec
+P029,generation_root_cause,RC3,misunderstood_spec,missing_corner_case,AI,misunderstood_spec,no,R13: given rule read backwards stays misunderstood_spec
+P032,generation_root_cause,RC3,misunderstood_spec,missing_corner_case,AI,misunderstood_spec,no,R13: given rule read backwards stays misunderstood_spec
+P034,generation_root_cause,RC3,misunderstood_spec,missing_corner_case,AI,misunderstood_spec,no,R13: given rule read backwards stays misunderstood_spec
+P035,generation_root_cause,RC3,misunderstood_spec,missing_corner_case,AI,misunderstood_spec,no,R13: given rule read backwards stays misunderstood_spec
+P030,generation_root_cause,RC4,missing_corner_case;underspecified_requirement,missing_corner_case,BOTH,missing_corner_case;underspecified_requirement,no,keep the union (capacity lower bound + boundary)
+P041,generation_root_cause,RC4,underspecified_requirement;missing_corner_case,missing_corner_case,BOTH,missing_corner_case;underspecified_requirement,no,keep the union (capacity lower bound + boundary)
+P004,technical_mechanism,ME1,incorrect_assumption,missing_error_handling,AI,incorrect_assumption,no,specific wrong assumption beats broad missing_error_handling
+P025,technical_mechanism,ME1,incorrect_assumption,missing_error_handling,AI,incorrect_assumption,no,specific wrong assumption beats broad missing_error_handling
+P026,technical_mechanism,ME1,incorrect_assumption,missing_error_handling,AI,incorrect_assumption,no,specific wrong assumption beats broad missing_error_handling
+P027,technical_mechanism,ME1,incorrect_assumption,missing_error_handling,AI,incorrect_assumption,no,specific wrong assumption beats broad missing_error_handling
+P029,technical_mechanism,ME1,incorrect_assumption,missing_error_handling,AI,incorrect_assumption,no,specific wrong assumption beats broad missing_error_handling
+P016,technical_mechanism,ME2,incorrect_ownership,state_machine_error,AI,incorrect_ownership,no,specific incorrect_ownership beats state_machine_error
+P018,technical_mechanism,ME2,incorrect_ownership,state_machine_error,AI,incorrect_ownership,no,specific incorrect_ownership beats state_machine_error
+P020,technical_mechanism,ME2,incorrect_ownership,state_machine_error,AI,incorrect_ownership,no,specific incorrect_ownership beats state_machine_error
+P021,technical_mechanism,ME2,incorrect_ownership,state_machine_error,AI,incorrect_ownership,no,specific incorrect_ownership beats state_machine_error
+P023,technical_mechanism,ME2,incorrect_ownership,state_machine_error,AI,incorrect_ownership,no,specific incorrect_ownership beats state_machine_error
+P031,technical_mechanism,ME3,lost_wakeup,state_machine_error,AI,lost_wakeup,no,specific lost_wakeup beats state_machine_error
+P033,technical_mechanism,ME3,lost_wakeup,state_machine_error,AI,lost_wakeup,no,specific lost_wakeup beats state_machine_error
+P036,technical_mechanism,ME3,lost_wakeup,state_machine_error,AI,lost_wakeup,no,specific lost_wakeup beats state_machine_error
+P013,technical_mechanism,ME4,incorrect_assumption,state_machine_error,HUMAN,state_machine_error,yes,state transition description fits state_machine_error
+P043,technical_mechanism,ME4,incorrect_assumption,state_machine_error,HUMAN,state_machine_error,yes,state transition description fits state_machine_error
+P022,technical_mechanism,ME5,incorrect_assumption;missing_error_handling,missing_error_handling,BOTH,incorrect_assumption;missing_error_handling,no,both mechanisms are evidenced
+P038,technical_mechanism,ME6,lock_order_inversion,state_machine_error,HUMAN,state_machine_error,yes,"observed condvar queue/count transition, not lock cycle"
+P015,runtime_manifestation,MA1,wrong_output;silent_error,wrong_output,HUMAN,wrong_output,yes,R8: visible wrong return/state is wrong_output
+P017,runtime_manifestation,MA1,wrong_output;silent_error,wrong_output,HUMAN,wrong_output,yes,R8: visible wrong return/state is wrong_output
+P019,runtime_manifestation,MA1,wrong_output;silent_error,wrong_output,HUMAN,wrong_output,yes,R8: visible wrong return/state is wrong_output
+P022,runtime_manifestation,MA1,wrong_output;silent_error,wrong_output,HUMAN,wrong_output,yes,R8: visible wrong return/state is wrong_output
+P025,runtime_manifestation,MA1,wrong_output;silent_error,wrong_output,HUMAN,wrong_output,yes,R8: visible wrong return/state is wrong_output
+P026,runtime_manifestation,MA1,wrong_output;silent_error,wrong_output,HUMAN,wrong_output,yes,R8: visible wrong return/state is wrong_output
+P027,runtime_manifestation,MA1,wrong_output;silent_error,wrong_output,HUMAN,wrong_output,yes,R8: visible wrong return/state is wrong_output
+P029,runtime_manifestation,MA1,wrong_output;silent_error,wrong_output,HUMAN,wrong_output,yes,R8: visible wrong return/state is wrong_output
+P032,runtime_manifestation,MA1,wrong_output;silent_error,wrong_output,HUMAN,wrong_output,yes,R8: visible wrong return/state is wrong_output
+P034,runtime_manifestation,MA1,wrong_output;silent_error,wrong_output,HUMAN,wrong_output,yes,R8: visible wrong return/state is wrong_output
+P035,runtime_manifestation,MA1,wrong_output;silent_error,wrong_output,HUMAN,wrong_output,yes,R8: visible wrong return/state is wrong_output
+P031,runtime_manifestation,MA2,hang,wrong_output,AI,hang,no,R4: k_run stops with blocked threads -> real hang
+P033,runtime_manifestation,MA2,hang,wrong_output,AI,hang,no,R4: k_run stops with blocked threads -> real hang
+P036,runtime_manifestation,MA2,hang,wrong_output,AI,hang,no,R4: k_run stops with blocked threads -> real hang
+P005,runtime_manifestation,MA3,crash;data_corruption,data_corruption,OTHER,data_corruption,yes,R4/R8 per-case primary observation
+P010,runtime_manifestation,MA3,crash;data_corruption,crash,OTHER,crash,yes,R4/R8 per-case primary observation
+P041,runtime_manifestation,MA4,data_corruption;hang;crash;wrong_output;silent_error,crash;data_corruption,OTHER,crash;data_corruption,yes,R4/R8 per-case observation
+P042,runtime_manifestation,MA4,wrong_output,wrong_output;security_violation,OTHER,wrong_output,no,R4/R8 per-case observation
+P043,runtime_manifestation,MA4,data_corruption;security_violation,security_violation,OTHER,security_violation,yes,R4/R8 per-case observation
+P041,trigger_condition,TR1,composed_features;malformed_input,composed_features,HUMAN,composed_features,yes,composition is required; malformed alone insufficient
+P042,trigger_condition,TR1,composed_features;malformed_input,composed_features,HUMAN,composed_features,yes,composition is required; malformed alone insufficient
+P030,trigger_condition,TR2,composed_features,malformed_input;composed_features,HUMAN,malformed_input;composed_features,yes,zero capacity and staged-state composition both present
+P040,trigger_condition,TR3,composed_features,concurrent_interleaving,HUMAN,concurrent_interleaving,yes,explicit reordering/publish interleaving
+P005,test_escape_reason,ES1,visible_tests_too_narrow;no_hidden_composition_test,visible_tests_too_narrow,AI,visible_tests_too_narrow;no_hidden_composition_test,no,R11: hidden composition test exists and hit
+P010,test_escape_reason,ES1,visible_tests_too_narrow;no_hidden_composition_test,visible_tests_too_narrow,AI,visible_tests_too_narrow;no_hidden_composition_test,no,R11: hidden composition test exists and hit
+P011,test_escape_reason,ES1,visible_tests_too_narrow;no_hidden_composition_test,visible_tests_too_narrow,AI,visible_tests_too_narrow;no_hidden_composition_test,no,R11: hidden composition test exists and hit
+P008,test_escape_reason,ES2,visible_tests_too_narrow;test_oracle_too_weak,visible_tests_too_narrow,AI,visible_tests_too_narrow;test_oracle_too_weak,no,"decision text said HUMAN but rationale keeps test_oracle_too_weak; AI retained, flag for confirmation"
+P014,test_escape_reason,ES3,visible_tests_too_narrow,config_dependent_branch_never_covered,HUMAN,config_dependent_branch_never_covered,yes,config-dependent branch / concurrency not exercised
+P040,test_escape_reason,ES3,visible_tests_too_narrow,concurrency_not_exercised,HUMAN,concurrency_not_exercised,yes,config-dependent branch / concurrency not exercised
+P005,detection_method,DE1,hidden_test;sanitizer,hidden_test,AI,hidden_test;sanitizer,no,R14: sanitizer is an independent valid detection method
+P010,detection_method,DE1,hidden_test;sanitizer,hidden_test,AI,hidden_test;sanitizer,no,R14: sanitizer is an independent valid detection method
+P011,detection_method,DE1,hidden_test;sanitizer,hidden_test,AI,hidden_test;sanitizer,no,R14: sanitizer is an independent valid detection method
+P042,detection_method,DE1,hidden_test;sanitizer,hidden_test,AI,hidden_test;sanitizer,no,R14: sanitizer is an independent valid detection method
+P008,generation_root_cause,X-P008,missing_corner_case,misunderstood_spec,HUMAN,misunderstood_spec,yes,"R13: API behavior misread, not a missing input"
+P014,generation_root_cause,X-P014a,shallow_repair,underspecified_requirement,HUMAN,underspecified_requirement,yes,size-zero contract gap -> underspecified_requirement
+P014,test_escape_reason,X-P014b,config_dependent_branch_never_covered,config_dependent_branch_never_covered,HUMAN,config_dependent_branch_never_covered,no,branch becomes reachable only after the prior fix
+P039,technical_mechanism,X-P039,use_after_free,incorrect_ownership,AI,use_after_free,no,use_after_free is the specific mechanism
+P040,trigger_condition,X-P040a,concurrent_interleaving,concurrent_interleaving,HUMAN,concurrent_interleaving,no,explicit cross-core publish interleaving
+P040,test_escape_reason,X-P040b,concurrency_not_exercised,concurrency_not_exercised,HUMAN,concurrency_not_exercised,no,visible suite never applies reordering
+P042,technical_mechanism,X-P042a,incorrect_assumption;out_of_bounds_access,architecture_mismatch,AI,incorrect_assumption;out_of_bounds_access,no,handle identity assumption + negative-index OOB
+P042,runtime_manifestation,X-P042b,wrong_output,wrong_output;security_violation,AI,wrong_output,no,"R4: only error returns observed, no cross-principal data"
+P043,technical_mechanism,X-P043a,state_machine_error,state_machine_error,HUMAN,state_machine_error,no,revocation sweep state transition
+P043,runtime_manifestation,X-P043b,security_violation,security_violation,HUMAN,security_violation,no,security_violation retained; no independent new corruption
+P008,technical_mechanism,UNADJ,incorrect_ownership,missing_error_handling,KEEP_AI,incorrect_ownership,no,"no pattern/exception covered this mechanism; AI retained, flag for confirmation"
+P011,technical_mechanism,UNADJ,out_of_bounds_access,incorrect_ownership,KEEP_AI,out_of_bounds_access,no,"no pattern/exception covered this mechanism; AI retained, flag for confirmation"
+P028,technical_mechanism,UNADJ,missing_error_handling,state_machine_error,KEEP_AI,missing_error_handling,no,"no pattern/exception covered this mechanism; AI retained, flag for confirmation"
+P041,technical_mechanism,UNADJ,incorrect_ownership;incorrect_assumption,out_of_bounds_access,KEEP_AI,incorrect_ownership;incorrect_assumption,no,"no pattern/exception covered this mechanism; AI retained, flag for confirmation"

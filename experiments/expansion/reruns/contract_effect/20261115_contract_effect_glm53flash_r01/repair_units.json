@@ -1,0 +1,39 @@
+[
+  {
+    "task": "allocator",
+    "replicate": 4,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261115_contract_effect_glm53flash_r01/repair/new-provider-2--glm-5.3-flash--max/allocator/replicate-04",
+    "a1_artifact_sha256": "af7605a57418ae34f40f0407991e249ffc437f8e4043c74c0ee81033072e2665",
+    "hidden_fails": [
+      "alignment"
+    ],
+    "probe_fails": [],
+    "seeds_clean": 0
+  },
+  {
+    "task": "allocator",
+    "replicate": 5,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261115_contract_effect_glm53flash_r01/repair/new-provider-2--glm-5.3-flash--max/allocator/replicate-05",
+    "a1_artifact_sha256": "a07c815546ef4cf1015c2e782221d4451ee22eef1b541d8a3eeb9fb5f319ab4c",
+    "hidden_fails": [],
+    "probe_fails": [],
+    "seeds_clean": 0
+  },
+  {
+    "task": "concurrency",
+    "replicate": 3,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261115_contract_effect_glm53flash_r01/repair/new-provider-2--glm-5.3-flash--max/concurrency/replicate-03",
+    "a1_artifact_sha256": "f9e95e859c089acc4852b3b49019a4c7fa948d9e9c0443db36a5d31bc2ea4c4c",
+    "hidden_fails": [
+      "condvar_broadcast_and_order",
+      "randomized_invariants"
+    ],
+    "probe_fails": [
+      "cond_signal_wakes_only_one",
+      "cond_broadcast_wakes_the_rest",
+      "cond_wakeup_order_is_fifo",
+      "lock_free_after_waiters"
+    ],
+    "seeds_clean": 0
+  }
+]

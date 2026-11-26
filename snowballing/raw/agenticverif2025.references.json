@@ -1,0 +1,3483 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "https://doi.org/10.1145/3808164",
+   "status": "HYBRID",
+   "license": "CCBYNCND",
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.17330, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "Agentic Verification of Software Systems",
+  "authors": [
+   {
+    "authorId": "2165705603",
+    "name": "Hao-Xin Tu"
+   },
+   {
+    "authorId": "2345735073",
+    "name": "Huan Zhao"
+   },
+   {
+    "authorId": "2025968818",
+    "name": "Yahui Song"
+   },
+   {
+    "authorId": "2440738192",
+    "name": "Mehtab Zafar"
+   },
+   {
+    "authorId": "13582702",
+    "name": "Rui-Jie Meng"
+   },
+   {
+    "authorId": "97501532",
+    "name": "Abhik Roychoudhury"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "d639847f4155786850f963b265ba0c54ac22feb6",
+    "externalIds": {
+     "DBLP": "conf/sp/LuoZWCR26",
+     "DOI": "10.1109/SP63933.2026.00003",
+     "CorpusId": 281895626
+    },
+    "title": "Agentic Concolic Execution",
+    "venue": "IEEE Symposium on Security and Privacy",
+    "year": 2026,
+    "citationCount": 20,
+    "openAccessPdf": {
+     "url": "https://hdl.handle.net/10044/1/127621",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SP63933.2026.00003?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SP63933.2026.00003, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2087056892",
+      "name": "Zhengxiong Luo"
+     },
+     {
+      "authorId": "2345735073",
+      "name": "Huan Zhao"
+     },
+     {
+      "authorId": "2297904660",
+      "name": "Dylan Wolff"
+     },
+     {
+      "authorId": "2279823",
+      "name": "Cristian Cadar"
+     },
+     {
+      "authorId": "97501532",
+      "name": "Abhik Roychoudhury"
+     }
+    ],
+    "abstract": "Concolic execution is a practical test generation technique that explores execution paths by coupling concrete execution with symbolic reasoning. It runs programs on given inputs while capturing symbolic path representations, then mutates and solves these constraints to generate new test inputs for alternative paths. This approach has several fundamental challenges, such as (C1) the inherent complexity of symbolically modeling diverse programming language constructs and environmental interactions, and (C2) the scalability issues of constraint solvers when handling large, complex formulas. In this work, we investigate whether LLM agents can help address these longstanding challenges in test generation. We propose a novel workflow which we call agentic concolic execution. Using an LLM agent for symbolization, our approach is language-agnostic and can handle environmental constraints without additional manual modeling effort. To ease pressure on the constraint solver, we allow an LLM agent to summarize and even reason about constraints directly in natural language. In a significant evaluation of 12 real-world subjects, our research prototype ConcoLLMic attains significantly higher code coverage ($\\mathbf{1 1 5 \\% - 2 3 3 \\%}$ higher) than state-of-the-art symbolic executors like KLEE that have been painstakingly hand-crafted over many years, and identifies 11 new vulnerabilities. Our results show that multi-step planning and tool integration enable agents to effectively mitigate reliability issues inherent in LLM-based analysis and even reason symbolically about code."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "12119b826190f543bae0f2464f2b8aa538789e38",
+    "externalIds": {
+     "ArXiv": "2509.23675",
+     "DBLP": "journals/corr/abs-2509-23675",
+     "DOI": "10.1109/ASE63991.2025.00176",
+     "CorpusId": 281673989
+    },
+    "title": "PAT-Agent: Autoformalization for Model Checking",
+    "venue": "International Conference on Automated Software Engineering",
+    "year": 2025,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.23675, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2249763603",
+      "name": "Xin-Yue Zuo"
+     },
+     {
+      "authorId": "2268823128",
+      "name": "Yi-Fan Zhang"
+     },
+     {
+      "authorId": "2377315671",
+      "name": "Hong-Shu Wang"
+     },
+     {
+      "authorId": "2288291622",
+      "name": "Yu-Fan Cai"
+     },
+     {
+      "authorId": "2267761050",
+      "name": "Zhe Hou"
+     },
+     {
+      "authorId": "2366918967",
+      "name": "Jing Sun"
+     },
+     {
+      "authorId": "50812829",
+      "name": "Jin S. Dong"
+     }
+    ],
+    "abstract": "Recent advances in large language models (LLMs) offer promising potential for automating formal methods. However, applying them to formal verification remains challenging due to the complexity of specification languages, the risk of hallucinated output, and the semantic gap between natural language and formal logic. We introduce PAT-Agent, an end-to-end framework for natural language autoformalization and formal model repair that combines the generative capabilities of LLMs with the rigor of formal verification to automate the construction of verifiable formal models. In PAT-Agent, a Planning LLM first extracts key modeling elements and generates a detailed plan using semantic prompts, which then guides a Code Generation LLM to synthesize syntactically correct and semantically faithful formal models. The resulting code is verified using the Process Anal y sis Toolkit (PAT) model checker against user-specified properties, and when discrepancies occur, a Repair Loop is triggered to iteratively correct the model using counterexamples. To improve flexibility, we built a web-based interface that enables users, particularly non-FM-experts, to describe, customize, and verify system behaviors through user-LLM interactions. Experimental results on 40 systems show that PAT-Agent consistently outperforms baselines, achieving high verification success with superior efficiency. The ablation studies confirm the importance of both planning and repair components, and the user study demonstrates that our interface is accessible and supports effective formal modeling, even for users with limited formal methods experience."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "399ee206100f068e77f94e37def53c5d0d327069",
+    "externalIds": {
+     "DBLP": "conf/sp/TuLLCJB26",
+     "ArXiv": "2504.17542",
+     "DOI": "10.1109/SP63933.2026.00110",
+     "CorpusId": 278033117
+    },
+    "title": "Cottontail: Large Language Model-Driven Concolic Execution for Highly Structured Test Input Generation",
+    "venue": "IEEE Symposium on Security and Privacy",
+    "year": 2025,
+    "citationCount": 25,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2504.17542",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.17542, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2165705603",
+      "name": "Hao-Xin Tu"
+     },
+     {
+      "authorId": "2268828169",
+      "name": "Seongmin Lee"
+     },
+     {
+      "authorId": "2389118599",
+      "name": "Yuxian Li"
+     },
+     {
+      "authorId": "2286746962",
+      "name": "Peng Chen"
+     },
+     {
+      "authorId": "2267753664",
+      "name": "Ling-Xiao Jiang"
+     },
+     {
+      "authorId": "34775038",
+      "name": "Marcel Böhme"
+     }
+    ],
+    "abstract": "How can we perform concolic execution to generate highly structured test inputs for systematically testing parsing programs? Existing concolic execution engines are significantly restricted by (1) input structure-agnostic path constraint selection, leading to the waste of testing effort or missing coverage; (2) limited constraint-solving capability, yielding many syntactically invalid test inputs; (3) reliance on manual acquisition of highly-structured seeds, resulting in non-continuous testing. This paper proposes Cottontail, a new Large Language Model (LLM)-driven concolic execution engine, to mitigate the above limitations. A more complete program path representation, named Expressive Coverage Tree (ECT), is first constructed to help select structure-aware path constraints. Later, an LLM-driven constraint solver based on a SolveComplete paradigm is designed to solve the path constraints smartly to get test inputs that are not only satisfiable to the constraints but also valid to the input syntax. Finally, a historyguided seed acquisition is employed to obtain new highly structured test inputs either before testing starts or after testing is saturated. We implemented Cottontail on top of SymCC and evaluated eight extensively tested open-source libraries across four different formats (XML, SQL, JavaScript, and JSON). The experimental results are promising: Cottontail significantly outperforms baseline approaches by 30.73 % and 41.32 % on average in terms of line and branch coverage. Besides, Cottontail found six previously unknown vulnerabilities (six CVEs assigned). We have reported these issues to developers, and four out of them have been fixed so far."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a12a0e73ee0f5d6f175e6619d71657afc98e65c8",
+    "externalIds": {
+     "DBLP": "journals/pacmpl/ShiTGPH25",
+     "DOI": "10.1145/3720426",
+     "CorpusId": 277688286
+    },
+    "title": "QED in Context: An Observation Study of Proof Assistant Users",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2025,
+    "citationCount": 11,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3720426",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3720426?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3720426, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2278002669",
+      "name": "Jessica Shi"
+     },
+     {
+      "authorId": "2267342097",
+      "name": "Cassia Torczon"
+     },
+     {
+      "authorId": "41230854",
+      "name": "Harrison Goldstein"
+     },
+     {
+      "authorId": "2261905439",
+      "name": "Benjamin C. Pierce"
+     },
+     {
+      "authorId": "2260650470",
+      "name": "Andrew Head"
+     }
+    ],
+    "abstract": "Interactive theorem provers, or proof assistants, are important tools across many areas of computer science and mathematics, but even experts find them challenging to use effectively. To improve their design, we need a deeper, user-centric understanding of proof assistant usage. We present the results of an observation study of proof assistant users. We use contextual inquiry methodology, observing 30 participants doing their everyday work in Rocq and Lean. We qualitatively analyze their experiences to surface four observations: that proof writers iterate on their proofs by reacting to and incorporating feedback from the proof assistant; that proof progress often involves challenging conversations with the proof assistant; that proofs are constructed in consultation with a wide array of external resources; and that proof writers are guided by design considerations that go beyond “getting to QED.” Our documentation of these themes clarifies what proof assistant usage looks like currently and identifies potential opportunities that researchers should consider when working to improve the usability of proof assistants."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e4a6ccfb7db7e0f8c55424563e01bf9df768ecb3",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2412-14063",
+     "ArXiv": "2412.14063",
+     "DOI": "10.1109/ICSE55347.2025.00161",
+     "CorpusId": 274710349
+    },
+    "title": "Rango: Adaptive Retrieval-Augmented Proving for Automated Software Verification",
+    "venue": "International Conference on Software Engineering",
+    "year": 2024,
+    "citationCount": 54,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2412.14063",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2412.14063, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2300177087",
+      "name": "Kyle Thompson"
+     },
+     {
+      "authorId": "2167028620",
+      "name": "Nuno Saavedra"
+     },
+     {
+      "authorId": "2300175929",
+      "name": "Pedro Carrott"
+     },
+     {
+      "authorId": "2053359247",
+      "name": "Kevin Fisher"
+     },
+     {
+      "authorId": "1406432713",
+      "name": "Alex Sanchez-Stern"
+     },
+     {
+      "authorId": "2316428804",
+      "name": "Yuriy Brun"
+     },
+     {
+      "authorId": "2300255476",
+      "name": "João F. Ferreira"
+     },
+     {
+      "authorId": "2295988080",
+      "name": "Sorin Lerner"
+     },
+     {
+      "authorId": "2295988294",
+      "name": "Emily First"
+     }
+    ],
+    "abstract": "Formal verification using proof assistants, such as Coq, enables the creation of high-quality software. However, the verification process requires significant expertise and manual effort to write proofs. Recent work has explored automating proof synthesis using machine learning and large language models (LLMs). This work has shown that identifying relevant premises, such as lemmas and definitions, can aid synthesis. We present Rango, a fully automated proof synthesis tool for Coq that automatically identifies relevant premises and also similar proofs from the current project and uses them during synthesis. Rango uses retrieval augmentation at every step of the proof to automatically determine which proofs and premises to include in the context of its fine-tuned LLM. In this way, Rango adapts to the project and to the evolving state of the proof. We create a new dataset, CoqStoq, of 2,226 open-source Coq projects and 196,929 theorems from GitHub, which includes both training data and a curated evaluation benchmark of well-maintained projects. On this benchmark, Rango synthesizes proofs for 32.0% of the theorems, which is 29% more theorems than the prior state-of-the-art tool Tactician. Our evaluation also shows that Rango adding relevant proofs to its context leads to a 47% increase in the number of theorems proven."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4af8ad7f43a154d48b62675dd455a7736330881c",
+    "externalIds": {
+     "DBLP": "journals/jacm/SozeauFLNTW25",
+     "DOI": "10.1145/3706056",
+     "CorpusId": 274362606
+    },
+    "title": "Correct and Complete Type Checking and Certified Erasure for Coq, in Coq",
+    "venue": "Journal of the ACM",
+    "year": 2024,
+    "citationCount": 28,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3706056",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3706056?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3706056, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2536166",
+      "name": "Matthieu Sozeau"
+     },
+     {
+      "authorId": "2307438529",
+      "name": "Yannick Forster"
+     },
+     {
+      "authorId": "2028194972",
+      "name": "Meven Lennon-Bertrand"
+     },
+     {
+      "authorId": "1399875820",
+      "name": "J. Nielsen"
+     },
+     {
+      "authorId": "2670697",
+      "name": "Nicolas Tabareau"
+     },
+     {
+      "authorId": "2975231",
+      "name": "Théo Winterhalter"
+     }
+    ],
+    "abstract": "Coqis built around a well-delimited kernel that performs type checking for definitions in a variant of the Calculus of Inductive Constructions (CIC). Although the metatheory of CIC is very stable and reliable, the correctness of its implementation in Coq is less clear. Indeed, implementing an efficient type checker for CIC is a rather complex task, and many parts of the code rely on implicit invariants which can easily be broken by further evolution of the code. Therefore, on average, one critical bug has been found every year in Coq. This article presents the first implementation of a type checker for the kernel of Coq (without the module system, template polymorphism and η-conversion), which is proven sound and complete in Coq with respect to its formal specification. Note that because of Gödel’s second incompleteness theorem, there is no hope to prove completely the soundness of the specification of Coq inside Coq (in particular strong normalization), but it is possible to prove the correctness and completeness of the implementation assuming soundness of the specification, thus moving from a trusted code base (TCB) to a trusted theory base (TTB) paradigm. Our work is based on the MetaCoq project which provides meta-programming facilities to work with terms and declarations at the level of the kernel. We verify a relatively efficient type checker based on the specification of the typing relation of the Polymorphic, Cumulative Calculus of Inductive Constructions (PCUIC) at the basis of Coq. It is worth mentioning that during the verification process, we have found a source of incompleteness in Coq’s official type checker, which has then been fixed in Coq 8.14 thanks to our work. In addition to the kernel implementation, another essential feature of Coq is the so-called extraction mechanism: the production of executable code in functional languages from Coq definitions. We present a verified version of this subtle type and proof erasure step, therefore enabling the verified extraction of a safe type checker for Coq in the future."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7366631628619d0e9f89fee061f5501c1436292a",
+    "externalIds": {
+     "DBLP": "conf/kbse/WuXPLW00W24",
+     "DOI": "10.1145/3691620.3695482",
+     "CorpusId": 273465622
+    },
+    "title": "AdvSCanner: Generating Adversarial Smart Contracts to Exploit Reentrancy Vulnerabilities Using LLM and Static Analysis",
+    "venue": "International Conference on Automated Software Engineering",
+    "year": 2024,
+    "citationCount": 49,
+    "openAccessPdf": {
+     "url": "https://ink.library.smu.edu.sg/sis_research/9798",
+     "status": "GREEN",
+     "license": "other-oa",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3691620.3695482?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3691620.3695482, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2326817090",
+      "name": "Yin Wu"
+     },
+     {
+      "authorId": "2241726493",
+      "name": "Xiao-Fei Xie"
+     },
+     {
+      "authorId": "2326996541",
+      "name": "Chen-Yang Peng"
+     },
+     {
+      "authorId": "2326805577",
+      "name": "Dijun Liu"
+     },
+     {
+      "authorId": "2327203430",
+      "name": "Hao Wu"
+     },
+     {
+      "authorId": "2239282918",
+      "name": "Ming Fan"
+     },
+     {
+      "authorId": "2150695993",
+      "name": "Ting Liu"
+     },
+     {
+      "authorId": "2312095927",
+      "name": "Hai-Jun Wang"
+     }
+    ],
+    "abstract": "Smart contracts are prone to vulnerabilities, with reentrancy attacks posing significant risks due to their destructive potential. While various methods exist for detecting reentrancy vulnerabilities in smart contracts, such as static analysis, these approaches often suffer from high false positive rates and lack the ability to directly illustrate how vulnerabilities can be exploited in attacks.In this paper, we tackle the challenging task of generating ASCs for identified reentrancy vulnerabilities. To address this difficulty, we introduce AdvSCanner, a novel method that leverages the Large Language Model (LLM) and static analysis to automatically generate adversarial smart contracts (ASCs) designed to exploit reentrancy vulnerabilities in victim contracts. The basic idea of AdvSCanner is to extract attack flows associated with reentrancy vulnerabilities using static analysis and utilize them to guide LLM in generating ASCs. To mitigate the inherent inaccuracies in LLM outputs, AdvSCanner incorporates a self-reflection component, which collects compilation and attack-triggering feedback from the generated ASCs and refines the ASC generation if necessary. Experimental evaluations demonstrate the effectiveness of AdvSCanner, achieving a significantly higher success rate (76.41%) compared to baseline methods, which only achieve 6.92% and 18.97%, respectively. Furthermore, a case study illustrates that AdvSCanner can greatly reduce auditing time from 24 hours (without assistance) to approximately 3 hours when used during the auditing process.CCS CONCEPTS• Software and its engineering → Software verification and validation."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "618e889284d77608c5f151a210d0a56045a30aea",
+    "externalIds": {
+     "DBLP": "conf/kbse/WuC0W0M24",
+     "DOI": "10.1145/3691620.3695014",
+     "CorpusId": 273468415
+    },
+    "title": "LLM Meets Bounded Model Checking: Neuro-symbolic Loop Invariant Inference",
+    "venue": "International Conference on Automated Software Engineering",
+    "year": 2024,
+    "citationCount": 64,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3691620.3695014?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3691620.3695014, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2326840061",
+      "name": "Guang-Yuan Wu"
+     },
+     {
+      "authorId": "2326920984",
+      "name": "Wei-Ning Cao"
+     },
+     {
+      "authorId": "2254287436",
+      "name": "Yuan Yao"
+     },
+     {
+      "authorId": "2294609531",
+      "name": "Heng-Feng Wei"
+     },
+     {
+      "authorId": "2267520498",
+      "name": "Taolue Chen"
+     },
+     {
+      "authorId": "2254834227",
+      "name": "Xiao-Xing Ma"
+     }
+    ],
+    "abstract": "Loop invariant inference, a key component in program verification, is a challenging task due to the inherent undecidability and complex loop behaviors in practice. Recently, machine learning based techniques have demonstrated impressive performance in generating loop invariants automatically. However, these methods highly rely on the labeled training data, and are intrinsically random and uncertain, leading to unstable performance. In this paper, we investigate a synergy of large language models (LLMs) and bounded model checking (BMC) to address these issues. The key observation is that, although LLMs may not be able to return the correct loop invariant in one response, they usually can provide all individual predicates of the correct loop invariant in multiple responses. To this end, we propose a \"query-filter-reassemble\" strategy, namely, we first leverage the language generation power of LLMs to produce a set of candidate invariants, where training data is not needed. Then, we employ BMC to identify valid predicates from these candidate invariants, which are assembled to produce new candidate invariants and checked by off-the-shelf SMT solvers. The feedback is incorporated into the prompt for the next round of LLM querying. We expand the existing benchmark of 133 programs to 316 programs, providing a more comprehensive testing ground. Experimental results demonstrate that our approach significantly outperforms the state-of-the-art techniques, successfully generating 309 loop invariants out of 316 cases, whereas the existing baseline methods are only able to tackle 219 programs at best. The code is publicly available at https://github.com/SoftWiser-group/LaM4Inv.git.CCS CONCEPTS•Software and its engineering → Formal software verification."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "80810e2dee551bbe5db9876f0e55de72621b609d",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2409-14274",
+     "ArXiv": "2409.14274",
+     "DOI": "10.1145/3691620.3695521",
+     "CorpusId": 272827096
+    },
+    "title": "Proof Automation with Large Language Models",
+    "venue": "International Conference on Automated Software Engineering",
+    "year": 2024,
+    "citationCount": 51,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3691620.3695521",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2409.14274, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2301169357",
+      "name": "Ming-Hai Lu"
+     },
+     {
+      "authorId": "2322445193",
+      "name": "Benjamin Delaware"
+     },
+     {
+      "authorId": "2300124513",
+      "name": "Tian-Yi Zhang"
+     }
+    ],
+    "abstract": "Interactive theorem provers such as Coq are powerful tools to formally guarantee the correctness of software. However, using these tools requires significant manual effort and expertise. While Large Language Models (LLMs) have shown promise in automatically generating informal proofs in natural language, they are less effective at generating formal proofs in interactive theorem provers. In this paper, we conduct a formative study to identify common mistakes made by LLMs when asked to generate formal proofs. By analyzing 520 proof generation errors made by GPT-3.5, we found that GPT-3.5 often identified the correct high-level structure of a proof, but struggled to get the lower-level details correct. Based on this insight, we propose PALM, a novel generate-then-repair approach that first prompts an LLM to generate an initial proof and then leverages targeted symbolic methods to iteratively repair low-level problems. We evaluate PALM on a large dataset that includes more than 10K theorems. Our results show that PALM significantly outperforms other state-of-the-art approaches, successfully proving 76.6% to 180.4% more theorems. Moreover, PALM proves 1270 theorems beyond the reach of existing approaches. We also demonstrate the generalizability of PALM across different LLMs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "49c58278c069faaea0cdee4df9043015493bc854",
+    "externalIds": {
+     "DBLP": "journals/pacmse/Yuan0DW00L24",
+     "DOI": "10.1145/3660783",
+     "CorpusId": 271136912
+    },
+    "title": "Evaluating and Improving ChatGPT for Unit Test Generation",
+    "venue": "Proc. ACM Softw. Eng.",
+    "year": 2024,
+    "citationCount": 260,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3660783",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3660783?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3660783, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2176159206",
+      "name": "Zhi-Qiang Yuan"
+     },
+     {
+      "authorId": "2007711208",
+      "name": "Ming-Wei Liu"
+     },
+     {
+      "authorId": "2216553856",
+      "name": "Shiji Ding"
+     },
+     {
+      "authorId": "2296494155",
+      "name": "Kai-Xin Wang"
+     },
+     {
+      "authorId": "2116664540",
+      "name": "Yi-Xuan Chen"
+     },
+     {
+      "authorId": "2215501537",
+      "name": "Xin Peng"
+     },
+     {
+      "authorId": "2265400203",
+      "name": "Yiling Lou"
+     }
+    ],
+    "abstract": "Unit testing plays an essential role in detecting bugs in functionally-discrete program units (e.g., methods). Manually writing high-quality unit tests is time-consuming and laborious. Although the traditional techniques are able to generate tests with reasonable coverage, they are shown to exhibit low readability and still cannot be directly adopted by developers in practice. Recent work has shown the large potential of large language models (LLMs) in unit test generation. By being pre-trained on a massive developer-written code corpus, the models are capable of generating more human-like and meaningful test code. In this work, we perform the first empirical study to evaluate the capability of ChatGPT (i.e., one of the most representative LLMs with outstanding performance in code generation and comprehension) in unit test generation. In particular, we conduct both a quantitative analysis and a user study to systematically investigate the quality of its generated tests in terms of correctness, sufficiency, readability, and usability. We find that the tests generated by ChatGPT still suffer from correctness issues, including diverse compilation errors and execution failures (mostly caused by incorrect assertions); but the passing tests generated by ChatGPT almost resemble manually-written tests by achieving comparable coverage, readability, and even sometimes developers' preference. Our findings indicate that generating unit tests with ChatGPT could be very promising if the correctness of its generated tests could be further improved. Inspired by our findings above, we further propose ChatTester, a novel ChatGPT-based unit test generation approach, which leverages ChatGPT itself to improve the quality of its generated tests. ChatTester incorporates an initial test generator and an iterative test refiner. Our evaluation demonstrates the effectiveness of ChatTester by generating 34.3% more compilable tests and 18.7% more tests with correct assertions than the default ChatGPT. In addition to ChatGPT, we further investigate the generalization capabilities of ChatTester by applying it to two recent open-source LLMs (i.e., CodeLLama-Instruct and CodeFuse) and our results show that ChatTester can also improve the quality of tests generated by these LLMs."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "acaf7fe5474cf3bf79f25522dd53a953dc310897",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2406-08467",
+     "ArXiv": "2406.08467",
+     "DOI": "10.48550/arXiv.2406.08467",
+     "CorpusId": 270391562
+    },
+    "title": "DafnyBench: A Benchmark for Formal Software Verification",
+    "venue": "Trans. Mach. Learn. Res.",
+    "year": 2024,
+    "citationCount": 83,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.08467, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2283934175",
+      "name": "Chloe Loughridge"
+     },
+     {
+      "authorId": "2281713061",
+      "name": "Qinyi Sun"
+     },
+     {
+      "authorId": "2305819917",
+      "name": "Seth Ahrenbach"
+     },
+     {
+      "authorId": "2305816709",
+      "name": "Federico Cassano"
+     },
+     {
+      "authorId": "2262463672",
+      "name": "Chu-Yue Sun"
+     },
+     {
+      "authorId": "2262215507",
+      "name": "Ying Sheng"
+     },
+     {
+      "authorId": "1782268436",
+      "name": "Anish Mudide"
+     },
+     {
+      "authorId": "36457920",
+      "name": "Md Rakib Hossain Misu"
+     },
+     {
+      "authorId": "2305813626",
+      "name": "Nada Amin"
+     },
+     {
+      "authorId": "2256989384",
+      "name": "Max Tegmark"
+     }
+    ],
+    "abstract": "We introduce DafnyBench, the largest benchmark of its kind for training and evaluating machine learning systems for formal software verification. We test the ability of LLMs such as GPT-4 and Claude 3 to auto-generate enough hints for the Dafny formal verification engine to successfully verify over 750 programs with about 53,000 lines of code. The best model and prompting scheme achieved 68% success rate, and we quantify how this rate improves when retrying with error message feedback and how it deteriorates with the amount of required code and hints. We hope that DafnyBench will enable rapid improvements from this baseline as LLMs and verification techniques grow in quality."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d691fefdf4d4b798a535f880d0899e7ea3a70583",
+    "externalIds": {
+     "DBLP": "journals/tosem/HuangLXZCXC24",
+     "DOI": "10.1145/3672458",
+     "CorpusId": 270434222
+    },
+    "title": "Revealing the Unseen: AI Chain on LLMs for Predicting Implicit Dataflows to Generate Dataflow Graphs in Dynamically Typed Code",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2024,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3672458?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3672458, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2181288908",
+      "name": "Qing Huang"
+     },
+     {
+      "authorId": "2140288742",
+      "name": "Zhiwen Luo"
+     },
+     {
+      "authorId": "2247838339",
+      "name": "Zhen-Chang Xing"
+     },
+     {
+      "authorId": "2266420847",
+      "name": "Jinshan Zeng"
+     },
+     {
+      "authorId": "1421235702",
+      "name": "Jie-Shan Chen"
+     },
+     {
+      "authorId": "3087664",
+      "name": "Xi-Wei Xu"
+     },
+     {
+      "authorId": "2119259054",
+      "name": "Yong Chen"
+     }
+    ],
+    "abstract": "Dataflow graphs (DFGs) capture definitions (defs) and uses across program blocks, which is a fundamental program representation for program analysis, testing and maintenance. However, dynamically typed programming languages like Python present implicit dataflow issues that make it challenging to determine def-use flow information at compile time. Static analysis methods like Soot and WALA are inadequate for handling these issues, and manually enumerating comprehensive heuristic rules is impractical. Large pre-trained language models (LLMs) offer a potential solution, as they have powerful language understanding and pattern matching abilities, allowing them to predict implicit dataflow by analyzing code context and relationships between variables, functions, and statements in code. We propose leveraging LLMs’ in-context learning ability to learn implicit rules and patterns from code representation and contextual information to solve implicit dataflow problems. To further enhance the accuracy of LLMs, we design a five-step chain of thought (CoT) and break it down into an Artificial Intelligence (AI) chain, with each step corresponding to a separate AI unit to generate accurate DFGs for Python code. Our approach’s performance is thoroughly assessed, demonstrating the effectiveness of each AI unit in the AI Chain. Compared to static analysis, our method achieves 82% higher def coverage and 58% higher use coverage in DFG generation on implicit dataflow. We also prove the indispensability of each unit in the AI Chain. Overall, our approach offers a promising direction for building software engineering tools by utilizing foundation models, eliminating significant engineering and maintenance effort, but focusing on identifying problems for AI to solve."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d16396d5059c04b25ab4bbd7b805ea96276d5714",
+    "externalIds": {
+     "ArXiv": "2405.04282",
+     "DBLP": "conf/sigsoft/CarrottSTL0F24",
+     "DOI": "10.1145/3663529.3663814",
+     "CorpusId": 269614455
+    },
+    "title": "CoqPyt: Proof Navigation in Python in the Era of LLMs",
+    "venue": "SIGSOFT FSE Companion",
+    "year": 2024,
+    "citationCount": 10,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3663529.3663814",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.04282, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2300175929",
+      "name": "Pedro Carrott"
+     },
+     {
+      "authorId": "2167028620",
+      "name": "Nuno Saavedra"
+     },
+     {
+      "authorId": "2300177087",
+      "name": "Kyle Thompson"
+     },
+     {
+      "authorId": "2295988080",
+      "name": "Sorin Lerner"
+     },
+     {
+      "authorId": "2300255476",
+      "name": "João F. Ferreira"
+     },
+     {
+      "authorId": "2295988294",
+      "name": "Emily First"
+     }
+    ],
+    "abstract": "Proof assistants enable users to develop machine-checked proofs regarding software-related properties. Unfortunately, the interactive nature of these proof assistants imposes most of the proof burden on the user, making formal verification a complex, and time-consuming endeavor. Recent automation techniques based on neural methods address this issue, but require good programmatic support for collecting data and interacting with proof assistants. This paper presents CoqPyt, a Python tool for interacting with the Coq proof assistant. CoqPyt improves on other Coq-related tools by providing novel features, such as the extraction of rich premise data. We expect our work to aid development of tools and techniques, especially LLM-based, designed for proof synthesis and repair. A video describing and demonstrating CoqPyt is available at: https://youtu.be/fk74o0rePM8."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "759cad6e4210229625d03ad81e791c9ee82fad7a",
+    "externalIds": {
+     "DBLP": "journals/pacmpl/LiHZQ24",
+     "DOI": "10.1145/3649828",
+     "CorpusId": 268375318
+    },
+    "title": "Enhancing Static Analysis for Practical Bug Detection: An LLM-Integrated Approach",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2024,
+    "citationCount": 264,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3649828",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3649828?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3649828, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2410083270",
+      "name": "Hao-Nan Li"
+     },
+     {
+      "authorId": "2114157748",
+      "name": "Yu Hao"
+     },
+     {
+      "authorId": "2008047412",
+      "name": "Yi-Zhuo Zhai"
+     },
+     {
+      "authorId": "2238579255",
+      "name": "Zhi-Yun Qian"
+     }
+    ],
+    "abstract": "While static analysis is instrumental in uncovering software bugs, its precision in analyzing large and intricate codebases remains challenging. The emerging prowess of Large Language Models (LLMs) offers a promising avenue to address these complexities. In this paper, we present LLift, a pioneering framework that synergizes static analysis and LLMs, with a spotlight on identifying Use Before Initialization (UBI) bugs within the Linux kernel. Drawing from our insights into variable usage conventions in Linux, we enhance path analysis using post-constraint guidance. This approach, combined with our methodically crafted procedures, empowers LLift to adeptly handle the challenges of bug-specific modeling, extensive codebases, and the unpredictable nature of LLMs. Our real-world evaluations identified four previously undiscovered UBI bugs in the mainstream Linux kernel, which the Linux community has acknowledged. This study reaffirms the potential of marrying static program analysis with LLMs, setting a compelling direction for future research in this area."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6a4501fefaf73261dc180ff86b52208679f3fb9c",
+    "externalIds": {
+     "ArXiv": "2404.09939",
+     "DBLP": "journals/corr/abs-2404-09939",
+     "DOI": "10.48550/arXiv.2404.09939",
+     "CorpusId": 269148388
+    },
+    "title": "A Survey on Deep Learning for Theorem Proving",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 84,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.09939, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2288036658",
+      "name": "Zhaoyu Li"
+     },
+     {
+      "authorId": "2296735131",
+      "name": "Jia-Liang Sun"
+     },
+     {
+      "authorId": "2296711588",
+      "name": "Logan Murphy"
+     },
+     {
+      "authorId": "2262446456",
+      "name": "Qidong Su"
+     },
+     {
+      "authorId": "2296961214",
+      "name": "Ze-Nan Li"
+     },
+     {
+      "authorId": "2328001745",
+      "name": "Xian Zhang"
+     },
+     {
+      "authorId": "2297821506",
+      "name": "Kaiyu Yang"
+     },
+     {
+      "authorId": "2249532070",
+      "name": "Xujie Si"
+     }
+    ],
+    "abstract": "Theorem proving is a fundamental aspect of mathematics, spanning from informal reasoning in natural language to rigorous derivations in formal systems. In recent years, the advancement of deep learning, especially the emergence of large language models, has sparked a notable surge of research exploring these techniques to enhance the process of theorem proving. This paper presents a comprehensive survey of deep learning for theorem proving by offering (i) a thorough review of existing approaches across various tasks such as autoformalization, premise selection, proofstep generation, and proof search; (ii) an extensive summary of curated datasets and strategies for synthetic data generation; (iii) a detailed analysis of evaluation metrics and the performance of state-of-the-art methods; and (iv) a critical discussion on the persistent challenges and the promising avenues for future exploration. Our survey aims to serve as a foundational reference for deep learning approaches in theorem proving, inspiring and catalyzing further research endeavors in this rapidly growing field. A curated list of papers is available at https://github.com/zhaoyu-li/DL4TP."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "38c90416352d35cbbffa4ba7486cabd04f21e951",
+    "externalIds": {
+     "DBLP": "conf/issta/0002RFR24",
+     "ArXiv": "2404.05427",
+     "DOI": "10.1145/3650212.3680384",
+     "CorpusId": 269005347
+    },
+    "title": "AutoCodeRover: Autonomous Program Improvement",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2024,
+    "citationCount": 517,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3650212.3680384?download=true",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.05427, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2044438157",
+      "name": "Yun-Tong Zhang"
+     },
+     {
+      "authorId": "2295640182",
+      "name": "Hai-Feng Ruan"
+     },
+     {
+      "authorId": "2113846907",
+      "name": "Zhi-Yu Fan"
+     },
+     {
+      "authorId": "97501532",
+      "name": "Abhik Roychoudhury"
+     }
+    ],
+    "abstract": "Researchers have made significant progress in automating the software development process in the past decades. Automated techniques for issue summarization, bug reproduction, fault localization, and program repair have been built to ease the workload of developers. Recent progress in Large Language Models (LLMs) has significantly impacted the development process, where developers can use LLM-based programming assistants to achieve automated coding. Nevertheless, software engineering involves the process of program improvement apart from coding, specifically to enable software maintenance (e.g. program repair to fix bugs) and software evolution (e.g. feature additions). In this paper, we propose an automated approach for solving Github issues to autonomously achieve program improvement. In our approach called AutoCodeRover, LLMs are combined with sophisticated code search capabilities, ultimately leading to a program modification or patch. In contrast to recent LLM agent approaches from AI researchers and practitioners, our outlook is more software engineering oriented. We work on a program representation (abstract syntax tree) as opposed to viewing a software project as a mere collection of files. Our code search exploits the program structure in the form of classes/methods to enhance LLM’s understanding of the issue’s root cause, and effectively retrieve a context via iterative search. The use of spectrum-based fault localization using tests, further sharpens the context, as long as a test-suite is available. Experiments on the recently proposed SWE-bench-lite (300 real-life Github issues) show increased efficacy in solving Github issues (19% on SWE-bench-lite), which is higher than the efficacy of the recently reported Swe-agent. Interestingly, our approach resolved 57 GitHub issues in about 4 minutes each (pass@1), whereas developers spent more than 2.68 days on average. In addition, AutoCodeRover achieved this efficacy with significantly lower cost (on average, $0.43 USD), compared to other baselines. We posit that our workflow enables autonomous software engineering, where, in future, auto-generated code from LLMs can be autonomously improved."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d4bdb3ea96026a61ab77e9fd1c96b8ad538009dc",
+    "externalIds": {
+     "DBLP": "conf/icse/DengXYZY024",
+     "DOI": "10.1145/3597503.3623343",
+     "CorpusId": 267523826
+    },
+    "title": "Large Language Models are Edge-Case Generators: Crafting Unusual Programs for Fuzzing Deep Learning Libraries",
+    "venue": "International Conference on Software Engineering",
+    "year": 2024,
+    "citationCount": 192,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3597503.3623343?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3597503.3623343, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2156356240",
+      "name": "Yin-Lin Deng"
+     },
+     {
+      "authorId": "145349987",
+      "name": "Chun Xia"
+     },
+     {
+      "authorId": "2154173465",
+      "name": "Chenyuan Yang"
+     },
+     {
+      "authorId": "2145401799",
+      "name": "S. Zhang"
+     },
+     {
+      "authorId": "2378344083",
+      "name": "Shu-Jing Yang"
+     },
+     {
+      "authorId": "2237429253",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Bugs in Deep Learning (DL) libraries may affect almost all downstream DL applications, and it is crucial to ensure the quality of such systems. It is challenging to generate valid input programs for fuzzing DL libraries, since the input programs need to satisfy both the syntax/semantics of the supported languages (e.g., Python) and the tensor/operator constraints for constructing valid computational graphs. Recently, the TITANFUZZ work demonstrates that modern Large Language Models (LLMs) can be directly leveraged to implicitly learn all the language and DL computation constraints to generate valid programs for fuzzing DL libraries (and beyond). However, LLMs tend to generate ordinary programs following similar patterns/tokens with typical programs seen in their massive pretraining corpora (e.g., GitHub), while fuzzing favors unusual inputs that cover edge cases or are unlikely to be manually produced. To fill this gap, this paper proposes FuzzGPT, the first approach to priming LLMs to synthesize unusual programs for fuzzing. Fuz-zGPT is mainly built on the well-known hypothesis that historical bug-triggering programs may include rare/valuable code ingredients important for bug finding. Meanwhile, while traditional techniques leveraging such historical information require intensive human efforts to both design dedicated generators and ensure the syntactic/ semantic validity of generated programs, FuzzGPT demonstrates that this process can be fully automated via the intrinsic capabilities of LLMs (including fine-tuning and in-context learning), while being generalizable and applicable to challenging domains. While FuzzGPT can be applied with different LLMs, this paper focuses on the powerful GPT-style models: Codex and Codegen. Moreover, FuzzGPT also shows the potential of directly leveraging the instruction-following capability of the recent ChatGPT for effective fuzzing. The experimental study on two popular DL libraries (PyTorch and TensorFlow) shows that FuzzGPT can substantially outperform TITANFuzz, detecting 76 bugs, with 49 already confirmed as previously unknown bugs, including 11 high-priority bugs or security vulnerabilities."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8ffa3d59636dfd9e0917015a6a60ab76e90199d8",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2402-00247",
+     "ArXiv": "2402.00247",
+     "DOI": "10.1145/3643763",
+     "CorpusId": 267365325
+    },
+    "title": "Towards AI-Assisted Synthesis of Verified Dafny Methods",
+    "venue": "Proc. ACM Softw. Eng.",
+    "year": 2024,
+    "citationCount": 114,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2402.00247",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2402.00247, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "36457920",
+      "name": "Md Rakib Hossain Misu"
+     },
+     {
+      "authorId": "2268865540",
+      "name": "Cristina V. Lopes"
+     },
+     {
+      "authorId": "2215481741",
+      "name": "Iris Ma"
+     },
+     {
+      "authorId": "2260345423",
+      "name": "James Noble"
+     }
+    ],
+    "abstract": "Large language models show great promise in many domains, including programming. A promise is easy to make but hard to keep, and language models often fail to keep their promises, generating erroneous code. A promising avenue to keep models honest is to incorporate formal verification: generating programs’ specifications as well as code so that the code can be proved correct with respect to the specifications. Unfortunately, existing large language models show a severe lack of proficiency in verified programming. In this paper, we demonstrate how to improve two pretrained models’ proficiency in the Dafny verification-aware language. Using 178 problems from the MBPP dataset, we prompt two contemporary models (GPT-4 and PaLM-2) to synthesize Dafny methods. We use three different types of prompts: a direct Contextless prompt; a Signature prompt that includes a method signature and test cases, and a Chain of Thought (CoT) prompt that decomposes the problem into steps and includes retrieval augmentation generated example problems and solutions. Our results show that GPT-4 performs better than PaLM-2 on these tasks and that both models perform best with the retrieval augmentation generated CoT prompt. GPT-4 was able to generate verified, human-evaluated, Dafny methods for 58% of the problems, however, GPT-4 managed only 19% of the problems with the Contextless prompt, and even fewer (10%) for the Signature prompt. We are thus able to contribute 153 verified Dafny solutions to MBPP problems, 50 that we wrote manually, and 103 synthesized by GPT-4. Our results demonstrate that the benefits of formal program verification are now within reach of code generating large language models. Likewise, program verification systems can benefit from large language models, whether to synthesize code wholesale, to generate specifications, or to act as a \"programmer’s verification apprentice\", to construct annotations such as loop invariants which are hard for programmers to write or verification tools to find. Finally, we expect that the approach we have pioneered here — generating candidate solutions that are subsequently formally checked for correctness — should transfer to other domains (e.g., legal arguments, transport signaling, structural engineering) where solutions must be correct, where that correctness must be demonstrated, explained and understood by designers and end-users."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d1b09b648ace9866fbd0eee543026fc41fbe9f2a",
+    "externalIds": {
+     "DBLP": "conf/sosp/ZhengLXSLHWMLCZ23",
+     "DOI": "10.1145/3600006.3613153",
+     "CorpusId": 263609867
+    },
+    "title": "Automated Verification of an In-Production DNS Authoritative Engine",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2023,
+    "citationCount": 11,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3600006.3613153",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3600006.3613153?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3600006.3613153, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2088347236",
+      "name": "Nai-Qian Zheng"
+     },
+     {
+      "authorId": "2152969745",
+      "name": "Mengqi Liu"
+     },
+     {
+      "authorId": "2254335797",
+      "name": "Yu-Xing Xiang"
+     },
+     {
+      "authorId": "2256601930",
+      "name": "Linjian Song"
+     },
+     {
+      "authorId": "2333775537",
+      "name": "Dong Li"
+     },
+     {
+      "authorId": "2338375986",
+      "name": "Fengling Han"
+     },
+     {
+      "authorId": "2330220243",
+      "name": "Nan Wang"
+     },
+     {
+      "authorId": "2254136496",
+      "name": "Yong Ma"
+     },
+     {
+      "authorId": "2255017771",
+      "name": "Zhuo Liang"
+     },
+     {
+      "authorId": "2297405477",
+      "name": "Dennis Cai"
+     },
+     {
+      "authorId": "2438489",
+      "name": "En-Nan Zhai"
+     },
+     {
+      "authorId": "2144511667",
+      "name": "Xuazhe Liu"
+     },
+     {
+      "authorId": "2149170624",
+      "name": "Xin Jin"
+     }
+    ],
+    "abstract": "This paper presents DNS-V, a verification framework for our in-production DNS authoritative engine, which is the core of our DNS service. The key idea for automated verification in general is based on the layered verification principle. However, we face the challenge that our in-production DNS authoritative engine lacks modularity, more specifically, as can be seen with unclean interfaces and poor data structure encapsulation. This makes the layered verification hard to apply. To address this challenge, we propose a summarization approach that performs full-path symbolic execution to accumulate all path conditions and computation effects, and then represents a module's behavior in an abstract form as a set of input-effect pairs. In addition, for portability to future iterated versions of our DNS authoritative engine, we identify common dependency library modules that remain stable across different versions, and carefully design their abstractions to make them amenable to automated reasoning. Our framework has been successful in identifying and preventing tens of critical bugs in different versions of our DNS authoritative engine from reaching production, with a porting effort of less than one person-week."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c79d37cd367ec1d5dde1ed10bfb399f2a948f851",
+    "externalIds": {
+     "DBLP": "conf/sosp/QiLJ23",
+     "DOI": "10.1145/3600006.3613154",
+     "CorpusId": 263609578
+    },
+    "title": "Halfmoon: Log-Optimal Fault-Tolerant Stateful Serverless Computing",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2023,
+    "citationCount": 35,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/action/downloadSupplement?doi=10.1145%2F3600006.3613154&file=p314-qi-supp.pdf",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3600006.3613154?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3600006.3613154, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2253604203",
+      "name": "Sheng Qi"
+     },
+     {
+      "authorId": "2144511667",
+      "name": "Xuazhe Liu"
+     },
+     {
+      "authorId": "2149170624",
+      "name": "Xin Jin"
+     }
+    ],
+    "abstract": "Serverless computing separates function execution from state management. Simple retry-based fault tolerance might corrupt the shared state with duplicate updates. Existing solutions employ log-based fault tolerance to achieve exactlyonce semantics, where every single read or write to the external state is associated with a log for deterministic replay. However, logging is not a free lunch, which introduces considerable overhead to stateful serverless applications. We present Halfmoon, a serverless runtime system for fault-tolerant stateful serverless computing. Our key insight is that it is unnecessary to symmetrically log both reads and writes. Instead, it suffices to log either reads or writes, i.e., asymmetrically. We design two logging protocols that enforce exactly-once semantics while providing log-free reads and writes, which are suitable for read- and write-intensive workloads, respectively. We theoretically prove that the two protocols are log-optimal, i.e., no other protocols can achieve lower logging overhead than our protocols. We provide a criterion for choosing the right protocol for a given workload, and a pauseless switching mechanism to switch protocols for dynamic workloads. We implement a prototype of Halfmoon. Experiments show that Halfmoon achieves 20%--40% lower latency and 1.5--4.0× lower logging overhead than the state-of-the-art solution Boki."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ee71447d68f3d8666c974b8199e330e19aebf263",
+    "externalIds": {
+     "ArXiv": "2310.04353",
+     "CorpusId": 263829101
+    },
+    "title": "An In-Context Learning Agent for Formal Theorem-Proving",
+    "venue": "",
+    "year": 2023,
+    "citationCount": 108,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.04353, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2070335783",
+      "name": "A. Thakur"
+     },
+     {
+      "authorId": "2072570293",
+      "name": "G. Tsoukalas"
+     },
+     {
+      "authorId": "2258435378",
+      "name": "Ye-Ming Wen"
+     },
+     {
+      "authorId": "2283305806",
+      "name": "Jimmy Xin"
+     },
+     {
+      "authorId": "2248225759",
+      "name": "Swarat Chaudhuri"
+     }
+    ],
+    "abstract": "We present an in-context learning agent for formal theorem-proving in environments like Lean and Coq. Current state-of-the-art models for the problem are finetuned on environment-specific proof data. By contrast, our approach, called COPRA, repeatedly asks a high-capacity, general-purpose large language model (GPT-4) to propose tactic applications from within a stateful backtracking search. Proposed tactics are executed in the underlying proof environment. Feedback from the execution is used to build the prompt for the next model query, along with selected information from the search history and lemmas retrieved from an external database. We evaluate our implementation of COPRA on the miniF2F benchmark for Lean and a set of Coq tasks from the CompCert project. On these benchmarks, COPRA significantly outperforms few-shot invocations of GPT-4. It also compares favorably against finetuning-based approaches, outperforming ReProver, a state-of-the-art finetuned approach for Lean, in terms of the pass@1 metric. Our code and data are available at https://github.com/trishullab/copra."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b93d00978a95ca98ae7e0c2524bbc364a9766148",
+    "externalIds": {
+     "ArXiv": "2310.01831",
+     "DBLP": "journals/pacmse/EndresFCL24",
+     "DOI": "10.1145/3660791",
+     "CorpusId": 263608443
+    },
+    "title": "Can Large Language Models Transform Natural Language Intent into Formal Method Postconditions?",
+    "venue": "Proc. ACM Softw. Eng.",
+    "year": 2023,
+    "citationCount": 135,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3660791",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.01831, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1383236529",
+      "name": "Madeline Endres"
+     },
+     {
+      "authorId": "2253466024",
+      "name": "Sarah Fakhoury"
+     },
+     {
+      "authorId": "2253471013",
+      "name": "Saikat Chakraborty"
+     },
+     {
+      "authorId": "145474353",
+      "name": "Shuvendu K. Lahiri"
+     }
+    ],
+    "abstract": "Informal natural language that describes code functionality, such as code comments or function documentation, may contain substantial information about a program’s intent. However, there is typically no guarantee that a program’s implementation and natural language documentation are aligned. In the case of a conflict, leveraging information in code-adjacent natural language has the potential to enhance fault localization, debugging, and code trustworthiness. In practice, however, this information is often underutilized due to the inherent ambiguity of natural language, which makes natural language intent challenging to check programmatically. The “emergent abilities” of Large Language Models (LLMs) have the potential to facilitate the translation of natural language intent to programmatically checkable assertions. However, it is unclear if LLMs can correctly translate informal natural language specifications into formal specifications that match programmer intent. Additionally, it is unclear if such translation could be useful in practice. In this paper, we describe nl2postcondition, the problem of leveraging LLMs for transforming informal natural language to formal method postconditions, expressed as program assertions. We introduce and validate metrics to measure and compare different nl2postcondition approaches, using the correctness and discriminative power of generated postconditions. We then use qualitative and quantitative methods to assess the quality of nl2postcondition postconditions, finding that they are generally correct and able to discriminate incorrect code. Finally, we find that via LLMs has the potential to be helpful in practice; generated postconditions were able to catch 64 real-world historical bugs from Defects4J."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "000f964393dafe113a8e66734d63b2a145844159",
+    "externalIds": {
+     "ArXiv": "2308.10620",
+     "DBLP": "journals/corr/abs-2308-10620",
+     "DOI": "10.1145/3695988",
+     "CorpusId": 261048648
+    },
+    "title": "Large Language Models for Software Engineering: A Systematic Literature Review",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2023,
+    "citationCount": 1472,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2308.10620",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2308.10620, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "38542077",
+      "name": "Xinying Hou"
+     },
+     {
+      "authorId": "2268172135",
+      "name": "Yan-Jie Zhao"
+     },
+     {
+      "authorId": "2262400578",
+      "name": "Yue Liu"
+     },
+     {
+      "authorId": "2139059234",
+      "name": "Zhou Yang"
+     },
+     {
+      "authorId": "3088630",
+      "name": "Kailong Wang"
+     },
+     {
+      "authorId": "2156056522",
+      "name": "Li Li"
+     },
+     {
+      "authorId": "1708419",
+      "name": "Xia-Pu Luo"
+     },
+     {
+      "authorId": "2150912791",
+      "name": "David Lo"
+     },
+     {
+      "authorId": "2095462233",
+      "name": "John C. Grundy"
+     },
+     {
+      "authorId": null,
+      "name": "Hao-Yu Wang"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) have significantly impacted numerous domains, including Software Engineering (SE). Many recent publications have explored LLMs applied to various SE tasks. Nevertheless, a comprehensive understanding of the application, effects, and possible limitations of LLMs on SE is still in its early stages. To bridge this gap, we conducted a Systematic Literature Review (SLR) on LLM4SE, with a particular focus on understanding how LLMs can be exploited to optimize processes and outcomes. We selected and analyzed 395 research articles from January 2017 to January 2024 to answer four key Research Questions (RQs). In RQ1, we categorize different LLMs that have been employed in SE tasks, characterizing their distinctive features and uses. In RQ2, we analyze the methods used in data collection, pre-processing, and application, highlighting the role of well-curated datasets for successful LLM for SE implementation. RQ3 investigates the strategies employed to optimize and evaluate the performance of LLMs in SE. Finally, RQ4 examines the specific SE tasks where LLMs have shown success to date, illustrating their practical contributions to the field. From the answers to these RQs, we discuss the current state-of-the-art and trends, identifying gaps in existing research, and highlighting promising areas for future study. Our artifacts are publicly available at https://github.com/security-pride/LLM4SE_SLR."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9a68e0b4dbc81d8ee1d24c367f555623758cec00",
+    "externalIds": {
+     "DBLP": "conf/icse/XiaPTP024",
+     "ArXiv": "2308.04748",
+     "DOI": "10.1145/3597503.3639121",
+     "CorpusId": 260735598
+    },
+    "title": "Fuzz4ALL: Universal Fuzzing with Large Language Models",
+    "venue": "International Conference on Software Engineering",
+    "year": 2023,
+    "citationCount": 407,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2308.04748",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2308.04748, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145349987",
+      "name": "Chun Xia"
+     },
+     {
+      "authorId": "2126465230",
+      "name": "Matteo Paltenghi"
+     },
+     {
+      "authorId": "2397573271",
+      "name": "J. Tian"
+     },
+     {
+      "authorId": "1884064",
+      "name": "Michael Pradel"
+     },
+     {
+      "authorId": "2145398332",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Fuzzing has achieved tremendous success in discovering bugs and vulnerabilities in various software systems. Systems under test (SUTs) that take in programming or formal language as inputs, e.g., compilers, runtime engines, constraint solvers, and software libraries with accessible APIs, are especially important as they are fundamental building blocks of software development. However, existing fuzzers for such systems often target a specific language, and thus cannot be easily applied to other languages or even other versions of the same language. Moreover, the inputs generated by existing fuzzers are often limited to specific features of the input language, and thus can hardly reveal bugs related to other or new features. This paper presents Fuzz4ALL, the first fuzzer that is universal in the sense that it can target many different input languages and many different features of these languages. The key idea behind Fuzz4ALL is to leverage large language models (LLMs) as an input generation and mutation engine, which enables the approach to produce diverse and realistic inputs for any practically relevant language. To realize this potential, we present a novel autoprompting technique, which creates LLM prompts that are well- suited for fuzzing, and a novel LLM-powered fuzzing loop, which iteratively updates the prompt to create new fuzzing inputs. We evaluate Fuzz4ALL on nine systems under test that take in six different languages (C, C++, Go, SMT2, Java, and Python) as inputs. The evaluation shows, across all six languages, that universal fuzzing achieves higher coverage than existing, language-specific fuzzers. Furthermore, Fuzz4ALL has identified 98 bugs in widely used systems, such as GCC, Clang, Z3, CVC5, OpenJDK, and the Qiskit quantum computing platform, with 64 bugs already confirmed by developers as previously unknown."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "57064e19a2e46d800a36d24c25ca01200122ca1d",
+    "externalIds": {
+     "DBLP": "journals/tog/LiuB23",
+     "DOI": "10.1145/3592457",
+     "CorpusId": 260167753
+    },
+    "title": "Locally Meshable Frame Fields",
+    "venue": "ACM Transactions on Graphics",
+    "year": 2023,
+    "citationCount": 20,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3592457",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3592457?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3592457, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109279490",
+      "name": "Heng Liu"
+     },
+     {
+      "authorId": "1825432",
+      "name": "D. Bommes"
+     }
+    ],
+    "abstract": "The main robustness issue of state-of-the-art frame field based hexahedral mesh generation algorithms originates from non-meshable topological configurations, which do not admit the construction of an integer-grid map but frequently occur in smooth frame fields. In this article, we investigate the topology of frame fields and derive conditions on their meshability, which are the basis for a novel algorithm to automatically turn a given non-meshable frame field into a similar but locally meshable one. Despite local meshability is only a necessary but not sufficient condition for the stronger requirement of meshability, our algorithm increases the 2% success rate of generating valid integer-grid maps with state-of-the-art methods to 58%, when compared on the challenging HexMe dataset [Beaufort et al. 2022]. The source code of our implementation and the data of our experiments are available at https://lib.algohex.eu."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "87875a07976c26f82705de1fc70041169e5d652b",
+    "externalIds": {
+     "DBLP": "conf/nips/YangSGCSYGPA23",
+     "ArXiv": "2306.15626",
+     "DOI": "10.48550/arXiv.2306.15626",
+     "CorpusId": 259262077
+    },
+    "title": "LeanDojo: Theorem Proving with Retrieval-Augmented Language Models",
+    "venue": "Neural Information Processing Systems",
+    "year": 2023,
+    "citationCount": 627,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2306.15626",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2306.15626, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "34284131",
+      "name": "Kaiyu Yang"
+     },
+     {
+      "authorId": "1572529646",
+      "name": "Aidan M. Swope"
+     },
+     {
+      "authorId": "2060030589",
+      "name": "Alex Gu"
+     },
+     {
+      "authorId": "2325951542",
+      "name": "Rahul Chalamala"
+     },
+     {
+      "authorId": "2297671110",
+      "name": "Peiyang Song"
+     },
+     {
+      "authorId": "2112273492",
+      "name": "Shixing Yu"
+     },
+     {
+      "authorId": "69407298",
+      "name": "Saad Godil"
+     },
+     {
+      "authorId": "3283879",
+      "name": "R. Prenger"
+     },
+     {
+      "authorId": "2047844",
+      "name": "Anima Anandkumar"
+     }
+    ],
+    "abstract": "Large language models (LLMs) have shown promise in proving formal theorems using proof assistants such as Lean. However, existing methods are difficult to reproduce or build on, due to private code, data, and large compute requirements. This has created substantial barriers to research on machine learning methods for theorem proving. This paper removes these barriers by introducing LeanDojo: an open-source Lean playground consisting of toolkits, data, models, and benchmarks. LeanDojo extracts data from Lean and enables interaction with the proof environment programmatically. It contains fine-grained annotations of premises in proofs, providing valuable data for premise selection: a key bottleneck in theorem proving. Using this data, we develop ReProver (Retrieval-Augmented Prover): an LLM-based prover augmented with retrieval for selecting premises from a vast math library. It is inexpensive and needs only one GPU week of training. Our retriever leverages LeanDojo's program analysis capability to identify accessible premises and hard negative examples, which makes retrieval much more effective. Furthermore, we construct a new benchmark consisting of 98,734 theorems and proofs extracted from Lean's math library. It features challenging data split requiring the prover to generalize to theorems relying on novel premises that are never used in training. We use this benchmark for training and evaluation, and experimental results demonstrate the effectiveness of ReProver over non-retrieval baselines and GPT-4. We thus provide the first set of open-source LLM-based theorem provers without any proprietary datasets and release it under a permissive MIT license to facilitate further research."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0275b04e50fbc16ce63b5711efdd3621bd69733d",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2303-05491",
+     "ArXiv": "2303.05491",
+     "DOI": "10.1145/3586037",
+     "CorpusId": 257427352
+    },
+    "title": "Verus: Verifying Rust Programs using Linear Ghost Types",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2023,
+    "citationCount": 221,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3586037",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.05491, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3416365",
+      "name": "Andrea Lattuada"
+     },
+     {
+      "authorId": "40511972",
+      "name": "Travis Hance"
+     },
+     {
+      "authorId": "46861267",
+      "name": "Chanhee Cho"
+     },
+     {
+      "authorId": "144321224",
+      "name": "M. Brun"
+     },
+     {
+      "authorId": "2211098805",
+      "name": "Isitha Subasinghe"
+     },
+     {
+      "authorId": "2118765057",
+      "name": "Yi Zhou"
+     },
+     {
+      "authorId": "37336366",
+      "name": "Jon Howell"
+     },
+     {
+      "authorId": "2291514",
+      "name": "Bryan Parno"
+     },
+     {
+      "authorId": "3095589",
+      "name": "C. Hawblitzel"
+     }
+    ],
+    "abstract": "The Rust programming language provides a powerful type system that checks linearity and borrowing, allowing code to safely manipulate memory without garbage collection and making Rust ideal for developing low-level, high-assurance systems. For such systems, formal verification can be useful to prove functional correctness properties beyond type safety. This paper presents Verus, an SMT-based tool for formally verifying Rust programs. With Verus, programmers express proofs and specifications using the Rust language, allowing proofs to take advantage of Rust's linear types and borrow checking. We show how this allows proofs to manipulate linearly typed permissions that let Rust code safely manipulate memory, pointers, and concurrent resources. Verus organizes proofs and specifications using a novel mode system that distinguishes specifications, which are not checked for linearity and borrowing, from executable code and proofs, which are checked for linearity and borrowing. We formalize Verus' linearity, borrowing, and modes in a small lambda calculus, for which we prove type safety and termination of specifications and proofs. We demonstrate Verus on a series of examples, including pointer-manipulating code (an xor-based doubly linked list), code with interior mutability, and concurrent code."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f661bdc053ba13df80eda479791306e1178db235",
+    "externalIds": {
+     "ArXiv": "2303.04488",
+     "DBLP": "conf/iclr/MikulaTAPJZSKMW24",
+     "DOI": "10.48550/arXiv.2303.04488",
+     "CorpusId": 257404922
+    },
+    "title": "Magnushammer: A Transformer-based Approach to Premise Selection",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 75,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2303.04488",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.04488, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2060045325",
+      "name": "Maciej Mikuła"
+     },
+     {
+      "authorId": "2134879789",
+      "name": "Szymon Tworkowski"
+     },
+     {
+      "authorId": "2184103686",
+      "name": "Szymon Antoniak"
+     },
+     {
+      "authorId": null,
+      "name": "Bartosz Piotrowski"
+     },
+     {
+      "authorId": "2063969818",
+      "name": "Albert Qiaochu Jiang"
+     },
+     {
+      "authorId": "2469359720",
+      "name": "Jin-Peng Zhou"
+     },
+     {
+      "authorId": "2574060",
+      "name": "C. Szegedy"
+     },
+     {
+      "authorId": "2167581543",
+      "name": "Lukasz Kucinski"
+     },
+     {
+      "authorId": "2166052432",
+      "name": "Piotr Milo's"
+     },
+     {
+      "authorId": "3374063",
+      "name": "Yu-Huai Wu"
+     }
+    ],
+    "abstract": "This paper presents a novel approach to premise selection, a crucial reasoning task in automated theorem proving. Traditionally, symbolic methods that rely on extensive domain knowledge and engineering effort are applied to this task. In contrast, this work demonstrates that contrastive training with the transformer architecture can achieve higher-quality retrieval of relevant premises, without the engineering overhead. Our method, Magnushammer, outperforms the most advanced and widely used automation tool in interactive theorem proving called Sledgehammer. On the PISA and miniF2F benchmarks Magnushammer achieves $59.5\\%$ (against $38.3\\%$) and $34.0\\%$ (against $20.9\\%$) success rates, respectively. By combining \\method with a language-model-based automated theorem prover, we further improve the state-of-the-art proof success rate from $57.0\\%$ to $71.0\\%$ on the PISA benchmark using $4$x fewer parameters. Moreover, we develop and open source a novel dataset for premise selection, containing textual representations of (proof state, relevant premise) pairs. To the best of our knowledge, this is the largest available premise selection dataset, and the first one for the Isabelle proof assistant."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "cfa086d20ee4bc540d6ca1d2f5321019be6e067d",
+    "externalIds": {
+     "DBLP": "journals/pacmpl/SivaramanSCLM22",
+     "DOI": "10.1145/3563306",
+     "CorpusId": 253239045
+    },
+    "title": "Data-driven lemma synthesis for interactive proofs",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2022,
+    "citationCount": 14,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3563306",
+     "status": "GOLD",
+     "license": "CCBYNC",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3563306?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3563306, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2363557",
+      "name": "Aishwarya Sivaraman"
+     },
+     {
+      "authorId": "1406432713",
+      "name": "Alex Sanchez-Stern"
+     },
+     {
+      "authorId": "2189415736",
+      "name": "Bretton Chen"
+     },
+     {
+      "authorId": "145655689",
+      "name": "Sorin Lerner"
+     },
+     {
+      "authorId": "3105241",
+      "name": "T. Millstein"
+     }
+    ],
+    "abstract": "Interactive proofs of theorems often require auxiliary helper lemmas to prove the desired theorem. Existing approaches for automatically synthesizing helper lemmas fall into two broad categories. Some approaches are goal-directed, producing lemmas specifically to help a user make progress from a given proof state, but they have limited expressiveness in terms of the lemmas that can be produced. Other approaches are highly expressive, able to generate arbitrary lemmas from a given grammar, but they are completely undirected and hence not amenable to interactive usage. In this paper, we develop an approach to lemma synthesis that is both goal-directed and expressive. The key novelty is a technique for reducing lemma synthesis to a data-driven program synthesis problem, whereby examples for synthesis are generated from the current proof state. We also describe a technique to systematically introduce new variables for lemma synthesis, as well as techniques for filtering and ranking candidate lemmas for presentation to the user. We implement these ideas in a tool called lfind, which can be run as a Coq tactic. In an evaluation on four benchmark suites, lfind produces useful lemmas in 68% of the cases where a human prover used a lemma to make progress. In these cases lfind synthesizes a lemma that either enables a fully automated proof of the original goal or that matches the human-provided lemma."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f6dfc87b3c553928ccf754ae812ef5770abaeaf6",
+    "externalIds": {
+     "DBLP": "journals/pacmpl/ChenWGDFD22",
+     "DOI": "10.1145/3563308",
+     "CorpusId": 244425513
+    },
+    "title": "Synthesis-powered optimization of smart contracts via data type refactoring",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2022,
+    "citationCount": 18,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3563308",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3563308?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3563308, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109196457",
+      "name": "Yan-Ju Chen"
+     },
+     {
+      "authorId": "2021637",
+      "name": "Yue-Peng Wang"
+     },
+     {
+      "authorId": "2067482988",
+      "name": "Maruth Goyal"
+     },
+     {
+      "authorId": "2110844384",
+      "name": "James Dong"
+     },
+     {
+      "authorId": "2150671055",
+      "name": "Yu Feng"
+     },
+     {
+      "authorId": "1714075",
+      "name": "I. Dillig"
+     }
+    ],
+    "abstract": "Since executing a smart contract on the Ethereum blockchain costs money (measured in gas), smart contract developers spend significant effort in reducing gas usage. In this paper, we propose a new technique for reducing the gas usage of smart contracts by changing the underlying data layout. Given a smart contract P and a type-level transformation, our method automatically synthesizes a new contract P′ that is functionally equivalent to P. Our approach provides a convenient DSL for expressing data type refactorings and employs program synthesis to generate the new version of the contract. We have implemented our approach in a tool called Solidare and demonstrate its capabilities on real-world smart contracts from Etherscan and GasStation. In particular, we show that our approach is effective at automating the desired data layout transformation and that it is useful for reducing gas usage of smart contracts that use rich data structures."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "65b4b25272c50dc376f5c018338931bfd349e532",
+    "externalIds": {
+     "ArXiv": "2205.11491",
+     "DBLP": "conf/nips/LampleLLRHLEM22",
+     "DOI": "10.48550/arXiv.2205.11491",
+     "CorpusId": 248986689
+    },
+    "title": "HyperTree Proof Search for Neural Theorem Proving",
+    "venue": "Neural Information Processing Systems",
+    "year": 2022,
+    "citationCount": 278,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2205.11491",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2205.11491, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1830914",
+      "name": "Guillaume Lample"
+     },
+     {
+      "authorId": "114952298",
+      "name": "M. Lachaux"
+     },
+     {
+      "authorId": "46183616",
+      "name": "Thibaut Lavril"
+     },
+     {
+      "authorId": "1490887583",
+      "name": "X. Martinet"
+     },
+     {
+      "authorId": "2046132510",
+      "name": "Amaury Hayat"
+     },
+     {
+      "authorId": "47662577",
+      "name": "Gabriel Ebner"
+     },
+     {
+      "authorId": "2166043087",
+      "name": "Aurélien Rodriguez"
+     },
+     {
+      "authorId": "47733973",
+      "name": "Timothée Lacroix"
+     }
+    ],
+    "abstract": "We propose an online training procedure for a transformer-based automated theorem prover. Our approach leverages a new search algorithm, HyperTree Proof Search (HTPS), inspired by the recent success of AlphaZero. Our model learns from previous proof searches through online training, allowing it to generalize to domains far from the training distribution. We report detailed ablations of our pipeline's main components by studying performance on three environments of increasing complexity. In particular, we show that with HTPS alone, a model trained on annotated proofs manages to prove 65.4% of a held-out set of Metamath theorems, significantly outperforming the previous state of the art of 56.5% by GPT-f. Online training on these unproved theorems increases accuracy to 82.6%. With a similar computational budget, we improve the state of the art on the Lean-based miniF2F-curriculum dataset from 31% to 42% proving accuracy."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "455dcc6d88fac843c0717f60af2a065feaa7f248",
+    "externalIds": {
+     "ArXiv": "2204.10370",
+     "DBLP": "journals/corr/abs-2204-10370",
+     "DOI": "10.1145/3593374",
+     "CorpusId": 248366587
+    },
+    "title": "Passport: Improving Automated Formal Verification Using Identifiers",
+    "venue": "ACM Transactions on Programming Languages and Systems",
+    "year": 2022,
+    "citationCount": 46,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3593374",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2204.10370, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1406432713",
+      "name": "Alex Sanchez-Stern"
+     },
+     {
+      "authorId": "2295988294",
+      "name": "Emily First"
+     },
+     {
+      "authorId": "48507534",
+      "name": "Timothy Zhou"
+     },
+     {
+      "authorId": "2163391892",
+      "name": "Zhanna Kaufman"
+     },
+     {
+      "authorId": "2932798",
+      "name": "Yuriy Brun"
+     },
+     {
+      "authorId": "35064164",
+      "name": "T. Ringer"
+     }
+    ],
+    "abstract": "Formally verifying system properties is one of the most effective ways of improving system quality, but its high manual effort requirements often render it prohibitively expensive. Tools that automate formal verification by learning from proof corpora to synthesize proofs have just begun to show their promise. These tools are effective because of the richness of the data the proof corpora contain. This richness comes from the stylistic conventions followed by communities of proof developers, together with the powerful logical systems beneath proof assistants. However, this richness remains underexploited, with most work thus far focusing on architecture rather than on how to make the most of the proof data. This article systematically explores how to most effectively exploit one aspect of that proof data: identifiers. We develop the Passport approach, a method for enriching the predictive Coq model used by an existing proof-synthesis tool with three new encoding mechanisms for identifiers: category vocabulary indexing, subword sequence modeling, and path elaboration. We evaluate our approach’s enrichment effect on three existing base tools: ASTactic, Tac, and Tok. In head-to-head comparisons, Passport automatically proves 29% more theorems than the best-performing of these base tools. Combining the three tools enhanced by the Passport approach automatically proves 38% more theorems than combining the three base tools. Finally, together, these base tools and their enhanced versions prove 45% more theorems than the combined base tools. Overall, our findings suggest that modeling identifiers can play a significant role in improving proof synthesis, leading to higher-quality software."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6e5eb6167d9766fbb4d14611d15cf95d7b75fb9d",
+    "externalIds": {
+     "DBLP": "journals/cacm/PearceATDK25",
+     "ArXiv": "2108.09293",
+     "DOI": "10.1145/3610721",
+     "CorpusId": 245220588
+    },
+    "title": "Asleep at the Keyboard? Assessing the Security of GitHub Copilot’s Code Contributions",
+    "venue": "IEEE Symposium on Security and Privacy",
+    "year": 2021,
+    "citationCount": 1043,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3610721",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2108.09293, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3437933",
+      "name": "H. Pearce"
+     },
+     {
+      "authorId": "2124891963",
+      "name": "Baleegh Ahmad"
+     },
+     {
+      "authorId": "143645422",
+      "name": "Benjamin Tan"
+     },
+     {
+      "authorId": "1398683279",
+      "name": "Brendan Dolan-Gavitt"
+     },
+     {
+      "authorId": "1707355",
+      "name": "R. Karri"
+     }
+    ],
+    "abstract": "There is burgeoning interest in designing AI-based systems to assist humans in designing computing systems, including tools that automatically generate computer code. The most notable of these comes in the form of the first self-described ‘AI pair programmer’, GitHub Copilot, which is a language model trained over open-source GitHub code. However, code often contains bugs—and so, given the vast quantity of unvetted code that Copilot has processed, it is certain that the language model will have learned from exploitable, buggy code. This raises concerns on the security of Copilot’s code contributions. In this work, we systematically investigate the prevalence and conditions that can cause GitHub Copilot to recommend insecure code. To perform this analysis we prompt Copilot to generate code in scenarios relevant to high-risk cybersecurity weaknesses, e.g. those from MITRE’s “Top 25” Common Weakness Enumeration (CWE) list. We explore Copilot’s performance on three distinct code generation axes—examining how it performs given diversity of weaknesses, diversity of prompts, and diversity of domains. In total, we produce 89 different scenarios for Copilot to complete, producing 1,689 programs. Of these, we found approximately 40% to be vulnerable."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c09c36470a73a4190c1d1c255c59bd7c26844801",
+    "externalIds": {
+     "MAG": "3170092793",
+     "ArXiv": "2103.06333",
+     "DBLP": "journals/corr/abs-2103-06333",
+     "ACL": "2021.naacl-main.211",
+     "DOI": "10.18653/V1/2021.NAACL-MAIN.211",
+     "CorpusId": 232185260
+    },
+    "title": "Unified Pre-training for Program Understanding and Generation",
+    "venue": "North American Chapter of the Association for Computational Linguistics",
+    "year": 2021,
+    "citationCount": 988,
+    "openAccessPdf": {
+     "url": "https://aclanthology.org/2021.naacl-main.211.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2103.06333, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "38123220",
+      "name": "Wasi Uddin Ahmad"
+     },
+     {
+      "authorId": "47570053",
+      "name": "Saikat Chakraborty"
+     },
+     {
+      "authorId": "31631000",
+      "name": "Baishakhi Ray"
+     },
+     {
+      "authorId": "2782886",
+      "name": "Kai-Wei Chang"
+     }
+    ],
+    "abstract": "Code summarization and generation empower conversion between programming language (PL) and natural language (NL), while code translation avails the migration of legacy code from one PL to another. This paper introduces PLBART, a sequence-to-sequence model capable of performing a broad spectrum of program and language understanding and generation tasks. PLBART is pre-trained on an extensive collection of Java and Python functions and associated NL text via denoising autoencoding. Experiments on code summarization in the English language, code generation, and code translation in seven programming languages show that PLBART outperforms or rivals state-of-the-art models. Moreover, experiments on discriminative tasks, e.g., program repair, clone detection, and vulnerable code detection, demonstrate PLBART’s effectiveness in program understanding. Furthermore, analysis reveals that PLBART learns program syntax, style (e.g., identifier naming convention), logical flow (e.g., “if“ block inside an “else“ block is equivalent to “else if“ block) that are crucial to program semantics and thus excels even with limited annotations."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "848160df4e4eeabf0b0f296925fc17ecbd7b65db",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2102-09756",
+     "ArXiv": "2102.09756",
+     "CorpusId": 231979334
+    },
+    "title": "TacticZero: Learning to Prove Theorems from Scratch with Deep Reinforcement Learning",
+    "venue": "Neural Information Processing Systems",
+    "year": 2021,
+    "citationCount": 56,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2102.09756, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2008924601",
+      "name": "Minchao Wu"
+     },
+     {
+      "authorId": "1700277",
+      "name": "Michael Norrish"
+     },
+     {
+      "authorId": "3093246",
+      "name": "Christian J. Walder"
+     },
+     {
+      "authorId": "145587089",
+      "name": "A. Dezfouli"
+     }
+    ],
+    "abstract": "We propose a novel approach to interactive theorem-proving (ITP) using deep reinforcement learning. The proposed framework is able to learn proof search strategies as well as tactic and arguments prediction in an end-to-end manner. We formulate the process of ITP as a Markov decision process (MDP) in which each state represents a set of potential derivation paths. This structure allows us to introduce a novel backtracking mechanism which enables the agent to efficiently discard (predicted) dead-end derivations and restart from promising alternatives. We implement the framework in the HOL4 theorem prover. Experimental results show that the framework outperforms existing automated theorem provers (i.e., hammers) available in HOL4 when evaluated on unseen problems. We further elaborate the role of key components of the framework using ablation studies."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4f09e6ec1b7d4390d23881852fd7240994abeb58",
+    "externalIds": {
+     "MAG": "2176298657",
+     "DBLP": "journals/jd/Jones04",
+     "DOI": "10.1108/EB026526",
+     "CorpusId": 2996187
+    },
+    "title": "A statistical interpretation of term specificity and its application in retrieval",
+    "venue": "J. Documentation",
+    "year": 2021,
+    "citationCount": 5532,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1108/EB026526?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1108/EB026526, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145848824",
+      "name": "Karen Spärck Jones"
+     }
+    ],
+    "abstract": "The exhaustivity of document descriptions and the specificity of index terms are usually regarded as independent. It is suggested that specificity should be interpreted statistically, as a function of term use rather than of term meaning. The effects on retrieval of variations in term specificity are examined, experiments with three test collections showing in particular that frequently‐occurring terms are required for good overall performance. It is argued that terms should be weighted according to collection frequency, so that matches on less frequent, more specific, terms are of greater value than matches on frequent terms. Results for the test collections show that considerable improvements in performance are obtained with this very simple procedure."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "64ed8dd1e69ed2d91f50c907e0531f4beff17df5",
+    "externalIds": {
+     "MAG": "3080745458",
+     "DBLP": "journals/pacmpl/FirstBG20",
+     "DOI": "10.1145/3428299",
+     "CorpusId": 222450070
+    },
+    "title": "TacTok: semantics-aware proof synthesis",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2020,
+    "citationCount": 65,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3428299",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3428299?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3428299, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2295988294",
+      "name": "Emily First"
+     },
+     {
+      "authorId": "2932798",
+      "name": "Yuriy Brun"
+     }
+    ],
+    "abstract": "Formally verifying software correctness is a highly manual process. However, because verification proof scripts often share structure, it is possible to learn from existing proof scripts to fully automate some formal verification. The goal of this paper is to improve proof script synthesis and enable fully automating more verification. Interactive theorem provers, such as the Coq proof assistant, allow programmers to write partial proof scripts, observe the semantics of the proof state thus far, and then attempt more progress. Knowing the proof state semantics is a significant aid. Recent research has shown that the proof state can help predict the next step. In this paper, we present TacTok, the first technique that attempts to fully automate proof script synthesis by modeling proof scripts using both the partial proof script written thus far and the semantics of the proof state. Thus, TacTok more completely models the information the programmer has access to when writing proof scripts manually. We evaluate TacTok on a benchmark of 26 software projects in Coq, consisting of over 10 thousand theorems. We compare our approach to five tools. Two prior techniques, CoqHammer, the state-of-the-art proof synthesis technique, and ASTactic, a proof script synthesis technique that models proof state. And three new proof script synthesis technique we create ourselves, SeqOnly, which models only the partial proof script and the initial theorem being proven, and WeightedRandom and WeightedGreedy, which use metaheuristic search biased by frequencies of proof tactics in existing, successful proof scripts. We find that TacTok outperforms WeightedRandom and WeightedGreedy, and is complementary to CoqHammer and ASTactic: for 24 out of the 26 projects, TacTok can synthesize proof scripts for some theorems the prior tools cannot. Together with TacTok, 11.5% more theorems can be proven automatically than by CoqHammer alone, and 20.0% than by ASTactic alone. Compared to a combination of CoqHammer and ASTactic, TacTok can prove an additional 3.6% more theorems, proving 115 theorems no tool could previously prove. Overall, our experiments provide evidence that partial proof script and proof state semantics, together, provide useful information for proof script modeling, and that metaheuristic search is a promising direction for proof script synthesis. TacTok is open-source and we make public all our data and a replication package of our experiments."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5fe0a4af3bd1479d5e39fbda2215c86bce54722b",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2009-03393",
+     "MAG": "3083835029",
+     "ArXiv": "2009.03393",
+     "CorpusId": 221535103
+    },
+    "title": "Generative Language Modeling for Automated Theorem Proving",
+    "venue": "arXiv.org",
+    "year": 2020,
+    "citationCount": 513,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2009.03393, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2373714",
+      "name": "Stanislas Polu"
+     },
+     {
+      "authorId": "1701686",
+      "name": "I. Sutskever"
+     }
+    ],
+    "abstract": "We explore the application of transformer-based language models to automated theorem proving. This work is motivated by the possibility that a major limitation of automated theorem provers compared to humans -- the generation of original mathematical terms -- might be addressable via generation from language models. We present an automated prover and proof assistant, GPT-f, for the Metamath formalization language, and analyze its performance. GPT-f found new short proofs that were accepted into the main Metamath library, which is to our knowledge, the first time a deep-learning based system has contributed proofs that were adopted by a formal mathematics community."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b195015cf4429e05f1152dc6d3c2de63cf66bf40",
+    "externalIds": {
+     "ArXiv": "2008.00120",
+     "DBLP": "conf/mkm/BlaauwbroekUG20",
+     "MAG": "3098600782",
+     "DOI": "10.1007/978-3-030-53518-6_17",
+     "CorpusId": 220936462
+    },
+    "title": "The Tactician - A Seamless, Interactive Tactic Learner and Prover for Coq",
+    "venue": "International Conference on Intelligent Computer Mathematics",
+    "year": 2020,
+    "citationCount": 43,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2008.00120",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2008.00120, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1585458992",
+      "name": "Lasse Blaauwbroek"
+     },
+     {
+      "authorId": "2087993",
+      "name": "J. Urban"
+     },
+     {
+      "authorId": "3011327",
+      "name": "H. Geuvers"
+     }
+    ],
+    "abstract": "We present Tactician, a tactic learner and prover for the Coq Proof Assistant. Tactician helps users make tactical proof decisions while they retain control over the general proof strategy. To this end, Tactician learns from previously written tactic scripts and gives users either suggestions about the next tactic to be executed or altogether takes over the burden of proof synthesis. Tactician's goal is to provide users with a seamless, interactive, and intuitive experience together with robust and adaptive proof automation. In this paper, we give an overview of Tactician from the user's point of view, regarding both day-to-day usage and issues of package dependency management while learning in the large. Finally, we give a peek into Tactician's implementation as a Coq plugin and machine learning platform."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d958d9fc4d660513d8e1854ef487c83045804631",
+    "externalIds": {
+     "DBLP": "conf/cav/SiNDNS20",
+     "MAG": "3042261571",
+     "PubMedCentral": "7363181",
+     "DOI": "10.1007/978-3-030-53291-8_9",
+     "CorpusId": 211027794
+    },
+    "title": "Code2Inv: A Deep Learning Framework for Program Verification",
+    "venue": "International Conference on Computer Aided Verification",
+    "year": 2020,
+    "citationCount": 74,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007%2F978-3-030-53291-8_9.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC7363181, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2457284",
+      "name": "X. Si"
+     },
+     {
+      "authorId": "1564577701",
+      "name": "Aaditya Naik"
+     },
+     {
+      "authorId": "2791430",
+      "name": "Han-Jun Dai"
+     },
+     {
+      "authorId": "145835621",
+      "name": "M. Naik"
+     },
+     {
+      "authorId": "1779453",
+      "name": "Le Song"
+     }
+    ],
+    "abstract": "We propose a general end-to-end deep learning framework Code2Inv, which takes a verification task and a proof checker as input, and automatically learns a valid proof for the verification task by interacting with the given checker. Code2Inv is parameterized with an embedding module and a grammar: the former encodes the verification task into numeric vectors while the latter describes the format of solutions Code2Inv should produce. We demonstrate the flexibility of Code2Inv by means of two small-scale yet expressive instances: a loop invariant synthesizer for C programs, and a Constrained Horn Clause (CHC) solver."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "af21ff53eed04e6ba1b2c3b022909a2218dc9af0",
+    "externalIds": {
+     "DBLP": "conf/pldi/WintererZS20",
+     "MAG": "3034071395",
+     "DOI": "10.1145/3385412.3385985",
+     "CorpusId": 216147102
+    },
+    "title": "Validating SMT solvers via semantic fusion",
+    "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+    "year": 2020,
+    "citationCount": 106,
+    "openAccessPdf": {
+     "url": "https://research.manchester.ac.uk/en/publications/c52639be-0135-4977-8da4-1155eb3f8129",
+     "status": "GREEN",
+     "license": "other-oa",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3385412.3385985?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3385412.3385985, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3431308",
+      "name": "Dominik Winterer"
+     },
+     {
+      "authorId": "1625425838",
+      "name": "Chengyu Zhang"
+     },
+     {
+      "authorId": "38319925",
+      "name": "Zhen-Dong Su"
+     }
+    ],
+    "abstract": "We introduce Semantic Fusion, a general, effective methodology for validating Satisfiability Modulo Theory (SMT) solvers. Our key idea is to fuse two existing equisatisfiable (i.e., both satisfiable or unsatisfiable) formulas into a new formula that combines the structures of its ancestors in a novel manner and preserves the satisfiability by construction. This fused formula is then used for validating SMT solvers. We realized Semantic Fusion as YinYang, a practical SMT solver testing tool. During four months of extensive testing, YinYang has found 45 confirmed, unique bugs in the default arithmetic and string solvers of Z3 and CVC4, the two state-of-the-art SMT solvers. Among these, 41 have already been fixed by the developers. The majority (29/45) of these bugs expose critical soundness issues. Our bug reports and testing effort have been well-appreciated by SMT solver developers."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ebe3cca4c98f2993960eae5506a37f881bc913f6",
+    "externalIds": {
+     "MAG": "3039875133",
+     "DBLP": "conf/cade/000120a",
+     "PubMedCentral": "7324019",
+     "DOI": "10.1007/978-3-030-51054-1_3",
+     "CorpusId": 220266293
+    },
+    "title": "Practical Proof Search for Coq by Type Inhabitation",
+    "venue": "International Joint Conference on Automated Reasoning",
+    "year": 2020,
+    "citationCount": 15,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC7324019, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2239127682",
+      "name": "Łukasz Czajka"
+     }
+    ],
+    "abstract": "We present a practical proof search procedure for Coq based on a direct search for type inhabitants in an appropriate normal form. The procedure is more general than any of the automation tactics natively available in Coq. It aims to handle as large a part of the Calculus of Inductive Constructions as practically feasible. For efficiency, our procedure is not complete for the entire Calculus of Inductive Constructions, but we prove completeness for a first-order fragment. Even in pure intuitionistic first-order logic, our procedure performs competitively. We implemented the procedure in a Coq plugin and evaluated it on a collection of Coq libraries, on CompCert, and on the ILTP library of first-order intuitionistic problems. The results are promising and indicate the viablility of our approach to general automated proof search for the Calculus of Inductive Constructions."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "659bf9ce7175e1ec266ff54359e2bd76e0b7ff31",
+    "externalIds": {
+     "DBLP": "conf/nips/LewisPPPKGKLYR020",
+     "MAG": "3027879771",
+     "ArXiv": "2005.11401",
+     "CorpusId": 218869575
+    },
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "venue": "Neural Information Processing Systems",
+    "year": 2020,
+    "citationCount": 19665,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2005.11401, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145222654",
+      "name": "Patrick Lewis"
+     },
+     {
+      "authorId": "3439053",
+      "name": "Ethan Perez"
+     },
+     {
+      "authorId": "120174856",
+      "name": "Aleksandra Piktus"
+     },
+     {
+      "authorId": "40052301",
+      "name": "F. Petroni"
+     },
+     {
+      "authorId": "2067091563",
+      "name": "Vladimir Karpukhin"
+     },
+     {
+      "authorId": null,
+      "name": "Naman Goyal"
+     },
+     {
+      "authorId": "103131985",
+      "name": "Heinrich Kuttler"
+     },
+     {
+      "authorId": "35084211",
+      "name": "M. Lewis"
+     },
+     {
+      "authorId": "144105277",
+      "name": "Wen-tau Yih"
+     },
+     {
+      "authorId": "2620211",
+      "name": "Tim Rocktäschel"
+     },
+     {
+      "authorId": "48662861",
+      "name": "Sebastian Riedel"
+     },
+     {
+      "authorId": "1743722",
+      "name": "Douwe Kiela"
+     }
+    ],
+    "abstract": "Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when fine-tuned on downstream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-specific architectures. Additionally, providing provenance for their decisions and updating their world knowledge remain open research problems. Pre-trained models with a differentiable access mechanism to explicit non-parametric memory can overcome this issue, but have so far been only investigated for extractive downstream tasks. We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) -- models which combine pre-trained parametric and non-parametric memory for language generation. We introduce RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We compare two RAG formulations, one which conditions on the same retrieved passages across the whole generated sequence, the other can use different passages per token. We fine-tune and evaluate our models on a wide range of knowledge-intensive NLP tasks and set the state-of-the-art on three open domain QA tasks, outperforming parametric seq2seq models and task-specific retrieve-and-extract architectures. For language generation tasks, we find that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8a90524de0ce9663c18868737f1f0e5689fc654f",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2004-05934",
+     "MAG": "3104402823",
+     "ArXiv": "2004.05934",
+     "DOI": "10.1145/3368089.3409763",
+     "CorpusId": 215745150
+    },
+    "title": "Detecting critical bugs in SMT solvers using blackbox mutational fuzzing",
+    "venue": "ESEC/SIGSOFT FSE",
+    "year": 2020,
+    "citationCount": 73,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3368089.3409763",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2004.05934, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "153739620",
+      "name": "Muhammad Numair Mansur"
+     },
+     {
+      "authorId": "2606785",
+      "name": "M. Christakis"
+     },
+     {
+      "authorId": "2021178",
+      "name": "Valentin Wüstholz"
+     },
+     {
+      "authorId": "2811449",
+      "name": "Fu-Yuan Zhang"
+     }
+    ],
+    "abstract": "Formal methods use SMT solvers extensively for deciding formula satisfiability, for instance, in software verification, systematic test generation, and program synthesis. However, due to their complex implementations, solvers may contain critical bugs that lead to unsound results. Given the wide applicability of solvers in software reliability, relying on such unsound results may have detrimental consequences. In this paper, we present STORM, a novel blackbox mutational fuzzing technique for detecting critical bugs in SMT solvers. We run our fuzzer on seven mature solvers and find 29 previously unknown critical bugs. STORM is already being used in testing new features of popular solvers before deployment."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3603a8f1b3931d2ca22244e663cd00cfe92c82bb",
+    "externalIds": {
+     "MAG": "2957710066",
+     "ArXiv": "1907.07794",
+     "DBLP": "journals/corr/abs-1907-07794",
+     "DOI": "10.1145/3394450.3397466",
+     "CorpusId": 197545030
+    },
+    "title": "Generating correctness proofs with neural networks",
+    "venue": "MAPL@PLDI",
+    "year": 2019,
+    "citationCount": 93,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3394450.3397466",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1907.07794, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1406432713",
+      "name": "Alex Sanchez-Stern"
+     },
+     {
+      "authorId": "3466935",
+      "name": "Yousef Alhessi"
+     },
+     {
+      "authorId": "1796044",
+      "name": "L. Saul"
+     },
+     {
+      "authorId": "145655689",
+      "name": "Sorin Lerner"
+     }
+    ],
+    "abstract": "Foundational verification allows programmers to build software which has been empirically shown to have high levels of assurance in a variety of important domains. However, the cost of producing foundationally verified software remains prohibitively high for most projects, as it requires significant manual effort by highly trained experts. In this paper we present Proverbot9001, a proof search system using machine learning techniques to produce proofs of software correctness in interactive theorem provers. We demonstrate Proverbot9001 on the proof obligations from a large practical proof project, the CompCert verified C compiler, and show that it can effectively automate what were previously manual proofs, automatically producing proofs for 28% of theorem statements in our test dataset, when combined with solver-based tooling. Without any additional solvers, we exhibit a proof completion rate that is a 4X improvement over prior state-of-the-art machine learning models for generating proofs in Coq."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "80c4185d5311841cbbcbb9f1d3555b61081ca5d8",
+    "externalIds": {
+     "DBLP": "conf/icml/BansalLRSW19",
+     "MAG": "2946011656",
+     "CorpusId": 174800388
+    },
+    "title": "HOList: An Environment for Machine Learning of Higher Order Logic Theorem Proving",
+    "venue": "International Conference on Machine Learning",
+    "year": 2019,
+    "citationCount": 152,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2437360",
+      "name": "Kshitij Bansal"
+     },
+     {
+      "authorId": "34947549",
+      "name": "Sarah M. Loos"
+     },
+     {
+      "authorId": "1800714",
+      "name": "M. Rabe"
+     },
+     {
+      "authorId": "2574060",
+      "name": "C. Szegedy"
+     },
+     {
+      "authorId": "134770137",
+      "name": "Stewart Wilcox"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a596f03145285cd05a6ca57a4e25418b23b24976",
+    "externalIds": {
+     "MAG": "2946559657",
+     "DBLP": "conf/icml/YangD19",
+     "ArXiv": "1905.09381",
+     "CorpusId": 162184110
+    },
+    "title": "Learning to Prove Theorems via Interacting with Proof Assistants",
+    "venue": "International Conference on Machine Learning",
+    "year": 2019,
+    "citationCount": 199,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1905.09381, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "34284131",
+      "name": "Kaiyu Yang"
+     },
+     {
+      "authorId": "153302678",
+      "name": "Jia Deng"
+     }
+    ],
+    "abstract": "Humans prove theorems by relying on substantial high-level reasoning and problem-specific insights. Proof assistants offer a formalism that resembles human mathematical reasoning, representing theorems in higher-order logic and proofs as high-level tactics. However, human experts have to construct proofs manually by entering tactics into the proof assistant. In this paper, we study the problem of using machine learning to automate the interaction with proof assistants. We construct CoqGym, a large-scale dataset and learning environment containing 71K human-written proofs from 123 projects developed with the Coq proof assistant. We develop ASTactic, a deep learning-based model that generates tactics as programs in the form of abstract syntax trees (ASTs). Experiments show that ASTactic trained on CoqGym can generate effective tactics and can be used to prove new theorems not previously provable by automated methods. Code is available at this https URL."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8d362093666ebe96c2da8388acb70e1bbe4d686c",
+    "externalIds": {
+     "MAG": "2952799762",
+     "DBLP": "journals/corr/abs-1811-05879",
+     "ArXiv": "1811.05879",
+     "DOI": "10.1109/ISPRAS.2018.00012",
+     "CorpusId": 53306078
+    },
+    "title": "Lemma Functions for Frama-C: C Programs as Proofs",
+    "venue": "2018 Ivannikov Ispras Open Conference (ISPRAS)",
+    "year": 2018,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1811.05879, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2296929147",
+      "name": "G. Volkov"
+     },
+     {
+      "authorId": "2766858",
+      "name": "M. Mandrykin"
+     },
+     {
+      "authorId": "2060764535",
+      "name": "D. Efremov"
+     }
+    ],
+    "abstract": "This paper describes the development of an auto-active verification technique in the Frama-C framework. We outline the lemma functions method and present the corresponding ACSL extension, its implementation in Frama-C, and evaluation on a set of string-manipulating functions from the Linux kernel. We illustrate the benefits our approach can bring concerning the effort required to prove lemmas, compared to the approach based on interactive provers such as Coq. Current limitations of the method and its implementation are discussed."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7b7cb9653914d151dc357a4e1c43defd395aeb69",
+    "externalIds": {
+     "MAG": "2892350831",
+     "DBLP": "conf/isola/EfremovMK18",
+     "ArXiv": "1809.00626",
+     "DOI": "10.1007/978-3-030-03421-4_15",
+     "CorpusId": 52157996
+    },
+    "title": "Deductive Verification of Unmodified Linux Kernel Library Functions",
+    "venue": "Leveraging Applications of Formal Methods",
+    "year": 2018,
+    "citationCount": 28,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/1809.00626",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1809.00626, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2060764535",
+      "name": "D. Efremov"
+     },
+     {
+      "authorId": "2766858",
+      "name": "M. Mandrykin"
+     },
+     {
+      "authorId": "1704687",
+      "name": "A. Khoroshilov"
+     }
+    ],
+    "abstract": "This paper presents results from the development and evaluation of a deductive verification benchmark consisting of 26 unmodified Linux kernel library functions implementing conventional memory and string operations. The formal contract of the functions was extracted from their source code and was represented in the form of preconditions and postconditions. The correctness of 23 functions was completely proved using AstraVer toolset, although success for 11 functions was achieved using 2 new specification language constructs. Another 2 functions were proved after a minor modification of their source code, while the final one cannot be completely proved using the existing memory model. The benchmark can be used for the testing and evaluation of deductive verification tools and as a starting point for verifying other parts of the Linux kernel."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2bd53f62ed2fcde3425e521d24a41750de2a4176",
+    "externalIds": {
+     "PubMedCentral": "6044314",
+     "DBLP": "journals/jar/CzajkaK18",
+     "MAG": "2792493843",
+     "DOI": "10.1007/s10817-018-9458-4",
+     "CorpusId": 11060917,
+     "PubMed": "30069074"
+    },
+    "title": "Hammer for Coq: Automation for Dependent Type Theory",
+    "venue": "Journal of automated reasoning",
+    "year": 2018,
+    "citationCount": 180,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007/s10817-018-9458-4.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC6044314, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": null,
+      "name": "Łukasz Czajka"
+     },
+     {
+      "authorId": "1784106",
+      "name": "C. Kaliszyk"
+     }
+    ],
+    "abstract": "Hammers provide most powerful general purpose automation for proof assistants based on HOL and set theory today. Despite the gaining popularity of the more advanced versions of type theory, such as those based on the Calculus of Inductive Constructions, the construction of hammers for such foundations has been hindered so far by the lack of translation and reconstruction components. In this paper, we present an architecture of a full hammer for dependent type theory together with its implementation for the Coq proof assistant. A key component of the hammer is a proposed translation from the Calculus of Inductive Constructions, with certain extensions introduced by Coq, to untyped first-order logic. The translation is “sufficiently” sound and complete to be of practical use for automated theorem provers. We also introduce a proof reconstruction mechanism based on an eauto-type algorithm combined with limited rewriting, congruence closure and some forward reasoning. The algorithm is able to re-prove in the Coq logic most of the theorems established by the ATPs. Together with machine-learning based selection of relevant premises this constitutes a full hammer system. The performance of the whole procedure is evaluated in a bootstrapping scenario emulating the development of the Coq standard library. For each theorem in the library only the previous theorems and proofs can be used. We show that 40.8% of the theorems can be proved in a push-button mode in about 40 s of real time on a 8-CPU system."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f8909e8b359c72bc0e3257dadcc48a8787bca74b",
+    "externalIds": {
+     "ArXiv": "1606.04442",
+     "MAG": "2951157032",
+     "DBLP": "journals/corr/AlemiCISU16",
+     "CorpusId": 8242113
+    },
+    "title": "DeepMath - Deep Sequence Models for Premise Selection",
+    "venue": "Neural Information Processing Systems",
+    "year": 2016,
+    "citationCount": 271,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1606.04442, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2060655766",
+      "name": "Geoffrey Irving"
+     },
+     {
+      "authorId": "2574060",
+      "name": "C. Szegedy"
+     },
+     {
+      "authorId": "122113652",
+      "name": "Alexander A. Alemi"
+     },
+     {
+      "authorId": "2353862",
+      "name": "N. Eén"
+     },
+     {
+      "authorId": "1565641737",
+      "name": "François Chollet"
+     },
+     {
+      "authorId": "2087993",
+      "name": "J. Urban"
+     }
+    ],
+    "abstract": "We study the effectiveness of neural sequence models for premise selection in automated theorem proving, one of the main bottlenecks in the formalization of mathematics. We propose a two stage approach for this task that yields good results for the premise selection task on the Mizar corpus while avoiding the hand-engineered features of existing state-of-the-art models. To our knowledge, this is the first time deep learning has been applied to theorem proving on a large scale."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8e1a1c40583c6bfc3bac922eee3dbddbf71367e5",
+    "externalIds": {
+     "MAG": "2288285441",
+     "CorpusId": 9600350
+    },
+    "title": "CompCert - A Formally Verified Optimizing Compiler",
+    "venue": "",
+    "year": 2016,
+    "citationCount": 153,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "49392754",
+      "name": "Xavier Leroy"
+     },
+     {
+      "authorId": "1780383",
+      "name": "Sandrine Blazy"
+     },
+     {
+      "authorId": "1699957",
+      "name": "Daniel Kästner"
+     },
+     {
+      "authorId": "3223092",
+      "name": "Bernhard Schommer"
+     },
+     {
+      "authorId": "16967421",
+      "name": "Markus Pister"
+     },
+     {
+      "authorId": "144071450",
+      "name": "C. Ferdinand"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4f48d20824b18e1cf151eabe0128a79e4cf47bb8",
+    "externalIds": {
+     "MAG": "2185676247",
+     "DBLP": "conf/popl/0001NMR16",
+     "DOI": "10.1145/2837614.2837664",
+     "CorpusId": 14381223
+    },
+    "title": "Learning invariants using decision trees and implication counterexamples",
+    "venue": "ACM-SIGACT Symposium on Principles of Programming Languages",
+    "year": 2016,
+    "citationCount": 236,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/2914770.2837664",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2837614.2837664?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2837614.2837664, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1802463",
+      "name": "P. Garg"
+     },
+     {
+      "authorId": "1779795",
+      "name": "D. Neider"
+     },
+     {
+      "authorId": "145104529",
+      "name": "P. Madhusudan"
+     },
+     {
+      "authorId": "144590225",
+      "name": "Dan Roth"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2471f083ae362e3a40907a7b841b457024c9a644",
+    "externalIds": {
+     "DBLP": "journals/fac/KirchnerKPSY15",
+     "MAG": "1993255342",
+     "DOI": "10.1007/s00165-014-0326-7",
+     "CorpusId": 692666
+    },
+    "title": "Frama-C: A software analysis perspective",
+    "venue": "Formal Aspects of Computing",
+    "year": 2015,
+    "citationCount": 610,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1007/s00165-014-0326-7",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s00165-014-0326-7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s00165-014-0326-7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "48489571",
+      "name": "F. Kirchner"
+     },
+     {
+      "authorId": "2066088",
+      "name": "N. Kosmatov"
+     },
+     {
+      "authorId": "2107542",
+      "name": "Virgile Prevosto"
+     },
+     {
+      "authorId": "1711106",
+      "name": "Julien Signoles"
+     },
+     {
+      "authorId": "2192101",
+      "name": "Boris Yakobowski"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6c725d2a7e88515c5f7c877936f90b0184c4fe8f",
+    "externalIds": {
+     "DBLP": "conf/lpar/Leino10",
+     "MAG": "2130427425",
+     "DOI": "10.1007/978-3-642-17511-4_20",
+     "CorpusId": 8576464
+    },
+    "title": "Dafny: An Automatic Program Verifier for Functional Correctness",
+    "venue": "Logic Programming and Automated Reasoning",
+    "year": 2010,
+    "citationCount": 1330,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-642-17511-4_20?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-642-17511-4_20, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2242015818",
+      "name": "K. R. M. Leino"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "587815d5dabffa750d20f10caf6a503db3c2c8f9",
+    "externalIds": {
+     "MAG": "2138474070",
+     "DBLP": "conf/popl/MalechaMSW10",
+     "DOI": "10.1145/1706299.1706329",
+     "CorpusId": 9186910
+    },
+    "title": "Toward a verified relational database management system",
+    "venue": "ACM-SIGACT Symposium on Principles of Programming Languages",
+    "year": 2010,
+    "citationCount": 112,
+    "openAccessPdf": {
+     "url": "https://dash.harvard.edu/bitstream/1/11318529/2/popl10.pdf",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1706299.1706329?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1706299.1706329, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3282408",
+      "name": "G. Malecha"
+     },
+     {
+      "authorId": "69857271",
+      "name": "Greg Morrisett"
+     },
+     {
+      "authorId": "2100468",
+      "name": "Avraham Shinnar"
+     },
+     {
+      "authorId": "3153223",
+      "name": "Ryan Wisnesky"
+     }
+    ],
+    "abstract": "We report on our experience implementing a lightweight, fully verified relational database management system (RDBMS). The functional specification of RDBMS behavior, RDBMS implementation, and proof that the implementation meets the specification are all written and verified in Coq. Our contributions include: (1) a complete specification of the relational algebra in Coq; (2) an efficient realization of that model (B+ trees) implemented with the Ynot extension to Coq; and (3) a set of simple query optimizations proven to respect both semantics and run-time cost. In addition to describing the design and implementation of these artifacts, we highlight the challenges we encountered formalizing them, including the choice of representation for finite relations of typed tuples and the challenges of reasoning about data structures with complex sharing. Our experience shows that though many challenges remain, building fully-verified systems software in Coq is within reach."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4872ad145e4550857ebc5953f79788e7a8126c3c",
+    "externalIds": {
+     "DBLP": "conf/sosp/KleinEHACDEEKNSTW09",
+     "MAG": "2136310957",
+     "DOI": "10.1145/1629575.1629596",
+     "CorpusId": 3157126
+    },
+    "title": "seL4: formal verification of an OS kernel",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2009,
+    "citationCount": 2048,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1629575.1629596?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1629575.1629596, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1680559",
+      "name": "Gerwin Klein"
+     },
+     {
+      "authorId": "1712212",
+      "name": "Kevin Elphinstone"
+     },
+     {
+      "authorId": "1743811",
+      "name": "Gernot Heiser"
+     },
+     {
+      "authorId": "2046868",
+      "name": "June Andronick"
+     },
+     {
+      "authorId": "1741872",
+      "name": "David A. Cock"
+     },
+     {
+      "authorId": "1712383",
+      "name": "Philip Derrin"
+     },
+     {
+      "authorId": "3348642",
+      "name": "D. Elkaduwe"
+     },
+     {
+      "authorId": "145236761",
+      "name": "K. Engelhardt"
+     },
+     {
+      "authorId": "3101407",
+      "name": "Rafal Kolanski"
+     },
+     {
+      "authorId": "1700277",
+      "name": "Michael Norrish"
+     },
+     {
+      "authorId": "145195327",
+      "name": "Thomas Sewell"
+     },
+     {
+      "authorId": "1707881",
+      "name": "Harvey Tuch"
+     },
+     {
+      "authorId": "3357697",
+      "name": "Simon Winwood"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "8a8a3a3915b91936910a0c55418fabe12a831e5e",
+    "externalIds": {
+     "DBLP": "conf/cav/GeM09",
+     "MAG": "1536511644",
+     "DOI": "10.1007/978-3-642-02658-4_25",
+     "CorpusId": 11426203
+    },
+    "title": "Complete Instantiation for Quantified Formulas in Satisfiabiliby Modulo Theories",
+    "venue": "International Conference on Computer Aided Verification",
+    "year": 2009,
+    "citationCount": 279,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-642-02658-4_25?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-642-02658-4_25, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2253202",
+      "name": "Yeting Ge"
+     },
+     {
+      "authorId": "1492161670",
+      "name": "L. D. de Moura"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3960dda299e0f8615a7db675b8e6905b375ecf8a",
+    "externalIds": {
+     "DBLP": "conf/tacas/MouraB08",
+     "MAG": "1480909796",
+     "DOI": "10.1007/978-3-540-78800-3_24",
+     "CorpusId": 15912959
+    },
+    "title": "Z3: An Efficient SMT Solver",
+    "venue": "International Conference on Tools and Algorithms for Construction and Analysis of Systems",
+    "year": 2008,
+    "citationCount": 9147,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007%2F978-3-540-78800-3_24.pdf",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-78800-3_24?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-78800-3_24, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1492161670",
+      "name": "L. D. de Moura"
+     },
+     {
+      "authorId": "3714351",
+      "name": "Nikolaj S. Bjørner"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "929c485bcba7dc030d107aa5771bdf3bc0550715",
+    "externalIds": {
+     "DBLP": "conf/cav/FilliatreM07",
+     "MAG": "1532097571",
+     "DOI": "10.1007/978-3-540-73368-3_21",
+     "CorpusId": 16410573
+    },
+    "title": "The Why/Krakatoa/Caduceus Platform for Deductive Program Verification",
+    "venue": "International Conference on Computer Aided Verification",
+    "year": 2007,
+    "citationCount": 424,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007%2F978-3-540-73368-3_21.pdf",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-73368-3_21?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-73368-3_21, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1801659",
+      "name": "J. Filliâtre"
+     },
+     {
+      "authorId": "35013653",
+      "name": "C. Marché"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c82d73ae44654f4964520ba6eebe9ab0a223d515",
+    "externalIds": {
+     "MAG": "1868334863",
+     "DBLP": "conf/rta/NieuwenhuisORR07",
+     "DOI": "10.1007/978-3-540-73449-9_2",
+     "CorpusId": 13999518
+    },
+    "title": "Challenges in Satisfiability Modulo Theories",
+    "venue": "International Conference on Rewriting Techniques and Applications",
+    "year": 2007,
+    "citationCount": 35,
+    "openAccessPdf": {
+     "url": "http://www.lsi.upc.edu/~erodri/webpage/papers/rta07.pdf",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-73449-9_2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-73449-9_2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1799613",
+      "name": "R. Nieuwenhuis"
+     },
+     {
+      "authorId": "145289250",
+      "name": "Albert Oliveras"
+     },
+     {
+      "authorId": "1403157666",
+      "name": "Enric Rodríguez-carbonell"
+     },
+     {
+      "authorId": "144763741",
+      "name": "Albert Rubio"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "de8c88409df1c51f2e0366379652e946fd9416f8",
+    "externalIds": {
+     "MAG": "2150802640",
+     "DBLP": "journals/dt/JonesOSAM01",
+     "DOI": "10.1109/54.936245",
+     "CorpusId": 16718437
+    },
+    "title": "Practical Formal Verification in Microprocessor Design",
+    "venue": "IEEE Design & Test of Computers",
+    "year": 2001,
+    "citationCount": 60,
+    "openAccessPdf": {
+     "url": "https://ora.ox.ac.uk/objects/uuid:c49b364a-8fe1-411e-8cad-930e3ab1a33a/files/m406014dfdba078896f8df5040bae596e",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/54.936245?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/54.936245, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "115075591",
+      "name": "Robert B. Jones"
+     },
+     {
+      "authorId": "1403204433",
+      "name": "J. O'Leary"
+     },
+     {
+      "authorId": "1783019",
+      "name": "C. Seger"
+     },
+     {
+      "authorId": "2504420",
+      "name": "M. Aagaard"
+     },
+     {
+      "authorId": "35119090",
+      "name": "T. Melham"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e710eb5f1c1f4af3875c697c98106e1e5f591cd5",
+    "externalIds": {
+     "DBLP": "journals/dt/KrishnamurthyAMA01",
+     "MAG": "2000498093",
+     "DOI": "10.1109/54.936246",
+     "CorpusId": 36766928
+    },
+    "title": "Design and Development Paradigm for Industrial Formal Verification CAD Tools",
+    "venue": "IEEE Design & Test of Computers",
+    "year": 2001,
+    "citationCount": 16,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/54.936246?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/54.936246, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "39497683",
+      "name": "N. Krishnamurthy"
+     },
+     {
+      "authorId": "1684479",
+      "name": "M. Abadir"
+     },
+     {
+      "authorId": "2111201736",
+      "name": "Andrew K. Martin"
+     },
+     {
+      "authorId": "1707643",
+      "name": "J. Abraham"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7ee54cd7419f1f90912508fdbdc37fdd47dc0947",
+    "externalIds": {
+     "MAG": "1586167239",
+     "CorpusId": 117282451
+    },
+    "title": "Isabelle: A Generic Theorem Prover",
+    "venue": "",
+    "year": 1994,
+    "citationCount": 1442,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "1757902",
+      "name": "Lawrence Charles Paulson"
+     },
+     {
+      "authorId": "1679991",
+      "name": "T. Nipkow"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "The Coq Development",
+    "venue": "The",
+    "year": 2026,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Google DeepMind",
+    "venue": "deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/",
+    "year": 2026,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "115626037012099a743a7af698ade890e47d706d",
+    "externalIds": {
+     "DBLP": "conf/tacas/BeyerS25",
+     "DOI": "10.1007/978-3-031-90660-2_9",
+     "CorpusId": 277502676
+    },
+    "title": "Improvements in Software Verification and Witness Validation: SV-COMP 2025",
+    "venue": "International Conference on Tools and Algorithms for Construction and Analysis of Systems",
+    "year": 2025,
+    "citationCount": 56,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007/978-3-031-90660-2_9.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-031-90660-2_9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-031-90660-2_9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2296605938",
+      "name": "Dirk Beyer"
+     },
+     {
+      "authorId": "2249295313",
+      "name": "J. Strejček"
+     }
+    ],
+    "abstract": ". The 14th edition of the Competition on Software Verification (SV-COMP 2025) evaluated 62 verification tools and 18 witness validation tools, making it the largest comparison of its kind so far. Out of these, 35 verification and 13 validation tools participated with an active support of teams led by 33 different representatives from 12 countries. The verification track of the competition was executed on a benchmark set of 33 353 verification tasks with C programs and 6 different specifications (reachability, memory safety, memory cleanup, overflows, termination, and data races) and 674 verification tasks with Java programs checked for assertion validity. Additionally, we considered 673 verification tasks with Java programs checked for runtime exceptions as a demo category. The validation track analyzed the witnesses generated in the verification track and newly also 103 handcrafted witnesses. To handle the increasing complexity of the competition, the organization committee has been established."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Proof Tree Visualization for Proof General",
+    "venue": "askra",
+    "year": 2025,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4fcd49afa8d0a960c6d07aa4e7a37956f5307a8a",
+    "externalIds": {
+     "DBLP": "conf/ndss/MengMBR24",
+     "DOI": "10.14722/ndss.2024.24556",
+     "CorpusId": 265296188
+    },
+    "title": "Large Language Model guided Protocol Fuzzing",
+    "venue": "Network and Distributed System Security Symposium",
+    "year": 2024,
+    "citationCount": 372,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.14722/ndss.2024.24556",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.14722/ndss.2024.24556?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.14722/ndss.2024.24556, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "13582702",
+      "name": "Rui-Jie Meng"
+     },
+     {
+      "authorId": "2223115672",
+      "name": "Martin Mirchev"
+     },
+     {
+      "authorId": "34775038",
+      "name": "Marcel Böhme"
+     },
+     {
+      "authorId": "97501532",
+      "name": "Abhik Roychoudhury"
+     }
+    ],
+    "abstract": "—How to find security flaws in a protocol implementation without a machine-readable specification of the protocol? Facing the internet, protocol implementations are particularly security-critical software systems where inputs must adhere to a specific structure and order that is often informally specified in hundreds of pages in natural language (RFC). Without some machine-readable version of that protocol, it is difficult to automatically generate valid test inputs for its implementation that follow the required structure and order. It is possible to partially alleviate this challenge using mutational fuzzing on a set of recorded message sequences as seed inputs. However, the set of available seeds is often quite limited and will hardly cover the great diversity of protocol states and input structures. In this paper, we explore the opportunities of systematic interaction with pre-trained large language models (LLMs), which have ingested millions of pages of human-readable protocol specifications, to draw out machine-readable information about the protocol that can be used during protocol fuzzing. We use the knowledge of the LLMs about protocol message types for well-known protocols. We also checked the LLM’s capability in detecting “states” for stateful protocol implementations by generating sequences of messages and predicting response codes. Based on these observations, we have developed an LLM-guided protocol implementation fuzzing engine. Our protocol fuzzer C HAT AFL constructs grammars for each message type in a protocol, and then mutates messages or predicts the next messages in a message sequence via interactions with LLMs. Experiments on a wide range of real-world protocols from P RO F UZZ B ENCH show significant efficacy in state and code coverage. Our LLM-guided stateful fuzzer was compared with state-of-the-art fuzzers AFLN ET and NSF UZZ . C HAT AFL covers 47.60% and 42.69% more state transitions, 29.55% and 25.75% more"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2f08c47196cf52b14e954897d4e63c444cd6177a",
+    "externalIds": {
+     "DBLP": "conf/osdi/ChajedTTKZ22",
+     "CorpusId": 249335483
+    },
+    "title": "Verifying the DaisyNFS concurrent and crash-safe file system with sequential reasoning",
+    "venue": "USENIX Symposium on Operating Systems Design and Implementation",
+    "year": 2022,
+    "citationCount": 31,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "3089670",
+      "name": "Tej Chajed"
+     },
+     {
+      "authorId": "1778056",
+      "name": "Joseph Tassarotti"
+     },
+     {
+      "authorId": "84488576",
+      "name": "M. Theng"
+     },
+     {
+      "authorId": "1681493",
+      "name": "M. F. Kaashoek"
+     },
+     {
+      "authorId": "1789973",
+      "name": "N. Zeldovich"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3a5bf1b868c8b37c119c12ea4c00128369e23cf8",
+    "externalIds": {
+     "DBLP": "conf/tacas/BarbosaBBKLMMMN22",
+     "DOI": "10.1007/978-3-030-99524-9_24",
+     "CorpusId": 247857361
+    },
+    "title": "cvc5: A Versatile and Industrial-Strength SMT Solver",
+    "venue": "International Conference on Tools and Algorithms for Construction and Analysis of Systems",
+    "year": 2022,
+    "citationCount": 587,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007/978-3-030-99524-9_24.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-030-99524-9_24?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-030-99524-9_24, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "38574528",
+      "name": "Haniel Barbosa"
+     },
+     {
+      "authorId": "1680661",
+      "name": "Clark W. Barrett"
+     },
+     {
+      "authorId": "2030413",
+      "name": "Martin Brain"
+     },
+     {
+      "authorId": "3259082",
+      "name": "Gereon Kremer"
+     },
+     {
+      "authorId": "1830447700",
+      "name": "Hanna Lachnitt"
+     },
+     {
+      "authorId": "65941694",
+      "name": "Makai Mann"
+     },
+     {
+      "authorId": "2161008667",
+      "name": "Abdalrhman Mohamed"
+     },
+     {
+      "authorId": "2070576884",
+      "name": "Mudathir Mohamed"
+     },
+     {
+      "authorId": "1770461",
+      "name": "Aina Niemetz"
+     },
+     {
+      "authorId": "1940040",
+      "name": "Andres Nötzli"
+     },
+     {
+      "authorId": "40211303",
+      "name": "Alex Ozdemir"
+     },
+     {
+      "authorId": "1775623",
+      "name": "M. Preiner"
+     },
+     {
+      "authorId": "2017837925",
+      "name": "Andrew Reynolds"
+     },
+     {
+      "authorId": "2053802215",
+      "name": "Ying Sheng"
+     },
+     {
+      "authorId": "35116359",
+      "name": "Cesare Tinelli"
+     },
+     {
+      "authorId": "48099192",
+      "name": "Yoni Zohar"
+     }
+    ],
+    "abstract": ". cvc5 is the latest SMT solver in the cooperating validity checker series and builds on the successful code base of CVC4. This paper serves as a comprehensive system description of cvc5 ’s architectural design and highlights the major features and components introduced since CVC4 1.8. We evaluate cvc5 ’s performance on all benchmarks in SMT-LIB and provide a comparison against CVC4 and Z3"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c4c0d6ffd70081d143b32be53b06fec1259b3ad8",
+    "externalIds": {
+     "DBLP": "conf/cade/Moura021",
+     "DOI": "10.1007/978-3-030-79876-5_37",
+     "CorpusId": 235800962
+    },
+    "title": "The Lean 4 Theorem Prover and Programming Language",
+    "venue": "CADE",
+    "year": 2021,
+    "citationCount": 1081,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007/978-3-030-79876-5_37.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-030-79876-5_37?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-030-79876-5_37, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1492161670",
+      "name": "L. D. de Moura"
+     },
+     {
+      "authorId": "2069217724",
+      "name": "S. Ullrich"
+     }
+    ],
+    "abstract": "Lean 4 is a reimplementation of the Lean interactive theorem prover (ITP) in Lean itself. It addresses many shortcomings of the previous versions and contains many new features. Lean 4 is fully extensible: users can modify and extend the parser, elaborator, tactics, decision procedures, pretty printer, and code generator. The new system has a hygienic macro system custom-built for ITPs. It contains a new typeclass resolution procedure based on tabled resolution, addressing significant performance problems reported by the growing user base. Lean 4 is also an efficient functional programming language based on a novel programming paradigm called functional but in-place. Efficient code generation is crucial for Lean users because many write custom proof automation procedures in Lean itself."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b56fcbc32adcbe19caec31aaaf0fe045db5ad2b3",
+    "externalIds": {
+     "MAG": "2891160484",
+     "DBLP": "conf/nips/SiDRNS18",
+     "CorpusId": 53319040
+    },
+    "title": "Learning Loop Invariants for Program Verification",
+    "venue": "Neural Information Processing Systems",
+    "year": 2018,
+    "citationCount": 163,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2457284",
+      "name": "X. Si"
+     },
+     {
+      "authorId": "2791430",
+      "name": "Han-Jun Dai"
+     },
+     {
+      "authorId": "2780408",
+      "name": "M. Raghothaman"
+     },
+     {
+      "authorId": "145835621",
+      "name": "M. Naik"
+     },
+     {
+      "authorId": "1779453",
+      "name": "Le Song"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "BulletsAreGoodforYourCoqProofs",
+    "venue": "://prl.khoury.northeastern. edu/blog/2017/02/21/bullets-are-good-for-your-coq-proofs/",
+    "year": 2017,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5808d216164a216bb1c94f184920ace13017abc6",
+    "externalIds": {
+     "CorpusId": 629751
+    },
+    "title": "Viper A Verification Infrastructure for Permission-Based Reasoning",
+    "venue": "",
+    "year": 2014,
+    "citationCount": 405,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2285254870",
+      "name": "Uri Juhasz"
+     },
+     {
+      "authorId": "3322085",
+      "name": "Ioannis T. Kassios"
+     },
+     {
+      "authorId": "49569849",
+      "name": "P. Müller"
+     },
+     {
+      "authorId": "34731212",
+      "name": "Milos Novacek"
+     },
+     {
+      "authorId": "2388338",
+      "name": "M. Schwerhoff"
+     },
+     {
+      "authorId": "1902426",
+      "name": "Alexander J. Summers"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "eb1179c1a8514fee677d9f23ab112367adef6321",
+    "externalIds": {
+     "MAG": "17794318",
+     "CorpusId": 59695435
+    },
+    "title": "The coq proof assistant reference manual",
+    "venue": "",
+    "year": 2000,
+    "citationCount": 1219,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "1741947",
+      "name": "G. Huet"
+     },
+     {
+      "authorId": "1398787802",
+      "name": "Christine Paulin-Mohring"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2024. QED-Cartographer: Automating formal verification using reward-free Reinforcement Learning",
+    "venue": "2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE)",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b02a41cbe5cf00086d4570e5737dfd72a59449f7",
+    "externalIds": {
+     "CorpusId": 1796034
+    },
+    "title": "This Paper Is Included in the Proceedings of the 12th Usenix Symposium on Operating Systems Design and Implementation (osdi '16). Certikos: an Extensible Architecture for Building Certified Concurrent Os Kernels Certikos: an Extensible Architecture for Building Certified Concurrent Os Kernels",
+    "venue": "",
+    "year": null,
+    "citationCount": 374,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "3409635",
+      "name": "Rong-Hui Gu"
+     },
+     {
+      "authorId": "144656147",
+      "name": "Zhong Shao"
+     },
+     {
+      "authorId": "2149051019",
+      "name": "Hao Chen"
+     },
+     {
+      "authorId": "2399172923",
+      "name": "Xiongnan"
+     },
+     {
+      "authorId": "2400355010",
+      "name": "Newman Wu"
+     },
+     {
+      "authorId": "2271623491",
+      "name": "Jieung Kim"
+     },
+     {
+      "authorId": "2272749",
+      "name": "Vilhelm Sjöberg"
+     },
+     {
+      "authorId": "2363994426",
+      "name": "David Costanzo"
+     },
+     {
+      "authorId": "3409635",
+      "name": "Rong-Hui Gu"
+     },
+     {
+      "authorId": "2400068701",
+      "name": "Shao Zhong"
+     },
+     {
+      "authorId": "1727203",
+      "name": "Chen Hao"
+     },
+     {
+      "authorId": "2399172926",
+      "name": "Newman Xiongnan"
+     },
+     {
+      "authorId": "2391799459",
+      "name": "Jie Wu"
+     },
+     {
+      "authorId": "2399175486",
+      "name": "V. Kim"
+     },
+     {
+      "authorId": "2479971984",
+      "name": "D. Sjöberg"
+     },
+     {
+      "authorId": "2081257078",
+      "name": "Costanzo"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2026. Evolved Value Analysis (Eva) Plug-in in",
+    "venue": "Frama-C",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2026. ARuleCon: Agentic Security Rule Conversion",
+    "venue": "arXiv",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2025. SpecGen: Automated Generation of Formal Program Specifications via Large Language Models",
+    "venue": "Proceedings of IEEE/ACM 47th International Conference on Software Engineering",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2026. Runtime Error (RTE) Plug-in",
+    "venue": "Frama-C",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Agentic Verification of Software Systems",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2025. Search Comand in Rocq Documentation",
+    "venue": "rocq-prover.org",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2024. AIGeneratedCodeinGoogle",
+    "venue": "//www.311institute.com/google-ceo-says-25-of-all-new-google-code-is-ai-generated/",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2026. Weakest Precondition (WP) Plug-in in",
+    "venue": "Frama-C",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

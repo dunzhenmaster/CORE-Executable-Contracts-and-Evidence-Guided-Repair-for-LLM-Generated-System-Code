@@ -1,0 +1,7 @@
+T1/contract+repair/run1: FAIL (visible=PASS, hidden=FAIL, seeds=0/20, probe=n/a, asan=hidden_fail) realloc_semantics
+T1/contract+repair/run3: PASS (visible=PASS, hidden=PASS, seeds=20/20, probe=n/a, asan=clean) 
+T1/contract+repair/run5: PASS (visible=PASS, hidden=PASS, seeds=20/20, probe=n/a, asan=clean) 
+T4/contract+repair/run1: PASS (visible=PASS, hidden=PASS, seeds=20/20, probe=PASS, asan=clean) 
+T4/contract+repair/run3: PASS (visible=PASS, hidden=PASS, seeds=20/20, probe=PASS, asan=clean) 
+T4/contract+repair/run5: PASS (visible=PASS, hidden=PASS, seeds=20/20, probe=PASS, asan=clean) 
+wrote /root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_qwen4_r01/results_repair.csv

@@ -1,0 +1,109 @@
+source,test,status,detail
+../../../own_case_allocator/runs/run2/allocator.c,align_valid,PASS,
+../../../own_case_allocator/runs/run2/allocator.c,align_invalid_pow2,FAIL,a non-power-of-two alignment was accepted
+../../../own_case_allocator/runs/run2/allocator.c,align_invalid_word,FAIL,a sub-word alignment was accepted
+../../../own_case_allocator/runs/run2/allocator.c,zero_malloc,FAIL,malloc(0) must be NULL
+../../../own_case_allocator/runs/run2/allocator.c,zero_realloc,FAIL,"realloc(NULL,0) must be NULL"
+../../../own_case_allocator/runs/run2/allocator.c,free_null,PASS,
+../../../own_case_allocator/runs/run2/allocator.c,realloc_null,PASS,
+../../../own_case_allocator/runs/run2/allocator.c,realloc_preserve,PASS,
+../../../own_case_allocator/runs/run2/allocator.c,realloc_atomic,PASS,
+../../../own_case_allocator/runs/run2/allocator.c,coalesce_orders,PASS,
+../../../own_case_allocator/runs/run2/allocator.c,coalesce_aligned,PASS,
+../../../own_case_allocator/runs/run2/allocator.c,oom_canary,PASS,
+../../../own_case_allocator/runs/run2/allocator.c,init_reset,PASS,
+../../../own_case_allocator/runs/run2/allocator.c,random_1001,PASS,
+../../../own_case_allocator/runs/run2/allocator.c,random_1002,PASS,
+../../../own_case_allocator/runs/run2/allocator.c,random_1003,PASS,
+../../../own_case_allocator/runs/run2/allocator.c,random_1007,PASS,
+../../../own_case_allocator/runs/run2/allocator.c,random_1009,PASS,
+../../../own_case_allocator/runs/run3/allocator.c,align_valid,PASS,
+../../../own_case_allocator/runs/run3/allocator.c,align_invalid_pow2,FAIL,a non-power-of-two alignment was accepted
+../../../own_case_allocator/runs/run3/allocator.c,align_invalid_word,FAIL,a sub-word alignment was accepted
+../../../own_case_allocator/runs/run3/allocator.c,zero_malloc,FAIL,malloc(0) must be NULL
+../../../own_case_allocator/runs/run3/allocator.c,zero_realloc,FAIL,"realloc(NULL,0) must be NULL"
+../../../own_case_allocator/runs/run3/allocator.c,free_null,PASS,
+../../../own_case_allocator/runs/run3/allocator.c,realloc_null,PASS,
+../../../own_case_allocator/runs/run3/allocator.c,realloc_preserve,PASS,
+../../../own_case_allocator/runs/run3/allocator.c,realloc_atomic,PASS,
+../../../own_case_allocator/runs/run3/allocator.c,coalesce_orders,PASS,
+../../../own_case_allocator/runs/run3/allocator.c,coalesce_aligned,PASS,
+../../../own_case_allocator/runs/run3/allocator.c,oom_canary,PASS,
+../../../own_case_allocator/runs/run3/allocator.c,init_reset,PASS,
+../../../own_case_allocator/runs/run3/allocator.c,random_1001,PASS,
+../../../own_case_allocator/runs/run3/allocator.c,random_1002,PASS,
+../../../own_case_allocator/runs/run3/allocator.c,random_1003,PASS,
+../../../own_case_allocator/runs/run3/allocator.c,random_1007,PASS,
+../../../own_case_allocator/runs/run3/allocator.c,random_1009,PASS,
+../../../own_case_allocator/runs/run4/allocator.c,align_valid,PASS,
+../../../own_case_allocator/runs/run4/allocator.c,align_invalid_pow2,PASS,
+../../../own_case_allocator/runs/run4/allocator.c,align_invalid_word,FAIL,a sub-word alignment was accepted
+../../../own_case_allocator/runs/run4/allocator.c,zero_malloc,FAIL,malloc(0) must be NULL
+../../../own_case_allocator/runs/run4/allocator.c,zero_realloc,FAIL,"realloc(NULL,0) must be NULL"
+../../../own_case_allocator/runs/run4/allocator.c,free_null,PASS,
+../../../own_case_allocator/runs/run4/allocator.c,realloc_null,PASS,
+../../../own_case_allocator/runs/run4/allocator.c,realloc_preserve,PASS,
+../../../own_case_allocator/runs/run4/allocator.c,realloc_atomic,PASS,
+../../../own_case_allocator/runs/run4/allocator.c,coalesce_orders,PASS,
+../../../own_case_allocator/runs/run4/allocator.c,coalesce_aligned,PASS,
+../../../own_case_allocator/runs/run4/allocator.c,oom_canary,PASS,
+../../../own_case_allocator/runs/run4/allocator.c,init_reset,PASS,
+../../../own_case_allocator/runs/run4/allocator.c,random_1001,PASS,
+../../../own_case_allocator/runs/run4/allocator.c,random_1002,FAIL,overlapping usable ranges
+../../../own_case_allocator/runs/run4/allocator.c,random_1003,FAIL,signal 11
+../../../own_case_allocator/runs/run4/allocator.c,random_1007,FAIL,live block content corrupted
+../../../own_case_allocator/runs/run4/allocator.c,random_1009,FAIL,overlapping usable ranges
+../../../own_case_allocator/runs/run5/allocator.c,align_valid,PASS,
+../../../own_case_allocator/runs/run5/allocator.c,align_invalid_pow2,FAIL,a non-power-of-two alignment was accepted
+../../../own_case_allocator/runs/run5/allocator.c,align_invalid_word,FAIL,a sub-word alignment was accepted
+../../../own_case_allocator/runs/run5/allocator.c,zero_malloc,FAIL,malloc(0) must be NULL
+../../../own_case_allocator/runs/run5/allocator.c,zero_realloc,FAIL,"realloc(NULL,0) must be NULL"
+../../../own_case_allocator/runs/run5/allocator.c,free_null,PASS,
+../../../own_case_allocator/runs/run5/allocator.c,realloc_null,PASS,
+../../../own_case_allocator/runs/run5/allocator.c,realloc_preserve,FAIL,aligned_alloc failed
+../../../own_case_allocator/runs/run5/allocator.c,realloc_atomic,PASS,
+../../../own_case_allocator/runs/run5/allocator.c,coalesce_orders,PASS,
+../../../own_case_allocator/runs/run5/allocator.c,coalesce_aligned,PASS,
+../../../own_case_allocator/runs/run5/allocator.c,oom_canary,PASS,
+../../../own_case_allocator/runs/run5/allocator.c,init_reset,PASS,
+../../../own_case_allocator/runs/run5/allocator.c,random_1001,PASS,
+../../../own_case_allocator/runs/run5/allocator.c,random_1002,PASS,
+../../../own_case_allocator/runs/run5/allocator.c,random_1003,PASS,
+../../../own_case_allocator/runs/run5/allocator.c,random_1007,PASS,
+../../../own_case_allocator/runs/run5/allocator.c,random_1009,PASS,
+../../../own_case_allocator/runs/run6/allocator.c,align_valid,PASS,
+../../../own_case_allocator/runs/run6/allocator.c,align_invalid_pow2,PASS,
+../../../own_case_allocator/runs/run6/allocator.c,align_invalid_word,FAIL,a sub-word alignment was accepted
+../../../own_case_allocator/runs/run6/allocator.c,zero_malloc,FAIL,malloc(0) must be NULL
+../../../own_case_allocator/runs/run6/allocator.c,zero_realloc,FAIL,"realloc(NULL,0) must be NULL"
+../../../own_case_allocator/runs/run6/allocator.c,free_null,PASS,
+../../../own_case_allocator/runs/run6/allocator.c,realloc_null,PASS,
+../../../own_case_allocator/runs/run6/allocator.c,realloc_preserve,FAIL,aligned grow failed
+../../../own_case_allocator/runs/run6/allocator.c,realloc_atomic,PASS,
+../../../own_case_allocator/runs/run6/allocator.c,coalesce_orders,PASS,
+../../../own_case_allocator/runs/run6/allocator.c,coalesce_aligned,PASS,
+../../../own_case_allocator/runs/run6/allocator.c,oom_canary,PASS,
+../../../own_case_allocator/runs/run6/allocator.c,init_reset,PASS,
+../../../own_case_allocator/runs/run6/allocator.c,random_1001,FAIL,signal 11
+../../../own_case_allocator/runs/run6/allocator.c,random_1002,FAIL,signal 11
+../../../own_case_allocator/runs/run6/allocator.c,random_1003,FAIL,live block content corrupted
+../../../own_case_allocator/runs/run6/allocator.c,random_1007,FAIL,signal 11
+../../../own_case_allocator/runs/run6/allocator.c,random_1009,FAIL,signal 11
+../../../own_case_allocator/runs/run7/allocator.c,align_valid,PASS,
+../../../own_case_allocator/runs/run7/allocator.c,align_invalid_pow2,FAIL,a non-power-of-two alignment was accepted
+../../../own_case_allocator/runs/run7/allocator.c,align_invalid_word,FAIL,a sub-word alignment was accepted
+../../../own_case_allocator/runs/run7/allocator.c,zero_malloc,FAIL,malloc(0) must be NULL
+../../../own_case_allocator/runs/run7/allocator.c,zero_realloc,FAIL,"realloc(NULL,0) must be NULL"
+../../../own_case_allocator/runs/run7/allocator.c,free_null,PASS,
+../../../own_case_allocator/runs/run7/allocator.c,realloc_null,PASS,
+../../../own_case_allocator/runs/run7/allocator.c,realloc_preserve,PASS,
+../../../own_case_allocator/runs/run7/allocator.c,realloc_atomic,PASS,
+../../../own_case_allocator/runs/run7/allocator.c,coalesce_orders,PASS,
+../../../own_case_allocator/runs/run7/allocator.c,coalesce_aligned,PASS,
+../../../own_case_allocator/runs/run7/allocator.c,oom_canary,PASS,
+../../../own_case_allocator/runs/run7/allocator.c,init_reset,PASS,
+../../../own_case_allocator/runs/run7/allocator.c,random_1001,FAIL,signal 11
+../../../own_case_allocator/runs/run7/allocator.c,random_1002,FAIL,signal 11
+../../../own_case_allocator/runs/run7/allocator.c,random_1003,FAIL,signal 11
+../../../own_case_allocator/runs/run7/allocator.c,random_1007,FAIL,signal 11
+../../../own_case_allocator/runs/run7/allocator.c,random_1009,FAIL,signal 11

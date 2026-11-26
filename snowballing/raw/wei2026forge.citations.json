@@ -1,0 +1,37 @@
+{
+ "offset": 0,
+ "data": [
+  {
+   "citingPaper": {
+    "paperId": "67a76a9b46398a0e50fbe89e72f29a92155d2250",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-09489",
+     "ArXiv": "2607.09489",
+     "DOI": "10.48550/arXiv.2607.09489",
+     "CorpusId": 290120994
+    },
+    "title": "Ceci n'est pas une pipe: AI systems as semantic abstractions",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.09489, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2292819",
+      "name": "J. Alglave"
+     },
+     {
+      "authorId": "1743057",
+      "name": "P. Cousot"
+     }
+    ],
+    "abstract": "An AI system's output is not the fact or world state it appears to describe, but rather an engineered representation. We propose a semantic framework to describe AI systems, to be able to examine the correctness of such representations. To do so, we distinguish what is justified by accepted domain knowledge, what reference sources say, and what the system can currently use. This allows us to give precise definitions to common failures: extrapolation, refuted or unsupported assertion, sources versus knowledge mismatch, stale or refuted source, added hypotheses, unsupported use... We hope our framework gives a useful vocabulary for specifying and checking AI systems whose outputs, citations, tool calls, and world-changing actions must be justified by reliable claims and explicit authority rather than apparent fluency."
+   }
+  }
+ ]
+}

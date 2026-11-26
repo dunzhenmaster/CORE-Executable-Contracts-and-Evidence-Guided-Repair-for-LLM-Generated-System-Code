@@ -1,0 +1,11 @@
+[PASS] basic_namespace
+[FAIL] path_and_error_codes: mkdir / accepted
+[PASS] unlink_while_open
+[PASS] handle_lifecycle
+[FAIL] data_semantics: zero-length NULL write rejected
+[PASS] accounting_and_atomicity
+[PASS] persistence_and_isolation
+[PASS] rename_open_identity
+[FAIL] rename_directories: file over dir accepted
+[FAIL] rename_atomicity_capacity: same-dir rename in full dir
+4 HIDDEN TEST(S) FAILED

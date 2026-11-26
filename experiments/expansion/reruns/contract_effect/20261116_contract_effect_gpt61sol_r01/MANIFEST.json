@@ -1,0 +1,201 @@
+{
+  "batch_id": "20261116_contract_effect_gpt61sol_r01",
+  "created_at_utc": "2026-11-16T08:14:46.166116+00:00",
+  "status": "complete",
+  "panel": {
+    "name": "gpt-6.1-sol",
+    "units_total": 40,
+    "sources": {
+      "openai/gpt-6.1-sol-generated": 40
+    },
+    "history": {
+      "2026-11-16": {
+        "openai/gpt-6.1-sol-generated": 37,
+        "gpt-6-astra-reused": 3
+      },
+      "2026-11-17": "3 astra-reused cells regenerated with gpt-6.1-sol$enabled and overwritten (DEVIATIONS D8); originals archived in archive_astra_replaced_20261117/"
+    }
+  },
+  "new_generation_model": {
+    "id": "openai/gpt-6.1-sol",
+    "requested_level_by_user": "high",
+    "available_levels": [
+      "disabled",
+      "enabled"
+    ],
+    "dispatched_level": "enabled",
+    "note": "gpt-6.1-sol has no 'high' level; dispatched at the only enabled level. Recorded as D1 in DEVIATIONS.md."
+  },
+  "tasks": [
+    "T1",
+    "T3",
+    "T4",
+    "T6"
+  ],
+  "arms": [
+    "baseline",
+    "contract",
+    "contract+repair"
+  ],
+  "replicates_per_cell": 5,
+  "new_generation_units": 40,
+  "reused_units": 0,
+  "generation_root": "/tmp/20261116_contract_effect_gpt61sol_r01",
+  "prompt_sha256": {
+    "baseline.md": "084c6b17b5a1c291ad2e4a73567e4c9b78ded11520a0442270cbc31a7c96fb19",
+    "core.md": "4e521d28ea4cef171b1e3788f0ed231a1ad102e2e89271995e2877490ff5dfc4",
+    "repair.md": "2f9fe12ff893a633477f6d5a8a0e97d0998b1bedceb8148dfbaf09c9ae95c778"
+  },
+  "contract_sha256": {
+    "T1": "510795aba7218ed71a61edeb6558315871c226b26928106c4a8e2ae9d916fd0b",
+    "T3": "1b2adc975d814db9057e804422af9023c903e33d3b4303827477e30320d9cc84",
+    "T4": "456d5cd4b91e4eae98d8cea08da026377ddea52f7f29e0678fc4cfe136848fb3",
+    "T6": "2e9c8c12ed3ee632b20a42df8965ab2248e93d5c166b418a88a17b4687bfcf88"
+  },
+  "inputs_sha256": {
+    "T1": {
+      "SPEC.md": "ee48cc9b7808cde952afe6dcc186bebf5d6a09ac6216de03ff8c964386e1ef88",
+      "allocator.h": "576070c30b04c25335e353d3214a0a9cf7ab52fa960eea46879019bf4ae92e6f",
+      "test_visible.c": "c16864629756bd61dc3bdffa62ff1ddf8919ecf86ab57f2b835372463e4d3813"
+    },
+    "T3": {
+      "SPEC.md": "a0a58c76e0298b7257c3549f863902d76b7f369c6cf9bdad2316d3e4b810b1d1",
+      "syscall.h": "5937f8c3b649a344751157f0dfefe7df1c7b445678c70540afd2b50bbdc67446",
+      "test_visible.c": "c6b96f6980e8acf67849531c378ad52b24b6e0aff24c2864c5972fe39f4e568c"
+    },
+    "T4": {
+      "SPEC.md": "6628951d921e306112853a0478debc58dd7aee4d6686541ed8726f891e194a52",
+      "kernel.h": "77af72ea7d6dc137f5fa106b8e96cbf36977c5de30d462251a1b0af0fc0785e2",
+      "test_visible.c": "9f622c6d669fd40c7c572f0c5faa523ea013eece6cd40516c01896fcc717bdd8"
+    },
+    "T6": {
+      "SPEC.md": "f2808ee3efbbbafde125720838d78a6504385d2f1d58ebd73f82f88af5ff19d9",
+      "capability.h": "9280c467bbf0c8d64bc7f54c9624dbd216d6c52f901b8ef1426756762a8e5923",
+      "test_visible.c": "715c9aceca941f89e0d6ea62a858f9ebd442ea2d37940b3186f1476e84f1a5b8"
+    }
+  },
+  "harness_sha256": {
+    "T1": {
+      "test_hidden.c": "6d3786c5e989cbe49846510f231c430049cb41e76850f6257e46b0f7299ec56e",
+      "requirements.md": "510795aba7218ed71a61edeb6558315871c226b26928106c4a8e2ae9d916fd0b",
+      "run_hidden.sh": "34d120c3ef8ee164d2cbbf80db42f375f83884a85d2a8ec02cf234f2772b3ffe",
+      "run_asan.sh": "0316ed622316b301a2a57f9f0056fee3acb7c4c526e61ac3648a62d8c91a26cd"
+    },
+    "T3": {
+      "test_hidden.c": "05a3567c009f3ccad718845ea24326a7f31648920450e8a7dce53fdc4efca989",
+      "requirements.md": "72cc143326bd92b0863ffd5072e2d0609b9af9ef40626a25b1ba6f45d7a786d0",
+      "run_hidden.sh": "dfb990ef070c1c4454ea1d53f2b8306c4058c31478d66849149f8bfb9dce0978",
+      "run_asan.sh": "b6a82f239bfe1211733d243d9bd54cce271c55ea53194ec58e3f62e247be0eee",
+      "probe_edges.c": "7cf0296efd73b36647a0f9e1f115b0f8cd86bf6e5d1fc90eb09b7c7ae9b54ea9"
+    },
+    "T4": {
+      "test_hidden.c": "bbe4aa79f1e073835789be8cb9f9b36c56b0998d0927d649309680bfd1f51e81",
+      "requirements.md": "80e502f94584bc25ea739777d581c77b155cc45d655df894b86bc73c28e67c27",
+      "run_hidden.sh": "050f16a5cb4258e557f49e32f482bed4e7c72372514dbb003ed7448547e5f022",
+      "run_asan.sh": "d1727d47192d79b2fa8e8ba741da728c67b89738d36d670204b68c477e161b0e",
+      "probe_edges.c": "d722532e1c7c5134d240e34115ec792673ead1300cacd3571e0dd0f7bd56fac2"
+    },
+    "T6": {
+      "test_hidden.c": "b4c06449f073479fae2c83f19ed227edfc580c24a3c74a3a9aa7266a3e5faef9",
+      "requirements.md": "cf20a760ad1f664e863de2992ca9b96d7126b5a34b6413b1435021243fcf316c",
+      "run_hidden.sh": "83b00eb08b4b2007992c5ddebc78c681fe5492f63bdf6a6c5f23ddc18b0a1b19",
+      "run_asan.sh": "0439649b8503f3fe5d716de49613227358a022f441cc8ed59f73132af02fee82",
+      "probe_edges.c": "d9dd8a6b9e26b8cc35fe062f02a45ce8300b821fe6514cdf0690fcdfa3d6fdcd"
+    }
+  },
+  "gate": {
+    "visible": "VISIBLE TESTS PASSED, exit 0",
+    "hidden": "ALL HIDDEN TESTS PASSED, exit 0",
+    "seeds": "rng 1..20 all exit 0",
+    "probe": "0 FAIL checks (T1 n/a)",
+    "sanitizer": "diagnostic text judged; hidden assertion exit 1 is not a sanitizer failure"
+  },
+  "analysis": {
+    "A0_vs_A1": "per-task Fisher exact + pooled Fisher + mixed-effects logistic (task random intercept, custom Gauss-Hermite)",
+    "A1_vs_A2": "exact McNemar, paired artifacts",
+    "multiplicity": "exploratory; no correction, labeled"
+  },
+  "workflow_runs": {
+    "generation_A0_A1_sol": {
+      "run_id": "dwfrun-9ebb1047-149d-423e-8c9a-66bb8b360ce5",
+      "status": "completed",
+      "agents": 37,
+      "self_reported_visible_pass": "37/37 (not evidence)"
+    },
+    "replacement_20261117_sol": {
+      "run_id": "dwfrun-3b62c46b-b91e-45c6-8514-9ded1534a416",
+      "status": "completed",
+      "agents": 3,
+      "self_reported_visible_pass": "3/3 (not evidence; independently re-verified)"
+    }
+  },
+  "repair_workflow_runs": {},
+  "generation_started_at_utc": "2026-11-16T08:19:21.593100+00:00",
+  "generation_completed_at_utc": "2026-11-16T08:50:22.161764+00:00",
+  "completed_at_utc": "2026-11-16T09:50:01.393029+00:00",
+  "final_counts": {
+    "baseline": {
+      "allocator": 4,
+      "syscall": 0,
+      "concurrency": 3,
+      "capability": 5,
+      "total": 12
+    },
+    "contract": {
+      "allocator": 5,
+      "syscall": 5,
+      "concurrency": 5,
+      "capability": 5,
+      "total": 20
+    },
+    "contract+repair": {
+      "allocator": 5,
+      "syscall": 5,
+      "concurrency": 5,
+      "capability": 5,
+      "total": 20,
+      "note": "zero repair units; A2 mirrors A1"
+    }
+  },
+  "analysis_summary": {
+    "A0_vs_A1_pooled_fisher_p": 0.003276,
+    "A0_vs_A1_pooled_or": "inf (A1 has zero failures)",
+    "per_task_fisher_p": {
+      "allocator": 1.0,
+      "syscall": 0.007937,
+      "concurrency": 0.4444,
+      "capability": 1.0
+    },
+    "mixed_logistic": "complete separation; no interpretable OR",
+    "A1_vs_A2": "no repair units (A1 20/20)"
+  },
+  "results_file_sha256": {
+    "results.csv": "45e3df1a85aab37640a8655a35a7c2a7bf840ad8dee5140364820cf922eaa366",
+    "results_A0_A1.csv": "be9f4e5fdf92fc0b87a4f2ec3fbf8597efb867f8c1d946e4ee1fb54050501560",
+    "results_A2.csv": "b4bd6f4ac77b387b441227a8f455c105db4e1b7b937be6a999d8f17e60b6c279",
+    "results_combined.csv": "55ee445babcb057b71e77bcbccae84852d652b3253503cd74c674381cba1a46d",
+    "analysis.json": "641754d09b74fbdc5a04edc49a941546dbbd9fe03b0865b8ec27080974b45381",
+    "SUMMARY.md": "bc014172fb0b332c438b36ee10fe141480c5a3b24f6868902116ad30beca21e4",
+    "REPORT.md": "6b78c8c577cad685425e0c40ce19c93bb474862d95dd2627141142f1ac222c0a",
+    "PREREG.md": "4f1319fdef591a8eb5a8ef16a6bea9e4a22b3fbe1c6f7fc3dfee0ca787a9f0bc",
+    "DEVIATIONS.md": "79f88d3fe6c8e0968ec481b9f631c0e77967af1e3d58ff6688d96937528f1fbf"
+  },
+  "replacement_20261117": {
+    "reason": "user decision: report a single-model panel instead of a mixed GPT-family panel",
+    "replaced_cells": [
+      "allocator/baseline/replicate-01",
+      "allocator/contract/replicate-01",
+      "syscall/baseline/replicate-01"
+    ],
+    "model": "openai/gpt-6.1-sol$enabled",
+    "generation_root": "/tmp/20261117_gpt61sol_replace_astra",
+    "workflow_run_id": "dwfrun-3b62c46b-b91e-45c6-8514-9ded1534a416",
+    "prompts_identical": true,
+    "inputs_contract_harness_sha_unchanged": true,
+    "verification": "same four gates via verify_gpt_contract.py; reference controls 4/4 PASS",
+    "outcome": "counts and all statistics unchanged; T3 baseline r1 failure family identical to the replaced astra unit",
+    "archive": "archive_astra_replaced_20261117/",
+    "registered_at_utc": "2026-11-17T13:01:08.844582+00:00"
+  },
+  "amended_at_utc": "2026-11-17T13:01:08.844644+00:00"
+}

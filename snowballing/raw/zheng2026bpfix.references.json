@@ -1,0 +1,941 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.02748, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "Characterizing and Bridging the Diagnostic Gap in eBPF Verifier Rejections",
+  "authors": [
+   {
+    "authorId": "2267029413",
+    "name": "Yu-Sheng Zheng"
+   },
+   {
+    "authorId": "2309901959",
+    "name": "Zheng-Jie Ji"
+   },
+   {
+    "authorId": "2338069721",
+    "name": "Wei-Chen Tao"
+   },
+   {
+    "authorId": "2149397632",
+    "name": "Xiangyu Gao"
+   },
+   {
+    "authorId": "2312199565",
+    "name": "Jian-Chang Su"
+   },
+   {
+    "authorId": "2333351709",
+    "name": "Wei Zhang"
+   },
+   {
+    "authorId": "2366423145",
+    "name": "Andi Quinn"
+   },
+   {
+    "authorId": "2374190005",
+    "name": "Dan Williams"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "4498ca99f70d250229493d1a9c0b179cadd0fac3",
+    "externalIds": {
+     "DBLP": "conf/csr2/RizzaSV25",
+     "DOI": "10.1109/CSR64739.2025.11130075",
+     "CorpusId": 280921035
+    },
+    "title": "Design and implementation of a tool to improve error reporting for eBPF code",
+    "venue": "Computer Science Symposium in Russia",
+    "year": 2025,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "https://iris.polito.it/bitstream/11583/3002569/2/p0214_csr-cs_641511268.pdf",
+     "status": "GREEN",
+     "license": "other-oa",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CSR64739.2025.11130075?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CSR64739.2025.11130075, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2377580810",
+      "name": "Rosario Rizza"
+     },
+     {
+      "authorId": "2268784444",
+      "name": "Riccardo Sisto"
+     },
+     {
+      "authorId": "2289667812",
+      "name": "Fulvio Valenza"
+     }
+    ],
+    "abstract": "BPF is a rising trend in cloud computing, enabling user-defined programs to run in kernel space. This allows greater system control, especially in security and performance sensitive environments, like server operating systems, enhancing monitoring and observability. However, running user-defined programs into the kernel is a security risk, which is attempted to be mitigated by the eBPF verifier, a set of deep checks that identify and reject dangerous programs, leading to the kernel crash or, even worse, escalate privileges, leak sensitive data, or take control of the system. However, messages produced by the verifier are difficult to understand, and usually detached from the source code. This paper presents a tool designed to improve the developer’s experience by introducing readability improvements and explanations into the eBPF compilation pipeline, allowing developers to easily identify the line of C code that caused the error, to understand the issue and how to fix it."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0b16e755c3a56b159cc1ad6e47d74e158dc27338",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2410-00026",
+     "ArXiv": "2410.00026",
+     "DOI": "10.48550/arXiv.2410.00026",
+     "CorpusId": 273022962
+    },
+    "title": "The eBPF Runtime in the Linux Kernel",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 27,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.00026, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2232171442",
+      "name": "Bolaji Gbadamosi"
+     },
+     {
+      "authorId": "2187264063",
+      "name": "Luigi Leonardi"
+     },
+     {
+      "authorId": "1791678",
+      "name": "T. Pulls"
+     },
+     {
+      "authorId": "1404025598",
+      "name": "Toke Høiland-Jørgensen"
+     },
+     {
+      "authorId": "2281364653",
+      "name": "Simone Ferlin-Reiter"
+     },
+     {
+      "authorId": "30508222",
+      "name": "Simo Sorce"
+     },
+     {
+      "authorId": "52140599",
+      "name": "Anna Brunström"
+     }
+    ],
+    "abstract": "Extended Berkeley Packet Filter (eBPF) is a runtime that enables users to load programs into the operating system (OS) kernel, like Linux or Windows, and execute them safely and efficiently at designated kernel hooks. Each program passes through a verifier that reasons about the safety guarantees for execution. Hosting a safe virtual machine runtime within the kernel makes it dynamically programmable. Unlike the popular approach of bypassing or completely replacing the kernel, eBPF gives users the flexibility to modify the kernel on the fly, rapidly experiment and iterate, and deploy solutions to achieve their workload-specific needs, while working in concert with the kernel. In this paper, we present the first comprehensive description of the design and implementation of the eBPF runtime in the Linux kernel. We argue that eBPF today provides a mature and safe programming environment for the kernel. It has seen wide adoption since its inception and is increasingly being used not just to extend, but program entire components of the kernel, while preserving its runtime integrity. We outline the compelling advantages it offers for real-world production usage, and illustrate current use cases. Finally, we identify its key challenges, and discuss possible future directions."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1a513ce8e1b6a2c1b64d13dd43d48d2b3c3a8491",
+    "externalIds": {
+     "DBLP": "conf/ccsw-ws/LimPHP24",
+     "ArXiv": "2409.07508",
+     "DOI": "10.1145/3689938.3694781",
+     "CorpusId": 272402205
+    },
+    "title": "SafeBPF: Hardware-assisted Defense-in-depth for eBPF Kernel Extensions",
+    "venue": "CCSW@CCS",
+    "year": 2024,
+    "citationCount": 17,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2409.07508",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2409.07508, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1388700578",
+      "name": "S. Lim"
+     },
+     {
+      "authorId": "2319678700",
+      "name": "Tanya Prasad"
+     },
+     {
+      "authorId": "2296947071",
+      "name": "Xue-Yuan Han"
+     },
+     {
+      "authorId": "2296718968",
+      "name": "Thomas Pasquier"
+     }
+    ],
+    "abstract": "The eBPF framework enables execution of user-provided code in the Linux kernel. In the last few years, a large ecosystem of cloud services has leveraged eBPF to enhance container security, system observability, and network management. Meanwhile, incessant discoveries of memory safety vulnerabilities have left the systems community with no choice but to disallow unprivileged eBPF programs, which unfortunately limits eBPF use to only privileged users. To improve run-time safety of the framework, we introduce SafeBPF, a general design that isolates eBPF programs from the rest of the kernel to prevent memory safety vulnerabilities from being exploited. We present a pure software implementation using a Software-based Fault Isolation (SFI) approach and a hardwareassisted implementation that leverages ARM's Memory Tagging Extension (MTE). We show that SafeBPF incurs up to 4% overhead on macrobenchmarks while achieving desired security properties."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "798db15e5839b6ebf1f57c0dbf79aad8e27bf370",
+    "externalIds": {
+     "DBLP": "conf/ebpf/ZhengYCQ24",
+     "DOI": "10.1145/3672197.3673434",
+     "CorpusId": 271228859
+    },
+    "title": "Kgent: Kernel Extensions Large Language Model Agent",
+    "venue": "eBPF@SIGCOMM",
+    "year": 2024,
+    "citationCount": 18,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3672197.3673434",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3672197.3673434?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3672197.3673434, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2267029413",
+      "name": "Yu-Sheng Zheng"
+     },
+     {
+      "authorId": "2266491125",
+      "name": "Yi-Wei Yang"
+     },
+     {
+      "authorId": "2273560949",
+      "name": "Maolin Chen"
+     },
+     {
+      "authorId": "2266466419",
+      "name": "Andrew Quinn"
+     }
+    ],
+    "abstract": "The extended Berkeley Packet Filters (eBPF) ecosystem allows for the extension of Linux and Windows kernels, but writing eBPF programs is challenging due to the required knowledge of OS internals and programming limitations enforced by the eBPF verifier. These limitations ensure that only expert kernel developers can extend their kernels, making it difficult for junior sys admins, patch makers, and DevOps personnel to maintain extensions. This paper presents Kgent, an alternative framework that alleviates the difficulty of writing an eBPF program by allowing Kernel Extensions to be written in Natural language. Kgent uses recent advances in large language models (LLMs) to synthesize an eBPF program given a user's English language prompt. To ensure that LLM's output is semantically equivalent to the user's prompt, Kgent employs a combination of LLM-empowered program comprehension, symbolic execution, and a series of feedback loops. Kgent's key novelty is the combination of these techniques. In particular, the system uses symbolic execution in a novel structure that allows it to combine the results of program synthesis and program comprehension and build on the recent success that LLMs have shown for each of these tasks individually. To evaluate Kgent, we develop a new corpus of natural language prompts for eBPF programs. We show that Kgent produces correct eBPF programs on 80%---which is an improvement of a factor of 2.67 compared to GPT-4 program synthesis baseline. Moreover, we find that Kgent very rarely synthesizes \"false positive\" eBPF programs--- i.e., eBPF programs that Kgent verifies as correct but manual inspection reveals to be semantically incorrect for the input prompt. The code for Kgent is publicly accessible at https://github.com/eunomia-bpf/KEN."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3bc2426eb6525d7518bbe1a4022cd9373c1c9ad2",
+    "externalIds": {
+     "DBLP": "conf/ebpf/DeokarMCBB24",
+     "DOI": "10.1145/3672197.3673429",
+     "CorpusId": 271224969
+    },
+    "title": "An Empirical Study on the Challenges of eBPF Application Development",
+    "venue": "eBPF@SIGCOMM",
+    "year": 2024,
+    "citationCount": 13,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3672197.3673429",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3672197.3673429?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3672197.3673429, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2122927137",
+      "name": "Mugdha Deokar"
+     },
+     {
+      "authorId": "2475530839",
+      "name": "Jingyang Men"
+     },
+     {
+      "authorId": "123515674",
+      "name": "Lucas Castanheira"
+     },
+     {
+      "authorId": "2265762131",
+      "name": "Ayush Bhardwaj"
+     },
+     {
+      "authorId": "2136841891",
+      "name": "Theophilus A. Benson"
+     }
+    ],
+    "abstract": "eBPF has become a crucial tool for the development of specialized and customized network functions, observability frameworks, and security tools. To support these growing use cases, the eBPF ecosystem (i.e., tool chains, set of language primitives, and kernel interfaces) has evolved at an extremely fast pace. Despite its rapid evolution, as a community, we understand very little about the challenges faced by developers in designing eBPF programs or the issues that hamper operators in managing them. This study aims to shed light on these challenges by analyzing eBPF issues on Stack Overflow along several eBPF-specific dimensions. We make several interesting observations that call attention to under-explored areas of the eBPF ecosystem, as well as highlight interesting research directions."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "634bbf1a4f5a627cbcf60920d83f206f7a4aad63",
+    "externalIds": {
+     "ArXiv": "2308.01983",
+     "DBLP": "conf/sigcomm/LimHP23",
+     "DOI": "10.1145/3609021.3609301",
+     "CorpusId": 260610848
+    },
+    "title": "Unleashing Unprivileged eBPF Potential with Dynamic Sandboxing",
+    "venue": "eBPF@SIGCOMM",
+    "year": 2023,
+    "citationCount": 23,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3609021.3609301",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2308.01983, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1388700578",
+      "name": "S. Lim"
+     },
+     {
+      "authorId": "3426485",
+      "name": "Xueyuan Han"
+     },
+     {
+      "authorId": "3176695",
+      "name": "Thomas Pasquier"
+     }
+    ],
+    "abstract": "For safety reasons, unprivileged users today have only limited ways to customize the kernel through the extended Berkeley Packet Filter (eBPF). This is unfortunate, especially since the eBPF framework itself has seen an increase in scope over the years. We propose SandBPF, a software-based kernel isolation technique that dynamically sandboxes eBPF programs to allow unprivileged users to safely extend the kernel, unleashing eBPF's full potential. Our early proof-of-concept shows that SandBPF can effectively prevent exploits missed by eBPF's native safety mechanism (i.e., static verification) while incurring 0%-10% overhead on web server benchmarks."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "34afab3f8b60a9409cfbc69c852579bc4e26d047",
+    "externalIds": {
+     "DBLP": "conf/uss/Lu0WHZ24",
+     "ArXiv": "2301.13421",
+     "DOI": "10.48550/arXiv.2301.13421",
+     "CorpusId": 256416361
+    },
+    "title": "MOAT: Towards Safe BPF Kernel Extension",
+    "venue": "USENIX Security Symposium",
+    "year": 2023,
+    "citationCount": 26,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2301.13421",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2301.13421, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2115863600",
+      "name": "Hongyi Lu"
+     },
+     {
+      "authorId": "2203540235",
+      "name": "Shuai Wang"
+     },
+     {
+      "authorId": "2013680433",
+      "name": "Yechang Wu"
+     },
+     {
+      "authorId": "2161010356",
+      "name": "Wanning He"
+     },
+     {
+      "authorId": "50213024",
+      "name": "Feng-Wei Zhang"
+     }
+    ],
+    "abstract": "The Linux kernel extensively uses the Berkeley Packet Filter (BPF) to allow user-written BPF applications to execute in the kernel space. The BPF employs a verifier to check the security of user-supplied BPF code statically. Recent attacks show that BPF programs can evade security checks and gain unauthorized access to kernel memory, indicating that the verification process is not flawless. In this paper, we present MOAT, a system that isolates potentially malicious BPF programs using Intel Memory Protection Keys (MPK). Enforcing BPF program isolation with MPK is not straightforward; MOAT is designed to alleviate technical obstacles, such as limited hardware keys and the need to protect a wide variety of BPF helper functions. We implement MOAT on Linux (ver. 6.1.38), and our evaluation shows that MOAT delivers low-cost isolation of BPF programs under mainstream use cases, such as isolating a BPF packet filter with only 3% throughput loss."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5ce0f9654c794b000e23136aad3c65f1881b4e7f",
+    "externalIds": {
+     "ArXiv": "2105.05398",
+     "DBLP": "conf/cgo/VishwanathanSNN22",
+     "DOI": "10.1109/CGO53902.2022.9741267",
+     "CorpusId": 245124672
+    },
+    "title": "Sound, Precise, and Fast Abstract Interpretation with Tristate Numbers",
+    "venue": "IEEE/ACM International Symposium on Code Generation and Optimization",
+    "year": 2021,
+    "citationCount": 35,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2105.05398, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2145159240",
+      "name": "Harishankar Vishwanathan"
+     },
+     {
+      "authorId": "1716218526",
+      "name": "Matan Shachnai"
+     },
+     {
+      "authorId": "1931413",
+      "name": "S. Narayana"
+     },
+     {
+      "authorId": "2375915",
+      "name": "Santosh Nagarakatte"
+     }
+    ],
+    "abstract": "Extended Berkeley Packet Filter (BPF) is a language and run-time system that allows non-superusers to extend the Linux and Windows operating systems by downloading user code into the kernel. To ensure that user code is safe to run in kernel context, BPF relies on a static analyzer that proves properties about the code, such as bounded memory access and the absence of operations that crash. The BPF static analyzer checks safety using abstract interpretation with several abstract domains. Among these, the domain of tnums (tristate numbers) is a key domain used to reason about the bitwise uncertainty in program values. This paper formally specifies the tnum abstract domain and its arithmetic operators. We provide the first proofs of soundness and optimality of the abstract arithmetic operators for tnum addition and subtraction used in the BPF analyzer. Further, we describe a novel sound algorithm for multiplication of tnums that is more precise and efficient (runs 33% faster on average) than the Linux kernel’s algorithm. Our tnum multiplication is now merged in the Linux kernel."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1cedcbe871a21ef50d5a87a9bb1616384852846b",
+    "externalIds": {
+     "MAG": "2954549386",
+     "DBLP": "conf/pldi/GershuniAGNNRRS19",
+     "DOI": "10.1145/3314221.3314590",
+     "CorpusId": 150386368
+    },
+    "title": "Simple and precise static analysis of untrusted Linux kernel extensions",
+    "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+    "year": 2019,
+    "citationCount": 132,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3314221.3314590",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3314221.3314590?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3314221.3314590, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "133892454",
+      "name": "Elazar Gershuni"
+     },
+     {
+      "authorId": "35002050",
+      "name": "Nadav Amit"
+     },
+     {
+      "authorId": "2850298",
+      "name": "A. Gurfinkel"
+     },
+     {
+      "authorId": "2701535",
+      "name": "Nina Narodytska"
+     },
+     {
+      "authorId": "145449324",
+      "name": "J. Navas"
+     },
+     {
+      "authorId": "1722787",
+      "name": "N. Rinetzky"
+     },
+     {
+      "authorId": "3150866",
+      "name": "L. Ryzhyk"
+     },
+     {
+      "authorId": "102852042",
+      "name": "M. Sagiv"
+     }
+    ],
+    "abstract": "Extended Berkeley Packet Filter (eBPF) is a Linux subsystem that allows safely executing untrusted user-defined extensions inside the kernel. It relies on static analysis to protect the kernel against buggy and malicious extensions. As the eBPF ecosystem evolves to support more complex and diverse extensions, the limitations of its current verifier, including high rate of false positives, poor scalability, and lack of support for loops, have become a major barrier for developers. We design a static analyzer for eBPF within the framework of abstract interpretation. Our choice of abstraction is based on common patterns found in many eBPF programs. We observed that eBPF programs manipulate memory in a rather disciplined way which permits analyzing them successfully with a scalable mixture of very-precise abstraction of certain bounded regions with coarser abstractions of other parts of the memory. We use the Zone domain, a simple domain that tracks differences between pairs of registers and offsets, to achieve precise and scalable analysis. We demonstrate that this abstraction is as precise in practice as more costly abstract domains like Octagon and Polyhedra. Furthermore, our evaluation, based on hundreds of real-world eBPF programs, shows that the new tool generates no more false alarms than the existing Linux verifier, while it supports a wider class of programs (including programs with loops) and has better asymptotic complexity."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "13b13232c819560c4d907958f20171ae8f32e48d",
+    "externalIds": {
+     "ArXiv": "1708.07583",
+     "MAG": "2964296984",
+     "DBLP": "journals/pacmpl/SeidelSCWJ17",
+     "DOI": "10.1145/3138818",
+     "CorpusId": 5787225
+    },
+    "title": "Learning to blame: localizing novice type errors with data-driven diagnosis",
+    "venue": "Proc. ACM Program. Lang.",
+    "year": 2017,
+    "citationCount": 40,
+    "openAccessPdf": {
+     "url": "http://dl.acm.org/ft_gateway.cfm?id=3138818&type=pdf",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1708.07583, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1764938",
+      "name": "Eric L. Seidel"
+     },
+     {
+      "authorId": "23528421",
+      "name": "Huma Sibghat"
+     },
+     {
+      "authorId": "38120884",
+      "name": "K. Chaudhuri"
+     },
+     {
+      "authorId": "47211092",
+      "name": "Westley Weimer"
+     },
+     {
+      "authorId": "143944551",
+      "name": "Ranjit Jhala"
+     }
+    ],
+    "abstract": "Localizing type errors is challenging in languages with global type inference, as the type checker must make assumptions about what the programmer intended to do. We introduce Nate, a data-driven approach to error localization based on supervised learning. Nate analyzes a large corpus of training data -- pairs of ill-typed programs and their \"fixed\" versions -- to automatically learn a model of where the error is most likely to be found. Given a new ill-typed program, Nate executes the model to generate a list of potential blame assignments ranked by likelihood. We evaluate Nate by comparing its precision to the state of the art on a set of over 5,000 ill-typed OCaml programs drawn from two instances of an introductory programming course. We show that when the top-ranked blame assignment is considered, Nate's data-driven model is able to correctly predict the exact sub-expression that should be changed 72% of the time, 28 points higher than OCaml and 16 points higher than the state-of-the-art SHErrLoc tool. Furthermore, Nate's accuracy surpasses 85% when we consider the top two locations and reaches 91% if we consider the top three."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "be0ed514aa9afa080e2fbc51a88d21543580179d",
+    "externalIds": {
+     "MAG": "2343875716",
+     "DBLP": "journals/tse/WongGLAW16",
+     "DOI": "10.1109/TSE.2016.2521368",
+     "CorpusId": 7844555
+    },
+    "title": "A Survey on Software Fault Localization",
+    "venue": "IEEE Transactions on Software Engineering",
+    "year": 2016,
+    "citationCount": 1157,
+    "openAccessPdf": {
+     "url": "http://www.utdallas.edu/%7Eewong/fault-localization-survey.pdf",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TSE.2016.2521368?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TSE.2016.2521368, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145793708",
+      "name": "W. E. Wong"
+     },
+     {
+      "authorId": "144822432",
+      "name": "Rui-Zhi Gao"
+     },
+     {
+      "authorId": "121704356",
+      "name": "Yi-hao Li"
+     },
+     {
+      "authorId": "144837389",
+      "name": "Rui Abreu"
+     },
+     {
+      "authorId": "1743138",
+      "name": "Franz Wotawa"
+     }
+    ],
+    "abstract": "Software fault localization, the act of identifying the locations of faults in a program, is widely recognized to be one of the most tedious, time consuming, and expensive - yet equally critical - activities in program debugging. Due to the increasing scale and complexity of software today, manually locating faults when failures occur is rapidly becoming infeasible, and consequently, there is a strong demand for techniques that can guide software developers to the locations of faults in a program with minimal human intervention. This demand in turn has fueled the proposal and development of a broad spectrum of fault localization techniques, each of which aims to streamline the fault localization process and make it more effective by attacking the problem in a unique way. In this article, we catalog and provide a comprehensive overview of such techniques and discuss key issues and concerns that are pertinent to software fault localization as a whole."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4bcf70f040a6f8f1b4ac973d55ffcb542e4e3a36",
+    "externalIds": {
+     "MAG": "3011580664",
+     "DBLP": "conf/oopsla/PavlinovicKW14",
+     "DOI": "10.1145/2714064.2660230",
+     "CorpusId": 13546679
+    },
+    "title": "Finding minimum type error sources",
+    "venue": "Software Engineering & Management",
+    "year": 2014,
+    "citationCount": 52,
+    "openAccessPdf": {
+     "url": "http://cs.nyu.edu/wies/publ/finding_minimum_type_error_sources.pdf",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2714064.2660230?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2714064.2660230, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3245191",
+      "name": "Zvonimir Pavlinovic"
+     },
+     {
+      "authorId": "48019539",
+      "name": "Tim King"
+     },
+     {
+      "authorId": "2237524",
+      "name": "Thomas Wies"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c5a68ddacc97554782cde0109e00d31a2da9e50e",
+    "externalIds": {
+     "DBLP": "journals/jair/CimattiGS11",
+     "ArXiv": "1401.3878",
+     "MAG": "3005406813",
+     "DOI": "10.1613/jair.3196",
+     "CorpusId": 12698939
+    },
+    "title": "Computing Small Unsatisfiable Cores in Satisfiability Modulo Theories",
+    "venue": "Journal of Artificial Intelligence Research",
+    "year": 2014,
+    "citationCount": 57,
+    "openAccessPdf": {
+     "url": "https://jair.org/index.php/jair/article/download/10700/25567",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1401.3878, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1742667",
+      "name": "A. Cimatti"
+     },
+     {
+      "authorId": "2031242",
+      "name": "A. Griggio"
+     },
+     {
+      "authorId": "1797956",
+      "name": "R. Sebastiani"
+     }
+    ],
+    "abstract": "The problem of finding small unsatisfiable cores for SAT formulas has recently received a lot of interest, mostly for its applications in formal verification. However, propositional logic is often not expressive enough for representing many interesting verification problems, which can be more naturally addressed in the framework of Satisfiability Modulo Theories, SMT. Surprisingly, the problem of finding unsatisfiable cores in SMT has received very little attention in the literature. \n \nIn this paper we present a novel approach to this problem, called the Lemma-Lifting approach. The main idea is to combine an SMT solver with an external propositional core extractor. The SMT solver produces the theory lemmas found during the search, dynamically lifting the suitable amount of theory information to the Boolean level. The core extractor is then called on the Boolean abstraction of the original SMT problem and of the theory lemmas. This results in an unsatisfiable core for the original SMT problem, once the remaining theory lemmas are removed. \n \nThe approach is conceptually interesting, and has several advantages in practice. In fact, it is extremely simple to implement and to update, and it can be interfaced with every propositional core extractor in a plug-and-play manner, so as to benefit for free of all unsat-core reduction techniques which have been or will be made available. \n \nWe have evaluated our algorithm with a very extensive empirical test on SMT-LIB benchmarks, which confirms the validity and potential of this approach."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2e383723329b033b9f57f09956dae39b6d13d341",
+    "externalIds": {
+     "MAG": "582433433",
+     "DBLP": "conf/popl/ZhangM14",
+     "DOI": "10.1145/2535838.2535870",
+     "CorpusId": 1405731
+    },
+    "title": "Toward general diagnosis of static errors",
+    "venue": "ACM-SIGACT Symposium on Principles of Programming Languages",
+    "year": 2013,
+    "citationCount": 61,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/2578855.2535870?download=true",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2535838.2535870?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2535838.2535870, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2968310",
+      "name": "Danfeng Zhang"
+     },
+     {
+      "authorId": "144687080",
+      "name": "A. Myers"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "fbe737e4bfb53933c6bbf9cce7a5c808fa7c5ba4",
+    "externalIds": {
+     "MAG": "2296731238",
+     "DBLP": "journals/infsof/HarmanG98",
+     "DOI": "10.1016/S0950-5849(98)00084-6",
+     "CorpusId": 3720268
+    },
+    "title": "Program slicing",
+    "venue": "2008 Frontiers of Software Maintenance",
+    "year": 2008,
+    "citationCount": 2623,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/S0950-5849(98)00084-6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/S0950-5849(98)00084-6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3408880",
+      "name": "D. Binkley"
+     },
+     {
+      "authorId": "2613561",
+      "name": "K. Gallagher"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0bc25a572260f0b726ff6681d264c5684a462c24",
+    "externalIds": {
+     "DBLP": "conf/kbse/JonesH05",
+     "MAG": "2101819268",
+     "DOI": "10.1145/1101908.1101949",
+     "CorpusId": 14937735
+    },
+    "title": "Empirical evaluation of the tarantula automatic fault-localization technique",
+    "venue": "International Conference on Automated Software Engineering",
+    "year": 2005,
+    "citationCount": 1367,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1101908.1101949?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1101908.1101949, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "33225351",
+      "name": "James A. Jones"
+     },
+     {
+      "authorId": "4933686",
+      "name": "M. J. Harrold"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3b71f294ab98f8e6001a5d1a49b8360cb8534bf8",
+    "externalIds": {
+     "DBLP": "conf/usenix/JiaQCLBPLFJX025",
+     "CorpusId": 280069708
+    },
+    "title": "Rex: Closing the language-verifier gap with safe and usable kernel extensions",
+    "venue": "USENIX Annual Technical Conference",
+    "year": 2025,
+    "citationCount": 12,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2186649669",
+      "name": "Jing-Hao Jia"
+     },
+     {
+      "authorId": "2347317000",
+      "name": "Ruo-Wen Qin"
+     },
+     {
+      "authorId": "2232171880",
+      "name": "Milo Craun"
+     },
+     {
+      "authorId": "2347355097",
+      "name": "Egor Lukiyanov"
+     },
+     {
+      "authorId": "2347354314",
+      "name": "Ayush Bansal"
+     },
+     {
+      "authorId": "2195471534",
+      "name": "M. Phan"
+     },
+     {
+      "authorId": "2309846455",
+      "name": "Michael V. Le"
+     },
+     {
+      "authorId": "2314224298",
+      "name": "Hubertus Franke"
+     },
+     {
+      "authorId": "2283807129",
+      "name": "Hani Jamjoom"
+     },
+     {
+      "authorId": "2331691073",
+      "name": "Tianyin Xu"
+     },
+     {
+      "authorId": "2309993454",
+      "name": "Dan Williams"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b62b3930f72c95408bb9fd1ab075900976939584",
+    "externalIds": {
+     "DBLP": "conf/osdi/Sun024",
+     "CorpusId": 271217538
+    },
+    "title": "Validating the eBPF Verifier via State Embedding",
+    "venue": "USENIX Symposium on Operating Systems Design and Implementation",
+    "year": 2024,
+    "citationCount": 29,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2311573439",
+      "name": "Hao Sun"
+     },
+     {
+      "authorId": "2311636861",
+      "name": "Zhendong Su"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f6e515a3e5320fe899d11b1a4f35bc9817c59d63",
+    "externalIds": {
+     "DBLP": "conf/uss/Zhang0MZPZHXL0024",
+     "CorpusId": 271325370
+    },
+    "title": "HIVE: A Hardware-assisted Isolated Execution Environment for eBPF on AArch64",
+    "venue": "USENIX Security Symposium",
+    "year": 2024,
+    "citationCount": 13,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2302612262",
+      "name": "Peihua Zhang"
+     },
+     {
+      "authorId": "2293653018",
+      "name": "Cheng-Gang Wu"
+     },
+     {
+      "authorId": "2312546840",
+      "name": "Xiangyu Meng"
+     },
+     {
+      "authorId": "2267862100",
+      "name": "Yinqian Zhang"
+     },
+     {
+      "authorId": "2199369710",
+      "name": "Ming-Hong Peng"
+     },
+     {
+      "authorId": "2313355205",
+      "name": "Shiyang Zhang"
+     },
+     {
+      "authorId": "2312713819",
+      "name": "Bing Hu"
+     },
+     {
+      "authorId": "49227925",
+      "name": "Mengyao Xie"
+     },
+     {
+      "authorId": "2088638984",
+      "name": "Yuanming Lai"
+     },
+     {
+      "authorId": "2109898352",
+      "name": "Yan Kang"
+     },
+     {
+      "authorId": "2108195200",
+      "name": "Zhe Wang"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3ff76ae7f95a51cd1eaff4b82a36ee8b8d48c5e2",
+    "externalIds": {
+     "DBLP": "conf/cav/VishwanathanSNN23",
+     "DOI": "10.1007/978-3-031-37709-9_12",
+     "CorpusId": 259257869
+    },
+    "title": "Verifying the Verifier: eBPF Range Analysis Verification",
+    "venue": "International Conference on Computer Aided Verification",
+    "year": 2023,
+    "citationCount": 44,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007/978-3-031-37709-9_12.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-031-37709-9_12?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-031-37709-9_12, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2145159240",
+      "name": "Harishankar Vishwanathan"
+     },
+     {
+      "authorId": "1716218526",
+      "name": "Matan Shachnai"
+     },
+     {
+      "authorId": "1931413",
+      "name": "S. Narayana"
+     },
+     {
+      "authorId": "2375915",
+      "name": "Santosh Nagarakatte"
+     }
+    ],
+    "abstract": ". This paper proposes an automated method to check the correctness of range analysis used in the Linux kernel’s eBPF veriﬁer. We provide the speciﬁcation of soundness for range analysis performed by the eBPF veriﬁer. We automatically generate veriﬁcation conditions that encode the operation of the eBPF veriﬁer directly from the Linux kernel’s C source code and check it against our speciﬁcation. When we discover instances where the eBPF veriﬁer is unsound, we propose a method to generate an eBPF program that demonstrates the mismatch between the abstract and the concrete semantics. Our prototype automatically checks the soundness of 16 versions of the eBPF veriﬁer in the Linux kernel versions ranging from 4.14 to 5.19. In this process, we have discovered new bugs in older versions and proved the soundness of range analysis in the latest version of the Linux kernel."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2025. bpfvv: BPF Verifier Visualizer",
+    "venue": "libbpf",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2026. xdp-tools: Utilities and Example Programs for Use with XDP",
+    "venue": "github",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Linux kernel documentation",
+    "venue": "rst",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "2025. Extending applications safely and efficiently",
+    "venue": "Proceedings of the 19th USENIX Symposium on Operating Systems Design and Implementation (Boston, MA, USA) (OSDI ’25)",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,1261 @@
+{
+ "offset": 0,
+ "data": [
+  {
+   "citingPaper": {
+    "paperId": "fa3a4914e1d625eaa180dc1e65d51b969f984481",
+    "externalIds": {
+     "DOI": "10.1145/3832783.3834474",
+     "CorpusId": 292699981
+    },
+    "title": "Expanding Guard Reach: Online Learning-Driven Incremental Kernel Panic Diagnosis",
+    "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3832783.3834474?download=true",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3832783.3834474?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3832783.3834474, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2145641804",
+      "name": "Yi-Cheng Sui"
+     },
+     {
+      "authorId": "2218894211",
+      "name": "Xiao-Tian Wang"
+     },
+     {
+      "authorId": "2502149758",
+      "name": "Hai-Lin Zhang"
+     },
+     {
+      "authorId": "2356037853",
+      "name": "Sheng-Lin Zhang"
+     },
+     {
+      "authorId": "2508867408",
+      "name": "Bin-Hong Jiang"
+     },
+     {
+      "authorId": "2508875471",
+      "name": "Heng Zheng"
+     },
+     {
+      "authorId": "2116606497",
+      "name": "Yong-Qian Sun"
+     },
+     {
+      "authorId": "2108353994",
+      "name": "Yu-Zhi Zhang"
+     },
+     {
+      "authorId": "2306269360",
+      "name": "Yang Zhang"
+     },
+     {
+      "authorId": "2350512544",
+      "name": "Xin Wu"
+     },
+     {
+      "authorId": "2508718500",
+      "name": "Liang-Yan Peng"
+     },
+     {
+      "authorId": "2273957125",
+      "name": "Lin-Lin Han"
+     },
+     {
+      "authorId": "2273913503",
+      "name": "Feng Wang"
+     },
+     {
+      "authorId": "2389573141",
+      "name": "Xiao-Zhou Liu"
+     },
+     {
+      "authorId": "2175195613",
+      "name": "Yu Zhang"
+     }
+    ],
+    "abstract": "Kernel panic faults (KPFaults) disrupt large-scale infrastructures. While logs are the primary diagnostic resource, they exhibit continuous semantic drift driven by the evolution of diverse online services and hardware heterogeneity. Existing methods fail to adapt to this drift. However, employing online learning to address this drift encounters two operational bottlenecks: the sparsity of KPFault-indicating logs and the heavy burden of manual intervention. To address this, we propose PanicGuard, an incremental diagnosis framework driven by online learning. PanicGuard integrates Fault-Indicating Representation Extraction (FIRE) to autonomously filter noise from sparse logs and Emergent Drift Guard Engine (EDGE) to verify evolving patterns within known fault categories and escalate genuinely novel types for expert registration using LLM-assisted reasoning. Evaluations on two real-world datasets comprising 6,789 and 6,779 KPFault cases demonstrate that PanicGuard achieves high accuracy (0.996 and 0.993) and Macro-F1 score (0.977 and 0.990) with only 29 and 33 human interventions, respectively. Compared to the strongest baseline, PanicGuard reduces human effort by 69% and 95%, respectively, while maintaining high precision. It has been operating in production for over three months, proving its effectiveness in achieving superior diagnostic performance compared to legacy methods, while significantly reducing manual intervention. The source code is publicly available at https://doi.org/10.5281/zenodo.19826984."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "20446d5a58c1994f91bfd9d52bd22e775d2441d8",
+    "externalIds": {
+     "ArXiv": "2609.23218",
+     "CorpusId": 292220303
+    },
+    "title": "SoK: From Finding to Deployment: Systematizing the OS Kernel Bug Lifecycle",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.23218, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2277930332",
+      "name": "Lu-Yao Bai"
+     },
+     {
+      "authorId": "2502165604",
+      "name": "Geng-Da She"
+     },
+     {
+      "authorId": "2301051936",
+      "name": "K. Alghythee"
+     },
+     {
+      "authorId": "2268234250",
+      "name": "Hang Zhang"
+     },
+     {
+      "authorId": "2268236723",
+      "name": "Xiao-Guang Wang"
+     }
+    ],
+    "abstract": "Automated kernel bug discovery has advanced rapidly. Continuous fuzzing and static analysis systems, such as syzbot, now expose Linux kernel bugs at a scale that downstream processes struggle to absorb. Yet a crash report is only the beginning. Before a bug is eliminated, it must be triaged, understood, patched, validated, reviewed, integrated, and often backported. These later stages remain far less automated, creating a persistent gap between bug discovery and patch deployment. This SoK systematizes the Linux kernel bug lifecycle from discovery to deployment. We organize prior work and production systems into five stages: discovery, triage, patch generation, patch validation, and integration. We explain the resulting automation gradient through kernel-specific challenges such as concurrency, implicit invariants, cross-syscall state, hardware dependence, lack of fault isolation, and architecture/configuration multiplicity. We further ground the analysis in a measurement of real syzbot-fixed bugs. The data shows that the crash-to-patch gap is not merely a backlog of unfixed reports but a structural failure mode of the repair pipeline: even after being fixed, bugs often remain open for weeks, require review-driven patch revisions, or lack reproducers that current repair and validation systems assume. This exposes a mismatch between where kernel-security automation is mature and where bug closure actually breaks down. These findings expose a deeper mismatch: today's repair and validation techniques often assume reliable reproducers, localized root causes, and checkable correctness oracles, yet these are precisely the artifacts missing from many real kernel bug reports. Closing the crash-to-patch gap, therefore, requires treating such artifacts as outputs to be produced, not prerequisites to be assumed."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "5a8ddddc11e2c066928827c724bceca9ceadf231",
+    "externalIds": {
+     "ArXiv": "2608.00280",
+     "CorpusId": 290788592
+    },
+    "title": "Benchmarking LLMs on File System Design and Implementation",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.00280, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2114921342",
+      "name": "Yu Xue"
+     },
+     {
+      "authorId": "1605885812",
+      "name": "Dai-Xuan Li"
+     },
+     {
+      "authorId": "2154937884",
+      "name": "Jian Huang"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) are fundamentally transforming computer system research and development. As we employ LLMs in file system (fs) development, it is essential to understand their capabilities, limitations, and operational efficiency for domain-specific tasks. We present \\phi-Bench, an LLM benchmarking framework for fs-specific tasks. To facilitate benchmarking, we develop six types of tasks in \\phi-Bench: basic understanding, basic implementation, performance modeling, debugging, optimization, and new feature development. Each type emphasizes different LLM capabilities: instruction following, knowledge recall, reasoning, or coding. To create high-quality tasks while achieving broad coverage with minimal human effort, we develop a new AI-assisted task generation pipeline in addition to expert-written and textbook-adapted tasks. With 505 tasks in \\phi-Bench, we conduct an empirical study with both open source (DeepSeek-V4-Flash, GLM-5.1, and MiniMax-M2.7) and proprietary (Claude-Opus-4.7, GPT-5.2, and Gemini-3.1-Pro) LLMs. Our study discloses the model efficiency for different tasks, causes of failed fs tasks, and techniques for mitigating LLM failures. We will open source \\phi-Bench to facilitate public research on using LLMs for fs development."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "3e2d5459efd72275de2737a9eee89058b1b6eb90",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-18161",
+     "ArXiv": "2607.18161",
+     "DOI": "10.48550/arXiv.2607.18161",
+     "CorpusId": 290377699
+    },
+    "title": "TRIM: Reducing AI-Generated CodeSlop via Agent Trajectory Minimization",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.18161, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309480179",
+      "name": "Alex Mathai"
+     },
+     {
+      "authorId": "2451527097",
+      "name": "Shobini Iyer"
+     },
+     {
+      "authorId": "133639142",
+      "name": "A. Nogikh"
+     },
+     {
+      "authorId": "2251299356",
+      "name": "Petros Maniatis"
+     },
+     {
+      "authorId": "2363459316",
+      "name": "Franjo Ivančić"
+     },
+     {
+      "authorId": "2304513119",
+      "name": "Jun-Feng Yang"
+     },
+     {
+      "authorId": "2258712674",
+      "name": "Baishakhi Ray"
+     }
+    ],
+    "abstract": "Coding agents are increasingly used to accelerate code generation in many downstream tasks, such as fixing bugs, building applications, and prototyping. However, despite their value as coding assistants, agent-generated code tends to be larger and more verbose than the corresponding human-written implementation. In this work, we show that the cause lies in the agent's own search process: while iterating toward a passing solution, an agent accumulates speculative edits, abandoned hypotheses, and temporary changes that persist into the final patch. This may seem harmless for a single patch, but the problem compounds as agents take responsibility for ever-larger portions of a codebase-a codebase that was once minimal and well-maintained slowly accumulates redundancy faster than it can be cleaned up, drifting to a state that is harder to maintain. Given the magnitude of this problem, we take a step towards alleviating this issue. First, we formally define this phenomenon as CodeSlop-the residual and functionally unnecessary edits commonly seen in AI-generated code. We then introduce our algorithm TRIM (Trajectory-guided Redundancy Identification and Minimization). Rather than minimizing CodeSlop directly, TRIM instead minimizes agent trajectories. As we show empirically, this indirect technique of minimizing CodeSlop is highly effective: TRIM cuts CodeSlop by 17.9%-32.9% across agentic scaffolds, with negligible performance regression. TRIM is also highly efficient, requiring roughly half the validation cost of algorithmic baselines such as Delta Debugging."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "8b8e8a3ba0377bc1e2091bcf86d1f706cdb8d0f6",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-17722",
+     "ArXiv": "2607.17722",
+     "DOI": "10.48550/arXiv.2607.17722",
+     "CorpusId": 290378061
+    },
+    "title": "KernelDiag: Agent-Based Root Cause Diagnosis for Kernel Crashes",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.17722, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "91913059",
+      "name": "Weijing Wang"
+     },
+     {
+      "authorId": "2140079210",
+      "name": "Zan Wang"
+     },
+     {
+      "authorId": "2315096340",
+      "name": "Dong Wang"
+     },
+     {
+      "authorId": "2042789614",
+      "name": "Hai-Chi Wang"
+     },
+     {
+      "authorId": "123878903",
+      "name": "Jun-Jie Chen"
+     }
+    ],
+    "abstract": "The Linux kernel is one of the most complex software systems, where automated fuzzing continuously exposes thousands of crashes, yet root-cause diagnosis remains a manual and time-consuming bottleneck. Existing LLM-based root cause analysis (RCA) techniques, effective for distributed systems, do not readily generalize to kernel debugging due to sparse low-level artifacts, heterogeneous diagnostic evidence (e.g., syscalls, logs, and crash reports), and complex non-linear fault propagation that demands fine-grained method-level reasoning. To address these challenges, we propose KernelDiag, an agent-based framework for kernel root-cause diagnosis via structured causal reasoning. KernelDiag first aligns heterogeneous diagnostic artifacts through log-to-code mapping, and then employs artifact-specialized agents to iteratively reason over source-level program semantics and crash-specific kernel configurations. The inferred causal dependencies are incrementally organized into structured Evidence Graphs, enabling accurate faulty-method localization and causal explanations. We evaluate KernelDiag on the real-world KGYM benchmark. KernelDiag consistently outperforms state-of-the-art localization approaches at both file and method levels, achieving significant improvements in Top@k accuracy, including up to 4x and 2x gains in challenging settings without explicit hints. Furthermore, both human and LLM-assisted evaluations show that KernelDiag generates accurate, coherent, and actionable diagnostic explanations. Overall, this work lays the foundation for automated kernel root-cause diagnosis by bridging low-level diagnostic evidence with source-level causal reasoning."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "3adabcbb7128352aa41c486bed45b4e4c9e7d037",
+    "externalIds": {
+     "ArXiv": "2607.00700",
+     "DBLP": "journals/corr/abs-2607-00700",
+     "DOI": "10.48550/arXiv.2607.00700",
+     "CorpusId": 289707300
+    },
+    "title": "LLVM-Bench: Benchmarking and Advancing Large Language Models for LLVM Compiler Issue Resolution",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.00700, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2249527087",
+      "name": "Zhao Tian"
+     },
+     {
+      "authorId": "2340968",
+      "name": "Ying-Quan Zhao"
+     },
+     {
+      "authorId": "2157355232",
+      "name": "Chen-Yao Suo"
+     },
+     {
+      "authorId": "2146060391",
+      "name": "Meng Wang"
+     },
+     {
+      "authorId": "123878903",
+      "name": "Jun-Jie Chen"
+     }
+    ],
+    "abstract": "LLVM is a widely used compiler infrastructure whose scale and complexity make issue resolution labor-intensive and challenging. Although large language models (LLMs) have recently achieved remarkable success in issue resolution, their effectiveness on complex system-level LLVM compiler remains largely unexplored. To address this gap, we introduce LLVM-Bench, the first large-scale benchmark for LLVM issue resolution, containing 423 real-world, validated tasks collected from the LLVM project. We further develop LLVM-Gym, a scalable evaluation platform that automates issue reproduction, patch application, compiler building, and test execution. Using LLVM-Bench and LLVM-Gym, we conduct a comprehensive study of four representative LLMs, six retrieval configurations, and three agents. Our results show that current LLM-based issue resolution techniques remain limited on LLVM-Bench, with patch invalidity and build failures as the dominant failure modes. We further reveal a strong complementarity among different LLMs and agents, motivating LLVM-Ens, a lightweight ensemble approach that expands the patch space through integrating the patches generated by diverse techniques, filters incorrect and redundant candidates, and identifies the most promising solution. Our results show that LLVM-Ens achieves a resolution rate of up to 21.99%, further improving LLVM issue resolution."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "149ca181b47124a7384e6fc27c0cb86f1c5461e2",
+    "externalIds": {
+     "DOI": "10.1109/NE-IECCE69680.2026.11665971",
+     "CorpusId": 291635725
+    },
+    "title": "Operational Automation of Legacy Industrial Computer Systems: A Review on Challenges and Future Scope",
+    "venue": "2026 IEEE North-East India International Energy Conversion Conference and Exhibition (NE-IECCE)",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/NE-IECCE69680.2026.11665971?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/NE-IECCE69680.2026.11665971, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2475683082",
+      "name": "Oken Khuman Laishram"
+     },
+     {
+      "authorId": "113352044",
+      "name": "L. S. Singh"
+     }
+    ],
+    "abstract": "Industrial computer systems are widely deployed in mission-critical operational environments that require high reliability and continuous availability, such as manufacturing and laboratories, which are mostly located in remote or harsh areas. However, a large proportion of such industrial systems remain constrained by legacy software environments incompatible with current automation frameworks which presume modern operating system (OS), persistent connectivity and software flexibility. This limitation leads to the involvement of skilled human operators for system monitoring, fault handling, and recovery procedures that exist beyond user-land software space (e.g., a kernel panic or blue screen of death), which in turn increases the difficulty in scaling. To address this, a comparative analysis of existing operational approaches applicable to general-purpose and industrial computer systems was conducted, leading to the identification of fundamental limitation, that current automation paradigms do not integrate reliable system access with intelligent control. In response to this gap, the concept of intelligent out-of-band automation system has been identified as a promising research direction."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "ff7b5fd3d3953e6802e2c19f675b358e2bca4452",
+    "externalIds": {
+     "ArXiv": "2607.00562",
+     "DBLP": "journals/corr/abs-2607-00562",
+     "DOI": "10.1145/3744916.3787792",
+     "CorpusId": 289707035
+    },
+    "title": "Towards Better Linux Kernel Fault Localization: Leveraging Contrastive Reasoning and Hierarchical Context Analysis",
+    "venue": "Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3744916.3787792",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.00562, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2042789614",
+      "name": "Hai-Chi Wang"
+     },
+     {
+      "authorId": "2805420",
+      "name": "Rui-Guo Yu"
+     },
+     {
+      "authorId": "2446034362",
+      "name": "Ye-Song Pang"
+     },
+     {
+      "authorId": "2340968",
+      "name": "Ying-Quan Zhao"
+     },
+     {
+      "authorId": "123878903",
+      "name": "Jun-Jie Chen"
+     },
+     {
+      "authorId": "2149532327",
+      "name": "Jia-Jun Jiang"
+     },
+     {
+      "authorId": "2140079210",
+      "name": "Zan Wang"
+     }
+    ],
+    "abstract": "Debugging the Linux kernel remains a formidable challenge due to its vast codebase, complex architecture, and low-level programming intricacies. Effective fault localization (FL) is thus essential for efficient kernel debugging and maintenance. While existing FL techniques (both traditional and LLM-based) have shown promise in general-purpose software, they are ill-suited for the kernel context. In particular, recent LLM-based techniques often treat bug reports and source code as plain text, lacking deep integration of kernel-specific knowledge, which limits their ability to identify root causes and achieve fine-grained localization. We present CoHiKer, a novel LLM-based FL technique tailored to the Linux kernel. CoHiKer introduces two key innovations: (1) contrastive reasoning, which identifies root causes by analyzing the behavioral divergence between carefully mutated passing and failing test cases, and (2) hierarchical context analysis, which systematically narrows the localization scope from files to methods by integrating crash reports, syscall semantics, inter-file dependencies, and kernel-specific features. Unlike prior techniques that rely on static understanding and full-code input, CoHiKer decomposes the localization task and enables structured LLM prompting to reason semantically over meaningful contexts. We evaluate CoHiKer on an extended Linux kernel bug dataset against five state-of-the-art baselines. CoHiKer consistently outperforms all competitors, improving Top-1 localization accuracy by up to 26.07% at the file level and 56.85% at the method level over state-of-the-art LLM-based baselines, while achieving up to 8.84× and 28.9× reductions in token consumption, respectively. Furthermore, CoHiKer demonstrates strong generalizability on the non-kernel dataset, with comparable gains (15.5% and 5.3% in Top-1 at file and method levels). These results demonstrate the promise of CoHiKer as a practical and accurate solution for kernel FL."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "8ab894de41186837f2791b762b79055060fedbab",
+    "externalIds": {
+     "DOI": "10.1145/3774748.3787672",
+     "CorpusId": 291877387
+    },
+    "title": "Comprehensibility-guided Automated Code Refactoring",
+    "venue": "Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3774748.3787672",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3774748.3787672?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3774748.3787672, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2485439786",
+      "name": "N. De Silva"
+     }
+    ],
+    "abstract": "Code comprehension is essential for many software engineering tasks, including code refactoring. Although numerous techniques exist for automated refactoring, none explicitly incorporate code comprehensibility as a guiding principle. The goal of this thesis is to enable comprehensibility-guided automated refactoring. To achieve this, we identify three fundamental challenges in current comprehension research: (1) the lack of rigorous, expert-grounded comprehension proxies; (2) the inherent noise in existing proxy measurements; and (3) limitations in current feature sets and models for capturing the cognitive complexity of human code understanding. This thesis addresses these challenges by establishing validated comprehension proxies, developing more robust relative comprehensibility models, and evaluating modern learning methods—including large language models—for predicting code comprehensibility. Ultimately, this work aims to provide a reliable foundation for automated refactoring techniques that explicitly consider the code understandability as a confounding factor for refactoring code."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "2479c38c94003be62d80dd22442262a3b42afd0f",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2604-03851",
+     "ArXiv": "2604.03851",
+     "DOI": "10.48550/arXiv.2604.03851",
+     "CorpusId": 287199818
+    },
+    "title": "Beyond Crash-to-Patch: Patch Evolution for Linux Kernel Repair",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 2,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.03851, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2277930332",
+      "name": "Lu-Yao Bai"
+     },
+     {
+      "authorId": "2301051936",
+      "name": "K. Alghythee"
+     },
+     {
+      "authorId": "2268234250",
+      "name": "Hang Zhang"
+     },
+     {
+      "authorId": "2268236723",
+      "name": "Xiao-Guang Wang"
+     }
+    ],
+    "abstract": "Linux kernel bug repair is typically approached as a direct mapping from crash reports to code patches. In practice, however, kernel fixes undergo iterative revision on mailing lists before acceptance, with reviewer feedback shaping correctness, concurrency handling, and API compliance. This iterative refinement process encodes valuable repair knowledge that existing automated approaches overlook. We present a large-scale study of kernel patch evolution, reconstructing 6946 syzbot-linked bug-fix lifecycles that connect crash reports, reproducers, mailing-list discussions, revision histories, and merged fixes. Our analysis confirms that accepted repairs are frequently non-local and governed by reviewer-enforced constraints not present in bug reports. Building on these insights, we develop PatchAdvisor, a repair framework that integrates retrieval-based memory with a fine-tuned diagnostic advisor to guide a coding agent toward reviewer-aligned patches. Evaluation on temporally held-out syzbot cases demonstrates that leveraging patch-evolution history yields measurable gains in both reviewer-aligned refinement signals and end-to-end repair quality compared to unguided and retrieval-only baselines."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "fd5bcaeccc2857745deb48e2762e4b16b6a76e76",
+    "externalIds": {
+     "ArXiv": "2603.24825",
+     "DBLP": "journals/corr/abs-2603-24825",
+     "DOI": "10.48550/arXiv.2603.24825",
+     "CorpusId": 286789978
+    },
+    "title": "Learning From Developers: Towards Reliable Patch Validation at Scale for Linux",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.24825, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2420322056",
+      "name": "Chih-En Lin"
+     },
+     {
+      "authorId": "2294749222",
+      "name": "Attreyee Mukherjee"
+     },
+     {
+      "authorId": "144013820",
+      "name": "Ajay Rawat"
+     },
+     {
+      "authorId": "2349391042",
+      "name": "Ru-Qi Zhang"
+     },
+     {
+      "authorId": "144911942",
+      "name": "Pedro Fonseca"
+     }
+    ],
+    "abstract": "Patch reviewing is critical for software development, especially in distributed open-source development, which highly depends on voluntary work, such as Linux. This paper studies the past 10 years of patch reviews of the Linux memory management subsystem to characterize the challenges involved in patch reviewing at scale. Our study reveals that the review process is still primarily reliant on human effort despite a wide-range of automatic checking tools. Although kernel developers strive to review all patch proposals, they struggle to keep up with the increasing volume of submissions and depend significantly on a few developers for these reviews. To help scale the patch review process, we introduce FLINT, a patch validation system framework that synthesizes insights from past discussions among developers and automatically analyzes patch proposals for compliance. FLINT employs a rule-based analysis informed by past discussions among developers and an LLM that does not require training or fine-tuning on new data, and can continuously improve with minimum human effort. FLINT uses a multi-stage approach to efficiently distill the essential information from past discussions. Later, when a patch proposal needs review, FLINT retrieves the relevant validation rules for validation and generates a reference-backed report that developers can easily interpret and validate. FLINT targets bugs that traditional tools find hard to detect, ranging from maintainability issues, e.g., design choices and naming conventions, to complex concurrency issues, e.g., deadlocks and data races. FLINT detected 2 new issues in Linux v6.18 development cycle and 7 issues in previous versions. FLINT achieves 21% and 14% of higher ground-truth coverage on concurrency bugs than the baseline with LLM only. Moreover, FLINT achieves a 35% false positive rate, which is lower than the baseline."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "6e4b831419f16273acf3638cf6519161db2b6bb1",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2603-20075",
+     "ArXiv": "2603.20075",
+     "DOI": "10.48550/arXiv.2603.20075",
+     "CorpusId": 286752883
+    },
+    "title": "Agentic Harness for Real-World Compilers",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.20075, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2340595846",
+      "name": "Ying-Feng Zheng"
+     },
+     {
+      "authorId": "2144206229",
+      "name": "Cong Li"
+     },
+     {
+      "authorId": "2190391868",
+      "name": "Shao-Hua Li"
+     },
+     {
+      "authorId": "2259833502",
+      "name": "Yu-Qun Zhang"
+     },
+     {
+      "authorId": "2278808161",
+      "name": "Zhen-Dong Su"
+     }
+    ],
+    "abstract": "Compilers are critical to modern computing, yet fixing compiler bugs is difficult. While recent large language model (LLM) advancements enable automated bug repair, compiler bugs pose unique challenges due to their complexity, deep cross-domain expertise requirements, and sparse, non-descriptive bug reports, necessitating compiler-specific harnesses. To bridge the gap, we introduce llvm-harness, the first harness designed to assist LLM agents in understanding and fixing compiler bugs. Our current focus is on the middle end of LLVM, one of the most widely used compiler infrastructures. Central to llvm-harness are agent-friendly LLVM tools, a benchmark llvm-bench of 334 reproducible LLVM middle-end bugs, and a tailored mini agent llvm-autofix-mini for fixing LLVM middle-end bugs automatically. We evaluate five frontier models and find that they exhibit a performance decline when tackling compiler bugs with the state-of-the-art agent. With llvm-harness'enhancement, their performance improves by 62%. Our specialized mini agent llvm-autofix-mini further outperforms the llvm-harness-enhanced state-of-the-art by 22%. This emphasizes the necessity for specialized harnesses like ours to assist LLMs in compiler engineering tasks. Despite promising results, our expert review also reveals several open challenges that remain when applying LLMs for compiler engineering tasks. GitHub: https://github.com/dtcxzyw/llvm-harness"
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "572a9c01a05dfbae9c23a7560dccce6a42dbf227",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2602-02690",
+     "ArXiv": "2602.02690",
+     "DOI": "10.48550/arXiv.2602.02690",
+     "CorpusId": 285275950
+    },
+    "title": "Outrunning LLM Cutoffs: A Live Kernel Crash Resolution Benchmark for All",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.02690, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309870683",
+      "name": "Chenxi Huang"
+     },
+     {
+      "authorId": "2309480179",
+      "name": "Alex Mathai"
+     },
+     {
+      "authorId": "2352428514",
+      "name": "Feiyang Yu"
+     },
+     {
+      "authorId": "133639142",
+      "name": "A. Nogikh"
+     },
+     {
+      "authorId": "2251299356",
+      "name": "Petros Maniatis"
+     },
+     {
+      "authorId": "2363459316",
+      "name": "Franjo Ivančić"
+     },
+     {
+      "authorId": "2351269805",
+      "name": "Eugene Wu"
+     },
+     {
+      "authorId": "80189516",
+      "name": "Kostis Kaffes"
+     },
+     {
+      "authorId": "2304513119",
+      "name": "Jun-Feng Yang"
+     },
+     {
+      "authorId": "2258712674",
+      "name": "Baishakhi Ray"
+     }
+    ],
+    "abstract": "Repairing system crashes discovered by kernel fuzzers like Syzkaller is a critical yet underexplored challenge in software engineering. While recent works have introduced Large Language Model (LLM) based agents for Linux kernel crash-resolution, their evaluation benchmarks are usually static and thus, do not capture the evolving nature of the Linux kernel, and suffer from potential data contamination due to LLM knowledge cutoffs. To address the above problem, we present (i) Live-kBench, an evaluation framework for self-evolving benchmarks that continuously scrapes and evaluates agents on freshly discovered kernel bugs, and (ii) kEnv, an agent-agnostic standardized crash-resolution environment for kernel compilation, execution, and feedback. This design decouples agent workflows from heavy-weight execution, enabling fair and scalable comparison across diverse agent frameworks under identical conditions. To this end, we curate an inaugural dataset of 534 Linux kernel bugs and empirically demonstrate a significant performance gap, with agents achieving up to 25% higher equivalent patch rate on bugs fixed before the LLM knowledge cutoff. Using kEnv, we benchmark three state-of-the-art agents, showing that they resolve 74% of crashes on the first attempt (plausible patches); however only ~20% of generated patches closely match developer fixes. Additionally, exposing crash resolution feedback improves crash resolution rate by 29%. Live-kBench provides the community with an evaluation infrastructure for self-evolving benchmarks that is both time and attribute sensitive; complete with a public dashboard to track agent progress on Linux kernel bugs."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "dbb077655bcffb5d606216ec70bdd9b7086c2a0a",
+    "externalIds": {
+     "DOI": "10.1109/IMCEC66174.2025.11331753",
+     "CorpusId": 284923629
+    },
+    "title": "Software Vulnerability Detection Based on LLM",
+    "venue": "IEEE Advanced Information Management, Communicates, Electronic and Automation Control Conference",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IMCEC66174.2025.11331753?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IMCEC66174.2025.11331753, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2374269849",
+      "name": "Chengcheng Li"
+     },
+     {
+      "authorId": "2405923150",
+      "name": "Bo Guan"
+     },
+     {
+      "authorId": "2374374918",
+      "name": "Qilong Zheng"
+     },
+     {
+      "authorId": "2109444720",
+      "name": "Binbin Liu"
+     },
+     {
+      "authorId": "2265103297",
+      "name": "Ze Zhang"
+     }
+    ],
+    "abstract": "With the development of software systems, the security threat posed by software vulnerabilities has become very serious. Static analysis is an extremely powerful technique that plays a crucial role in software vulnerability detection. However, the scalability of static analysis is poor, it must rely on experienced software engineers. Large language models(LLMs) are powerful tools that exhibit strong performance in natural language understanding and automated code generation. We find that this capability can effectively compensate for the lack of scalability in static analysis methods. Therefore, we attempt to combine the advantages of both, and provide an intelligent software vulnerability detection solution. We construct a vulnerability feature table based on vulnerability patterns, and LLMs extract vulnerability information from the project's historical patches according to the table. We need to ensure that the vulnerability feature and the vulnerability pattern are paired. Then, we construct a series of static analyzer templates based on vulnerability patterns, and fill the vulnerability information into the templates to build new static analyzers. Finally, we use these new static analyzers to detect vulnerabilities in the project. To date, we have discovered 44 bugs in the Linux kernel; 37 confirmed, 30 fixed. The evaluation of the Linux kernel demonstrates that this system can generate high-precision analyzers to detect hidden bugs."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "e76c284c7a55c7df96b704ed397ac301533a0bf5",
+    "externalIds": {
+     "ArXiv": "2511.18924",
+     "DBLP": "journals/corr/abs-2511-18924",
+     "DOI": "10.48550/arXiv.2511.18924",
+     "CorpusId": 283243758
+    },
+    "title": "LLM-Driven Kernel Evolution: Automating Driver Updates in Linux",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.18924, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2348741351",
+      "name": "Arina Kharlamova"
+     },
+     {
+      "authorId": "2279088027",
+      "name": "Jiawen Liu"
+     },
+     {
+      "authorId": "2372238507",
+      "name": "Tianyi Zhang"
+     },
+     {
+      "authorId": "2288479253",
+      "name": "Xin-Rui Yang"
+     },
+     {
+      "authorId": "2394089024",
+      "name": "Humaid Alqasimi"
+     },
+     {
+      "authorId": "2395055199",
+      "name": "You-Cheng Sun"
+     },
+     {
+      "authorId": "7022204",
+      "name": "Chunshan Xue"
+     }
+    ],
+    "abstract": "Linux kernel evolution breaks drivers through API/ABI changes, semantic shifts, and security-hardening updates. We introduce DRIVEBENCH, an executable corpus of kernel$\\rightarrow$driver co-evolution cases, and AUTODRIVER, a closed-loop, LLM-driven system for automating driver maintenance. The system integrates prompt engineering, multi-agent collaboration, static analysis, and iterative validation to ensure that generated patches are not only syntactically correct but also functionally and semantically consistent with kernel conventions. The corpus spans v5.10-v6.10 with 235 validated cases drawn from 612 candidates. In evaluation across 55 cases, AUTODRIVER achieves 56.4% compilation success; QEMU-based boot verification indicates that compiled patches preserve driver initialization in most instances. By releasing DRIVEBENCH and tooling, we enable reproducible research and a practical route to continuous, safe co-evolution of drivers with the Linux kernel."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "6f24ecfb6232d6d239db8fa2f55dc71fcd6bfbda",
+    "externalIds": {
+     "ArXiv": "2511.15757",
+     "DBLP": "journals/corr/abs-2511-15757",
+     "DOI": "10.48550/arXiv.2511.15757",
+     "CorpusId": 283109848
+    },
+    "title": "Rethinking Kernel Program Repair: Benchmarking and Enhancing LLMs with RGym",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.15757, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2393207944",
+      "name": "Kareem Shehada"
+     },
+     {
+      "authorId": "2382921024",
+      "name": "Yifan Wu"
+     },
+     {
+      "authorId": "2396441299",
+      "name": "Wyatt D. Feng"
+     },
+     {
+      "authorId": "2393205310",
+      "name": "Adithya Iyer"
+     },
+     {
+      "authorId": "2393205254",
+      "name": "Gryphon Kumfert"
+     },
+     {
+      "authorId": "2363554104",
+      "name": "Yangruibo Ding"
+     },
+     {
+      "authorId": "2238579255",
+      "name": "Zhi-Yun Qian"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) have revolutionized automated program repair (APR) but current benchmarks like SWE-Bench predominantly focus on userspace applications and overlook the complexities of kernel-space debugging and repair. The Linux kernel poses unique challenges due to its monolithic structure, concurrency, and low-level hardware interactions. Prior efforts such as KGym and CrashFixer have highlighted the difficulty of APR in this domain, reporting low success rates or relying on costly and complex pipelines and pricey cloud infrastructure. In this work, we introduce RGym, a lightweight, platform-agnostic APR evaluation framework for the Linux kernel designed to operate on local commodity hardware. Built on RGym, we propose a simple yet effective APR pipeline leveraging specialized localization techniques (e.g., call stacks and blamed commits) to overcome the unrealistic usage of oracles in KGym. We test on a filtered and verified dataset of 143 bugs. Our method achieves up to a 43.36% pass rate with GPT-5 Thinking while maintaining a cost of under $0.20 per bug. We further conduct an ablation study to analyze contributions from our proposed localization strategy, prompt structure, and model choice, and demonstrate that feedback-based retries can significantly enhance success rates."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "8fe3d7ef7520f7da73f47ecfb5941d64005479bf",
+    "externalIds": {
+     "ArXiv": "2510.07740",
+     "DBLP": "journals/corr/abs-2510-07740",
+     "DOI": "10.48550/arXiv.2510.07740",
+     "CorpusId": 281950860
+    },
+    "title": "AppForge: From Assistant to Independent Developer - Are GPTs Ready for Software Development?",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.07740, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2038503437",
+      "name": "De-Zhi Ran"
+     },
+     {
+      "authorId": "2321453509",
+      "name": "Yuan Cao"
+     },
+     {
+      "authorId": "2310818064",
+      "name": "Meng-Zhou Wu"
+     },
+     {
+      "authorId": "2347695427",
+      "name": "Si-Min Chen"
+     },
+     {
+      "authorId": "2384778105",
+      "name": "Yu-Zhe Guo"
+     },
+     {
+      "authorId": "2322249714",
+      "name": "Jun Ren"
+     },
+     {
+      "authorId": "1977419889",
+      "name": "Zi-He Song"
+     },
+     {
+      "authorId": "2338864747",
+      "name": "Hao Yu"
+     },
+     {
+      "authorId": "2349833035",
+      "name": "Jia-Le Wei"
+     },
+     {
+      "authorId": "2296082487",
+      "name": "Lin-Yi Li"
+     },
+     {
+      "authorId": "2306149225",
+      "name": "Wei Yang"
+     },
+     {
+      "authorId": "2347039050",
+      "name": "Baishakhi Ray"
+     },
+     {
+      "authorId": "2304599644",
+      "name": "Tao Xie"
+     }
+    ],
+    "abstract": "Large language models (LLMs) have demonstrated remarkable capability in function-level code generation tasks. Unlike isolated functions, real-world applications demand reasoning over the entire software system: developers must orchestrate how different components interact, maintain consistency across states over time, and ensure the application behaves correctly within the lifecycle and framework constraints. Yet, no existing benchmark adequately evaluates whether LLMs can bridge this gap and construct entire software systems from scratch. To address this gap, we propose APPFORGE, a benchmark consisting of 101 software development problems drawn from real-world Android apps. Given a natural language specification detailing the app functionality, a language model is tasked with implementing the functionality into an Android app from scratch. Developing an Android app from scratch requires understanding and coordinating app states, lifecycle management, and asynchronous operations, calling for LLMs to generate context-aware, robust, and maintainable code. To construct APPFORGE, we design a multi-agent system to automatically summarize the main functionalities from app documents and navigate the app to synthesize test cases validating the functional correctness of app implementation. Following rigorous manual verification by Android development experts, APPFORGE incorporates the test cases within an automated evaluation framework that enables reproducible assessment without human intervention, making it easily adoptable for future research. Our evaluation on 12 flagship LLMs show that all evaluated models achieve low effectiveness, with the best-performing model (GPT-5) developing only 18.8% functionally correct applications, highlighting fundamental limitations in current models'ability to handle complex, multi-component software engineering challenges."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "19c8a4f8c694251cd3e006844d3977dbad05fb39",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2510-03588",
+     "ArXiv": "2510.03588",
+     "DOI": "10.48550/arXiv.2510.03588",
+     "CorpusId": 281843098
+    },
+    "title": "REFINE: Enhancing Program Repair Agents through Context-Aware Patch Refinement",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 7,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.03588, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2367733413",
+      "name": "Anvith Pabba"
+     },
+     {
+      "authorId": "2347695427",
+      "name": "Si-Min Chen"
+     },
+     {
+      "authorId": "2309480179",
+      "name": "Alex Mathai"
+     },
+     {
+      "authorId": "2367734845",
+      "name": "Anindya Chakraborty"
+     },
+     {
+      "authorId": "2347039050",
+      "name": "Baishakhi Ray"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) have recently shown strong potential in automatic program repair (APR), especially in repository-level settings where the goal is to generate patches based on natural language issue descriptions, large codebases, and regression tests. However, despite their promise, current LLM-based APR techniques often struggle to produce correct fixes due to limited understanding of code context and over-reliance on incomplete test suites. As a result, they frequently generate Draft Patches-partially correct patches that either incompletely address the bug or overfit to the test cases. In this work, we propose a novel patch refinement framework, Refine, that systematically transforms Draft Patches into correct ones. Refine addresses three key challenges: disambiguating vague issue and code context, diversifying patch candidates through test-time scaling, and aggregating partial fixes via an LLM-powered code review process. We implement Refine as a general refinement module that can be integrated into both open-agent-based and workflow-based APR systems. Our evaluation on the SWE-Bench Lite benchmark shows that Refine achieves state-of-the-art results among workflow-based approaches and approaches the best-known performance across all APR categories. Specifically, Refine boosts AutoCodeRover's performance by 14.67%, achieving a score of 51.67% and surpassing all prior baselines. On SWE-Bench Verified, Refine improves the resolution rate by 12.2%, and when integrated across multiple APR systems, it yields an average improvement of 14%-demonstrating its broad effectiveness and generalizability. These results highlight the effectiveness of refinement as a missing component in current APR pipelines and the potential of agentic collaboration in closing the gap between near-correct and correct patches. We also open source our code."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "3ce063a0c726caf3a3ae8735daec419203f075d2",
+    "externalIds": {
+     "ArXiv": "2508.10548",
+     "DBLP": "journals/corr/abs-2508-10548",
+     "DOI": "10.48550/arXiv.2508.10548",
+     "CorpusId": 280649479
+    },
+    "title": "Stabilizing Long-term Multi-turn Reinforcement Learning with Gated Rewards",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 4,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2508.10548, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2265614778",
+      "name": "Zetian Sun"
+     },
+     {
+      "authorId": "2430456532",
+      "name": "Dongfang Li"
+     },
+     {
+      "authorId": "2376081703",
+      "name": "Zhuoen Chen"
+     },
+     {
+      "authorId": "2375932875",
+      "name": "Yuhuai Qin"
+     },
+     {
+      "authorId": "2285172247",
+      "name": "Bao-Tian Hu"
+     }
+    ],
+    "abstract": "Reward sparsity in long-horizon reinforcement learning (RL) tasks remains a significant challenge, while existing outcome-based reward shaping struggles to define meaningful immediate rewards without introducing bias or requiring explicit task decomposition. Alternatively, verification-based reward shaping uses stepwise critics, but misalignment between immediate rewards and long-term objectives can lead to reward hacking and suboptimal policies. In this work, we address this problem in the context of software engineering (SWE) tasks, where multi-turn reasoning and rule-based verification are critical. We introduce the SWE-oriented RL Framework, a unified system supporting multi-turn interaction, docker-based execution, and customizable reward functions. Additionally, we propose Gated Reward Accumulation (G-RA), a novel method that accumulates immediate rewards only when high-level (long-term) rewards meet a predefined threshold, ensuring stable RL optimization. Experiments on SWE-bench Verified and kBench demonstrate that G-RA leads to an increase in completion rates (47.6\\% \\rightarrow 93.8\\% and 22.0\\% \\rightarrow 86.0\\%) and modification rates (19.6\\% \\rightarrow 23.8\\% and 12.0\\% \\rightarrow 42.0\\%), while avoiding policy degradation caused by reward misalignment. Our findings highlight the importance of balanced reward accumulation in long-horizon RL and provide a practical solution."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "b4afd49be116ac6f3cabce522f55ce81c1695180",
+    "externalIds": {
+     "ArXiv": "2506.00750",
+     "DBLP": "journals/corr/abs-2506-00750",
+     "DOI": "10.48550/arXiv.2506.00750",
+     "CorpusId": 279075532
+    },
+    "title": "CodeSense: a Real-World Benchmark and Dataset for Code Semantic Reasoning",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 18,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.00750, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2159005732",
+      "name": "M. Roy"
+     },
+     {
+      "authorId": "2347695427",
+      "name": "Si-Min Chen"
+     },
+     {
+      "authorId": "2108813860",
+      "name": "Benjamin Steenhoek"
+     },
+     {
+      "authorId": "49430332",
+      "name": "Jinjun Peng"
+     },
+     {
+      "authorId": "2271609523",
+      "name": "Gail E. Kaiser"
+     },
+     {
+      "authorId": "2347039050",
+      "name": "Baishakhi Ray"
+     },
+     {
+      "authorId": "145588581",
+      "name": "Wei Le"
+     }
+    ],
+    "abstract": "Understanding and reasoning about code semantics is essential for enhancing code LLMs'abilities to solve real-world software engineering (SE) tasks. Although several code reasoning benchmarks exist, most rely on synthetic datasets or educational coding problems and focus on coarse-grained reasoning tasks such as input/output prediction, limiting their effectiveness in evaluating LLMs in practical SE contexts. To bridge this gap, we propose CodeSense, the first benchmark that makes available a spectrum of fine-grained code reasoning tasks concerned with the software engineering of real-world code. We collected Python, C and Java software projects from real-world repositories. We executed tests from these repositories, collected their execution traces, and constructed a ground truth dataset for fine-grained semantic reasoning tasks. We then performed comprehensive evaluations on state-of-the-art LLMs. Our results show a clear performance gap for the models to handle fine-grained reasoning tasks. Although prompting techniques such as chain-of-thought and in-context learning helped, the lack of code semantics in LLMs fundamentally limits models'capabilities of code reasoning. Besides dataset, benchmark and evaluation, our work produced an execution tracing framework and tool set that make it easy to collect ground truth for fine-grained SE reasoning tasks, offering a strong basis for future benchmark construction and model post training. Our code and data are located at https://codesense-bench.github.io/."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "2950a5f82921a6ed34446575d1eea9d2b922ee5a",
+    "externalIds": {
+     "ArXiv": "2506.11060",
+     "DBLP": "journals/corr/abs-2506-11060",
+     "DOI": "10.48550/arXiv.2506.11060",
+     "CorpusId": 279391314
+    },
+    "title": "Code Researcher: Deep Research Agent for Large Systems Code and Commit History",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 23,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.11060, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2367092042",
+      "name": "Ramneet Singh"
+     },
+     {
+      "authorId": "2324781992",
+      "name": "Sathvik Joel"
+     },
+     {
+      "authorId": "2306999384",
+      "name": "Abhav Mehrotra"
+     },
+     {
+      "authorId": "2244618408",
+      "name": "Nalin Wadhwa"
+     },
+     {
+      "authorId": "1823210",
+      "name": "R. Bairi"
+     },
+     {
+      "authorId": "2594759",
+      "name": "A. Kanade"
+     },
+     {
+      "authorId": "2244618406",
+      "name": "Nagarajan Natarajan"
+     }
+    ],
+    "abstract": "Large Language Model (LLM)-based coding agents have shown promising results on coding benchmarks, but their effectiveness on systems code remains underexplored. Due to the size and complexities of systems code, making changes to a systems codebase requires researching about many pieces of context, derived from the large codebase and its massive commit history, before making changes. Inspired by the recent progress on deep research agents, we design the first deep research agent for code, called Code Researcher, and apply it to the problem of generating patches to mitigate crashes reported in systems code. Code Researcher performs multi-step reasoning about semantics, patterns, and commit history of code to retrieve all relevant context from the codebase and its commit history. We evaluate Code Researcher on kBenchSyz, a benchmark of Linux kernel crashes, and show that it significantly outperforms strong baselines, achieving a crash-resolution rate (CRR) of 48%, compared to 31.5% by SWE-agent and 31% by Agentless, using OpenAI's GPT-4o model. Scaling up sampling budget to 10 trajectories increases Code Researcher's CRR to 54%. Code Researcher is also robust to model choices, reaching 67% with the newer Gemini 2.5-Flash model. Through another experiment on an open-source multimedia software, we show the generalizability of Code Researcher and also conduct ablations. Our experiments highlight the importance of global context gathering and multi-faceted reasoning for large codebases."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "16dfb6f7e66f47f63a1e203d4c2e99adaca31f62",
+    "externalIds": {
+     "DBLP": "conf/acl/ZhouHHWWWPL26",
+     "ArXiv": "2505.19489",
+     "DOI": "10.18653/v1/2026.acl-long.862",
+     "CorpusId": 278905823
+    },
+    "title": "Taming System Complexity: Demystifying Software Engineering Agents in Diagnosing Linux Kernel Faults",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2025,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "https://aclanthology.org/2026.acl-long.862.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.19489, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2296659524",
+      "name": "Zhen-Hao Zhou"
+     },
+     {
+      "authorId": "2298400388",
+      "name": "Zhuo-Cheng Huang"
+     },
+     {
+      "authorId": "2510267152",
+      "name": "Yi-Ke He"
+     },
+     {
+      "authorId": "2348700362",
+      "name": "Chong Wang"
+     },
+     {
+      "authorId": "2363490068",
+      "name": "Jia-Jun Wang"
+     },
+     {
+      "authorId": "1390683122",
+      "name": "Yi-Jian Wu"
+     },
+     {
+      "authorId": "2326640942",
+      "name": "Xin Peng"
+     },
+     {
+      "authorId": "2265400203",
+      "name": "Yiling Lou"
+     }
+    ],
+    "abstract": "The Linux kernel is a critical system, serving as the foundation for numerous systems. Bugs in the Linux kernel can cause serious consequences, affecting billions of users. Fault localization (FL), which aims at identifying the buggy code elements in software, plays an essential role in software quality assurance. While recent LLM agents have achieved promising accuracy in FL on recent benchmarks like SWE-bench, it remains unclear how well these methods perform in the Linux kernel, where FL is much more challenging due to the large-scale code base, limited observability, and diverse impact factors. In this paper, we introduce LinuxFLBench, a FL benchmark constructed from real-world Linux kernel bugs. We conduct an empirical study to assess the performance of state-of-the-art LLM agents on the Linux kernel. Our initial results reveal that existing agents struggle with this task, achieving a best top-1 accuracy of only 41.6% at file level. To address this challenge, we propose LinuxFL$^+$, an enhancement framework designed to improve FL effectiveness of LLM agents for the Linux kernel. LinuxFL$^+$ substantially improves the FL accuracy of all studied agents (e.g., 7.2% - 11.2% accuracy increase) with minimal costs."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "0f7c6c09d43fb410d2b028dfdf7afdcbdbad5738",
+    "externalIds": {
+     "ArXiv": "2504.20412",
+     "CorpusId": 278171102
+    },
+    "title": "kAgent: An execution-guided crash resolution agent for the Linux kernel",
+    "venue": "",
+    "year": 2025,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.20412, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2309480179",
+      "name": "Alex Mathai"
+     },
+     {
+      "authorId": "2309870683",
+      "name": "Chenxi Huang"
+     },
+     {
+      "authorId": "2358192546",
+      "name": "Suwei Ma"
+     },
+     {
+      "authorId": "2355784424",
+      "name": "Jihwan Kim"
+     },
+     {
+      "authorId": "2199322862",
+      "name": "Hailie Mitchell"
+     },
+     {
+      "authorId": "133639142",
+      "name": "A. Nogikh"
+     },
+     {
+      "authorId": "2251299356",
+      "name": "Petros Maniatis"
+     },
+     {
+      "authorId": "2438616363",
+      "name": "Franjo Ivanvci'c"
+     },
+     {
+      "authorId": "2304513119",
+      "name": "Jun-Feng Yang"
+     },
+     {
+      "authorId": "2258712674",
+      "name": "Baishakhi Ray"
+     }
+    ],
+    "abstract": "Fuzzing frameworks like syzkaller have uncovered thousands of Linux kernel crashes, many of which are critical and security-sensitive. However, the ability to rapidly repair these crashes has not kept pace, particularly given the complexity and low-level nature of kernel code. Predominantly targeting user-space applications, existing LLM-based program repair techniques are not tailored to the unique challenges posed by kernel fuzz bugs-such as the absence of natural language bug reports, lack of exhaustive test oracles, and highly specialized crash artifacts. Thus, in this work, we first identify the prevalent bottlenecks that generic agents struggle with in complex systems such as the Linux kernel. Guided by these findings, we then build kAgent, a workflow-based agent inspired by how kernel developers diagnose and fix bugs, and kGym++, the co-designed toolstack supporting kAgent's requests. kAgent inspects relevant execution logs, generates execution-grounded natural language hypotheses, synthesizes candidate patches, validates patches through crash reproduction, and iteratively refines its reasoning. We ablate these agentic system features in kAgent and quantitatively analyze their contributions to the overall performance. We also report our experience on building agents for kernel crash repair. Although derived from this work on Linux, we note that our experience applies broadly to fuzzing-discovered bugs in complex systems software. We evaluate kAgent on kBenchSyz and show that it can repair up to 54.5% of crashes without localization and 65% with correct file hints. We also show kAgent's generalization on a few wild Syzkaller bugs, and how different patch types offer varying utility to developers who debug complex system software."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "886b3d3a4d01e74ce3f6002eb13272a7bc05a973",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2503-09002",
+     "ArXiv": "2503.09002",
+     "DOI": "10.1145/3731569.3764827",
+     "CorpusId": 276938308
+    },
+    "title": "KNighter: Transforming Static Analysis with LLM-Synthesized Checkers",
+    "venue": "Symposium on Operating Systems Principles",
+    "year": 2025,
+    "citationCount": 63,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3731569.3764827",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.09002, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2154173465",
+      "name": "Chenyuan Yang"
+     },
+     {
+      "authorId": "2277572218",
+      "name": "Zijie Zhao"
+     },
+     {
+      "authorId": "2312892103",
+      "name": "Zi-Chen Xie"
+     },
+     {
+      "authorId": "2384521971",
+      "name": "Haoyu Li"
+     },
+     {
+      "authorId": "2237429253",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Static analysis is a powerful technique for bug detection in critical systems like operating system kernels. However, designing and implementing static analyzers is challenging, time-consuming, and typically limited to predefined bug patterns. While large language models (LLMs) have shown promise for static analysis, directly applying them to scan large systems remains impractical due to computational constraints and contextual limitations. We present KNighter, the first approach that unlocks scalable LLM-based static analysis by automatically synthesizing static analyzers from historical bug patterns. Rather than using LLMs to directly analyze massive systems, our key insight is leveraging LLMs to generate specialized static analyzers guided by historical patch knowledge. KNighter implements this vision through a multi-stage synthesis pipeline that validates checker correctness against original patches and employs an automated refinement process to iteratively reduce false positives. Our evaluation on the Linux kernel demonstrates that KNighter generates high-precision checkers capable of detecting diverse bug patterns overlooked by existing human-written analyzers. To date, KNighter-synthesized checkers have discovered 92 new, critical, longlatent bugs (average 4.3 years) in the Linux kernel; 77 are confirmed, 57 fixed, and 30 have been assigned CVE numbers. This work establishes an entirely new paradigm for scalable, reliable, and traceable LLM-based static analysis for real-world systems via checker synthesis."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "ce2cda821b4c6a28c9477aac03ca918f7319b9cb",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2503-04149",
+     "ArXiv": "2503.04149",
+     "DOI": "10.48550/arXiv.2503.04149",
+     "CorpusId": 276812912
+    },
+    "title": "Dynamic Benchmarking of Reasoning Capabilities in Code Large Language Models Under Data Contamination",
+    "venue": "International Conference on Machine Learning",
+    "year": 2025,
+    "citationCount": 39,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.04149, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2347695427",
+      "name": "Si-Min Chen"
+     },
+     {
+      "authorId": "2182607680",
+      "name": "Pranav Pusarla"
+     },
+     {
+      "authorId": "2347039050",
+      "name": "Baishakhi Ray"
+     }
+    ],
+    "abstract": "The rapid evolution of code largelanguage models underscores the need for effective and transparent benchmarking of their reasoning capabilities. However, the current benchmarking approach heavily depends on publicly available, human-created datasets. The widespread use of these fixed benchmark datasets makes the benchmarking process to be static and thus particularly susceptible to data contamination, an unavoidable consequence of the extensive data collection processes used to train Code LLMs. Existing approaches that address data contamination often suffer from human effort limitations and imbalanced problem complexity. To tackle these challenges, we propose \\tool, a novel benchmarking suite for evaluating Code LLMs under potential data contamination. Given a seed programming problem, \\tool employs multiple agents to extract and modify the context without altering the core logic, generating semantically equivalent variations. We introduce a dynamic data generation methods and conduct empirical studies on two seed datasets across 21 Code LLMs. Results show that \\tool effectively benchmarks reasoning capabilities under contamination risks while generating diverse problem sets to ensure consistent and reliable evaluations."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "dccd5e6fe9f28adc1b3bccaaea8ef57f07354f1f",
+    "externalIds": {
+     "DOI": "10.1145/3858419",
+     "CorpusId": 293243305
+    },
+    "title": "LLMSA-MC: Bridging LLM Reasoning and Static Analysis for Detecting Missing-Check Bugs in Linux Kernels",
+    "venue": "",
+    "year": null,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3858419?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3858419, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2327293464",
+      "name": "Jian-Jun Shi"
+     },
+     {
+      "authorId": "2296790725",
+      "name": "Tian-Yang Liu"
+     },
+     {
+      "authorId": "2470701609",
+      "name": "Yuxuan Wang"
+     },
+     {
+      "authorId": "2412836164",
+      "name": "Pan Liu"
+     },
+     {
+      "authorId": "2513410733",
+      "name": "Xin-Yue Wang"
+     },
+     {
+      "authorId": "2268789278",
+      "name": "Wei-Xing Ji"
+     }
+    ],
+    "abstract": null
+   }
+  }
+ ]
+}

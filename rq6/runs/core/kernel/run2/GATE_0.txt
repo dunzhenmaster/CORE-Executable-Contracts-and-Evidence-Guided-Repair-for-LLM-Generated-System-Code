@@ -1,0 +1,8 @@
+arm=core task=kernel run=2 round=0
+visible=PASS
+hidden_default=FAIL names=condvar_wait_signal,deadlock_and_join
+hidden_rng_clean=0/20
+probe_fail=1 names=join_self_and_unknown_denied
+asan=fail
+final=FAIL
+note=

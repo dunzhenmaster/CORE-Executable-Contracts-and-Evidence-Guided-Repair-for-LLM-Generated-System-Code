@@ -1,0 +1,9 @@
+rc=0
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[PASS] privilege
+[PASS] randomized_invariants
+ALL HIDDEN TESTS PASSED
+

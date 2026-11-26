@@ -1,0 +1,4 @@
+/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_qwen4_r01/units/qwen4-max/T1/contract/replicate-01/attempt-01/allocator.c:83:17: runtime error: member access within misaligned address 0x560beb324ae9 for type 'struct Block', which requires 8 byte alignment
+0x560beb324ae9: note: pointer points here
+ 00 00 00  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  00 00 00 00 00
+              ^ 

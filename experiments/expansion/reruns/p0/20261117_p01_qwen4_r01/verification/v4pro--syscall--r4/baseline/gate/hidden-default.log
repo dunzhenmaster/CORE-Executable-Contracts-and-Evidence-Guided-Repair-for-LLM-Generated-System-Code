@@ -1,0 +1,8 @@
+[PASS] basic_paths
+[FAIL] pointer_validation: POP did not reject an unusable user pointer with -SYS_EFAULT
+[PASS] abi_width
+[PASS] capacity_and_errors
+[FAIL] privilege: the new capacity of 64 did not take effect
+[FAIL] randomized_invariants: SYS_LIMIT deviated from the contract model
+3 HIDDEN TEST(S) FAILED
+

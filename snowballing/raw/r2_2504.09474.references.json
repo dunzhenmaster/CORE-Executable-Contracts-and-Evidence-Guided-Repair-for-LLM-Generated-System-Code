@@ -1,0 +1,3983 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.09474, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "MigGPT: Harnessing Large Language Models for Automated Migration of Out-of-Tree Linux Kernel Patches Across Versions",
+  "authors": [
+   {
+    "authorId": "2182218538",
+    "name": "Pucheng Dang"
+   },
+   {
+    "authorId": "2110180755",
+    "name": "Di Huang"
+   },
+   {
+    "authorId": "2316828670",
+    "name": "Dong Li"
+   },
+   {
+    "authorId": "2223154653",
+    "name": "Kang Chen"
+   },
+   {
+    "authorId": "1742399798",
+    "name": "Yuanbo Wen"
+   },
+   {
+    "authorId": "2467964610",
+    "name": "Qi Guo"
+   },
+   {
+    "authorId": "2109635961",
+    "name": "Xin-Gui Hu"
+   },
+   {
+    "authorId": "2056680170",
+    "name": "Ninghui Sun"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "23b41a14d8d3496f000bfe01a7f0fdee3fdbc7b4",
+    "externalIds": {
+     "DBLP": "conf/icse/XuMZZCHLW25",
+     "DOI": "10.1109/ICSE-Companion66252.2025.00079",
+     "CorpusId": 279323510
+    },
+    "title": "CKGFuzzer: LLM-Based Fuzz Driver Generation Enhanced By Code Knowledge Graph",
+    "venue": "2025 IEEE/ACM 47th International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+    "year": 2025,
+    "citationCount": 36,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2411.11532",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSE-Companion66252.2025.00079?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSE-Companion66252.2025.00079, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2300487835",
+      "name": "Hanxiang Xu"
+     },
+     {
+      "authorId": "2366170770",
+      "name": "Wei Ma"
+     },
+     {
+      "authorId": "2289635519",
+      "name": "Ti Zhou"
+     },
+     {
+      "authorId": "2268172135",
+      "name": "Yan-Jie Zhao"
+     },
+     {
+      "authorId": "2300368154",
+      "name": "Kai Chen"
+     },
+     {
+      "authorId": "2113360817",
+      "name": "Q. Hu"
+     },
+     {
+      "authorId": "2269024316",
+      "name": "Yang Liu"
+     },
+     {
+      "authorId": "2297724844",
+      "name": "Hao-Yu Wang"
+     }
+    ],
+    "abstract": "In recent years, the programming capabilities of large language models (LLMs) have garnered significant attention. Fuzz testing, a highly effective technique, plays a key role in enhancing software reliability and detecting vulnerabilities. However, traditional fuzz testing tools rely on manually crafted fuzz drivers, which can limit both testing efficiency and effectiveness. To address this challenge, we propose an automated fuzz testing method driven by a code knowledge graph and powered by an LLM-based intelligent agent system, referred to as CKGFuzzer. We approach fuzz driver creation as a code generation task, leveraging the knowledge graph of the code repository to automate the generation process within the fuzzing loop, while continuously refining both the fuzz driver and input seeds. The code knowledge graph is constructed through interprocedural program analysis, where each node in the graph represents a code entity, such as a function or a file. The knowledge graph-enhanced CKGFuzzer not only effectively resolves compilation errors in fuzz drivers and generates input seeds tailored to specific API usage scenarios, but also analyzes fuzz driver crash reports, assisting developers in improving code quality. By querying the knowledge graph of the code repository and learning from API usage scenarios, we can better identify testing targets and understand the specific purpose of each fuzz driver. We evaluated our approach using eight open-source software projects. The experimental results indicate that CKGFuzzer achieved an average improvement of 8.73% in code coverage compared to state-of-the-art techniques. Additionally, CKGFuzzer reduced the manual review workload in crash case analysis by 84.4% and successfully detected 11 real bugs (including nine previously unreported bugs) across the tested libraries. Our research enhances the overall performance of fuzz testing by refining fuzz driver generation strategies and input seed analysis, offering a more effective solution for vulnerability remediation and software quality improvement."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "404d0035005694e7a72706f84add310c823aead8",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2503-09663",
+     "ArXiv": "2503.09663",
+     "DOI": "10.48550/arXiv.2503.09663",
+     "CorpusId": 276961715
+    },
+    "title": "BYOS: Knowledge-driven Large Language Models Bring Your Own Operating System More Excellent",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 3,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.09663, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2348419912",
+      "name": "Hongyu Lin"
+     },
+     {
+      "authorId": "2349793962",
+      "name": "Yuchen Li"
+     },
+     {
+      "authorId": "2349213643",
+      "name": "Haoran Luo"
+     },
+     {
+      "authorId": "2348449276",
+      "name": "Kaichun Yao"
+     },
+     {
+      "authorId": "2348486662",
+      "name": "Libo Zhang"
+     },
+     {
+      "authorId": "2339688693",
+      "name": "Mingjie Xing"
+     },
+     {
+      "authorId": "2311826871",
+      "name": "Yan-Jun Wu"
+     }
+    ],
+    "abstract": "Operating system (OS) kernel tuning is a critical yet challenging problem for performance optimization, due to the large configuration space, complex interdependencies among configuration options, and the rapid evolution of kernel versions. Recent work has explored large language models (LLMs) for automated kernel tuning, but existing approaches often suffer from hallucinated configurations, limited interpretability, and poor robustness across workloads and kernel versions. We propose BYOS, a knowledge-driven framework that grounds LLM-based Linux kernel tuning in structured domain knowledge. BYOS incorporates three key components: (1) structured knowledge construction and mapping to bridge the semantic gap, (2) knowledge-driven configuration generation to refine the search space, and (3) continuous knowledge maintenance to adapt to kernel evolution. We evaluate BYOS on diverse workloads across multiple Linux distributions and kernel versions. Experimental results show that BYOS consistently outperforms state-of-the-art tuning baselines, achieving 7.1%-155.4% performance improvement while substantially reducing invalid configurations. These results demonstrate the effectiveness of integrating structured knowledge with LLMs for robust and scalable system optimization. The code of BYOS is available at https://github.com/LHY-24/BYOS."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "43fe264961baa1bc789a80cc2838ebabf4d5778c",
+    "externalIds": {
+     "ArXiv": "2404.17964",
+     "DBLP": "journals/corr/abs-2404-17964",
+     "DOI": "10.1145/3650212.3652134",
+     "CorpusId": 269449571
+    },
+    "title": "Automating Zero-Shot Patch Porting for Hard Forks",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2024,
+    "citationCount": 32,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2404.17964",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.17964, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1907618",
+      "name": "Sheng-Yi Pan"
+     },
+     {
+      "authorId": "2298938016",
+      "name": "You Wang"
+     },
+     {
+      "authorId": "12907867",
+      "name": "Zhongxin Liu"
+     },
+     {
+      "authorId": "2243000314",
+      "name": "Xing Hu"
+     },
+     {
+      "authorId": "2265241871",
+      "name": "Xin Xia"
+     },
+     {
+      "authorId": "2244166471",
+      "name": "Shan-Ping Li"
+     }
+    ],
+    "abstract": "Forking is a typical way of code reuse, which provides a simple way for developers to create a variant software (denoted as hard fork) by copying and modifying an existing codebase. Despite of the benefits, forking also leads to duplicate efforts in software maintenance. Developers need to port patches across the hard forks to address similar bugs or implement similar features. Due to the divergence between the source project and the hard fork, patch porting is complicated, which requires an adaption regarding different implementations of the same functionality. In this work, we take the first step to automate patch porting for hard forks under a zero-shot setting. We first conduct an empirical study of the patches ported from Vim to Neovim over the last ten years to investigate the necessities of patch porting and the potential flaws in the current practice. We then propose a large language model (LLM) based approach (namely PPatHF) to automatically port patches for hard forks on a function-wise basis. Specifically, PPatHF is composed of a reduction module and a porting module. Given the pre- and post-patch versions of a function from the reference project and the corresponding function from the target project, the reduction module first slims the input functions by removing code snippets less relevant to the patch. Then, the porting module leverages a LLM to apply the patch to the function from the target project. To better elicit the power of the LLM on patch porting, we design a prompt template to enable efficient in-context learning. We further propose an instruction-tuning based training task to better guide the LLM to port the patch and inject task-specific knowledge. We evaluate PPatHF on 310 Neovim patches ported from Vim. The experimental results show that PPatHF outperforms the baselines significantly. Specifically, PPatHF can correctly port 131 (42.3%) patches and automate 57% of the manual edits required for the developer to port the patch."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a8a42eaf78d66bd5cdc5e951befbf731ceca59c1",
+    "externalIds": {
+     "DBLP": "journals/pacmse/Yang0YK0LHMJ024",
+     "ArXiv": "2404.14646",
+     "DOI": "10.1145/3660778",
+     "CorpusId": 269303184
+    },
+    "title": "Exploring and Unleashing the Power of Large Language Models in Automated Code Translation",
+    "venue": "Proc. ACM Softw. Eng.",
+    "year": 2024,
+    "citationCount": 224,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2404.14646",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.14646, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2454981621",
+      "name": "Zhen Yang"
+     },
+     {
+      "authorId": "2283773938",
+      "name": "Fang Liu"
+     },
+     {
+      "authorId": "2297954287",
+      "name": "Zhong-Xing Yu"
+     },
+     {
+      "authorId": "2275607294",
+      "name": "J. Keung"
+     },
+     {
+      "authorId": "2118373749",
+      "name": "J. Li"
+     },
+     {
+      "authorId": "2275592753",
+      "name": "Shuo Liu"
+     },
+     {
+      "authorId": "2300048266",
+      "name": "Yi-Fan Hong"
+     },
+     {
+      "authorId": "2298020065",
+      "name": "Xiao-Xue Ma"
+     },
+     {
+      "authorId": "2298402943",
+      "name": "Zhi Jin"
+     },
+     {
+      "authorId": "2254313986",
+      "name": "Ge Li"
+     }
+    ],
+    "abstract": "Code translation tools, namely transpilers, are developed for automatic source-to-source translation. Latest learning-based transpilers have shown impressive enhancement against rule-based counterparts in both translation accuracy and readability, owing to their task-specific pre-training on extensive monolingual corpora. Nevertheless, their current performance still remains unsatisfactory for practical deployment, and the associated training resources are also prohibitively expensive. Large Language Models (LLMs), pre-trained on huge amounts of human-written code/text, have shown remarkable performance in many code intelligence tasks due to their powerful generality, even without task-specific re-training/fine-tuning. Thus, LLMs can potentially circumvent the above limitations, but they have not been exhaustively explored yet. This paper investigates diverse LLMs and learning-based transpilers for automated code translation tasks, finding that: although certain LLMs have outperformed current transpilers, they still have some accuracy issues, where most of the failures are induced by a lack of comprehension of source programs (38.51%), missing clear instructions on I/O types in translation (14.94%), and ignoring discrepancies between source and target programs (41.38%). Enlightened by the above findings, we further propose UniTrans, a Unified code Translation framework, applicable to various LLMs, for unleashing their power in this field. Specifically, UniTrans first crafts a series of test cases for target programs with the assistance of source programs. Next, it harnesses the above auto-generated test cases to augment the code translation and then evaluate their correctness via execution. Afterward, UniTrans further (iteratively) repairs incorrectly translated programs prompted by test case execution results. Extensive experiments are conducted on six settings of translation datasets between Python, Java, and C++. Three recent LLMs of diverse sizes, including GPT-3.5 and LLaMA-13B/7B, are tested with UniTrans, and all achieve substantial improvements in terms of computational accuracy and exact match accuracy among almost all translation settings, showing the universal effectiveness of UniTrans in practice."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f2c77873ca055dbcb5a47ac03e4004f0cf053dea",
+    "externalIds": {
+     "DBLP": "journals/pacmse/DilharaBBD24",
+     "ArXiv": "2402.07138",
+     "DOI": "10.1145/3643755",
+     "CorpusId": 267627511
+    },
+    "title": "Unprecedented Code Change Automation: The Fusion of LLMs and Transformation by Example",
+    "venue": "Proc. ACM Softw. Eng.",
+    "year": 2024,
+    "citationCount": 41,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3643755",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2402.07138, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "31252716",
+      "name": "Malinda Dilhara"
+     },
+     {
+      "authorId": "2281745919",
+      "name": "Abhiram Bellur"
+     },
+     {
+      "authorId": "2851011",
+      "name": "T. Bryksin"
+     },
+     {
+      "authorId": "2281745787",
+      "name": "Danny Dig"
+     }
+    ],
+    "abstract": "Software developers often repeat the same code changes within a project or across different projects. These repetitive changes are known as “code change patterns” (CPATs). Automating CPATs is crucial to expedite the software development process. While current Transformation by Example (TBE) techniques can automate CPATs, they are limited by the quality and quantity of the provided input examples. Thus, they miss transforming code variations that do not have the exact syntax, data-, or control-flow of the provided input examples, despite being semantically similar. Large Language Models (LLMs), pre-trained on extensive source code datasets, offer a potential solution. Harnessing the capability of LLMs to generate semantically equivalent, yet previously unseen variants of the original CPAT could significantly increase the effectiveness of TBE systems. In this paper, we first discover best practices for harnessing LLMs to generate code variants that meet three criteria: correctness (semantic equivalence to the original CPAT), usefulness (reflecting what developers typically write), and applicability (aligning with the primary intent of the original CPAT). We then implement these practices in our tool PyCraft, which synergistically combines static code analysis, dynamic analysis, and LLM capabilities. By employing chain-of-thought reasoning, PyCraft generates variations of input examples and comprehensive test cases that identify correct variations with an F-measure of 96.6%. Our algorithm uses feedback iteration to expand the original input examples by an average factor of 58x. Using these richly generated examples, we inferred transformation rules and then automated these changes, resulting in an increase of up to 39x, with an average increase of 14x in target codes compared to a previous state-of-the-art tool that relies solely on static analysis. We submitted patches generated by PyCraft to a range of projects, notably esteemed ones like microsoft/DeepSpeed and IBM/inFairness. Their developers accepted and merged 83% the 86 CPAT instances submitted through 44 pull requests. This confirms the usefulness of these changes."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ce41efb51f1d05385258f2ca4bcbf226fc1ffe38",
+    "externalIds": {
+     "DBLP": "conf/asplos/YangZZ25",
+     "ArXiv": "2401.00563",
+     "DOI": "10.1145/3676641.3716022",
+     "CorpusId": 266693447
+    },
+    "title": "KernelGPT: Enhanced Kernel Fuzzing via Large Language Models",
+    "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+    "year": 2023,
+    "citationCount": 77,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3676641.3716022",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2401.00563, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2154173465",
+      "name": "Chenyuan Yang"
+     },
+     {
+      "authorId": "2277572218",
+      "name": "Zijie Zhao"
+     },
+     {
+      "authorId": "2237429253",
+      "name": "Ling-Ming Zhang"
+     }
+    ],
+    "abstract": "Bugs in operating system kernels can affect billions of devices and users all over the world. As a result, a large body of research has been focused on kernel fuzzing, i.e., automatically generating syscall (system call) sequences to detect potential kernel bugs or vulnerabilities. Kernel fuzzing aims to generate valid syscall sequences guided by syscall specifications that define both the syntax and semantics of syscalls. While there has been existing work trying to automate syscall specification generation, this remains largely manual work, and a large number of important syscalls are still uncovered. In this paper, we propose KernelGPT, the first approach to automatically synthesizing syscall specifications via Large Language Models (LLMs) for enhanced kernel fuzzing. Our key insight is that LLMs have seen massive kernel code, documentation, and use cases during pre-training, and thus can automatically distill the necessary information for making valid syscalls. More specifically, KernelGPT leverages an iterative approach to automatically infer the specifications, and further debug and repair them based on the validation feedback. Our results demonstrate that KernelGPT can generate more new and valid specifications and achieve higher coverage than state-of-the-art techniques. So far, by using newly generated specifications, KernelGPT has already detected 24 new unique bugs in Linux kernel, with 12 fixed and 11 assigned with CVE numbers. Moreover, a number of specifications generated by KernelGPT have already been merged into the kernel fuzzer Syzkaller, following the request from its development team."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "bfe631e2f13120372572acb3f3c27ee9f5631a85",
+    "externalIds": {
+     "DBLP": "conf/ccs/Yang0XSJZ23",
+     "DOI": "10.1145/3576915.3623188",
+     "CorpusId": 265352394
+    },
+    "title": "Enhancing OSS Patch Backporting with Semantics",
+    "venue": "Conference on Computer and Communications Security",
+    "year": 2023,
+    "citationCount": 33,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3576915.3623188",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3576915.3623188?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3576915.3623188, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2267862727",
+      "name": "Su Yang"
+     },
+     {
+      "authorId": "2193452639",
+      "name": "Yang Xiao"
+     },
+     {
+      "authorId": "3430657",
+      "name": "Zheng-Zi Xu"
+     },
+     {
+      "authorId": "2179540519",
+      "name": "Chengyi Sun"
+     },
+     {
+      "authorId": "2267735067",
+      "name": "Chen Ji"
+     },
+     {
+      "authorId": "2145068880",
+      "name": "Yuqing Zhang"
+     }
+    ],
+    "abstract": "Keeping open-source software (OSS) up to date is one potential solution to prevent known vulnerabilities. However, it requires frequent and costly testing and may introduce compatibility issues. Consequently, developers often choose to backport security patches to the vulnerable versions instead. Manual backporting is time-consuming, especially for large OSS such as the Linux kernel. Therefore, automating this process is urgently needed to save considerable time. Existing automated approaches for backporting patches involve either automatic patch generation or automatic patch migration. However, these methods are often ineffective and error-prone since they failed to locate the precise patch locations or generate the correct patch, operating only on the syntactic level. In this paper, we propose a patch type-sensitive approach to automatically backport OSS security patches, guided by the patch type and patch semantics. Specifically, our approach identifies patch locations with the aid of program dependency graph-based matching at the semantic level. It further applies fine-grained patch migration and fine-tuning based on patch types. We have implemented our approach in a tool named TSBPORT and evaluated it on a large-scale dataset consisting of 1,815 pairs of real-world security patches for the Linux kernel. The evaluation results show that TSBPORT successfully backported 1,589 (87.59%) patches, out of which 587 (32.34%) could not be backported by any state-of-the-art approaches, significantly outperforming state-of-the-art approaches. In addition, experiments also show that TSBPORT can be generalized to backport patches in other OSS projects with a success rate of 88.18%."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6647dc71f98daa99b26b1969356f14c79a9ba3d9",
+    "externalIds": {
+     "DBLP": "conf/ccs/XuX0ZLHLKWW023",
+     "DOI": "10.1145/3576915.3623206",
+     "CorpusId": 265352510
+    },
+    "title": "PANIC: PAN-assisted Intra-process Memory Isolation on ARM",
+    "venue": "Conference on Computer and Communications Security",
+    "year": 2023,
+    "citationCount": 20,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3576915.3623206",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3576915.3623206?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3576915.3623206, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2190086550",
+      "name": "Jiali Xu"
+     },
+     {
+      "authorId": "49227925",
+      "name": "Mengyao Xie"
+     },
+     {
+      "authorId": "2293653018",
+      "name": "Cheng-Gang Wu"
+     },
+     {
+      "authorId": "2267862100",
+      "name": "Yinqian Zhang"
+     },
+     {
+      "authorId": "2267863077",
+      "name": "Qijing Li"
+     },
+     {
+      "authorId": "2381129998",
+      "name": "Xuan Huang"
+     },
+     {
+      "authorId": "2088638984",
+      "name": "Yuanming Lai"
+     },
+     {
+      "authorId": "2109898352",
+      "name": "Yan Kang"
+     },
+     {
+      "authorId": "2395723551",
+      "name": "Wei Wang"
+     },
+     {
+      "authorId": "2267876307",
+      "name": "Qiang Wei"
+     },
+     {
+      "authorId": "2108195200",
+      "name": "Zhe Wang"
+     }
+    ],
+    "abstract": "Intra-process memory isolation is a well-known technique to enforce least privilege within a process. In this paper, we propose a generic and efficient intra-process memory isolation technique named PANIC, by leveraging Privileged Access Never (PAN) and load/store unprivileged (LSU) instructions on AArch64. PANIC executes process code in kernel mode and compartments code into trusted and untrusted components. The untrusted code is restricted from accessing the isolated memory region, which is located on user pages, and the trusted code is allowed to access the isolated memory region by using LSU instructions. To mitigate threats induced by running user code in kernel mode, PANIC provides two novel security mechanisms: shim-based memory isolation and sensitive instruction emulation. PANIC provides a generic and efficient isolation primitive that can be applied in three different isolation scenarios: protecting sensitive data in CFI, creating isolated execution environments, and hardening JIT code cache. We have implemented a prototype of PANIC and experimental evaluation shows that PANIC incurs very low performance overhead, and performs better than existing methods."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6346dd1e2426e51d2ab8b7eef017714d2d60ed22",
+    "externalIds": {
+     "ArXiv": "2310.04951",
+     "DBLP": "conf/emnlp/YanTLCW23",
+     "DOI": "10.48550/arXiv.2310.04951",
+     "CorpusId": 263829517
+    },
+    "title": "CodeTransOcean: A Comprehensive Multilingual Benchmark for Code Translation",
+    "venue": "Conference on Empirical Methods in Natural Language Processing",
+    "year": 2023,
+    "citationCount": 120,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.04951",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.04951, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2243245683",
+      "name": "Weixiang Yan"
+     },
+     {
+      "authorId": "2296745584",
+      "name": "Yuchen Tian"
+     },
+     {
+      "authorId": "2110483889",
+      "name": "Yunzhe Li"
+     },
+     {
+      "authorId": "2257010473",
+      "name": "Qian Chen"
+     },
+     {
+      "authorId": "2144329841",
+      "name": "Wen Wang"
+     }
+    ],
+    "abstract": "Recent code translation techniques exploit neural machine translation models to translate source code from one programming language to another to satisfy production compatibility or to improve efficiency of codebase maintenance. Most existing code translation datasets only focus on a single pair of popular programming languages. To advance research on code translation and meet diverse requirements of real-world applications, we construct CodeTransOcean, a large-scale comprehensive benchmark that supports the largest variety of programming languages for code translation. CodeTransOcean consists of three novel multilingual datasets, namely, MultilingualTrans supporting translations between multiple popular programming languages, NicheTrans for translating between niche programming languages and popular ones, and LLMTrans for evaluating executability of translated code by large language models (LLMs). CodeTransOcean also includes a novel cross-framework dataset, DLTrans, for translating deep learning code across different frameworks. We develop multilingual modeling approaches for code translation and demonstrate their great potential in improving the translation quality of both low-resource and high-resource language pairs and boosting the training efficiency. We also propose a novel evaluation metric Debugging Success Rate@K for program-level code translation. Last but not least, we evaluate LLM ChatGPT on our datasets and investigate its potential for fuzzy execution predictions. We build baselines for CodeTransOcean and analyze challenges of code translation for guiding future research. The CodeTransOcean datasets and code are publicly available at https://github.com/WeixiangYAN/CodeTransOcean."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0b0debb710366cdff461938c80763eace1651af6",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2308-12950",
+     "ArXiv": "2308.12950",
+     "DOI": "10.48550/arXiv.2308.12950",
+     "CorpusId": 261100919
+    },
+    "title": "Code Llama: Open Foundation Models for Code",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 3675,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2308.12950",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2308.12950, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3361236",
+      "name": "Baptiste Rozière"
+     },
+     {
+      "authorId": "2401865",
+      "name": "Jonas Gehring"
+     },
+     {
+      "authorId": "2233293602",
+      "name": "Fabian Gloeckle"
+     },
+     {
+      "authorId": "31460313",
+      "name": "Sten Sootla"
+     },
+     {
+      "authorId": "2064713742",
+      "name": "Itai Gat"
+     },
+     {
+      "authorId": "46879944",
+      "name": "Xiaoqing Tan"
+     },
+     {
+      "authorId": "2727584",
+      "name": "Yossi Adi"
+     },
+     {
+      "authorId": "2301500865",
+      "name": "Jingyu Liu"
+     },
+     {
+      "authorId": "2007285239",
+      "name": "Romain Sauvestre"
+     },
+     {
+      "authorId": "2211633",
+      "name": "Tal Remez"
+     },
+     {
+      "authorId": "2756187",
+      "name": "J. Rapin"
+     },
+     {
+      "authorId": "2233293962",
+      "name": "Artyom Kozhevnikov"
+     },
+     {
+      "authorId": "22229139",
+      "name": "I. Evtimov"
+     },
+     {
+      "authorId": "1749686057",
+      "name": "Joanna Bitton"
+     },
+     {
+      "authorId": "50420713",
+      "name": "Manish P Bhatt"
+     },
+     {
+      "authorId": "66286536",
+      "name": "Cristian Canton Ferrer"
+     },
+     {
+      "authorId": "2233294011",
+      "name": "Aaron Grattafiori"
+     },
+     {
+      "authorId": "22253126",
+      "name": "Wenhan Xiong"
+     },
+     {
+      "authorId": "2233294119",
+      "name": "Alexandre Défossez"
+     },
+     {
+      "authorId": "1805998294",
+      "name": "Jade Copet"
+     },
+     {
+      "authorId": "2209986197",
+      "name": "Faisal Azhar"
+     },
+     {
+      "authorId": "2113243762",
+      "name": "Hugo Touvron"
+     },
+     {
+      "authorId": "143792623",
+      "name": "Louis Martin"
+     },
+     {
+      "authorId": "1746841",
+      "name": "Nicolas Usunier"
+     },
+     {
+      "authorId": "2073456043",
+      "name": "Thomas Scialom"
+     },
+     {
+      "authorId": "2282478",
+      "name": "Gabriel Synnaeve"
+     }
+    ],
+    "abstract": "We release Code Llama, a family of large language models for code based on Llama 2 providing state-of-the-art performance among open models, infilling capabilities, support for large input contexts, and zero-shot instruction following ability for programming tasks. We provide multiple flavors to cover a wide range of applications: foundation models (Code Llama), Python specializations (Code Llama - Python), and instruction-following models (Code Llama - Instruct) with 7B, 13B, 34B and 70B parameters each. All models are trained on sequences of 16k tokens and show improvements on inputs with up to 100k tokens. 7B, 13B and 70B Code Llama and Code Llama - Instruct variants support infilling based on surrounding content. Code Llama reaches state-of-the-art performance among open models on several code benchmarks, with scores of up to 67% and 65% on HumanEval and MBPP, respectively. Notably, Code Llama - Python 7B outperforms Llama 2 70B on HumanEval and MBPP, and all our models outperform every other publicly available model on MultiPL-E. We release Code Llama under a permissive license that allows for both research and commercial use."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "db329fd9eada8b2f6533272b6e210c212dcbeab4",
+    "externalIds": {
+     "ArXiv": "2306.06782",
+     "DBLP": "journals/corr/abs-2306-06782",
+     "DOI": "10.48550/arXiv.2306.06782",
+     "CorpusId": 259138336
+    },
+    "title": "Augmenting Greybox Fuzzing with Generative AI",
+    "venue": "arXiv.org",
+    "year": 2023,
+    "citationCount": 71,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2306.06782",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2306.06782, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2112348252",
+      "name": "Jie Hu"
+     },
+     {
+      "authorId": "2145947263",
+      "name": "Qian Zhang"
+     },
+     {
+      "authorId": "2087123929",
+      "name": "Heng Yin"
+     }
+    ],
+    "abstract": "Real-world programs expecting structured inputs often has a format-parsing stage gating the deeper program space. Neither a mutation-based approach nor a generative approach can provide a solution that is effective and scalable. Large language models (LLM) pre-trained with an enormous amount of natural language corpus have proved to be effective for understanding the implicit format syntax and generating format-conforming inputs. In this paper, propose ChatFuzz, a greybox fuzzer augmented by generative AI. More specifically, we pick a seed in the fuzzer's seed pool and prompt ChatGPT generative models to variations, which are more likely to be format-conforming and thus of high quality. We conduct extensive experiments to explore the best practice for harvesting the power of generative LLM models. The experiment results show that our approach improves the edge coverage by 12.77\\% over the SOTA greybox fuzzer (AFL++) on 12 target programs from three well-tested benchmarks. As for vulnerability detection, \\sys is able to perform similar to or better than AFL++ for programs with explicit syntax rules but not for programs with non-trivial syntax."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "3e4085e5869f1b7959707a1e1d7d273b6057eb4e",
+    "externalIds": {
+     "DBLP": "journals/tmlr/LiAZMKMMALCLZZW23",
+     "ArXiv": "2305.06161",
+     "CorpusId": 258588247
+    },
+    "title": "StarCoder: may the source be with you!",
+    "venue": "Trans. Mach. Learn. Res.",
+    "year": 2023,
+    "citationCount": 1362,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2305.06161, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2116277958",
+      "name": "Raymond Li"
+     },
+     {
+      "authorId": "2190281230",
+      "name": "Loubna Ben Allal"
+     },
+     {
+      "authorId": "2181729017",
+      "name": "Yangtian Zi"
+     },
+     {
+      "authorId": "2037383772",
+      "name": "Niklas Muennighoff"
+     },
+     {
+      "authorId": "2192609008",
+      "name": "Denis Kocetkov"
+     },
+     {
+      "authorId": "35966970",
+      "name": "Chenghao Mou"
+     },
+     {
+      "authorId": "82893387",
+      "name": "Marc Marone"
+     },
+     {
+      "authorId": "2003696840",
+      "name": "Christopher Akiki"
+     },
+     {
+      "authorId": "2133337166",
+      "name": "Jia Li"
+     },
+     {
+      "authorId": "2164872258",
+      "name": "Jenny Chim"
+     },
+     {
+      "authorId": "1409707585",
+      "name": "Qian Liu"
+     },
+     {
+      "authorId": "23913513",
+      "name": "Evgenii Zheltonozhskii"
+     },
+     {
+      "authorId": "2080123731",
+      "name": "Terry Yue Zhuo"
+     },
+     {
+      "authorId": "2135734748",
+      "name": "Thomas Wang"
+     },
+     {
+      "authorId": "90133940",
+      "name": "Olivier Dehaene"
+     },
+     {
+      "authorId": "2216716007",
+      "name": "Mishig Davaadorj"
+     },
+     {
+      "authorId": "1404999623",
+      "name": "J. Lamy-Poirier"
+     },
+     {
+      "authorId": "2165647953",
+      "name": "João Monteiro"
+     },
+     {
+      "authorId": "2001138860",
+      "name": "Oleh Shliazhko"
+     },
+     {
+      "authorId": "51921879",
+      "name": "Nicolas Gontier"
+     },
+     {
+      "authorId": "150247363",
+      "name": "Nicholas Meade"
+     },
+     {
+      "authorId": "2216716005",
+      "name": "A. Zebaze"
+     },
+     {
+      "authorId": "39043661",
+      "name": "Ming-Ho Yee"
+     },
+     {
+      "authorId": "2160540450",
+      "name": "Logesh Kumar Umapathi"
+     },
+     {
+      "authorId": "144549416",
+      "name": "Jian Zhu"
+     },
+     {
+      "authorId": "2098806399",
+      "name": "Benjamin Lipkin"
+     },
+     {
+      "authorId": "2025767395",
+      "name": "Muhtasham Oblokulov"
+     },
+     {
+      "authorId": "1390877035",
+      "name": "Zhi-Ruo Wang"
+     },
+     {
+      "authorId": "2680174",
+      "name": "V. Rudramurthy"
+     },
+     {
+      "authorId": "2074988455",
+      "name": "J. Stillerman"
+     },
+     {
+      "authorId": "80836534",
+      "name": "S. Patel"
+     },
+     {
+      "authorId": "133810684",
+      "name": "Dmitry Abulkhanov"
+     },
+     {
+      "authorId": "145302471",
+      "name": "Marco Zocca"
+     },
+     {
+      "authorId": "1879591269",
+      "name": "Manan Dey"
+     },
+     {
+      "authorId": "72871419",
+      "name": "Zhihan Zhang"
+     },
+     {
+      "authorId": "1992948200",
+      "name": "N. Fahmy"
+     },
+     {
+      "authorId": "34518411",
+      "name": "Urvashi Bhattacharyya"
+     },
+     {
+      "authorId": "38767143",
+      "name": "W. Yu"
+     },
+     {
+      "authorId": "2216707828",
+      "name": "Swayam Singh"
+     },
+     {
+      "authorId": "2165225321",
+      "name": "Sasha Luccioni"
+     },
+     {
+      "authorId": "2176184659",
+      "name": "Paulo Villegas"
+     },
+     {
+      "authorId": "2216716363",
+      "name": "M. Kunakov"
+     },
+     {
+      "authorId": "2096007",
+      "name": "Fedor Zhdanov"
+     },
+     {
+      "authorId": "2068219897",
+      "name": "Manuel Romero"
+     },
+     {
+      "authorId": "2288311064",
+      "name": "Tony Lee"
+     },
+     {
+      "authorId": "2151790441",
+      "name": "N. Timor"
+     },
+     {
+      "authorId": "2202586855",
+      "name": "Jennifer Ding"
+     },
+     {
+      "authorId": "2216724826",
+      "name": "Claire Schlesinger"
+     },
+     {
+      "authorId": "2184031883",
+      "name": "Hailey Schoelkopf"
+     },
+     {
+      "authorId": "29968727",
+      "name": "Jana Ebert"
+     },
+     {
+      "authorId": "24593911",
+      "name": "Tri Dao"
+     },
+     {
+      "authorId": "1381446720",
+      "name": "Mayank Mishra"
+     },
+     {
+      "authorId": "2060030895",
+      "name": "A. Gu"
+     },
+     {
+      "authorId": "2216708905",
+      "name": "Jennifer Robinson"
+     },
+     {
+      "authorId": "144901955",
+      "name": "Carolyn Jane Anderson"
+     },
+     {
+      "authorId": "2345696772",
+      "name": "Brendan Dolan-Gavitt"
+     },
+     {
+      "authorId": "2075459",
+      "name": "Danish Contractor"
+     },
+     {
+      "authorId": "145732771",
+      "name": "Siva Reddy"
+     },
+     {
+      "authorId": "47070750",
+      "name": "Daniel Fried"
+     },
+     {
+      "authorId": "3335364",
+      "name": "D. Bahdanau"
+     },
+     {
+      "authorId": "2262249",
+      "name": "Yacine Jernite"
+     },
+     {
+      "authorId": "2005399190",
+      "name": "Carlos Muñoz Ferrandis"
+     },
+     {
+      "authorId": "2054162307",
+      "name": "Sean M. Hughes"
+     },
+     {
+      "authorId": "50335211",
+      "name": "Thomas Wolf"
+     },
+     {
+      "authorId": "2100712",
+      "name": "Arjun Guha"
+     },
+     {
+      "authorId": "51128119",
+      "name": "Leandro von Werra"
+     },
+     {
+      "authorId": "2246060255",
+      "name": "Harm de Vries"
+     }
+    ],
+    "abstract": "The BigCode community, an open-scientific collaboration working on the responsible development of Large Language Models for Code (Code LLMs), introduces StarCoder and StarCoderBase: 15.5B parameter models with 8K context length, infilling capabilities and fast large-batch inference enabled by multi-query attention. StarCoderBase is trained on 1 trillion tokens sourced from The Stack, a large collection of permissively licensed GitHub repositories with inspection tools and an opt-out process. We fine-tuned StarCoderBase on 35B Python tokens, resulting in the creation of StarCoder. We perform the most comprehensive evaluation of Code LLMs to date and show that StarCoderBase outperforms every open Code LLM that supports multiple programming languages and matches or outperforms the OpenAI code-cushman-001 model. Furthermore, StarCoder outperforms every model that is fine-tuned on Python, can be prompted to achieve 40\\% pass@1 on HumanEval, and still retains its performance on other programming languages. We take several important steps towards a safe open-access model release, including an improved PII redaction pipeline and a novel attribution tracing tool, and make the StarCoder models publicly available under a more commercially viable version of the Open Responsible AI Model license."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a57e9d014e62c75a3aa47131ba9ac11a04fe94ae",
+    "externalIds": {
+     "DBLP": "conf/icse/DilharaDK23",
+     "DOI": "10.1109/ICSE48619.2023.00091",
+     "CorpusId": 259372920
+    },
+    "title": "PYEVOLVE: Automating Frequent Code Changes in Python ML Systems",
+    "venue": "International Conference on Software Engineering",
+    "year": 2023,
+    "citationCount": 23,
+    "openAccessPdf": {
+     "url": "https://ieeexplore.ieee.org/ielx7/10172484/10172342/10172702.pdf",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSE48619.2023.00091?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSE48619.2023.00091, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "31252716",
+      "name": "Malinda Dilhara"
+     },
+     {
+      "authorId": "1687704",
+      "name": "Danny Dig"
+     },
+     {
+      "authorId": "21006921",
+      "name": "Ameya Ketkar"
+     }
+    ],
+    "abstract": "Because of the naturalness of software and the rapid evolution of Machine Learning (ML) techniques, frequently repeated code change patterns (CPATs) occur often. They range from simple API migrations to changes involving several complex control structures such as for loops. While manually performing CPATs is tedious, the current state-of-the-art techniques for inferring transformation rules are not advanced enough to handle unseen variants of complex CPATs, resulting in a low recall rate. In this paper we present a novel, automated workflow that mines CPATs, infers the transformation rules, and then transplants them automatically to new target sites. We designed, implemented, evaluated and released this in a tool, PYEVOLVE. At its core is a novel data-flow, control-flow aware transformation rule inference engine. Our technique allows us to advance the state-of-the-art for transformation-by-example tools; without it, 70% of the code changes that PYEVOLVE transforms would not be possible to automate. Our thorough empirical evaluation of over 40,000 transformations shows 97% precision and 94% recall. By accepting 90% of CPATs generated by PYEVOLVE in famous open-source projects, developers confirmed its changes are useful."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "af622206f1e5a6632600075897385cdabcae463d",
+    "externalIds": {
+     "ArXiv": "2303.11455",
+     "DBLP": "journals/corr/abs-2303-11455",
+     "DOI": "10.1109/MSR59073.2023.00082",
+     "CorpusId": 257636802
+    },
+    "title": "Large Language Models and Simple, Stupid Bugs",
+    "venue": "IEEE Working Conference on Mining Software Repositories",
+    "year": 2023,
+    "citationCount": 115,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2303.11455",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.11455, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1382369659",
+      "name": "Kevin Jesse"
+     },
+     {
+      "authorId": "3432275",
+      "name": "Toufique Ahmed"
+     },
+     {
+      "authorId": "114875459",
+      "name": "Prem Devanbu"
+     },
+     {
+      "authorId": "1949990577",
+      "name": "Emily Morgan"
+     }
+    ],
+    "abstract": "With the advent of powerful neural language models, AI-based systems to assist developers in coding tasks are becoming widely available; Copilot is one such system. Copilot uses Codex, a large language model (LLM), to complete code conditioned on a preceding \"prompt\". Codex, however, is trained on public GitHub repositories, viz., on code that may include bugs and vulnerabilities. Previous studies [1], [2] show Codex reproduces vulnerabilities seen in training. In this study, we examine how prone Codex is to generate an interesting bug category, single statement bugs, commonly referred to as simple, stupid bugs or SStuBs in the MSR community. We find that Codex and similar LLMs do help avoid some SStuBs, but do produce known, verbatim SStuBs as much as 2x as likely than known, verbatim correct code. We explore the consequences of the Codex generated SStuBs and propose avoidance strategies that suggest the possibility of reducing the production of known, verbatim SStubs, and increase the possibility of producing known, verbatim fixes."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "163b4d6a79a5b19af88b8585456363340d9efd04",
+    "externalIds": {
+     "ArXiv": "2303.08774",
+     "CorpusId": 257532815
+    },
+    "title": "GPT-4 Technical Report",
+    "venue": "",
+    "year": 2023,
+    "citationCount": 27796,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.08774, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "51139888",
+      "name": "OpenAI"
+     },
+     {
+      "authorId": "2318703608",
+      "name": "Josh Achiam"
+     },
+     {
+      "authorId": "2275250875",
+      "name": "Steven Adler"
+     },
+     {
+      "authorId": "144517868",
+      "name": "S. Agarwal"
+     },
+     {
+      "authorId": "2274773568",
+      "name": "L. Ahmad"
+     },
+     {
+      "authorId": "2258629",
+      "name": "Ilge Akkaya"
+     },
+     {
+      "authorId": "2275244794",
+      "name": "Florencia Leoni Aleman"
+     },
+     {
+      "authorId": "2275252021",
+      "name": "Diogo M. Almeida"
+     },
+     {
+      "authorId": "2275252424",
+      "name": "Janko Altenschmidt"
+     },
+     {
+      "authorId": "2275245579",
+      "name": "S. Altman"
+     },
+     {
+      "authorId": "2275246437",
+      "name": "Shyamal Anadkat"
+     },
+     {
+      "authorId": "2275139370",
+      "name": "Red Avila"
+     },
+     {
+      "authorId": "2256699302",
+      "name": "Igor Babuschkin"
+     },
+     {
+      "authorId": "2054519183",
+      "name": "S. Balaji"
+     },
+     {
+      "authorId": "2275251659",
+      "name": "Valerie Balcom"
+     },
+     {
+      "authorId": "47626612",
+      "name": "Paul Baltescu"
+     },
+     {
+      "authorId": "2275198557",
+      "name": "Haim-ing Bao"
+     },
+     {
+      "authorId": "2275251620",
+      "name": "Mo Bavarian"
+     },
+     {
+      "authorId": "2275245092",
+      "name": "Jeff Belgum"
+     },
+     {
+      "authorId": "2309476543",
+      "name": "Irwan Bello"
+     },
+     {
+      "authorId": "2275245414",
+      "name": "Jake Berdine"
+     },
+     {
+      "authorId": "2275245581",
+      "name": "Gabriel Bernadett-Shapiro"
+     },
+     {
+      "authorId": "133740015",
+      "name": "Christopher Berner"
+     },
+     {
+      "authorId": "2275251674",
+      "name": "Lenny Bogdonoff"
+     },
+     {
+      "authorId": "2275246071",
+      "name": "Oleg Boiko"
+     },
+     {
+      "authorId": "2275248137",
+      "name": "Made-laine Boyd"
+     },
+     {
+      "authorId": "2275245419",
+      "name": "A. Brakman"
+     },
+     {
+      "authorId": "2065151121",
+      "name": "Greg Brockman"
+     },
+     {
+      "authorId": "2275219628",
+      "name": "Tim Brooks"
+     },
+     {
+      "authorId": "35167962",
+      "name": "Miles Brundage"
+     },
+     {
+      "authorId": "2146257251",
+      "name": "Kevin Button"
+     },
+     {
+      "authorId": "2275157286",
+      "name": "Trevor Cai"
+     },
+     {
+      "authorId": "2274782053",
+      "name": "Rosie Campbell"
+     },
+     {
+      "authorId": "2275245404",
+      "name": "Andrew Cann"
+     },
+     {
+      "authorId": "2275246368",
+      "name": "Brittany Carey"
+     },
+     {
+      "authorId": "2275120298",
+      "name": "Chelsea Carlson"
+     },
+     {
+      "authorId": "144114446",
+      "name": "Rory Carmichael"
+     },
+     {
+      "authorId": "1466431052",
+      "name": "Brooke Chan"
+     },
+     {
+      "authorId": "2275545855",
+      "name": "Che Chang"
+     },
+     {
+      "authorId": "2057091285",
+      "name": "Fotis Chantzis"
+     },
+     {
+      "authorId": "2253841704",
+      "name": "Derek Chen"
+     },
+     {
+      "authorId": "2275188918",
+      "name": "Sully Chen"
+     },
+     {
+      "authorId": "2275179180",
+      "name": "Ruby Chen"
+     },
+     {
+      "authorId": "2275289833",
+      "name": "Jason Chen"
+     },
+     {
+      "authorId": "2108828435",
+      "name": "Mark Chen"
+     },
+     {
+      "authorId": "1490681878",
+      "name": "Benjamin Chess"
+     },
+     {
+      "authorId": "2275251158",
+      "name": "Chester Cho"
+     },
+     {
+      "authorId": "2276186593",
+      "name": "Casey Chu"
+     },
+     {
+      "authorId": "2275839391",
+      "name": "Hyung Won Chung"
+     },
+     {
+      "authorId": "2275231534",
+      "name": "Dave Cummings"
+     },
+     {
+      "authorId": "49645091",
+      "name": "Jeremiah Currier"
+     },
+     {
+      "authorId": "2276187456",
+      "name": "Yunxing Dai"
+     },
+     {
+      "authorId": "2275251205",
+      "name": "Cory Decareaux"
+     },
+     {
+      "authorId": "2275244920",
+      "name": "Thomas Degry"
+     },
+     {
+      "authorId": "2275247090",
+      "name": "Noah Deutsch"
+     },
+     {
+      "authorId": "2275251200",
+      "name": "Damien Deville"
+     },
+     {
+      "authorId": "2275244298",
+      "name": "Arka Dhar"
+     },
+     {
+      "authorId": "35363891",
+      "name": "David Dohan"
+     },
+     {
+      "authorId": "2275252295",
+      "name": "Steve Dowling"
+     },
+     {
+      "authorId": "2275245491",
+      "name": "Sheila Dunning"
+     },
+     {
+      "authorId": "66821245",
+      "name": "Adrien Ecoffet"
+     },
+     {
+      "authorId": "2275245457",
+      "name": "Atty Eleti"
+     },
+     {
+      "authorId": "2146257131",
+      "name": "Tyna Eloundou"
+     },
+     {
+      "authorId": "2065430571",
+      "name": "David Farhi"
+     },
+     {
+      "authorId": "2096916416",
+      "name": "L. Fedus"
+     },
+     {
+      "authorId": "2275249996",
+      "name": "N. Felix"
+     },
+     {
+      "authorId": "2275245820",
+      "name": "S. Fishman"
+     },
+     {
+      "authorId": "2275244914",
+      "name": "Juston Forte"
+     },
+     {
+      "authorId": "2275251173",
+      "name": "Is-abella Fulford"
+     },
+     {
+      "authorId": "2027599537",
+      "name": "Leo Gao"
+     },
+     {
+      "authorId": "2275200811",
+      "name": "Elie Georges"
+     },
+     {
+      "authorId": "2275254804",
+      "name": "C. Gibson"
+     },
+     {
+      "authorId": "2275144649",
+      "name": "Vik Goel"
+     },
+     {
+      "authorId": "2325028819",
+      "name": "Tarun Gogineni"
+     },
+     {
+      "authorId": "2261041177",
+      "name": "Gabriel Goh"
+     },
+     {
+      "authorId": "2158366935",
+      "name": "Raphael Gontijo-Lopes"
+     },
+     {
+      "authorId": "2265066144",
+      "name": "J. Gordon"
+     },
+     {
+      "authorId": "2275250003",
+      "name": "Morgan Grafstein"
+     },
+     {
+      "authorId": "145565184",
+      "name": "Scott Gray"
+     },
+     {
+      "authorId": "2275247307",
+      "name": "Ryan Greene"
+     },
+     {
+      "authorId": "2275137274",
+      "name": "Joshua Gross"
+     },
+     {
+      "authorId": "2503601012",
+      "name": "Shi-Xiang-Sha-Ne Gu"
+     },
+     {
+      "authorId": "2276101257",
+      "name": "Yu-Fei Guo"
+     },
+     {
+      "authorId": "2004021329",
+      "name": "Chris Hallacy"
+     },
+     {
+      "authorId": "2275540338",
+      "name": "Jesse Han"
+     },
+     {
+      "authorId": "2275295848",
+      "name": "J. Harris"
+     },
+     {
+      "authorId": "2275226809",
+      "name": "Yu-Chen He"
+     },
+     {
+      "authorId": "2275245527",
+      "name": "Mike Heaton"
+     },
+     {
+      "authorId": "2151087994",
+      "name": "Johannes Heidecke"
+     },
+     {
+      "authorId": "2242286342",
+      "name": "Chris Hesse"
+     },
+     {
+      "authorId": "2226452668",
+      "name": "Alan Hickey"
+     },
+     {
+      "authorId": "2275246148",
+      "name": "W. Hickey"
+     },
+     {
+      "authorId": "2275245339",
+      "name": "P. Hoeschele"
+     },
+     {
+      "authorId": "103681415",
+      "name": "Brandon Houghton"
+     },
+     {
+      "authorId": "2275214107",
+      "name": "Kenny Hsu"
+     },
+     {
+      "authorId": "2275210604",
+      "name": "Shengli Hu"
+     },
+     {
+      "authorId": "2275777049",
+      "name": "Xin Hu"
+     },
+     {
+      "authorId": "39378983",
+      "name": "Joost Huizinga"
+     },
+     {
+      "authorId": "150298413",
+      "name": "Shantanu Jain"
+     },
+     {
+      "authorId": "2309900251",
+      "name": "Shawn Jain"
+     },
+     {
+      "authorId": "2151094350",
+      "name": "Joanne Jang"
+     },
+     {
+      "authorId": "2253471334",
+      "name": "Angela Jiang"
+     },
+     {
+      "authorId": "2275172062",
+      "name": "R. Jiang"
+     },
+     {
+      "authorId": "2275752035",
+      "name": "Hao-Zhun Jin"
+     },
+     {
+      "authorId": "2275203081",
+      "name": "Denny Jin"
+     },
+     {
+      "authorId": "2275250083",
+      "name": "Shino Jomoto"
+     },
+     {
+      "authorId": "2275247096",
+      "name": "Billie Jonn"
+     },
+     {
+      "authorId": "35450887",
+      "name": "Heewoo Jun"
+     },
+     {
+      "authorId": "2403754",
+      "name": "T. Kaftan"
+     },
+     {
+      "authorId": "2275230678",
+      "name": "L. Kaiser"
+     },
+     {
+      "authorId": "2275169038",
+      "name": "A. Kamali"
+     },
+     {
+      "authorId": "3151440",
+      "name": "Ingmar Kanitscheider"
+     },
+     {
+      "authorId": "2844898",
+      "name": "N. Keskar"
+     },
+     {
+      "authorId": "2152264064",
+      "name": "Tabarak Khan"
+     },
+     {
+      "authorId": "2314112114",
+      "name": "Logan Kilpatrick"
+     },
+     {
+      "authorId": "2260346092",
+      "name": "Jong Wook Kim"
+     },
+     {
+      "authorId": "2149054292",
+      "name": "Christina Kim"
+     },
+     {
+      "authorId": "2275296777",
+      "name": "Yongjik Kim"
+     },
+     {
+      "authorId": "2274766352",
+      "name": "J. Kirchner"
+     },
+     {
+      "authorId": "51131802",
+      "name": "J. Kiros"
+     },
+     {
+      "authorId": "2146257375",
+      "name": "Matthew Knight"
+     },
+     {
+      "authorId": "1485556711",
+      "name": "Daniel Kokotajlo"
+     },
+     {
+      "authorId": "2275246094",
+      "name": "Lukasz Kondraciuk"
+     },
+     {
+      "authorId": "1666171360",
+      "name": "Andrew Kondrich"
+     },
+     {
+      "authorId": "2317096965",
+      "name": "Aris Konstantinidis"
+     },
+     {
+      "authorId": "2275245594",
+      "name": "Kyle Kosic"
+     },
+     {
+      "authorId": "2064404342",
+      "name": "G. Krueger"
+     },
+     {
+      "authorId": "2275229877",
+      "name": "Vishal Kuo"
+     },
+     {
+      "authorId": "2275247085",
+      "name": "Michael Lampe"
+     },
+     {
+      "authorId": "2275246287",
+      "name": "Ikai Lan"
+     },
+     {
+      "authorId": "2274915115",
+      "name": "Teddy Lee"
+     },
+     {
+      "authorId": "2990741",
+      "name": "Jan Leike"
+     },
+     {
+      "authorId": "52152632",
+      "name": "Jade Leung"
+     },
+     {
+      "authorId": "2275256930",
+      "name": "Daniel Levy"
+     },
+     {
+      "authorId": "2275285124",
+      "name": "Chak Li"
+     },
+     {
+      "authorId": "2275176375",
+      "name": "Rachel Lim"
+     },
+     {
+      "authorId": "2275759230",
+      "name": "Molly Lin"
+     },
+     {
+      "authorId": "2253840098",
+      "name": "Stephanie L. Lin"
+     },
+     {
+      "authorId": "1380985420",
+      "name": "Mateusz Litwin"
+     },
+     {
+      "authorId": "2275248327",
+      "name": "Theresa Lopez"
+     },
+     {
+      "authorId": "2257272397",
+      "name": "Ryan Lowe"
+     },
+     {
+      "authorId": "2275245628",
+      "name": "Patricia Lue"
+     },
+     {
+      "authorId": "119341078",
+      "name": "A. Makanju"
+     },
+     {
+      "authorId": "2275245649",
+      "name": "Kim Malfacini"
+     },
+     {
+      "authorId": "46430291",
+      "name": "Sam Manning"
+     },
+     {
+      "authorId": "14113256",
+      "name": "T. Markov"
+     },
+     {
+      "authorId": "2275245336",
+      "name": "Yaniv Markovski"
+     },
+     {
+      "authorId": "2114362965",
+      "name": "Bianca Martin"
+     },
+     {
+      "authorId": "2275231822",
+      "name": "Katie Mayer"
+     },
+     {
+      "authorId": "2275247045",
+      "name": "Andrew Mayne"
+     },
+     {
+      "authorId": "39593364",
+      "name": "Bob McGrew"
+     },
+     {
+      "authorId": "2047820455",
+      "name": "S. McKinney"
+     },
+     {
+      "authorId": "3028785",
+      "name": "Christine McLeavey"
+     },
+     {
+      "authorId": "2274772421",
+      "name": "Paul McMillan"
+     },
+     {
+      "authorId": "2275234856",
+      "name": "Jake McNeil"
+     },
+     {
+      "authorId": "2275210659",
+      "name": "David Medina"
+     },
+     {
+      "authorId": "2275132306",
+      "name": "Aalok Mehta"
+     },
+     {
+      "authorId": "10698483",
+      "name": "Jacob Menick"
+     },
+     {
+      "authorId": "2275246330",
+      "name": "Luke Metz"
+     },
+     {
+      "authorId": "2275252694",
+      "name": "Andrey Mishchenko"
+     },
+     {
+      "authorId": "2051714782",
+      "name": "Pamela Mishkin"
+     },
+     {
+      "authorId": "2275245453",
+      "name": "Vinnie Monaco"
+     },
+     {
+      "authorId": "1404556973",
+      "name": "Evan Morikawa"
+     },
+     {
+      "authorId": "3407880",
+      "name": "Daniel P. Mossing"
+     },
+     {
+      "authorId": "2275154456",
+      "name": "Tong Mu"
+     },
+     {
+      "authorId": "2117715631",
+      "name": "M. Murati"
+     },
+     {
+      "authorId": "147746767",
+      "name": "O. Murk"
+     },
+     {
+      "authorId": "2275246116",
+      "name": "David M'ely"
+     },
+     {
+      "authorId": "3422774",
+      "name": "Ashvin Nair"
+     },
+     {
+      "authorId": "7406311",
+      "name": "Reiichiro Nakano"
+     },
+     {
+      "authorId": "2057426488",
+      "name": "Rajeev Nayak"
+     },
+     {
+      "authorId": "2072676",
+      "name": "Arvind Neelakantan"
+     },
+     {
+      "authorId": "2273886618",
+      "name": "R. Ngo"
+     },
+     {
+      "authorId": "2275115983",
+      "name": "Hyeonwoo Noh"
+     },
+     {
+      "authorId": "31793034",
+      "name": "Long Ouyang"
+     },
+     {
+      "authorId": "1435765036",
+      "name": "Cullen O'Keefe"
+     },
+     {
+      "authorId": "2713380",
+      "name": "J. Pachocki"
+     },
+     {
+      "authorId": "34800652",
+      "name": "A. Paino"
+     },
+     {
+      "authorId": "2275244652",
+      "name": "Joe Palermo"
+     },
+     {
+      "authorId": "2275246178",
+      "name": "Ashley Pantuliano"
+     },
+     {
+      "authorId": "50213542",
+      "name": "Giambattista Parascandolo"
+     },
+     {
+      "authorId": "2275245818",
+      "name": "J. Parish"
+     },
+     {
+      "authorId": "2275245435",
+      "name": "Emy Parparita"
+     },
+     {
+      "authorId": "2274774915",
+      "name": "Alexandre Passos"
+     },
+     {
+      "authorId": "2068123790",
+      "name": "Mikhail Pavlov"
+     },
+     {
+      "authorId": "2275125663",
+      "name": "Andrew Peng"
+     },
+     {
+      "authorId": "2275245529",
+      "name": "Adam Perelman"
+     },
+     {
+      "authorId": "2486694311",
+      "name": "Filipe de Avila Belbute-Peres"
+     },
+     {
+      "authorId": "2136008481",
+      "name": "Michael Petrov"
+     },
+     {
+      "authorId": "1463773776",
+      "name": "Henrique Pondé de Oliveira Pinto"
+     },
+     {
+      "authorId": "2275246346",
+      "name": "Michael Pokorny"
+     },
+     {
+      "authorId": "2275246814",
+      "name": "Michelle Pokrass"
+     },
+     {
+      "authorId": "144401061",
+      "name": "Vitchyr H. Pong"
+     },
+     {
+      "authorId": "2275150061",
+      "name": "Tolly Powell"
+     },
+     {
+      "authorId": "146162186",
+      "name": "Alethea Power"
+     },
+     {
+      "authorId": "2151088845",
+      "name": "Boris Power"
+     },
+     {
+      "authorId": "2275243930",
+      "name": "Elizabeth Proehl"
+     },
+     {
+      "authorId": "2285654208",
+      "name": "Raul Puri"
+     },
+     {
+      "authorId": "38909097",
+      "name": "A. Radford"
+     },
+     {
+      "authorId": "2275178294",
+      "name": "Jack W. Rae"
+     },
+     {
+      "authorId": "2261024614",
+      "name": "Aditya Ramesh"
+     },
+     {
+      "authorId": "2275225165",
+      "name": "Cameron Raymond"
+     },
+     {
+      "authorId": "2275252438",
+      "name": "F. Real"
+     },
+     {
+      "authorId": "2275252095",
+      "name": "Kendra Rimbach"
+     },
+     {
+      "authorId": "2275207240",
+      "name": "Carl Ross"
+     },
+     {
+      "authorId": "11150265",
+      "name": "Bob Rotsted"
+     },
+     {
+      "authorId": "2275250007",
+      "name": "Henri Roussez"
+     },
+     {
+      "authorId": "2260406867",
+      "name": "N. Ryder"
+     },
+     {
+      "authorId": "47204843",
+      "name": "M. Saltarelli"
+     },
+     {
+      "authorId": "2275246803",
+      "name": "Ted Sanders"
+     },
+     {
+      "authorId": "2852106",
+      "name": "Shibani Santurkar"
+     },
+     {
+      "authorId": "144864359",
+      "name": "G. Sastry"
+     },
+     {
+      "authorId": "2275265666",
+      "name": "Heather Schmidt"
+     },
+     {
+      "authorId": "2252874293",
+      "name": "David Schnurr"
+     },
+     {
+      "authorId": "47971768",
+      "name": "John D. Schulman"
+     },
+     {
+      "authorId": "2196579",
+      "name": "Daniel Selsam"
+     },
+     {
+      "authorId": "2275244711",
+      "name": "Kyla Sheppard"
+     },
+     {
+      "authorId": "102475503",
+      "name": "T. Sherbakov"
+     },
+     {
+      "authorId": "2275246834",
+      "name": "Jessica Shieh"
+     },
+     {
+      "authorId": "118335789",
+      "name": "S. Shoker"
+     },
+     {
+      "authorId": "67311962",
+      "name": "Pranav Shyam"
+     },
+     {
+      "authorId": "2700360",
+      "name": "Szymon Sidor"
+     },
+     {
+      "authorId": "2064673055",
+      "name": "Eric Sigler"
+     },
+     {
+      "authorId": "2151735251",
+      "name": "M. Simens"
+     },
+     {
+      "authorId": "2275252299",
+      "name": "Jordan Sitkin"
+     },
+     {
+      "authorId": "2117680841",
+      "name": "Katarina Slama"
+     },
+     {
+      "authorId": "103422608",
+      "name": "Ian Sohl"
+     },
+     {
+      "authorId": "2901424",
+      "name": "Benjamin Sokolowsky"
+     },
+     {
+      "authorId": "2307592658",
+      "name": "Yang Song"
+     },
+     {
+      "authorId": "2275245668",
+      "name": "Natalie M. Staudacher"
+     },
+     {
+      "authorId": "9927844",
+      "name": "F. Such"
+     },
+     {
+      "authorId": "2275252251",
+      "name": "Natalie Summers"
+     },
+     {
+      "authorId": "1701686",
+      "name": "I. Sutskever"
+     },
+     {
+      "authorId": "2275750817",
+      "name": "Jie Tang"
+     },
+     {
+      "authorId": "145950540",
+      "name": "N. Tezak"
+     },
+     {
+      "authorId": "2151289331",
+      "name": "Madeleine B Thompson"
+     },
+     {
+      "authorId": "2275252092",
+      "name": "P. Tillet"
+     },
+     {
+      "authorId": "2267339677",
+      "name": "Amin Tootoonchian"
+     },
+     {
+      "authorId": "2275249879",
+      "name": "Elizabeth Tseng"
+     },
+     {
+      "authorId": "2275249709",
+      "name": "Preston Tuggle"
+     },
+     {
+      "authorId": "2275244171",
+      "name": "Nick Turley"
+     },
+     {
+      "authorId": "2065005836",
+      "name": "Jerry Tworek"
+     },
+     {
+      "authorId": "2275203310",
+      "name": "Juan Felipe Ceron Uribe"
+     },
+     {
+      "authorId": "2275244586",
+      "name": "Andrea Vallone"
+     },
+     {
+      "authorId": "2275245661",
+      "name": "Arun Vijayvergiya"
+     },
+     {
+      "authorId": "153387869",
+      "name": "Chelsea Voss"
+     },
+     {
+      "authorId": "2275245962",
+      "name": "Carroll L. Wainwright"
+     },
+     {
+      "authorId": "2305029155",
+      "name": "Justin Wang"
+     },
+     {
+      "authorId": "3209373",
+      "name": "Alvin Wang"
+     },
+     {
+      "authorId": "2275189326",
+      "name": "Ben Wang"
+     },
+     {
+      "authorId": "2170081200",
+      "name": "Jonathan Ward"
+     },
+     {
+      "authorId": "2253952872",
+      "name": "Jason Wei"
+     },
+     {
+      "authorId": "2275244218",
+      "name": "CJ Weinmann"
+     },
+     {
+      "authorId": "2275245663",
+      "name": "Akila Welihinda"
+     },
+     {
+      "authorId": "2930640",
+      "name": "Peter Welinder"
+     },
+     {
+      "authorId": "2275139180",
+      "name": "Jiayi Weng"
+     },
+     {
+      "authorId": "2065741038",
+      "name": "Li-Lian Weng"
+     },
+     {
+      "authorId": "2275252154",
+      "name": "Matt Wiethoff"
+     },
+     {
+      "authorId": "2275249733",
+      "name": "Dave Willner"
+     },
+     {
+      "authorId": "2059411355",
+      "name": "Clemens Winter"
+     },
+     {
+      "authorId": "2275244177",
+      "name": "Samuel Wolrich"
+     },
+     {
+      "authorId": "2275225207",
+      "name": "Hannah Wong"
+     },
+     {
+      "authorId": "2275245771",
+      "name": "Lauren Workman"
+     },
+     {
+      "authorId": "2275299848",
+      "name": "Sherwin Wu"
+     },
+     {
+      "authorId": "2274911253",
+      "name": "Jeff Wu"
+     },
+     {
+      "authorId": "2307456650",
+      "name": "Michael Wu"
+     },
+     {
+      "authorId": "2275190169",
+      "name": "Kai Xiao"
+     },
+     {
+      "authorId": "2275452480",
+      "name": "Tao Xu"
+     },
+     {
+      "authorId": "2275310096",
+      "name": "Sarah Yoo"
+     },
+     {
+      "authorId": "2275593618",
+      "name": "Kevin Yu"
+     },
+     {
+      "authorId": "2275194186",
+      "name": "Qim-ing Yuan"
+     },
+     {
+      "authorId": "2563432",
+      "name": "W. Zaremba"
+     },
+     {
+      "authorId": "49629836",
+      "name": "Rowan Zellers"
+     },
+     {
+      "authorId": "2262080679",
+      "name": "Chong Zhang"
+     },
+     {
+      "authorId": "2275288889",
+      "name": "Marvin Zhang"
+     },
+     {
+      "authorId": "2275545682",
+      "name": "Sheng-Jia Zhao"
+     },
+     {
+      "authorId": "2275257857",
+      "name": "Tian-Hao Zheng"
+     },
+     {
+      "authorId": "2275201537",
+      "name": "Jun-Tang Zhuang"
+     },
+     {
+      "authorId": "2275245715",
+      "name": "William Zhuk"
+     },
+     {
+      "authorId": "2368067",
+      "name": "Barret Zoph"
+     }
+    ],
+    "abstract": "We report the development of GPT-4, a large-scale, multimodal model which can accept image and text inputs and produce text outputs. While less capable than humans in many real-world scenarios, GPT-4 exhibits human-level performance on various professional and academic benchmarks, including passing a simulated bar exam with a score around the top 10% of test takers. GPT-4 is a Transformer-based model pre-trained to predict the next token in a document. The post-training alignment process results in improved performance on measures of factuality and adherence to desired behavior. A core component of this project was developing infrastructure and optimization methods that behave predictably across a wide range of scales. This allowed us to accurately predict some aspects of GPT-4's performance based on models trained with no more than 1/1,000th the compute of GPT-4."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c5601d093d34c723dbb86a6fc771b2266705418a",
+    "externalIds": {
+     "DBLP": "journals/tc/OliveiraCC23",
+     "DOI": "10.1109/TC.2022.3187351",
+     "CorpusId": 250205793
+    },
+    "title": "Operating System Noise in the Linux Kernel",
+    "venue": "IEEE transactions on computers",
+    "year": 2023,
+    "citationCount": 37,
+    "openAccessPdf": {
+     "url": "https://ieeexplore.ieee.org/ielx7/12/9984045/09812514.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TC.2022.3187351?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TC.2022.3187351, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2498529505",
+      "name": "D. D. de Oliveira"
+     },
+     {
+      "authorId": "19172729",
+      "name": "D. Casini"
+     },
+     {
+      "authorId": "2575566",
+      "name": "Tommaso Cucinotta"
+     }
+    ],
+    "abstract": "As modern network infrastructure moves from hardware-based to software-based using Network Function Virtualization, a new set of requirements is raised for operating system developers. By using the real-time kernel options and advanced CPU isolation features common to the HPC use-cases, Linux is becoming a central building block for this new architecture that aims to enable a new set of low latency networked services. Tuning Linux for these applications is not an easy task, as it requires a deep understanding of the Linux execution model and the mix of user-space tooling and tracing features. This paper discusses the internal aspects of Linux that influence the Operating System Noise from a timing perspective. It also presents Linux's <monospace>osnoise</monospace> tracer, an in-kernel tracer that enables the measurement of the Operating System Noise as observed by a workload, and the tracing of the sources of the noise, in an integrated manner, facilitating the analysis and debugging of the system. Finally, this paper presents a series of experiments demonstrating both Linux's ability to deliver low OS noise (in the single-digit <inline-formula><tex-math notation=\"LaTeX\">$\\mu$</tex-math><alternatives><mml:math><mml:mi>μ</mml:mi></mml:math><inline-graphic xlink:href=\"bristotdeoliveira-ieq1-3187351.gif\"/></alternatives></inline-formula>s order), and the ability of the proposed tool to provide precise information about root-cause of timing-related OS noise problems."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d02fd1cad3e97ca2ee037ba28918d22c3bebfc7a",
+    "externalIds": {
+     "DBLP": "conf/ccs/LinWX22",
+     "DOI": "10.1145/3548606.3560585",
+     "CorpusId": 253371253
+    },
+    "title": "DirtyCred: Escalating Privilege in Linux Kernel",
+    "venue": "Conference on Computer and Communications Security",
+    "year": 2022,
+    "citationCount": 65,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3548606.3560585?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3548606.3560585, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2007540960",
+      "name": "Zhen-Peng Lin"
+     },
+     {
+      "authorId": "2155399888",
+      "name": "Yuhang Wu"
+     },
+     {
+      "authorId": "2152232566",
+      "name": "Xin-Yu Xing"
+     }
+    ],
+    "abstract": "The kernel vulnerability DirtyPipe was reported to be present in nearly all versions of Linux since 5.8. Using this vulnerability, a bad actor could fulfill privilege escalation without triggering existing kernel protection and exploit mitigation, making this vulnerability particularly disconcerting. However, the success of DirtyPipe exploitation heavily relies on this vulnerability's capability (i.e., injecting data into the arbitrary file through Linux's pipes). Such an ability is rarely seen for other kernel vulnerabilities, making the defense relatively easy. As long as Linux users eliminate the vulnerability, the system could be relatively secure. This work proposes a new exploitation method -- DirtyCred -- pushing other Linux kernel vulnerabilities to the level of DirtyPipe. Technically speaking, given a Linux kernel vulnerability, our exploitation method swaps unprivileged and privileged kernel credentials and thus provides the vulnerability with the DirtyPipe-like exploitability. With this exploitability, a bad actor could obtain the ability to escalate privilege and even escape the container. We evaluated this exploitation approach on 24 real-world kernel vulnerabilities in a fully-protected Linux system. We discovered that DirtyCred could demonstrate exploitability on 16 vulnerabilities, implying DirtyCred's security severity. Following the exploitability assessment, this work further proposes a new kernel defense mechanism. Unlike existing Linux kernel defenses, our new defense isolates kernel credential objects on non-overlapping memory regions based on their own privilege. Our experiment result shows that the new defense introduces primarily negligible overhead."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e5bd79d935e63e6a70b6c5dd5f68ae7b170fbf6e",
+    "externalIds": {
+     "DBLP": "conf/sigsoft/FuTLNP22",
+     "DOI": "10.1145/3540250.3549098",
+     "CorpusId": 253421714
+    },
+    "title": "VulRepair: a T5-based automated software vulnerability repair",
+    "venue": "ESEC/SIGSOFT FSE",
+    "year": 2022,
+    "citationCount": 318,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3540250.3549098?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3540250.3549098, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2067666152",
+      "name": "Michael Fu"
+     },
+     {
+      "authorId": "1957122",
+      "name": "C. Tantithamthavorn"
+     },
+     {
+      "authorId": "145301586",
+      "name": "Trung Le"
+     },
+     {
+      "authorId": "145428450",
+      "name": "Van Nguyen"
+     },
+     {
+      "authorId": "1400659302",
+      "name": "Dinh Q. Phung"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b65b7f480a61d3dd31d8117b349cabc87c8ccf6c",
+    "externalIds": {
+     "DBLP": "conf/iclr/PatelLRCRC23",
+     "ArXiv": "2209.14500",
+     "DOI": "10.48550/arXiv.2209.14500",
+     "CorpusId": 252595927
+    },
+    "title": "Bidirectional Language Models Are Also Few-shot Learners",
+    "venue": "International Conference on Learning Representations",
+    "year": 2022,
+    "citationCount": 85,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2209.14500",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2209.14500, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109171018",
+      "name": "Ajay Patel"
+     },
+     {
+      "authorId": "82630293",
+      "name": "Bryan Li"
+     },
+     {
+      "authorId": "2653340",
+      "name": "Mohammad Sadegh Rasooli"
+     },
+     {
+      "authorId": "40832517",
+      "name": "Noah Constant"
+     },
+     {
+      "authorId": "2402716",
+      "name": "Colin A. Raffel"
+     },
+     {
+      "authorId": "1763608",
+      "name": "Chris Callison-Burch"
+     }
+    ],
+    "abstract": "Large language models such as GPT-3 (Brown et al., 2020) can perform arbitrary tasks without undergoing fine-tuning after being prompted with only a few labeled examples. An arbitrary task can be reformulated as a natural language prompt, and a language model can be asked to generate the completion, indirectly performing the task in a paradigm known as prompt-based learning. To date, emergent prompt-based learning capabilities have mainly been demonstrated for unidirectional language models. However, bidirectional language models pre-trained on denoising objectives such as masked language modeling produce stronger learned representations for transfer learning. This motivates the possibility of prompting bidirectional models, but their pre-training objectives have made them largely incompatible with the existing prompting paradigm. We present SAP (Sequential Autoregressive Prompting), a technique that enables the prompting of bidirectional models. Utilizing the machine translation task as a case study, we prompt the bidirectional mT5 model (Xue et al., 2021) with SAP and demonstrate its few-shot and zero-shot translations outperform the few-shot translations of unidirectional models like GPT-3 and XGLM (Lin et al., 2021), despite mT5's approximately 50% fewer parameters. We further show SAP is effective on question answering and summarization. For the first time, our results demonstrate prompt-based learning is an emergent property of a broader class of language models, rather than only unidirectional models."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "58a253ec10fef33f1709d0737d60d6693cbc95cd",
+    "externalIds": {
+     "ArXiv": "2208.00205",
+     "DBLP": "conf/ndss/YiFWJ23",
+     "DOI": "10.14722/ndss.2023.24222",
+     "CorpusId": 251223577
+    },
+    "title": "BlockScope: Detecting and Investigating Propagated Vulnerabilities in Forked Blockchain Projects",
+    "venue": "Network and Distributed System Security Symposium",
+    "year": 2022,
+    "citationCount": 30,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.14722/ndss.2023.24222",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2208.00205, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2113202259",
+      "name": "Xiao Yi"
+     },
+     {
+      "authorId": "2112808328",
+      "name": "Yuzhou Fang"
+     },
+     {
+      "authorId": "2436656",
+      "name": "Dao-Yuan Wu"
+     },
+     {
+      "authorId": "1680504",
+      "name": "Ling-Xiao Jiang"
+     }
+    ],
+    "abstract": "Due to the open-source nature of the blockchain ecosystem, it is common for new blockchains to fork or partially reuse the code of classic blockchains. For example, the popular Dogecoin, Litecoin, Binance BSC, and Polygon are all variants of Bitcoin/Ethereum. These\"forked\"blockchains thus could encounter similar vulnerabilities that are propagated from Bitcoin/Ethereum during forking or subsequently commit fetching. In this paper, we conduct a systematic study of detecting and investigating the propagated vulnerabilities in forked blockchain projects. To facilitate this study, we propose BlockScope, a novel tool that can effectively and efficiently detect multiple types of cloned vulnerabilities given an input of existing Bitcoin/Ethereum security patches. Specifically, BlockScope adopts similarity-based code match and designs a new way of calculating code similarity to cover all the syntax-wide variant (i.e., Type-1, Type-2, and Type-3) clones. Moreover, BlockScope automatically extracts and leverages the contexts of patch code to narrow down the search scope and locate only potentially relevant code for comparison. Our evaluation shows that BlockScope achieves good precision and high recall both at 91.8% (1.8 times higher recall than that in ReDeBug). BlockScope allows us to discover 101 previously unknown vulnerabilities in 13 out of the 16 forked projects of Bitcoin and Ethereum, including 16 from Dogecoin, 6 from Litecoin, 1 from Binance, and 4 from Optimism. We have reported all the vulnerabilities to their developers; 40 of them have been patched or accepted, 66 were acknowledged or under pending, and only 4 were rejected. We further investigate the propagation and patching processes of discovered vulnerabilities, and reveal three types of vulnerability propagation from source to forked projects, as well as the long delay (over 200 days) for releasing patches in Bitcoin forks."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "53661ff6fdbfb8557c5b19895fad151792c62da7",
+    "externalIds": {
+     "ArXiv": "2207.04237",
+     "DBLP": "journals/corr/abs-2207-04237",
+     "DOI": "10.1145/3551349.3559555",
+     "CorpusId": 250426482
+    },
+    "title": "Few-shot training LLMs for project-specific code-summarization",
+    "venue": "International Conference on Automated Software Engineering",
+    "year": 2022,
+    "citationCount": 376,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3551349.3559555",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2207.04237, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3432275",
+      "name": "Toufique Ahmed"
+     },
+     {
+      "authorId": "114875459",
+      "name": "Prem Devanbu"
+     }
+    ],
+    "abstract": "Very large language models (LLMs), such as GPT-3 and Codex have achieved state-of-the-art performance on several natural-language tasks, and show great promise also for code. A particularly exciting aspect of LLMs is their knack for few-shot and zero-shot learning: they can learn to perform a task with very few examples. Few-shotting has particular synergies in software engineering, where there are a lot of phenomena (identifier names, APIs, terminology, coding patterns) that are known to be highly project-specific. However, project-specific data can be quite limited, especially early in the history of a project; thus the few-shot learning capacity of LLMs might be very relevant. In this paper, we investigate the use few-shot training with the very large GPT (Generative Pre-trained Transformer) Codex model, and find evidence suggesting that one can significantly surpass state-of-the-art models for code-summarization, leveraging project-specific training."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6d994b4f5a46cd14e8f09f1e9e49120546b15e31",
+    "externalIds": {
+     "DBLP": "conf/nips/Le0GSH22",
+     "ArXiv": "2207.01780",
+     "DOI": "10.48550/arXiv.2207.01780",
+     "CorpusId": 250280117
+    },
+    "title": "CodeRL: Mastering Code Generation through Pretrained Models and Deep Reinforcement Learning",
+    "venue": "Neural Information Processing Systems",
+    "year": 2022,
+    "citationCount": 594,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2207.01780",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2207.01780, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "144049726",
+      "name": "Akhilesh Deepak Gotmare"
+     },
+     {
+      "authorId": "1741126",
+      "name": "S. Hoi"
+     },
+     {
+      "authorId": "2064728738",
+      "name": "Hung Le"
+     },
+     {
+      "authorId": "1702137",
+      "name": "S. Savarese"
+     },
+     {
+      "authorId": "49416727",
+      "name": "Yue Wang"
+     }
+    ],
+    "abstract": "Program synthesis or code generation aims to generate a program that satisfies a problem specification. Recent approaches using large-scale pretrained language models (LMs) have shown promising results, yet they have some critical limitations. In particular, they often follow a standard supervised fine-tuning procedure to train a code generation model only from the pairs of natural-language problem descriptions and ground-truth programs. Such paradigm largely ignores some important but potentially useful signals in the problem specification such as unit tests, which thus often results in poor performance when solving complex unseen coding tasks. To address the limitations, we propose\"CodeRL\", a new framework for program synthesis tasks through pretrained LMs and deep reinforcement learning (RL). Specifically, during training, we treat the code-generating LM as an actor network, and introduce a critic network that is trained to predict the functional correctness of generated programs and provide dense feedback signals to the actor. During inference, we introduce a new generation procedure with a critical sampling strategy that allows a model to automatically regenerate programs based on feedback from example unit tests and critic scores. For the model backbones, we extended the encoder-decoder architecture of CodeT5 with enhanced learning objectives, larger model sizes, and better pretraining data. Our method not only achieves new SOTA results on the challenging APPS benchmark, but also shows strong zero-shot transfer capability with new SOTA results on the simpler MBPP benchmark."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5288b9f3a9f575543f44c39e1d3b78b3ca4c99da",
+    "externalIds": {
+     "ArXiv": "2204.05999",
+     "DBLP": "journals/corr/abs-2204-05999",
+     "DOI": "10.48550/arXiv.2204.05999",
+     "CorpusId": 248157108
+    },
+    "title": "InCoder: A Generative Model for Code Infilling and Synthesis",
+    "venue": "International Conference on Learning Representations",
+    "year": 2022,
+    "citationCount": 960,
+    "openAccessPdf": {
+     "url": "http://arxiv.org/pdf/2204.05999",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2204.05999, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "47070750",
+      "name": "Daniel Fried"
+     },
+     {
+      "authorId": "2201435",
+      "name": "Armen Aghajanyan"
+     },
+     {
+      "authorId": "32815692",
+      "name": "Jessy Lin"
+     },
+     {
+      "authorId": "8729431",
+      "name": "Sida I. Wang"
+     },
+     {
+      "authorId": "145217343",
+      "name": "Eric Wallace"
+     },
+     {
+      "authorId": "8815141",
+      "name": "Freda Shi"
+     },
+     {
+      "authorId": "51011000",
+      "name": "Ruiqi Zhong"
+     },
+     {
+      "authorId": "2072801764",
+      "name": "Wen-Tau Yih"
+     },
+     {
+      "authorId": "1982950",
+      "name": "Luke Zettlemoyer"
+     },
+     {
+      "authorId": "35084211",
+      "name": "M. Lewis"
+     }
+    ],
+    "abstract": "Code is seldom written in a single left-to-right pass and is instead repeatedly edited and refined. We introduce InCoder, a unified generative model that can perform program synthesis (via left-to-right generation) as well as editing (via infilling). InCoder is trained to generate code files from a large corpus of permissively licensed code, where regions of code have been randomly masked and moved to the end of each file, allowing code infilling with bidirectional context. Our model is the first generative model that is able to directly perform zero-shot code infilling, which we evaluate on challenging tasks such as type inference, comment generation, and variable re-naming. We find that the ability to condition on bidirectional context substantially improves performance on these tasks, while still performing comparably on standard program synthesis benchmarks in comparison to left-to-right only models pretrained at similar scale. The InCoder models and code are publicly released. https://sites.google.com/view/incoder-code-models"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "38115e80d805fb0fb8f090dc88ced4b24be07878",
+    "externalIds": {
+     "ArXiv": "2203.13474",
+     "DBLP": "conf/iclr/NijkampPHTWZSX23",
+     "CorpusId": 252668917
+    },
+    "title": "CodeGen: An Open Large Language Model for Code with Multi-Turn Program Synthesis",
+    "venue": "International Conference on Learning Representations",
+    "year": 2022,
+    "citationCount": 1632,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2203.13474, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2043490",
+      "name": "E. Nijkamp"
+     },
+     {
+      "authorId": "2063096824",
+      "name": "Bo Pang"
+     },
+     {
+      "authorId": "50376014",
+      "name": "Hiroaki Hayashi"
+     },
+     {
+      "authorId": "3376969",
+      "name": "Lifu Tu"
+     },
+     {
+      "authorId": "46507194",
+      "name": "Haiquan Wang"
+     },
+     {
+      "authorId": "2118860628",
+      "name": "Ying-Bo Zhou"
+     },
+     {
+      "authorId": "1702137",
+      "name": "S. Savarese"
+     },
+     {
+      "authorId": "2054594326",
+      "name": "Cai-Ming Xiong"
+     }
+    ],
+    "abstract": "Program synthesis strives to generate a computer program as a solution to a given problem specification, expressed with input-output examples or natural language descriptions. The prevalence of large language models advances the state-of-the-art for program synthesis, though limited training resources and data impede open access to such models. To democratize this, we train and release a family of large language models up to 16.1B parameters, called CODEGEN, on natural language and programming language data, and open source the training library JAXFORMER. We show the utility of the trained model by demonstrating that it is competitive with the previous state-of-the-art on zero-shot Python code generation on HumanEval. We further investigate the multi-step paradigm for program synthesis, where a single program is factorized into multiple prompts specifying subproblems. To this end, we construct an open benchmark, Multi-Turn Programming Benchmark (MTPB), consisting of 115 diverse problem sets that are factorized into multi-turn prompts. Our analysis on MTPB shows that the same intent provided to CODEGEN in multi-turn fashion significantly improves program synthesis over that provided as a single turn. We make the training library JAXFORMER and model checkpoints available as open source contribution: https://github.com/salesforce/CodeGen."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d407aa1cc3f9ce8478d3052344947fb49baa04d4",
+    "externalIds": {
+     "ArXiv": "2202.06689",
+     "DBLP": "journals/corr/abs-2202-06689",
+     "DOI": "10.1145/3510003.3510172",
+     "CorpusId": 246823166
+    },
+    "title": "CodeFill: Multi-token Code Completion by Jointly learning from Structure and Naming Sequences",
+    "venue": "International Conference on Software Engineering",
+    "year": 2022,
+    "citationCount": 134,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3510003.3510172",
+     "status": "HYBRID",
+     "license": "CCBYNC",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2202.06689, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145774460",
+      "name": "M. Izadi"
+     },
+     {
+      "authorId": "2154417079",
+      "name": "Roberta Gismondi"
+     },
+     {
+      "authorId": "2211882",
+      "name": "G. Gousios"
+     }
+    ],
+    "abstract": "Code completion is an essential feature of IDEs, yet current auto-completers are restricted to either grammar-based or NLP-based single token completions. Both approaches have significant draw-backs: grammar-based autocompletion is restricted in dynamically-typed language environments, whereas NLP-based autocompleters struggle to understand the semantics of the programming language and the developer's code context. In this work, we present CodeFill, a language model for autocompletion that combines learned structure and naming information. Using a parallel Transformer architecture and multi-task learning, CodeFill consumes sequences of source code token names and their equivalent AST token types. Uniquely, CodeFill is trained both for single-token and multi-token (statement) prediction, which enables it to learn long-range dependencies among grammatical and naming elements. We train CodeFill on two datasets, consisting of 29M and 425M lines of code, respectively. To make the evaluation more realistic, we develop a method to automatically infer points in the source code at which completion matters. We compare CodeFill against four baselines and two state-of-the-art models, GPT-C and TravTrans+. CodeFill surpasses all baselines in single token prediction (MRR: 70.9% vs. 66.2% and 67.8%) and outperforms the state of the art for multi-token prediction (ROUGE-L: 63.7% vs. 52.4% and 59.2%, for $n=4$ tokens). We publicly release our source code and datasets."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a8713ebba7b8f618e60028d1fba023c19a8b3cb4",
+    "externalIds": {
+     "MAG": "3023156668",
+     "DBLP": "journals/tse/LamotheSC22",
+     "DOI": "10.1109/tse.2020.2988396",
+     "CorpusId": 219034659
+    },
+    "title": "A3: Assisting Android API Migrations Using Code Examples",
+    "venue": "IEEE Transactions on Software Engineering",
+    "year": 2022,
+    "citationCount": 46,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/1812.04894",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/tse.2020.2988396?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/tse.2020.2988396, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "51118871",
+      "name": "Maxime Lamothe"
+     },
+     {
+      "authorId": "39724619",
+      "name": "Wei-Yi Shang"
+     },
+     {
+      "authorId": "50815221",
+      "name": "T. Chen"
+     }
+    ],
+    "abstract": "The fast-paced evolution of Android APIs has posed a challenging task for Android app developers. To leverage Androids frequently released APIs, developers must often spend considerable effort on API migrations. Prior research and Android official documentation typically provide enough information to guide developers in identifying the API calls that must be migrated and the corresponding API calls in an updated version of Android (what to migrate). However, API migration remains a challenging task since developers lack the knowledge of how to migrate the API calls. There exist code examples, such as Google Samples, that illustrate the usage of APIs. We posit that by analyzing the changes of API usage in code examples, we can learn API migration patterns to assist developers with API Migrations. In this paper, we propose an approach that learns API migration patterns from code examples, applies these patterns to the source code of Android apps for API migration, and presents the results to users as potential migration solutions. To evaluate our approach, we migrate API calls in open source Android apps by learning API migration patterns from code examples. We find that our approach can successfully learn API migration patterns and provide API migration assistance in 71 out of 80 cases. Our approach can either migrate API calls with little to no extra modifications needed or provide guidance to assist with the migrations. Through a user study, we find that adopting our approach can reduce the time spent on migrating APIs, on average, by 29 percent. Moreover, our interviews with app developers highlight the benefits of our approach when seeking API migrations. Our approach demonstrates the value of leveraging the knowledge contained in software repositories to facilitate API migrations."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "766018448e8557e263193cc64ab7ae9882f61955",
+    "externalIds": {
+     "DBLP": "conf/issta/ShariffdeenGDTL21",
+     "DOI": "10.1145/3460319.3464821",
+     "CorpusId": 234100367
+    },
+    "title": "Automated patch backporting in Linux (experience paper)",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2021,
+    "citationCount": 57,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3460319.3464821",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3460319.3464821?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3460319.3464821, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2047820489",
+      "name": "Ridwan Shariffdeen"
+     },
+     {
+      "authorId": "2149395483",
+      "name": "Xiang Gao"
+     },
+     {
+      "authorId": "1747521",
+      "name": "Gregory J. Duck"
+     },
+     {
+      "authorId": "1747226",
+      "name": "Shin Hwei Tan"
+     },
+     {
+      "authorId": "1793096",
+      "name": "J. Lawall"
+     },
+     {
+      "authorId": "1789700",
+      "name": "Abhik Roychoudhury"
+     }
+    ],
+    "abstract": "Whenever a bug or vulnerability is detected in the Linux kernel, the kernel developers will endeavour to fix it by introducing a patch into the mainline version of the Linux kernel source tree. However, many users run older “stable” versions of Linux, meaning that the patch should also be “backported” to one or more of these older kernel versions. This process is error-prone and there is usually along delay in publishing the backported patch. Based on an empirical study, we show that around 8% of all commits submitted to Linux mainline are backported to older versions,but often more than one month elapses before the backport is available. Hence, we propose a patch backporting technique that can automatically transfer patches from the mainline version of Linux into older stable versions. Our approach first synthesizes a partial transformation rule based on a Linux mainline patch. This rule can then be generalized by analysing the alignment between the mainline and target versions. The generalized rule is then applied to the target version to produce a backported patch. We have implemented our transformation technique in a tool called FixMorph and evaluated it on 350 Linux mainline patches. FixMorph correctly backports 75.1% of them. Compared to existing techniques, FixMorph improves both the precision and recall in backporting patches. Apart from automation of software maintenance tasks, patch backporting helps in reducing the exposure to known security vulnerabilities in stable versions of the Linux kernel."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "acbdbf49f9bc3f151b93d9ca9a06009f4f6eb269",
+    "externalIds": {
+     "ArXiv": "2107.03374",
+     "DBLP": "journals/corr/abs-2107-03374",
+     "CorpusId": 235755472
+    },
+    "title": "Evaluating Large Language Models Trained on Code",
+    "venue": "arXiv.org",
+    "year": 2021,
+    "citationCount": 12243,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2107.03374, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2108828435",
+      "name": "Mark Chen"
+     },
+     {
+      "authorId": "2065005836",
+      "name": "Jerry Tworek"
+     },
+     {
+      "authorId": "35450887",
+      "name": "Heewoo Jun"
+     },
+     {
+      "authorId": "153930486",
+      "name": "Qiming Yuan"
+     },
+     {
+      "authorId": "1463773776",
+      "name": "Henrique Pondé de Oliveira Pinto"
+     },
+     {
+      "authorId": "2053807409",
+      "name": "J. Kaplan"
+     },
+     {
+      "authorId": "144632352",
+      "name": "Harrison Edwards"
+     },
+     {
+      "authorId": "2311887305",
+      "name": "Yuri Burda"
+     },
+     {
+      "authorId": "2117706920",
+      "name": "Nicholas Joseph"
+     },
+     {
+      "authorId": "2065151121",
+      "name": "Greg Brockman"
+     },
+     {
+      "authorId": "2064770039",
+      "name": "Alex Ray"
+     },
+     {
+      "authorId": "41158993",
+      "name": "Raul Puri"
+     },
+     {
+      "authorId": "2064404342",
+      "name": "G. Krueger"
+     },
+     {
+      "authorId": "2136008481",
+      "name": "Michael Petrov"
+     },
+     {
+      "authorId": "2103414",
+      "name": "H. Khlaaf"
+     },
+     {
+      "authorId": "144864359",
+      "name": "G. Sastry"
+     },
+     {
+      "authorId": "2051714782",
+      "name": "Pamela Mishkin"
+     },
+     {
+      "authorId": "1466431052",
+      "name": "Brooke Chan"
+     },
+     {
+      "authorId": "145565184",
+      "name": "Scott Gray"
+     },
+     {
+      "authorId": "39849748",
+      "name": "Nick Ryder"
+     },
+     {
+      "authorId": "2068123790",
+      "name": "Mikhail Pavlov"
+     },
+     {
+      "authorId": "146162186",
+      "name": "Alethea Power"
+     },
+     {
+      "authorId": "40527594",
+      "name": "Lukasz Kaiser"
+     },
+     {
+      "authorId": "2275251620",
+      "name": "Mo Bavarian"
+     },
+     {
+      "authorId": "2059411355",
+      "name": "Clemens Winter"
+     },
+     {
+      "authorId": "2275252092",
+      "name": "P. Tillet"
+     },
+     {
+      "authorId": "9927844",
+      "name": "F. Such"
+     },
+     {
+      "authorId": "80876468",
+      "name": "D. Cummings"
+     },
+     {
+      "authorId": "3407285",
+      "name": "Matthias Plappert"
+     },
+     {
+      "authorId": "2117714459",
+      "name": "Fotios Chantzis"
+     },
+     {
+      "authorId": "2057742918",
+      "name": "Elizabeth Barnes"
+     },
+     {
+      "authorId": "1404060687",
+      "name": "A. Herbert-Voss"
+     },
+     {
+      "authorId": "39121861",
+      "name": "W. H. Guss"
+     },
+     {
+      "authorId": "38967461",
+      "name": "Alex Nichol"
+     },
+     {
+      "authorId": "34800652",
+      "name": "A. Paino"
+     },
+     {
+      "authorId": "145950540",
+      "name": "N. Tezak"
+     },
+     {
+      "authorId": "2275750817",
+      "name": "Jie Tang"
+     },
+     {
+      "authorId": "2256699302",
+      "name": "Igor Babuschkin"
+     },
+     {
+      "authorId": "2054519183",
+      "name": "S. Balaji"
+     },
+     {
+      "authorId": "150298413",
+      "name": "Shantanu Jain"
+     },
+     {
+      "authorId": "2331855884",
+      "name": "William Saunders"
+     },
+     {
+      "authorId": "144239765",
+      "name": "Christopher Hesse"
+     },
+     {
+      "authorId": "153480842",
+      "name": "A. Carr"
+     },
+     {
+      "authorId": "2990741",
+      "name": "Jan Leike"
+     },
+     {
+      "authorId": "3381809",
+      "name": "Joshua Achiam"
+     },
+     {
+      "authorId": "40055795",
+      "name": "Vedant Misra"
+     },
+     {
+      "authorId": "1404556973",
+      "name": "Evan Morikawa"
+     },
+     {
+      "authorId": "38909097",
+      "name": "A. Radford"
+     },
+     {
+      "authorId": "3555117",
+      "name": "M. Knight"
+     },
+     {
+      "authorId": "35167962",
+      "name": "Miles Brundage"
+     },
+     {
+      "authorId": "2117715631",
+      "name": "M. Murati"
+     },
+     {
+      "authorId": "2059169400",
+      "name": "Katie Mayer"
+     },
+     {
+      "authorId": "2930640",
+      "name": "Peter Welinder"
+     },
+     {
+      "authorId": "39593364",
+      "name": "Bob McGrew"
+     },
+     {
+      "authorId": "2698777",
+      "name": "D. Amodei"
+     },
+     {
+      "authorId": "52238703",
+      "name": "Sam McCandlish"
+     },
+     {
+      "authorId": "1701686",
+      "name": "I. Sutskever"
+     },
+     {
+      "authorId": "2563432",
+      "name": "W. Zaremba"
+     }
+    ],
+    "abstract": "We introduce Codex, a GPT language model fine-tuned on publicly available code from GitHub, and study its Python code-writing capabilities. A distinct production version of Codex powers GitHub Copilot. On HumanEval, a new evaluation set we release to measure functional correctness for synthesizing programs from docstrings, our model solves 28.8% of the problems, while GPT-3 solves 0% and GPT-J solves 11.4%. Furthermore, we find that repeated sampling from the model is a surprisingly effective strategy for producing working solutions to difficult prompts. Using this method, we solve 70.2% of our problems with 100 samples per problem. Careful investigation of our model reveals its limitations, including difficulty with docstrings describing long chains of operations and with binding operations to variables. Finally, we discuss the potential broader impacts of deploying powerful code generation technologies, covering safety, security, and economics."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d96b9117f765a5d1c9fb97cc10c2f48fcf766294",
+    "externalIds": {
+     "DBLP": "journals/computers/Adam21",
+     "DOI": "10.3390/computers10050064",
+     "CorpusId": 235614312
+    },
+    "title": "Real-Time Performance and Response Latency Measurements of Linux Kernels on Single-Board Computers",
+    "venue": "De Computis",
+    "year": 2021,
+    "citationCount": 25,
+    "openAccessPdf": {
+     "url": "https://www.mdpi.com/2073-431X/10/5/64/pdf?version=1621153905",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/computers10050064?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/computers10050064, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2886828",
+      "name": "G. Adam"
+     }
+    ],
+    "abstract": "This research performs real-time measurements of Linux kernels with real-time support provided by the PREEMPT_RT patch on embedded development devices such as BeagleBoard and Raspberry Pi. The experimental measurements of the Linux real-time performance on these devices are based on real-time software modules developed specifically for the purposes of this research. Taking in consideration the constraints of the specific hardware platforms under investigation, new measurements software was developed. The measurement algorithms are designed upon response and periodic task models. Measurements investigate latencies of real-time applications at user and kernel space. An outcome of this research is that the proposed performance measurements approach and evaluation methodology could be applied and deployed on other Linux-based boards and platforms. Furthermore, the results demonstrate that the PREEMPT_RT patch overall improves the Linux kernel real-time performance compared to the standard one. The reduced worst-case latencies on such devices running Linux with real-time support could make them potentially more suitable for real-time applications as long as a latency value of about 160 μs, as an upper bound, is an acceptable safety margin."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0bc94523f44146e158f7fc5e5f1a2575b3265e0b",
+    "externalIds": {
+     "DBLP": "journals/tosem/ShariffdeenTGR21",
+     "DOI": "10.1145/3412376",
+     "CorpusId": 222130734
+    },
+    "title": "Automated Patch Transplantation",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2020,
+    "citationCount": 51,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3412376?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3412376, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2047820489",
+      "name": "Ridwan Shariffdeen"
+     },
+     {
+      "authorId": "1747226",
+      "name": "Shin Hwei Tan"
+     },
+     {
+      "authorId": "2147415534",
+      "name": "Mingyuan Gao"
+     },
+     {
+      "authorId": "97501532",
+      "name": "Abhik Roychoudhury"
+     }
+    ],
+    "abstract": "Automated program repair is an emerging area that attempts to patch software errors and vulnerabilities. In this article, we formulate and study a problem related to automated repair, namely automated patch transplantation. A patch for an error in a donor program is automatically adapted and inserted into a “similar” target program. We observe that despite standard procedures for vulnerability disclosures and publishing of patches, many un-patched occurrences remain in the wild. One of the main reasons is the fact that various implementations of the same functionality may exist and, hence, published patches need to be modified and adapted. In this article, we therefore propose and implement a workflow for transplanting patches. Our approach centers on identifying patch insertion points, as well as namespaces translation across programs via symbolic execution. Experimental results to eliminate five classes of errors highlight our ability to fix recurring vulnerabilities across various programs through transplantation. We report that in 20 of 24 fixing tasks involving eight application subjects mostly involving file processing programs, we successfully transplanted the patch and validated the transplantation through differential testing. Since the publication of patches make an un-patched implementation more vulnerable, our proposed techniques should serve a long-standing need in practice."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f23a0e443fe931aa2fed932421bf47c1a4fcf619",
+    "externalIds": {
+     "ArXiv": "2009.10297",
+     "DBLP": "journals/corr/abs-2009-10297",
+     "MAG": "3089307846",
+     "CorpusId": 221836101
+    },
+    "title": "CodeBLEU: a Method for Automatic Evaluation of Code Synthesis",
+    "venue": "arXiv.org",
+    "year": 2020,
+    "citationCount": 993,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2009.10297, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "50052368",
+      "name": "Shuo Ren"
+     },
+     {
+      "authorId": "2278834796",
+      "name": "Daya Guo"
+     },
+     {
+      "authorId": "2115338656",
+      "name": "Shuai Lu"
+     },
+     {
+      "authorId": "2135918679",
+      "name": "Long Zhou"
+     },
+     {
+      "authorId": "1803054",
+      "name": "Shujie Liu"
+     },
+     {
+      "authorId": "39483833",
+      "name": "Du-Yu Tang"
+     },
+     {
+      "authorId": "145507437",
+      "name": "Neel Sundaresan"
+     },
+     {
+      "authorId": "143849609",
+      "name": "M. Zhou"
+     },
+     {
+      "authorId": "37488446",
+      "name": "Ambrosio Blanco"
+     },
+     {
+      "authorId": "47325834",
+      "name": "Shuai Ma"
+     }
+    ],
+    "abstract": "Evaluation metrics play a vital role in the growth of an area as it defines the standard of distinguishing between good and bad models. In the area of code synthesis, the commonly used evaluation metric is BLEU or perfect accuracy, but they are not suitable enough to evaluate codes, because BLEU is originally designed to evaluate the natural language, neglecting important syntactic and semantic features of codes, and perfect accuracy is too strict thus it underestimates different outputs with the same semantic logic. To remedy this, we introduce a new automatic evaluation metric, dubbed CodeBLEU. It absorbs the strength of BLEU in the n-gram match and further injects code syntax via abstract syntax trees (AST) and code semantics via data-flow. We conduct experiments by evaluating the correlation coefficient between CodeBLEU and quality scores assigned by the programmers on three code synthesis tasks, i.e., text-to-code, code translation, and code refinement. Experimental results show that our proposed CodeBLEU can achieve a better correlation with programmer assigned scores compared with BLEU and accuracy."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "78e80d47f9c5151bebb813ff0a50d139c1277aa9",
+    "externalIds": {
+     "DBLP": "conf/icse/TanZ020",
+     "MAG": "3090065853",
+     "DOI": "10.1145/3377811.3380920",
+     "CorpusId": 222080931
+    },
+    "title": "Scaling Open Source Communities: An Empirical Study of the Linux Kernel",
+    "venue": "International Conference on Software Engineering",
+    "year": 2020,
+    "citationCount": 45,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3377811.3380920",
+     "status": "GOLD",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3377811.3380920?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3377811.3380920, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2112780861",
+      "name": "Xin Tan"
+     },
+     {
+      "authorId": "40318014",
+      "name": "Minghui Zhou"
+     },
+     {
+      "authorId": "2113588930",
+      "name": "B. Fitzgerald"
+     }
+    ],
+    "abstract": "Large-scale open source communities, such as the Linux kernel, have gone through decades of development, substantially growing in scale and complexity. In the traditional workflow, maintainers serve as “gatekeepers” for the subsystems that they maintain. As the number of patches and authors significantly increases, maintainers come under considerable pressure, which may hinder the operation and even the sustainability of the community. A few subsystems have begun to use new workflows to address these issues. However, it is unclear to what extent these new workflows are successful, or how to apply them. Therefore, we conduct an empirical study on the multiple-committer model (MCM) that has provoked extensive discussion in the Linux kernel community. We explore the effect of the model on the i915 subsystem with respect to four dimensions: pressure, latency, complexity, and quality assurance. We find that after this model was adopted, the burden of the i915 maintainers was significantly reduced. Also, the model scales well to allow more committers. After analyzing the online documents and interviewing the maintainers of i915, we propose that overloaded subsystems which have trustworthy candidate committers are suitable for adopting the model. We further suggest that the success of the model is closely related to a series of measures for risk mitigation–sufficient precommit testing, strict review process, and the use of tools to simplify work and reduce errors. We employ a network analysis approach to locate candidate committers for the target subsystems and validate this approach and contextual success factors through email interviews with their maintainers. To the best of our knowledge, this is the first study focusing on how to scale open source communities. We expect that our study will help the rapidly growing Linux kernel and other similar communities to adapt to changes and remain sustainable."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "9e08d5e261ce8de7e7046222bfd056802d1f0eb6",
+    "externalIds": {
+     "DBLP": "conf/iwpc/HaryonoTKSML0J20",
+     "MAG": "3046537322",
+     "ArXiv": "2005.13220",
+     "DOI": "10.1145/3387904.3389285",
+     "CorpusId": 218900847
+    },
+    "title": "Automatic Android Deprecated-API Usage Update by learning from Single Updated Example",
+    "venue": "IEEE International Conference on Program Comprehension",
+    "year": 2020,
+    "citationCount": 41,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2005.13220",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2005.13220, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1626111855",
+      "name": "S. A. Haryono"
+     },
+     {
+      "authorId": "2121315",
+      "name": "Ferdian Thung"
+     },
+     {
+      "authorId": "48654378",
+      "name": "Hong-Jin Kang"
+     },
+     {
+      "authorId": "115658182",
+      "name": "Lucas Serrano"
+     },
+     {
+      "authorId": "40691596",
+      "name": "Gilles Muller"
+     },
+     {
+      "authorId": "1793096",
+      "name": "J. Lawall"
+     },
+     {
+      "authorId": "143960552",
+      "name": "David Lo"
+     },
+     {
+      "authorId": "1680504",
+      "name": "Ling-Xiao Jiang"
+     }
+    ],
+    "abstract": "Due to the deprecation of APIs in the Android operating system, developers have to update usages of the APIs to ensure that their applications work for both the past and current versions of Android. Such updates may be widespread, non-trivial, and time-consuming. Therefore, automation of such updates will be of great benefit to developers. AppEvolve, which is the state-of-the-art tool for automating such updates, relies on having before- and after-update examples to learn from. In this work, we propose an approach named CocciEvolve that performs such updates using only a single after-update example. CocciEvolve learns edits by extracting the relevant update to a block of code from an after-update example. From preliminary experiments, we find that CocciEvolve can successfully perform 96 out of 112 updates, with a success rate of 85%."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "21b11793b960a3e37c0eab7aae6127c28fd38e5c",
+    "externalIds": {
+     "DBLP": "conf/icse/KimZT021",
+     "ArXiv": "2003.13848",
+     "MAG": "3014797428",
+     "DOI": "10.1109/ICSE43902.2021.00026",
+     "CorpusId": 214727958
+    },
+    "title": "Code Prediction by Feeding Trees to Transformers",
+    "venue": "International Conference on Software Engineering",
+    "year": 2020,
+    "citationCount": 248,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2003.13848",
+     "status": "GREEN",
+     "license": "CCBYNCSA",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2003.13848, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2132103197",
+      "name": "Seohyun Kim"
+     },
+     {
+      "authorId": "26128283",
+      "name": "Jinman Zhao"
+     },
+     {
+      "authorId": "22472831",
+      "name": "Yuchi Tian"
+     },
+     {
+      "authorId": "145486355",
+      "name": "S. Chandra"
+     }
+    ],
+    "abstract": "Code prediction, more specifically autocomplete, has become an essential feature in modern IDEs. Autocomplete is more effective when the desired next token is at (or close to) the top of the list of potential completions offered by the IDE at cursor position. This is where the strength of the underlying machine learning system that produces a ranked order of potential completions comes into play. We advance the state-of-the-art in the accuracy of code prediction (next token prediction) used in autocomplete systems. Our work uses Transformers as the base neural architecture. We show that by making the Transformer architecture aware of the syntactic structure of code, we increase the margin by which a Transformer-based system outperforms previous systems. With this, it outperforms the accuracy of several state-of-the-art next token prediction systems by margins ranging from 14% to 18%. We present in the paper several ways of communicating the code structure to the Transformer, which is fundamentally built for processing sequence data. We provide a comprehensive experimental evaluation of our proposal, along with alternative design choices, on a standard Python dataset, as well as on Facebook internal Python corpus. Our code and data preparation pipeline will be available in open source."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0fe2636446cd686830da3d971b31a004d6094b3c",
+    "externalIds": {
+     "ArXiv": "2002.08155",
+     "DBLP": "conf/emnlp/FengGTDFGS0LJZ20",
+     "MAG": "3008088841",
+     "ACL": "2020.findings-emnlp.139",
+     "DOI": "10.18653/v1/2020.findings-emnlp.139",
+     "CorpusId": 211171605
+    },
+    "title": "CodeBERT: A Pre-Trained Model for Programming and Natural Languages",
+    "venue": "Findings",
+    "year": 2020,
+    "citationCount": 4458,
+    "openAccessPdf": {
+     "url": "https://www.aclweb.org/anthology/2020.findings-emnlp.139.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2002.08155, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "51056532",
+      "name": "Zhang-Yin Feng"
+     },
+     {
+      "authorId": "2278834796",
+      "name": "Daya Guo"
+     },
+     {
+      "authorId": "39483833",
+      "name": "Du-Yu Tang"
+     },
+     {
+      "authorId": "46429989",
+      "name": "Nan Duan"
+     },
+     {
+      "authorId": "2674998",
+      "name": "Xiao-Cheng Feng"
+     },
+     {
+      "authorId": "50175330",
+      "name": "Ming Gong"
+     },
+     {
+      "authorId": "24962156",
+      "name": "Linjun Shou"
+     },
+     {
+      "authorId": "152277111",
+      "name": "Bing Qin"
+     },
+     {
+      "authorId": "40282288",
+      "name": "Ting Liu"
+     },
+     {
+      "authorId": "71790825",
+      "name": "Da-Xin Jiang"
+     },
+     {
+      "authorId": "92660691",
+      "name": "Ming Zhou"
+     }
+    ],
+    "abstract": "We present CodeBERT, a bimodal pre-trained model for programming language (PL) and natural language (NL). CodeBERT learns general-purpose representations that support downstream NL-PL applications such as natural language code search, code documentation generation, etc. We develop CodeBERT with Transformer-based neural architecture, and train it with a hybrid objective function that incorporates the pre-training task of replaced token detection, which is to detect plausible alternatives sampled from generators. This enables us to utilize both “bimodal” data of NL-PL pairs and “unimodal data, where the former provides input tokens for model training while the latter helps to learn better generators. We evaluate CodeBERT on two NL-PL applications by fine-tuning model parameters. Results show that CodeBERT achieves state-of-the-art performance on both natural language code search and code documentation generation. Furthermore, to investigate what type of knowledge is learned in CodeBERT, we construct a dataset for NL-PL probing, and evaluate in a zero-shot setting where parameters of pre-trained models are fixed. Results show that CodeBERT performs better than previous pre-trained models on NLPL probing."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "155c5022ae8ea4fee965c9f59fa0bd9106cb6bdc",
+    "externalIds": {
+     "MAG": "3005755170",
+     "DBLP": "conf/uss/ZhouDSMCW20",
+     "CorpusId": 211132940
+    },
+    "title": "Silhouette: Efficient Protected Shadow Stacks for Embedded Systems",
+    "venue": "USENIX Security Symposium",
+    "year": 2019,
+    "citationCount": 59,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "49178343",
+      "name": "Jie Zhou"
+     },
+     {
+      "authorId": "2111745393",
+      "name": "Yufei Du"
+     },
+     {
+      "authorId": "2564184",
+      "name": "Zhuojia Shen"
+     },
+     {
+      "authorId": "2109705256",
+      "name": "Lele Ma"
+     },
+     {
+      "authorId": "144618669",
+      "name": "John Criswell"
+     },
+     {
+      "authorId": "2329545",
+      "name": "R. Walls"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6ef5187a956753de3cda1eca3490b7d4107bb323",
+    "externalIds": {
+     "DBLP": "conf/icsm/ThungKJ019",
+     "MAG": "2992300239",
+     "DOI": "10.1109/ICSME.2019.00032",
+     "CorpusId": 208882872
+    },
+    "title": "Towards Generating Transformation Rules without Examples for Android API Replacement",
+    "venue": "IEEE International Conference on Software Maintenance and Evolution",
+    "year": 2019,
+    "citationCount": 13,
+    "openAccessPdf": {
+     "url": "https://ink.library.smu.edu.sg/sis_research/4719",
+     "status": "GREEN",
+     "license": "other-oa",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSME.2019.00032?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSME.2019.00032, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2121315",
+      "name": "Ferdian Thung"
+     },
+     {
+      "authorId": "48654378",
+      "name": "Hong-Jin Kang"
+     },
+     {
+      "authorId": "1680504",
+      "name": "Ling-Xiao Jiang"
+     },
+     {
+      "authorId": "143960553",
+      "name": "D. Lo"
+     }
+    ],
+    "abstract": "Deprecation of APIs in software libraries is common when library maintainers make changes to a library and will no longer support certain APIs in the future. When deprecation occurs, developers whose programs depend on the APIs need to replace the usages of the deprecated APIs sooner or later. Often times, software documentation specifies which new APIs the developers should use in place of a deprecated API. However, replacing the usages of a deprecated API remains a challenge since developers may not know exactly how to use the new APIs. The developers would first need to understand the API changes before they can replace the deprecated API correctly. Previous work has proposed an approach to assist developers in deprecatedAndroid API replacement by learning from examples. In this work, we also focus on Android APIs and propose an approach named No Example API Transformation (NEAT) to generate transformation rules that can assist developers in deprecatedAPI replacement even when code examples are not available (e.g., when the deprecation has happened recently). We have validated the effectiveness of NEATon generating transformation rules for deprecated Android APIs. Using NEAT, we can generate 37 transformation rules for 37 out of a selection of 100 deprecatedAPIs and have validated these rules to be correct."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4429527c05d4d6a019569a46fbab140d6e6a1a80",
+    "externalIds": {
+     "DBLP": "conf/issta/FazziniXO19",
+     "MAG": "2957919018",
+     "DOI": "10.1145/3293882.3330571",
+     "CorpusId": 195891058
+    },
+    "title": "Automated API-usage update for Android apps",
+    "venue": "International Symposium on Software Testing and Analysis",
+    "year": 2019,
+    "citationCount": 94,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3293882.3330571",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3293882.3330571?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3293882.3330571, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "49820350",
+      "name": "M. Fazzini"
+     },
+     {
+      "authorId": "50269186",
+      "name": "Qi Xin"
+     },
+     {
+      "authorId": "8172306",
+      "name": "Alessandro Orso"
+     }
+    ],
+    "abstract": "Mobile apps rely heavily on the application programming interface (API) provided by their underlying operating system (OS). Because OS and API can change frequently, developers must quickly update their apps to ensure that the apps behave as intended with new API and OS versions. To help developers with this tedious, error prone, and time consuming task, we developed a technique that can automatically perform app updates for API changes based on examples of how other developers evolved their apps for the same changes. Given a target app to be updated and information about the changes in the API, our technique performs four main steps. First, it analyzes the target app to identify code affected by API changes. Second, it searches existing code bases for examples of updates to the new version of the API. Third, it analyzes, ranks, and transforms into generic patches the update examples found in the previous step. Finally, it applies the generated patches to the target app in order of ranking, while performing differential testing to validate the update. We implemented our technique and performed an empirical evaluation on 15 real-world apps with promising results. Overall, our technique was able to update 85% of the API changes considered and automatically validate 68% of the updates performed."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "32eda21aad0f15ce80d983fbbe4671490662766d",
+    "externalIds": {
+     "DBLP": "conf/icse/Ketkar0MDA19",
+     "MAG": "2923744774",
+     "DOI": "10.1109/ICSE.2019.00117",
+     "CorpusId": 174799791
+    },
+    "title": "Type Migration in Ultra-Large-Scale Codebases",
+    "venue": "International Conference on Software Engineering",
+    "year": 2019,
+    "citationCount": 19,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSE.2019.00117?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSE.2019.00117, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "21006921",
+      "name": "Ameya Ketkar"
+     },
+     {
+      "authorId": "1853199",
+      "name": "Ali Mesbah"
+     },
+     {
+      "authorId": "2778497",
+      "name": "D. Mazinanian"
+     },
+     {
+      "authorId": "1687704",
+      "name": "Danny Dig"
+     },
+     {
+      "authorId": "3184719",
+      "name": "E. Aftandilian"
+     }
+    ],
+    "abstract": "Type migration is a refactoring activity in which an existing type is replaced with another one throughout the source code. Manually performing type migration is tedious as programmers need to find all instances of the type to be migrated, along with its dependencies that propagate over assignment operations, method hierarchies, and subtypes. Existing automated approaches for type migration are not adequate for ultra-large-codebases - they perform an intensive whole-program analysis that does not scale. If we could represent the type structure of the program as graphs, then we could employ a MAPREDUCE parallel and distributed process that scales to hundreds of millions of LOC. We implemented this approach as an IDE-independent tool called T2R, which integrates with most build systems. We evaluated T2R's accuracy, usefulness and scalability on seven open source projects and one proprietary codebase of 300M LOC. T2R generated 130 type migration patches, of which the original developers accepted 98%."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "cf404026f1e66dc04417d699ef2b4731cbec842c",
+    "externalIds": {
+     "MAG": "2508303746",
+     "DBLP": "journals/corr/SousaSDPGGSH16",
+     "ArXiv": "1608.09000",
+     "DOI": "10.1109/ICSE.2017.44",
+     "CorpusId": 11216724
+    },
+    "title": "Learning Syntactic Program Transformations from Examples",
+    "venue": "International Conference on Software Engineering",
+    "year": 2016,
+    "citationCount": 240,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/1608.09000",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1608.09000, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "11952371",
+      "name": "Reudismam Rolim"
+     },
+     {
+      "authorId": "143907394",
+      "name": "Gustavo Soares"
+     },
+     {
+      "authorId": "1397413848",
+      "name": "Loris D'Antoni"
+     },
+     {
+      "authorId": "2636739",
+      "name": "Oleksandr Polozov"
+     },
+     {
+      "authorId": "2108314",
+      "name": "Sumit Gulwani"
+     },
+     {
+      "authorId": "1700856",
+      "name": "Rohit Gheyi"
+     },
+     {
+      "authorId": "50882364",
+      "name": "Ryo Suzuki"
+     },
+     {
+      "authorId": "28226629",
+      "name": "Bjoern Hartmann"
+     }
+    ],
+    "abstract": "Automatic program transformation tools can be valuable for programmers to help them with refactoring tasks, and for Computer Science students in the form of tutoring systems that suggest repairs to programming assignments. However, manually creating catalogs of transformations is complex and time-consuming. In this paper, we present REFAZER, a technique for automatically learning program transformations. REFAZER builds on the observation that code edits performed by developers can be used as input-output examples for learning program transformations. Example edits may share the same structure but involve different variables and subexpressions, which must be generalized in a transformation at the right level of abstraction. To learn transformations, REFAZER leverages state-of-the-art programming-by-example methodology using the following key components: (a) a novel domain-specific language (DSL) for describing program transformations, (b) domain-specific deductive algorithms for efficiently synthesizing transformations in the DSL, and (c) functions for ranking the synthesized transformations. We instantiate and evaluate REFAZER in two domains. First, given examples of code edits used by students to fix incorrect programming assignment submissions, we learn program transformations that can fix other students' submissions with similar faults. In our evaluation conducted on 4 programming tasks performed by 720 students, our technique helped to fix incorrect submissions for 87% of the students. In the second domain, we use repetitive code edits applied by developers to the same project to synthesize a program transformation that applies these edits to other locations in the code. In our evaluation conducted on 56 scenarios of repetitive edits taken from three large C# open-source projects, REFAZER learns the intended program transformation in 84% of the cases using only 2.9 examples on average."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5d39f268133017fa3a5c94c318bbb4c8bb38bc6d",
+    "externalIds": {
+     "MAG": "2101723202",
+     "DBLP": "conf/pldi/MengKM11",
+     "DOI": "10.1145/1993498.1993537",
+     "CorpusId": 9974267
+    },
+    "title": "Systematic editing: generating program transformations from an example",
+    "venue": "ACM-SIGPLAN Symposium on Programming Language Design and Implementation",
+    "year": 2011,
+    "citationCount": 159,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1993498.1993537?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1993498.1993537, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "46720340",
+      "name": "Na Meng"
+     },
+     {
+      "authorId": "35710133",
+      "name": "Miryung Kim"
+     },
+     {
+      "authorId": "1766093",
+      "name": "K. McKinley"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "dae96913f93ebe3323136ab65b2eb41ca9418fff",
+    "externalIds": {
+     "DBLP": "journals/tse/XingS07",
+     "MAG": "2100310705",
+     "DOI": "10.1109/TSE.2007.70747",
+     "CorpusId": 5951256
+    },
+    "title": "API-Evolution Support with Diff-CatchUp",
+    "venue": "IEEE Transactions on Software Engineering",
+    "year": 2007,
+    "citationCount": 178,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TSE.2007.70747?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TSE.2007.70747, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3138980",
+      "name": "Zhen-Chang Xing"
+     },
+     {
+      "authorId": "1719731",
+      "name": "Eleni Stroulia"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d0d3f4d1003db0fb637519ef5d8bb140e7df8355",
+    "externalIds": {
+     "MAG": "2399631432",
+     "CorpusId": 37645299,
+     "PubMed": "14513624"
+    },
+    "title": "May the source be with you.",
+    "venue": "Health Service Journal",
+    "year": 2003,
+    "citationCount": 292,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "6364619",
+      "name": "S. Mathieson"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a699b046ae4f1fdd717c3261dcdbc80c7f2be151",
+    "externalIds": {
+     "MAG": "2020841721",
+     "DBLP": "journals/loplas/Landi92",
+     "DOI": "10.1145/161494.161501",
+     "CorpusId": 24657399
+    },
+    "title": "Undecidability of static analysis",
+    "venue": "LOPLAS",
+    "year": 1992,
+    "citationCount": 475,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/161494.161501",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/161494.161501?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/161494.161501, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1789177",
+      "name": "W. Landi"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "5c3391bde2bb1b3d737913ee8caa01492a782732",
+    "externalIds": {
+     "MAG": "961805690",
+     "PubMedCentral": "2599584",
+     "DOI": "10.1515/cclm.1994.32.8.631",
+     "CorpusId": 28467205
+    },
+    "title": "WHO Technical Report",
+    "venue": "The Yale Journal of Biology and Medicine",
+    "year": 1954,
+    "citationCount": 5211,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC2599584, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "152448988",
+      "name": "J. Meigs"
+     }
+    ],
+    "abstract": "The Feather River Coordinated Resource Management Group (FR-CRM) has been restoring channel/ meadow/ floodplain systems in the Feather River watershed since 1985. Project and watershed-wide monitoring has shown multiple benefits of this type of work. With the concern over global climate change, the group wanted to measure the carbon sequestered in project areas. No protocol was found to measure carbon stores in native Sierra Nevada meadows. Plumas County funded the FR-CRM to conduct a pilot study to develop such a protocol. The sampling protocol included discrete sampling at consistent soil depths to determine the vertical distribution of carbon. A Technical Advisory Committee developed and refined a multi-project sampling protocol for three restored meadows and three un-restored meadows. Data from the un-restored meadows will also provide base-line data for before and after restoration comparisons. Initial data analysis indicates that restored meadows contain twice as much total carbon as degraded meadows; on average approximately 40 tonnes more carbon per acre. Virtually all of the additional carbon in restored meadows occurs in the soil, and is thus protected from loss via grazing, haying, wildfire, etc. Introduction In 1994 the Feather River Coordinated Resource Management (FR-CRM) group shifted its stream restoration approach from bank stabilization to landscape function. Called meadow re-watering, this approach entails returning the incised stream channel to the remnant channel(s) on the historic floodplain and eliminating the incised channel as a feature in the landscape. Historic channel incision resulted in significant land degradation as the adjacent groundwater levels dropped commensurate with the incising stream bed. Vegetation conversion rapidly follows as deep, densely rooted meadow plant communities convert to xeric shrubs and other plants. After a decade of meadow restoration, the FR-CRM recognized the possibility of a significant change in carbon stocks in these restored meadows and valleys. Plumas County has been a leader in advocating for investment in watershed ecosystem services such as water storage and filtering, and now, carbon sequestration. The county provided funding for the FR-CRM to conduct a pilot study of carbon in biomass and soils. Watershed Location and Characteristics The upper Feather River watershed is located in northeastern California encompassing 3,222 square miles that drains west from east of the Sierra crest into Oroville Reservoir and thence to the Sacramento River. Annual runoff produced from this watershed provides over 1,400 MW of hydroelectric power, and represents a significant component of the California State Water Project, annually providing 2.3 millionacre feet of water for urban, industrial and agricultural consumers downstream. The Feather River watershed is primarily comprised of two distinct geologies: the Sierra Nevada granitic batholith of the western third of the watershed; and Basin and Range fault-block meta-volcanics, metasedimentary and recent basalts in the eastern two-thirds. It is the Basin and Range zone (Diamond Mtns.) of the watershed that has been the primary area of restoration. This geologic mélange of faulted and weathered rock has resulted in over 390 square miles of expansive meadows and valleys comprised of deep fine grained alluvium, shown as green and yellow in Figure 1. Figure 1. Upper Feather River Watershed Upper watershed meadows and valleys (shown as green/yellow in Figure 1), often dozens of miles in length, once supported a rich ecosystem of meadow and riparian habitats, for coldwater-loving trout, a diversity of wildlife, and indigenous peoples during the dry summers of California’s Mediterranean climate. The densely rooted vegetation, cohesive soils and expansive floodplains all contributed to the sustainability of these meso-scale floodplain meadows, with associated alluvial fans. River system segments are often characterized simplistically as transport and depositional reaches. Depositional reaches feature lower gradients and a more expansive fluvial setting. These landscape attributes, in conjunction with the type and quantity of sediment, debris and nutrients, are what provide for the development and evolution of meso-scale “sinks” or “warehouses”, for the hydrologic products of the basin. Viewed as a macro-hyporheic corridor ( Harvey and Wagner, 2000; Boulton, et.al., 1998; Stanford and Ward, 1993) these features are crucial as a landscape zone of active mass and energy transfer as well as an active storage reservoir for water, sediment and nutrients. The long-term recruitment and evolution of these features involve physical, Figure 2. Typical Alluvial Features biological and chemical synthesis within the natural variability of fluvial processes. Euro-American settlement of the watershed began in 1850 with gold mining in the western portions of the watershed and, soon thereafter, agricultural production in meadows to support the mining communities. Dairy farming, horses (for cavalry mounts), sheep and beef cattle were some of the early intensive disturbances that led to localized channel incision. The resultant lowering of shallow groundwater elevations began to alter and weaken the vegetative structure of the system. Soon, near the burgeoning communities in the mid-elevation valleys, a permanent road system was established with frequent channel manipulation and relocation efforts to simplify drainage and minimize bridge construction, again leading to localized incision. In the early 1900’s both an intercontinental, and numerous local, railroad systems were constructed throughout the watershed. The local railroad networks, for the purpose of both mining and logging, were routed through the long low-gradient valleys for ease of construction. These valleys were still relatively wet at that time so elevated grades were constructed using adjacent borrow ditches. By 1940, the severe morphological changes imposed by the railroad grades, in conjunction with the above referenced land use impacts resulted in rapid, severe systemic incision of many upper watershed meadow systems. In the mid 1980’s numerous watershed stakeholders adopted a statutory authority that allowed for Coordinated Resource Management and Planning (CRMP). Twenty-four federal, state and local, public and private entities now form the Feather River Coordinated Resource Management (FRCRM) group to adopt, support and implement a watershed-wide restoration program. FR-CRM Restoration Approach & Background The FRCRM began an ongoing implementation program to address these watershed issues in 1990. Initially, these projects focused on geomorphic restoration techniques (Rosgen, 1996) to stabilize incised stream channels. While overall success was encouraging, the projects illustrated the concept that any restoration work in the incised channels was subject to elevated stresses even in moderate flood events (510 year return interval). Concurrently, the benefits from this approach were localized and limited to reduced erosion, and incremental improvement of aquatic habitats and water quality. Little overall improvement of watershed conditions was being realized (Wilcox, et al 2001). This led to re-evaluating restoration approach to encompass the entire historic fluvially-evolved valley bottom. Called meadow re-watering, this approach entails returning the incised stream channel to the remnant channel(s) on the historic floodplain and eliminating the incised channel as a water conveyance feature in the landscape (Figures 3 & 4 and photos 1a, 1b, 2a & 2b). Simultaneously, the FRCRM had received a project assistance request from the United States Forest Service, Plumas National Forest (PNF) to develop restoration alternatives for Cottonwood Creek in the Big Flat Meadow (Photos 2a & 2b). FRCRM staff, led by Jim Wilcox, began conducting surveys and data collection that included the entire relic meadow from hillslope to hillslope. This data collection effort quickly pointed to the nascent meadow re-watering technology as a likely restoration alternative. Figure 3. Typical cross-section, showing pre-project incision, post-project plug elevation, and the new channel. Photos 1a and 1b below show this same cross-section, however, the entire gully is not shown in the pre-project photo. Photo 1aClarks Creek Pre-project, July, 2001 Photo 1bClarks Creek Post project, July, 2006 The rocks in the background of photos 1a and 1b can be used for reference. Because the new channel is in a different location, the photo point also moved in order to show the channel in the preand postproject conditions. Figure 4. Typical cross-section, showing pre-project incision, post-project plug elevation, and the new channel. Implemented in 1995, this project quickly validated the fundamental soundness of this approach. The one mile long, 47 acre project produced elevated shallow groundwater levels, eliminated gully wall erosion, filtered sediments delivered from the upper watershed, extended and increased summer baseflows, and reversed the xeric vegetation trends resulting in improved terrestrial, avian and aquatic habitats. These benefits persisted despite withstanding a 100-year RI (return interval) flood in 1997. Photo 2aBig Flat Pre-project, Dec.,1993 Photo 2bBig Flat Post project, May, 2006 The success of this initial project led to the implementation of an additional 18 projects utilizing this technology (Table 1.). Varying in scale and watershed characteristics, these projects have restored another 20 miles of channel and 5,000 acres of meadow/floodplain. Carbon Sequestration Qualitatively, these projects appeared to significantly increase organic carbon stocks through the much increased root mass as well as increased surface growth, and, possibly, through the more effective hyporheic exchange throughout the meadow. The purpose of the following protocol is to quantitatively establish the effe"
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2aded1bfb1d0f4a376cf05101a16f0e491ac8d97",
+    "externalIds": {
+     "DBLP": "conf/icml/ChenWCKLL00SL0C24",
+     "CorpusId": 272330334
+    },
+    "title": "AutoOS: Make Your OS More Powerful by Exploiting Large Language Models",
+    "venue": "International Conference on Machine Learning",
+    "year": 2024,
+    "citationCount": 13,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2467936661",
+      "name": "Huilai Chen"
+     },
+     {
+      "authorId": "1742399798",
+      "name": "Yuanbo Wen"
+     },
+     {
+      "authorId": "2150210329",
+      "name": "Limin Cheng"
+     },
+     {
+      "authorId": "2319130582",
+      "name": "Shouxu Kuang"
+     },
+     {
+      "authorId": "2319167118",
+      "name": "Yumeng Liu"
+     },
+     {
+      "authorId": "2319169818",
+      "name": "Weijia Li"
+     },
+     {
+      "authorId": "2319805216",
+      "name": "Ling Li"
+     },
+     {
+      "authorId": "2316571877",
+      "name": "Rui Zhang"
+     },
+     {
+      "authorId": "2109332957",
+      "name": "Xinkai Song"
+     },
+     {
+      "authorId": "2256598373",
+      "name": "Wei Li"
+     },
+     {
+      "authorId": "2467970565",
+      "name": "Qi Guo"
+     },
+     {
+      "authorId": "7377735",
+      "name": "Yun-Ji Chen"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "d21fe3b76761dcb3cb27901b4788091965ae6e25",
+    "externalIds": {
+     "DBLP": "conf/uss/Shi0LMCWZH022",
+     "CorpusId": 248961357
+    },
+    "title": "Backporting Security Patches of Web Applications: A Prototype Design and Implementation on Injection Vulnerability Patches",
+    "venue": "USENIX Security Symposium",
+    "year": 2022,
+    "citationCount": 36,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2112236967",
+      "name": "You-Qun Shi"
+     },
+     {
+      "authorId": "2156008596",
+      "name": "Yuan Zhang"
+     },
+     {
+      "authorId": "2165911615",
+      "name": "Tianhan Luo"
+     },
+     {
+      "authorId": "2165917467",
+      "name": "Xiangyu Mao"
+     },
+     {
+      "authorId": "3139121",
+      "name": "Yinzhi Cao"
+     },
+     {
+      "authorId": "2386195253",
+      "name": "Ziwen Wang"
+     },
+     {
+      "authorId": "2365258274",
+      "name": "Yudi Zhao"
+     },
+     {
+      "authorId": "2165963772",
+      "name": "Zong-An Huang"
+     },
+     {
+      "authorId": "2324063386",
+      "name": "Min Yang"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1f9d473382d9e646574f95c03aaa2babeb62a161",
+    "externalIds": {
+     "DBLP": "conf/uss/ZhangZQL21",
+     "CorpusId": 228102911
+    },
+    "title": "An Investigation of the Android Kernel Patch Ecosystem",
+    "venue": "USENIX Security Symposium",
+    "year": 2021,
+    "citationCount": 55,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "1852415",
+      "name": "Zheng Zhang"
+     },
+     {
+      "authorId": "2119077886",
+      "name": "Hang Zhang"
+     },
+     {
+      "authorId": "2238579255",
+      "name": "Zhi-Yun Qian"
+     },
+     {
+      "authorId": "50616539",
+      "name": "Billy Lau"
+     }
+    ],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a9b36e96ff35e4138f5813199cef10c75d330e83",
+    "externalIds": {
+     "MAG": "3026885808",
+     "DBLP": "journals/access/KimSKH20",
+     "DOI": "10.1109/ACCESS.2020.2996596",
+     "CorpusId": 219317021
+    },
+    "title": "Memory-Aware Fair-Share Scheduling for Improved Performance Isolation in the Linux Kernel",
+    "venue": "IEEE Access",
+    "year": 2020,
+    "citationCount": 9,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1109/access.2020.2996596",
+     "status": "GOLD",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ACCESS.2020.2996596?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ACCESS.2020.2996596, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2145218071",
+      "name": "Jungho Kim"
+     },
+     {
+      "authorId": "19195961",
+      "name": "Philkyue Shin"
+     },
+     {
+      "authorId": "49108503",
+      "name": "Myungsun Kim"
+     },
+     {
+      "authorId": "145281158",
+      "name": "Seongsoo Hong"
+     }
+    ],
+    "abstract": "Performance interference between QoS and best-effort applications is getting more aggravated as data-intensive applications are rapidly and widely spreading in recently emerging computing systems. While the completely fair scheduler (CFS) of the Linux kernel has been extensively used to support performance isolation in a multitasking environment, it falls short of addressing memory-related interference due to memory access contention and insufficient cache coverage. Though quite a few memory-aware performance isolation mechanisms have been proposed in the literature, many of them rely on hardware-based solutions, inflexible resource management or ineffective execution throttling, which makes it difficult for them to be used in widely deployed operating systems like Linux running on a COTS SoC platform. We propose a memory-aware fair-share scheduling algorithm that can make QoS applications less susceptible to memory-related interference from other co-running applications. Our algorithm carefully separates the genuine memory-related stall from a running task’s CPU cycles and compensates the task for the memory-related interference so that the task gets the desired share of CPU before it is too late. The proposed approach is adaptive, effective and efficient in the sense that it does not rely on any static allocation or partitioning of memory hardware resources and improves the performance of QoS applications with only a negligible runtime overhead. Moreover, it is a software-only solution that can be easily integrated into the kernel scheduler with only minimal modification to the kernel. We implement our algorithm into the CFS of Linux and name the end result mCFS. We show the utility and effectiveness of the approach via extensive experiments."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Raspberry pi linux kernel",
+    "venue": "github.com/raspberrypi/linux",
+    "year": 2018,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Linux Kernel. Rt-preempt patch",
+    "venue": "mirrors.edge.kernel.org/pub/linux/ kernel/projects/rt",
+    "year": 2013,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Deepseek-r1",
+    "venue": "Deepseek-r1",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "our primary focus is on technical advancements",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "MigGPT-No-Retrieval-Alignment: the Retrieval Alignment Module is deactivated, leading to the absence of descriptions for the starting and ending line information of code snippets",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "OpenAI",
+    "venue": "Chatgpt",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "MigGPT-No-Migration-Augmentation: the Migration Augmentation Module is disabled",
+    "venue": "The LLMs will not have the",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "3 herd of models",
+    "venue": "llama",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "LLM is like a box of chocolates: the non-determinism of chatgpt in code generation",
+    "venue": "arXiv preprint",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "If the contribution is primarily a new model architecture, the paper should describe the architecture clearly and fully",
+    "venue": "",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

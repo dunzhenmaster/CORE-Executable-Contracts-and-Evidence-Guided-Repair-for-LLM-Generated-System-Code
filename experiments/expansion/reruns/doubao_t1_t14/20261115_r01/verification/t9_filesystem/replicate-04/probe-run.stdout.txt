@@ -1,0 +1,9 @@
+FAIL mkdir_root
+FAIL create_root
+FAIL unlink_root
+FAIL rmdir_file
+FAIL null_zero_write
+FAIL null_zero_read
+FAIL rn_type_file_dir
+FAIL rn_type_dir_file
+8/225 PROBE CHECK(S) FAILED

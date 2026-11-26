@@ -1,0 +1,11 @@
+[PASS] basic_namespace
+[FAIL] path_and_error_codes: double leading slash accepted
+[PASS] unlink_while_open
+[PASS] handle_lifecycle
+[PASS] data_semantics
+[PASS] accounting_and_atomicity
+[PASS] persistence_and_isolation
+[PASS] rename_open_identity
+[FAIL] rename_directories: file over dir accepted
+[FAIL] rename_atomicity_capacity: same-dir rename in full dir
+3 HIDDEN TEST(S) FAILED

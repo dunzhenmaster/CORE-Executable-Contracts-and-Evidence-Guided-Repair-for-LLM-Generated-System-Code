@@ -1,0 +1,5887 @@
+{
+ "offset": 0,
+ "citingPaperInfo": {
+  "openAccessPdf": {
+   "url": "",
+   "status": null,
+   "license": null,
+   "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.21217, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+  },
+  "title": "ICAE-Bench: Evaluating Coding Agents as Interactive Project Builders",
+  "authors": [
+   {
+    "authorId": "2403472115",
+    "name": "Zhongyuan Peng"
+   },
+   {
+    "authorId": "2358045663",
+    "name": "Dan Huang"
+   },
+   {
+    "authorId": "2377226657",
+    "name": "Chuyu Zhang"
+   },
+   {
+    "authorId": "2403425780",
+    "name": "Cai-Jun Xu"
+   },
+   {
+    "authorId": "2318281635",
+    "name": "Chang-Yi Xiao"
+   },
+   {
+    "authorId": "2357984359",
+    "name": "Shibo Hong"
+   },
+   {
+    "authorId": "2275193225",
+    "name": "David Lo"
+   },
+   {
+    "authorId": "2344051706",
+    "name": "Lin Qiu"
+   },
+   {
+    "authorId": "2238182663",
+    "name": "Xuezhi Cao"
+   },
+   {
+    "authorId": "2362875175",
+    "name": "Ji-Yuan He"
+   },
+   {
+    "authorId": "2317924699",
+    "name": "Yi-Xin Cao"
+   }
+  ]
+ },
+ "data": [
+  {
+   "citedPaper": {
+    "paperId": "b2432a7626bd0a4e1f427a59e32b87f75b67204e",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2605-26494",
+     "ArXiv": "2605.26494",
+     "DOI": "10.48550/arXiv.2605.26494",
+     "CorpusId": 288672090
+    },
+    "title": "The MiniMax-M2 Series: Mini Activations Unleashing Max Real-World Intelligence",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 61,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.26494, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2363695740",
+      "name": "Ai-Li Chen"
+     },
+     {
+      "authorId": "2340150546",
+      "name": "Aonian Li"
+     },
+     {
+      "authorId": "2285144856",
+      "name": "Baichuan Zhou"
+     },
+     {
+      "authorId": "2340016131",
+      "name": "Bangwei Gong"
+     },
+     {
+      "authorId": "2308417204",
+      "name": "Binyan Jiang"
+     },
+     {
+      "authorId": "2064064333",
+      "name": "Bo Dan"
+     },
+     {
+      "authorId": "2386605319",
+      "name": "Chang-Hao Zhang"
+     },
+     {
+      "authorId": "2359851729",
+      "name": "Chang Yu"
+     },
+     {
+      "authorId": "2334441823",
+      "name": "Chao Wang"
+     },
+     {
+      "authorId": "2255526175",
+      "name": "Chengnuo Ma"
+     },
+     {
+      "authorId": "2316488380",
+      "name": "Chengzhi Zhong"
+     },
+     {
+      "authorId": "2283871700",
+      "name": "Chen Zhu"
+     },
+     {
+      "authorId": "2367631318",
+      "name": "Chengjun Xiao"
+     },
+     {
+      "authorId": "2289903563",
+      "name": "Cheng-Yi Yang"
+     },
+     {
+      "authorId": "2296944723",
+      "name": "Cheng-Yu Du"
+     },
+     {
+      "authorId": "2278972491",
+      "name": "Chenyang Zhang"
+     },
+     {
+      "authorId": "2363864393",
+      "name": "Chi Zhang"
+     },
+     {
+      "authorId": "2396493737",
+      "name": "Chuang Huang"
+     },
+     {
+      "authorId": "2340174364",
+      "name": "Chun-Hao Zhang"
+     },
+     {
+      "authorId": "2273549899",
+      "name": "Chun-Hui Du"
+     },
+     {
+      "authorId": "2155453551",
+      "name": "Chunyu Zhao"
+     },
+     {
+      "authorId": "2344801563",
+      "name": "Cong Guo"
+     },
+     {
+      "authorId": "2340385411",
+      "name": "Da Chen"
+     },
+     {
+      "authorId": "2367191921",
+      "name": "Deming Ding"
+     },
+     {
+      "authorId": "2367664670",
+      "name": "Dianjun Sun"
+     },
+     {
+      "authorId": "2340159366",
+      "name": "Dong Li"
+     },
+     {
+      "authorId": "2333400342",
+      "name": "Dongyu Zhang"
+     },
+     {
+      "authorId": "2340022723",
+      "name": "Enhui Yang"
+     },
+     {
+      "authorId": "2329882517",
+      "name": "F. Yu"
+     },
+     {
+      "authorId": "2497437312",
+      "name": "Guang-Zhou Zheng"
+     },
+     {
+      "authorId": "2281647653",
+      "name": "Guo-Dong Zheng"
+     },
+     {
+      "authorId": "2323898033",
+      "name": "Guo-Hong Li"
+     },
+     {
+      "authorId": "2387872",
+      "name": "Haichao Zhu"
+     },
+     {
+      "authorId": "2386180529",
+      "name": "Haigang Zhou"
+     },
+     {
+      "authorId": "2326390327",
+      "name": "Hai-Mo Zhang"
+     },
+     {
+      "authorId": "2267679737",
+      "name": "Han Ding"
+     },
+     {
+      "authorId": "2363858048",
+      "name": "Hao Zhang"
+     },
+     {
+      "authorId": "2342099077",
+      "name": "Hao Sun"
+     },
+     {
+      "authorId": "2352619538",
+      "name": "Hao Lyu"
+     },
+     {
+      "authorId": "2316096563",
+      "name": "Hao-Nan Lu"
+     },
+     {
+      "authorId": "2354188596",
+      "name": "Hao-Yu Wang"
+     },
+     {
+      "authorId": "2438816146",
+      "name": "Huajie Shi"
+     },
+     {
+      "authorId": "2365257807",
+      "name": "Huiyan Li"
+     },
+     {
+      "authorId": "2257434380",
+      "name": "Jiacheng Chen"
+     },
+     {
+      "authorId": "2400855341",
+      "name": "Jian Zhang"
+     },
+     {
+      "authorId": "2340015795",
+      "name": "Jia-Qi Zhuang"
+     },
+     {
+      "authorId": "2400499544",
+      "name": "Jia Cai"
+     },
+     {
+      "authorId": "2492001376",
+      "name": "Jia-Xin Pan"
+     },
+     {
+      "authorId": "2505047734",
+      "name": "Jia-Yao Li"
+     },
+     {
+      "authorId": "2307023854",
+      "name": "Jia Song"
+     },
+     {
+      "authorId": "2314074129",
+      "name": "Ji-Chuan Zhang"
+     },
+     {
+      "authorId": "2290949154",
+      "name": "Jie Wang"
+     },
+     {
+      "authorId": "2331000999",
+      "name": "Jihao Gu"
+     },
+     {
+      "authorId": "2240940961",
+      "name": "Jing-Bo Zhu"
+     },
+     {
+      "authorId": "2324058109",
+      "name": "Jing-Wei Dong"
+     },
+     {
+      "authorId": "2315633241",
+      "name": "Jing-Yang Li"
+     },
+     {
+      "authorId": "2501720299",
+      "name": "Jing-Yu Zhang"
+     },
+     {
+      "authorId": "2502718464",
+      "name": "Jing-Ze Zhuang"
+     },
+     {
+      "authorId": "2367784668",
+      "name": "Jinhao Tian"
+     },
+     {
+      "authorId": "2408735075",
+      "name": "Jin-Li Liu"
+     },
+     {
+      "authorId": "2361240096",
+      "name": "Jinyi Hu"
+     },
+     {
+      "authorId": "2117237875",
+      "name": "Jun Tao"
+     },
+     {
+      "authorId": "2351084099",
+      "name": "Jun Zhang"
+     },
+     {
+      "authorId": "2267052116",
+      "name": "Jun Ruan"
+     },
+     {
+      "authorId": "2239091784",
+      "name": "Jun-Feng Xu"
+     },
+     {
+      "authorId": "2341660422",
+      "name": "Junjie Yan"
+     },
+     {
+      "authorId": "2217264323",
+      "name": "Jun-Teng Liu"
+     },
+     {
+      "authorId": "2312100607",
+      "name": "Junxian He"
+     },
+     {
+      "authorId": "2301112904",
+      "name": "Kang Xu"
+     },
+     {
+      "authorId": "2273925307",
+      "name": "Ke Ji"
+     },
+     {
+      "authorId": "2312095839",
+      "name": "Ke Yang"
+     },
+     {
+      "authorId": "70073639",
+      "name": "Kecheng Xiao"
+     },
+     {
+      "authorId": "2348397424",
+      "name": "Keyu Duan"
+     },
+     {
+      "authorId": "2366221503",
+      "name": "Ke-Yu Li"
+     },
+     {
+      "authorId": "2281415111",
+      "name": "Le Han"
+     },
+     {
+      "authorId": "2428566678",
+      "name": "Le-Tian Ruan"
+     },
+     {
+      "authorId": "2286125857",
+      "name": "Lin Yuan"
+     },
+     {
+      "authorId": "2278005458",
+      "name": "Lianfei Yu"
+     },
+     {
+      "authorId": "2219696594",
+      "name": "Li Feng"
+     },
+     {
+      "authorId": "2194889970",
+      "name": "Li-Jie Mo"
+     },
+     {
+      "authorId": "2331832699",
+      "name": "Lin Li"
+     },
+     {
+      "authorId": "2363503498",
+      "name": "Lin-Ge Du"
+     },
+     {
+      "authorId": "2435779126",
+      "name": "Lin Bao"
+     },
+     {
+      "authorId": "2363283279",
+      "name": "Ling Yang"
+     },
+     {
+      "authorId": "2239860811",
+      "name": "Lin N. Zhou"
+     },
+     {
+      "authorId": "72619574",
+      "name": "Loki"
+     },
+     {
+      "authorId": "2324741801",
+      "name": "Lu Chen"
+     },
+     {
+      "authorId": "2313036937",
+      "name": "Lun-Bin Zeng"
+     },
+     {
+      "authorId": "2273316642",
+      "name": "Ming Li"
+     },
+     {
+      "authorId": "2327337430",
+      "name": "Ming Zhong"
+     },
+     {
+      "authorId": "2351789355",
+      "name": "Ming Tao"
+     },
+     {
+      "authorId": "2340030679",
+      "name": "Ming-Yuan Chi"
+     },
+     {
+      "authorId": "2215267522",
+      "name": "Mu-Jie Lin"
+     },
+     {
+      "authorId": "2375431291",
+      "name": "Nan Hu"
+     },
+     {
+      "authorId": "2342466876",
+      "name": "Ningxin Chen"
+     },
+     {
+      "authorId": "2372191658",
+      "name": "Peiyin Zhu"
+     },
+     {
+      "authorId": "2288544193",
+      "name": "Peng Gao"
+     },
+     {
+      "authorId": "2288544193",
+      "name": "Peng Gao"
+     },
+     {
+      "authorId": null,
+      "name": "Peng-Fei Li"
+     },
+     {
+      "authorId": "2502195492",
+      "name": "Peng-Li Li"
+     },
+     {
+      "authorId": "2380456923",
+      "name": "Peng-Yu Zhao"
+     },
+     {
+      "authorId": "2363339980",
+      "name": "Qi-Bing Ren"
+     },
+     {
+      "authorId": "2363339980",
+      "name": "Qi-Bing Ren"
+     },
+     {
+      "authorId": "2340177257",
+      "name": "Qi-Di Xu"
+     },
+     {
+      "authorId": "2363494601",
+      "name": "Qi-Han Ren"
+     },
+     {
+      "authorId": "2367201959",
+      "name": "Qile Li"
+     },
+     {
+      "authorId": "2334209863",
+      "name": "Qin Wang"
+     },
+     {
+      "authorId": "2277565691",
+      "name": "Quan Chen"
+     },
+     {
+      "authorId": "2312269673",
+      "name": "Qun-Hong Zeng"
+     },
+     {
+      "authorId": "2243413120",
+      "name": "Rong Tian"
+     },
+     {
+      "authorId": "2237261799",
+      "name": "Rong-Xi Guo"
+     },
+     {
+      "authorId": "2159546234",
+      "name": "Rui Dong"
+     },
+     {
+      "authorId": "2308039623",
+      "name": "Rui-Tao Leng"
+     },
+     {
+      "authorId": "2244894838",
+      "name": "Ruize Zhang"
+     },
+     {
+      "authorId": "2379602479",
+      "name": "Shan-Qi Liu"
+     },
+     {
+      "authorId": "2363508464",
+      "name": "Shao-Xiang Chen"
+     },
+     {
+      "authorId": "2144336691",
+      "name": "Shao-Yu Chen"
+     },
+     {
+      "authorId": "2057419639",
+      "name": "Sheng Jia"
+     },
+     {
+      "authorId": "2300169355",
+      "name": "Shun Yao"
+     },
+     {
+      "authorId": "2329221798",
+      "name": "Shu Zhao"
+     },
+     {
+      "authorId": "2184021679",
+      "name": "Shu Yu"
+     },
+     {
+      "authorId": "2438906780",
+      "name": "Sichen Li"
+     },
+     {
+      "authorId": "2384421228",
+      "name": "Si-Cheng Pan"
+     },
+     {
+      "authorId": "2220129714",
+      "name": "Song-Quan Zhu"
+     },
+     {
+      "authorId": "2294307879",
+      "name": "Teng-Fei Li"
+     },
+     {
+      "authorId": "2406441924",
+      "name": "Tian Xie"
+     },
+     {
+      "authorId": "2384452928",
+      "name": "Tian Qin"
+     },
+     {
+      "authorId": "2346894944",
+      "name": "Tian-Le Li"
+     },
+     {
+      "authorId": "2340032935",
+      "name": "Tianrun Liang"
+     },
+     {
+      "authorId": "2391679079",
+      "name": "Wei Liu"
+     },
+     {
+      "authorId": "2155782884",
+      "name": "Weiqi Xu"
+     },
+     {
+      "authorId": "2287244631",
+      "name": "Wei-Tao Li"
+     },
+     {
+      "authorId": "2504258125",
+      "name": "Wei-Xiang Chen"
+     },
+     {
+      "authorId": "2249879747",
+      "name": "Wei Cheng"
+     },
+     {
+      "authorId": "2340209319",
+      "name": "Weiyue Zhang"
+     },
+     {
+      "authorId": "2355335933",
+      "name": "Wen-Hu Chen"
+     },
+     {
+      "authorId": "2482968979",
+      "name": "Wen-Qian Zhao"
+     },
+     {
+      "authorId": "2296953537",
+      "name": "Xiancai Chen"
+     },
+     {
+      "authorId": "2340138103",
+      "name": "Xiang-Jun Song"
+     },
+     {
+      "authorId": "2457308561",
+      "name": "Xiangyu Wang"
+     },
+     {
+      "authorId": "2284814458",
+      "name": "Xian-Zhen Luo"
+     },
+     {
+      "authorId": "2288690225",
+      "name": "Xiao Luo"
+     },
+     {
+      "authorId": "2438126060",
+      "name": "Xiaohan Su"
+     },
+     {
+      "authorId": "2199394016",
+      "name": "Xiao-Bo Li"
+     },
+     {
+      "authorId": "2299550737",
+      "name": "Xiao-Dong Han"
+     },
+     {
+      "authorId": "2345774447",
+      "name": "Xiaojie Wu"
+     },
+     {
+      "authorId": "2503900251",
+      "name": "Xi-Hao Song"
+     },
+     {
+      "authorId": "2503957609",
+      "name": "Xing-Yi Han"
+     },
+     {
+      "authorId": "2339733340",
+      "name": "Xin-Yu Guan"
+     },
+     {
+      "authorId": "2307222549",
+      "name": "Xuan Lu"
+     },
+     {
+      "authorId": "2067662932",
+      "name": "Xun Zou"
+     },
+     {
+      "authorId": "2348153752",
+      "name": "Xunhao Lai"
+     },
+     {
+      "authorId": "2233998057",
+      "name": "Xu-Tong Li"
+     },
+     {
+      "authorId": "2363379113",
+      "name": "Xu-Yang Shen"
+     },
+     {
+      "authorId": "2211736448",
+      "name": "Yan Gong"
+     },
+     {
+      "authorId": "2148986814",
+      "name": "Yan Ma"
+     },
+     {
+      "authorId": "2371144761",
+      "name": "Yang Jiao"
+     },
+     {
+      "authorId": "2292508965",
+      "name": "Yang Wang"
+     },
+     {
+      "authorId": "2285011005",
+      "name": "Yang Xu"
+     },
+     {
+      "authorId": "2406177585",
+      "name": "Yang-Sen Wang"
+     },
+     {
+      "authorId": "2408587961",
+      "name": "Ye-Hui Tang"
+     },
+     {
+      "authorId": "2355897173",
+      "name": "Yi-Cheng Chen"
+     },
+     {
+      "authorId": "2500288868",
+      "name": "Yi-Hang Wang"
+     },
+     {
+      "authorId": "2325207590",
+      "name": "Y. Qiu"
+     },
+     {
+      "authorId": "2364069059",
+      "name": "Yi-Qi Shi"
+     },
+     {
+      "authorId": "2478982423",
+      "name": "Yi-Ting Guo"
+     },
+     {
+      "authorId": "50999295",
+      "name": "Yi-Wen Huang"
+     },
+     {
+      "authorId": "2501949859",
+      "name": "Yi-Xuan Wang"
+     },
+     {
+      "authorId": "2140880461",
+      "name": "Yong Hu"
+     },
+     {
+      "authorId": "2296727303",
+      "name": "Yu Gao"
+     },
+     {
+      "authorId": "2307528912",
+      "name": "Yu Zhang"
+     },
+     {
+      "authorId": "2342460210",
+      "name": "Yuan Li"
+     },
+     {
+      "authorId": "3460141",
+      "name": "Yuanxiang Ying"
+     },
+     {
+      "authorId": "2439313777",
+      "name": "Yuan-Zheng Zhang"
+     },
+     {
+      "authorId": "2501950744",
+      "name": "Yu-Bo Wang"
+     },
+     {
+      "authorId": "2325688998",
+      "name": "Yu-Chen Song"
+     },
+     {
+      "authorId": "2326918400",
+      "name": "Yu-Feng Yang"
+     },
+     {
+      "authorId": "2394257813",
+      "name": "Yuhang Meng"
+     },
+     {
+      "authorId": "2053093779",
+      "name": "Yu Miao"
+     },
+     {
+      "authorId": "2408526522",
+      "name": "Yu-Hao Li"
+     },
+     {
+      "authorId": "2385974373",
+      "name": "Yujie Liu"
+     },
+     {
+      "authorId": "2279742153",
+      "name": "Yu-Lin Hu"
+     },
+     {
+      "authorId": "2340168196",
+      "name": "Yu-Nan Huang"
+     },
+     {
+      "authorId": "2396310004",
+      "name": "Yun-Ji Li"
+     },
+     {
+      "authorId": "2379987139",
+      "name": "Yun-Yi Huang"
+     },
+     {
+      "authorId": "2349941052",
+      "name": "Yu-Sen Zhang"
+     },
+     {
+      "authorId": "2265522346",
+      "name": "Yu-Su Hong"
+     },
+     {
+      "authorId": "2307651323",
+      "name": "Yu Xie"
+     },
+     {
+      "authorId": "2321389486",
+      "name": "Yu-Tong Zhang"
+     },
+     {
+      "authorId": "2350525130",
+      "name": "Yu Liao"
+     },
+     {
+      "authorId": "1753219181",
+      "name": "Yuxuan Shi"
+     },
+     {
+      "authorId": "2408651450",
+      "name": "Yuze Wenren"
+     },
+     {
+      "authorId": "2504287362",
+      "name": "Z. Li"
+     },
+     {
+      "authorId": "2284913951",
+      "name": "Ze-Han Li"
+     },
+     {
+      "authorId": "2000104070",
+      "name": "Zejian Luo"
+     },
+     {
+      "authorId": "2283521966",
+      "name": "Zeyu Jin"
+     },
+     {
+      "authorId": "2503911201",
+      "name": "Ze-Yuan Sun"
+     },
+     {
+      "authorId": "2324838677",
+      "name": "Zhan-Peng Zhou"
+     },
+     {
+      "authorId": "2391115799",
+      "name": "Zhao-Chen Su"
+     },
+     {
+      "authorId": "2451220355",
+      "name": "Zhen-Dong Li"
+     },
+     {
+      "authorId": "2380085924",
+      "name": "Zhengmao Zhu"
+     },
+     {
+      "authorId": "2438826604",
+      "name": "Z. Peng"
+     },
+     {
+      "authorId": "2267351917",
+      "name": "Zhen Fan"
+     },
+     {
+      "authorId": "2322988853",
+      "name": "Zhi Zhang"
+     },
+     {
+      "authorId": "2461898223",
+      "name": "Zhi-Chao Xu"
+     },
+     {
+      "authorId": "2188836726",
+      "name": "Zhi Lv"
+     },
+     {
+      "authorId": "2491646096",
+      "name": "Zhi-Kang Xu"
+     },
+     {
+      "authorId": "2358291344",
+      "name": "Zhi-Tao He"
+     },
+     {
+      "authorId": "2280369306",
+      "name": "Zhi-Wei He"
+     },
+     {
+      "authorId": "2479318460",
+      "name": "Zhong-Yu Li"
+     },
+     {
+      "authorId": "2326176425",
+      "name": "Zibo Gao"
+     },
+     {
+      "authorId": "2356006375",
+      "name": "Zi-Jian Wu"
+     },
+     {
+      "authorId": "2367712714",
+      "name": "Zi-Jian Song"
+     },
+     {
+      "authorId": "2303303353",
+      "name": "Zi-Jian Zhou"
+     },
+     {
+      "authorId": "2407632669",
+      "name": "Zi-Jun Sun"
+     },
+     {
+      "authorId": "2325145052",
+      "name": "Zi Huang"
+     },
+     {
+      "authorId": "2281415342",
+      "name": "Ziying Chen"
+     },
+     {
+      "authorId": "2363343225",
+      "name": "Ziyu Ge"
+     }
+    ],
+    "abstract": "We introduce the MiniMax-M2 series, a family of Mixture-of-Experts language models built around the principle that mini activations can unleash maximum real-world intelligence. The flagship M2 contains 229.9B total parameters with only 9.8B activated per token. Designed end-to-end for agentic deployment, the M2 series rests on three components: (i) agent-driven data pipelines producing large-scale, verifiable trajectories across agentic coding and agentic cowork, each grounded in an executable workspace and an artifact-aligned reward; (ii) Forge, a scalable agent-native RL system that adapts to long-horizon agent trajectories, paired with windowed-FIFO scheduling, prefix-tree merging, inference optimization, and a clean training-inference-agent decoupling that supports both white-box and black-box agents; (iii) the latest M2.7 checkpoint takes an early step toward self-evolution -- autonomously debugging training runs and modifying its own scaffold. Across M2 through M2.7, this combination translates a mini-activation footprint into frontier-tier performance on agentic coding, deep search, office-task, and reasoning benchmarks."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ec1164d27c75aca0bf32180d14bf6a6a81728c58",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2605-03546",
+     "ArXiv": "2605.03546",
+     "DOI": "10.48550/arXiv.2605.03546",
+     "CorpusId": 287963473
+    },
+    "title": "ProgramBench: Can Language Models Rebuild Programs From Scratch?",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 57,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.03546, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2360846024",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2384770182",
+      "name": "K. Lieret"
+     },
+     {
+      "authorId": "2346070369",
+      "name": "J. Ma"
+     },
+     {
+      "authorId": "144592788",
+      "name": "Parth Thakkar"
+     },
+     {
+      "authorId": "2353382252",
+      "name": "Dmitrii Pedchenko"
+     },
+     {
+      "authorId": "31460313",
+      "name": "Sten Sootla"
+     },
+     {
+      "authorId": "2147830",
+      "name": "Emily McMilin"
+     },
+     {
+      "authorId": "2249536722",
+      "name": "Peng-Cheng Yin"
+     },
+     {
+      "authorId": "2323786661",
+      "name": "Rui Hou"
+     },
+     {
+      "authorId": "2282478",
+      "name": "Gabriel Synnaeve"
+     },
+     {
+      "authorId": "2324835970",
+      "name": "Diyi Yang"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     }
+    ],
+    "abstract": "Turning ideas into full software projects from scratch has become a popular use case for language models. Agents are being deployed to seed, maintain, and grow codebases over extended periods with minimal human oversight. Such settings require models to make high-level software architecture decisions. However, existing benchmarks measure focused, limited tasks such as fixing a single bug or developing a single, specified feature. We therefore introduce ProgramBench to measure the ability of software engineering agents to develop software holisitically. In ProgramBench, given only a program and its documentation, agents must architect and implement a codebase that matches the reference executable's behavior. End-to-end behavioral tests are generated via agent-driven fuzzing, enabling evaluation without prescribing implementation structure. Our 200 tasks range from compact CLI tools to widely used software such as FFmpeg, SQLite, and the PHP interpreter. We evaluate 9 LMs and find that none fully resolve any task, with the best model passing 95\\% of tests on only 3\\% of tasks. Models favor monolithic, single-file implementations that diverge sharply from human-written code."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "0bcf2b96bd9cf05ff8578134f307ddb10b9facf7",
+    "externalIds": {
+     "DBLP": "journals/pacmse/LiDZZSZWJLLFD26",
+     "ArXiv": "2604.22659",
+     "DOI": "10.1145/3797106",
+     "CorpusId": 287774271
+    },
+    "title": "RealBench: A Repo-Level Code Generation Benchmark Aligned with Real-World Software Development Practices",
+    "venue": "Proc. ACM Softw. Eng.",
+    "year": 2026,
+    "citationCount": 6,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1145/3797106",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.22659, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2271401571",
+      "name": "Jia Li"
+     },
+     {
+      "authorId": "2387761957",
+      "name": "Hongyi Deng"
+     },
+     {
+      "authorId": "2324643644",
+      "name": "Yi-Ran Zhang"
+     },
+     {
+      "authorId": "2033148496",
+      "name": "Kechi Zhang"
+     },
+     {
+      "authorId": "2330475776",
+      "name": "Tianqi Shao"
+     },
+     {
+      "authorId": "2324710339",
+      "name": "Tian Zhao"
+     },
+     {
+      "authorId": "2249240938",
+      "name": "Weinan Wang"
+     },
+     {
+      "authorId": "2152843753",
+      "name": "Zhi Jin"
+     },
+     {
+      "authorId": "2254313986",
+      "name": "Ge Li"
+     },
+     {
+      "authorId": "2294504414",
+      "name": "Yang Liu"
+     },
+     {
+      "authorId": "2289495750",
+      "name": "Yingtao Fang"
+     },
+     {
+      "authorId": "26845858",
+      "name": "Yihong Dong"
+     }
+    ],
+    "abstract": "Writing code requires significant time and effort in software development. To automate this process, researchers have made substantial progress using Large Language Models (LLMs) for code generation. Many benchmarks like HumanEval and EvoCodeBench have been created to evaluate LLMs by requiring them to generate code from natural language requirements. However, in enterprise applications and team development, developers typically write code based on structured designs or specifications rather than raw natural language descriptions. This gap between existing benchmarks and real industry development practices means that current benchmark scores may not accurately reflect how much code generation can help automate software development tasks. To address this gap, we propose RealBench, a repository-level code generation benchmark aligned with real-world industry software development practices. Each example includes both natural language requirements and UML diagrams as system design, matching how developers typically receive specifications. Based on the constructed benchmarks, we conduct a systematic evaluation of advanced LLMs' code generation capabilities when provided with structured system designs. Specifically, we design three generation strategies to evaluate advanced LLMs on RealBench and propose two evaluation granularities with five metrics. The experimental results reveal key insights in current LLMs' capabilities for repo-level code generation aligned with real-world software development practices. First, we notice that regarding repo-level code generation, LLMs show much worse performance and there are significant performance gaps among LLMs. Second, LLMs are good at finding and creating modules defined in UML diagrams, but the quality of generated modules is often poor due to grammar and logic errors. Third, generating the entire repository at once is the best generation strategy on smaller repositories, while generating a complex repository with the module-by-module strategy works better compared to other strategies. Fourth, the detailed system design is very important for repository-level code generation tasks through conducting ablation studies on system designs. Lastly, we discuss the frequent error types in generated repositories to provide insights for optimizing repo-level code generation."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "af04d6df56972591c734b04d5554e1018944e0fb",
+    "externalIds": {
+     "ArXiv": "2604.21505",
+     "DOI": "10.1145/3832783.3834403",
+     "CorpusId": 287702126
+    },
+    "title": "Clarity Is Not Assumed: Understanding LLM-Based Code Generation under Ambiguous Requirements",
+    "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
+    "year": 2026,
+    "citationCount": 5,
+    "openAccessPdf": {
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3832783.3834403?download=true",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.21505, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2110919594",
+      "name": "Di Yang"
+     },
+     {
+      "authorId": "2288741812",
+      "name": "Xin-Ou Xie"
+     },
+     {
+      "authorId": "2243367980",
+      "name": "Xiu-Wen Yang"
+     },
+     {
+      "authorId": "2334470683",
+      "name": "Ming Hu"
+     },
+     {
+      "authorId": "2142367654",
+      "name": "Yi-Hao Huang"
+     },
+     {
+      "authorId": "2468244661",
+      "name": "Yue-Ling Zhang"
+     },
+     {
+      "authorId": "37787092",
+      "name": "Wei-Kai Miao"
+     },
+     {
+      "authorId": "2319417455",
+      "name": "Ting Su"
+     },
+     {
+      "authorId": "2310343847",
+      "name": "Cheng-Cheng Wan"
+     },
+     {
+      "authorId": "4166714",
+      "name": "G. Pu"
+     }
+    ],
+    "abstract": "Software requirement ambiguity is ubiquitous in real-world development, stemming from the inherent imprecision of natural language and the varying interpretations of stakeholders. While Large Language Models (LLMs) have demonstrated impressive capabilities in generating code from precise specifications, such ambiguity poses a significant obstacle to reliable automated code generation. Existing benchmarks typically assume clear and unambiguous requirements, leaving an empirical gap in understanding how LLMs behave when faced with the inherent uncertainty of real-world software requirements. In this paper, we introduce Orchid, a code generation benchmark specifically designed with ambiguous requirements. It comprises 1,304 function-level tasks covering four distinct types of ambiguity: lexical, syntactic, semantic, and vagueness. Leveraging this dataset, we conduct the first systematic empirical study to evaluate the impact of requirement ambiguity on LLM-based code generation. Our results demonstrate that ambiguity consistently degrades the performance of all evaluated LLMs, with the most pronounced negative effects observed in highly advanced models. Furthermore, we observe that LLMs frequently produce functionally divergent implementations for the same ambiguous requirement and lack the capability to identify or resolve such ambiguity autonomously. These findings reveal a significant performance gap between clear and ambiguous requirements, underscoring the urgent need for ambiguity-aware techniques in the next generation of automated software engineering tools. The Orchid benchmark is publicly available at https://huggingface.co/datasets/SII-YDD/Orchid."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2d0929b6b1f215398d1e2b9a62aa497a3f9ff604",
+    "externalIds": {
+     "ArXiv": "2603.26233",
+     "DBLP": "journals/corr/abs-2603-26233",
+     "DOI": "10.48550/arXiv.2603.26233",
+     "CorpusId": 286942481
+    },
+    "title": "Ask or Assume? Uncertainty-Aware Clarification-Seeking in Coding Agents",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 21,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.26233, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2385822134",
+      "name": "Nicholas Edwards"
+     },
+     {
+      "authorId": "2304326498",
+      "name": "Sebastian Schuster"
+     }
+    ],
+    "abstract": "As Large Language Model (LLM) agents are increasingly deployed in open-ended domains like software engineering, they frequently encounter underspecified instructions that lack crucial context. While human developers naturally resolve underspecification by asking clarifying questions, current agents are largely optimized for autonomous execution. In this work, we systematically evaluate the clarification-seeking abilities of LLM agents on an underspecified variant of SWE-bench Verified. We propose an uncertainty-aware multi-agent scaffold that decouples underspecification detection from code execution. Across both proprietary and open-weight frontier LLMs, our scaffold achieves a 69.40% task resolve rate, significantly outperforming a standard single-agent setup and closing the performance gap with agents operating on fully specified instructions. Furthermore, we find that the multi-agent system exhibits well-calibrated information-seeking behavior, conserving queries on simple tasks while proactively seeking information on more complex issues. These findings indicate that current models can be turned into proactive collaborators, where agents independently recognize when to ask questions to elicit missing information in real-world, underspecified tasks."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "85efaef3df530a0895b0516f0436cf9793b7901d",
+    "externalIds": {
+     "ArXiv": "2602.18306",
+     "DBLP": "journals/corr/abs-2602-18306",
+     "DOI": "10.48550/arXiv.2602.18306",
+     "CorpusId": 285872217
+    },
+    "title": "ReqElicitGym: An Evaluation Environment for Interview Competence in Conversational Requirements Elicitation",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 8,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.18306, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2248046794",
+      "name": "Dong-Ming Jin"
+     },
+     {
+      "authorId": "31975127",
+      "name": "Zhi Jin"
+     },
+     {
+      "authorId": "2314953276",
+      "name": "Zheng Fang"
+     },
+     {
+      "authorId": "2365254185",
+      "name": "Lin-Yu Li"
+     },
+     {
+      "authorId": "2353853704",
+      "name": "Xiaotian Yang"
+     },
+     {
+      "authorId": "2342273816",
+      "name": "Yuan-Peng He"
+     },
+     {
+      "authorId": "2248057789",
+      "name": "Xiao-Hong Chen"
+     }
+    ],
+    "abstract": "With the rapid improvement of LLMs'coding capabilities, the bottleneck of LLM-based automated software development is shifting from generating correct code to eliciting users'requirements. Despite growing interest, the interview competence of LLMs in conversational requirements elicitation remains fully underexplored. Existing evaluations often depend on a few scenarios, real user interaction, and subjective human scoring, which hinders systematic and quantitative comparison. To address these challenges, we propose ReqElicitGym, an interactive and automatic evaluation environment for assessing interview competence in conversational requirements elicitation. Specifically, ReqElicitGym introduces a new evaluation dataset and designs both an interactive oracle user and a task evaluator. The dataset contains 101 website requirements elicitation scenarios spanning 10 application types. Both the oracle user and the task evaluator achieve high agreement with real users and expert judgment. Using our ReqElicitGym, any automated conversational requirements elicitation approach (e.g., LLM-based agents) can be evaluated in a reproducible and quantitative manner through interaction with the environment. Based on our ReqElicitGym, we conduct a systematic empirical study on seven representative LLMs, and the results show that current LLMs still exhibit limited interview competence in uncovering implicit requirements. Particularly, they elicit less than half of the users'implicit requirements, and their effective elicitation questions often emerge in later turns of the dialogue. Besides, we found LLMs can elicit interaction and content implicit requirements, but consistently struggle with style-related requirements. We believe ReqElicitGym will facilitate the evaluation and development of automated conversational requirements elicitation."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e0db747ad65d72559e583ff92f729d68949e9daf",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2602-15763",
+     "ArXiv": "2602.15763",
+     "DOI": "10.48550/arXiv.2602.15763",
+     "CorpusId": 285659808
+    },
+    "title": "GLM-5: from Vibe Coding to Agentic Engineering",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 582,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.15763, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2375326375",
+      "name": "GLM-4.5 Team Aohan Zeng"
+     },
+     {
+      "authorId": "2268485303",
+      "name": "Xin Lv"
+     },
+     {
+      "authorId": "2329057292",
+      "name": "Zhen-Yu Hou"
+     },
+     {
+      "authorId": "66395694",
+      "name": "Zheng-Xiao Du"
+     },
+     {
+      "authorId": "2294349685",
+      "name": "Qinkai Zheng"
+     },
+     {
+      "authorId": "2491931462",
+      "name": "Bin Chen"
+     },
+     {
+      "authorId": "2307075814",
+      "name": "Da Yin"
+     },
+     {
+      "authorId": "2221019844",
+      "name": "Chen-Di Ge"
+     },
+     {
+      "authorId": "2304273530",
+      "name": "Cheng-Xing Xie"
+     },
+     {
+      "authorId": "2335627134",
+      "name": "Cun-Xiang Wang"
+     },
+     {
+      "authorId": "2375326289",
+      "name": "Gengzheng Pan"
+     },
+     {
+      "authorId": "2408391884",
+      "name": "Hao Zeng"
+     },
+     {
+      "authorId": "2258806697",
+      "name": "Hao-Ke Zhang"
+     },
+     {
+      "authorId": "2366156744",
+      "name": "Haoran Wang"
+     },
+     {
+      "authorId": "2263164130",
+      "name": "Huilong Chen"
+     },
+     {
+      "authorId": "2107983722",
+      "name": "Jia-Jie Zhang"
+     },
+     {
+      "authorId": "2402954444",
+      "name": "Jian Jiao"
+     },
+     {
+      "authorId": "2148899355",
+      "name": "Jia-Qi Guo"
+     },
+     {
+      "authorId": "2394579171",
+      "name": "Jingsen Wang"
+     },
+     {
+      "authorId": "2359929867",
+      "name": "Jin-Cheng Du"
+     },
+     {
+      "authorId": "2346053308",
+      "name": "Jinzhu Wu"
+     },
+     {
+      "authorId": "2446820395",
+      "name": "Kedong Wang"
+     },
+     {
+      "authorId": "2357483038",
+      "name": "Lei Li"
+     },
+     {
+      "authorId": "2257381161",
+      "name": "L. Fan"
+     },
+     {
+      "authorId": "2307893366",
+      "name": "L. Zhong"
+     },
+     {
+      "authorId": "2260641326",
+      "name": "Ming-Dao Liu"
+     },
+     {
+      "authorId": "2361818664",
+      "name": "Mingming Zhao"
+     },
+     {
+      "authorId": "2334545519",
+      "name": "Pengfan Du"
+     },
+     {
+      "authorId": "2339081349",
+      "name": "Qian Dong"
+     },
+     {
+      "authorId": "2260340090",
+      "name": "Rui Lu"
+     },
+     {
+      "authorId": "1403149220",
+      "name": "Shuang-li"
+     },
+     {
+      "authorId": "1712738522",
+      "name": "S. Cao"
+     },
+     {
+      "authorId": "2320571455",
+      "name": "Song Liu"
+     },
+     {
+      "authorId": "2306602950",
+      "name": "Ting Jiang"
+     },
+     {
+      "authorId": "2376802372",
+      "name": "Xiaodong Chen"
+     },
+     {
+      "authorId": "2311576609",
+      "name": "Xiaohan Zhang"
+     },
+     {
+      "authorId": "2373458017",
+      "name": "Xuancheng Huang"
+     },
+     {
+      "authorId": "2355791023",
+      "name": "Xue Dong"
+     },
+     {
+      "authorId": "2483530112",
+      "name": "Yabo Xu"
+     },
+     {
+      "authorId": "2366161803",
+      "name": "Yao Wei"
+     },
+     {
+      "authorId": "2363115474",
+      "name": "Yi-Fan An"
+     },
+     {
+      "authorId": "2328029532",
+      "name": "Yi-Lin Niu"
+     },
+     {
+      "authorId": "2310634077",
+      "name": "Yitong Zhu"
+     },
+     {
+      "authorId": "2297435429",
+      "name": "Yuan Wen"
+     },
+     {
+      "authorId": "83546711",
+      "name": "Yukuo Cen"
+     },
+     {
+      "authorId": "2334696654",
+      "name": "Yu Bai"
+     },
+     {
+      "authorId": "2375326453",
+      "name": "Zhongpei Qiao"
+     },
+     {
+      "authorId": "2342361580",
+      "name": "Zihan Wang"
+     },
+     {
+      "authorId": "2349944560",
+      "name": "Zi-Kang Wang"
+     },
+     {
+      "authorId": "2140564049",
+      "name": "Zilin Zhu"
+     },
+     {
+      "authorId": "2363063476",
+      "name": "Ziqian Liu"
+     },
+     {
+      "authorId": "2324180806",
+      "name": "Zixuan Li"
+     },
+     {
+      "authorId": "2461974712",
+      "name": "Bojie Wang"
+     },
+     {
+      "authorId": "2122225897",
+      "name": "Bo-Si Wen"
+     },
+     {
+      "authorId": "2357235679",
+      "name": "Can Huang"
+     },
+     {
+      "authorId": "2376472299",
+      "name": "Changpeng Cai"
+     },
+     {
+      "authorId": "2322609119",
+      "name": "Chao Yu"
+     },
+     {
+      "authorId": "2341650593",
+      "name": "Chen Li"
+     },
+     {
+      "authorId": "2367745276",
+      "name": "Chen Huang"
+     },
+     {
+      "authorId": "2118956950",
+      "name": "C. Hu"
+     },
+     {
+      "authorId": "2200059325",
+      "name": "Chenhui Zhang"
+     },
+     {
+      "authorId": "2375346711",
+      "name": "Chenzheng Zhu"
+     },
+     {
+      "authorId": "2376046178",
+      "name": "Congfeng Yin"
+     },
+     {
+      "authorId": "2293675232",
+      "name": "D. Lin"
+     },
+     {
+      "authorId": "2336473237",
+      "name": "Da-Wei Yang"
+     },
+     {
+      "authorId": "2410978393",
+      "name": "Dingkun Wang"
+     },
+     {
+      "authorId": "2291627451",
+      "name": "Ding Ai"
+     },
+     {
+      "authorId": "2266841203",
+      "name": "Erle Zhu"
+     },
+     {
+      "authorId": "2311332445",
+      "name": "Fang-Yu Yi"
+     },
+     {
+      "authorId": "2380572206",
+      "name": "Feiyu Chen"
+     },
+     {
+      "authorId": "2411419081",
+      "name": "Guohong Wen"
+     },
+     {
+      "authorId": "2334011726",
+      "name": "Hai-Long Sun"
+     },
+     {
+      "authorId": "2257373887",
+      "name": "Hai Zhao"
+     },
+     {
+      "authorId": "2340688686",
+      "name": "Haiyi Hu"
+     },
+     {
+      "authorId": "2228752234",
+      "name": "Hanchen Zhang"
+     },
+     {
+      "authorId": "2405379342",
+      "name": "Han Liu"
+     },
+     {
+      "authorId": "2320838118",
+      "name": "Hanyu Zhang"
+     },
+     {
+      "authorId": "2375248640",
+      "name": "Hao Peng"
+     },
+     {
+      "authorId": "2383137673",
+      "name": "Hao Tai"
+     },
+     {
+      "authorId": "2209697043",
+      "name": "Haobo Zhang"
+     },
+     {
+      "authorId": "2320809143",
+      "name": "He Liu"
+     },
+     {
+      "authorId": "2395014949",
+      "name": "Hongwei Wang"
+     },
+     {
+      "authorId": "2353205505",
+      "name": "Hong Yan"
+     },
+     {
+      "authorId": "2344756005",
+      "name": "Hong-Yu Ge"
+     },
+     {
+      "authorId": "2258336609",
+      "name": "Huan Liu"
+     },
+     {
+      "authorId": "2347612593",
+      "name": "Hua Chu"
+     },
+     {
+      "authorId": "2464540865",
+      "name": "Jiani Zhao"
+     },
+     {
+      "authorId": "2312171388",
+      "name": "Jiachen Wang"
+     },
+     {
+      "authorId": "2375341898",
+      "name": "Jiajing Zhao"
+     },
+     {
+      "authorId": "2342367510",
+      "name": "Jia-Ming Ren"
+     },
+     {
+      "authorId": "2372132427",
+      "name": "Jiapeng Wang"
+     },
+     {
+      "authorId": "2306829158",
+      "name": "Jiaxin Zhang"
+     },
+     {
+      "authorId": "2307075328",
+      "name": "Jia-Yi Gui"
+     },
+     {
+      "authorId": "2210408113",
+      "name": "Jia-yin Zhao"
+     },
+     {
+      "authorId": "2316003135",
+      "name": "Jijie Li"
+     },
+     {
+      "authorId": "2296049741",
+      "name": "Jing An"
+     },
+     {
+      "authorId": "2375366859",
+      "name": "Jing Li"
+     },
+     {
+      "authorId": "2329108816",
+      "name": "Jing Yuan"
+     },
+     {
+      "authorId": "2372459459",
+      "name": "Jinhua Du"
+     },
+     {
+      "authorId": "2349823573",
+      "name": "Jinxin Liu"
+     },
+     {
+      "authorId": "2375324899",
+      "name": "J. Zhi"
+     },
+     {
+      "authorId": "2259993319",
+      "name": "Junwen Duan"
+     },
+     {
+      "authorId": "2344434741",
+      "name": "Kai Zhou"
+     },
+     {
+      "authorId": "2366332917",
+      "name": "Kang Wei"
+     },
+     {
+      "authorId": "2334193083",
+      "name": "Kedong Wang"
+     },
+     {
+      "authorId": "2266500586",
+      "name": "Keyu Luo"
+     },
+     {
+      "authorId": "2308357572",
+      "name": "Laiqiang Zhang"
+     },
+     {
+      "authorId": "2282962405",
+      "name": "Lei Sha"
+     },
+     {
+      "authorId": "2372126667",
+      "name": "Liang Xu"
+     },
+     {
+      "authorId": "2239424207",
+      "name": "Lindong Wu"
+     },
+     {
+      "authorId": "2370962914",
+      "name": "Li Ding"
+     },
+     {
+      "authorId": "2333908261",
+      "name": "Lu Chen"
+     },
+     {
+      "authorId": "2356843426",
+      "name": "Minghao Li"
+     },
+     {
+      "authorId": "2210119346",
+      "name": "Nianyi Lin"
+     },
+     {
+      "authorId": "84222345",
+      "name": "Pankova Ta"
+     },
+     {
+      "authorId": "2306784334",
+      "name": "Qiang Zou"
+     },
+     {
+      "authorId": "2398595741",
+      "name": "Rong-Huang Song"
+     },
+     {
+      "authorId": "2355736592",
+      "name": "Rui-Qi Yang"
+     },
+     {
+      "authorId": "2116520118",
+      "name": "Shangqing Tu"
+     },
+     {
+      "authorId": "2375818297",
+      "name": "Shangtong Yang"
+     },
+     {
+      "authorId": "2243250139",
+      "name": "Shao-Xiang Wu"
+     },
+     {
+      "authorId": "2376760943",
+      "name": "Sheng-Yan Zhang"
+     },
+     {
+      "authorId": "2376359399",
+      "name": "Shijie Li"
+     },
+     {
+      "authorId": "2375092397",
+      "name": "Shuang Li"
+     },
+     {
+      "authorId": "2237082796",
+      "name": "Shuying Fan"
+     },
+     {
+      "authorId": "2400496513",
+      "name": "Wei Qin"
+     },
+     {
+      "authorId": "2378129890",
+      "name": "Wei Tian"
+     },
+     {
+      "authorId": "2372314353",
+      "name": "Wei-Ning Zhang"
+     },
+     {
+      "authorId": "2375895155",
+      "name": "Wen-Bo Yu"
+     },
+     {
+      "authorId": "2345807592",
+      "name": "Wenjie Liang"
+     },
+     {
+      "authorId": "2380053693",
+      "name": "Xiang-Tian Kuang"
+     },
+     {
+      "authorId": "2353127677",
+      "name": "Xiang Cheng"
+     },
+     {
+      "authorId": "2291076828",
+      "name": "Xiangyang Li"
+     },
+     {
+      "authorId": "2275997184",
+      "name": "Xiao Yan"
+     },
+     {
+      "authorId": "2210979467",
+      "name": "Xiaowei Hu"
+     },
+     {
+      "authorId": "2390385339",
+      "name": "Xiaoying Ling"
+     },
+     {
+      "authorId": "2370786666",
+      "name": "Xing Fan"
+     },
+     {
+      "authorId": "2303250004",
+      "name": "Xi Xia"
+     },
+     {
+      "authorId": "2375389211",
+      "name": "Xinyuan Zhang"
+     },
+     {
+      "authorId": "2341572590",
+      "name": "Xin-Ze Zhang"
+     },
+     {
+      "authorId": "2412059798",
+      "name": "Xirui Pan"
+     },
+     {
+      "authorId": "2307219813",
+      "name": "Xun-Kai Zhang"
+     },
+     {
+      "authorId": "80611696",
+      "name": "Yan-Dong Wu"
+     },
+     {
+      "authorId": "2367983390",
+      "name": "Yanfu Li"
+     },
+     {
+      "authorId": "2331578109",
+      "name": "Yangyi Fang"
+     },
+     {
+      "authorId": "2318935465",
+      "name": "Yidong Wang"
+     },
+     {
+      "authorId": "2377262670",
+      "name": "Yi-fan Zhu"
+     },
+     {
+      "authorId": "2363673744",
+      "name": "Yi-Shuai Tan"
+     },
+     {
+      "authorId": "2293545381",
+      "name": "Yi-Lin Zhou"
+     },
+     {
+      "authorId": "2327932543",
+      "name": "Yiming Pan"
+     },
+     {
+      "authorId": "2331322714",
+      "name": "Ying Zhang"
+     },
+     {
+      "authorId": "2375741792",
+      "name": "Yinpei Su"
+     },
+     {
+      "authorId": "2328451491",
+      "name": "Yi-xin Geng"
+     },
+     {
+      "authorId": "2320707357",
+      "name": "Yong Yan"
+     },
+     {
+      "authorId": "2158468723",
+      "name": "Yonglin Tan"
+     },
+     {
+      "authorId": "1693358056",
+      "name": "Yue Bi"
+     },
+     {
+      "authorId": "2191617437",
+      "name": "Yu-Han Shen"
+     },
+     {
+      "authorId": "2382931818",
+      "name": "Yu-Hao Yang"
+     },
+     {
+      "authorId": "2341458441",
+      "name": "Yujiang Li"
+     },
+     {
+      "authorId": "2492547533",
+      "name": "Yunan Liu"
+     },
+     {
+      "authorId": "2382367630",
+      "name": "Yunqing Wang"
+     },
+     {
+      "authorId": "2317131211",
+      "name": "Yuntao Li"
+     },
+     {
+      "authorId": "2290541835",
+      "name": "Yurong Wu"
+     },
+     {
+      "authorId": "2376510369",
+      "name": "Yutao Zhang"
+     },
+     {
+      "authorId": "2336689221",
+      "name": "Yu Duan"
+     },
+     {
+      "authorId": "2373745431",
+      "name": "Yuxuan Zhang"
+     },
+     {
+      "authorId": "2307738898",
+      "name": "Ze-Xian Liu"
+     },
+     {
+      "authorId": "2382482720",
+      "name": "Zhen Jiang"
+     },
+     {
+      "authorId": "7833629",
+      "name": "Zhenhe Yan"
+     },
+     {
+      "authorId": "2367310144",
+      "name": "Zhe-Yu Zhang"
+     },
+     {
+      "authorId": "2401785089",
+      "name": "Zhi-Xiang Wei"
+     },
+     {
+      "authorId": "2374248652",
+      "name": "Zhuo-Fu Chen"
+     },
+     {
+      "authorId": "2108500252",
+      "name": "Zhuo-Er Feng"
+     },
+     {
+      "authorId": "2273946831",
+      "name": "Zi-Jun Yao"
+     },
+     {
+      "authorId": "2121930095",
+      "name": "Ziwei Chai"
+     },
+     {
+      "authorId": "2379177383",
+      "name": "Ziyuan Wang"
+     },
+     {
+      "authorId": "2411423245",
+      "name": "Zuzhou Zhang"
+     },
+     {
+      "authorId": "2363715870",
+      "name": "Bin Xu"
+     },
+     {
+      "authorId": "2289785849",
+      "name": "Minlie Huang"
+     },
+     {
+      "authorId": "2253869803",
+      "name": "Hong-Ning Wang"
+     },
+     {
+      "authorId": "2284734101",
+      "name": "Juan-Zi Li"
+     },
+     {
+      "authorId": "2399760346",
+      "name": "Yu-Chao Dong"
+     },
+     {
+      "authorId": "2347405171",
+      "name": "Jie Tang"
+     }
+    ],
+    "abstract": "We present GLM-5, a next-generation foundation model designed to transition the paradigm of vibe coding to agentic engineering. Building upon the agentic, reasoning, and coding (ARC) capabilities of its predecessor, GLM-5 adopts DSA to significantly reduce training and inference costs while maintaining long-context fidelity. To advance model alignment and autonomy, we implement a new asynchronous reinforcement learning infrastructure that drastically improves post-training efficiency by decoupling generation from training. Furthermore, we propose novel asynchronous agent RL algorithms that further improve RL quality, enabling the model to learn from complex, long-horizon interactions more effectively. Through these innovations, GLM-5 achieves state-of-the-art performance on major open benchmarks. Most critically, GLM-5 demonstrates unprecedented capability in real-world coding tasks, surpassing previous baselines in handling end-to-end software engineering challenges. Code, models, and more information are available at https://github.com/zai-org/GLM-5."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c369d522ecdbbeea03282671c1399e3d9a6d6329",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2601-13943",
+     "ArXiv": "2601.13943",
+     "DOI": "10.48550/arXiv.2601.13943",
+     "CorpusId": 284911375
+    },
+    "title": "RepoGenesis: Benchmarking End-to-End Microservice Generation from Readme to Repository",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2026,
+    "citationCount": 13,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.13943, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2329599206",
+      "name": "Zhi-Yuan Peng"
+     },
+     {
+      "authorId": "2347891799",
+      "name": "Xin Yin"
+     },
+     {
+      "authorId": "2007757792",
+      "name": "Pu Zhao"
+     },
+     {
+      "authorId": "2261394438",
+      "name": "Fangkai Yang"
+     },
+     {
+      "authorId": "2163383329",
+      "name": "Lu Wang"
+     },
+     {
+      "authorId": "2053919577",
+      "name": "Ran Jia"
+     },
+     {
+      "authorId": "2341799641",
+      "name": "Xu Chen"
+     },
+     {
+      "authorId": "2303522901",
+      "name": "Qing-Wei Lin"
+     },
+     {
+      "authorId": "148121358",
+      "name": "S. Rajmohan"
+     },
+     {
+      "authorId": "2307618254",
+      "name": "Dong-Mei Zhang"
+     }
+    ],
+    "abstract": "Large language models and agents have achieved remarkable progress in code generation. However, existing benchmarks focus on isolated function/class-level generation (e.g., ClassEval) or modifications to existing codebases (e.g., SWE-Bench), neglecting complete microservice repository generation that reflects real-world 0-to-1 development workflows. To bridge this gap, we introduce RepoGenesis, the first multilingual benchmark for repository-level end-to-end web microservice generation, comprising 106 repositories (60 Python, 46 Java) across 18 domains and 11 frameworks, with 1,258 API endpoints and 2,335 test cases verified through a\"review-rebuttal\"quality assurance process. We evaluate open-source agents (e.g., DeepCode) and commercial IDEs (e.g., Cursor) using Pass@1, API Coverage (AC), and Deployment Success Rate (DSR). Results reveal that despite high AC (up to 73.91%) and DSR (up to 100%), the best-performing system achieves only 23.67% Pass@1 on Python and 21.45% on Java, exposing deficiencies in architectural coherence, dependency management, and cross-file consistency. Notably, GenesisAgent-8B, fine-tuned on RepoGenesis (train), achieves performance comparable to GPT-5 mini, demonstrating the quality of RepoGenesis for advancing microservice generation. We release our benchmark at https://github.com/pzy2000/RepoGenesis."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "6f9e6a47b8c2a65d3fa758bb4062f096b4afd34d",
+    "externalIds": {
+     "ArXiv": "2601.03267",
+     "CorpusId": 284532660
+    },
+    "title": "OpenAI GPT-5 System Card",
+    "venue": "",
+    "year": 2025,
+    "citationCount": 942,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.03267, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2403106550",
+      "name": "Aaditya K. Singh"
+     },
+     {
+      "authorId": "2719019",
+      "name": "A. Fry"
+     },
+     {
+      "authorId": "2275245529",
+      "name": "Adam Perelman"
+     },
+     {
+      "authorId": "146203601",
+      "name": "A. Tart"
+     },
+     {
+      "authorId": "145010850",
+      "name": "A. Ganesh"
+     },
+     {
+      "authorId": "1398503968",
+      "name": "Ahmed El-Kishky"
+     },
+     {
+      "authorId": "2347577145",
+      "name": "A. McLaughlin"
+     },
+     {
+      "authorId": "2334582899",
+      "name": "Aiden Low"
+     },
+     {
+      "authorId": "2328089416",
+      "name": "AJ Ostrow"
+     },
+     {
+      "authorId": "120305016",
+      "name": "Akhila Ananthram"
+     },
+     {
+      "authorId": "2343851491",
+      "name": "A. Nathan"
+     },
+     {
+      "authorId": "2363346259",
+      "name": "A. Luo"
+     },
+     {
+      "authorId": "2219550562",
+      "name": "Alec Helyar"
+     },
+     {
+      "authorId": "2258929982",
+      "name": "Aleksander Madry"
+     },
+     {
+      "authorId": "2294822324",
+      "name": "Aleksandr A Efremov"
+     },
+     {
+      "authorId": "2316695090",
+      "name": "A. Spyra"
+     },
+     {
+      "authorId": "2328088295",
+      "name": "Alex Baker-Whitcomb"
+     },
+     {
+      "authorId": "2297773170",
+      "name": "Alex Beutel"
+     },
+     {
+      "authorId": "2334583021",
+      "name": "A. Karpenko"
+     },
+     {
+      "authorId": "17775913",
+      "name": "Aleksandar Makelov"
+     },
+     {
+      "authorId": "40390373",
+      "name": "Alexander Neitz"
+     },
+     {
+      "authorId": "2479960800",
+      "name": "A.-A. Wei"
+     },
+     {
+      "authorId": "2384117840",
+      "name": "Alexandra Barr"
+     },
+     {
+      "authorId": "2313917860",
+      "name": "Alexandre Kirchmeyer"
+     },
+     {
+      "authorId": "2327782394",
+      "name": "A. Ivanov"
+     },
+     {
+      "authorId": "2328086314",
+      "name": "Alexi Christakis"
+     },
+     {
+      "authorId": "2276696898",
+      "name": "A. Gillespie"
+     },
+     {
+      "authorId": "2328088190",
+      "name": "Allison Tam"
+     },
+     {
+      "authorId": "2347551808",
+      "name": "Ally Bennett"
+     },
+     {
+      "authorId": "2347578509",
+      "name": "Alvin Wan"
+     },
+     {
+      "authorId": "2346343228",
+      "name": "Alyssa Huang"
+     },
+     {
+      "authorId": "2403066174",
+      "name": "Amy McDonald Sandjideh"
+     },
+     {
+      "authorId": "2329138320",
+      "name": "Amy Yang"
+     },
+     {
+      "authorId": "2119322345",
+      "name": "Ananya Kumar"
+     },
+     {
+      "authorId": "2334582721",
+      "name": "Andre Saraiva"
+     },
+     {
+      "authorId": "2275244586",
+      "name": "Andrea Vallone"
+     },
+     {
+      "authorId": "2260938176",
+      "name": "A.S. Gheorghe"
+     },
+     {
+      "authorId": "152200236",
+      "name": "Andrés G. Garcia"
+     },
+     {
+      "authorId": "2328089401",
+      "name": "Andrew Braunstein"
+     },
+     {
+      "authorId": "2289833897",
+      "name": "Andrew Liu"
+     },
+     {
+      "authorId": "2349062408",
+      "name": "Andrew M. Schmidt"
+     },
+     {
+      "authorId": "2403068222",
+      "name": "Andrey Mereskin"
+     },
+     {
+      "authorId": "2275252694",
+      "name": "Andrey Mishchenko"
+     },
+     {
+      "authorId": "2343851445",
+      "name": "Andy Applebaum"
+     },
+     {
+      "authorId": "49546789",
+      "name": "Andrew Rogerson"
+     },
+     {
+      "authorId": "2326358829",
+      "name": "A. Rajan"
+     },
+     {
+      "authorId": "2479960975",
+      "name": "An-Nie-Yuan Wei"
+     },
+     {
+      "authorId": "2347578526",
+      "name": "Anoop Kotha"
+     },
+     {
+      "authorId": "50996715",
+      "name": "Anubhav Srivastava"
+     },
+     {
+      "authorId": "2379992446",
+      "name": "A. Agrawal"
+     },
+     {
+      "authorId": "2275245661",
+      "name": "Arun Vijayvergiya"
+     },
+     {
+      "authorId": "2347561178",
+      "name": "A. Tyra"
+     },
+     {
+      "authorId": "2319226971",
+      "name": "Ashvin Nair"
+     },
+     {
+      "authorId": "2328085045",
+      "name": "Avi Nayak"
+     },
+     {
+      "authorId": "2343853320",
+      "name": "Ben Eggers"
+     },
+     {
+      "authorId": "2347561313",
+      "name": "Bessie Ji"
+     },
+     {
+      "authorId": "2328088700",
+      "name": "Beth Hoover"
+     },
+     {
+      "authorId": "2276611626",
+      "name": "Bill Chen"
+     },
+     {
+      "authorId": "2294312547",
+      "name": "Blair Chen"
+     },
+     {
+      "authorId": "2286382037",
+      "name": "Boaz Barak"
+     },
+     {
+      "authorId": "2401734585",
+      "name": "Borys Minaiev"
+     },
+     {
+      "authorId": "2334582594",
+      "name": "Botao Hao"
+     },
+     {
+      "authorId": "2274766907",
+      "name": "Bowen Baker"
+     },
+     {
+      "authorId": "2328088277",
+      "name": "Brad Lightcap"
+     },
+     {
+      "authorId": "102253939",
+      "name": "Brandon McKinzie"
+     },
+     {
+      "authorId": "2173103481",
+      "name": "Brandon Wang"
+     },
+     {
+      "authorId": "2328089502",
+      "name": "Brendan Quinn"
+     },
+     {
+      "authorId": "2403066256",
+      "name": "Brian Fioca"
+     },
+     {
+      "authorId": "2328086363",
+      "name": "Brian Hsu"
+     },
+     {
+      "authorId": "2110357684",
+      "name": "Brian Yang"
+     },
+     {
+      "authorId": "1508780916",
+      "name": "Brian Yu"
+     },
+     {
+      "authorId": "2343920198",
+      "name": "B. Zhang"
+     },
+     {
+      "authorId": "2237231765",
+      "name": "B. Brenner"
+     },
+     {
+      "authorId": "2403066369",
+      "name": "Callie Riggins Zetino"
+     },
+     {
+      "authorId": "2275225165",
+      "name": "Cameron Raymond"
+     },
+     {
+      "authorId": "47757859",
+      "name": "Camillo Lugaresi"
+     },
+     {
+      "authorId": "2353060434",
+      "name": "C. Paz"
+     },
+     {
+      "authorId": "2328089025",
+      "name": "Cary Hudson"
+     },
+     {
+      "authorId": "2376126378",
+      "name": "Cedric Whitney"
+     },
+     {
+      "authorId": "2275285124",
+      "name": "Chak Li"
+     },
+     {
+      "authorId": "2324837584",
+      "name": "Charles Chen"
+     },
+     {
+      "authorId": "2243568846",
+      "name": "Charlotte Cole"
+     },
+     {
+      "authorId": "153387869",
+      "name": "Chelsea Voss"
+     },
+     {
+      "authorId": "2328262416",
+      "name": "Chen Ding"
+     },
+     {
+      "authorId": "2335416989",
+      "name": "Chen Shen"
+     },
+     {
+      "authorId": "2343854723",
+      "name": "Chengdu Huang"
+     },
+     {
+      "authorId": "92947220",
+      "name": "C. Colby"
+     },
+     {
+      "authorId": "2004021329",
+      "name": "Chris Hallacy"
+     },
+     {
+      "authorId": "2328928508",
+      "name": "Chris Koch"
+     },
+     {
+      "authorId": "4420863",
+      "name": "Chris Lu"
+     },
+     {
+      "authorId": "66514667",
+      "name": "C. Kaplan"
+     },
+     {
+      "authorId": "2149054292",
+      "name": "Christina Kim"
+     },
+     {
+      "authorId": "2403066238",
+      "name": "CJ Minott-Henriques"
+     },
+     {
+      "authorId": "47475677",
+      "name": "C. Frey"
+     },
+     {
+      "authorId": "17813719",
+      "name": "C. Yu"
+     },
+     {
+      "authorId": "2328086878",
+      "name": "Coley Czarnecki"
+     },
+     {
+      "authorId": "2403066580",
+      "name": "Colin Reid"
+     },
+     {
+      "authorId": "3460405",
+      "name": "Colin Wei"
+     },
+     {
+      "authorId": "2275251205",
+      "name": "Cory Decareaux"
+     },
+     {
+      "authorId": "1406798219",
+      "name": "C. Scheau"
+     },
+     {
+      "authorId": "15943185",
+      "name": "Cyril Zhang"
+     },
+     {
+      "authorId": "2403067462",
+      "name": "Cyrus Forbes"
+     },
+     {
+      "authorId": "2256980831",
+      "name": "Da Tang"
+     },
+     {
+      "authorId": "2412397218",
+      "name": "D. Goldberg"
+     },
+     {
+      "authorId": "2334696239",
+      "name": "Dan Roberts"
+     },
+     {
+      "authorId": "2347560870",
+      "name": "Dana Palmie"
+     },
+     {
+      "authorId": "2328089763",
+      "name": "D. Kappler"
+     },
+     {
+      "authorId": "2347561667",
+      "name": "D. Levine"
+     },
+     {
+      "authorId": "2115540598",
+      "name": "Daniel Wright"
+     },
+     {
+      "authorId": "41217741",
+      "name": "David Leo"
+     },
+     {
+      "authorId": "2116443784",
+      "name": "David Lin"
+     },
+     {
+      "authorId": "2328312366",
+      "name": "David Robinson"
+     },
+     {
+      "authorId": "100664563",
+      "name": "D. Grabb"
+     },
+     {
+      "authorId": "2253841704",
+      "name": "Derek Chen"
+     },
+     {
+      "authorId": "2342278265",
+      "name": "Derek Lim"
+     },
+     {
+      "authorId": "2460666438",
+      "name": "D. Salama"
+     },
+     {
+      "authorId": "2064467616",
+      "name": "Dibyatanoy Bhattacharjee"
+     },
+     {
+      "authorId": "2754804",
+      "name": "Dimitris Tsipras"
+     },
+     {
+      "authorId": "2275195333",
+      "name": "Dinghua Li"
+     },
+     {
+      "authorId": "2335093653",
+      "name": "Dingli Yu"
+     },
+     {
+      "authorId": "69925460",
+      "name": "DJ Strouse"
+     },
+     {
+      "authorId": "2309868735",
+      "name": "Drew Williams"
+     },
+     {
+      "authorId": "2237452529",
+      "name": "D. Hunn"
+     },
+     {
+      "authorId": "2333358009",
+      "name": "E. Bayes"
+     },
+     {
+      "authorId": "2347560845",
+      "name": "Edwin Arbus"
+     },
+     {
+      "authorId": "1992708068",
+      "name": "Ekin Akyürek"
+     },
+     {
+      "authorId": "2343852216",
+      "name": "Elaine Ya Le"
+     },
+     {
+      "authorId": "2403082451",
+      "name": "E. Widmann"
+     },
+     {
+      "authorId": "2404032779",
+      "name": "E. Yani"
+     },
+     {
+      "authorId": "2275243930",
+      "name": "Elizabeth Proehl"
+     },
+     {
+      "authorId": "2124164",
+      "name": "Enis Sert"
+     },
+     {
+      "authorId": "2334583527",
+      "name": "Enoch Cheung"
+     },
+     {
+      "authorId": "2261831556",
+      "name": "Eric M. Schwartz"
+     },
+     {
+      "authorId": "2403068556",
+      "name": "Eric Han"
+     },
+     {
+      "authorId": "2394885121",
+      "name": "Eric Jiang"
+     },
+     {
+      "authorId": "2343853422",
+      "name": "Eric Mitchell"
+     },
+     {
+      "authorId": "2064673055",
+      "name": "Eric Sigler"
+     },
+     {
+      "authorId": "2297774080",
+      "name": "Eric Wallace"
+     },
+     {
+      "authorId": "2334582408",
+      "name": "Erik Ritter"
+     },
+     {
+      "authorId": "2347576805",
+      "name": "Erin Kavanaugh"
+     },
+     {
+      "authorId": "2325158061",
+      "name": "E. Mays"
+     },
+     {
+      "authorId": "101169516",
+      "name": "Evgenii Nikishin"
+     },
+     {
+      "authorId": "48004149",
+      "name": "Fangyuan Li"
+     },
+     {
+      "authorId": "9927844",
+      "name": "F. Such"
+     },
+     {
+      "authorId": "2486694311",
+      "name": "Filipe de Avila Belbute-Peres"
+     },
+     {
+      "authorId": "2328088712",
+      "name": "Filippo Raso"
+     },
+     {
+      "authorId": "103264349",
+      "name": "F. Bekerman"
+     },
+     {
+      "authorId": "81396982",
+      "name": "Foivos Tsimpourlas"
+     },
+     {
+      "authorId": "2057091285",
+      "name": "Fotis Chantzis"
+     },
+     {
+      "authorId": "2344832869",
+      "name": "Francis Song"
+     },
+     {
+      "authorId": "2328106205",
+      "name": "Francis Zhang"
+     },
+     {
+      "authorId": "2353060151",
+      "name": "Gaby Raila"
+     },
+     {
+      "authorId": "2347577055",
+      "name": "Garrett McGrath"
+     },
+     {
+      "authorId": "96147459",
+      "name": "Gary J. Briggs"
+     },
+     {
+      "authorId": "2347604912",
+      "name": "Gary Yang"
+     },
+     {
+      "authorId": "50213542",
+      "name": "Giambattista Parascandolo"
+     },
+     {
+      "authorId": "2384131426",
+      "name": "Gildas Chabot"
+     },
+     {
+      "authorId": null,
+      "name": "Grace Kim"
+     },
+     {
+      "authorId": "2344028740",
+      "name": "Grace Zhao"
+     },
+     {
+      "authorId": "1806083",
+      "name": "G. Valiant"
+     },
+     {
+      "authorId": "2334582415",
+      "name": "Guillaume Leclerc"
+     },
+     {
+      "authorId": "2328086469",
+      "name": "Hadi Salman"
+     },
+     {
+      "authorId": "1466539401",
+      "name": "Hanson Wang"
+     },
+     {
+      "authorId": "2343848465",
+      "name": "Hao Sheng"
+     },
+     {
+      "authorId": "2316776388",
+      "name": "Hao-Yang Jiang"
+     },
+     {
+      "authorId": "2493183734",
+      "name": "Hao-Yu Wang"
+     },
+     {
+      "authorId": "2275752035",
+      "name": "Hao-Zhun Jin"
+     },
+     {
+      "authorId": "51521430",
+      "name": "Harshit S. Sikchi"
+     },
+     {
+      "authorId": "2275265666",
+      "name": "Heather Schmidt"
+     },
+     {
+      "authorId": "87085411",
+      "name": "Henry As-pegren"
+     },
+     {
+      "authorId": "2403124546",
+      "name": "Honglin Chen"
+     },
+     {
+      "authorId": "2376232660",
+      "name": "Huida Qiu"
+     },
+     {
+      "authorId": "2219360905",
+      "name": "H. Lightman"
+     },
+     {
+      "authorId": "2259778906",
+      "name": "I. Covert"
+     },
+     {
+      "authorId": "24643287",
+      "name": "Ian Kivlichan"
+     },
+     {
+      "authorId": "2328089393",
+      "name": "Ian Silber"
+     },
+     {
+      "authorId": "103422608",
+      "name": "Ian Sohl"
+     },
+     {
+      "authorId": "2284692610",
+      "name": "Ibrahim Hammoud"
+     },
+     {
+      "authorId": "15593386",
+      "name": "Ignasi Clavera"
+     },
+     {
+      "authorId": "2275246287",
+      "name": "Ikai Lan"
+     },
+     {
+      "authorId": "2258629",
+      "name": "Ilge Akkaya"
+     },
+     {
+      "authorId": "2366174915",
+      "name": "I. Kostrikov"
+     },
+     {
+      "authorId": "2343852589",
+      "name": "Irina Kofman"
+     },
+     {
+      "authorId": "51239364",
+      "name": "I. Etinger"
+     },
+     {
+      "authorId": "2347578515",
+      "name": "Ishaan Singal"
+     },
+     {
+      "authorId": "2376127656",
+      "name": "Jackie Hehir"
+     },
+     {
+      "authorId": "2376126495",
+      "name": "Jacob Huh"
+     },
+     {
+      "authorId": "2218091811",
+      "name": "Jacqueline Pan"
+     },
+     {
+      "authorId": "2403067776",
+      "name": "J. Wilczynski"
+     },
+     {
+      "authorId": "2713380",
+      "name": "J. Pachocki"
+     },
+     {
+      "authorId": "2297805471",
+      "name": "James R. Lee"
+     },
+     {
+      "authorId": "2403067818",
+      "name": "J. Quinn"
+     },
+     {
+      "authorId": "51131802",
+      "name": "J. Kiros"
+     },
+     {
+      "authorId": "2305946377",
+      "name": "Janvi Kalra"
+     },
+     {
+      "authorId": "2403067167",
+      "name": "Jasmyn Samaroo"
+     },
+     {
+      "authorId": "2504580925",
+      "name": "Jason Wang"
+     },
+     {
+      "authorId": "2328089547",
+      "name": "Jason Wolfe"
+     },
+     {
+      "authorId": "2328106487",
+      "name": "Jay Chen"
+     },
+     {
+      "authorId": "2504580925",
+      "name": "Jason Wang"
+     },
+     {
+      "authorId": "2334583083",
+      "name": "Jean Harb"
+     },
+     {
+      "authorId": "2309667621",
+      "name": "Jeff Han"
+     },
+     {
+      "authorId": "2504581573",
+      "name": "Jeffrey Wang"
+     },
+     {
+      "authorId": "2109827460",
+      "name": "Jennifer Zhao"
+     },
+     {
+      "authorId": "2275275439",
+      "name": "Jeremy Chen"
+     },
+     {
+      "authorId": "2403107583",
+      "name": "J. Yang"
+     },
+     {
+      "authorId": "2065005836",
+      "name": "Jerry Tworek"
+     },
+     {
+      "authorId": "2403066930",
+      "name": "J. Chand"
+     },
+     {
+      "authorId": "2065404873",
+      "name": "Jessica Landon"
+     },
+     {
+      "authorId": "2347595842",
+      "name": "Jessica Y. Liang"
+     },
+     {
+      "authorId": "2110385919",
+      "name": "Ji Lin"
+     },
+     {
+      "authorId": "2168533640",
+      "name": "Jiancheng Liu"
+     },
+     {
+      "authorId": "2492177720",
+      "name": "Jian-Feng Wang"
+     },
+     {
+      "authorId": "2275750817",
+      "name": "Jie Tang"
+     },
+     {
+      "authorId": "1602318431",
+      "name": "Jihan Yin"
+     },
+     {
+      "authorId": "2151094350",
+      "name": "Joanne Jang"
+     },
+     {
+      "authorId": "2348500846",
+      "name": "J. Morris"
+     },
+     {
+      "authorId": "2353060865",
+      "name": "Joey Flynn"
+     },
+     {
+      "authorId": "2373104577",
+      "name": "Johannes Ferstad"
+     },
+     {
+      "authorId": "2151087994",
+      "name": "Johannes Heidecke"
+     },
+     {
+      "authorId": "2448683430",
+      "name": "J. Fishbein"
+     },
+     {
+      "authorId": "2334582726",
+      "name": "John Hallman"
+     },
+     {
+      "authorId": "2260543359",
+      "name": "J. Grant"
+     },
+     {
+      "authorId": "2244747825",
+      "name": "J. Chien"
+     },
+     {
+      "authorId": "2265066144",
+      "name": "J. Gordon"
+     },
+     {
+      "authorId": "2149161568",
+      "name": "Jongsoo Park"
+     },
+     {
+      "authorId": "2376126605",
+      "name": "Jordan Liss"
+     },
+     {
+      "authorId": "2328087765",
+      "name": "Jos Kraaijeveld"
+     },
+     {
+      "authorId": "153919253",
+      "name": "J. Guay"
+     },
+     {
+      "authorId": "2403067791",
+      "name": "J. Mo"
+     },
+     {
+      "authorId": "143674335",
+      "name": "Joshua Lawson"
+     },
+     {
+      "authorId": "2376127952",
+      "name": "Josh McGrath"
+     },
+     {
+      "authorId": "1610836168",
+      "name": "Joshua Vendrow"
+     },
+     {
+      "authorId": "2328078075",
+      "name": "Joy Jiao"
+     },
+     {
+      "authorId": "2146046300",
+      "name": "Julia Lee"
+     },
+     {
+      "authorId": "2379301081",
+      "name": "Julie Steele"
+     },
+     {
+      "authorId": "2358188604",
+      "name": "Julie Wang"
+     },
+     {
+      "authorId": "2287956989",
+      "name": "Junhua Mao"
+     },
+     {
+      "authorId": "2334747120",
+      "name": "Kai Chen"
+     },
+     {
+      "authorId": "2328370280",
+      "name": "Kai Hayashi"
+     },
+     {
+      "authorId": "2307454769",
+      "name": "Kai Xiao"
+     },
+     {
+      "authorId": "151452200",
+      "name": "Kamyar Salahi"
+     },
+     {
+      "authorId": "2344030462",
+      "name": "Kan Wu"
+     },
+     {
+      "authorId": "2403067708",
+      "name": "Karan Sekhri"
+     },
+     {
+      "authorId": "2348063637",
+      "name": "Karan Sharma"
+     },
+     {
+      "authorId": "2328110126",
+      "name": "Karan Singhal"
+     },
+     {
+      "authorId": "2348071276",
+      "name": "Karen Li"
+     },
+     {
+      "authorId": "2328346829",
+      "name": "Kenny Nguyen"
+     },
+     {
+      "authorId": "2275176580",
+      "name": "Keren Gu-Lemberg"
+     },
+     {
+      "authorId": "2347578307",
+      "name": "K. King"
+     },
+     {
+      "authorId": "2325207065",
+      "name": "Kevin Liu"
+     },
+     {
+      "authorId": "2282542714",
+      "name": "Kevin Stone"
+     },
+     {
+      "authorId": "2275593618",
+      "name": "Kevin Yu"
+     },
+     {
+      "authorId": "2264828499",
+      "name": "K. Ying"
+     },
+     {
+      "authorId": "2066142336",
+      "name": "Kristian Georgiev"
+     },
+     {
+      "authorId": "2241125070",
+      "name": "K. Lim"
+     },
+     {
+      "authorId": "2551387",
+      "name": "Kushal Tirumala"
+     },
+     {
+      "authorId": "2312899157",
+      "name": "Kyle Miller"
+     },
+     {
+      "authorId": "2274773568",
+      "name": "L. Ahmad"
+     },
+     {
+      "authorId": "2344232773",
+      "name": "Larry Lv"
+     },
+     {
+      "authorId": "2252732318",
+      "name": "L. Clare"
+     },
+     {
+      "authorId": "2347577170",
+      "name": "Laurance Fauconnet"
+     },
+     {
+      "authorId": "2328089080",
+      "name": "Lauren Itow"
+     },
+     {
+      "authorId": "2334596982",
+      "name": "Lauren Yang"
+     },
+     {
+      "authorId": "2068826862",
+      "name": "Laurentia M. Romaniuk"
+     },
+     {
+      "authorId": "2403065159",
+      "name": "Leah Anise"
+     },
+     {
+      "authorId": "2343851721",
+      "name": "L. Byron"
+     },
+     {
+      "authorId": "2328086398",
+      "name": "Leher Pathak"
+     },
+     {
+      "authorId": "2325157894",
+      "name": "Leon Maksin"
+     },
+     {
+      "authorId": "2353060479",
+      "name": "Leyan Lo"
+     },
+     {
+      "authorId": "2344085409",
+      "name": "Leyton Ho"
+     },
+     {
+      "authorId": "2260978400",
+      "name": "Li Jing"
+     },
+     {
+      "authorId": "2347883051",
+      "name": "Liang Wu"
+     },
+     {
+      "authorId": "2151687212",
+      "name": "Lianggeng Xiong"
+     },
+     {
+      "authorId": "2328086391",
+      "name": "Lien Mamitsuka"
+     },
+     {
+      "authorId": "2374170356",
+      "name": "Lin Yang"
+     },
+     {
+      "authorId": "2328089100",
+      "name": "Lindsay McCallum"
+     },
+     {
+      "authorId": "2328111423",
+      "name": "Lindsey Held"
+     },
+     {
+      "authorId": "2300882831",
+      "name": "L. Bourgeois"
+     },
+     {
+      "authorId": "39468283",
+      "name": "Logan Engstrom"
+     },
+     {
+      "authorId": "2334582978",
+      "name": "Lorenz Kuhn"
+     },
+     {
+      "authorId": "2328088792",
+      "name": "Louis Feuvrier"
+     },
+     {
+      "authorId": "2328457059",
+      "name": "Lu Zhang"
+     },
+     {
+      "authorId": "2403065217",
+      "name": "Lucas Switzer"
+     },
+     {
+      "authorId": "2275246094",
+      "name": "Lukasz Kondraciuk"
+     },
+     {
+      "authorId": "2275230678",
+      "name": "L. Kaiser"
+     },
+     {
+      "authorId": "2185778",
+      "name": "Manas R. Joglekar"
+     },
+     {
+      "authorId": "2110678621",
+      "name": "Mandeep Singh"
+     },
+     {
+      "authorId": "2502730006",
+      "name": "M. Shah"
+     },
+     {
+      "authorId": "1666253000",
+      "name": "Manuka Stratta"
+     },
+     {
+      "authorId": "2381291378",
+      "name": "Marcus Williams"
+     },
+     {
+      "authorId": "2373556080",
+      "name": "Mark Chen"
+     },
+     {
+      "authorId": "2300047925",
+      "name": "Mark Sun"
+     },
+     {
+      "authorId": "2353060371",
+      "name": "Marselus Cayton"
+     },
+     {
+      "authorId": "2403681567",
+      "name": "Martin Li"
+     },
+     {
+      "authorId": "2275288889",
+      "name": "Marvin Zhang"
+     },
+     {
+      "authorId": "2328090291",
+      "name": "Marwan Aljubeh"
+     },
+     {
+      "authorId": "2347579972",
+      "name": "Matt Nichols"
+     },
+     {
+      "authorId": "2105813021",
+      "name": "Matthew Haines"
+     },
+     {
+      "authorId": "2262216478",
+      "name": "Max Schwarzer"
+     },
+     {
+      "authorId": "2328258887",
+      "name": "M. Gupta"
+     },
+     {
+      "authorId": "2328959571",
+      "name": "Meghan Shah"
+     },
+     {
+      "authorId": "2334583384",
+      "name": "Melody Y. Guan"
+     },
+     {
+      "authorId": "2344963198",
+      "name": "Melody Y. Huang"
+     },
+     {
+      "authorId": "2407643562",
+      "name": "Meng Dong"
+     },
+     {
+      "authorId": "2484467469",
+      "name": "Meng-Qi Wang"
+     },
+     {
+      "authorId": "2143471164",
+      "name": "Mia Glaese"
+     },
+     {
+      "authorId": "2342276668",
+      "name": "Micah Carroll"
+     },
+     {
+      "authorId": "2275247085",
+      "name": "Michael Lampe"
+     },
+     {
+      "authorId": "2334583100",
+      "name": "Michael Malek"
+     },
+     {
+      "authorId": "2275184531",
+      "name": "Michael Sharman"
+     },
+     {
+      "authorId": "2443019371",
+      "name": "Michael Zhang"
+     },
+     {
+      "authorId": "2328092228",
+      "name": "Michele Wang"
+     },
+     {
+      "authorId": "2275246814",
+      "name": "Michelle Pokrass"
+     },
+     {
+      "authorId": "2071921135",
+      "name": "M. Florian"
+     },
+     {
+      "authorId": "2068123790",
+      "name": "Mikhail Pavlov"
+     },
+     {
+      "authorId": "2328091362",
+      "name": "Miles Wang"
+     },
+     {
+      "authorId": "2403284607",
+      "name": "Ming Chen"
+     },
+     {
+      "authorId": "2285763682",
+      "name": "Ming-Xuan Wang"
+     },
+     {
+      "authorId": "2299197076",
+      "name": "M. Feng"
+     },
+     {
+      "authorId": "2275251620",
+      "name": "Mo Bavarian"
+     },
+     {
+      "authorId": "2275759230",
+      "name": "Molly Lin"
+     },
+     {
+      "authorId": "2403067247",
+      "name": "Moose Abdool"
+     },
+     {
+      "authorId": "2384375653",
+      "name": "Mostafa Rohaninejad"
+     },
+     {
+      "authorId": "2328089777",
+      "name": "Nacho Soto"
+     },
+     {
+      "authorId": "2275245668",
+      "name": "Natalie M. Staudacher"
+     },
+     {
+      "authorId": "2328089359",
+      "name": "Natan LaFontaine"
+     },
+     {
+      "authorId": "118680853",
+      "name": "Nathan Marwell"
+     },
+     {
+      "authorId": "2137972411",
+      "name": "Nelson F. Liu"
+     },
+     {
+      "authorId": "39097242",
+      "name": "N. Preston"
+     },
+     {
+      "authorId": "2275244171",
+      "name": "Nick Turley"
+     },
+     {
+      "authorId": "2403067293",
+      "name": "Nicklas Ansman"
+     },
+     {
+      "authorId": "2403067799",
+      "name": "Nicole Blades"
+     },
+     {
+      "authorId": "1394460657",
+      "name": "Nikil Pancha"
+     },
+     {
+      "authorId": "1395577168",
+      "name": "Nikita Mikhaylin"
+     },
+     {
+      "authorId": "2275249996",
+      "name": "N. Felix"
+     },
+     {
+      "authorId": "2343852201",
+      "name": "Nikunj Handa"
+     },
+     {
+      "authorId": "2403067288",
+      "name": "Nishant Rai"
+     },
+     {
+      "authorId": "2844898",
+      "name": "N. Keskar"
+     },
+     {
+      "authorId": "2334650000",
+      "name": "Noam Brown"
+     },
+     {
+      "authorId": "7624658",
+      "name": "Ofir Nachum"
+     },
+     {
+      "authorId": "2275246071",
+      "name": "Oleg Boiko"
+     },
+     {
+      "authorId": "147746767",
+      "name": "O. Murk"
+     },
+     {
+      "authorId": "2328111449",
+      "name": "Olivia Watkins"
+     },
+     {
+      "authorId": "2347576898",
+      "name": "Oona Gleeson"
+     },
+     {
+      "authorId": "2051714782",
+      "name": "Pamela Mishkin"
+     },
+     {
+      "authorId": "2403065454",
+      "name": "Patryk Lesiewicz"
+     },
+     {
+      "authorId": "47626612",
+      "name": "Paul Baltescu"
+     },
+     {
+      "authorId": "2328088204",
+      "name": "Pavel Belov"
+     },
+     {
+      "authorId": "2115450657",
+      "name": "Peter Zhokhov"
+     },
+     {
+      "authorId": "2328088078",
+      "name": "Philip Pronin"
+     },
+     {
+      "authorId": "2347686245",
+      "name": "Phillip Guo"
+     },
+     {
+      "authorId": "2151245633",
+      "name": "Phoebe Thacker"
+     },
+     {
+      "authorId": "2353428884",
+      "name": "Qi Liu"
+     },
+     {
+      "authorId": "2275194186",
+      "name": "Qim-ing Yuan"
+     },
+     {
+      "authorId": "2503996917",
+      "name": "Qing-Hua Liu"
+     },
+     {
+      "authorId": "2328288671",
+      "name": "Rachel Dias"
+     },
+     {
+      "authorId": "2077302661",
+      "name": "Rachel Puckett"
+     },
+     {
+      "authorId": "2360671013",
+      "name": "Rahul K. Arora"
+     },
+     {
+      "authorId": "2328709585",
+      "name": "R. Mullapudi"
+     },
+     {
+      "authorId": "2334582885",
+      "name": "Raz Gaon"
+     },
+     {
+      "authorId": "2105843952",
+      "name": "Reah Miyara"
+     },
+     {
+      "authorId": "2067622396",
+      "name": "Ren Song"
+     },
+     {
+      "authorId": "31370257",
+      "name": "Rishabh Aggarwal"
+     },
+     {
+      "authorId": "2343851435",
+      "name": "R. Marsan"
+     },
+     {
+      "authorId": "2403065792",
+      "name": "Robel Yemiru"
+     },
+     {
+      "authorId": "116771412",
+      "name": "Robert Xiong"
+     },
+     {
+      "authorId": "2339479700",
+      "name": "R. Kshirsagar"
+     },
+     {
+      "authorId": "52216037",
+      "name": "Rohan Nuttall"
+     },
+     {
+      "authorId": "2403065724",
+      "name": "Roman Tsiupa"
+     },
+     {
+      "authorId": "2315830",
+      "name": "Ronen Eldan"
+     },
+     {
+      "authorId": "2260440783",
+      "name": "Rose E. Wang"
+     },
+     {
+      "authorId": "2334679792",
+      "name": "Roshan James"
+     },
+     {
+      "authorId": "2301983152",
+      "name": "R. Ziv"
+     },
+     {
+      "authorId": "2334583202",
+      "name": "Rui Shu"
+     },
+     {
+      "authorId": "2350103585",
+      "name": "Ruslan T. Nigmatullin"
+     },
+     {
+      "authorId": "2329885104",
+      "name": "Saachi Jain"
+     },
+     {
+      "authorId": "2403068006",
+      "name": "Saam Talaie"
+     },
+     {
+      "authorId": "2275245579",
+      "name": "S. Altman"
+     },
+     {
+      "authorId": "2403067237",
+      "name": "Sam Arnesen"
+     },
+     {
+      "authorId": "2328088524",
+      "name": "Sam Toizer"
+     },
+     {
+      "authorId": "22192824",
+      "name": "S. Toyer"
+     },
+     {
+      "authorId": "2328088976",
+      "name": "Samuel Miserendino"
+     },
+     {
+      "authorId": "144517868",
+      "name": "S. Agarwal"
+     },
+     {
+      "authorId": "2275310096",
+      "name": "Sarah Yoo"
+     },
+     {
+      "authorId": "2092896035",
+      "name": "S. Heon"
+     },
+     {
+      "authorId": "2328088881",
+      "name": "Scott Ethersmith"
+     },
+     {
+      "authorId": "2328089201",
+      "name": "S. Grove"
+     },
+     {
+      "authorId": "2304134377",
+      "name": "Sean Taylor"
+     },
+     {
+      "authorId": "2315668504",
+      "name": "Sébastien Bubeck"
+     },
+     {
+      "authorId": "150291814",
+      "name": "Sever Banesiu"
+     },
+     {
+      "authorId": "2403065684",
+      "name": "Shaokyi Amdo"
+     },
+     {
+      "authorId": "2275545682",
+      "name": "Sheng-Jia Zhao"
+     },
+     {
+      "authorId": "2275299848",
+      "name": "Sherwin Wu"
+     },
+     {
+      "authorId": "2852106",
+      "name": "Shibani Santurkar"
+     },
+     {
+      "authorId": "2265586826",
+      "name": "Shi-Yu Zhao"
+     },
+     {
+      "authorId": "32506952",
+      "name": "Shraman Ray Chaudhuri"
+     },
+     {
+      "authorId": "2399639260",
+      "name": "Shreyas Krishnaswamy"
+     },
+     {
+      "authorId": "2328078049",
+      "name": "Shuaiqi Xia"
+     },
+     {
+      "authorId": "2332713861",
+      "name": "Shuyan Cheng"
+     },
+     {
+      "authorId": "2275246437",
+      "name": "Shyamal Anadkat"
+     },
+     {
+      "authorId": "2275245820",
+      "name": "S. Fishman"
+     },
+     {
+      "authorId": "49238909",
+      "name": "S. Tobin"
+     },
+     {
+      "authorId": "2336438676",
+      "name": "Siyuan Fu"
+     },
+     {
+      "authorId": "2503956275",
+      "name": "Somay Jain"
+     },
+     {
+      "authorId": "2393947802",
+      "name": "Song Mei"
+     },
+     {
+      "authorId": "2403065664",
+      "name": "Sonya Egoian"
+     },
+     {
+      "authorId": "2391717537",
+      "name": "Spencer Kim"
+     },
+     {
+      "authorId": "2299657526",
+      "name": "S. Golden"
+     },
+     {
+      "authorId": "2347561427",
+      "name": "SQ Mah"
+     },
+     {
+      "authorId": "2253840098",
+      "name": "Stephanie L. Lin"
+     },
+     {
+      "authorId": "2250397866",
+      "name": "S. Imm"
+     },
+     {
+      "authorId": "2403067402",
+      "name": "Steve Sharpe"
+     },
+     {
+      "authorId": "2387681127",
+      "name": "Steve Yadlowsky"
+     },
+     {
+      "authorId": "2343852049",
+      "name": "Sulman Choudhry"
+     },
+     {
+      "authorId": "2386329704",
+      "name": "Su-hyeon Eum"
+     },
+     {
+      "authorId": "1389034968",
+      "name": "Suvansh Sanjeev"
+     },
+     {
+      "authorId": "2152264064",
+      "name": "Tabarak Khan"
+     },
+     {
+      "authorId": "14973749",
+      "name": "Tal Stramer"
+     },
+     {
+      "authorId": "2334694490",
+      "name": "Tao Wang"
+     },
+     {
+      "authorId": "2280919891",
+      "name": "T. Xin"
+     },
+     {
+      "authorId": "2325028819",
+      "name": "Tarun Gogineni"
+     },
+     {
+      "authorId": "2328087115",
+      "name": "Taya Christianson"
+     },
+     {
+      "authorId": "2275246803",
+      "name": "Ted Sanders"
+     },
+     {
+      "authorId": "90169542",
+      "name": "Tejal Patwardhan"
+     },
+     {
+      "authorId": "2275244920",
+      "name": "Thomas Degry"
+     },
+     {
+      "authorId": "2328087314",
+      "name": "Thomas Shadwell"
+     },
+     {
+      "authorId": "2403068121",
+      "name": "Tianfu Fu"
+     },
+     {
+      "authorId": "2404295346",
+      "name": "Tianshi Gao"
+     },
+     {
+      "authorId": "4936329",
+      "name": "T. Garipov"
+     },
+     {
+      "authorId": "2375819253",
+      "name": "Tina Sriskandarajah"
+     },
+     {
+      "authorId": "102475503",
+      "name": "T. Sherbakov"
+     },
+     {
+      "authorId": "2367144933",
+      "name": "Tomasz Korbak"
+     },
+     {
+      "authorId": "2403754",
+      "name": "T. Kaftan"
+     },
+     {
+      "authorId": "2256953547",
+      "name": "Tomoya Hiratsuka"
+     },
+     {
+      "authorId": "2285415882",
+      "name": "Tong-Zhou Wang"
+     },
+     {
+      "authorId": "2055313764",
+      "name": "T. Song"
+     },
+     {
+      "authorId": "2483018996",
+      "name": "Tony Zhao"
+     },
+     {
+      "authorId": "2328983284",
+      "name": "T. Peterson"
+     },
+     {
+      "authorId": "2317402012",
+      "name": "V. Kharitonov"
+     },
+     {
+      "authorId": "2403068049",
+      "name": "V. Chernova"
+     },
+     {
+      "authorId": "13622184",
+      "name": "V. Kosaraju"
+     },
+     {
+      "authorId": "2275229877",
+      "name": "Vishal Kuo"
+     },
+     {
+      "authorId": "144401061",
+      "name": "Vitchyr H. Pong"
+     },
+     {
+      "authorId": "2259641791",
+      "name": "Vivek Verma"
+     },
+     {
+      "authorId": "2258931761",
+      "name": "V. Petrov"
+     },
+     {
+      "authorId": "2353201947",
+      "name": "Wanning Jiang"
+     },
+     {
+      "authorId": "2390435007",
+      "name": "Weixin Zhang"
+     },
+     {
+      "authorId": "2328485051",
+      "name": "Wenda Zhou"
+     },
+     {
+      "authorId": "2151884870",
+      "name": "Wen-Li Xie"
+     },
+     {
+      "authorId": "2376128323",
+      "name": "Wenting Zhan"
+     },
+     {
+      "authorId": "2468534349",
+      "name": "W. Mccabe"
+     },
+     {
+      "authorId": "2403066113",
+      "name": "Will DePue"
+     },
+     {
+      "authorId": "2066276338",
+      "name": "W. Ellsworth"
+     },
+     {
+      "authorId": "2188666905",
+      "name": "Wulfie Bain"
+     },
+     {
+      "authorId": "2353389208",
+      "name": "Wyatt Thompson"
+     },
+     {
+      "authorId": "2460625753",
+      "name": "Xiang Chen"
+     },
+     {
+      "authorId": "2349058653",
+      "name": "Xi-Meng Qi"
+     },
+     {
+      "authorId": "2367916148",
+      "name": "Xin Xiang"
+     },
+     {
+      "authorId": "46692505",
+      "name": "Xinwei Shi"
+     },
+     {
+      "authorId": "2343829723",
+      "name": "Yann Dubois"
+     },
+     {
+      "authorId": "2342488244",
+      "name": "Yaodong Yu"
+     },
+     {
+      "authorId": "2353060255",
+      "name": "Yara Khakbaz"
+     },
+     {
+      "authorId": "2384943323",
+      "name": "Yifan Wu"
+     },
+     {
+      "authorId": "2330153952",
+      "name": "Yilei Qian"
+     },
+     {
+      "authorId": "2239163839",
+      "name": "Y. Lee"
+     },
+     {
+      "authorId": "47559228",
+      "name": "Yin-Bo Chen"
+     },
+     {
+      "authorId": "2502196182",
+      "name": "Yi-Zhen Zhang"
+     },
+     {
+      "authorId": "2376149101",
+      "name": "Yi-Qu Xiong"
+     },
+     {
+      "authorId": "2403138177",
+      "name": "Yonglong Tian"
+     },
+     {
+      "authorId": "2343881659",
+      "name": "Y. Cha"
+     },
+     {
+      "authorId": "2334696654",
+      "name": "Yu Bai"
+     },
+     {
+      "authorId": "2152850577",
+      "name": "Yu Yang"
+     },
+     {
+      "authorId": "2376082760",
+      "name": "Yuan Yuan"
+     },
+     {
+      "authorId": "2376145515",
+      "name": "Yuanzhi Li"
+     },
+     {
+      "authorId": "2491903888",
+      "name": "Yu-Feng Zhang"
+     },
+     {
+      "authorId": "2223888013",
+      "name": "Yu-Guan Yang"
+     },
+     {
+      "authorId": "2328616992",
+      "name": "Yujia Jin"
+     },
+     {
+      "authorId": "2403105227",
+      "name": "Yun Jiang"
+     },
+     {
+      "authorId": "2479545313",
+      "name": "Yun-Yun Wang"
+     },
+     {
+      "authorId": "2455183070",
+      "name": "Yu-Shi Wang"
+     },
+     {
+      "authorId": "2403138862",
+      "name": "Yutian Liu"
+     },
+     {
+      "authorId": "2403065752",
+      "name": "Zach Stubenvoll"
+     },
+     {
+      "authorId": "51180949",
+      "name": "Zehao Dou"
+     },
+     {
+      "authorId": "2325934561",
+      "name": "Zheng Wu"
+     },
+     {
+      "authorId": "2403135106",
+      "name": "Zhigang Wang"
+     }
+    ],
+    "abstract": "This is the system card published alongside the OpenAI GPT-5 launch, August 2025. GPT-5 is a unified system with a smart and fast model that answers most questions, a deeper reasoning model for harder problems, and a real-time router that quickly decides which model to use based on conversation type, complexity, tool needs, and explicit intent (for example, if you say'think hard about this'in the prompt). The router is continuously trained on real signals, including when users switch models, preference rates for responses, and measured correctness, improving over time. Once usage limits are reached, a mini version of each model handles remaining queries. This system card focuses primarily on gpt-5-thinking and gpt-5-main, while evaluations for other models are available in the appendix. The GPT-5 system not only outperforms previous models on benchmarks and answers questions more quickly, but -- more importantly -- is more useful for real-world queries. We've made significant advances in reducing hallucinations, improving instruction following, and minimizing sycophancy, and have leveled up GPT-5's performance in three of ChatGPT's most common uses: writing, coding, and health. All of the GPT-5 models additionally feature safe-completions, our latest approach to safety training to prevent disallowed content. Similarly to ChatGPT agent, we have decided to treat gpt-5-thinking as High capability in the Biological and Chemical domain under our Preparedness Framework, activating the associated safeguards. While we do not have definitive evidence that this model could meaningfully help a novice to create severe biological harm -- our defined threshold for High capability -- we have chosen to take a precautionary approach."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "7fef2a0902492f9aa98b44eb86775f9a7de96b4b",
+    "externalIds": {
+     "ArXiv": "2512.12730",
+     "DBLP": "journals/corr/abs-2512-12730",
+     "DOI": "10.48550/arXiv.2512.12730",
+     "CorpusId": 283896665
+    },
+    "title": "NL2Repo-Bench: Towards Long-Horizon Repository Generation Evaluation of Coding Agents",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 74,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2512.12730, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2386499159",
+      "name": "Jing-Zhe Ding"
+     },
+     {
+      "authorId": "2386024679",
+      "name": "Shengda Long"
+     },
+     {
+      "authorId": "2378951096",
+      "name": "Changxin Pu"
+     },
+     {
+      "authorId": "2398796252",
+      "name": "Huan Zhou"
+     },
+     {
+      "authorId": "2367186865",
+      "name": "Hongwan Gao"
+     },
+     {
+      "authorId": "2379969337",
+      "name": "Xiang Gao"
+     },
+     {
+      "authorId": "2395722933",
+      "name": "Chaoyang He"
+     },
+     {
+      "authorId": "2293572906",
+      "name": "Yue Hou"
+     },
+     {
+      "authorId": "2380034114",
+      "name": "Fei Hu"
+     },
+     {
+      "authorId": "2342494238",
+      "name": "Zhao-Jian Li"
+     },
+     {
+      "authorId": "2395373928",
+      "name": "Weiran Shi"
+     },
+     {
+      "authorId": "2338857321",
+      "name": "Zai-Yuan Wang"
+     },
+     {
+      "authorId": "2134434187",
+      "name": "Dao-Guang Zan"
+     },
+     {
+      "authorId": "2214538677",
+      "name": "Chen-Chen Zhang"
+     },
+     {
+      "authorId": "2302362957",
+      "name": "Xiaoxu Zhang"
+     },
+     {
+      "authorId": "2335679526",
+      "name": "Qi-Zhi Chen"
+     },
+     {
+      "authorId": "2174103319",
+      "name": "Xianfu Cheng"
+     },
+     {
+      "authorId": "2398806347",
+      "name": "Bo Deng"
+     },
+     {
+      "authorId": "2344766119",
+      "name": "Qing-Shui Gu"
+     },
+     {
+      "authorId": "2323241596",
+      "name": "Kaihui Hua"
+     },
+     {
+      "authorId": "2303624988",
+      "name": "Jun-Tao Lin"
+     },
+     {
+      "authorId": "2367750295",
+      "name": "Pai Liu"
+     },
+     {
+      "authorId": "2218112275",
+      "name": "Mingchen Li"
+     },
+     {
+      "authorId": "2387896316",
+      "name": "Xuan-Guang Pan"
+     },
+     {
+      "authorId": "2348072275",
+      "name": "Zifan Peng"
+     },
+     {
+      "authorId": "2351717375",
+      "name": "Yujia Qin"
+     },
+     {
+      "authorId": "2351775329",
+      "name": "Y. Shan"
+     },
+     {
+      "authorId": "2398862023",
+      "name": "Zhe-Wen Tan"
+     },
+     {
+      "authorId": "2387824989",
+      "name": "Wei-Hao Xie"
+     },
+     {
+      "authorId": "2372351495",
+      "name": "Zihan Wang"
+     },
+     {
+      "authorId": "2335687861",
+      "name": "Yi Yuan"
+     },
+     {
+      "authorId": "2352030296",
+      "name": "Jiayu Zhang"
+     },
+     {
+      "authorId": "2388790250",
+      "name": "Enduo Zhao"
+     },
+     {
+      "authorId": "2328622263",
+      "name": "Yun-Bo Zhao"
+     },
+     {
+      "authorId": "2373267831",
+      "name": "He Zhu"
+     },
+     {
+      "authorId": "2398782613",
+      "name": "Chenyang Zou"
+     },
+     {
+      "authorId": "2400496976",
+      "name": "Ming Ding"
+     },
+     {
+      "authorId": "2380691237",
+      "name": "Jian-Peng Jiao"
+     },
+     {
+      "authorId": "2294523552",
+      "name": "Jia-Heng Liu"
+     },
+     {
+      "authorId": "2381290292",
+      "name": "Ming-Hao Liu"
+     },
+     {
+      "authorId": "2329569301",
+      "name": "Qian Liu"
+     },
+     {
+      "authorId": "2053905320",
+      "name": "C. Tao"
+     },
+     {
+      "authorId": "2372528551",
+      "name": "Jian Yang"
+     },
+     {
+      "authorId": "2379729055",
+      "name": "Tong Yang"
+     },
+     {
+      "authorId": "2322607797",
+      "name": "Zhao-Xiang Zhang"
+     },
+     {
+      "authorId": "2378606274",
+      "name": "Xinjie Chen"
+     },
+     {
+      "authorId": "2239245627",
+      "name": "Wen-Hao Huang"
+     },
+     {
+      "authorId": "2375404741",
+      "name": "Ge Zhang"
+     }
+    ],
+    "abstract": "Recent advances in coding agents suggest rapid progress toward autonomous software development, yet existing benchmarks fail to rigorously evaluate the long-horizon capabilities required to build complete software systems. Most prior evaluations focus on localized code generation, scaffolded completion, or short-term repair tasks, leaving open the question of whether agents can sustain coherent reasoning, planning, and execution over the extended horizons demanded by real-world repository construction. To address this gap, we present NL2Repo Bench, a benchmark explicitly designed to evaluate the long-horizon repository generation ability of coding agents. Given only a single natural-language requirements document and an empty workspace, agents must autonomously design the architecture, manage dependencies, implement multi-module logic, and produce a fully installable Python library. Our experiments across state-of-the-art open- and closed-source models reveal that long-horizon repository generation remains largely unsolved: even the strongest agents achieve below 40% average test pass rates and rarely complete an entire repository correctly. Detailed analysis uncovers fundamental long-horizon failure modes, including premature termination, loss of global coherence, fragile cross-file dependencies, and inadequate planning over hundreds of interaction steps. NL2Repo Bench establishes a rigorous, verifiable testbed for measuring sustained agentic competence and highlights long-horizon reasoning as a central bottleneck for the next generation of autonomous coding agents."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "60782076b1664c5dc1cdc6a339cc18e192cec4a8",
+    "externalIds": {
+     "ArXiv": "2511.05459",
+     "DBLP": "journals/corr/abs-2511-05459",
+     "DOI": "10.48550/arXiv.2511.05459",
+     "CorpusId": 282890271
+    },
+    "title": "SWE-Compass: Towards Unified Evaluation of Agentic Coding Abilities for Large Language Models",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 13,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.05459, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2376288668",
+      "name": "Jing-Xuan Xu"
+     },
+     {
+      "authorId": "2376129610",
+      "name": "Ken Deng"
+     },
+     {
+      "authorId": "2373189742",
+      "name": "Wei-Hao Li"
+     },
+     {
+      "authorId": "2382934133",
+      "name": "Song-Wei Yu"
+     },
+     {
+      "authorId": "2373595312",
+      "name": "Huaixi Tang"
+     },
+     {
+      "authorId": "2373691225",
+      "name": "Hao-Yang Huang"
+     },
+     {
+      "authorId": "2382920489",
+      "name": "Zhi-Yi Lai"
+     },
+     {
+      "authorId": "2301156520",
+      "name": "Zi-Zheng Zhan"
+     },
+     {
+      "authorId": "2286158543",
+      "name": "Ya-Nan Wu"
+     },
+     {
+      "authorId": "2214538677",
+      "name": "Chen-Chen Zhang"
+     },
+     {
+      "authorId": "2382932291",
+      "name": "Ke-Peng Lei"
+     },
+     {
+      "authorId": "2269827594",
+      "name": "Yi-Fan Yao"
+     },
+     {
+      "authorId": "2384335797",
+      "name": "Xin-Ping Lei"
+     },
+     {
+      "authorId": "2302347883",
+      "name": "Wen-Ya Zhu"
+     },
+     {
+      "authorId": "2373558924",
+      "name": "Zong-Xian Feng"
+     },
+     {
+      "authorId": "2384921703",
+      "name": "Han Li"
+     },
+     {
+      "authorId": "2387762646",
+      "name": "Junqi Xiong"
+     },
+     {
+      "authorId": "2386929796",
+      "name": "Dailin Li"
+     },
+     {
+      "authorId": "2308232782",
+      "name": "Zuchen Gao"
+     },
+     {
+      "authorId": "2372571899",
+      "name": "Kun Wu"
+     },
+     {
+      "authorId": "2372600305",
+      "name": "Wen Xiang"
+     },
+     {
+      "authorId": "2301156520",
+      "name": "Zi-Zheng Zhan"
+     },
+     {
+      "authorId": "2364545743",
+      "name": "Yuan-Xing Zhang"
+     },
+     {
+      "authorId": "2154589617",
+      "name": "Wuxuan Gong"
+     },
+     {
+      "authorId": "2459149837",
+      "name": "Zijing Gao"
+     },
+     {
+      "authorId": "2467634278",
+      "name": "Guan-Xiang Wang"
+     },
+     {
+      "authorId": "2392697209",
+      "name": "Yi-Rong Xue"
+     },
+     {
+      "authorId": "2373098472",
+      "name": "Meng-Tong Li"
+     },
+     {
+      "authorId": "2394244368",
+      "name": "Meng-Fei Xie"
+     },
+     {
+      "authorId": "2356633495",
+      "name": "Xiao-Jiang Zhang"
+     },
+     {
+      "authorId": "2356808490",
+      "name": "Jing-Hui Wang"
+     },
+     {
+      "authorId": "2356547624",
+      "name": "Wen-Hao Zhuang"
+     },
+     {
+      "authorId": "2356679679",
+      "name": "Zheng Lin"
+     },
+     {
+      "authorId": "2372935016",
+      "name": "Hui-Ming Wang"
+     },
+     {
+      "authorId": "2322607797",
+      "name": "Zhao-Xiang Zhang"
+     },
+     {
+      "authorId": "2259833502",
+      "name": "Yu-Qun Zhang"
+     },
+     {
+      "authorId": null,
+      "name": "Hao-Tian Zhang"
+     },
+     {
+      "authorId": "2384750598",
+      "name": "Bin Chen"
+     },
+     {
+      "authorId": "2346051109",
+      "name": "Jia-Heng Liu"
+     }
+    ],
+    "abstract": "Evaluating large language models (LLMs) for software engineering has been limited by narrow task coverage, language bias, and insufficient alignment with real-world developer workflows. Existing benchmarks often focus on algorithmic problems or Python-centric bug fixing, leaving critical dimensions of software engineering underexplored. To address these gaps, we introduce SWE-Compass1, a comprehensive benchmark that unifies heterogeneous code-related evaluations into a structured and production-aligned framework. SWE-Compass spans 8 task types, 8 programming scenarios, and 10 programming languages, with 2000 high-quality instances curated from authentic GitHub pull requests and refined through systematic filtering and validation. We benchmark ten state-of-the-art LLMs under two agentic frameworks, SWE-Agent and Claude Code, revealing a clear hierarchy of difficulty across task types, languages, and scenarios. Moreover, by aligning evaluation with real-world developer practices, SWE-Compass provides a rigorous and reproducible foundation for diagnosing and advancing agentic coding capabilities in large language models."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "fbfe74a4b0afe303b738057a0571cd4a999767fd",
+    "externalIds": {
+     "ArXiv": "2510.24358",
+     "DBLP": "journals/corr/abs-2510-24358",
+     "DOI": "10.65109/HJFB4234",
+     "CorpusId": 282400651
+    },
+    "title": "Automatically Benchmarking LLM Code Agents through Agent-driven Annotation and Evaluation",
+    "venue": "Proceedings of the 25th International Conference on Autonomous Agents and Multiagent Systems",
+    "year": 2025,
+    "citationCount": 11,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2510.24358",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.24358, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2171109846",
+      "name": "Lingyue Fu"
+     },
+     {
+      "authorId": "2366788946",
+      "name": "Bolun Zhang"
+     },
+     {
+      "authorId": "2309177994",
+      "name": "Hao Guan"
+     },
+     {
+      "authorId": "2465016197",
+      "name": "Yaoming Zhu"
+     },
+     {
+      "authorId": "2344051706",
+      "name": "Lin Qiu"
+     },
+     {
+      "authorId": "2375764292",
+      "name": "Wei-Wen Liu"
+     },
+     {
+      "authorId": "2238182663",
+      "name": "Xuezhi Cao"
+     },
+     {
+      "authorId": "2350441548",
+      "name": "Xun-Liang Cai"
+     },
+     {
+      "authorId": "2240768092",
+      "name": "Wei-Nan Zhang"
+     },
+     {
+      "authorId": "2388589551",
+      "name": "Yong Yu"
+     }
+    ],
+    "abstract": "Recent advances in code agents have enabled automated software development at the project level, supported by large language models (LLMs) and widely adopted tools. However, existing benchmarks for code agent evaluation face two major limitations: high annotation cost and expertise requirements, and rigid evaluation metrics that rely primarily on unit tests. To address these challenges, we propose an agent-driven benchmark construction pipeline that leverages human supervision to efficiently generate diverse and challenging project-level tasks. Based on this approach, we introduce PRDBench, a novel benchmark comprising 50 real-world Python projects across 20 domains, each with structured Product Requirement Document (PRD) requirements, comprehensive evaluation criteria, and reference implementations. PRDBench features rich data sources, high task complexity, and flexible metrics. We further employ an Agent-as-a-Judge paradigm to score agent outputs, enabling the evaluation of various test types beyond unit tests. Extensive experiments on PRDBench demonstrate its effectiveness in assessing the capabilities of both code agents and evaluation agents, providing a scalable and robust framework for annotation and evaluation."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4b83aa6340be8e0e59309d37ac4a3c9ae1ece14e",
+    "externalIds": {
+     "ArXiv": "2509.16941",
+     "DBLP": "journals/corr/abs-2509-16941",
+     "DOI": "10.48550/arXiv.2509.16941",
+     "CorpusId": 281421060
+    },
+    "title": "SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 308,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.16941, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2386498132",
+      "name": "Xiang Deng"
+     },
+     {
+      "authorId": "1380616323",
+      "name": "J. Da"
+     },
+     {
+      "authorId": "1471880756",
+      "name": "Edwin Pan"
+     },
+     {
+      "authorId": "2340248767",
+      "name": "Yan He"
+     },
+     {
+      "authorId": "2381371061",
+      "name": "Charles Ide"
+     },
+     {
+      "authorId": "2398808481",
+      "name": "Kanak Garg"
+     },
+     {
+      "authorId": "2332553572",
+      "name": "Niklas Lauffer"
+     },
+     {
+      "authorId": "2381371974",
+      "name": "Andrew Park"
+     },
+     {
+      "authorId": "2381371331",
+      "name": "Nitin Pasari"
+     },
+     {
+      "authorId": "2381372289",
+      "name": "Chetan Rane"
+     },
+     {
+      "authorId": "2381370727",
+      "name": "Karmini Sampath"
+     },
+     {
+      "authorId": "2381372744",
+      "name": "Maya Krishnan"
+     },
+     {
+      "authorId": "2165304339",
+      "name": "Srivatsa Kundurthy"
+     },
+     {
+      "authorId": "2265402399",
+      "name": "Sean M. Hendryx"
+     },
+     {
+      "authorId": "2377734144",
+      "name": "Zifan Wang"
+     },
+     {
+      "authorId": "1788308",
+      "name": "Vijay Bharadwaj"
+     },
+     {
+      "authorId": "118355321",
+      "name": "Jeffery E. Holm"
+     },
+     {
+      "authorId": null,
+      "name": "Raja Aluri"
+     },
+     {
+      "authorId": "2377839200",
+      "name": "Chen Bo Calvin Zhang"
+     },
+     {
+      "authorId": "2265404527",
+      "name": "Noah Jacobson"
+     },
+     {
+      "authorId": "2372476227",
+      "name": "Bing Liu"
+     },
+     {
+      "authorId": "2381371793",
+      "name": "Brad Kenstler"
+     }
+    ],
+    "abstract": "We introduce SWE-Bench Pro, a substantially more challenging benchmark that builds upon the best practices of SWE-BENCH [25], but is explicitly designed to capture realistic, complex, enterprise-level problems beyond the scope of SWE-BENCH. SWE-BENCH PRO contains 1,865 problems sourced from a diverse set of 41 actively maintained repositories spanning business applications, B2B services, and developer tools. The benchmark is partitioned into a public set with open access to problems sourced from 11 repositories, a held-out set of 12 repositories and a commercial set of 18 proprietary repositories where we have formal partnership agreements with early-stage startups. Problems in the held-out and the commercial set are not publicly accessible, but we release results on the commercial set. Our benchmark features long-horizon tasks that may require hours to days for a professional software engineer to complete, often involving patches across multiple files and substantial code modifications. All tasks are human-verified and augmented with sufficient context to ensure resolvability. To better understand these limitations, we cluster the failure modes observed in the collected agent trajectories for a clearer characterization of the error patterns exhibited by current models. Overall, SWE-BENCH PRO provides a contamination-resistant testbed that more faithfully captures the complexity and diversity of real-world software development, advancing the pursuit of truly autonomous software engineering agents at a professional level."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "e61c7d1d89c5c696a3c80112caae210ea9169854",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2508-00083",
+     "ArXiv": "2508.00083",
+     "DOI": "10.48550/arXiv.2508.00083",
+     "CorpusId": 280416987
+    },
+    "title": "A Survey on Code Generation with LLM-based Agents",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "citationCount": 168,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2508.00083, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "26845858",
+      "name": "Yihong Dong"
+     },
+     {
+      "authorId": "2199808863",
+      "name": "Xue Jiang"
+     },
+     {
+      "authorId": "2375328320",
+      "name": "Jia-Ru Qian"
+     },
+     {
+      "authorId": "2375041858",
+      "name": "Tian Wang"
+     },
+     {
+      "authorId": "2033148496",
+      "name": "Kechi Zhang"
+     },
+     {
+      "authorId": "2152843753",
+      "name": "Zhi Jin"
+     },
+     {
+      "authorId": "2325210561",
+      "name": "Ge Li"
+     }
+    ],
+    "abstract": "Code generation agents powered by large language models (LLMs) are revolutionizing the software development paradigm. Distinct from previous code generation techniques, code generation agents are characterized by three core features. 1) Autonomy: the ability to independently manage the entire workflow, from task decomposition to coding and debugging. 2) Expanded task scope: capabilities that extend beyond generating code snippets to encompass the full software development lifecycle (SDLC). 3) Enhancement of engineering practicality: a shift in research emphasis from algorithmic innovation toward practical engineering challenges, such as system reliability, process management, and tool integration. This domain has recently witnessed rapid development and an explosion in research, demonstrating significant application potential. This paper presents a systematic survey of the field of LLM-based code generation agents. We trace the technology's developmental trajectory from its inception and systematically categorize its core techniques, including both single-agent and multi-agent architectures. Furthermore, this survey details the applications of LLM-based agents across the full SDLC, summarizes mainstream evaluation benchmarks and metrics, and catalogs representative tools. Finally, by analyzing the primary challenges, we identify and propose several foundational, long-term research directions for the future work of the field."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "2b4aab99b67027083ca7269b8b3d01aa4867b3a4",
+    "externalIds": {
+     "DBLP": "conf/nips/ZanHLCXZLLCZLXC25",
+     "ArXiv": "2504.02605",
+     "DOI": "10.48550/arXiv.2504.02605",
+     "CorpusId": 277510042
+    },
+    "title": "Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving",
+    "venue": "Neural Information Processing Systems",
+    "year": 2025,
+    "citationCount": 209,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.02605, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2134434187",
+      "name": "Dao-Guang Zan"
+     },
+     {
+      "authorId": "2257313955",
+      "name": "Zhirong Huang"
+     },
+     {
+      "authorId": "2316742211",
+      "name": "Wei Liu"
+     },
+     {
+      "authorId": "2353666149",
+      "name": "Han-Wu Chen"
+     },
+     {
+      "authorId": "2321662418",
+      "name": "Lin-Hao Zhang"
+     },
+     {
+      "authorId": "2333361785",
+      "name": "Shu-Lin Xin"
+     },
+     {
+      "authorId": "2465285053",
+      "name": "Lu Chen"
+     },
+     {
+      "authorId": "2353428884",
+      "name": "Qi Liu"
+     },
+     {
+      "authorId": "2353746827",
+      "name": "Xiaojian Zhong"
+     },
+     {
+      "authorId": "2333410582",
+      "name": "Ao-Yan Li"
+     },
+     {
+      "authorId": "2263947321",
+      "name": "Siyao Liu"
+     },
+     {
+      "authorId": "2336831415",
+      "name": "Yongsheng Xiao"
+     },
+     {
+      "authorId": "2465291421",
+      "name": "Liang-Qiang Chen"
+     },
+     {
+      "authorId": "2297641542",
+      "name": "Yuyu Zhang"
+     },
+     {
+      "authorId": "2354046843",
+      "name": "Jing Su"
+     },
+     {
+      "authorId": "2336908752",
+      "name": "Tianyu Liu"
+     },
+     {
+      "authorId": "2333365156",
+      "name": "Rui Long"
+     },
+     {
+      "authorId": "2353382537",
+      "name": "Kai Shen"
+     },
+     {
+      "authorId": "2286890573",
+      "name": "L. Xiang"
+     }
+    ],
+    "abstract": "The task of issue resolving is to modify a codebase to generate a patch that addresses a given issue. However, existing benchmarks, such as SWE-bench, focus almost exclusively on Python, making them insufficient for evaluating Large Language Models (LLMs) across diverse software ecosystems. To address this, we introduce a multilingual issue-resolving benchmark, called Multi-SWE-bench, covering Java, TypeScript, JavaScript, Go, Rust, C, and C++. It includes a total of 1,632 high-quality instances, which were carefully annotated from 2,456 candidates by 68 expert annotators, ensuring that the benchmark can provide an accurate and reliable evaluation. Based on Multi-SWE-bench, we evaluate a series of state-of-the-art models using three representative methods (Agentless, SWE-agent, and OpenHands) and present a comprehensive analysis with key empirical insights. In addition, we launch a Multi-SWE-RL open-source community, aimed at building large-scale reinforcement learning (RL) training datasets for issue-resolving tasks. As an initial contribution, we release a set of 4,723 well-structured instances spanning seven programming languages, laying a solid foundation for RL research in this domain. More importantly, we open-source our entire data production pipeline, along with detailed tutorials, encouraging the open-source community to continuously contribute and expand the dataset. We envision our Multi-SWE-bench and the ever-growing Multi-SWE-RL community as catalysts for advancing RL toward its full potential, bringing us one step closer to the dawn of AGI."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "fdc9bf4247bf749a72c6f29811bdbbe1fc1118f8",
+    "externalIds": {
+     "DBLP": "conf/acl/LiuPXHLDG25",
+     "ArXiv": "2503.07010",
+     "DOI": "10.48550/arXiv.2503.07010",
+     "CorpusId": 276903016
+    },
+    "title": "ProjectEval: A Benchmark for Programming Agents Automated Evaluation on Project-Level Code Generation",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2025,
+    "citationCount": 31,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.07010, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2350029343",
+      "name": "Kaiyuan Liu"
+     },
+     {
+      "authorId": "1696063",
+      "name": "You-Cheng Pan"
+     },
+     {
+      "authorId": "2331515863",
+      "name": "Jing Li"
+     },
+     {
+      "authorId": "2325816146",
+      "name": "Dao-Jing He"
+     },
+     {
+      "authorId": "2349406693",
+      "name": "Yang Xiang"
+     },
+     {
+      "authorId": "2307033945",
+      "name": "Yexing Du"
+     },
+     {
+      "authorId": "2104345812",
+      "name": "Tianrun Gao"
+     }
+    ],
+    "abstract": "Recently, LLM agents have made rapid progress in improving their programming capabilities. However, existing benchmarks lack the ability to automatically evaluate from users' perspective, and also lack the explainability of the results of LLM agents' code generation capabilities. Thus, we introduce ProjectEval, a new benchmark for LLM agents project-level code generation's automated evaluation by simulating user interaction. ProjectEval is constructed by LLM with human reviewing. It has three different level inputs of natural languages or code skeletons. ProjectEval can evaluate the generated projects by user interaction simulation for execution, and by code similarity through existing objective indicators. Through ProjectEval, we find that systematic engineering project code, overall understanding of the project and comprehensive analysis capability are the keys for LLM agents to achieve practical projects. Our findings and benchmark provide valuable insights for developing more effective programming agents that can be deployed in future real-world production."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b1701f85eabf6d3b4476c7a5c02f0633a2f85053",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2502-18413",
+     "ArXiv": "2502.18413",
+     "DOI": "10.48550/arXiv.2502.18413",
+     "CorpusId": 276580956
+    },
+    "title": "When Benchmarks Talk: Re-Evaluating Code LLMs with Interactive Feedback",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2025,
+    "citationCount": 22,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.18413, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2311112294",
+      "name": "Jane Pan"
+     },
+     {
+      "authorId": "2390199653",
+      "name": "Ryan Shar"
+     },
+     {
+      "authorId": "2298272496",
+      "name": "Jacob Pfau"
+     },
+     {
+      "authorId": "145532827",
+      "name": "A. Talwalkar"
+     },
+     {
+      "authorId": "2347163006",
+      "name": "He He"
+     },
+     {
+      "authorId": "15110752",
+      "name": "Valerie Chen"
+     }
+    ],
+    "abstract": "Programming is a fundamentally interactive process, yet coding assistants are often evaluated using static benchmarks that fail to measure how well models collaborate with users. We introduce an interactive evaluation pipeline to examine how LLMs incorporate different types of feedback in a collaborative setting. Specifically, we perturb static coding benchmarks so that the code model must interact with a simulated user to retrieve key information about the problem. We find that interaction significantly affects model performance, as the relative rankings of 10 models across 3 datasets often vary between static and interactive settings, despite models being fairly robust to feedback that contains errors. We also observe that even when different feedback types are equally effective with respect to performance, they can impact model behaviors such as (1) how models respond to higher- vs. lower-quality feedback and (2) whether models prioritize aesthetic vs. functional edits. Our work aims to\"re-evaluate\"model coding capabilities through an interactive lens toward bridging the gap between existing evaluations and real-world usage."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f93b19c880c8e98fb8f49556fb65f6d0c7aa8d72",
+    "externalIds": {
+     "DBLP": "conf/iclr/ZhaoJLCCGR25",
+     "ArXiv": "2412.01769",
+     "DOI": "10.48550/arXiv.2412.01769",
+     "CorpusId": 274436863
+    },
+    "title": "Commit0: Library Generation from Scratch",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 56,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2412.01769, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2261885338",
+      "name": "Wenting Zhao"
+     },
+     {
+      "authorId": "2257348478",
+      "name": "Nan Jiang"
+     },
+     {
+      "authorId": "2333402705",
+      "name": "C. Lee"
+     },
+     {
+      "authorId": "2266751199",
+      "name": "Justin T. Chiu"
+     },
+     {
+      "authorId": "2064285348",
+      "name": "C. Cardie"
+     },
+     {
+      "authorId": "2310607471",
+      "name": "Matthias Gallé"
+     },
+     {
+      "authorId": "2260132137",
+      "name": "Alexander M. Rush"
+     }
+    ],
+    "abstract": "With the goal of benchmarking generative systems beyond expert software development ability, we introduce Commit0, a benchmark that challenges AI agents to write libraries from scratch. Agents are provided with a specification document outlining the library's API as well as a suite of interactive unit tests, with the goal of producing an implementation of this API accordingly. The implementation is validated through running these unit tests. As a benchmark, Commit0 is designed to move beyond static one-shot code generation towards agents that must process long-form natural language specifications, adapt to multi-stage feedback, and generate code with complex dependencies. Commit0 also offers an interactive environment where models receive static analysis and execution feedback on the code they generate. Our experiments demonstrate that while current agents can pass some unit tests, none can yet fully reproduce full libraries. Results also show that interactive feedback is quite useful for models to generate code that passes more unit tests, validating the benchmarks that facilitate its use."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "dca2b86a60a83840a46809249b37fcee1a6536bf",
+    "externalIds": {
+     "ArXiv": "2410.21157",
+     "DBLP": "journals/corr/abs-2410-21157",
+     "DOI": "10.48550/arXiv.2410.21157",
+     "CorpusId": 273654645
+    },
+    "title": "M2rc-Eval: Massively Multilingual Repository-level Code Completion Evaluation",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "citationCount": 26,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.21157, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2294523552",
+      "name": "Jia-Heng Liu"
+     },
+     {
+      "authorId": "2304450697",
+      "name": "Ken Deng"
+     },
+     {
+      "authorId": "2304467938",
+      "name": "Congnan Liu"
+     },
+     {
+      "authorId": "2327704112",
+      "name": "Jian Yang"
+     },
+     {
+      "authorId": "2283879816",
+      "name": "Shu-Kai Liu"
+     },
+     {
+      "authorId": "2304527761",
+      "name": "He Zhu"
+     },
+     {
+      "authorId": "2304711729",
+      "name": "Peng Zhao"
+     },
+     {
+      "authorId": "2165382882",
+      "name": "Lin-Zheng Chai"
+     },
+     {
+      "authorId": "2286158543",
+      "name": "Ya-Nan Wu"
+     },
+     {
+      "authorId": "2305685567",
+      "name": "Ke Jin"
+     },
+     {
+      "authorId": "2312670376",
+      "name": "Ge Zhang"
+     },
+     {
+      "authorId": "2252413754",
+      "name": "Z. Wang"
+     },
+     {
+      "authorId": "2328024996",
+      "name": "Guo-An Zhang"
+     },
+     {
+      "authorId": "2304444069",
+      "name": "Bangyu Xiang"
+     },
+     {
+      "authorId": "2279560018",
+      "name": "Wen-Bo Su"
+     },
+     {
+      "authorId": "2312091718",
+      "name": "Bo Zheng"
+     }
+    ],
+    "abstract": "Repository-level code completion has drawn great attention in software engineering, and several benchmark datasets have been introduced. However, existing repository-level code completion benchmarks usually focus on a limited number of languages (<5), which cannot evaluate the general code intelligence abilities across different languages for existing code Large Language Models (LLMs). Besides, the existing benchmarks usually report overall average scores of different languages, where the fine-grained abilities in different completion scenarios are ignored. Therefore, to facilitate the research of code LLMs in multilingual scenarios, we propose a massively multilingual repository-level code completion benchmark covering 18 programming languages (called M2RC-EVAL), and two types of fine-grained annotations (i.e., bucket-level and semantic-level) on different completion scenarios are provided, where we obtain these annotations based on the parsed abstract syntax tree. Moreover, we also curate a massively multilingual instruction corpora M2RC- INSTRUCT dataset to improve the repository-level code completion abilities of existing code LLMs. Comprehensive experimental results demonstrate the effectiveness of our M2RC-EVAL and M2RC-INSTRUCT."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "335589d44ca3067758822d84f83f7d3e194cb61e",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2409-02977",
+     "ArXiv": "2409.02977",
+     "DOI": "10.48550/arXiv.2409.02977",
+     "CorpusId": 272423732
+    },
+    "title": "Large Language Model-Based Agents for Software Engineering: A Survey",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2024,
+    "citationCount": 293,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2409.02977, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2226464443",
+      "name": "Jun-Wei Liu"
+     },
+     {
+      "authorId": "2296494155",
+      "name": "Kai-Xin Wang"
+     },
+     {
+      "authorId": "2116664540",
+      "name": "Yi-Xuan Chen"
+     },
+     {
+      "authorId": "2216694669",
+      "name": "Xin Peng"
+     },
+     {
+      "authorId": "2294925865",
+      "name": "Zhen-Peng Chen"
+     },
+     {
+      "authorId": "2268851903",
+      "name": "Lingming Zhang"
+     },
+     {
+      "authorId": "2265400203",
+      "name": "Yiling Lou"
+     }
+    ],
+    "abstract": "The recent advance in Large Language Models (LLMs) has shaped a new paradigm of AI agents, i.e., LLM-based agents. Compared to standalone LLMs, LLM-based agents substantially extend the versatility and expertise of LLMs by enhancing LLMs with the capabilities of perceiving and utilizing external resources and tools. To date, LLM-based agents have been applied and shown remarkable effectiveness in Software Engineering (SE). The synergy between multiple agents and human interaction brings further promise in tackling complex real-world SE problems. In this work, we present a comprehensive and systematic survey on LLM-based agents for SE. We collect 124 papers and categorize them from two perspectives, i.e., the SE and agent perspectives. In addition, we discuss open challenges and future directions in this critical domain. The repository of this survey is at https://github.com/FudanSELab/Agent4SE-Paper-List."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1d07e5b6f978cf69c0186f3d5f434fa92d471e46",
+    "externalIds": {
+     "ArXiv": "2407.16741",
+     "DBLP": "conf/iclr/0001LSXTZPSLSTL25",
+     "CorpusId": 271404773
+    },
+    "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+    "venue": "International Conference on Learning Representations",
+    "year": 2024,
+    "citationCount": 1221,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.16741, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2144803999",
+      "name": "Xingyao Wang"
+     },
+     {
+      "authorId": "2313084397",
+      "name": "Boxuan Li"
+     },
+     {
+      "authorId": "41077032",
+      "name": "Yufan Song"
+     },
+     {
+      "authorId": "40027632",
+      "name": "Frank F. Xu"
+     },
+     {
+      "authorId": "47274259",
+      "name": "Xiangru Tang"
+     },
+     {
+      "authorId": "1722264111",
+      "name": "Ming-Chen Zhuge"
+     },
+     {
+      "authorId": "2152946868",
+      "name": "Jiayi Pan"
+     },
+     {
+      "authorId": "2290031618",
+      "name": "Yue-Qi Song"
+     },
+     {
+      "authorId": "2132475886",
+      "name": "Bo-Wen Li"
+     },
+     {
+      "authorId": "2312910329",
+      "name": "Jaskirat Singh"
+     },
+     {
+      "authorId": "2313308109",
+      "name": "Hoang H. Tran"
+     },
+     {
+      "authorId": "2313768177",
+      "name": "Fuqiang Li"
+     },
+     {
+      "authorId": "2313325218",
+      "name": "Ren Ma"
+     },
+     {
+      "authorId": "2312719297",
+      "name": "Mingzhang Zheng"
+     },
+     {
+      "authorId": "2226120351",
+      "name": "Bill Qian"
+     },
+     {
+      "authorId": "2308941736",
+      "name": "Yanjun Shao"
+     },
+     {
+      "authorId": "2037383772",
+      "name": "Niklas Muennighoff"
+     },
+     {
+      "authorId": "48378494",
+      "name": "Yi-Zhe Zhang"
+     },
+     {
+      "authorId": "2321578848",
+      "name": "Binyuan Hui"
+     },
+     {
+      "authorId": "2312866505",
+      "name": "Junyang Lin"
+     },
+     {
+      "authorId": "2312759262",
+      "name": "Robert Brennan"
+     },
+     {
+      "authorId": "2254026935",
+      "name": "Hao Peng"
+     },
+     {
+      "authorId": "2312388202",
+      "name": "H. Ji"
+     },
+     {
+      "authorId": "2285194103",
+      "name": "Graham Neubig"
+     }
+    ],
+    "abstract": "Software is one of the most powerful tools that we humans have at our disposal; it allows a skilled programmer to interact with the world in complex and profound ways. At the same time, thanks to improvements in large language models (LLMs), there has also been a rapid development in AI agents that interact with and affect change in their surrounding environments. In this paper, we introduce OpenHands (f.k.a. OpenDevin), a platform for the development of powerful and flexible AI agents that interact with the world in similar ways to those of a human developer: by writing code, interacting with a command line, and browsing the web. We describe how the platform allows for the implementation of new agents, safe interaction with sandboxed environments for code execution, coordination between multiple agents, and incorporation of evaluation benchmarks. Based on our currently incorporated benchmarks, we perform an evaluation of agents over 15 challenging tasks, including software engineering (e.g., SWE-BENCH) and web browsing (e.g., WEBARENA), among others. Released under the permissive MIT license, OpenHands is a community project spanning academia and industry with more than 2.1K contributions from over 188 contributors."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "c8b18682965ff9dccc0130dab3d679f78cefa617",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2406-00515",
+     "ArXiv": "2406.00515",
+     "DOI": "10.1145/3747588",
+     "CorpusId": 270214176
+    },
+    "title": "A Survey on Large Language Models for Code Generation",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2024,
+    "citationCount": 1241,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2406.00515",
+     "status": "GREEN",
+     "license": "other-oa",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.00515, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2294682530",
+      "name": "Juyong Jiang"
+     },
+     {
+      "authorId": "2463652409",
+      "name": "Fan Wang"
+     },
+     {
+      "authorId": "2305041631",
+      "name": "Jiasi Shen"
+     },
+     {
+      "authorId": "2144275606",
+      "name": "Sungju Kim"
+     },
+     {
+      "authorId": "2356937027",
+      "name": "Sunghun Kim"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) have garnered remarkable advancements across diverse code-related tasks, known as Code LLMs, particularly in code generation that generates source code with LLM from natural language descriptions. This burgeoning field has captured significant interest from both academic researchers and industry professionals due to its practical significance in software development, e.g., GitHub Copilot. Despite the active exploration of LLMs for a variety of code tasks, either from the perspective of Natural Language Processing (NLP) or Software Engineering (SE) or both, there is a noticeable absence of a comprehensive and up-to-date literature review dedicated to LLM for code generation. In this survey, we aim to bridge this gap by providing a systematic literature review that serves as a valuable reference for researchers investigating the cutting-edge progress in LLMs for code generation. We introduce a taxonomy to categorize and discuss the recent developments in LLMs for code generation, covering aspects such as data curation, latest advances, performance evaluation, ethical implications, environmental impact, and real-world applications. In addition, we present a historical overview of the evolution of LLMs for code generation and provide a quantitative and qualitative comparative analysis of experimental results of code LLMs, sourced from their original papers to ensure a fair comparison on the HumanEval, MBPP, and BigCodeBench benchmarks, across various levels of difficulty and types of programming tasks, to highlight the progressive enhancements in LLM capabilities for code generation. We identify critical challenges and promising opportunities regarding the gap between academia and practical development. Furthermore, we have established a dedicated resource GitHub page (https://github.com/juyongjiang/CodeLLMSurvey) to continuously document and disseminate the most recent advances in the field."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "78cb14d40492729c6ca90bf57622cfe6aa211b63",
+    "externalIds": {
+     "ArXiv": "2406.00215",
+     "DBLP": "journals/tosem/WuF25",
+     "DOI": "10.1145/3715109",
+     "CorpusId": 270214191
+    },
+    "title": "HumanEvalComm: Benchmarking the Communication Competence of Code Generation for LLMs and LLM Agents",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2024,
+    "citationCount": 40,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2406.00215",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.00215, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2304517862",
+      "name": "J. Wu"
+     },
+     {
+      "authorId": "2304472005",
+      "name": "Fatemeh H. Fard"
+     }
+    ],
+    "abstract": "Large language models (LLMs) have significantly improved their ability to perform tasks in the field of code generation. However, there is still a gap between LLMs being capable coders and being top-tier software engineers. The most recent trend is using LLM-based agents to iterate the code generation process. Based on the observation that top-level software engineers often ask clarifying questions to reduce Ambiguity in both requirements and coding solutions, we argue that the same should be applied to LLMs for code generation tasks. For this purpose, we define the communication skills of LLMs as “being able to ask clarifying questions when the description of the code generation problem has issues.” In this study, we restrict these issues to three matters from the software requirement engineering field: inconsistent requirements, ambiguous requirements, and incomplete requirements. By asking probing questions about the requirements of problem descriptions before generating the final code, the challenges of programming with LLMs such as unclear intent specification may be alleviated, resulting to a correct code in the initial iterations. In this work, we conducted an empirical study on the benchmark and analysis of the communication skills of LLMs for code generation. We created a new benchmark, HumanEvalComm, by modifying problem descriptions according to three issues mentioned above, Inconsistency, Ambiguity, and Incompleteness. We then experimented on HumanEvalComm with different Code LLMs, and a new LLM agent approach, Code Clarification and Generation Agent (Okanagan), to identify and ask questions in ambiguous parts from code and descriptions for further refining the generated code. In the evaluation, we introduced an LLM-based evaluator and created Communication Rate and Good Question Rate as the evaluation metrics to represent the ratio of questions asked and questions with good quality in responses. We found that more than 60% of responses from Code LLMs still generate code rather than ask questions when the problem descriptions are manually modified according to different clarification categories. The Pass@1 and Test Pass Rate of most Code LLMs drop by 35% — 52% and by 17% — 35%, respectively, with statistical significance in each category for over 75% numbers. Okanagan, as an LLM agent approach that uses LLM such as ChatGPT 3.5, effectively increases the Communication Rate and Good Question Rate by an absolute 58% and 38%, respectively. Thus, Okanagan boosts Pass@1 and Test Pass Rate by an absolute 8% and 7%, respectively, when the problem descriptions are modified based on given clarification categories. This result indicates the potential for achieving more effective communication capability using LLM agent. Our benchmark and full code are publicly available at https://github.com/jie-jw-wu/human-eval-comm."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "1c3c531fc0fbe79f97f367ed3648de8467caeeaa",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2405-15793",
+     "ArXiv": "2405.15793",
+     "DOI": "10.48550/arXiv.2405.15793",
+     "CorpusId": 270063685
+    },
+    "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+    "venue": "Neural Information Processing Systems",
+    "year": 2024,
+    "citationCount": 2195,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.15793, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "71565033",
+      "name": "Kilian Adriano Lieret"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     }
+    ],
+    "abstract": "Language model (LM) agents are increasingly being used to automate complicated tasks in digital environments. Just as humans benefit from powerful software applications, such as integrated development environments, for complex tasks like software engineering, we posit that LM agents represent a new category of end users with their own needs and abilities, and would benefit from specially-built interfaces to the software they use. We investigate how interface design affects the performance of language model agents. As a result of this exploration, we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent's custom agent-computer interface (ACI) significantly enhances an agent's ability to create and edit code files, navigate entire repositories, and execute tests and other programs. We evaluate SWE-agent on SWE-bench and HumanEvalFix, achieving state-of-the-art performance on both with a pass@1 rate of 12.5% and 87.7%, respectively, far exceeding the previous state-of-the-art achieved with non-interactive LMs. Finally, we provide insight on how the design of the ACI can impact agents' behavior and performance."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "ed7fddff0bc8a0388446f0c1c1b65a8e1c346056",
+    "externalIds": {
+     "DBLP": "journals/tse/FakhouryNSCL24",
+     "ArXiv": "2404.10100",
+     "DOI": "10.1109/TSE.2024.3428972",
+     "CorpusId": 269157500
+    },
+    "title": "LLM-Based Test-Driven Interactive Code Generation: User Study and Empirical Evaluation",
+    "venue": "IEEE Transactions on Software Engineering",
+    "year": 2024,
+    "citationCount": 169,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2404.10100",
+     "status": "GREEN",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.10100, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2253466024",
+      "name": "Sarah Fakhoury"
+     },
+     {
+      "authorId": "1564577701",
+      "name": "Aaditya Naik"
+     },
+     {
+      "authorId": "1486406550",
+      "name": "Georgios Sakkas"
+     },
+     {
+      "authorId": "2253471013",
+      "name": "Saikat Chakraborty"
+     },
+     {
+      "authorId": "145474353",
+      "name": "Shuvendu K. Lahiri"
+     }
+    ],
+    "abstract": "Large language models (LLMs) have shown great potential in automating significant aspects of coding by producing natural code from informal natural language (NL) intent. However, given NL is informal, it does not lend easily to checking that the generated code correctly satisfies the user intent. In this paper, we propose a novel interactive workflow TiCoder for guided intent clarification (i.e., partial formalization) through tests to support the generation of more accurate code suggestions. Through a mixed methods user study with 15 programmers, we present an empirical evaluation of the effectiveness of the workflow to improve code generation accuracy. We find that participants using the proposed workflow are significantly more likely to correctly evaluate AI generated code, and report significantly less task-induced cognitive load. Furthermore, we test the potential of the workflow at scale with four different state-of-the-art LLMs on two python datasets, using an idealized proxy for a user feedback. We observe an average absolute improvement of 45.97% in the pass@1 code generation accuracy for both datasets and across all LLMs within 5 user interactions, in addition to the automatic generation of accompanying unit tests."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "94a5f96308729e31c1ffbc0f0618db87795092fe",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2310-06770",
+     "ArXiv": "2310.06770",
+     "DOI": "10.48550/arXiv.2310.06770",
+     "CorpusId": 263829697
+    },
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 4407,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2310.06770",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.06770, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2155269683",
+      "name": "Carlos E. Jimenez"
+     },
+     {
+      "authorId": "2109727379",
+      "name": "John Yang"
+     },
+     {
+      "authorId": "2127066887",
+      "name": "Alexander Wettig"
+     },
+     {
+      "authorId": "2256984659",
+      "name": "Shun-Yu Yao"
+     },
+     {
+      "authorId": "40428350",
+      "name": "Ke-Xin Pei"
+     },
+     {
+      "authorId": "40170001",
+      "name": "Ofir Press"
+     },
+     {
+      "authorId": "2135381714",
+      "name": "Karthik R. Narasimhan"
+     }
+    ],
+    "abstract": "Language models have outpaced our ability to evaluate them effectively, but for their future development it is essential to study the frontier of their capabilities. We find real-world software engineering to be a rich, sustainable, and challenging testbed for evaluating the next generation of language models. To this end, we introduce SWE-bench, an evaluation framework consisting of $2,294$ software engineering problems drawn from real GitHub issues and corresponding pull requests across $12$ popular Python repositories. Given a codebase along with a description of an issue to be resolved, a language model is tasked with editing the codebase to address the issue. Resolving issues in SWE-bench frequently requires understanding and coordinating changes across multiple functions, classes, and even files simultaneously, calling for models to interact with execution environments, process extremely long contexts and perform complex reasoning that goes far beyond traditional code generation tasks. Our evaluations show that both state-of-the-art proprietary models and our fine-tuned model SWE-Llama can resolve only the simplest issues. The best-performing model, Claude 2, is able to solve a mere $1.96$% of the issues. Advances on SWE-bench represent steps towards LMs that are more practical, intelligent, and autonomous."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "f97413a497d47c739d41d237917e6566154647b4",
+    "externalIds": {
+     "ArXiv": "2306.03091",
+     "DBLP": "conf/iclr/0003XM24",
+     "DOI": "10.48550/arXiv.2306.03091",
+     "CorpusId": 259075246
+    },
+    "title": "RepoBench: Benchmarking Repository-Level Code Auto-Completion Systems",
+    "venue": "International Conference on Learning Representations",
+    "year": 2023,
+    "citationCount": 471,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/2306.03091",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2306.03091, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2115347044",
+      "name": "Tianyang Liu"
+     },
+     {
+      "authorId": "66247317",
+      "name": "Can-Wen Xu"
+     },
+     {
+      "authorId": "35660011",
+      "name": "Julian McAuley"
+     }
+    ],
+    "abstract": "Large Language Models (LLMs) have greatly advanced code auto-completion systems, with a potential for substantial productivity enhancements for developers. However, current benchmarks mainly focus on single-file tasks, leaving an assessment gap for more complex, real-world, multi-file programming scenarios. To fill this gap, we introduce RepoBench, a new benchmark specifically designed for evaluating repository-level code auto-completion systems. RepoBench supports both Python and Java and consists of three interconnected evaluation tasks: RepoBench-R (Retrieval), RepoBench-C (Code Completion), and RepoBench-P (Pipeline). Each task respectively measures the system's ability to retrieve the most relevant code snippets from other files as cross-file context, predict the next line of code with cross-file and in-file context, and handle complex tasks that require a combination of both retrieval and next-line prediction. RepoBench aims to facilitate a more complete comparison of performance and encouraging continuous improvement in auto-completion systems. RepoBench is publicly available at https://github.com/Leolty/repobench."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "b5ddfea0af89eec6678d4b191c4eee48eee8ae30",
+    "externalIds": {
+     "DBLP": "conf/acl/LiMMG23",
+     "ArXiv": "2212.09885",
+     "ACL": "2023.acl-long.799",
+     "DOI": "10.18653/v1/2023.acl-long.799",
+     "CorpusId": 258947839
+    },
+    "title": "Python Code Generation by Asking Clarification Questions",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2022,
+    "citationCount": 27,
+    "openAccessPdf": {
+     "url": "https://aclanthology.org/2023.acl-long.799.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2212.09885, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1993902967",
+      "name": "Haau-Sing Li"
+     },
+     {
+      "authorId": "2568628",
+      "name": "Mohsen Mesgar"
+     },
+     {
+      "authorId": "1400227478",
+      "name": "André F. T. Martins"
+     },
+     {
+      "authorId": "1730400",
+      "name": "Iryna Gurevych"
+     }
+    ],
+    "abstract": "Code generation from text requires understanding the user’s intent from a natural languagedescription and generating an executable code snippet that satisfies this intent. While recent pretrained language models demonstrate remarkable performance for this task, these models fail when the given natural language description is under-specified. In this work, we introduce a novel and more realistic setup for this task. We hypothesize that the under-specification of a natural language description can be resolved by asking clarification questions. Therefore, we collect and introduce a new dataset named CodeClarQA containing pairs of natural language descriptions and code with created synthetic clarification questions and answers. The empirical results of our evaluation of pretrained language model performance on code generation show that clarifications result in more precisely generated code, as shown by the substantial improvement of model performance in all evaluation metrics. Alongside this, our task and dataset introduce new challenges to the community, including when and what clarification questions should be asked. Our code and dataset are available on GitHub."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "a38e0f993e4805ba8a9beae4c275c91ffcec01df",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2108-07732",
+     "ArXiv": "2108.07732",
+     "CorpusId": 237142385
+    },
+    "title": "Program Synthesis with Large Language Models",
+    "venue": "arXiv.org",
+    "year": 2021,
+    "citationCount": 4832,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2108.07732, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2058365883",
+      "name": "Jacob Austin"
+     },
+     {
+      "authorId": "2624088",
+      "name": "A. Odena"
+     },
+     {
+      "authorId": "51150953",
+      "name": "Maxwell Nye"
+     },
+     {
+      "authorId": "40377863",
+      "name": "Maarten Bosma"
+     },
+     {
+      "authorId": "47407464",
+      "name": "H. Michalewski"
+     },
+     {
+      "authorId": "35363891",
+      "name": "David Dohan"
+     },
+     {
+      "authorId": "122064392",
+      "name": "Ellen Jiang"
+     },
+     {
+      "authorId": "145941081",
+      "name": "C. Cai"
+     },
+     {
+      "authorId": "2053829286",
+      "name": "Michael Terry"
+     },
+     {
+      "authorId": "1397917613",
+      "name": "Quoc V. Le"
+     },
+     {
+      "authorId": "152549864",
+      "name": "Charles Sutton"
+     }
+    ],
+    "abstract": "This paper explores the limits of the current generation of large language models for program synthesis in general purpose programming languages. We evaluate a collection of such models (with between 244M and 137B parameters) on two new benchmarks, MBPP and MathQA-Python, in both the few-shot and fine-tuning regimes. Our benchmarks are designed to measure the ability of these models to synthesize short Python programs from natural language descriptions. The Mostly Basic Programming Problems (MBPP) dataset contains 974 programming tasks, designed to be solvable by entry-level programmers. The MathQA-Python dataset, a Python version of the MathQA benchmark, contains 23914 problems that evaluate the ability of the models to synthesize code from more complex text. On both datasets, we find that synthesis performance scales log-linearly with model size. Our largest models, even without finetuning on a code dataset, can synthesize solutions to 59.6 percent of the problems from MBPP using few-shot learning with a well-designed prompt. Fine-tuning on a held-out portion of the dataset improves performance by about 10 percentage points across most model sizes. On the MathQA-Python dataset, the largest fine-tuned model achieves 83.8 percent accuracy. Going further, we study the model's ability to engage in dialog about code, incorporating human feedback to improve its solutions. We find that natural language feedback from a human halves the error rate compared to the model's initial prediction. Additionally, we conduct an error analysis to shed light on where these models fall short and what types of programs are most difficult to generate. Finally, we explore the semantic grounding of these models by fine-tuning them to predict the results of program execution. We find that even our best models are generally unable to predict the output of a program given a specific input."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "acbdbf49f9bc3f151b93d9ca9a06009f4f6eb269",
+    "externalIds": {
+     "ArXiv": "2107.03374",
+     "DBLP": "journals/corr/abs-2107-03374",
+     "CorpusId": 235755472
+    },
+    "title": "Evaluating Large Language Models Trained on Code",
+    "venue": "arXiv.org",
+    "year": 2021,
+    "citationCount": 12206,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2107.03374, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2108828435",
+      "name": "Mark Chen"
+     },
+     {
+      "authorId": "2065005836",
+      "name": "Jerry Tworek"
+     },
+     {
+      "authorId": "35450887",
+      "name": "Heewoo Jun"
+     },
+     {
+      "authorId": "153930486",
+      "name": "Qiming Yuan"
+     },
+     {
+      "authorId": "1463773776",
+      "name": "Henrique Pondé de Oliveira Pinto"
+     },
+     {
+      "authorId": "2053807409",
+      "name": "J. Kaplan"
+     },
+     {
+      "authorId": "144632352",
+      "name": "Harrison Edwards"
+     },
+     {
+      "authorId": "2311887305",
+      "name": "Yuri Burda"
+     },
+     {
+      "authorId": "2117706920",
+      "name": "Nicholas Joseph"
+     },
+     {
+      "authorId": "2065151121",
+      "name": "Greg Brockman"
+     },
+     {
+      "authorId": "2064770039",
+      "name": "Alex Ray"
+     },
+     {
+      "authorId": "41158993",
+      "name": "Raul Puri"
+     },
+     {
+      "authorId": "2064404342",
+      "name": "G. Krueger"
+     },
+     {
+      "authorId": "2136008481",
+      "name": "Michael Petrov"
+     },
+     {
+      "authorId": "2103414",
+      "name": "H. Khlaaf"
+     },
+     {
+      "authorId": "144864359",
+      "name": "G. Sastry"
+     },
+     {
+      "authorId": "2051714782",
+      "name": "Pamela Mishkin"
+     },
+     {
+      "authorId": "1466431052",
+      "name": "Brooke Chan"
+     },
+     {
+      "authorId": "145565184",
+      "name": "Scott Gray"
+     },
+     {
+      "authorId": "39849748",
+      "name": "Nick Ryder"
+     },
+     {
+      "authorId": "2068123790",
+      "name": "Mikhail Pavlov"
+     },
+     {
+      "authorId": "146162186",
+      "name": "Alethea Power"
+     },
+     {
+      "authorId": "40527594",
+      "name": "Lukasz Kaiser"
+     },
+     {
+      "authorId": "2275251620",
+      "name": "Mo Bavarian"
+     },
+     {
+      "authorId": "2059411355",
+      "name": "Clemens Winter"
+     },
+     {
+      "authorId": "2275252092",
+      "name": "P. Tillet"
+     },
+     {
+      "authorId": "9927844",
+      "name": "F. Such"
+     },
+     {
+      "authorId": "80876468",
+      "name": "D. Cummings"
+     },
+     {
+      "authorId": "3407285",
+      "name": "Matthias Plappert"
+     },
+     {
+      "authorId": "2117714459",
+      "name": "Fotios Chantzis"
+     },
+     {
+      "authorId": "2057742918",
+      "name": "Elizabeth Barnes"
+     },
+     {
+      "authorId": "1404060687",
+      "name": "A. Herbert-Voss"
+     },
+     {
+      "authorId": "39121861",
+      "name": "W. H. Guss"
+     },
+     {
+      "authorId": "38967461",
+      "name": "Alex Nichol"
+     },
+     {
+      "authorId": "34800652",
+      "name": "A. Paino"
+     },
+     {
+      "authorId": "145950540",
+      "name": "N. Tezak"
+     },
+     {
+      "authorId": "2275750817",
+      "name": "Jie Tang"
+     },
+     {
+      "authorId": "2256699302",
+      "name": "Igor Babuschkin"
+     },
+     {
+      "authorId": "2054519183",
+      "name": "S. Balaji"
+     },
+     {
+      "authorId": "150298413",
+      "name": "Shantanu Jain"
+     },
+     {
+      "authorId": "2331855884",
+      "name": "William Saunders"
+     },
+     {
+      "authorId": "144239765",
+      "name": "Christopher Hesse"
+     },
+     {
+      "authorId": "153480842",
+      "name": "A. Carr"
+     },
+     {
+      "authorId": "2990741",
+      "name": "Jan Leike"
+     },
+     {
+      "authorId": "3381809",
+      "name": "Joshua Achiam"
+     },
+     {
+      "authorId": "40055795",
+      "name": "Vedant Misra"
+     },
+     {
+      "authorId": "1404556973",
+      "name": "Evan Morikawa"
+     },
+     {
+      "authorId": "38909097",
+      "name": "A. Radford"
+     },
+     {
+      "authorId": "3555117",
+      "name": "M. Knight"
+     },
+     {
+      "authorId": "35167962",
+      "name": "Miles Brundage"
+     },
+     {
+      "authorId": "2117715631",
+      "name": "M. Murati"
+     },
+     {
+      "authorId": "2059169400",
+      "name": "Katie Mayer"
+     },
+     {
+      "authorId": "2930640",
+      "name": "Peter Welinder"
+     },
+     {
+      "authorId": "39593364",
+      "name": "Bob McGrew"
+     },
+     {
+      "authorId": "2698777",
+      "name": "D. Amodei"
+     },
+     {
+      "authorId": "52238703",
+      "name": "Sam McCandlish"
+     },
+     {
+      "authorId": "1701686",
+      "name": "I. Sutskever"
+     },
+     {
+      "authorId": "2563432",
+      "name": "W. Zaremba"
+     }
+    ],
+    "abstract": "We introduce Codex, a GPT language model fine-tuned on publicly available code from GitHub, and study its Python code-writing capabilities. A distinct production version of Codex powers GitHub Copilot. On HumanEval, a new evaluation set we release to measure functional correctness for synthesizing programs from docstrings, our model solves 28.8% of the problems, while GPT-3 solves 0% and GPT-J solves 11.4%. Furthermore, we find that repeated sampling from the model is a surprisingly effective strategy for producing working solutions to difficult prompts. Using this method, we solve 70.2% of our problems with 100 samples per problem. Careful investigation of our model reveals its limitations, including difficulty with docstrings describing long chains of operations and with binding operations to variables. Finally, we discuss the potential broader impacts of deploying powerful code generation technologies, covering safety, security, and economics."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": "4aa95dc3682d664b333a868ce350d1567abc47cd",
+    "externalIds": {
+     "DOI": "10.1017/s0305741000011243",
+     "CorpusId": 210923373,
+     "PubMed": "31983695"
+    },
+    "title": "Contributors",
+    "venue": "The China Quarterly",
+    "year": 1966,
+    "citationCount": 2712,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1017/s0305741000011243?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1017/s0305741000011243, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2456592790",
+      "name": "J. F. Kennedy"
+     },
+     {
+      "authorId": "2478964798",
+      "name": "Jennifer Ma"
+     },
+     {
+      "authorId": "2488464193",
+      "name": "Michael S. Mcpherson"
+     }
+    ],
+    "abstract": "Younus Y. Mirza (Ph.D., Georgetown Univer­ sity) is a Visiting Researcher at Georgetown University and the Founding Director of Global Virtual Learning at Shenandoah University. His current research focuses on the relation­ ship between the Bible and the Qur’an and the shared stories between them. He is a co­author (with John Kaltner) of The Bible and the Qur’an: Biblical Figures in the Islamic Tradition (T&T Clark, 2018). He regularly teaches classes on the Qur’an, Biblical and Qur’anic Prophets, Marriage and Sexuality in Islam, and Islam and Other Religions."
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "Do not modify the repository’s functional code. The only files you may add or change are the test data",
+    "venue": ",",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“Claude opus 4.8,”",
+    "venue": "www.anthropic.com/news claude-opus-4-8",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“Gemini 3.1 pro - model card,”",
+    "venue": "deepmind. google/models/model-cards/gemini-3-1-pro/,",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "“claude-agent-sdk-python,”",
+    "venue": "github.com/anthropics/ claude-agent-sdk-python",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  },
+  {
+   "citedPaper": {
+    "paperId": null,
+    "externalIds": null,
+    "title": "bash rcb_tests/test.sh must support --cases-dir <subdir> (default test_cases ). For every case it writes the raw stdout to rcb_tests/stdout/<cases-dir>/ { stem } @ { idx:03d } .txt",
+    "venue": "case",
+    "year": null,
+    "citationCount": null,
+    "openAccessPdf": null,
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

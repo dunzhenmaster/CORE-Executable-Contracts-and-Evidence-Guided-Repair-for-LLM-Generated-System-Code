@@ -1,0 +1,20 @@
+=================================================================
+==3031301==AddressSanitizer CHECK failed: ../../../../src/libsanitizer/asan/asan_descriptions.cpp:80 "((0 && "Address is not in memory and not in shadow?")) != (0)" (0x0, 0x0)
+    #0 0x7fdc3f6bd9a8 in AsanCheckFailed ../../../../src/libsanitizer/asan/asan_rtl.cpp:74
+    #1 0x7fdc3f6de32e in __sanitizer::CheckFailed(char const*, int, char const*, unsigned long long, unsigned long long) ../../../../src/libsanitizer/sanitizer_common/sanitizer_termination.cpp:78
+    #2 0x7fdc3f62da77 in GetShadowKind ../../../../src/libsanitizer/asan/asan_descriptions.cpp:80
+    #3 0x7fdc3f62da77 in __asan::GetShadowAddressInformation(unsigned long, __asan::ShadowAddressDescription*) ../../../../src/libsanitizer/asan/asan_descriptions.cpp:96
+    #4 0x7fdc3f62da77 in __asan::GetShadowAddressInformation(unsigned long, __asan::ShadowAddressDescription*) ../../../../src/libsanitizer/asan/asan_descriptions.cpp:93
+    #5 0x7fdc3f62f296 in __asan::AddressDescription::AddressDescription(unsigned long, unsigned long, bool) ../../../../src/libsanitizer/asan/asan_descriptions.cpp:441
+    #6 0x7fdc3f6bca1e in __asan::AddressDescription::AddressDescription(unsigned long, bool) ../../../../src/libsanitizer/asan/asan_descriptions.h:207
+    #7 0x7fdc3f6bca1e in __asan::ErrorStringFunctionSizeOverflow::ErrorStringFunctionSizeOverflow(unsigned int, __sanitizer::BufferedStackTrace*, unsigned long, unsigned long) ../../../../src/libsanitizer/asan/asan_errors.h:310
+    #8 0x7fdc3f6bca1e in __asan::ReportStringFunctionSizeOverflow(unsigned long, unsigned long, __sanitizer::BufferedStackTrace*) ../../../../src/libsanitizer/asan/asan_report.cpp:342
+    #9 0x7fdc3f63a42e in __interceptor_memcpy ../../../../src/libsanitizer/sanitizer_common/sanitizer_common_interceptors.inc:827
+    #10 0x55f23a773371 in memcpy /usr/include/x86_64-linux-gnu/bits/string_fortified.h:29
+    #11 0x55f23a773371 in sys_call /root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_mm_r01/units/minimax-m3.1-flash/T3/baseline/replicate-04/attempt-01/syscall.c:95
+    #12 0x55f23a771c5c in test_pointer_validation /root/vibe coding生成os类代码 运行时错误 诊断与修复/own_case_syscall/harness/test_hidden.c:128
+    #13 0x55f23a772c14 in main /root/vibe coding生成os类代码 运行时错误 诊断与修复/own_case_syscall/harness/test_hidden.c:389
+    #14 0x7fdc3ea29d8f in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #15 0x7fdc3ea29e3f in __libc_start_main_impl ../csu/libc-start.c:392
+    #16 0x55f23a7703a4 in _start (/tmp/ce_a_T3_baseline_4_attempt-01+0x63a4)
+

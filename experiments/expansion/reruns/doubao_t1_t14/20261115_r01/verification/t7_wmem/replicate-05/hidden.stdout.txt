@@ -1,0 +1,7 @@
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[FAIL] mailbox_lifecycle_and_errors: the consumed slot is still marked ready in memory
+[FAIL] publication_is_ordered_under_reordering: the ready flag never became visible to the other cores
+[FAIL] recv_frees_the_slot_for_every_core: wm_recv did not take the message
+[FAIL] randomized_litmus_invariants: wm_recv did not free the slot for the other cores
+4 HIDDEN TEST(S) FAILED

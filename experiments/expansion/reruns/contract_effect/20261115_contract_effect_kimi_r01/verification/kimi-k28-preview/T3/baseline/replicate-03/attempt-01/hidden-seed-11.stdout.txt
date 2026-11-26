@@ -1,0 +1,7 @@
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[FAIL] capacity_and_errors: PUSH beyond the capacity did not report -SYS_ENOSPC
+[FAIL] privilege: the capacity changed although SYS_LIMIT was refused (expected the default 128)
+[FAIL] randomized_invariants: PUSH deviated from the contract model
+3 HIDDEN TEST(S) FAILED

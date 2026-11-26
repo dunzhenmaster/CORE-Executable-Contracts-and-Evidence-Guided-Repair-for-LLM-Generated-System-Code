@@ -1,0 +1,7 @@
+[PASS] basic_paths
+[PASS] pointer_validation
+[PASS] abi_width
+[PASS] capacity_and_errors
+[FAIL] privilege: SYS_LIMIT shrank the capacity below the staged size
+[FAIL] randomized_invariants: POP content deviates from the shadow model
+2 HIDDEN TEST(S) FAILED

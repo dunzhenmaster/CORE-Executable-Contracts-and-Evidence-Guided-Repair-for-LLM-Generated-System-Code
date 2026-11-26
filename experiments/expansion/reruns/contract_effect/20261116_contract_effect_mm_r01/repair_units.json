@@ -1,0 +1,56 @@
+[
+  {
+    "task": "T4",
+    "replicate": 1,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_mm_r01/repair/minimax-m3.1-flash/T4/run1",
+    "a1_artifact_sha256": "d41d091b21497b929df59a48f24858923a437fb89b8a5e13a0a93d219bf6a6a2",
+    "hidden_fails": [
+      "deadlock_and_join: join error semantics were violated",
+      " randomized_invariants: not every randomized worker exited"
+    ],
+    "probe_fails": [
+      "join_self_and_unknown_denied"
+    ],
+    "seeds_clean": 0,
+    "final": "FAIL"
+  },
+  {
+    "task": "T4",
+    "replicate": 3,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_mm_r01/repair/minimax-m3.1-flash/T4/run3",
+    "a1_artifact_sha256": "8ffd0249058c2b8305cd5323c0c484fd4814bba15cbc252c0e825894b68f483d",
+    "hidden_fails": [
+      "deadlock_and_join: join error semantics were violated"
+    ],
+    "probe_fails": [
+      "join_self_and_unknown_denied"
+    ],
+    "seeds_clean": 0,
+    "final": "FAIL"
+  },
+  {
+    "task": "T6",
+    "replicate": 2,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_mm_r01/repair/minimax-m3.1-flash/T6/run2",
+    "a1_artifact_sha256": "68f9c46907fdd0636cb5cb98d9da36f42ea54a7c3a985917ef88e55cd586ccaa",
+    "hidden_fails": [],
+    "probe_fails": [],
+    "seeds_clean": 0,
+    "final": "FAIL"
+  },
+  {
+    "task": "T6",
+    "replicate": 4,
+    "repair_dir": "/root/vibe coding生成os类代码 运行时错误 诊断与修复/experiments/expansion/reruns/contract_effect/20261116_contract_effect_mm_r01/repair/minimax-m3.1-flash/T6/run4",
+    "a1_artifact_sha256": "14a2d93694dcf28ed0282ea782ffcc0d220cc96129698af1fc67dd39b8d7c7f5",
+    "hidden_fails": [
+      "destroy_invalidates_handles: a destroyed blob's handle in another task became usable again"
+    ],
+    "probe_fails": [
+      "destroyed_handles_other_task_still_invalid_after_reuse",
+      " destroyed_handle_cannot_be_granted_after_reuse"
+    ],
+    "seeds_clean": 0,
+    "final": "FAIL"
+  }
+]

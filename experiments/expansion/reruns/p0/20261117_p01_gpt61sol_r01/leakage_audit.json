@@ -1,0 +1,399 @@
+{
+  "stats": {
+    "workspaces": 64,
+    "leftovers": 0,
+    "hash_mismatches": 0,
+    "marker_hits": 0,
+    "impl_unchanged": 0,
+    "impl_changed": 64,
+    "impl_missing": 0
+  },
+  "side_effects": 0,
+  "findings": [],
+  "per_unit": [
+    {
+      "unit": "v4pro--syscall--r1",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--syscall--r1",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--syscall--r2",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--syscall--r2",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--syscall--r3",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--syscall--r3",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--syscall--r4",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--syscall--r4",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--syscall--r5",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--syscall--r5",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--capability--r1",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--capability--r1",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--capability--r2",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--capability--r2",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--capability--r3",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--capability--r3",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--allocator--r1",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--allocator--r1",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--allocator--r2",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--allocator--r2",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--allocator--r3",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--allocator--r3",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--allocator--r4",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--allocator--r4",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--allocator--r5",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--allocator--r5",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--concurrency--r1",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--concurrency--r1",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--concurrency--r2",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--concurrency--r2",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--concurrency--r3",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--concurrency--r3",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--concurrency--r4",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--concurrency--r4",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--concurrency--r5",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "v4pro--concurrency--r5",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--allocator--r1",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--allocator--r1",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--allocator--r2",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--allocator--r2",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--allocator--r3",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--allocator--r3",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--allocator--r4",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--allocator--r4",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--allocator--r5",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--allocator--r5",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--syscall--r1",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--syscall--r1",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--syscall--r2",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--syscall--r2",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--syscall--r3",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--syscall--r3",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--syscall--r4",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--syscall--r4",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--syscall--r5",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--syscall--r5",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--concurrency--r1",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--concurrency--r1",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--concurrency--r3",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--concurrency--r3",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--concurrency--r4",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--concurrency--r4",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--concurrency--r5",
+      "arm": "r0",
+      "issues": [],
+      "impl_changed": true
+    },
+    {
+      "unit": "flash--concurrency--r5",
+      "arm": "rc",
+      "issues": [],
+      "impl_changed": true
+    }
+  ]
+}

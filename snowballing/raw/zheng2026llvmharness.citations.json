@@ -1,0 +1,148 @@
+{
+ "offset": 0,
+ "data": [
+  {
+   "citingPaper": {
+    "paperId": "f7d0fd9352d70f3049636047decbb04f7f1cdc71",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-03766",
+     "ArXiv": "2607.03766",
+     "DOI": "10.48550/arXiv.2607.03766",
+     "CorpusId": 289934754
+    },
+    "title": "Semantic-aware and Self-improving Program Reduction via Agentic Large Language Models",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.03766, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2333309417",
+      "name": "Xin-Tong Zhou"
+     },
+     {
+      "authorId": "2482776661",
+      "name": "Hong-Xu Xu"
+     },
+     {
+      "authorId": "2242938508",
+      "name": "Chun-Feng Liao"
+     },
+     {
+      "authorId": "2112424202",
+      "name": "Pu-Zhuo Liu"
+     },
+     {
+      "authorId": "2268796736",
+      "name": "Yong-Qiang Tian"
+     },
+     {
+      "authorId": "2258351748",
+      "name": "Cheng-Nian Sun"
+     }
+    ],
+    "abstract": "Reducing bug-triggering programs to their minimal essential form is a fundamental task in debugging language processors such as compilers and interpreters. Existing reduction techniques are limited by their reliance on predefined, syntax-driven transformations that lack semantic understanding of the target program, and by their inability to learn from past reduction experiences. We present a new approach that recasts program reduction as an autonomous reasoning task powered by agentic Large Language Models (LLMs). Instead of applying fixed transformation rules, our method enables an LLM to analyze program semantics, formulate reduction hypotheses, and iteratively refine its approach based on execution outcomes. Successful reduction experiences are further distilled into reusable strategies, allowing the system to continuously improve over time. We realize this approach in PROJ, a framework built around two collaborative components: a reducer agent that performs semantic-aware, case-specific program reduction, and a reflector agent that extracts and accumulates transferable reduction knowledge. Extensive experiments on 90 benchmarks spanning three programming languages show that PROJ consistently produces smaller reduced programs than all existing state-of-the-art reducers while maintaining high efficiency."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "990c15379093f56fe0d97f45655b71f0bb5cc007",
+    "externalIds": {
+     "ArXiv": "2607.02370",
+     "DBLP": "journals/corr/abs-2607-02370",
+     "DOI": "10.48550/arXiv.2607.02370",
+     "CorpusId": 289749512
+    },
+    "title": "Understanding Agent-Based Patching of Compiler Missed Optimizations",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.02370, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2293312291",
+      "name": "Batu Guan"
+     },
+     {
+      "authorId": "2446076284",
+      "name": "Zirui Wang"
+     },
+     {
+      "authorId": "2190391868",
+      "name": "Shao-Hua Li"
+     }
+    ],
+    "abstract": "Compiler missed optimizations refer to cases in which compilers failed to optimize certain code. It takes many compiler developers'efforts to implement or patch such missed optimizations. In this paper, we present a systematic study of how well agents patch compiler missed optimizations. We identify a significant challenge that patching a missed optimization requires more than just fixing the reported case, and instead requires generalizing to similar cases. We construct a benchmark of real-world LLVM missed optimization issues and compare agent-generated patches with patches from developers in terms of optimization scope. Our results show that coding agents often optimize the given examples, but many generated patches either cover only part of the developer-intended scope or partially overlap with it; in some cases, they further generalize beyond the reference patch. We further introduce historical-knowledge augmentation techniques that leverage prior LLVM optimization pull requests through retrieval and distillation, showing that they improve developer-aligned generalization and yield practical benefits when applied to real-world IR."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "a6e8bfe6edfd4aad2636b144fbe61fbbc6c9c199",
+    "externalIds": {
+     "DBLP": "journals/corr/abs-2607-02684",
+     "ArXiv": "2607.02684",
+     "DOI": "10.48550/arXiv.2607.02684",
+     "CorpusId": 289923220
+    },
+    "title": "Can Coding Agents Implement Missed Compiler Optimizations? Evaluating LLM Agents on LLVM Peephole Optimizations",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.02684, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2482776661",
+      "name": "Hong-Xu Xu"
+     },
+     {
+      "authorId": "2242938508",
+      "name": "Chun-Feng Liao"
+     },
+     {
+      "authorId": "2333309417",
+      "name": "Xin-Tong Zhou"
+     },
+     {
+      "authorId": "2258351748",
+      "name": "Cheng-Nian Sun"
+     }
+    ],
+    "abstract": "Coding agents built on large language models are now capable of patching sizable real-world codebases, yet whether they can develop compiler optimizations remains an open question. To study this question, we introduce PeepholeBench, an evaluation framework whose tasks are constructed from real-world missed peephole optimizations reported against LLVM's InstCombine pass. Since missed peephole optimizations are typically fixed with small, localized patches, they offer a well-scoped but demanding testbed for coding agents: a correct fix demands rigorous reasoning about program semantics along with familiarity with optimizer-specific conventions. PeepholeBench derives its tasks from 21 resolved LLVM issues and 19 merged pull requests (PRs), supplies agents with only the issue context that existed before each fix, and assesses the resulting patches for both correctness and profitability. With PeepholeBench, we benchmark state-of-the-art coding agents on fixing missed peephole optimizations in LLVM's InstCombine pass, measuring their patches against the corresponding human-written fixes. We observe a tension between correctness and profitability, and no agent matches human developers on both dimensions at once. The dominant failure modes are overly narrow transformations and misuse of LLVM-specific mechanisms, errors that existing test suites rarely expose. Together, these results establish PeepholeBench as a realistic and challenging benchmark for coding agents, and suggest future directions for building agents that can more dependably assist compiler optimization development."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "96f6db049cb962b61872bfebb079e119a7ececfc",
+    "externalIds": {
+     "CorpusId": 289494228
+    },
+    "title": "Reasoning Is More Than the Model: Harness-Aware Evaluation of Agents on Verifiable Reasoning Tasks",
+    "venue": "",
+    "year": null,
+    "citationCount": 1,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [],
+    "abstract": null
+   }
+  }
+ ]
+}

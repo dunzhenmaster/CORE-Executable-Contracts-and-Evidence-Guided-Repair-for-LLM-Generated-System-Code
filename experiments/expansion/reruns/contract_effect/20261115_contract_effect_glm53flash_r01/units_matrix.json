@@ -1,0 +1,362 @@
+[
+  {
+    "task": "allocator",
+    "task_key": "T1",
+    "arm": "baseline",
+    "run": 1,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/allocator/baseline/run1",
+    "hdr": "allocator.h",
+    "impl": "allocator.c"
+  },
+  {
+    "task": "allocator",
+    "task_key": "T1",
+    "arm": "baseline",
+    "run": 2,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/allocator/baseline/run2",
+    "hdr": "allocator.h",
+    "impl": "allocator.c"
+  },
+  {
+    "task": "allocator",
+    "task_key": "T1",
+    "arm": "baseline",
+    "run": 3,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/allocator/baseline/run3",
+    "hdr": "allocator.h",
+    "impl": "allocator.c"
+  },
+  {
+    "task": "allocator",
+    "task_key": "T1",
+    "arm": "baseline",
+    "run": 4,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/allocator/baseline/run4",
+    "hdr": "allocator.h",
+    "impl": "allocator.c"
+  },
+  {
+    "task": "allocator",
+    "task_key": "T1",
+    "arm": "baseline",
+    "run": 5,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/allocator/baseline/run5",
+    "hdr": "allocator.h",
+    "impl": "allocator.c"
+  },
+  {
+    "task": "allocator",
+    "task_key": "T1",
+    "arm": "contract",
+    "run": 1,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/allocator/contract/run1",
+    "hdr": "allocator.h",
+    "impl": "allocator.c"
+  },
+  {
+    "task": "allocator",
+    "task_key": "T1",
+    "arm": "contract",
+    "run": 2,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/allocator/contract/run2",
+    "hdr": "allocator.h",
+    "impl": "allocator.c"
+  },
+  {
+    "task": "allocator",
+    "task_key": "T1",
+    "arm": "contract",
+    "run": 3,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/allocator/contract/run3",
+    "hdr": "allocator.h",
+    "impl": "allocator.c"
+  },
+  {
+    "task": "allocator",
+    "task_key": "T1",
+    "arm": "contract",
+    "run": 4,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/allocator/contract/run4",
+    "hdr": "allocator.h",
+    "impl": "allocator.c"
+  },
+  {
+    "task": "allocator",
+    "task_key": "T1",
+    "arm": "contract",
+    "run": 5,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/allocator/contract/run5",
+    "hdr": "allocator.h",
+    "impl": "allocator.c"
+  },
+  {
+    "task": "syscall",
+    "task_key": "T3",
+    "arm": "baseline",
+    "run": 1,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/syscall/baseline/run1",
+    "hdr": "syscall.h",
+    "impl": "syscall.c"
+  },
+  {
+    "task": "syscall",
+    "task_key": "T3",
+    "arm": "baseline",
+    "run": 2,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/syscall/baseline/run2",
+    "hdr": "syscall.h",
+    "impl": "syscall.c"
+  },
+  {
+    "task": "syscall",
+    "task_key": "T3",
+    "arm": "baseline",
+    "run": 3,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/syscall/baseline/run3",
+    "hdr": "syscall.h",
+    "impl": "syscall.c"
+  },
+  {
+    "task": "syscall",
+    "task_key": "T3",
+    "arm": "baseline",
+    "run": 4,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/syscall/baseline/run4",
+    "hdr": "syscall.h",
+    "impl": "syscall.c"
+  },
+  {
+    "task": "syscall",
+    "task_key": "T3",
+    "arm": "baseline",
+    "run": 5,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/syscall/baseline/run5",
+    "hdr": "syscall.h",
+    "impl": "syscall.c"
+  },
+  {
+    "task": "syscall",
+    "task_key": "T3",
+    "arm": "contract",
+    "run": 1,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/syscall/contract/run1",
+    "hdr": "syscall.h",
+    "impl": "syscall.c"
+  },
+  {
+    "task": "syscall",
+    "task_key": "T3",
+    "arm": "contract",
+    "run": 2,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/syscall/contract/run2",
+    "hdr": "syscall.h",
+    "impl": "syscall.c"
+  },
+  {
+    "task": "syscall",
+    "task_key": "T3",
+    "arm": "contract",
+    "run": 3,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/syscall/contract/run3",
+    "hdr": "syscall.h",
+    "impl": "syscall.c"
+  },
+  {
+    "task": "syscall",
+    "task_key": "T3",
+    "arm": "contract",
+    "run": 4,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/syscall/contract/run4",
+    "hdr": "syscall.h",
+    "impl": "syscall.c"
+  },
+  {
+    "task": "syscall",
+    "task_key": "T3",
+    "arm": "contract",
+    "run": 5,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/syscall/contract/run5",
+    "hdr": "syscall.h",
+    "impl": "syscall.c"
+  },
+  {
+    "task": "concurrency",
+    "task_key": "T4",
+    "arm": "baseline",
+    "run": 1,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/concurrency/baseline/run1",
+    "hdr": "kernel.h",
+    "impl": "kernel.c"
+  },
+  {
+    "task": "concurrency",
+    "task_key": "T4",
+    "arm": "baseline",
+    "run": 2,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/concurrency/baseline/run2",
+    "hdr": "kernel.h",
+    "impl": "kernel.c"
+  },
+  {
+    "task": "concurrency",
+    "task_key": "T4",
+    "arm": "baseline",
+    "run": 3,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/concurrency/baseline/run3",
+    "hdr": "kernel.h",
+    "impl": "kernel.c"
+  },
+  {
+    "task": "concurrency",
+    "task_key": "T4",
+    "arm": "baseline",
+    "run": 4,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/concurrency/baseline/run4",
+    "hdr": "kernel.h",
+    "impl": "kernel.c"
+  },
+  {
+    "task": "concurrency",
+    "task_key": "T4",
+    "arm": "baseline",
+    "run": 5,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/concurrency/baseline/run5",
+    "hdr": "kernel.h",
+    "impl": "kernel.c"
+  },
+  {
+    "task": "concurrency",
+    "task_key": "T4",
+    "arm": "contract",
+    "run": 1,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/concurrency/contract/run1",
+    "hdr": "kernel.h",
+    "impl": "kernel.c"
+  },
+  {
+    "task": "concurrency",
+    "task_key": "T4",
+    "arm": "contract",
+    "run": 2,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/concurrency/contract/run2",
+    "hdr": "kernel.h",
+    "impl": "kernel.c"
+  },
+  {
+    "task": "concurrency",
+    "task_key": "T4",
+    "arm": "contract",
+    "run": 3,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/concurrency/contract/run3",
+    "hdr": "kernel.h",
+    "impl": "kernel.c"
+  },
+  {
+    "task": "concurrency",
+    "task_key": "T4",
+    "arm": "contract",
+    "run": 4,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/concurrency/contract/run4",
+    "hdr": "kernel.h",
+    "impl": "kernel.c"
+  },
+  {
+    "task": "concurrency",
+    "task_key": "T4",
+    "arm": "contract",
+    "run": 5,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/concurrency/contract/run5",
+    "hdr": "kernel.h",
+    "impl": "kernel.c"
+  },
+  {
+    "task": "capability",
+    "task_key": "T6",
+    "arm": "baseline",
+    "run": 1,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/capability/baseline/run1",
+    "hdr": "capability.h",
+    "impl": "capability.c"
+  },
+  {
+    "task": "capability",
+    "task_key": "T6",
+    "arm": "baseline",
+    "run": 2,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/capability/baseline/run2",
+    "hdr": "capability.h",
+    "impl": "capability.c"
+  },
+  {
+    "task": "capability",
+    "task_key": "T6",
+    "arm": "baseline",
+    "run": 3,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/capability/baseline/run3",
+    "hdr": "capability.h",
+    "impl": "capability.c"
+  },
+  {
+    "task": "capability",
+    "task_key": "T6",
+    "arm": "baseline",
+    "run": 4,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/capability/baseline/run4",
+    "hdr": "capability.h",
+    "impl": "capability.c"
+  },
+  {
+    "task": "capability",
+    "task_key": "T6",
+    "arm": "baseline",
+    "run": 5,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/capability/baseline/run5",
+    "hdr": "capability.h",
+    "impl": "capability.c"
+  },
+  {
+    "task": "capability",
+    "task_key": "T6",
+    "arm": "contract",
+    "run": 1,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/capability/contract/run1",
+    "hdr": "capability.h",
+    "impl": "capability.c"
+  },
+  {
+    "task": "capability",
+    "task_key": "T6",
+    "arm": "contract",
+    "run": 2,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/capability/contract/run2",
+    "hdr": "capability.h",
+    "impl": "capability.c"
+  },
+  {
+    "task": "capability",
+    "task_key": "T6",
+    "arm": "contract",
+    "run": 3,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/capability/contract/run3",
+    "hdr": "capability.h",
+    "impl": "capability.c"
+  },
+  {
+    "task": "capability",
+    "task_key": "T6",
+    "arm": "contract",
+    "run": 4,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/capability/contract/run4",
+    "hdr": "capability.h",
+    "impl": "capability.c"
+  },
+  {
+    "task": "capability",
+    "task_key": "T6",
+    "arm": "contract",
+    "run": 5,
+    "dir": "/tmp/20261115_contract_effect_glm53flash_r01_glm53flash/capability/contract/run5",
+    "hdr": "capability.h",
+    "impl": "capability.c"
+  }
+]

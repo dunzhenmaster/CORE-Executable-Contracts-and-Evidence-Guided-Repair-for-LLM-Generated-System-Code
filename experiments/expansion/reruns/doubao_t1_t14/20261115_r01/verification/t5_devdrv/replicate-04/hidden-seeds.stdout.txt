@@ -1,0 +1,9 @@
+===== seed 1 (exit 1) =====
+--- rng seed 1 ---
+[FAIL] basic_cache_roundtrip: a flush without a device did not report -CD_EFAULT
+[PASS] read_sees_device_dma
+[PASS] partial_line_merge
+[PASS] register_width
+[PASS] flush_callbacks_reentrancy
+[PASS] randomized_invariants
+1 HIDDEN TEST(S) FAILED

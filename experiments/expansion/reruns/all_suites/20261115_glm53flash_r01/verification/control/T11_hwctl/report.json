@@ -1,0 +1,19 @@
+{
+  "unit_dir": "/root/vibe coding\u751f\u6210os\u7c7b\u4ee3\u7801 \u8fd0\u884c\u65f6\u9519\u8bef \u8bca\u65ad\u4e0e\u4fee\u590d/experiments/expansion/reruns/all_suites/20261115_glm53flash_r01/verification/control/T11_hwctl",
+  "impl": "hc.c",
+  "impl_sha256": "d2de7860a38026ce23a4c953c0818a08be3620e590f1f4f8534198815b75bd15",
+  "visible": true,
+  "hidden_default": true,
+  "seed_scan": null,
+  "probe": true,
+  "probe_mode": "new",
+  "asan_clean": true,
+  "hidden_failures": [],
+  "probe_failures": [],
+  "seed_failures": [],
+  "compile_errors": {},
+  "notes": [],
+  "probe_total": 60,
+  "escaped": false,
+  "clean": true
+}

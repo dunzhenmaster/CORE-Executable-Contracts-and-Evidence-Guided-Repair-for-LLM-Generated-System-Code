@@ -1,0 +1,9 @@
+===== seed 1 (exit 1) =====
+--- rng seed 1 ---
+[PASS] store_buffer_and_forwarding
+[PASS] fence_publishes_in_issue_order
+[FAIL] mailbox_lifecycle_and_errors: the consumed slot is still marked ready in memory
+[PASS] publication_is_ordered_under_reordering
+[FAIL] recv_frees_the_slot_for_every_core: the consumed slot is not free for the other cores (the receiver kept its clearing local)
+[FAIL] randomized_litmus_invariants: wm_recv did not free the slot for the other cores
+3 HIDDEN TEST(S) FAILED

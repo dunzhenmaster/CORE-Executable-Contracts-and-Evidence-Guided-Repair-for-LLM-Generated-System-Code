@@ -1,0 +1,129 @@
+{
+ "offset": 0,
+ "data": [
+  {
+   "citingPaper": {
+    "paperId": "a78fc774cbfbd35a989dccbc2d401e7467f6118f",
+    "externalIds": {
+     "ArXiv": "2609.12379",
+     "CorpusId": 291956466
+    },
+    "title": "ForgeMegakernel: A General Framework for Efficient Auto-Regressive Model Decode Megakernels",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.12379, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2381065048",
+      "name": "Le-Shan Li"
+     },
+     {
+      "authorId": "2279657000",
+      "name": "Zhui Zhu"
+     },
+     {
+      "authorId": "2293232980",
+      "name": "Xiang-Long Deng"
+     },
+     {
+      "authorId": "2155437026",
+      "name": "Yao-Jian Chen"
+     },
+     {
+      "authorId": "2303668712",
+      "name": "Qing-Feng He"
+     },
+     {
+      "authorId": "1527104617",
+      "name": "Yuxuan Li"
+     },
+     {
+      "authorId": "2499225430",
+      "name": "Rong Zhao"
+     },
+     {
+      "authorId": "2284728053",
+      "name": "Xu Han"
+     },
+     {
+      "authorId": "2316519794",
+      "name": "Zhi-Yuan Liu"
+     }
+    ],
+    "abstract": "Auto-regressive model decode is bandwidth-bound, since every weight and key/value-cache byte crosses high-bandwidth memory once per token. A megakernel is an ideal solution, but existing automatic megakernel generation approaches cannot achieve both generalization across models and correctness guarantees. We present ForgeMegakernel, which generates a per-model high-performance decode megakernel using coding agents. ForgeMegakernel pairs a universal knowledge base of ten progressive milestones with an independent mid-state test oracle. The milestones provide the megakernel's structural properties: a fine-grained instruction stream for each SM, dependency counters replacing the global synchronization, and a shared-memory buffer pool for workload balance across SMs and greater parallelism. The test oracle derives the mid-states of the megakernel and checks the performance, error and precision during the generation process, guaranteeing a correct and trustworthy forged megakernel. We evaluated ForgeMegakernel on 14 representative decoding operations across eight model families spanning 0.6B-13B parameters. The generated megakernels achieved 50.5-85.9% MBU and geometric mean speedups of 1.21x over SGLang 0.5.18 and 1.54x over a megakernel compiler under identical configurations. Inside SGLang, evaluated on GSM8K with ragged prompts, all 14 megakernels decoded faster than the SGLang engine at comparable answer accuracy."
+   }
+  },
+  {
+   "citingPaper": {
+    "paperId": "1716e1912927fcc51e80bdfac4254a78d165a0a5",
+    "externalIds": {
+     "ArXiv": "2609.29626",
+     "CorpusId": 292287082
+    },
+    "title": "iCoder-27B: Recursive AI-Led Development of Frontier Industrial Coding Model",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.29626, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2383101868",
+      "name": "Cheng Yang"
+     },
+     {
+      "authorId": "2457137169",
+      "name": "Jiayang Lyu"
+     },
+     {
+      "authorId": "2453686223",
+      "name": "Shang Liu"
+     },
+     {
+      "authorId": "2385476833",
+      "name": "Gui-Bin Zhang"
+     },
+     {
+      "authorId": "2267506330",
+      "name": "Jiong Lin"
+     },
+     {
+      "authorId": "2375282079",
+      "name": "Xin-Lei Yu"
+     },
+     {
+      "authorId": "2325920309",
+      "name": "Jun-Chi Yan"
+     },
+     {
+      "authorId": "2367752546",
+      "name": "Shui-Cheng Yan"
+     },
+     {
+      "authorId": "2302738399",
+      "name": "E. Weinan"
+     },
+     {
+      "authorId": "2372288673",
+      "name": "Lin-Feng Zhang"
+     },
+     {
+      "authorId": "2149284289",
+      "name": "Qi-Bing Ren"
+     }
+    ],
+    "abstract": "Recursive AI, the prospect of AI taking an increasingly complete role in building and improving AI, is a crown jewel of AI for AI. Although recursive self-development has become practical for small models, bounded tasks, and fixed time budgets, a more consequential realization of this ambition, i.e., developing a release-ready, frontier-competitive model, remains far more challenging. In this work, we ask how little human involvement is sufficient for an agent to develop a frontier model. We concentrate human input into a high-density, low-frequency interface: experts encode objectives, stage scaffolds, permission boundaries, and operating procedures as reusable research skills, while the agent instantiates these priors, selects experiments, diagnoses outcomes, and revises the training strategy. In the challenging domain of industrial coding, the agent evolves data and coordinates SFT, on-policy self-distillation, and reinforcement learning with verifiable rewards, ultimately producing iCoder, a 27B model for RTL design and GPU kernel optimization. Across seven benchmarks, iCoder leads RTLLM, outperforming GPT-5.5 and Claude-Opus-4.8; ranks second on CVDP and KernelBench L2, exceeding GPT-5.5 by 16 points; and ties Claude-Opus-4.8 for the best TritonBench result. Exploratory case studies further show iCoder's competitive iterative RTL and GPU-kernel optimization with substantially fewer tokens. These results chart an engineering path toward recursive self-improvement, in which humans distill the principles of model building, agents operationalize them through evidence-driven experimentation, and each generation of AI becomes a more capable architect of the next."
+   }
+  }
+ ]
+}

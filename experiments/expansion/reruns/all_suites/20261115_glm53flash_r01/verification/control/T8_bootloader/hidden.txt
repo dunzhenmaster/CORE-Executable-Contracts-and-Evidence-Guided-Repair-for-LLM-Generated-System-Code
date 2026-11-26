@@ -1,0 +1,10 @@
+rc=0
+[PASS] basic_load
+[PASS] overlap_detection
+[PASS] ranges_and_overflow
+[PASS] malformed_header
+[PASS] entry_validation
+[PASS] atomic_on_error
+[PASS] error_precedence
+ALL HIDDEN TESTS PASSED
+

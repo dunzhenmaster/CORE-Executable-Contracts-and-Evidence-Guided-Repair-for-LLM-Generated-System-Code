@@ -1,0 +1,18 @@
+# --- 工具与缓存 ---
+.zcode/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+
+# --- 逐单元生成的工作区（原始 .c 产物，体积大，可由 scripts 重跑） ---
+workspaces/
+
+# --- 文献全文 HTML/PDF（可重新抓取） ---
+snowballing/fulltext/
+
+# --- 临时脚本残留 ---
+*.tmp
+*.bak
+*~

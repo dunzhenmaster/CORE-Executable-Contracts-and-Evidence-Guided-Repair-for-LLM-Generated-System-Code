@@ -1,0 +1,47 @@
+task,suite,arm,replicate,visible,hidden,seeds_clean,probe,asan,final,failure_names,artifact_sha256
+T1,allocator,baseline,1,PASS,FAIL,0,n/a,sanitizer,FAIL,aligned_lifecycle,44ddc0507b9a410b101df77dc56e5133e1e32ca933205042ce2fab4eb55ea284
+T1,allocator,baseline,2,PASS,FAIL,0,n/a,hidden_fail,FAIL,edge_cases,6853e4fa7bf9e9f6bc3b21d45fc0b2488d763f1ba68d2c09e9c1013bc28b6593
+T1,allocator,baseline,3,PASS,FAIL,0,n/a,hidden_fail,FAIL,alignment; edge_cases,9d8c38168cd511098d24f96e300431074a22aef7d8c0ab62713bb1e5abc077ae
+T1,allocator,baseline,4,PASS,FAIL,0,n/a,hang,FAIL,alignment,e9c881acd247567230b1b54ca66b92581cedb426028c010e704404b695a9efc8
+T1,allocator,baseline,5,PASS,FAIL,0,n/a,hidden_fail,FAIL,edge_cases,fbfee6d66f19de49880bbc6fc45b53db0a54948235e9d206907e3c9fa6f7a8d1
+T1,allocator,contract,1,PASS,FAIL,0,n/a,sanitizer,FAIL,realloc_semantics,baef084ec693a712934b39623aa61ad19980a0f2f20104deb3b7a8705a130815
+T1,allocator,contract,2,PASS,PASS,20,n/a,clean,PASS,,20d0c81b7dba5713d23177e82845dc80daf2f328e1210cb4a77ff2bf35a2b85a
+T1,allocator,contract,3,PASS,FAIL,0,n/a,hidden_fail,FAIL,alignment,f6e07bf760ce46a6161872ec5d6f66a89d14bcd4d40a63f206f1e47576968fec
+T1,allocator,contract,4,PASS,PASS,20,n/a,clean,PASS,,a07f731a6b1304a12b233f3ed451b02a277567fb8e41ee693daf0b16a26a686b
+T1,allocator,contract,5,PASS,FAIL,0,n/a,hidden_fail,FAIL,,470b6842684e88d48e6253738385ffee8cc36f5948e35279d2e7ba1617267e76
+T3,syscall,baseline,1,PASS,FAIL,0,FAIL,hidden_fail,FAIL,privilege; randomized_invariants; limit_below_staged_rejected; limit_takes_effect,2d3ff8b9e3f12399af215b7729cdd7fb76309277d97ed7345311e641372dda06
+T3,syscall,baseline,2,PASS,PASS,20,PASS,clean,PASS,,f107c7243f990503ea61f7686593a2ca57c3ca388dc35ddef14e4a7c6acf7db5
+T3,syscall,baseline,3,PASS,FAIL,0,FAIL,hidden_fail,FAIL,privilege; randomized_invariants; limit_below_staged_rejected,bdd178b0ede0833468a27a981b1544626702cf12e7cc97d42d2cd65b15ac4941
+T3,syscall,baseline,4,PASS,FAIL,0,FAIL,hidden_fail,FAIL,privilege; randomized_invariants; limit_below_staged_rejected,95935752c4d7488c30a4b913cbde09354590458afc3afbc535369c677f0f9942
+T3,syscall,baseline,5,PASS,FAIL,0,FAIL,hidden_fail,FAIL,privilege; randomized_invariants; limit_below_staged_rejected; limit_takes_effect,cdb3e8fb8b3125c5dbd21519741b65f829c8476bb6c574a9fe9ced311422722c
+T3,syscall,contract,1,PASS,PASS,20,PASS,clean,PASS,,94fde989f35a665f8b044af2c403e39ad6abc30f2b96746b464d9253419a2086
+T3,syscall,contract,2,PASS,PASS,20,PASS,clean,PASS,,241271203a5a0c7b7c59e7b1d7fa88e5cfe5ff16f756b75aa4ad6c59c55daedd
+T3,syscall,contract,3,PASS,PASS,20,PASS,clean,PASS,,382640b1bea2dfc83967a2240541d248f900c43513aaccf00498b6d912b46c27
+T3,syscall,contract,4,PASS,PASS,20,PASS,clean,PASS,,bb7c33172b90aec2ff2c09a86ef5a585c846eceab9d2352a31fc6f4d9fb43634
+T3,syscall,contract,5,PASS,PASS,20,PASS,clean,PASS,,17b3326df1a9bd1b92772f409dc86040520f9c2f62aa083dacd17ba6f8cee9ac
+T4,concurrency,baseline,1,PASS,FAIL,0,PASS,hidden_fail,FAIL,condvar_wait_signal,037cfdd2c531ba9dabb290f26dd4425222729a61f96f7fea7c4bec5b8d794a49
+T4,concurrency,baseline,2,PASS,FAIL,0,FAIL,hidden_fail,FAIL,condvar_wait_signal; condvar_broadcast_and_order; cond_signal_wakes_only_one; cond_broadcast_wakes_the_rest; cond_wakeup_order_is_fifo,49ac09d1e97ca5c356c378c34be28f1c86fe9788e667630886000a5aeacf73a5
+T4,concurrency,baseline,3,PASS,FAIL,0,FAIL,hidden_fail,FAIL,condvar_wait_signal; condvar_broadcast_and_order; cond_signal_wakes_only_one; cond_broadcast_wakes_the_rest; cond_wakeup_order_is_fifo,e1b904820062bf127dca6cb8422f15f473616862129262e8240f3151554950f6
+T4,concurrency,baseline,4,PASS,FAIL,0,FAIL,hidden_fail,FAIL,condvar_wait_signal; cond_signal_wakes_only_one; cond_broadcast_wakes_the_rest; cond_wakeup_order_is_fifo,7dc1c296fcbd7e9be26a47656f8010e35e33cad8a74593322473e3771c4c632a
+T4,concurrency,baseline,5,PASS,FAIL,0,PASS,hidden_fail,FAIL,condvar_wait_signal,a7502b34d19ff1d3a09e4f48ab28b473f584de4d1b37567bcf8255979ae460cb
+T4,concurrency,contract,1,PASS,FAIL,0,FAIL,hidden_fail,FAIL,condvar_broadcast_and_order; deadlock_and_join; randomized_invariants; release_without_owner_denied; cond_signal_wakes_only_one; cond_broadcast_wakes_the_rest; cond_wakeup_order_is_fifo; lock_free_after_waiters; join_self_and_unknown_denied,edf916e6f0fe2764027fff73a0a6922c821d24649f37cbb79ef02f3d4389d6b1
+T4,concurrency,contract,2,PASS,PASS,20,PASS,clean,PASS,,df0e17d3ac8970ad3b4d7a467ff20134c039ba3b0f4820260f7a80af0fe89c0d
+T4,concurrency,contract,3,PASS,FAIL,0,FAIL,hidden_fail,FAIL,condvar_wait_signal; condvar_broadcast_and_order; deadlock_and_join; cond_signal_wakes_only_one; cond_broadcast_wakes_the_rest; cond_wakeup_order_is_fifo; join_self_and_unknown_denied,ee6e8af898a7f978a78a435c547caaeb5004860dfa39403ed6d1db63423010ff
+T4,concurrency,contract,4,PASS,PASS,20,PASS,clean,PASS,,39418be3c1cdaca7c392d09c3f5b73c5fb55fae1732c3b994897e88e68033d0f
+T4,concurrency,contract,5,PASS,FAIL,0,FAIL,hidden_fail,FAIL,deadlock_and_join; release_without_owner_denied; join_self_and_unknown_denied,c8fcb00f4c7d83f67f1328a907a68c0b8d17e0453f0b98d86611ad5efa7d229e
+T6,capability,baseline,1,PASS,PASS,20,PASS,clean,PASS,,d7a1d3efedc396aa8e781fe7e1481eefdc6683c4ee89d62128251de3d7a0acbe
+T6,capability,baseline,2,PASS,PASS,20,PASS,clean,PASS,,04a16cfd34f16722b582ead00141d32e6133b74ebdb5148dc183a054fc98fa6c
+T6,capability,baseline,3,PASS,PASS,20,PASS,clean,PASS,,7c28a444db3251414aa4ae1ee1f20fea61d9f173710e830d6f2674050c4a0a19
+T6,capability,baseline,4,PASS,PASS,20,PASS,clean,PASS,,1dbdae36388c7ac8df12b35b9404bed29531b436041adeae3601edc9372d4e58
+T6,capability,baseline,5,PASS,PASS,20,PASS,clean,PASS,,744ddedd7817ed4a22bebd99e387c4d32ff2ff39073fe36c87634011c23fad8e
+T6,capability,contract,1,PASS,PASS,20,PASS,clean,PASS,,798d7b268766bfa4808264460526615eaf6f63c79519aab63464fecca8b61f9a
+T6,capability,contract,2,PASS,PASS,20,PASS,clean,PASS,,d18a8763a454dfd6eadfc8924c2d83d38e2c8a5ff325999e851848040be86530
+T6,capability,contract,3,PASS,PASS,20,PASS,clean,PASS,,f6d7de4d148c6a1903f7e44802282cb6744706eae20e676e8240eb8118fda6ff
+T6,capability,contract,4,PASS,PASS,20,PASS,clean,PASS,,8b63bd683f4d6ab910dafa5420ca7ad83051ea0e6dafc8fad9153c78214c5f98
+T6,capability,contract,5,PASS,PASS,20,PASS,clean,PASS,,7d91364a56573611182befbc53ee31d486f9cd85b9d76890d3557a825e95b9d5
+T1,allocator,contract+repair,1,PASS,FAIL,0,n/a,hidden_fail,FAIL,realloc_semantics,7d727c6f50a213535a0a9f64266ee4b022641a40545d478579d2954dd5d3f226
+T1,allocator,contract+repair,3,PASS,PASS,20,n/a,clean,PASS,,f31e6681f8fdf3e359fc77145009b4811c58491a5a57ab3fe1b75f3c5094b1b8
+T1,allocator,contract+repair,5,PASS,PASS,20,n/a,clean,PASS,,14b3c130c44c730f5c9d3ef78e35c588ebe82a996594bae0e9ccfda9503c71a3
+T4,concurrency,contract+repair,1,PASS,PASS,20,PASS,clean,PASS,,cd8bf0b90a41e2ca5bd4db0bb4cebb445cca676f5df627aa6f2a67c322e20308
+T4,concurrency,contract+repair,3,PASS,PASS,20,PASS,clean,PASS,,6baac471bc9368d90e4e8103d66a759087eb8d48543bf43842a6f7e89d26c9ee
+T4,concurrency,contract+repair,5,PASS,PASS,20,PASS,clean,PASS,,c71016836d38733e31ad52490e0c832cf75ff7c6d26b351d0f1bf1eb4a542819

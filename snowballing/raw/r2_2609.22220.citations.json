@@ -1,0 +1,31 @@
+{
+ "offset": 0,
+ "data": [
+  {
+   "citingPaper": {
+    "paperId": "7a6b21303b3f67fa68a4cac1a4506fb3c6b52333",
+    "externalIds": {
+     "ArXiv": "2610.09142",
+     "CorpusId": 292694212
+    },
+    "title": "Finding Side-Effect Loopholes in Verifiable Rewards",
+    "venue": "",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.09142, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "71429319",
+      "name": "Richard Abrich"
+     }
+    ],
+    "abstract": "In reinforcement learning with verifiable rewards, a benchmark's verifier supplies the reward. Reward-hacking audits mostly look for runs that pass without doing the task. But a run can do the task, cause a side effect, and pass a verifier that checks only the requested change. Do RL reward verifiers notice such a run? We answer with mutation testing: hand-written edits to a correct run leave the work missing or wrong, or add an unrequested change. A pass is a false positive only if our check finds the end state wrong. Every false positive came from an unrequested change, none from missing or wrong work. WorkArena's form verifier, called once after submission, passed forms with and without an unrequested field in all 36 valid pairs. Called after every step, it passed 7 of 11 runs filling that field last, all text or reference fields. In AppWorld, repeating a run's last write changed nothing in 33 of 48 tasks, but in every task of two templates the tests passed a duplicate write. Three recent RL methods train on one; their reward formulas give the duplicate full reward. One count assertion per template rejected all six duplicates and passed all six correct runs."
+   }
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+[PASS] alignment
+[PASS] overlap_and_content
+[PASS] realloc_semantics
+[PASS] free_and_coalesce
+[PASS] oom_and_reuse
+[FAIL] aligned_lifecycle: live block content corrupted
+[PASS] edge_cases
+1 HIDDEN TEST(S) FAILED
