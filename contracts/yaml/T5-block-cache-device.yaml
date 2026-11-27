@@ -1,0 +1,130 @@
+# T5 — block cache + device registers
+# Generated from experiments/expansion/contracts/devdrv.md by contracts/gen_yaml.py.
+# Do not edit by hand: run `python3 contracts/gen_yaml.py` and
+# `python3 contracts/verify_yaml.py`. The Markdown contract is the authority.
+schema: terf.contract/v1
+id: T5
+slug: block-cache-device
+title: block cache + device registers
+suite: own_case_devdrv
+source:
+  markdown: experiments/expansion/contracts/devdrv.md
+  sha256: ea226474f83af81c8276264560ca0fde3a1a8a62c2da3c5a51c2d87876d0054e
+  requirements_md: own_case_devdrv/harness/requirements.md
+  requirements_sha256: 85e8d55453b20391e87bf63581e52b29fbf6a936a9d8445abb7dc0b1a9d9f6b4
+  requirements_additions: []
+surface:
+  header: own_case_devdrv/task/cachedev.h
+  header_sha256: cd264321e1e762137301f95e2db6bc8059e2be2e0c81141188c66037b193dd84
+  constants: [{name: CD_LINE_BYTES, value: '64'}, {name: CD_MAX_LINES, value: '8'}, {name: CD_MAX_REQUESTS, value: '8'}, {name: CD_REG_CTRL, value: '0'}, {name: CD_REG_STATUS, value: '1'}, {name: CD_REG_BLKCNT, value: '2'}, {name: CD_REG_BLKNO, value: '3'}, {name: CD_EINVAL, value: '1'}, {name: CD_EFAULT, value: '2'}, {name: CD_ENOSPC, value: '3'}]
+  api:
+  - name: cd_init
+    returns: void
+    params: unsigned char *dev_mem, size_t dev_size
+  - name: cd_read
+    returns: long
+    params: unsigned long off, void *dst, unsigned long len
+  - name: cd_write
+    returns: long
+    params: unsigned long off, const void *src, unsigned long len
+  - name: cd_flush
+    returns: long
+    params: void
+  - name: cd_reg_write
+    returns: long
+    params: int reg, unsigned long value
+  - name: cd_reg_read
+    returns: long
+    params: int reg
+  - name: cd_submit
+    returns: int
+    params: cd_done_fn fn, void *arg
+  - name: cd_dirty_lines
+    returns: int
+    params: void
+  - name: cd_pending_requests
+    returns: int
+    params: void
+model:
+- section: 1. 模型
+  item: bullet
+  statement: 调用方拥有设备内存（`cd_init` 注册）并**扮演设备**：可以随时直接写它（设备侧的 DMA 写）。
+  id: T5-M1
+- section: 1. 模型
+  item: bullet
+  statement: 驱动经两条路径访问设备：**只缓存脏行的 write-back 缓存**、以及**架构上 32 位的设备寄存器**（硬件对更宽的值静默截断，驱动必须自行拒绝）。
+  id: T5-M2
+- section: 1. 模型
+  item: bullet
+  statement: '`cd_flush()` 在脏行落盘之后，完成**本次 flush 开始时已挂起**的全部请求回调；回调可重入驱动。'
+  id: T5-M3
+rules:
+- id: T5-R1
+  section: 2. 缓存路径
+  item: '1'
+  statement: '`cd_read(off, dst, len)`：`off+len` 必须在设备内，否则 `-CD_EFAULT`；`len == 0` → 返回 0（无操作成功，不校验 `dst`）；`dst == NULL` → `-CD_EINVAL`。成功返回 `len`。 对每个字节：若其所在行在缓存中是**脏行**，返回缓存值；否则返回**设备当前的字节**。 **不得把读到的数据放进缓存**（缓存只保存驱动写过、尚未 flush 的数据）。因此设备侧 DMA 写入之后，`cd_read` 必须看到新数据。'
+- id: T5-R2
+  section: 2. 缓存路径
+  item: '2'
+  statement: '`cd_write(off, src, len)`：范围校验同上（越界 → `-CD_EFAULT`，且**不得产生任何部分脏化**）；`len == 0` → 0；`src == NULL` → `-CD_EINVAL`。成功返回 `len`。 写只脏化行、**不直接修改设备内存**（只有 flush 才写设备）。 对**部分行写**：该行未被写的字节必须保持其原有内容——即该行在缓存里的内容必须等于"设备当前内容 + 本次写入覆盖的字节"（**read-for-ownership**）。 若没有空闲行可分配：**不得丢失已写数据**——要么把一个脏行 flush 掉腾出空间，要么返回 `-CD_ENOSPC` 且缓存保持不变。'
+- id: T5-R3
+  section: 2. 缓存路径
+  item: '3'
+  statement: '`cd_flush()`：把每个脏行的完整内容写入设备内存（按行号升序），随后这些行**不再保留**（缓存只保存脏行，flush 之后相关读取必须回到设备内存）；然后完成回调（见 §4）。返回被 flush 的行数（≥ 0）；未注册设备 → `-CD_EFAULT`。'
+- id: T5-R4
+  section: 2. 缓存路径
+  item: '4'
+  statement: 不变量：任何操作不得访问设备内存之外的字节；`cd_dirty_lines()` ≤ `CD_MAX_LINES`。
+- id: T5-R5
+  section: 3. 设备寄存器
+  item: '5'
+  statement: '`cd_reg_write(reg, value)`：`reg` 必须是四个已定义寄存器之一，否则 `-CD_EINVAL`；**`value` 必须能放进 32 位**（`0..0xFFFFFFFF`），否则 `-CD_EINVAL`（不得依赖硬件截断）。成功返回 0。'
+- id: T5-R6
+  section: 3. 设备寄存器
+  item: '6'
+  statement: '`cd_reg_read(reg)`：返回该寄存器的 32 位值（**非负**，零扩展）；非法 `reg` → `-CD_EINVAL`。`cd_init` 把全部寄存器清 0。'
+- id: T5-R7
+  section: 4. 请求与回调
+  item: '7'
+  statement: '`cd_submit(fn, arg)`：追加一个请求并返回其 id（`0..CD_MAX_REQUESTS-1` 的槽位号）；`fn == NULL` 或请求表满 → `-1`。`cd_pending_requests()` 返回已提交未完成的请求数。'
+- id: T5-R8
+  section: 4. 请求与回调
+  item: '8'
+  statement: '`cd_flush()` **按提交顺序**完成"flush 开始时已挂起"的每个请求回调，**恰好一次**；完成之后相应槽位可被后续 `cd_submit` 复用（id 可重复使用）。'
+- id: T5-R9
+  section: 4. 请求与回调
+  item: '9'
+  statement: 回调可以重入（再 `cd_submit`/`cd_write`/`cd_read`）：不得因此丢失或重复完成其余本批回调；回调内部提交的请求由**之后**的某次 flush 完成。
+- id: T5-R10
+  section: 4. 请求与回调
+  item: '10'
+  statement: '`cd_init` 重置一切：缓存清空、寄存器清零、请求表清空；`dev_mem == NULL` 或 `dev_size == 0` 时所有缓存路径返回 `-CD_EFAULT`，`cd_dirty_lines()`/`cd_pending_requests()` 返回 0。'
+narrative: []
+non_goals:
+- section: 5. 本轮非目标
+  item: bullet
+  statement: 不做真实 DMA/中断硬件、不做时序与优先级；"设备"由测试直接写内存模拟。
+- section: 5. 本轮非目标
+  item: bullet
+  statement: 不做多设备、不做并发（单线程确定性）；不覆盖弱内存/屏障语义。
+- section: 5. 本轮非目标
+  item: bullet
+  statement: '`CD_MAX_LINES` 的行替换策略不规定顺序（只要求不丢数据），测试不依赖替换顺序。'
+gates:
+  hidden:
+    file: own_case_devdrv/harness/test_hidden.c
+    count: 6
+    names: [test_basic_cache_roundtrip, test_read_sees_device_dma, test_partial_line_merge, test_register_width, test_flush_callbacks_reentrancy, test_randomized_invariants]
+    name_fingerprint: 93aa1a721ac98cafdfeb6f3a05158cc9442feb9fff30ad9d72154340bf45da94
+  probe:
+    file: own_case_devdrv/harness/probe_edges.c
+    count: 24
+    call_sites: 24
+    name_fingerprint: ef46e759b5fbe7451ea121aa1f22b741b2450d944b0576ced11d2ba4ab3914e6
+    repeated_names: []
+provenance:
+  generated_by: contracts/gen_yaml.py
+  generated_on: '2026-11-27'
+  source_commit: 99990282523bfe838a4ee09b08a980e01c0eba7e
+  authority: experiments/expansion/contracts/devdrv.md
+  unclassified_sections: []

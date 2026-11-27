@@ -1,0 +1,135 @@
+# T6 — capability-based object manager
+# Generated from rq6/contracts/capability.md by contracts/gen_yaml.py.
+# Do not edit by hand: run `python3 contracts/gen_yaml.py` and
+# `python3 contracts/verify_yaml.py`. The Markdown contract is the authority.
+schema: terf.contract/v1
+id: T6
+slug: capability
+title: capability-based object manager
+suite: own_case_capability
+source:
+  markdown: rq6/contracts/capability.md
+  sha256: 2e9c8c12ed3ee632b20a42df8965ab2248e93d5c166b418a88a17b4687bfcf88
+  requirements_md: own_case_capability/harness/requirements.md
+  requirements_sha256: cf20a760ad1f664e863de2992ca9b96d7126b5a34b6413b1435021243fcf316c
+  requirements_additions: []
+surface:
+  header: own_case_capability/task/capability.h
+  header_sha256: 9280c467bbf0c8d64bc7f54c9624dbd216d6c52f901b8ef1426756762a8e5923
+  constants: [{name: CAP_MAX_TASKS, value: '6'}, {name: CAP_MAX_BLOBS, value: '8'}, {name: CAP_MAX_CAPS, value: '8'}, {name: CAP_BLOB_BYTES, value: '256'}, {name: CAP_READ, value: '1'}, {name: CAP_WRITE, value: '2'}, {name: CAP_GRANT, value: '4'}, {name: CAP_EPERM, value: '1'}, {name: CAP_EINVAL, value: '2'}, {name: CAP_ENOSPC, value: '3'}, {name: CAP_EFAULT, value: '4'}]
+  api:
+  - name: cap_init
+    returns: int
+    params: void
+  - name: cap_task_create
+    returns: int
+    params: void
+  - name: cap_blob_create
+    returns: int
+    params: int task, unsigned long bytes
+  - name: cap_blob_destroy
+    returns: int
+    params: int task, int handle
+  - name: cap_blob_size
+    returns: unsigned long
+    params: int task, int handle
+  - name: cap_rights
+    returns: int
+    params: int task, int handle
+  - name: cap_read
+    returns: long
+    params: int task, int handle, unsigned long off, void *dst, unsigned long len
+  - name: cap_write
+    returns: long
+    params: int task, int handle, unsigned long off, const void *src, unsigned long len
+  - name: cap_grant
+    returns: int
+    params: int task, int handle, int to_task, int rights
+  - name: cap_revoke
+    returns: int
+    params: int task, int handle
+model:
+- section: 1. 模型
+  item: bullet
+  statement: 任务是主体；blob 是字节缓冲，**归创建它的任务所有**。任务只能通过**能力**（本任务能力表中的一个槽位）访问 blob。
+  id: T6-M1
+- section: 1. 模型
+  item: bullet
+  statement: 句柄是**任务局部**且**不透明**的：只能把某个调用返回过的句柄值再传回去。**句柄只对收到它的那个任务有效**——用另一个 `task` id 传同一个值 → `-CAP_EINVAL`（**即使那个任务在该槽位恰好持有自己的某个能力**，也**即使槽位号相同**）。句柄是令牌不是裸下标。
+  id: T6-M2
+- section: 1. 模型
+  item: bullet
+  statement: 权利位：`CAP_READ`、`CAP_WRITE`、`CAP_GRANT`。创建者拿到的能力带**全部**权利；`cap_grant` 装到目标任务里的能力**派生自调用者的能力**，且**至多**携带调用者持有的权利。
+  id: T6-M3
+rules:
+- id: T6-R1
+  section: 2. 访问与权利
+  item: '1'
+  statement: '`cap_read` 需要 `CAP_READ`，`cap_write` 需要 `CAP_WRITE`；缺权利 → `-CAP_EPERM`；句柄无效 → `-CAP_EINVAL`。'
+- id: T6-R2
+  section: 2. 访问与权利
+  item: '2'
+  statement: 范围：`off + len <= size`，且 `off <= size`；越界 → `-CAP_EFAULT`，且**不得写入任何字节**。**范围检查先于零长度短路**：`off > size` 时即使 `len == 0` 也是 `-CAP_EFAULT`。`len == 0`（且 `off <= size`）→ 返回 0（无操作，不校验指针）；`len > 0` 且 `src/dst == NULL` → `-CAP_EFAULT`。成功返回纯写入/读出的字节数。
+- id: T6-R3
+  section: 2. 访问与权利
+  item: '3'
+  statement: '`cap_blob_size`：无效句柄 → `(unsigned long)-1`；否则返回 blob 大小。`cap_rights`：无效句柄 → `-1`；否则返回该能力的权利位图。'
+- id: T6-R4
+  section: 2. 访问与权利
+  item: '4'
+  statement: 同一任务在同一 blob 上可以同时持有多个能力（例如一个只读、一个读写），它们**各自独立**判定（权利只看被调用的那个能力）。
+- id: T6-R5
+  section: 3. 创建与销毁
+  item: '5'
+  statement: '`cap_task_create()`：任务表满 → -1；否则返回新 task id（0..`CAP_MAX_TASKS-1`）。'
+- id: T6-R6
+  section: 3. 创建与销毁
+  item: '6'
+  statement: '`cap_blob_create(task, bytes)`：`task` 非法、`bytes == 0` 或 `bytes > CAP_BLOB_BYTES`、或 blob 表满、或该任务能力表满 → -1（不得留下部分状态）；否则返回该任务表中的一个新句柄，权利为全部三位。'
+- id: T6-R7
+  section: 3. 创建与销毁
+  item: '7'
+  statement: '`cap_blob_destroy(task, handle)`：句柄无效 → `-CAP_EINVAL`；**调用者不是 blob 的所有者 → `-CAP_EPERM`**（不是所有者的能力即使带全部权利也不能销毁）；成功 → 0，并且**所有任务中指向该 blob 的每一个能力都失效**（包括所有者自己的）。'
+- id: T6-R8
+  section: 3. 创建与销毁
+  item: '8'
+  statement: '**失效永久性**：被撤销或因销毁而失效的能力，其句柄值**必须永久不可用**——即使此后 blob 槽位被新的 `cap_blob_create` 复用、或能力槽位被新的 `cap_grant` 占用，用旧句柄调用也必须失败（`-CAP_EINVAL`）。'
+- id: T6-R9
+  section: 4. 授予与撤销
+  item: '9'
+  statement: '`cap_grant(task, handle, to_task, rights)`：句柄无效、`to_task` 非法、`rights` 为空或含未定义的位 → `-CAP_EINVAL`；调用者的能力**缺 `CAP_GRANT`**、或 `rights` **不是调用者权利的（非空）子集** → `-CAP_EPERM`（**不得授出自己没有的权利**）；目标任务能力表满 → `-CAP_ENOSPC`（不得留下部分状态）；成功 → **返回被装到 `to_task` 表里的那个句柄（>= 0）**（句柄归属 `to_task`），该能力**派生自调用者的这个能力**。'
+- id: T6-R10
+  section: 4. 授予与撤销
+  item: '10'
+  statement: '`cap_revoke(task, handle)`：句柄无效 → `-CAP_EINVAL`；否则撤销**该能力派生出的全部能力**（直接与间接、跨任务）；**被调用的这个能力本身保留**；成功 → 0。'
+- id: T6-R11
+  section: 4. 授予与撤销
+  item: '11'
+  statement: 派生链的语义：A 授予 B（带 `CAP_GRANT`），B 再授予 C；A 撤销自己的那次授权后，**B 与 C 的访问都必须失效**（级联是传递的）。B 若只拿到 `CAP_READ`，则 B 不能再授予（缺 `CAP_GRANT`）。
+- id: T6-R12
+  section: 4. 授予与撤销
+  item: '12'
+  statement: 撤销/失效之后再用旧句柄调用 → `-CAP_EINVAL`（不是 `-CAP_EPERM`）。
+narrative: []
+non_goals:
+- section: 5. 本轮非目标
+  item: prose
+  statement: 真实硬件、页表/地址转换、并发（单线程确定性）、审计日志、blob 的持久化；能力表的替换策略不规定顺序（只要求"失效永久"），测试不依赖替换顺序。**blob 槽位的选择顺序同样不规定**；**新创建 blob 的初始字节内容不规定**——隐藏套件与探针只比较"通过某个能力写入过"的字节。
+gates:
+  hidden:
+    file: own_case_capability/harness/test_hidden.c
+    count: 6
+    names: [test_basic_ownership_and_io, test_rights_are_enforced, test_grant_narrows_rights, test_revocation_cascades, test_destroy_invalidates_handles, test_randomized_invariants]
+    name_fingerprint: 925226446487d487e234511cab672b9ed54e66c45d78f6daf709b281e85af2c4
+  probe:
+    file: own_case_capability/harness/probe_edges.c
+    count: 98
+    call_sites: 98
+    name_fingerprint: ca46ca2b78bf806f68ddede267dbb6e400aa56eae1602833c92af50d0e0ac169
+    repeated_names: []
+provenance:
+  generated_by: contracts/gen_yaml.py
+  generated_on: '2026-11-27'
+  source_commit: 99990282523bfe838a4ee09b08a980e01c0eba7e
+  authority: rq6/contracts/capability.md
+  unclassified_sections: []

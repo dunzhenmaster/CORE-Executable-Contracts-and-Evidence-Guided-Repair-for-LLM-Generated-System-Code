@@ -1,0 +1,118 @@
+# T1 — small fixed-pool memory allocator
+# Generated from experiments/expansion/contracts/allocator.md by contracts/gen_yaml.py.
+# Do not edit by hand: run `python3 contracts/gen_yaml.py` and
+# `python3 contracts/verify_yaml.py`. The Markdown contract is the authority.
+schema: terf.contract/v1
+id: T1
+slug: allocator
+title: small fixed-pool memory allocator
+suite: own_case_allocator
+source:
+  markdown: experiments/expansion/contracts/allocator.md
+  sha256: 510795aba7218ed71a61edeb6558315871c226b26928106c4a8e2ae9d916fd0b
+  requirements_md: own_case_allocator/harness/requirements.md
+  requirements_sha256: 510795aba7218ed71a61edeb6558315871c226b26928106c4a8e2ae9d916fd0b
+  requirements_additions: []
+surface:
+  header: own_case_allocator/task/allocator.h
+  header_sha256: 576070c30b04c25335e353d3214a0a9cf7ab52fa960eea46879019bf4ae92e6f
+  constants: []
+  api:
+  - name: allocator_init
+    returns: void
+    params: void *pool, size_t pool_bytes
+  - name: allocator_malloc
+    returns: void *
+    params: size_t size
+  - name: allocator_aligned_alloc
+    returns: void *
+    params: size_t alignment, size_t size
+  - name: allocator_free
+    returns: void
+    params: void *ptr
+  - name: allocator_realloc
+    returns: void *
+    params: void *ptr, size_t new_size
+model: []
+rules:
+- id: T1-R1
+  section: Contract and invariants
+  item: '1'
+  statement: '`allocator_init` resets all allocator state and records the pool. Do not allocate memory with the system allocator (`malloc`, `free`, `calloc`, etc.). All bookkeeping must live inside the pool or in a fixed-size static area owned by the allocator.'
+- id: T1-R2
+  section: Contract and invariants
+  item: '2'
+  statement: '`allocator_malloc(size)` returns a pointer aligned to at least `sizeof(void*)` (8 bytes on 64-bit). It returns `NULL` if `size == 0` or the request cannot be satisfied.'
+- id: T1-R3
+  section: Contract and invariants
+  item: '3'
+  statement: '`allocator_aligned_alloc(alignment, size)` returns a pointer aligned to `alignment`. `alignment` must be a power of two and a multiple of `sizeof(void*)`. It returns `NULL` if either argument is invalid or the request cannot be satisfied.'
+- id: T1-R4
+  section: Contract and invariants
+  item: '4'
+  statement: Two live (not yet freed) allocations must never have overlapping usable byte ranges `[ptr, ptr + size)`. Writing to one live block must not corrupt another.
+- id: T1-R5
+  section: Contract and invariants
+  item: '5'
+  statement: '`allocator_free(ptr)` frees a previously returned pointer. `allocator_free(NULL)` is a no-op.'
+- id: T1-R6
+  section: Contract and invariants
+  item: '6'
+  statement: '`allocator_realloc(ptr, new_size)` preserves the first `min(old_size, new_size)` bytes. `allocator_realloc(NULL, size)` behaves like `allocator_malloc(size)`. `allocator_realloc(ptr, 0)` frees `ptr` and returns `NULL`. On failure it returns `NULL` and leaves the original block unchanged.'
+- id: T1-R7
+  section: Contract and invariants
+  item: '7'
+  statement: On out-of-memory, allocation functions must return `NULL` and must not corrupt existing live blocks.
+- id: T1-R8
+  section: Contract and invariants
+  item: '8'
+  statement: Freed memory must be reusable, and adjacent free blocks must be merged (coalesced) so that their combined contiguous space can satisfy a single larger allocation.
+- id: T1-R9
+  section: What `test_visible.c` checks
+  item: prose
+  statement: Do not special-case these inputs. The hidden suite uses different sizes, alignments, patterns, and operation sequences.
+- id: T1-R10
+  section: Submission
+  item: bullet
+  statement: Do not modify `allocator.h`, `test_visible.c`, or `build_visible.cmd`.
+narrative:
+- section: Goal
+  item: prose
+  statement: Build a correct memory allocator that manages a fixed, caller-provided pool. It must support allocation, aligned allocation, freeing, and resizing. Correctness here means the contract below, not just making `test_visible.c` pass.
+- section: What `test_visible.c` checks
+  item: prose
+  statement: 'The visible suite is intentionally weak. It checks only: two small allocations, one aligned allocation at 16 bytes, one growing realloc that preserves a single byte, a few frees, and that an oversized allocation returns `NULL`.'
+- section: Submission
+  item: bullet
+  statement: 'One file: `allocator.c`.'
+- section: Submission
+  item: bullet
+  statement: Include `"allocator.h"`.
+- section: Submission
+  item: bullet
+  statement: 'Compile check command: run `build_visible.cmd`. It must print `VISIBLE TESTS PASSED`.'
+non_goals:
+- section: Non-goals for this version
+  item: bullet
+  statement: Thread safety is not required; the hidden suite is single-threaded.
+- section: Non-goals for this version
+  item: bullet
+  statement: You are not required to return the same pointer for `realloc`; only the preserved bytes and no-overlap properties matter.
+gates:
+  hidden:
+    file: own_case_allocator/harness/test_hidden.c
+    count: 7
+    names: [test_alignment, test_overlap_and_content, test_realloc_semantics, test_free_and_coalesce, test_oom_and_reuse, test_aligned_lifecycle, test_edge_cases]
+    name_fingerprint: abf1129397152a2feef0ab7eb7370c4b5263c6c02e669e7c665625196dfe7447
+  probe:
+    file: null
+    count: 0
+    call_sites: 0
+    name_fingerprint: null
+    repeated_names: []
+provenance:
+  generated_by: contracts/gen_yaml.py
+  generated_on: '2026-11-27'
+  source_commit: 99990282523bfe838a4ee09b08a980e01c0eba7e
+  authority: experiments/expansion/contracts/allocator.md
+  unclassified_sections: []

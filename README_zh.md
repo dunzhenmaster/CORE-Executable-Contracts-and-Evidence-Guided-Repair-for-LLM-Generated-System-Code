@@ -193,6 +193,7 @@ cd CORE-Executable-Contracts-and-Evidence-Guided-Repair-for-LLM-Generated-System
 | 你想了解… | 读 |
 |---|---|
 | 故障分类法与编码规则 | [codebook_v1.1.md](codebook_v1.1.md) · [evidence_table_schema.md](evidence_table_schema.md) |
+| 任务契约的机器可读形式（YAML） | [contracts/README.md](contracts/README.md) · `contracts/yaml/` |
 | 流水线设计 | [harness_design.md](harness_design.md) |
 | 最强的单项结果 | [rq6/results.md](rq6/results.md) · [MATRIX.md](experiments/expansion/MATRIX.md) |
 | 跨模型复现报告 | [experiments/expansion/reruns/](experiments/expansion/reruns/) |

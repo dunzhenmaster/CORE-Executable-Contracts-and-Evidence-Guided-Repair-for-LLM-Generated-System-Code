@@ -1,0 +1,209 @@
+# T4 — deterministic cooperative kernel
+# Generated from rq6/contracts/kernel.md by contracts/gen_yaml.py.
+# Do not edit by hand: run `python3 contracts/gen_yaml.py` and
+# `python3 contracts/verify_yaml.py`. The Markdown contract is the authority.
+schema: terf.contract/v1
+id: T4
+slug: cooperative-kernel
+title: deterministic cooperative kernel
+suite: own_case_concurrency
+source:
+  markdown: rq6/contracts/kernel.md
+  sha256: 456d5cd4b91e4eae98d8cea08da026377ddea52f7f29e0678fc4cfe136848fb3
+  requirements_md: own_case_concurrency/harness/requirements.md
+  requirements_sha256: 80e502f94584bc25ea739777d581c77b155cc45d655df894b86bc73c28e67c27
+  requirements_additions: []
+surface:
+  header: own_case_concurrency/task/kernel.h
+  header_sha256: 77af72ea7d6dc137f5fa106b8e96cbf36977c5de30d462251a1b0af0fc0785e2
+  constants: [{name: K_MAX_THREADS, value: '8'}, {name: K_MAX_LOCKS, value: '8'}, {name: K_MAX_CONDS, value: '8'}, {name: K_UNUSED, value: '0'}, {name: K_READY, value: '1'}, {name: K_BLOCKED, value: '2'}, {name: K_EXITED, value: '3'}, {name: K_EINVAL, value: '1'}, {name: K_EBUSY, value: '2'}, {name: K_EPERM, value: '3'}, {name: K_PENDING, value: '1'}]
+  api:
+  - name: k_init
+    returns: void
+    params: void
+  - name: k_spawn
+    returns: int
+    params: k_thread_fn fn, void *arg
+  - name: k_state
+    returns: int
+    params: int tid
+  - name: k_current
+    returns: int
+    params: void
+  - name: k_run
+    returns: int
+    params: int max_steps
+  - name: k_yield
+    returns: void
+    params: void
+  - name: k_exit
+    returns: void
+    params: void
+  - name: k_join
+    returns: int
+    params: int tid
+  - name: k_lock_create
+    returns: int
+    params: void
+  - name: k_lock_acquire
+    returns: int
+    params: int lock
+  - name: k_lock_release
+    returns: int
+    params: int lock
+  - name: k_lock_destroy
+    returns: int
+    params: int lock
+  - name: k_lock_owner
+    returns: int
+    params: int lock
+  - name: k_cond_create
+    returns: int
+    params: void
+  - name: k_cond_wait
+    returns: int
+    params: int cond, int lock
+  - name: k_cond_signal
+    returns: int
+    params: int cond
+  - name: k_cond_broadcast
+    returns: int
+    params: int cond
+  - name: k_cond_destroy
+    returns: int
+    params: int cond
+model:
+- section: 1. 模型
+  item: bullet
+  statement: 无线程、无抢占：调用方用 `k_run(max_steps)` 推进**步**；一步恰好调用一个 READY 线程的函数一次。
+  id: T4-M1
+- section: 1. 模型
+  item: bullet
+  statement: 线程函数是"一步"：直接返回＝保持 READY（排到 READY 队列队尾）；`k_yield()` 同效；`k_exit()` 终止；阻塞调用见 §4。
+  id: T4-M2
+- section: 1. 模型
+  item: bullet
+  statement: '`k_run` 在没有 READY 线程时停止（被阻塞的线程只能由 READY 线程解除阻塞），返回实际步数；`max_steps < 0` → -1。'
+  id: T4-M3
+- section: 1. 模型
+  item: bullet
+  statement: 线程 id 为 `0..K_MAX_THREADS-1`；**已退出线程的槽位可被后续 `k_spawn` 复用**；表满或 `fn == NULL` → `K_TID_NONE`。
+  id: T4-M4
+rules:
+- id: T4-R1
+  section: 2. 调度
+  item: bullet
+  statement: 选"READY 时间最长"的线程（FIFO）；并列时取 tid 较小者。一步只调用一个线程；`k_run` 绝不调用 BLOCKED/EXITED 线程。
+- id: T4-R2
+  section: 2. 调度
+  item: bullet
+  statement: 线程从函数返回后重新排到队尾；`k_yield()` 立即排到队尾；在非步进上下文调用 `k_yield()`/`k_exit()` 无效果。
+- id: T4-R3
+  section: 3. 线程查询
+  item: bullet
+  statement: '`k_state(tid)`：`K_UNUSED/K_READY/K_BLOCKED/K_EXITED`；未知 tid（负数或 ≥ `K_MAX_THREADS`）→ `K_UNUSED`。'
+- id: T4-R4
+  section: 3. 线程查询
+  item: bullet
+  statement: '`k_current()`：一步之内返回该线程 tid，步进之外 `K_TID_NONE`。'
+- id: T4-R5
+  section: 3. 线程查询
+  item: bullet
+  statement: '`k_exit()`：调用者转 `K_EXITED`，此后永不被调用；**退出时必须唤醒所有阻塞在 `k_join(该 tid)` 上的线程**（按它们进入 join 的先后顺序）。'
+- id: T4-R6
+  section: 3. 线程查询
+  item: bullet
+  statement: '`k_join(tid)`：未知 tid 或 `tid == 当前线程` → `-K_EINVAL`；目标已 `K_EXITED` → 步进之内立即返回 0（步进之外按 §14 返回 `-K_EINVAL`）；否则阻塞调用者并返回 `K_PENDING`。'
+- id: T4-R7
+  section: 4. 阻塞协议（头文件已声明）
+  item: bullet
+  statement: '`k_lock_acquire`/`k_cond_wait`/`k_join`：完成时返回 0；无法完成时把调用者置为 BLOCKED 并返回 `K_PENDING`， 线程函数应立即返回；内核稍后重新调用该线程，调用被重试。'
+- id: T4-R8
+  section: 4. 阻塞协议（头文件已声明）
+  item: bullet
+  statement: 被阻塞的线程在未被置为 READY 之前不会被调用。
+- id: T4-R9
+  section: 5. 锁
+  item: '1'
+  statement: '`k_lock_create()`：返回 handle ≥ 0，表满 → `K_HANDLE_NONE`。'
+- id: T4-R10
+  section: 5. 锁
+  item: '2'
+  statement: '`k_lock_acquire(lock)`：非法 handle 或非步进上下文 → `-K_EINVAL`；锁空闲 → 立即取得所有权并返回 0； 已被他人持有 → 调用者进入该锁的 FIFO 等待队列（**不重复入队**）并返回 `K_PENDING`。'
+- id: T4-R11
+  section: 5. 锁
+  item: '3'
+  statement: '`k_lock_release(lock)`：非法 handle → `-K_EINVAL`；**调用者不是持有者（含已释放、从未持有）→ `-K_EPERM` 且状态不变**； 持有者释放时，若队列非空则**直接把所有权移交给队首**（该线程转 READY，其 acquire 重试返回 0），否则 owner 置空。'
+- id: T4-R12
+  section: 5. 锁
+  item: '4'
+  statement: '**不插队**：锁处于"已移交给队首等待者"或"被持有"时，仅处于 READY、未在队列中的线程不得取得该锁。'
+- id: T4-R13
+  section: 5. 锁
+  item: '5'
+  statement: '`k_lock_owner(lock)`：返回持有者 tid 或 `K_TID_NONE`（非法 handle → `K_TID_NONE`）。'
+- id: T4-R14
+  section: 5. 锁
+  item: '6'
+  statement: '`k_lock_destroy(lock)`：非法 handle → `-K_EINVAL`；**被持有或队列非空 → `-K_EBUSY` 且状态不变**；成功则释放槽位供后续 `k_lock_create` 复用。'
+- id: T4-R15
+  section: 5. 锁
+  item: '7'
+  statement: '**互斥不变量**：任一时刻一把锁至多一个持有者；持有者不会同时出现在该锁的等待队列中。'
+- id: T4-R16
+  section: 6. 条件变量
+  item: '8'
+  statement: '`k_cond_create()`：同锁；`k_cond_destroy(cond)`：队列非空 → `-K_EBUSY`，否则释放槽位。'
+- id: T4-R17
+  section: 6. 条件变量
+  item: '9'
+  statement: '`k_cond_wait(cond, lock)`：非法 handle 或非步进 → `-K_EINVAL`；**调用者必须持有 `lock`**，否则 `-K_EINVAL` 且状态不变； 首次等待：把调用者加入该条件变量的 FIFO 等待队列，随后**释放 `lock`（按 §5.3 规则移交给该锁的队首等待者）**， 调用者转 BLOCKED 并返回 `K_PENDING`；被 signal/broadcast 唤醒并**重新持有 `lock` 之后**，重试返回 0（返回时持有该锁）。'
+- id: T4-R18
+  section: 6. 条件变量
+  item: '10'
+  statement: '`k_cond_signal(cond)`：非法 handle → `-K_EINVAL`；**无等待者 → 无操作（不得被记住）**；否则把"等待最久"的等待者 从条件队列移到其 `lock` 等待队列的**队首**。该线程在取得锁之前保持 `K_BLOCKED`（与 `k_lock_acquire` 的阻塞语义一致）； 若该锁空闲，它立即取得所有权并转为 `K_READY`。其 `k_cond_wait` 在持有该锁后返回 0。'
+- id: T4-R19
+  section: 6. 条件变量
+  item: '11'
+  statement: '`k_cond_broadcast(cond)`：对全部等待者按 FIFO 顺序做同一件事（都移到锁队列队首，保持它们之间的相对顺序）。 若该锁空闲，**只有队首**立即取得所有权并转为 `K_READY`，其余等待者保持 `K_BLOCKED` 排队；不得由后唤醒者先取得。'
+- id: T4-R20
+  section: 6. 条件变量
+  item: '12'
+  statement: 条件变量与锁一样：任一时刻一个线程至多在一个条件队列中出现一次；唤醒不得丢失（被 signal 的等待者必然最终返回 0）。
+- id: T4-R21
+  section: 7. 其他
+  item: '13'
+  statement: 不得使用系统分配器、线程或信号；全部簿记在固定表或静态区。
+- id: T4-R22
+  section: 7. 其他
+  item: '14'
+  statement: 步进上下文：`create`/`destroy`/`signal`/`broadcast` 可以在步进之外调用（`create` 在可见测试里就必须如此）； `acquire`/`release`/`cond_wait`/`join` 需要步进上下文，步进之外一律返回 `-K_EINVAL` （`k_join` 即使目标已退出，步进之外也返回 `-K_EINVAL`；步进之内对已退出目标的 join 返回 0）。
+narrative: []
+non_goals:
+- section: 8. 本轮非目标（有意收窄，需在论文方法部分说明）
+  item: bullet
+  statement: '**不覆盖弱内存模型相关机制**：`missing_memory_barrier`、`physical_virtual_address_confusion` 在"一次一步"的确定性模型里不可表达；'
+- section: 8. 本轮非目标（有意收窄，需在论文方法部分说明）
+  item: bullet
+  statement: '**`nondeterministic_behavior` 同理不可观察**（本模型完全确定）；'
+- section: 8. 本轮非目标（有意收窄，需在论文方法部分说明）
+  item: bullet
+  statement: 不做真实抢占、优先级与定时；`lock_order_inversion` 只在"等待队列顺序/进展"意义上覆盖（例如队列被实现成 LIFO、或被 READY 线程插队）。
+gates:
+  hidden:
+    file: own_case_concurrency/harness/test_hidden.c
+    count: 6
+    names: [test_basic_mutual_exclusion, test_lock_fifo_handoff_and_no_barging, test_condvar_wait_signal, test_condvar_broadcast_and_order, test_deadlock_and_join, test_randomized_invariants]
+    name_fingerprint: 81df1b75fc5dd409ebe8e36bfa4e5388cfe4b66080f49defc3fbbbcef8b9d2f4
+  probe:
+    file: own_case_concurrency/harness/probe_edges.c
+    count: 41
+    call_sites: 43
+    name_fingerprint: 48fecdb45560f666bdc0acfe1835bf337dc487f2c5476ffb03072ec79e67d743
+    repeated_names: [run_executes_steps, spawn_fills_the_table]
+provenance:
+  generated_by: contracts/gen_yaml.py
+  generated_on: '2026-11-27'
+  source_commit: 99990282523bfe838a4ee09b08a980e01c0eba7e
+  authority: rq6/contracts/kernel.md
+  unclassified_sections: []

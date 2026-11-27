@@ -1,0 +1,131 @@
+# T2 — mini scheduler
+# Generated from experiments/expansion/contracts/scheduler.md by contracts/gen_yaml.py.
+# Do not edit by hand: run `python3 contracts/gen_yaml.py` and
+# `python3 contracts/verify_yaml.py`. The Markdown contract is the authority.
+schema: terf.contract/v1
+id: T2
+slug: scheduler
+title: mini scheduler
+suite: own_case_scheduler
+source:
+  markdown: experiments/expansion/contracts/scheduler.md
+  sha256: 9e2825d0f553862880316477d0a652bb104fa23f20b2e5a2143bb8315981b563
+  requirements_md: own_case_scheduler/harness/requirements.md
+  requirements_sha256: 1192d0ccad7d41709fffd363d37f3c78956961e643d6102c5a331d50ebf2efbb
+  requirements_additions: []
+surface:
+  header: own_case_scheduler/task/scheduler.h
+  header_sha256: 3f385d5e7b989eae721bbc07da1a10249674d652f3a1d0eef519bdb26c9d5fac
+  constants: [{name: SCHED_MAX_TASKS, value: '64'}, {name: SCHED_PRIO_MIN, value: '0'}, {name: SCHED_PRIO_MAX, value: '7'}, {name: SCHED_UNUSED, value: '0'}, {name: SCHED_READY, value: '1'}, {name: SCHED_SLEEPING, value: '2'}, {name: SCHED_ZOMBIE, value: '3'}]
+  api:
+  - name: sched_init
+    returns: void
+    params: void
+  - name: sched_spawn
+    returns: int
+    params: sched_task_fn fn, void *arg, int priority
+  - name: sched_state
+    returns: int
+    params: int tid
+  - name: sched_current
+    returns: int
+    params: void
+  - name: sched_sleep
+    returns: int
+    params: unsigned ticks
+  - name: sched_wake
+    returns: int
+    params: int tid
+  - name: sched_exit
+    returns: void
+    params: void
+  - name: sched_run
+    returns: int
+    params: int max_ticks
+model:
+- section: 1. 模型
+  item: bullet
+  statement: 无并发、无线程。调用方用 `sched_run(max_ticks)` 推进时钟，一次一个 tick。
+  id: T2-M1
+- section: 1. 模型
+  item: bullet
+  statement: 一个 tick 推进时钟一格；若存在 READY 任务，该 tick 内恰好调用一个 READY 任务函数一次；若不存在 READY 任务则只推进时钟。
+  id: T2-M2
+- section: 1. 模型
+  item: bullet
+  statement: 任务函数是"一步"：直接返回＝继续 READY；`sched_sleep(n)`＝让出；`sched_exit()`＝终止。
+  id: T2-M3
+rules:
+- id: T2-R1
+  section: 2. 契约（隐藏套件逐条校验）
+  item: '1'
+  statement: '`sched_init` 重置全部状态（任务表、时钟、当前任务）。'
+- id: T2-R2
+  section: 2. 契约（隐藏套件逐条校验）
+  item: '2'
+  statement: '`sched_spawn(fn, arg, prio)`：返回 tid ≥ 1，新任务为 READY；`fn == NULL`、`prio` 超出 `[SCHED_PRIO_MIN, SCHED_PRIO_MAX]`、或任务表已满时返回 `SCHED_TID_NONE`。'
+- id: T2-R3
+  section: 2. 契约（隐藏套件逐条校验）
+  item: '3'
+  statement: '`sched_state(tid)`：返回 `SCHED_UNUSED / READY / SLEEPING / ZOMBIE`；非法或未知 tid（含 0、负数、超过 `SCHED_MAX_TASKS`）返回 `SCHED_UNUSED`。'
+- id: T2-R4
+  section: 2. 契约（隐藏套件逐条校验）
+  item: '4'
+  statement: '`sched_current()`：任务函数执行期间返回该任务的 tid，任务外返回 `SCHED_TID_NONE`。'
+- id: T2-R5
+  section: 2. 契约（隐藏套件逐条校验）
+  item: '5'
+  statement: 选择策略：选 READY 中优先级最高者；同优先级先选"变为 READY 最早"者（FIFO）；再并列时选 tid 较小者。一个任务被调用后若返回时仍 READY，相当于重新排到队尾。
+- id: T2-R6
+  section: 2. 契约（隐藏套件逐条校验）
+  item: '6'
+  statement: '`sched_sleep(n)`：在 tick k 调用时，任务在接下来 n 个 tick（k+1..k+n）内不被调用，从 tick k+n+1 起可被选中。`n == 0` 不跳过任何 tick。返回值 0；在任务外调用返回 -1。任意 unsigned 的 n 都不得回绕成"立即就绪"。'
+- id: T2-R7
+  section: 2. 契约（隐藏套件逐条校验）
+  item: '7'
+  statement: '`sched_wake(tid)`：目标处于 SLEEPING 时使其立即 READY（从下一个 tick 起可被选中）并丢弃剩余睡眠，返回 1；目标非 SLEEPING（READY / ZOMBIE / 未知 tid）返回 0 且不改变任何状态。可在任务内或驱动侧调用。'
+- id: T2-R8
+  section: 2. 契约（隐藏套件逐条校验）
+  item: '8'
+  statement: '`sched_exit()`：调用者转为 ZOMBIE，此后永不被调用、永不可被选中。在任务外调用无副作用。'
+- id: T2-R9
+  section: 2. 契约（隐藏套件逐条校验）
+  item: '9'
+  statement: '`sched_run(max_ticks)`：推进至多 `max_ticks` 个 tick，返回实际推进数；当既无 READY 也无 SLEEPING 任务时提前停止（返回已推进数）；`max_ticks < 0` 返回 -1。每个 tick 至多调用一个任务，且"存在 READY 任务 ⇔ 该 tick 恰好调用一个任务"。'
+- id: T2-R10
+  section: 2. 契约（隐藏套件逐条校验）
+  item: '10'
+  statement: '`SCHED_MAX_TASKS` 为任务表容量；ZOMBIE 任务的槽位可被后续 `sched_spawn` 复用。'
+- id: T2-R11
+  section: 2. 契约（隐藏套件逐条校验）
+  item: '11'
+  statement: 不得调用系统分配器、不得创建线程/信号；全部簿记在固定任务表或静态区。
+narrative: []
+non_goals:
+- section: 3. 本轮非目标（有意收窄，需在论文方法部分说明）
+  item: bullet
+  statement: 不做"优先级反转"：反转需要阻塞互斥量 + 优先级继承，本版 API 没有阻塞锁，因此不覆盖。
+- section: 3. 本轮非目标（有意收窄，需在论文方法部分说明）
+  item: bullet
+  statement: 不做抢占式并发（模型本身是单线程确定性的；"抢占"表现为每个 tick 重新选择）。
+- section: 3. 本轮非目标（有意收窄，需在论文方法部分说明）
+  item: bullet
+  statement: 不覆盖真实线程并发与 TSan；留待后续版本。
+gates:
+  hidden:
+    file: own_case_scheduler/harness/test_hidden.c
+    count: 6
+    names: [test_priority_order, test_sleep_timing, test_wake_and_lost_wakeup, test_exit_and_capacity, test_randomized_invariants, test_long_run_and_edges]
+    name_fingerprint: 4f71a50bd4040bde70ec0f9e33d1730ce2fac01929dc95fb3eb1d48240b89343
+  probe:
+    file: own_case_scheduler/harness/probe_edges.c
+    count: 23
+    call_sites: 23
+    name_fingerprint: b1c2ab019878c563f841189aae580819d2ee83ae56543e35665442d7d98bc050
+    repeated_names: []
+provenance:
+  generated_by: contracts/gen_yaml.py
+  generated_on: '2026-11-27'
+  source_commit: 99990282523bfe838a4ee09b08a980e01c0eba7e
+  authority: experiments/expansion/contracts/scheduler.md
+  unclassified_sections: []

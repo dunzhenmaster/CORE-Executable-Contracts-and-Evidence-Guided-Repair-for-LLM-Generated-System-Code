@@ -192,6 +192,7 @@ Every suite exposes the same three entry points — `run_hidden.sh <impl.c> [see
 | If you want… | Read |
 |---|---|
 | the fault taxonomy and coding rules | [codebook_v1.1.md](codebook_v1.1.md) · [evidence_table_schema.md](evidence_table_schema.md) |
+| the task contracts as data (YAML) | [contracts/README.md](contracts/README.md) · `contracts/yaml/` |
 | the pipeline design | [harness_design.md](harness_design.md) |
 | the strongest single result | [rq6/results.md](rq6/results.md) · [MATRIX.md](experiments/expansion/MATRIX.md) |
 | a cross-model replication report | [experiments/expansion/reruns/](experiments/expansion/reruns/) |

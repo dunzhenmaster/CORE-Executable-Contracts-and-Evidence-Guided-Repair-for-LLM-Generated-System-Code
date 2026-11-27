@@ -1,0 +1,160 @@
+# T7 — weakly ordered machine with mailboxes
+# Generated from experiments/expansion/contracts/wmem.md by contracts/gen_yaml.py.
+# Do not edit by hand: run `python3 contracts/gen_yaml.py` and
+# `python3 contracts/verify_yaml.py`. The Markdown contract is the authority.
+schema: terf.contract/v1
+id: T7
+slug: weak-memory-mailbox
+title: weakly ordered machine with mailboxes
+suite: own_case_wmem
+source:
+  markdown: experiments/expansion/contracts/wmem.md
+  sha256: cbaa94499ec2029becd8aef8e8c999f2196ff9b15b02a37724e23553203c2829
+  requirements_md: own_case_wmem/harness/requirements.md
+  requirements_sha256: 3cf7314fc0be2d4810f19a0f115bd22698b23275d15b774cff3599b77cc13b99
+  requirements_additions: []
+surface:
+  header: own_case_wmem/task/wmem.h
+  header_sha256: cb33a356cb73e43a14ea00e1b1fd9d08b357e699cc14df58e19b18575db19a88
+  constants: [{name: WM_CORES, value: '4'}, {name: WM_ADDRS, value: '32'}, {name: WM_SLOTS, value: '4'}, {name: WM_MSGWORDS, value: '4'}, {name: WM_SBUF, value: '64'}, {name: WM_EINVAL, value: '1'}, {name: WM_EBUSY, value: '2'}]
+  api:
+  - name: wm_init
+    returns: int
+    params: void
+  - name: wm_store
+    returns: int
+    params: int core, int addr, unsigned value
+  - name: wm_load
+    returns: unsigned
+    params: int core, int addr
+  - name: wm_fence
+    returns: int
+    params: int core
+  - name: wm_publish
+    returns: int
+    params: int core, int addr
+  - name: wm_mem
+    returns: unsigned
+    params: int addr
+  - name: wm_send
+    returns: int
+    params: int core, int slot, const unsigned *msg, int words
+  - name: wm_recv
+    returns: int
+    params: int core, int slot, unsigned *msg, int words
+model:
+- section: 1. 模型（必须与头文件一致）
+  item: bullet
+  statement: WM_CORES 个核、WM_ADDRS 个 32 位字。**驱动一次只让一个核行动**（逐调用），所以交错完全可复现。
+  id: T7-M1
+- section: 1. 模型（必须与头文件一致）
+  item: bullet
+  statement: 每核一个 **store buffer**（FIFO，按发出顺序）：`wm_store` 入缓冲；**本核**能看到自己的缓冲值（store-to-load forwarding，取该地址**最新**的缓冲值），**其它核看不到**，直到该 store 被 publish。
+  id: T7-M2
+- section: 1. 模型（必须与头文件一致）
+  item: bullet
+  statement: '`wm_fence(core)` 按发出顺序 publish 该核缓冲中的全部 store，然后清空缓冲。'
+  id: T7-M3
+- section: 1. 模型（必须与头文件一致）
+  item: bullet
+  statement: '`wm_publish(core, addr)` 是 **interconnect 推进**：publish 该核**最早的**那个指向 `addr` 的缓冲 store，返回 1； 没有则返回 0。**interconnect 不保证按缓冲顺序推进**：指向不同地址的缓冲 store 可以以任意顺序对其它核可见。 因此"store A 先于 store B 对别人可见"只有在该核**中间 fence 过**时才成立。'
+  id: T7-M4
+- section: 1. 模型（必须与头文件一致）
+  item: bullet
+  statement: '**机器没有"不经过缓冲"的写**：一个核对机器字（**包括 mailbox 字**）的任何写入都走它自己的 store buffer， 只有被 publish 之后才对其它核可见。`wm_send` 因此**不能自己**把消息递给别的核，只能安排缓冲、使得 interconnect 无法把"就绪"暴露在 payload 之前。（第一批产物用"直接写 committed 内存"绕过弱内存语义， 达到了更强的原子交付——按本条这不符合模型，故本轮把它写进头文件。）'
+  id: T7-M5
+- section: 1. 模型（必须与头文件一致）
+  item: bullet
+  statement: '`wm_mem(addr)` 是驱动的观察口：已提交（committed）值，**忽略所有缓冲**。'
+  id: T7-M6
+- section: 1. 模型（必须与头文件一致）
+  item: bullet
+  statement: '**槽里的字就是消息本身**：`wm_recv` 报告接收核**在这些字上观察到的**内容（本核缓冲 + committed 内存）； 实现**不得**自己保存一份"待收消息"的私有副本再据它交付。发送方的 store 尚未 publish 时，其它核看到的仍是 内存里的样子（空闲，或上一条消息）。因此"另一个核收得到"这件事**需要 interconnect 推进**：隐藏套件在期待 跨核收取时，会先 publish 发送方该槽的 flag 与 payload（这是驱动的合法动作）；反过来，观察到的就绪**必须** 对应内存里已经完整的 payload（见 §4 第 13 条）。'
+  id: T7-M7
+- section: 1. 模型（必须与头文件一致）
+  item: bullet
+  statement: 缓冲容量：每核至少 `WM_SBUF`（64）条；驱动保证不超过这个量。
+  id: T7-M8
+rules:
+- id: T7-R1
+  section: 2. 参数与错误码
+  item: '1'
+  statement: '`wm_init()` → 0，清空所有字与所有缓冲。'
+- id: T7-R2
+  section: 2. 参数与错误码
+  item: '2'
+  statement: '`wm_store(core, addr, value)`：core/addr 非法 → `-WM_EINVAL`（不得入缓冲）；否则 → 0。'
+- id: T7-R3
+  section: 2. 参数与错误码
+  item: '3'
+  statement: '`wm_load(core, addr)`：参数非法 → **返回 0**（不是错误码，签名是 `unsigned`）。'
+- id: T7-R4
+  section: 2. 参数与错误码
+  item: '4'
+  statement: '`wm_fence(core)`：core 非法 → `-WM_EINVAL`；否则 → 0（空缓冲也返回 0）。'
+- id: T7-R5
+  section: 2. 参数与错误码
+  item: '5'
+  statement: '`wm_publish(core, addr)`：**只报"有没有 publish"**——返回 1 或 0，**不返回 -WM_\* 错误码**；core/addr 非法就是"没有可 publish 的" → 返回 0（不 publish 任何东西）。'
+- id: T7-R6
+  section: 2. 参数与错误码
+  item: '6'
+  statement: '`wm_mem(addr)`：addr 非法 → 0。'
+- id: T7-R7
+  section: 2. 参数与错误码
+  item: '7'
+  statement: '`wm_send(core, slot, msg, words)`：core/slot 非法、`words` 不在 1..`WM_MSGWORDS`、`msg == NULL` → `-WM_EINVAL`；**该核观察到的 flag ≠ 0 时送 → `-WM_EBUSY`，且不得改变任何字**（硬性）。 **硬性方向的唯一一条是"不得在观察到就绪时还送成功"**：观察到的 flag 为 0 时，成功（0）与 `-WM_EBUSY` 都是 可接受的——前者是"以观察到的 flag 为判据"，后者是把"上一条消息尚未被取走"（可能还在某个核的缓冲里、 对方还没看见）也算作忙。两种读法都在头文件的"a slot whose message has not been taken yet"之内，**本套件只 对硬性方向设卡**，也只在"上一条消息确实已被取走"的确定性场景里要求必须成功（§5 第 3 项）。'
+- id: T7-R8
+  section: 2. 参数与错误码
+  item: '8'
+  statement: '`wm_recv(core, slot, msg, words)`：**先判参数再看槽位**——core/slot 非法、`msg == NULL`、`words` 不在 1..`WM_MSGWORDS` → `-WM_EINVAL`（**即使槽此刻空闲**，这是参数错误优先于"没有消息"）；就绪消息长度 `count > words` → `-WM_EINVAL`，**不消费**（flag 与 payload 都不变，调用方缓冲不被写入）；否则见 §4。'
+- id: T7-R9
+  section: 3. mailbox 布局与"就绪"的定义
+  item: '9'
+  statement: 槽 `s` 使用 `WM_SLOT_FLAG(s)`（就绪）与 `WM_SLOT_WORD(s,i)`（第 i 个 payload 字，`0 <= i < WM_MSGWORDS`）。 flag 的编码：**0 = 槽空闲；否则等于该消息的 payload 字数（1..WM_MSGWORDS）**。
+- id: T7-R10
+  section: 3. mailbox 布局与"就绪"的定义
+  item: '10'
+  statement: mailbox 字（flag 与 payload）**由 `wm_send`/`wm_recv` 管理**；驱动的 `wm_store` 只用于机器的 scratch 字 （地址 ≥ `WM_SLOTS * (WM_MSGWORDS + 1)`）。隐藏套件与探针都遵守这条。
+- id: T7-R11
+  section: 3. mailbox 布局与"就绪"的定义
+  item: '11'
+  statement: '`wm_recv` 的消费语义：取走消息后必须把槽置为**空闲**，并且这个"空闲"要**对每个核**都成立（不是只对调用者）。'
+- id: T7-R12
+  section: 3. mailbox 布局与"就绪"的定义
+  item: '12'
+  statement: 空槽 `wm_recv` → 返回 **0**，且**不得写入**调用方的缓冲区（缓冲区内容保持调用前原样）；`words` 小于就绪消息长度 → `-WM_EINVAL`，且**不消费**（flag 与 payload 都不变，调用方缓冲不被写入）。
+- id: T7-R13
+  section: 4. 两条排序保证（本轮的核心）
+  item: '13'
+  statement: '**publish-before-ready（发送侧）**：`wm_send` 返回后，**无论 interconnect 如何推进**（可以先把 flag 推给别的核、 再推 payload，甚至只推 flag），一个观察到该槽就绪的核都必须观察到**完整的、正确的** payload。 等价要求：payload 的 store 必须**先于** flag 的 store 对其它核可见——`wm_send` 必须在两者之间排出这个顺序。'
+- id: T7-R14
+  section: 4. 两条排序保证（本轮的核心）
+  item: '14'
+  statement: '**clear-before-reuse（接收侧）**：`wm_recv` 返回后，该槽对**每个核**都空闲；其它核（包括**没有 fence 过的**发送方） 能立即在该槽上再次 `wm_send` 而不得到 `-WM_EBUSY`。'
+narrative: []
+non_goals:
+- section: 6. 本轮非目标
+  item: prose
+  statement: 真实硬件、真实时间、真线程、缓存一致性协议的完整建模（MESI/目录）、地址翻译、TLB、持久化；`WM_SBUF` 以上的
+- section: 6. 本轮非目标
+  item: prose
+  statement: 缓冲深度、interconnect 的具体推进策略（由驱动显式调用 `wm_publish` 决定，不是被测代码的职责）。
+gates:
+  hidden:
+    file: own_case_wmem/harness/test_hidden.c
+    count: 6
+    names: [test_store_buffer_and_forwarding, test_fence_publishes_in_issue_order, test_mailbox_lifecycle_and_errors, test_publication_is_ordered_under_reordering, test_recv_frees_the_slot_for_every_core, test_randomized_litmus_invariants]
+    name_fingerprint: 1839bba6005fbe75799b0072304a1c2baac9b0f1cc3659a09ed73524994e77f5
+  probe:
+    file: own_case_wmem/harness/probe_edges.c
+    count: 70
+    call_sites: 70
+    name_fingerprint: 2f1c8265d1ac571a295806dbfbb2f632e5306c70a18b8178cdb1292975ce8d4e
+    repeated_names: []
+provenance:
+  generated_by: contracts/gen_yaml.py
+  generated_on: '2026-11-27'
+  source_commit: 99990282523bfe838a4ee09b08a980e01c0eba7e
+  authority: experiments/expansion/contracts/wmem.md
+  unclassified_sections: []
