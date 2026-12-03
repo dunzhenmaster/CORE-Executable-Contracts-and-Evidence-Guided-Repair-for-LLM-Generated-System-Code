@@ -105,10 +105,10 @@ gates:
     names: [test_alignment, test_overlap_and_content, test_realloc_semantics, test_free_and_coalesce, test_oom_and_reuse, test_aligned_lifecycle, test_edge_cases]
     name_fingerprint: abf1129397152a2feef0ab7eb7370c4b5263c6c02e669e7c665625196dfe7447
   probe:
-    file: null
-    count: 0
-    call_sites: 0
-    name_fingerprint: null
+    file: own_case_allocator/harness/probe_edges.c
+    count: 36
+    call_sites: 36
+    name_fingerprint: ac314d0c91f66e92d02e1c7b32b36840b366aa16388414151abe4e523e58b11b
     repeated_names: []
 provenance:
   generated_by: contracts/gen_yaml.py

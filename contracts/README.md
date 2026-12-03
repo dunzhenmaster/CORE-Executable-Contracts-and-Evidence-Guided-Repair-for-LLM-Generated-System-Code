@@ -82,8 +82,8 @@ Two derived fields are worth reading closely:
   separate fields means a tool cannot accidentally score an agent on a non-goal.
 - **`gates`.** Counts and a fingerprint of the check *names*, not their bodies:
   enough to detect that a suite was renumbered or replaced, without duplicating
-  test code. `T1` has `count: 0` for the probe because its suite has no
-  `probe_edges.c` — its hidden suite is the gate.
+  test code. `T1`'s probe was added on 2026-11-30 (36 checks, no duplicated
+  names); before that its hidden suite was its only gate.
 
 ## Regenerate and verify
 
@@ -129,7 +129,7 @@ OK: 7 contracts verified against the repository
 
 | | rules | model | non-goals | API fns | constants | hidden | probe checks |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| T1 allocator | 10 | 0 | 2 | 5 | 0 | 7 | — |
+| T1 allocator | 10 | 0 | 2 | 5 | 0 | 7 | 36 |
 | T2 scheduler | 11 | 3 | 3 | 8 | 7 | 6 | 23 |
 | T3 syscall | 23 | 4 | 3 | 3 | 10 | 6 | 38 |
 | T4 kernel | 22 | 4 | 3 | 18 | 11 | 6 | 41 (43 call sites) |
@@ -137,9 +137,9 @@ OK: 7 contracts verified against the repository
 | T6 capability | 12 | 3 | 1 | 10 | 11 | 6 | 98 |
 | T7 weak memory | 14 | 8 | 2 | 8 | 7 | 6 | 70 |
 
-`T1` has no constants and no probe: its thin header declares only functions, and
-its harness has no `probe_edges.c`. That is a property of the suite, not a gap in
-the YAML.
+`T1` has no constants: its thin header declares only functions. Its probe
+(`harness/probe_edges.c`, 36 checks) was added on 2026-11-30, after the other
+suites had theirs; `gates.probe` now records it like the rest.
 
 `T4`'s probe has 43 `CHECK()` call sites but prints 41 lines, because two checks
 are if/else pairs that emit one line either way (`spawn_fills_the_table`,
@@ -161,9 +161,13 @@ reference implementation, not only by reading the source:
 | T6 | 6/6 | 98 lines, 0 FAIL |
 | T7 | 6/6 | 70 lines, 0 FAIL |
 
-T1 was not run: `own_case_allocator/` has no `reference/` directory, so there is
-no implementation to run the suite against. Its hidden-suite count (7) comes from
-the test list in `harness/test_hidden.c`, which `verify_yaml.py` pins by name.
+T1 was not run against a `reference/` implementation: `own_case_allocator/` has no
+`reference/` directory. Its hidden-suite count (7) comes from the test list in
+`harness/test_hidden.c`, which `verify_yaml.py` pins by name. Its probe was
+calibrated instead against the archived correct artifact
+`own_case_allocator/runs/run1/allocator.c` (36/36 PASS, 0 failed prerequisites)
+and against the four single-fault variants in `own_case_allocator/variants/`,
+each of which fails exactly its target checks.
 
 ## Known limits
 

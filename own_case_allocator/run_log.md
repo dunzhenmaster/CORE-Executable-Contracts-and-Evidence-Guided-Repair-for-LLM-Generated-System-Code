@@ -151,3 +151,45 @@ Run 1 是干净基线，没有一手故障可编码。下一步应切换到更�
 4. size==0 未返回 NULL。
 
 残留盲区：realloc 的"细微数据丢失"若只落在头部 padding 内，现测试无法观测；ASan/UBSan 复跑与 crash 级证据已于 2026-10-13 完成（P005/P010/P011 的 detection_method 含 sanitizer）；并发 TSan 待做。
+
+## 逐项边界探针补入（2026-11-30）
+
+- **背景**：T1 是 15 个套件里唯一没有 `harness/probe_edges.c` 的。T1 的 harness 停在 2026-10-13；逐项探针是 2026-10-14 做 T2 时为解决"隐藏套件首错即返、遮蔽同产物后续故障"（codebook v1.5 R11）才引入的，T1 之后没再回填，各复跑批次一律把 T1 的探针记 `n/a`。本次补上。
+- **文件**：`harness/probe_edges.c`，36 项独立检查，按 `harness/requirements.md` 的规则 1–8 组织。每项自己调用 `allocator_init`，互不依赖；前置条件未成立的检查由 `need()` 记账，避免一处分配失败级联成噪声。
+- **构建**：`gcc -std=c11 -O1 -g -I../task probe_edges.c <artifact>.c -o /tmp/probe`。输出逐行 `PASS <check>` / `FAIL <check>`；每行 flush，所以管道下崩溃不会带走已打印的结果，**崩溃归因于"最后一行输出之后的那个检查"**。
+
+### 标定（参考实现 + 单点变体）
+
+| 产物 | PASS | FAIL | 失败项 |
+|---|---:|---:|---|
+| `runs/run1`（归档的正确实现，隐藏套件 7/7） | 36 | 0 | —（0 个前置失败） |
+| `variants/align16` | 35 | 1 | `aligned_alloc_honours_every_alignment` |
+| `variants/bump` | 32 | 4 | `free_makes_space_reusable`、`realloc_zero_frees_the_block`、`adjacent_frees_are_coalesced`、`full_coalesce_after_free_all` |
+| `variants/no_coalesce` | 34 | 2 | `adjacent_frees_are_coalesced`、`full_coalesce_after_free_all` |
+| `variants/realloc_zero` | 34 | 2 | `realloc_zero_returns_null`、`realloc_zero_frees_the_block` |
+
+- 标定中修掉自己两处判定缺陷：`free_makes_space_reusable` 与 `realloc_zero_frees_the_block` 最初用 96 KiB / 64 KiB 请求，在 bump（free 为 no-op）上仍能靠池内剩余空间通过，测不出"是否真的释放"；改成 256 KiB 池里连续两次 200 KiB 请求后，bump 被正确抓住。
+- `realloc_grow_keeps_rest_of_pool_usable` 的后续请求从 120 KiB 降到 100 KiB：若正确实现把 16 KiB 的块放在 256 KiB 池正中，两侧各剩约 120 KiB，120 KiB 的请求可能合法失败；100 KiB 在任意放置下都至少有一侧可满足。
+- 参考实现 36/36、0 个前置失败，说明探针没有把契约之外的行为写成 FAIL。
+
+### 对既有产物的复扫（默认 seed，主控独立执行，未改任何产物）
+
+| 产物 | PASS | FAIL | 探针失败项 | 与语料/隐藏套件的关系 |
+|---|---:|---:|---|---|
+| run2 | 31 | 5 | `malloc(0)`、`aligned(16,0)`、`aligned(0,64)`、`realloc(NULL,0)`、非法对齐 | 与 P001/P002 同族 |
+| run3 | 32 | 4 | `malloc(0)`、`aligned(16,0)`、`aligned(0,64)`、`realloc(NULL,0)` | 与 P003 同族 |
+| run4 | 23 | 5+崩溃 | 上述五类中的五项，随后在 `mixed_allocs_succeed` 内崩溃 | UBSan 定位 `allocator.c:146` 错位 header 访问，属 carve 重叠族（P004–P006） |
+| run5 | 30 | 6 | 上述四类 + `realloc_grow_keeps_rest_of_pool_usable` | 最后一项即 P008 的"realloc 吞掉整个空闲池"；隐藏套件的随机序列放过它，探针独立复现 |
+| run6 | 32 | 4 | `malloc(0)`、`aligned(16,0)`、`realloc(NULL,0)`、`realloc_of_aligned_block_preserves_bytes` | 最后一项见下 |
+| run7 | 31 | 5 | 上述三类 + 非法对齐 + `full_coalesce_after_free_all` | 与 P011–P013 的合并失败同族 |
+
+### 两处需要裁决的地方（本次不改语料）
+
+1. **run6 对 aligned 指针做 realloc 返回 NULL。** run6 的实现先按普通块读 header、再判 `blk_in_use`；对 `aligned_alloc` 的块，payload 之前是尾部指针而不是 header，于是一路判成"不在用"并返回 NULL。这正是本文档上方记下的盲区"对 `aligned_alloc(>16)` 结果的 realloc"。契约 clause 6 没有限定 `ptr` 的来源（clause 5 的 `free` 明确写"a previously returned pointer"），但 C 标准不保证 `aligned_alloc` 的指针可以传给 `realloc`，且隐藏套件没有测这一条。**因此只记为探针发现，未新增 P 编号，也未改动 P001–P013 的任何编码。**
+2. **探针在少数点上比隐藏套件严。** 例如 `realloc_grow_keeps_rest_of_pool_usable` 要求"8 KiB 原地长到 16 KiB 之后池内仍能满足 100 KiB"。这条在任意放置的正确实现上都成立，但它不是隐藏套件断言过的义务；若日后用探针失败数做统计，需在方法部分说明探针与隐藏 oracle 的口径差。
+
+### 未做的事
+
+- 没有回改 `cases.csv` 或任何 P 编号；没有重跑隐藏套件的 rng 扫描；没有把探针接进 `run_batch.sh`（与 T2–T7 一致，探针由实验者单独构建运行）。
+- `contracts/yaml/T1-allocator.yaml` 已按新探针重新生成（`probe.count = 36`、`call_sites = 36`、`repeated_names = []`），`python3 contracts/gen_yaml.py --check` 与 `verify_yaml.py` 7/7 通过。
+- 若要按"探针失败项 vs 既有编码"做一次完整的遮蔽复核（T1 是否存在被首错即返挡住、从未编码的故障），需要一次独立的复核协议 + 双编码裁决；本次只提供探针与复扫结果，不构成语料修订。

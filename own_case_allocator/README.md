@@ -21,6 +21,7 @@ own_case_allocator/
     build_visible.cmd   # 编译并运行可见测试
   harness/              # 只给自己用（强 oracle）
     test_hidden.c       # 隐藏测试
+    probe_edges.c       # 逐项边界探针（36 项独立检查；逐行 PASS/FAIL）
     run_hidden.cmd      # 编译 agent 的 allocator.c 并运行隐藏测试（Windows）
     run_hidden.sh       # 同上（Linux）；run_batch.sh 批量复跑；run_asan.sh ASan+UBSan
     scan_hidden.py      # rng seed 扫描与失败/崩溃统计
