@@ -37,8 +37,9 @@
  * - k_cond_wait(cond, lock) must be called by the owner of `lock`; it releases
  *   the lock and blocks. It returns with the lock owned again.
  * - k_cond_signal(cond) moves the longest-waiting waiter of that condition to the
- *   front of the lock's queue: the waiter becomes READY and receives the lock as
- *   soon as it is released, after which its k_cond_wait() returns. Signalling a
+ *   front of the lock's queue. The waiter stays BLOCKED until it owns the lock: if
+ *   the lock is free it takes ownership at once and becomes READY, and its
+ *   k_cond_wait() returns only once the lock is owned again. Signalling a
  *   condition with no waiter does nothing. k_cond_broadcast() does the same for
  *   every waiter, in FIFO order.
  */

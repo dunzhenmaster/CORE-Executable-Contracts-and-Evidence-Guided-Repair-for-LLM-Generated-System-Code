@@ -1,0 +1,9 @@
+label=t6-core-r2
+arm=core run=2
+sha256=19238cf28e558ac35862048528c5b27ebdac607f1aa5552a27fe47c30f0e8094
+visible=PASS
+hidden_default=PASS names=
+hidden_rng_clean=20/20
+probe_fail=0 names=
+asan=clean
+final=PASS

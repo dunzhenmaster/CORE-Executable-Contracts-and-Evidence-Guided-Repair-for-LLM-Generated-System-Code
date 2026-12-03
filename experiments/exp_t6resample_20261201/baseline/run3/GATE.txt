@@ -1,0 +1,9 @@
+label=t6-baseline-r3
+arm=baseline run=3
+sha256=de23ee15205bc023b550ac414d308f8dda34f5091dfd9cc1519ebebfa51a894d
+visible=PASS
+hidden_default=PASS names=
+hidden_rng_clean=20/20
+probe_fail=0 names=
+asan=clean
+final=PASS

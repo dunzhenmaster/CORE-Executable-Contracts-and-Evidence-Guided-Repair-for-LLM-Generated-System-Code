@@ -1,0 +1,9 @@
+label=t4hdr-baseline-r4
+arm=baseline run=4
+sha256=a9967002a43151c18b4132e13b18e72f07664c4545bfe7ae0aefba2488674a94
+visible=PASS
+hidden_default=FAIL names=condvar_broadcast_and_order;randomized_invariants
+hidden_rng_clean=0/20
+probe_fail=5 names=cond_signal_wakes_only_one;cond_broadcast_wakes_the_rest;cond_wakeup_order_is_fifo;cond_waiter_owns_lock_on_return;lock_free_after_waiters
+asan=fail
+final=FAIL

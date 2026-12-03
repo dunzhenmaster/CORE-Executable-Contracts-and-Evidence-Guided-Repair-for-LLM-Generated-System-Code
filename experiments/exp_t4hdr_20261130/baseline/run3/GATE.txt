@@ -1,0 +1,9 @@
+label=t4hdr-baseline-r3
+arm=baseline run=3
+sha256=cddf593c6ace01a9c841ac3a56f6094b012c56335c703c303665a8b7e16cc87b
+visible=PASS
+hidden_default=PASS names=
+hidden_rng_clean=20/20
+probe_fail=0 names=
+asan=clean
+final=PASS

@@ -15,7 +15,7 @@ source:
   requirements_additions: []
 surface:
   header: own_case_concurrency/task/kernel.h
-  header_sha256: 77af72ea7d6dc137f5fa106b8e96cbf36977c5de30d462251a1b0af0fc0785e2
+  header_sha256: 697ecb88120633765f16fa9c920e2cf9295f0ca4c93258d19a9f70a6188ea1ff
   constants: [{name: K_MAX_THREADS, value: '8'}, {name: K_MAX_LOCKS, value: '8'}, {name: K_MAX_CONDS, value: '8'}, {name: K_UNUSED, value: '0'}, {name: K_READY, value: '1'}, {name: K_BLOCKED, value: '2'}, {name: K_EXITED, value: '3'}, {name: K_EINVAL, value: '1'}, {name: K_EBUSY, value: '2'}, {name: K_EPERM, value: '3'}, {name: K_PENDING, value: '1'}]
   api:
   - name: k_init

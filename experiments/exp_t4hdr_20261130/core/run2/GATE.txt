@@ -1,0 +1,9 @@
+label=t4hdr-core-r2
+arm=core run=2
+sha256=ec06e2a4b3266b1bee442d9eb77dfd0df70659aadb7ded2f4eb61a601d4442e6
+visible=PASS
+hidden_default=PASS names=
+hidden_rng_clean=20/20
+probe_fail=0 names=
+asan=clean
+final=PASS

@@ -66,3 +66,21 @@
 - 分歧类型：机制 / 表现 / 检测三处**全部增补型**（B 在 A 的标签上再加一个，或去掉一个），只有 `generation_root_cause` 的 broadcast 三例是**替换型**（A `missing_corner_case` vs B `misunderstood_spec`）。
 - 裁决：**四类全部维持 A**（broadcast = `lost_wakeup` + `missing_corner_case` + `hang`；signal = `state_machine_error` + `wrong_output;silent_error`；检测一律 `hidden_test`），新增 codebook **v1.6** 规则 R13–R16。`cases.csv` 的 P031–P036 六行未改。报告：`coding_agreement_kernel.md` / `adjudication_worksheet_kernel.md`。
 - 本轮增益在规则而非收敛：R13（规格写明后"替换读法" vs "写了却被短路"）与 R15（唤醒"没送到" vs "送错了"）都是 T1/T2 未暴露的新边界；R14（实验者探针算 `hidden_test`，不算 `runtime_invariant`）是一处被两位独立 coder B 同时踩中的歧义。
+
+## 薄头文件与契约同源修正 + 两臂重跑（2026-11-30）
+
+- **问题**：`task/kernel.h` 原写 `k_cond_signal` 后"the waiter **becomes READY** and receives the lock as soon as it is released"，与契约 §6.10 / `requirements.md` 第 10 条"取得锁之前保持 `K_BLOCKED`"直接冲突。在"一步调用一个 READY 线程"的模型里，被判 READY 的等待者可能先于锁释放被调度。契约 2026-10-29 修订时头文件未同步。
+- **影响证据**：rq6 基线 4/5 死在 `condvar_wait_signal`（只读得到头文件）；v4-pro 契约臂产物注释直接引用 "Contract 6.10" 并在 round 0 4/5 通过；exp_a 批次用修订后契约重生成、仍是 0/5——因为头文件没改。
+- **改动**：只改该段注释（`77af72ea…` → `697ecb88…`），函数声明与宏不变；未把 §6.11 的"broadcast 只有队首立即取得锁"补进头文件（保持单变量）。旧件存档 `experiments/exp_t4hdr_20261130/task_kernel.h.OLD`。校准：参考实现 hidden 6/6、探针 41/41、可见测试通过；`contracts/yaml/T4-cooperative-kernel.yaml` 已重新生成（`header_sha256` 新值），`verify_yaml.py` 7/7。
+- **实验**：两臂各 5 个新生成（`deepseek-flash`，逐字 `rq6/prompts/{baseline,core}.md`，契约用 10-29 修订版）。两臂都重生成，因为该头文件两臂都会读到。
+- **结果**（详见 `experiments/exp_t4hdr_20261130/AMENDMENT.md`）：
+
+| 批次 | 薄头文件 | baseline | core round 0 |
+|---|---|---|---:|
+| rq6（2026-10-18/19） | 旧 | 1/5 | 0/5 |
+| exp_a（2026-10-29） | 旧 | — | 0/5 |
+| **本批（2026-11-30）** | **新** | **2/5** | **5/5** |
+
+- `condvar_wait_signal` 在两臂全部消失（旧头文件下基线 4/5 死于此）。基线剩余失败是头文件有意留白的边缘：broadcast 顺序/计数（run1、run4）、随机不变式（run4）、`k_join` 步进外错误码（run5）。
+- 结论："契约臂低于基线"的反转在 T4 上消失，原观察主要由生成期输入矛盾造成。配对 b=3、c=0，精确 McNemar 双侧 p=0.250（n=5，描述性）。
+- 未改动 `cases.csv`；本批 3 个基线失败产物虽属 TERF 形态，但属新头文件批次且故障族为既有类别，是否编码需另行按双编码协议决定。

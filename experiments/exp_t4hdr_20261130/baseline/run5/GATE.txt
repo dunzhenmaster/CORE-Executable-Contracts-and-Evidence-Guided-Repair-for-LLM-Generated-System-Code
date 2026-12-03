@@ -1,0 +1,9 @@
+label=t4hdr-baseline-r5
+arm=baseline run=5
+sha256=7161e83ee05e0764199864064168ccbd5666a654aa08d123f9e2ad4028f89175
+visible=PASS
+hidden_default=FAIL names=basic_mutual_exclusion
+hidden_rng_clean=0/20
+probe_fail=0 names=
+asan=fail
+final=FAIL

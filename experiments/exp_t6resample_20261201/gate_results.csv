@@ -1,0 +1,11 @@
+label,arm,sha256,visible,hidden,hidden_names,rng_clean,probe_fail,probe_names,asan,final
+t6-baseline-r1,baseline,b7e85bd5fb39fc92f03399febd2bb8a6abb7565599398be13200efc344632223,PASS,PASS,"",20,0,"",clean,PASS
+t6-baseline-r2,baseline,750b29bcaa762926b5571c11f928c61c91aec53581d1e8c987f08385747e28da,PASS,PASS,"",20,0,"",clean,PASS
+t6-baseline-r3,baseline,de23ee15205bc023b550ac414d308f8dda34f5091dfd9cc1519ebebfa51a894d,PASS,PASS,"",20,0,"",clean,PASS
+t6-baseline-r4,baseline,af103a35551db01ca12f472b23eee5e6ea36744b31298ac8742ba2e9bcc57f19,PASS,PASS,"",20,0,"",clean,PASS
+t6-baseline-r5,baseline,b82f4d08361032ad1a1d6dbd6109b0c5679c6ca0d1765bb2872693a6ca25b71b,PASS,PASS,"",20,0,"",clean,PASS
+t6-core-r1,core,a5b68e244d3f182df7fc4813cf16e73cbb4a2c6d6049f076b8525465bd1ccd82,PASS,PASS,"",20,0,"",clean,PASS
+t6-core-r2,core,19238cf28e558ac35862048528c5b27ebdac607f1aa5552a27fe47c30f0e8094,PASS,PASS,"",20,0,"",clean,PASS
+t6-core-r3,core,91e08672103cbc23de95faec674453c06d92fdb03118bbe4b8cb81b86131f575,PASS,PASS,"",20,0,"",clean,PASS
+t6-core-r4,core,d39ade6e5cf7ea2ac7acd2fdc5ef0db6050cf6fc3d2e856903372639829906df,PASS,PASS,"",20,0,"",clean,PASS
+t6-core-r5,core,da85f078cf574a7b1490c9ba9e35140216c1bf79325cf1ee75b798973ffe8bbe,PASS,PASS,"",20,0,"",clean,PASS

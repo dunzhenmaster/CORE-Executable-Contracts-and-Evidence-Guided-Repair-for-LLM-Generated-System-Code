@@ -1,0 +1,11 @@
+label,arm,sha256,visible,hidden,hidden_names,rng_clean,probe_fail,probe_names,asan,final
+t4hdr-baseline-r1,baseline,9cfc0401c57430bb63251218a1c2eb7f5f62aa4337d37b08381a9646677a2f63,PASS,FAIL,"condvar_broadcast_and_order",0,3,"cond_signal_wakes_only_one;cond_broadcast_wakes_the_rest;cond_wakeup_order_is_fifo",fail,FAIL
+t4hdr-baseline-r2,baseline,9f9256ab7c505cefdd0f504b042a4e3b32c26f3235eb4163198bcdd84149fd2e,PASS,PASS,"",20,0,"",clean,PASS
+t4hdr-baseline-r3,baseline,cddf593c6ace01a9c841ac3a56f6094b012c56335c703c303665a8b7e16cc87b,PASS,PASS,"",20,0,"",clean,PASS
+t4hdr-baseline-r4,baseline,a9967002a43151c18b4132e13b18e72f07664c4545bfe7ae0aefba2488674a94,PASS,FAIL,"condvar_broadcast_and_order;randomized_invariants",0,5,"cond_signal_wakes_only_one;cond_broadcast_wakes_the_rest;cond_wakeup_order_is_fifo;cond_waiter_owns_lock_on_return;lock_free_after_waiters",fail,FAIL
+t4hdr-baseline-r5,baseline,7161e83ee05e0764199864064168ccbd5666a654aa08d123f9e2ad4028f89175,PASS,FAIL,"basic_mutual_exclusion",0,0,"",fail,FAIL
+t4hdr-core-r1,core,797d45bed7ae5068d4675920e60d3de55af7c63ec7b67fff3afceb6abb90c642,PASS,PASS,"",20,0,"",clean,PASS
+t4hdr-core-r2,core,ec06e2a4b3266b1bee442d9eb77dfd0df70659aadb7ded2f4eb61a601d4442e6,PASS,PASS,"",20,0,"",clean,PASS
+t4hdr-core-r3,core,fce194ab4e67b697a981ccb5c714252a2efbbce42eac57622bfb4c5689907f5c,PASS,PASS,"",20,0,"",clean,PASS
+t4hdr-core-r4,core,1c3f5d18717184d90639628d933392d330aaf07e83c38ef2aafd75a0534f7eb8,PASS,PASS,"",20,0,"",clean,PASS
+t4hdr-core-r5,core,2d907203c400e202307c2d8a9ce0fcbd13336e1b9053a0ecf7fda1525c15d95f,PASS,PASS,"",20,0,"",clean,PASS
